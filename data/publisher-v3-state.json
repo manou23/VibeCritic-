@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-28T22:28:16.340Z",
+  "updatedAt": "2026-11-28T22:28:44.111Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4672,14 +4672,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 3,
+      "attempts": 4,
       "createdAt": "2026-11-28T16:16:09.290Z",
-      "updatedAt": "2026-11-28T22:17:50.574Z",
-      "nextAttemptAt": "2026-11-29T10:13:28.974Z",
+      "updatedAt": "2026-11-28T22:28:44.110Z",
+      "nextAttemptAt": "2026-11-29T10:14:28.974Z",
       "evidence": {
         "title": "Grand Theft Auto VI",
         "type": "game",
-        "collectedAt": "2026-11-28T22:17:18.686Z",
+        "collectedAt": "2026-11-28T22:28:37.425Z",
         "sourceId": "game:972995",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/grand-theft-aito-vi",
@@ -4727,7 +4727,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 99912, Requested 1733. Please try again in 11h50m38.4s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "lastError": "All AI writer providers failed: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama-3.3-70b-instruct\",\"code\":404},\"user_id\":\"user_3LyU961ZmcBizhleVUGqqzMQLht\"}",
       "resumeStatus": "queued"
     },
     "game:868086": {
@@ -4929,13 +4929,14 @@
     },
     "2026-11-28": {
       "articles": 7,
-      "requests": 16,
+      "requests": 17,
       "tokens": 53326
     }
   },
   "history": [],
   "providerCooldowns": {
     "openai": "2026-11-29T10:13:28.974Z",
-    "gemini": "2026-11-28T22:33:35.396Z"
+    "gemini": "2026-11-28T22:33:35.396Z",
+    "openrouter": "2026-11-28T22:34:44.110Z"
   }
 }
