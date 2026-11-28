@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-28T22:28:44.111Z",
+  "updatedAt": "2026-11-28T22:48:00.330Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4878,6 +4878,236 @@
       "article": null,
       "lastError": "groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
       "resumeStatus": "queued"
+    },
+    "game:616688": {
+      "key": "game:616688",
+      "type": "game",
+      "id": "616688",
+      "title": "Core Keeper",
+      "item": {
+        "type": "game",
+        "id": "616688",
+        "name": "Core Keeper",
+        "date": "2024-08-26",
+        "popularity": 948,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-11-28T22:45:50.651Z",
+      "updatedAt": "2026-11-28T22:45:51.501Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Core Keeper",
+        "type": "game",
+        "collectedAt": "2026-11-28T22:45:51.501Z",
+        "sourceId": "game:616688",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/core-keeper",
+        "overview": "Drawn towards a mysterious relic, you are an explorer who awakens in an ancient cavern of creatures, resources and trinkets. Trapped deep underground will your survival skills be up to the task? Mine relics and resources to build your base, craft new equipment, survive, and power up the Core. Defeat giant monsters, discover hidden secrets, farm crops, cook new recipes and explore a procedurally generated underground world in a mining sandbox adventure for 1-8 players. Explore a vast underground cave of endless resources. Mine resources, discover hidden crystals, fossils & trinkets and survive a procedurally generated underground world. Expand your base from humble beginnings to a vast homestead. Build workbenches and generators to craft new equipment and technology, create your base, and power up your Core. Customise your explorer and craft new items, armour and equipment to venture further into the cave. Craft a pickaxe to mine walls and resources, build bridges to cross underground lakes, and place torches and bonfires to light up the darkness. Plant seeds and nurture crops to grow food, or combine ingredients in the cooking pot to discover tasty new recipes with unexpected buffs. Explore living biomes and fight cavernous creatures in a simulated underground ecosystem. Defeat giant beasts to claim their crystals and continue the adventure. Survive alone or play online with up to 7 other players. Visit their caverns or invite them into yours, working together to mine resources, fight, farm, craft and survive. Find massive bosses in an infinite, procedurally generated world with endless gameplay and resources.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/core-keeper",
+            "extract": "Drawn towards a mysterious relic, you are an explorer who awakens in an ancient cavern of creatures, resources and trinkets. Trapped deep underground will your survival skills be up to the task? Mine relics and resources to build your base, craft new equipment, survive, and power up the Core. Defeat giant monsters, discover hidden secrets, farm crops, cook new recipes and explore a procedurally generated underground world in a mining sandbox adventure for 1-8 players. Explore a vast underground cave of endless resources. Mine resources, discover hidden crystals, fossils & trinkets and survive a procedurally generated underground world. Expand your base from humble beginnings to a vast homestead. Build workbenches and generators to craft new equipment and technology, create your base, and power up your Core. Customise your explorer and craft new items, armour and equipment to venture further into the cave. Craft a pickaxe to mine walls and resources, build bridges to cross underground lakes, and place torches and bonfires to light up the darkness. Plant seeds and nurture crops to grow food, or combine ingredients in the cooking pot to discover tasty new recipes with unexpected buffs. Explore living biomes and fight cavernous creatures in a simulated underground ecosystem. Defeat giant beasts to claim their crystals and continue the adventure. Survive alone or play online with up to 7 other players. Visit their caverns or invite them into yours, working together to mine resources, fight, farm, craft and survive. Find massive bosses in an infinite, procedurally generated world with endless gameplay and resources.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Core_Keeper",
+            "extract": "Core Keeper is a survival game and sandbox game developed by Pugstorm and published by Fireshine Games. Set in a procedurally generated underground world, the game combines mining, crafting, farming, automation, and combat while supporting single-player and cooperative multiplayer for up to eight players. Critics have compared its mechanics and tone to Minecraft, Terraria, and Stardew Valley for blending exploration, base-building and survival systems within a darker, atmospheric cave setting.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — PlayStation",
+            "url": "https://www.youtube.com/watch?v=AP1s0TlkBBI",
+            "extract": "Verified public, embeddable promotional trailer: Core Keeper - Riders of the Underground Launch Trailer | PS5 & PS4 Games",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Available evidence does not include a sufficiently supported audience rating (minimum 100 votes) or independent hands-on evidence.",
+        "youtubeVideoId": "AP1s0TlkBBI",
+        "youtubeVideoTitle": "Core Keeper - Riders of the Underground Launch Trailer | PS5 & PS4 Games",
+        "youtubeChannel": "PlayStation",
+        "releaseDate": "2024-08-26",
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG",
+          "Casual",
+          "Indie"
+        ],
+        "platforms": [
+          "Linux",
+          "PC"
+        ],
+        "developers": [
+          "Pugstorm"
+        ],
+        "rating": 3.94,
+        "ratingScale": 5,
+        "votes": 87,
+        "poster": "https://media.rawg.io/media/games/8d9/8d980d350e5b4661bba3a15afa7b04da.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:979524": {
+      "key": "game:979524",
+      "type": "game",
+      "id": "979524",
+      "title": "Content Warning",
+      "item": {
+        "type": "game",
+        "id": "979524",
+        "name": "Content Warning",
+        "date": "2024-04-01",
+        "popularity": 923,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-11-28T22:45:52.254Z",
+      "updatedAt": "2026-11-28T22:45:52.856Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Content Warning",
+        "type": "game",
+        "collectedAt": "2026-11-28T22:45:52.856Z",
+        "sourceId": "game:979524",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/content-warning",
+        "overview": "Film your friends doing scary things to become SpöökTube famous! (strongly advised to not go alone).",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/content-warning",
+            "extract": "Film your friends doing scary things to become SpöökTube famous! (strongly advised to not go alone).",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Content_Warning",
+            "extract": "Content Warning is a 2024 co-op survival-horror video game published by Landfall. It was released for Windows on 1 April 2024, as a part of Landfall's tradition of releasing a game on April Fools' Day. On 1 April 2026, the game received ports to Nintendo Switch, Nintendo Switch 2, PlayStation 5, Xbox One, and Xbox Series X/S.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — ContentFellas",
+            "url": "https://www.youtube.com/watch?v=_EzbvEpDFOw",
+            "extract": "Verified public, embeddable promotional trailer: Content Warning Season 2: Official Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Available evidence does not include a sufficiently supported audience rating (minimum 100 votes) or independent hands-on evidence.",
+        "youtubeVideoId": "_EzbvEpDFOw",
+        "youtubeVideoTitle": "Content Warning Season 2: Official Trailer",
+        "youtubeChannel": "ContentFellas",
+        "releaseDate": "2024-04-01",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie"
+        ],
+        "platforms": [
+          "PC"
+        ],
+        "developers": [
+          "Philip",
+          "wilnyl",
+          "Skog",
+          "Zorro",
+          "thePetHen"
+        ],
+        "rating": 3.46,
+        "ratingScale": 5,
+        "votes": 67,
+        "poster": "https://media.rawg.io/media/games/4b7/4b7716ece99ad9d65747f580c0399237.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:891238": {
+      "key": "game:891238",
+      "type": "game",
+      "id": "891238",
+      "title": "Hades II",
+      "item": {
+        "type": "game",
+        "id": "891238",
+        "name": "Hades II",
+        "date": "2025-09-25",
+        "popularity": 901,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-11-28T22:45:53.907Z",
+      "updatedAt": "2026-11-28T22:48:00.330Z",
+      "nextAttemptAt": "2026-11-29T10:14:28.974Z",
+      "evidence": {
+        "title": "Hades II",
+        "type": "game",
+        "collectedAt": "2026-11-28T22:45:54.469Z",
+        "sourceId": "game:891238",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/hades-ii",
+        "overview": "The first-ever sequel from Supergiant Games builds on the best aspects of the original god-like rogue-like dungeon crawler in an all-new, action-packed, endlessly replayable experience rooted in the Underworld of Greek myth and its deep connections to the dawn of witchcraft. BATTLE BEYOND THE UNDERWORLD As the immortal Princess of the Underworld, you'll explore a bigger, deeper mythic world, vanquishing the forces of the Titan of Time with the full might of Olympus behind you, in a sweeping story that continually unfolds through your every setback and accomplishment. MASTER WITCHCRAFT AND DARK SORCERY Infuse your legendary weapons of Night with ancient magick, so that none may stand in your way. Become stronger still with powerful Boons from more than a dozen Olympian gods, from Apollo to Zeus. There are nearly limitless ways to build your abilities.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/hades-ii",
+            "extract": "The first-ever sequel from Supergiant Games builds on the best aspects of the original god-like rogue-like dungeon crawler in an all-new, action-packed, endlessly replayable experience rooted in the Underworld of Greek myth and its deep connections to the dawn of witchcraft. BATTLE BEYOND THE UNDERWORLD As the immortal Princess of the Underworld, you'll explore a bigger, deeper mythic world, vanquishing the forces of the Titan of Time with the full might of Olympus behind you, in a sweeping story that continually unfolds through your every setback and accomplishment. MASTER WITCHCRAFT AND DARK SORCERY Infuse your legendary weapons of Night with ancient magick, so that none may stand in your way. Become stronger still with powerful Boons from more than a dozen Olympian gods, from Apollo to Zeus. There are nearly limitless ways to build your abilities.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Hades_II",
+            "extract": "Hades II is a 2025 roguelike action role-playing game developed and published by Supergiant Games, serving as a sequel to Hades (2020), making it the studio's first sequel. Announced in December 2022, it initially released in early access for Windows in May 2024 and for macOS in October 2024. The full game released in September 2025 for both platforms alongside Nintendo Switch and Nintendo Switch 2, and later for PlayStation 5 and Xbox Series X/S in April 2026. The game follows Melinoë, Princess of the Underworld and sister to Zagreus, the protagonist of the first game. Melinoë aims to defeat Chronos, the Titan of Time, with the aid of other Olympian Gods. Hades II received critical acclaim for its gameplay, art style, music, and voice acting, although its ending on release received some criticism.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — PlayStation Canada",
+            "url": "https://www.youtube.com/watch?v=v30XJc7nuYs",
+            "extract": "Verified public, embeddable promotional trailer: Hades II - Announce Trailer | PS5 Games",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 147 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "v30XJc7nuYs",
+        "youtubeVideoTitle": "Hades II - Announce Trailer | PS5 Games",
+        "youtubeChannel": "PlayStation Canada",
+        "releaseDate": "2025-09-25",
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG",
+          "Indie"
+        ],
+        "platforms": [
+          "Xbox Series S/X",
+          "PC",
+          "Nintendo Switch"
+        ],
+        "developers": [
+          "Supergiant Games"
+        ],
+        "rating": 4.36,
+        "ratingScale": 5,
+        "votes": 147,
+        "poster": "https://media.rawg.io/media/games/8fd/8fd2e8317849fd265ad8781c324d4ec2.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "All AI writer providers failed: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama-3.3-70b-instruct\",\"code\":404},\"user_id\":\"user_3LyU961ZmcBizhleVUGqqzMQLht\"}",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -4929,14 +5159,14 @@
     },
     "2026-11-28": {
       "articles": 7,
-      "requests": 17,
+      "requests": 18,
       "tokens": 53326
     }
   },
   "history": [],
   "providerCooldowns": {
     "openai": "2026-11-29T10:13:28.974Z",
-    "gemini": "2026-11-28T22:33:35.396Z",
-    "openrouter": "2026-11-28T22:34:44.110Z"
+    "gemini": "2026-11-28T22:53:54.474Z",
+    "openrouter": "2026-11-28T22:54:00.330Z"
   }
 }
