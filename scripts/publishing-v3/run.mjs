@@ -7,6 +7,13 @@ import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import { writeArticle } from "./writer.mjs";
 import { publishArticle, articleFilePath } from "./publisher.mjs";
 
+function retryAfterFromError(message) {
+  const match = String(message || "").match(/try again in\\s+(?:(\\d+)h)?\\s*(?:(\\d+)m)?\\s*(?:(\\d+(?:\\.\\d+)?)s)?/i);
+  if (!match) return null;
+  const milliseconds = (Number(match[1] || 0) * 3600 + Number(match[2] || 0) * 60 + Number(match[3] || 0)) * 1000;
+  return milliseconds > 0 ? milliseconds : null;
+}
+
 const result = await withRunLock(async () => {
   const state = await loadState();
   state.usage ||= {};
@@ -175,7 +182,11 @@ const result = await withRunLock(async () => {
         const resumeStatus = ["researching","writing"].includes(job.status) ? "queued" : job.status === "reviewing" ? "ready" : job.status === "publishing" ? "ready" : job.status;
         job.attempts = (job.attempts||0)+1;
         job.lastError = message;
-        const retryDelay = resumeStatus === "verifying" ? 10*60*1000 : Math.min(24,Math.pow(2,job.attempts-1))*60*60*1000;
+        const rateLimitDelay = /openai HTTP 429|rate_limit_exceeded/i.test(message) ? retryAfterFromError(message) : null;
+        // Respect OpenAI's explicit token-window reset instead of retrying while the bucket is still exhausted.
+        const retryDelay = rateLimitDelay != null
+          ? rateLimitDelay + 5*60*1000
+          : resumeStatus === "verifying" ? 10*60*1000 : Math.min(24,Math.pow(2,job.attempts-1))*60*60*1000;
         transition(job,"waiting",{resumeStatus,nextAttemptAt:new Date(Date.now()+retryDelay).toISOString()});
       }
     }
