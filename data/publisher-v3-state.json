@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-28T22:27:35.511Z",
+  "updatedAt": "2026-11-28T22:28:16.340Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4820,14 +4820,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-28T20:54:24.136Z",
-      "updatedAt": "2026-11-28T20:54:25.428Z",
-      "nextAttemptAt": "2026-11-28T21:54:25.428Z",
+      "updatedAt": "2026-11-28T22:28:16.339Z",
+      "nextAttemptAt": "2026-11-29T10:14:28.974Z",
       "evidence": {
         "title": "HELLDIVERS 2",
         "type": "game",
-        "collectedAt": "2026-11-28T20:54:24.810Z",
+        "collectedAt": "2026-11-28T22:28:16.272Z",
         "sourceId": "game:976564",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/helldivers-2",
@@ -4846,17 +4846,17 @@
             "kind": "encyclopedia"
           },
           {
-            "name": "YouTube — PlayStation Australia",
-            "url": "https://www.youtube.com/watch?v=QWKWUMPXIPw",
-            "extract": "Verified public, embeddable promotional trailer: Helldivers 2 | \"The Fight for Freedom Begins\" Launch Trailer | PS5, PC",
+            "name": "YouTube — PlayStation",
+            "url": "https://www.youtube.com/watch?v=22rg3bHqSVc",
+            "extract": "Verified public, embeddable promotional trailer: Helldivers 2 - \"A United Stand\" Galactic War Trailer | PS5 & PC Games",
             "kind": "promotional"
           }
         ],
         "reviewReadiness": "audience",
         "reviewReadinessReason": "A source-backed audience average is available from RAWG with 132 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "QWKWUMPXIPw",
-        "youtubeVideoTitle": "Helldivers 2 | \"The Fight for Freedom Begins\" Launch Trailer | PS5, PC",
-        "youtubeChannel": "PlayStation Australia",
+        "youtubeVideoId": "22rg3bHqSVc",
+        "youtubeVideoTitle": "Helldivers 2 - \"A United Stand\" Galactic War Trailer | PS5 & PC Games",
+        "youtubeChannel": "PlayStation",
         "releaseDate": "2024-02-08",
         "genres": [
           "Action"
@@ -4876,7 +4876,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 98479, Requested 2232. Please try again in 5h7m9.12s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "lastError": "groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
       "resumeStatus": "queued"
     }
   },
