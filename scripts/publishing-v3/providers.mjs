@@ -101,7 +101,11 @@ async function requestProvider(provider, prompt, maxTokens) {
 }
 
 export async function generateJson(prompt,{providerId,skipProviderId,maxTokens=10000}={}) {
-  const providers=availableProviders().filter(provider=>provider.id!==skipProviderId&&(!providerId||provider.id===providerId));
+  const available=availableProviders();
+  let providers=available.filter(provider=>provider.id!==skipProviderId&&(!providerId||provider.id===providerId));
+  // Preserve the original same-provider quality retry only when no independent
+  // fallback is configured and the provider is not cooling down.
+  if (!providers.length && skipProviderId && !providerId) providers=available.filter(provider=>provider.id===skipProviderId);
   if (!providers.length) {
     const configured=[env.OPENAI_API_KEY&&"openai",env.GEMINI_API_KEY&&"gemini",env.GROQ_API_KEY&&"groq",env.DEEPSEEK_API_KEY&&"deepseek",env.OPENROUTER_API_KEY&&"openrouter"].filter(Boolean);
     if (!configured.length) throw new Error("No AI writer provider is configured; set OPENAI_API_KEY or a fallback provider key");
