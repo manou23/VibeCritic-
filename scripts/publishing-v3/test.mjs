@@ -227,44 +227,10 @@ await assert.rejects(openaiProvider.generateJson("third"),/per-run request limit
 assert.equal(openAIFetchCalls,2);
 globalThis.fetch = originalFetch;
 
-// Automatic failover: OpenAI stays first, but a 429 immediately hands the same
-// JSON-writing task to Gemini and persists OpenAI's provider-specific cooldown.
-process.env.OPENAI_API_KEY = "test-openai-key";
-process.env.PUBLISHER_V3_OPENAI_ENABLED = "true";
-process.env.GEMINI_API_KEY = "test-gemini-writer-key";
-delete process.env.GROQ_API_KEY;
-delete process.env.DEEPSEEK_API_KEY;
-delete process.env.OPENROUTER_API_KEY;
-globalThis.__vibecriticOpenAICalls = 0;
-const fallbackProviders = await import("./providers.mjs?ordered-fallback-test");
-fallbackProviders.setProviderCooldowns({});
-let fallbackCalls = [];
-globalThis.fetch = async (url, options) => {
-  if (url === "https://api.openai.com/v1/responses") {
-    fallbackCalls.push("openai");
-    return {ok:false,status:429,text:async()=>'{"error":{"message":"Please try again in 45s","code":"rate_limit_exceeded"}}'};
-  }
-  assert.match(url,/generativelanguage.googleapis.com/);
-  fallbackCalls.push("gemini");
-  return {ok:true,json:async()=>({
-    candidates:[{content:{parts:[{text:'{"headline":"fallback"}'}]}}],
-    usageMetadata:{promptTokenCount:30,candidatesTokenCount:10}
-  })};
-};
-assert.deepEqual(fallbackProviders.availableProviders().map(p=>p.id),["openai","gemini"]);
-const fallbackResult=await fallbackProviders.generateJson("fallback test");
-assert.equal(fallbackResult.provider,"gemini");
-assert.deepEqual(fallbackCalls,["openai","gemini"]);
-assert.ok(Date.parse(fallbackProviders.getProviderCooldowns().openai)>Date.now());
-assert.deepEqual(fallbackProviders.availableProviders().map(p=>p.id),["gemini"]);
-fallbackProviders.setProviderCooldowns({});
-globalThis.fetch = originalFetch;
-
 process.env.OPENAI_API_KEY = "";
-process.env.GEMINI_API_KEY = "";
 const missingKey = await import("./providers.mjs?openai-missing-key-test");
 assert.equal(missingKey.availableProviders().length,0);
-await assert.rejects(missingKey.generateJson("test"),/No AI writer provider is configured/);
+await assert.rejects(missingKey.generateJson("test"),/OpenAI is not configured/);
 
 // Gemini editorial reviewer contract: strict approval schema, rejection threshold, and optional-key behavior.
 process.env.GEMINI_API_KEY = "test-gemini-key";
