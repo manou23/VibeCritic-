@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-28T22:48:00.330Z",
+  "updatedAt": "2026-11-28T22:49:16.096Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5107,6 +5107,81 @@
       "sections": [],
       "article": null,
       "lastError": "All AI writer providers failed: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama-3.3-70b-instruct\",\"code\":404},\"user_id\":\"user_3LyU961ZmcBizhleVUGqqzMQLht\"}",
+      "resumeStatus": "queued"
+    },
+    "game:994603": {
+      "key": "game:994603",
+      "type": "game",
+      "id": "994603",
+      "title": "Split Fiction",
+      "item": {
+        "type": "game",
+        "id": "994603",
+        "name": "Split Fiction",
+        "date": "2025-03-06",
+        "popularity": 886,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-11-28T22:49:13.838Z",
+      "updatedAt": "2026-11-28T22:49:16.095Z",
+      "nextAttemptAt": "2026-11-28T23:49:16.095Z",
+      "evidence": {
+        "title": "Split Fiction",
+        "type": "game",
+        "collectedAt": "2026-11-28T22:49:14.694Z",
+        "sourceId": "game:994603",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/split-fiction",
+        "overview": "Embrace mind-blowing moments as you’re pulled deep into the many worlds of Split Fiction, a boundary-pushing co-op action adventure from the studio behind 2021 Game of the Year Winner, It Takes Two. Mio and Zoe are contrasting writers – one writes sci-fi and the other writes fantasy – who become trapped in their own stories after being hooked up to a machine designed to steal their creative ideas. They’ll have to rely on each other to break free with their memories in-tact, working together to master a variety of abilities and overcome diverse challenges while jumping between sci-fi and fantasy worlds in this unexpected tale of friendship. Split Fiction is a unique action-adventure experience that keeps you on the edge of your couch with unexpected moments. One minute you’re taming adorable dragons and the next you’re fighting as cyber ninjas, escaping terrifying trolls, or dodging hover cars thrown by a robotic parking attendant. It’s weird, it’s wild, and it’s designed to be shared. Grab your co-op partner and get ready to overcome any obstacle thrown your way.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/split-fiction",
+            "extract": "Embrace mind-blowing moments as you’re pulled deep into the many worlds of Split Fiction, a boundary-pushing co-op action adventure from the studio behind 2021 Game of the Year Winner, It Takes Two. Mio and Zoe are contrasting writers – one writes sci-fi and the other writes fantasy – who become trapped in their own stories after being hooked up to a machine designed to steal their creative ideas. They’ll have to rely on each other to break free with their memories in-tact, working together to master a variety of abilities and overcome diverse challenges while jumping between sci-fi and fantasy worlds in this unexpected tale of friendship. Split Fiction is a unique action-adventure experience that keeps you on the edge of your couch with unexpected moments. One minute you’re taming adorable dragons and the next you’re fighting as cyber ninjas, escaping terrifying trolls, or dodging hover cars thrown by a robotic parking attendant. It’s weird, it’s wild, and it’s designed to be shared. Grab your co-op partner and get ready to overcome any obstacle thrown your way.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Split_Fiction",
+            "extract": "Split Fiction is a 2025 action-adventure game developed by Hazelight Studios and published by Electronic Arts. As a cooperative multiplayer-only game, it follows authors Mio Hudson and Zoe Foster after they become imprisoned in the world of their stories when they are connected to a machine designed to steal creative ideas.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — XBOX Canada",
+            "url": "https://www.youtube.com/watch?v=yhKgPS_rbu0",
+            "extract": "Verified public, embeddable promotional trailer: Split Fiction | Official Co-op Gameplay Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 264 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "yhKgPS_rbu0",
+        "youtubeVideoTitle": "Split Fiction | Official Co-op Gameplay Trailer",
+        "youtubeChannel": "XBOX Canada",
+        "releaseDate": "2025-03-06",
+        "genres": [
+          "Action",
+          "Adventure"
+        ],
+        "platforms": [
+          "PlayStation 5",
+          "Xbox Series S/X",
+          "PC"
+        ],
+        "developers": [
+          "Hazelight"
+        ],
+        "rating": 4.39,
+        "ratingScale": 5,
+        "votes": 264,
+        "poster": "https://media.rawg.io/media/games/02a/02ac22b3b90717dabaa535640c38534c.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 99840, Requested 1760. Please try again in 11h31m12s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": "queued"
     }
   },
