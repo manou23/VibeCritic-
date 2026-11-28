@@ -8,12 +8,11 @@ import { writeArticle } from "./writer.mjs";
 import { publishArticle, articleFilePath } from "./publisher.mjs";
 
 function retryAfterFromError(message) {
-  const match = String(message || "").match(/try again in\\s+(?:(\\d+)h)?\\s*(?:(\\d+)m)?\\s*(?:(\\d+(?:\\.\\d+)?)s)?/i);
+  const match = String(message || "").match(/try again in\s+(?:(\d+)h)?\s*(?:(\d+)m)?\s*(?:(\d+(?:\.\d+)?)s)?/i);
   if (!match) return null;
   const milliseconds = (Number(match[1] || 0) * 3600 + Number(match[2] || 0) * 60 + Number(match[3] || 0)) * 1000;
   return milliseconds > 0 ? milliseconds : null;
 }
-
 const result = await withRunLock(async () => {
   const state = await loadState();
   state.usage ||= {};
