@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-28T20:54:25.429Z",
+  "updatedAt": "2026-11-28T22:17:50.575Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4672,14 +4672,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 2,
+      "attempts": 3,
       "createdAt": "2026-11-28T16:16:09.290Z",
-      "updatedAt": "2026-11-28T19:16:03.617Z",
-      "nextAttemptAt": "2026-11-28T21:44:54.977Z",
+      "updatedAt": "2026-11-28T22:17:50.574Z",
+      "nextAttemptAt": "2026-11-29T10:13:28.974Z",
       "evidence": {
         "title": "Grand Theft Auto VI",
         "type": "game",
-        "collectedAt": "2026-11-28T19:16:02.419Z",
+        "collectedAt": "2026-11-28T22:17:18.686Z",
         "sourceId": "game:972995",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/grand-theft-aito-vi",
@@ -4705,7 +4705,7 @@
           }
         ],
         "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 115 votes; this is not an independent VibeCritic score.",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 116 votes; this is not an independent VibeCritic score.",
         "youtubeVideoId": "8L0CzL2V72c",
         "youtubeVideoTitle": "Grand Theft Auto VI - Features Trailer | PS5 Games",
         "youtubeChannel": "PlayStation",
@@ -4720,14 +4720,14 @@
         "developers": [
           "Rockstar Games"
         ],
-        "rating": 3.87,
+        "rating": 3.88,
         "ratingScale": 5,
-        "votes": 115,
+        "votes": 116,
         "poster": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg"
       },
       "sections": [],
       "article": null,
-      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 98707, Requested 1626. Please try again in 2h23m51.36s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 99912, Requested 1733. Please try again in 11h50m38.4s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": "queued"
     },
     "game:868086": {
