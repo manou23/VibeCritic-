@@ -24,7 +24,7 @@ export function availableProviders() {
     providers.push({id:"gemini",key:env.GEMINI_API_KEY,model:env.PUBLISHER_V3_GEMINI_WRITER_MODEL||"gemini-3.8-flash"});
   }
   if (env.GROQ_API_KEY) {
-    providers.push({id:"groq",key:env.GROQ_API_KEY,model:env.PUBLISHER_V3_GROQ_MODEL||"llama-3.3-70b-versatile"});
+    providers.push({id:"groq",key:env.GROQ_API_KEY,model:env.PUBLISHER_V3_GROQ_MODEL||"openai/gpt-oss-120b"});
   }
   if (env.DEEPSEEK_API_KEY) {
     providers.push({id:"deepseek",key:env.DEEPSEEK_API_KEY,model:env.PUBLISHER_V3_DEEPSEEK_MODEL||"deepseek-chat"});
