@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-28T19:16:03.619Z",
+  "updatedAt": "2026-11-28T20:50:58.626Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4728,6 +4728,81 @@
       "sections": [],
       "article": null,
       "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 98707, Requested 1626. Please try again in 2h23m51.36s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "resumeStatus": "queued"
+    },
+    "game:868086": {
+      "key": "game:868086",
+      "type": "game",
+      "id": "868086",
+      "title": "Silent Hill 2",
+      "item": {
+        "type": "game",
+        "id": "868086",
+        "name": "Silent Hill 2",
+        "date": "2024-10-08",
+        "popularity": 969,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-11-28T20:50:56.347Z",
+      "updatedAt": "2026-11-28T20:50:58.625Z",
+      "nextAttemptAt": "2026-11-28T21:50:58.625Z",
+      "evidence": {
+        "title": "Silent Hill 2",
+        "type": "game",
+        "collectedAt": "2026-11-28T20:50:57.063Z",
+        "sourceId": "game:868086",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/silent-hill-2-remake",
+        "overview": "Having received a letter from his deceased wife, James heads to where they shared so many memories, in the hope of seeing her one more time: Silent Hill. There, by the lake, he finds a woman eerily similar to her... \"My name...is Maria,\" the woman smiles. Her face, her voice... She's just like her. Experience a master-class in psychological survival horror―lauded as the best in the series―on the latest hardware with chilling visuals and visceral sounds.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/silent-hill-2-remake",
+            "extract": "Having received a letter from his deceased wife, James heads to where they shared so many memories, in the hope of seeing her one more time: Silent Hill. There, by the lake, he finds a woman eerily similar to her... \"My name...is Maria,\" the woman smiles. Her face, her voice... She's just like her. Experience a master-class in psychological survival horror―lauded as the best in the series―on the latest hardware with chilling visuals and visceral sounds.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Silent_Hill_2",
+            "extract": "Silent Hill 2 is a 2001 survival horror video game developed by Konami's Team Silent and published by Konami for the PlayStation 2. The second installment in the Silent Hill series, Silent Hill 2 centers on James Sunderland, a widower who journeys to the town of Silent Hill after receiving a letter from his dead wife. An extended version containing a bonus scenario, Born from a Wish, and other additions was published for Xbox in December of the same year. In 2002, it was ported to Windows and re-released for the PlayStation 2 as a Greatest Hits version, which includes all bonus content from the Xbox port. A remastered high-definition version was released for the PlayStation 3 and Xbox 360 in 2012 as part of the Silent Hill HD Collection.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — SILENT HILL (Official)",
+            "url": "https://www.youtube.com/watch?v=VDO39mY2gq4",
+            "extract": "Verified public, embeddable promotional trailer: SILENT HILL 2 | Launch Trailer (4K: EN/PEGI) | KONAMI",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 270 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "VDO39mY2gq4",
+        "youtubeVideoTitle": "SILENT HILL 2 | Launch Trailer (4K: EN/PEGI) | KONAMI",
+        "youtubeChannel": "SILENT HILL (Official)",
+        "releaseDate": "2024-10-08",
+        "genres": [
+          "Action",
+          "Adventure"
+        ],
+        "platforms": [
+          "Xbox Series S/X",
+          "PC",
+          "PlayStation 5"
+        ],
+        "developers": [
+          "Bloober Team"
+        ],
+        "rating": 4.46,
+        "ratingScale": 5,
+        "votes": 270,
+        "poster": "https://media.rawg.io/media/games/09b/09b41c1a2c5761c5b1772a4ae238bb0e.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 98487, Requested 1716. Please try again in 1h27m41.76s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": "queued"
     }
   },
