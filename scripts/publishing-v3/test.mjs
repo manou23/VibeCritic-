@@ -263,7 +263,7 @@ globalThis.fetch = originalFetch;
 process.env.OPENAI_API_KEY = "";
 const missingKey = await import("./providers.mjs?openai-missing-key-test");
 assert.equal(missingKey.availableProviders().length,0);
-await assert.rejects(missingKey.generateJson("test"),/OpenAI is not configured/);
+await assert.rejects(missingKey.generateJson("test"),/No AI writer provider is configured/);
 
 // Gemini editorial reviewer contract: strict approval schema, rejection threshold, and optional-key behavior.
 process.env.GEMINI_API_KEY = "test-gemini-key";
