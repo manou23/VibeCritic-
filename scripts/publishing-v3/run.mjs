@@ -5,15 +5,8 @@ import { enqueue, transition, chooseJob, validateEvidence, redirectedToDifferent
 import { discoverCandidate, collectEvidence } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import { writeArticle } from "./writer.mjs";
-import { availableProviders, setProviderCooldowns, getProviderCooldowns } from "./providers.mjs";
 import { publishArticle, articleFilePath } from "./publisher.mjs";
 
-function retryAfterFromError(message) {
-  const match = String(message || "").match(/try again in\s+(?:(\d+)h)?\s*(?:(\d+)m)?\s*(?:(\d+(?:\.\d+)?)s)?/i);
-  if (!match) return null;
-  const milliseconds = (Number(match[1] || 0) * 3600 + Number(match[2] || 0) * 60 + Number(match[3] || 0)) * 1000;
-  return milliseconds > 0 ? milliseconds : null;
-}
 const result = await withRunLock(async () => {
   const state = await loadState();
   state.usage ||= {};
@@ -21,36 +14,9 @@ const result = await withRunLock(async () => {
   const daily = state.usage[day] ||= { articles:0, requests:0, tokens:0 };
   const dailyLimit = DAILY_ARTICLE_LIMIT; // Hard ceiling: thirteen AI-generated articles per UTC day; manual articles are not counted.
   const tomorrow = () => new Date(Date.UTC(new Date().getUTCFullYear(),new Date().getUTCMonth(),new Date().getUTCDate()+1,0,5)).toISOString();
-  // Restore provider cooldowns across GitHub Actions runs. Older OpenAI-only
-  // waiting jobs are migrated into the shared OpenAI cooldown automatically.
-  state.providerCooldowns ||= {};
-  const legacyOpenAICooldowns = Object.values(state.jobs)
-    .filter(candidate => candidate.status === "waiting" &&
-      /openai HTTP 429|rate_limit_exceeded/i.test(candidate.lastError || "") &&
-      candidate.nextAttemptAt && Date.parse(candidate.nextAttemptAt) > Date.now())
-    .map(candidate => Date.parse(candidate.nextAttemptAt));
-  if (legacyOpenAICooldowns.length) {
-    const latest = Math.max(...legacyOpenAICooldowns);
-    const saved = Date.parse(state.providerCooldowns.openai || "");
-    if (!Number.isFinite(saved) || latest > saved) state.providerCooldowns.openai = new Date(latest).toISOString();
-  }
-  setProviderCooldowns(state.providerCooldowns);
   let job = null;
   try {
     job = chooseJob(state);
-    // A job parked by the previous OpenAI-only implementation can resume
-    // immediately through a configured fallback writer while OpenAI cools down.
-    if (!job && availableProviders().some(provider => provider.id !== "openai")) {
-      const parked = Object.values(state.jobs)
-        .filter(candidate => candidate.status === "waiting" &&
-          /openai HTTP 429|rate_limit_exceeded/i.test(candidate.lastError || ""))
-        .sort((a,b) => Date.parse(a.updatedAt || a.createdAt) - Date.parse(b.updatedAt || b.createdAt))[0];
-      if (parked) {
-        const resume = parked.resumeStatus || "queued";
-        transition(parked,resume,{nextAttemptAt:null,resumeStatus:null});
-        job = parked;
-      }
-    }
     if (!job && (daily.articles >= dailyLimit)) return { action:"daily-free-budget-reached", ...daily };
     if (job?.status === "waiting") {
       const resume = job.resumeStatus || "queued";
@@ -150,7 +116,6 @@ const result = await withRunLock(async () => {
       transition(job,"writing");
       await saveState(state);
       const generated = await writeArticle(job.evidence);
-      state.providerCooldowns = getProviderCooldowns();
       daily.articles += 1;
       daily.requests += Number(generated.requests)||1;
       daily.tokens += Number(generated.tokens)||0;
@@ -210,28 +175,11 @@ const result = await withRunLock(async () => {
         const resumeStatus = ["researching","writing"].includes(job.status) ? "queued" : job.status === "reviewing" ? "ready" : job.status === "publishing" ? "ready" : job.status;
         job.attempts = (job.attempts||0)+1;
         job.lastError = message;
-        const rateLimitDelay = /openai HTTP 429|rate_limit_exceeded/i.test(message) ? retryAfterFromError(message) : null;
-        // Respect OpenAI's explicit token-window reset instead of retrying while the bucket is still exhausted.
-        const cooldownTimes = Object.values(getProviderCooldowns()).map(value=>Date.parse(value)).filter(value=>Number.isFinite(value)&&value>Date.now());
-        const providerCooldownDelay = cooldownTimes.length ? Math.max(...cooldownTimes)-Date.now() : null;
-        const retryDelay = providerCooldownDelay != null
-          ? providerCooldownDelay + 60*1000
-          : rateLimitDelay != null ? rateLimitDelay + 5*60*1000
-          : resumeStatus === "verifying" ? 10*60*1000 : Math.min(24,Math.pow(2,job.attempts-1))*60*60*1000;
+        const retryDelay = resumeStatus === "verifying" ? 10*60*1000 : Math.min(24,Math.pow(2,job.attempts-1))*60*60*1000;
         transition(job,"waiting",{resumeStatus,nextAttemptAt:new Date(Date.now()+retryDelay).toISOString()});
       }
     }
-    state.providerCooldowns = getProviderCooldowns();
     await saveState(state);
-    if (/openai HTTP 429|rate_limit_exceeded|All AI writer providers failed|All configured AI writer providers are cooling down/i.test(String(error?.message || error))) {
-      const waitingJob = job && state.jobs[job.key];
-      return {
-        action:"ai-provider-cooldown",
-        key:waitingJob?.key || job?.key || null,
-        retryAt:waitingJob?.nextAttemptAt || null,
-        providers:Object.keys(state.providerCooldowns)
-      };
-    }
     throw error;
   }
 });
