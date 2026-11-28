@@ -28,7 +28,9 @@ const result = await withRunLock(async () => {
       .filter(candidate => candidate.status === "waiting" &&
         /openai HTTP 429|rate_limit_exceeded/i.test(candidate.lastError || "") &&
         candidate.nextAttemptAt && Date.parse(candidate.nextAttemptAt) > Date.now())
-      .sort((a,b) => Date.parse(a.nextAttemptAt) - Date.parse(b.nextAttemptAt))[0];
+      // Use the latest reset time: the organization-wide TPM bucket must be clear
+      // before any waiting job is allowed to send another OpenAI request.
+      .sort((a,b) => Date.parse(b.nextAttemptAt) - Date.parse(a.nextAttemptAt))[0];
     if (rateLimited) {
       return { action:"openai-rate-limit-cooldown", key:rateLimited.key, retryAt:rateLimited.nextAttemptAt };
     }
