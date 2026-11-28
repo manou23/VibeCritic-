@@ -261,6 +261,7 @@ fallbackProviders.setProviderCooldowns({});
 globalThis.fetch = originalFetch;
 
 process.env.OPENAI_API_KEY = "";
+process.env.GEMINI_API_KEY = "";
 const missingKey = await import("./providers.mjs?openai-missing-key-test");
 assert.equal(missingKey.availableProviders().length,0);
 await assert.rejects(missingKey.generateJson("test"),/No AI writer provider is configured/);
