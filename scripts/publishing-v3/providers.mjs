@@ -116,8 +116,8 @@ export async function generateJson(prompt,{providerId,skipProviderId,maxTokens=1
     try { return await requestProvider(provider,prompt,maxTokens); }
     catch(error) {
       failures.push(error.message);
-      const status=Number(error.status)||(/timeout|timed out|fetch failed/i.test(error.message)?503:0);
-      const retryable=status===429||status>=500||status===0;
+      const status=Number(error.status)||(/timeout|timed out|fetch failed|ECONNRESET|ENOTFOUND|EAI_AGAIN/i.test(error.message)?503:0);
+      const retryable=status===429||status>=500;
       if (retryable) cooldownFor(provider.id,status,error.message);
       else throw error;
     }
