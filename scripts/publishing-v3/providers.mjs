@@ -117,7 +117,8 @@ export async function generateJson(prompt,{providerId,skipProviderId,maxTokens=1
     catch(error) {
       failures.push(error.message);
       const status=Number(error.status)||(/timeout|timed out|fetch failed|ECONNRESET|ENOTFOUND|EAI_AGAIN/i.test(error.message)?503:0);
-      const retryable=status===429||status>=500;
+      // A provider-specific invalid model/key must not block the next configured service.
+      const retryable=status===429||status>=500||[400,401,403,404].includes(status);
       if (retryable) cooldownFor(provider.id,status,error.message);
       else throw error;
     }
