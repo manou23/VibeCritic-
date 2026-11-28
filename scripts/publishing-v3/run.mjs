@@ -22,17 +22,17 @@ const result = await withRunLock(async () => {
   const tomorrow = () => new Date(Date.UTC(new Date().getUTCFullYear(),new Date().getUTCMonth(),new Date().getUTCDate()+1,0,5)).toISOString();
   let job = null;
   try {
-    job = chooseJob(state);
-    if (!job) {
-      const rateLimited = Object.values(state.jobs)
-        .filter(candidate => candidate.status === "waiting" &&
-          /openai HTTP 429|rate_limit_exceeded/i.test(candidate.lastError || "") &&
-          candidate.nextAttemptAt && Date.parse(candidate.nextAttemptAt) > Date.now())
-        .sort((a,b) => Date.parse(a.nextAttemptAt) - Date.parse(b.nextAttemptAt))[0];
-      if (rateLimited) {
-        return { action:"openai-rate-limit-cooldown", key:rateLimited.key, retryAt:rateLimited.nextAttemptAt };
-      }
+    // OpenAI is the only writer. If any queued job is cooling down after a 429,
+    // pause the entire publishing cycle before selecting or discovering more work.
+    const rateLimited = Object.values(state.jobs)
+      .filter(candidate => candidate.status === "waiting" &&
+        /openai HTTP 429|rate_limit_exceeded/i.test(candidate.lastError || "") &&
+        candidate.nextAttemptAt && Date.parse(candidate.nextAttemptAt) > Date.now())
+      .sort((a,b) => Date.parse(a.nextAttemptAt) - Date.parse(b.nextAttemptAt))[0];
+    if (rateLimited) {
+      return { action:"openai-rate-limit-cooldown", key:rateLimited.key, retryAt:rateLimited.nextAttemptAt };
     }
+    job = chooseJob(state);
     if (!job && (daily.articles >= dailyLimit)) return { action:"daily-free-budget-reached", ...daily };
     if (job?.status === "waiting") {
       const resume = job.resumeStatus || "queued";
@@ -200,6 +200,14 @@ const result = await withRunLock(async () => {
       }
     }
     await saveState(state);
+    if (/openai HTTP 429|rate_limit_exceeded/i.test(String(error?.message || error))) {
+      const waitingJob = job && state.jobs[job.key];
+      return {
+        action:"openai-rate-limit-cooldown",
+        key:waitingJob?.key || job?.key || null,
+        retryAt:waitingJob?.nextAttemptAt || null
+      };
+    }
     throw error;
   }
 });
