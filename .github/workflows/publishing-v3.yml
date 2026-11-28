@@ -49,7 +49,7 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           PUBLISHER_V3_GEMINI_REVIEW_MODEL: gemini-3.8-flash
           PUBLISHER_V3_GEMINI_WRITER_MODEL: gemini-3.8-flash
-          PUBLISHER_V3_GROQ_MODEL: llama-3.3-70b-versatile
+          PUBLISHER_V3_GROQ_MODEL: openai/gpt-oss-120b
           PUBLISHER_V3_DEEPSEEK_MODEL: deepseek-chat
           PUBLISHER_V3_OPENROUTER_MODEL: meta-llama/llama-3.3-70b-instruct:free
           PUBLISHER_V3_OPENAI_ENABLED: ${{ secrets.OPENAI_API_KEY != '' }}
