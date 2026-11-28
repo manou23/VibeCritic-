@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-28T22:17:50.575Z",
+  "updatedAt": "2026-11-28T22:27:35.511Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4745,14 +4745,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-28T20:50:56.347Z",
-      "updatedAt": "2026-11-28T20:50:58.625Z",
-      "nextAttemptAt": "2026-11-28T22:23:40.385Z",
+      "updatedAt": "2026-11-28T22:27:35.510Z",
+      "nextAttemptAt": "2026-11-29T10:14:28.974Z",
       "evidence": {
         "title": "Silent Hill 2",
         "type": "game",
-        "collectedAt": "2026-11-28T20:50:57.063Z",
+        "collectedAt": "2026-11-28T22:27:33.036Z",
         "sourceId": "game:868086",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/silent-hill-2-remake",
@@ -4802,7 +4802,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 98487, Requested 1716. Please try again in 1h27m41.76s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "lastError": "groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
       "resumeStatus": "queued"
     },
     "game:976564": {
@@ -4933,5 +4933,9 @@
       "tokens": 53326
     }
   },
-  "history": []
+  "history": [],
+  "providerCooldowns": {
+    "openai": "2026-11-29T10:13:28.974Z",
+    "gemini": "2026-11-28T22:33:35.396Z"
+  }
 }
