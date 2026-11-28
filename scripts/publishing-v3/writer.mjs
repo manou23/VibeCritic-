@@ -1,4 +1,4 @@
-import { generateJson, getProviderCooldowns } from "./providers.mjs";
+import { generateJson } from "./providers.mjs";
 import { reviewArticle } from "./editorial-reviewer.mjs";
 import { validateArticle } from "./core.mjs";
 import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rubric.mjs";
@@ -132,9 +132,7 @@ export async function writeArticle(evidence) {
 
   let editorial;
   try {
-    editorial = generation.provider === "gemini"
-      ? { skipped:true, reason:"Gemini was used as the fallback writer; independent Gemini review skipped to avoid self-review", provider:"gemini", tokens:0, requests:0 }
-      : await reviewArticle(result.article,evidence);
+    editorial = await reviewArticle(result.article,evidence);
   } catch (error) {
     error.requests = (Number(generation.requests)||1) + Math.max(1,Number(error.requests)||0);
     throw error;
@@ -144,7 +142,6 @@ export async function writeArticle(evidence) {
     provider:generation.provider,
     tokens:(Number(generation.tokens)||0)+(Number(editorial.tokens)||0),
     requests:(Number(generation.requests)||1)+(Number(editorial.requests)||0),
-    providerCooldowns:getProviderCooldowns(),
     editorialReview:editorial.skipped ? { skipped:true, reason:editorial.reason } : editorial.review
   };
 }
