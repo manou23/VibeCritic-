@@ -21,7 +21,7 @@ releaseDate: "2026-11-25"
 type: movie
 sourceName: "Apple TV وRotten Tomatoes ومراجعات نقدية مستقلة"
 sourceId: "movie:1280115"
-sourceUrl: "https://tv.apple.com/movie/way-of-the-warrior-kid/umc.cmc.2s8x0z7g0y6z6q5x5x0x0x0x"
+sourceUrl: "https://tv.apple.com/st/movie/way-of-the-warrior-kid/umc.cmc.21vzhs44oeejdkoxenkcdmre0"
 aiGenerated: true
 editorialWorkflow: automated
 poster: "https://image.tmdb.org/t/p/w780/atI81xXKNVah7PJFBo3aXqQKtnG.jpg"
@@ -59,7 +59,7 @@ tags:
   - "Family"
   - "Coming of Age"
 ---
-
+ 
 ## فيلم عن التنمر والقوة… وأزمة في طريقة الحكي
 
 يقدم **Way of the Warrior Kid** حكاية مألوفة في ظاهرها: فتى يجد صعوبة في الدفاع عن نفسه، وقريب أكبر منه يساعده على اكتشاف قدراته. مارك يعاني التنمر وضعف الثقة، فيما يعود عمه جيك، وهو فرد سابق في قوات البحرية الخاصة يتعافى من إصابة، إلى حياة العائلة. ومن خلال برنامج تدريبي يطلق عليه «Operation Warrior Kid»، يحاول جيك مساعدة ابن أخيه على اكتساب الانضباط والقدرة على مواجهة مخاوفه.

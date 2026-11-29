@@ -87,7 +87,7 @@
 | `game-death-stranding-2-2025-manual-assisted.md` | غير مدقق | — |
 | `game-doom-the-dark-ages-2025-manual-assisted.md` | غير مدقق | — |
 | `game-elden-ring-vibecritic-2026.md` | غير مدقق | — |
-| `game-eon-411926.md` | غير مدقق | — |
+| `game-eon-411926.md` | معاينة سليمة؛ لا درجة قبل الإصدار | 2026-11-29 |
 | `game-football-manager-27-2026.md` | غير مدقق | — |
 | `game-forza-horizon-6-2026-manual-assisted.md` | غير مدقق | — |
 | `game-free-fire-87622.md` | غير مدقق | — |
@@ -106,17 +106,17 @@
 | `game-ori-and-the-will-of-the-wisps-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `game-outer-wilds-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `game-path-of-exile-2-125642.md` | غير مدقق | — |
-| `game-pilotxross-123757.md` | غير مدقق | — |
+| `game-pilotxross-123757.md` | معاينة سليمة؛ لا درجة قبل الإصدار | 2026-11-29 |
 | `game-portal-2-manual.md` | غير مدقق | — |
 | `game-prince-of-persia-the-lost-crown-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `game-red-dead-redemption-2-manual.md` | غير مدقق | — |
 | `game-resident-evil-requiem-2026.md` | غير مدقق | — |
-| `game-rob-run-416015.md` | غير مدقق | — |
+| `game-rob-run-416015.md` | قراءة limited سليمة؛ لا درجة نهائية | 2026-11-29 |
 | `game-roblox-17269.md` | غير مدقق | — |
-| `game-shadowless-351081.md` | غير مدقق | — |
+| `game-shadowless-351081.md` | معاينة سليمة؛ لا درجة قبل الإصدار | 2026-11-29 |
 | `game-silent-hill-f-2025-manual.md` | غير مدقق | — |
 | `game-split-fiction-2025-manual-assisted.md` | غير مدقق | — |
-| `game-star-fighters-116517.md` | غير مدقق | — |
+| `game-star-fighters-116517.md` | يحتاج تحققاً إضافياً؛ لا مصدر رسمي أو وسائط مطابقة | 2026-11-29 |
 | `game-starcraft-417642.md` | غير مدقق | — |
 | `game-stardew-valley-manual.md` | غير مدقق | — |
 | `game-the-legend-of-zelda-ocarina-of-time-405460.md` | غير مدقق | — |
@@ -125,7 +125,7 @@
 | `game-world-of-warcraft-123.md` | غير مدقق | — |
 | `movie-a-separation-vibecritic-manual.md` | تحسين بنيوي ومعايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-all-thats-left-of-you-2025-manual-assisted.md` | غير مدقق | — |
-| `movie-amelie-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `movie-amelie-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق الوسائط متبقٍ | 2026-11-29 |
 | `movie-arrival-329865.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-blade-runner-2049-manual.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-city-of-god-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
@@ -136,7 +136,7 @@
 | `movie-inception-manual.md` | غير مدقق | — |
 | `movie-interstellar-157336.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-mad-max-fury-road-76341.md` | غير مدقق | — |
-| `movie-model-citizen-1792170.md` | غير مدقق | — |
+| `movie-model-citizen-1792170.md` | تحسين منفذ؛ بقيت قراءة limited بلا درجة | 2026-11-29 |
 | `movie-one-battle-after-another-2025-manual-assisted.md` | غير مدقق | — |
 | `movie-oppenheimer-vibecritic-2026.md` | غير مدقق | — |
 | `movie-other-mommy-1400837.md` | غير مدقق | — |
@@ -148,11 +148,12 @@
 | `movie-the-dark-knight-155.md` | غير مدقق | — |
 | `movie-the-godfather-238.md` | غير مدقق | — |
 | `movie-the-hunger-games-sunrise-on-the-reaping-1300968.md` | غير مدقق | — |
-| `movie-the-lunchbox-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `movie-the-lunchbox-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق الوسائط متبقٍ | 2026-11-29 |
 | `movie-the-prestige-1124.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-the-shawshank-redemption-278.md` | غير مدقق | — |
 | `movie-the-truman-show-manual.md` | غير مدقق | — |
 | `movie-weapons-2025-manual-assisted.md` | غير مدقق | — |
+| `movie-way-of-the-warrior-kid-1280115.md` | تصحيح رابط Apple TV الرسمي؛ بقيت limited بلا درجة | 2026-11-29 |
 | `movie-whiplash-244786.md` | غير مدقق | — |
 | `movie-ا-بنزر-1567605.md` | غير مدقق | — |
 | `movie-ا-فنجرز-ظهور-دكتور-دووم-1003596.md` | غير مدقق | — |
@@ -172,20 +173,20 @@
 | `series-andor-season-2-2025-manual-assisted.md` | غير مدقق | — |
 | `series-better-call-saul-60059.md` | غير مدقق | — |
 | `series-breaking-bad-1396.md` | غير مدقق | — |
-| `series-call-my-agent-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `series-call-my-agent-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق تطابق الوسائط متبقٍ | 2026-11-29 |
 | `series-chernobyl-vibecritic-2026.md` | غير مدقق | — |
 | `series-dark-70523.md` | غير مدقق | — |
-| `series-delhi-crime-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `series-delhi-crime-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق الوسائط متبقٍ | 2026-11-29 |
 | `series-dept-q-2025-manual-assisted.md` | معايرة الدرجة الحسابية؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
-| `series-jimmy-kimmel-live-1489.md` | غير مدقق | — |
-| `series-kingdom-korean-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `series-jimmy-kimmel-live-1489.md` | تحسين منفذ؛ بقيت قراءة limited بلا درجة | 2026-11-29 |
+| `series-kingdom-korean-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق الوسائط متبقٍ | 2026-11-29 |
 | `series-pluribus-2025-manual.md` | غير مدقق | — |
 | `series-severance-manual.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `series-shogun-126308.md` | غير مدقق | — |
 | `series-stick-248830.md` | غير مدقق | — |
 | `series-the-bear-manual.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `series-the-body-291507.md` | غير مدقق | — |
-| `series-the-bridge-bron-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `series-the-bridge-bron-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق المصدر والوسائط متبقٍ | 2026-11-29 |
 | `series-the-pitt-2025-manual-assisted.md` | غير مدقق | — |
 | `series-the-studio-2025-manual-assisted.md` | غير مدقق | — |
 | `series-the-white-lotus-season-3-2025-manual-assisted.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
@@ -211,6 +212,19 @@
 | `series-la-nena-2026-manual-assisted.md` | غير مدقق؛ صفحة محدودة بلا درجة | — |
 | `series-ravalear-2026-manual-assisted.md` | غير مدقق؛ صفحة محدودة بلا درجة | — |
 | `series-sohab-alard-2026-manual-assisted.md` | غير مدقق؛ صفحة محدودة بلا درجة | — |
+
+## تدقيق 2026-11-29 — الدفعة 5
+
+- فُحصت **14 صفحة** جديدة من مكتبة المراجعات، مع تحديث سجل التغطية: **53 من 290** صفحة تمت مراجعتها، و**237** ما زالت في قائمة الانتظار.
+- **تحسينات فعلية (3):**
+  - `movie-model-citizen-1792170.md`: توسعة القراءة المحدودة بمعلومات موثقة عن الطاقم والمخرج والمدة والتصنيف والإصدار الرقمي، وربط الإعلان الرسمي وحالة الاستقبال النقدي. بقيت `reviewMode: limited` بلا درجة.
+  - `series-jimmy-kimmel-live-1489.md`: إعادة تحرير القراءة المحدودة استناداً إلى وصف ABC الرسمي لصيغة البرنامج وتوقيت بثه والضيوف والفرقة الموسيقية. بقيت بلا درجة.
+  - `movie-way-of-the-warrior-kid-1280115.md`: تصحيح رابط Apple TV الذي كان يشير إلى معرّف غير صحيح؛ لم تتغير مؤشرات النقاد والجمهور أو حالة `limited`.
+- **جيدة تحريرياً دون إعادة كتابة:** Kingdom وThe Bridge وThe Lunchbox وDelhi Crime وCall My Agent وAmélie. بقي التحقق المباشر من بعض صور الملصقات ومعرّفات الفيديو أو الروابط المباشرة مطلوباً؛ لذلك لا نسجلها كوسائط مؤكدة.
+- **معاينات/قراءات محدودة سليمة:** PilotXross وEON وShadowless بقيت معاينات بلا درجات؛ وROB RUN بقيت قراءة وصول مبكر محدودة بلا درجة. لم تتحول أي منها إلى مراجعة نهائية.
+- **تحتاج تحققاً إضافياً:** Star Fighters لا تملك في الملف الحالي صفحة مطور/ناشر رسمية أو وسائط مطابقة موثوقة؛ أُبقيت معاينة بلا درجة بدلاً من اختلاق تفاصيل.
+- لم تتغير أي درجة تحريرية أو درجات فرعية في هذه الدفعة، ولم تُستبدل بتقييمات الجمهور. لم يُعدّل نظام النشر V3 أو جدوله أو أسراره أو حدود الاستخدام أو إعدادات الإعلانات.
+- PR التنفيذ: [#233](https://github.com/manou23/VibeCritic-/pull/233). نجحت فحوص PR والتحقق من درجات المراجعات وبناء الموقع والتحقق من sitemap؛ نجح نشر Cloudflare Pages Preview، وفُحصت صفحات Model Citizen وJimmy Kimmel Live وWay of the Warrior Kid على المعاينة. لم يُدمج PR بعد، ولم يُتحقق من الإنتاج الحي.
 
 ## قاعدة الاستمرار
 
