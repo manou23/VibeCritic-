@@ -18,6 +18,8 @@ type: series
 sourceName: "TMDB"
 sourceId: "series:253372"
 sourceUrl: "https://www.themoviedb.org/tv/253372"
+youtubeVideoId: "bcPqMUQmL2w"
+youtubeVideoTitle: "THE INSTITUTE Trailer"
 aiGenerated: true
 editorialWorkflow: automated
 poster: "https://image.tmdb.org/t/p/w780/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg"
@@ -67,14 +69,26 @@ tags:
 
 ## الإيقاع والتنفيذ
 
-أبرز نقطة خلاف في الاستقبال هي البداية. وصفت مراجعة The A.V. Club الانطلاقة بأنها خشنة نسبياً، مع وصول الحكاية إلى قدر أكبر من الحركة في مراحل لاحقة، بينما رأت مراجعة RogerEbert.com أن الإيقاع والتصوير يبدوان ثقيلين وأن التنفيذ لا يوازي قوة الفكرة. في المقابل، أشادت Screen Rant بالإخراج المباشر والكتابة، واعتبرت المسلسل أكثر من مجرد تقليد لأعمال مثل X-Men أو Stranger Things.
+أبرز نقطة خلاف في الاستقبال هي البداية. وصفت مراجعة [The A.V. Club](https://www.avclub.com/the-institute-review-tv-mgm) الانطلاقة بأنها خشنة نسبياً، مع وصول الحكاية إلى قدر أكبر من الحركة في مراحل لاحقة، بينما رأت مراجعة [RogerEbert.com](https://www.rogerebert.com/streaming/the-institute-mgm-plus-tv-review-2025) أن الإيقاع والتصوير يبدوان ثقيلين وأن التنفيذ لا يوازي قوة الفكرة. في المقابل، أشادت [Screen Rant](https://screenrant.com/the-institute-tv-review/) بالإخراج المباشر والكتابة، واعتبرت المسلسل أكثر من مجرد تقليد لأعمال مثل X-Men أو Stranger Things.
 
 هذا التباين مهم لأنه يمنع تقديم المسلسل بوصفه نجاحاً مؤكداً أو إخفاقاً كاملاً. فالمادة القصصية تملك ما يكفي لجذب متابع الخيال العلمي والرعب، لكن طريقة توزيع الكشف والتوتر هي ما يحدد مقدار الاستفادة منها.
 
 ## استقبال النقاد
 
-حتى تاريخ التحقق في 24 نوفمبر 2026، تعرض [Rotten Tomatoes](https://www.rottentomatoes.com/tv/the_institute/s01) نسبة **64% من 25 مراجعة نقدية** للموسم الأول، بينما يسجل [Metacritic](https://www.metacritic.com/tv/the-institute/season-1/) **52 نقطة من 100 استناداً إلى 16 مراجعة**. هذه مؤشرات استقبال نقدي متوسط ومختلط، وليست تقييماً صادراً عن VibeCritic. على مستوى الأمثلة، منحت Screen Rant العمل 80 نقطة من 100 وأثنت على الإخراج والكتابة، فيما رأت The A.V. Club أن بدايته تحتاج إلى صبر قبل أن تظهر متعته، وانتقدت RogerEbert.com بطء الإيقاع وضعف التنفيذ. أما Variety فوجدت الفكرة جذابة، لكنها رأت أن الإثارة لا تكتمل كما ينبغي.
+حتى تاريخ التحقق في 24 نوفمبر 2026، تعرض [Rotten Tomatoes](https://www.rottentomatoes.com/tv/the_institute/s01) نسبة **64% من 25 مراجعة نقدية** للموسم الأول، بينما يسجل [Metacritic](https://www.metacritic.com/tv/the-institute/season-1/) **52 نقطة من 100 استناداً إلى 16 مراجعة**. هذه مؤشرات استقبال نقدي متوسط ومختلط، وليست تقييماً صادراً عن VibeCritic. على مستوى الأمثلة، منحت Screen Rant العمل 80 نقطة من 100 وأثنت على الإخراج والكتابة، فيما رأت The A.V. Club أن بدايته تحتاج إلى صبر قبل أن تظهر متعته، وانتقدت RogerEbert.com بطء الإيقاع وضعف التنفيذ. أما [Variety](https://variety.com/2025/tv/reviews/the-institute-review-mgm-plus-stephen-king-1236451325/) فوجدت الفكرة جذابة، لكنها رأت أن الإثارة لا تكتمل كما ينبغي.
 
 ## لمن يناسب الموسم الأول؟
 
 قد يناسب محبي اقتباسات ستيفن كينغ والخيال العلمي الذي يضع الأطفال والسلطة في مواجهة مباشرة. أما من يبحث عن إيقاع متماسك منذ الحلقة الأولى أو عن اقتباس يعيد صياغة الرواية جذرياً، فقد يجد أسباباً للتحفظ. هذه التوصية تخص الموسم الأول فقط ولا تمتد تلقائياً إلى المواسم الأخرى.
+
+
+## المصادر والمراجع
+
+- [Stephen King — The Institute (TV)](https://stephenking.com/works/television/institute.html): بيانات المسلسل وموعد العرض على MGM+.
+- [Rotten Tomatoes — The Institute: Season 1](https://www.rottentomatoes.com/tv/the_institute/s01): مؤشر النقاد والجمهور للموسم الأول.
+- [Metacritic — The Institute: Season 1](https://www.metacritic.com/tv/the-institute/season-1/): Metascore وعدد المراجعات النقدية ومقتطفات منها.
+- [The A.V. Club — Review](https://www.avclub.com/the-institute-review-tv-mgm): قراءة في البداية والشخصيات والإيقاع.
+- [Screen Rant — Review](https://screenrant.com/the-institute-tv-review/): قراءة أكثر إيجابية للإخراج والكتابة.
+- [Variety — Review](https://variety.com/2025/tv/reviews/the-institute-review-mgm-plus-stephen-king-1236451325/): تقييم اكتمال الحكاية بوصفها إثارة تلفزيونية.
+- [RogerEbert.com — Review](https://www.rogerebert.com/streaming/the-institute-mgm-plus-tv-review-2025): ملاحظات على التنفيذ والإيقاع.
+- [THE INSTITUTE Trailer — Stephen King](https://www.youtube.com/watch?v=bcPqMUQmL2w): الإعلان المرتبط بالمسلسل على قناة Stephen King.
