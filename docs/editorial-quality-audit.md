@@ -87,7 +87,7 @@
 | `game-death-stranding-2-2025-manual-assisted.md` | غير مدقق | — |
 | `game-doom-the-dark-ages-2025-manual-assisted.md` | غير مدقق | — |
 | `game-elden-ring-vibecritic-2026.md` | غير مدقق | — |
-| `game-eon-411926.md` | غير مدقق | — |
+| `game-eon-411926.md` | معاينة سليمة؛ لا درجة قبل الإصدار | 2026-11-29 |
 | `game-football-manager-27-2026.md` | غير مدقق | — |
 | `game-forza-horizon-6-2026-manual-assisted.md` | غير مدقق | — |
 | `game-free-fire-87622.md` | غير مدقق | — |
@@ -106,17 +106,17 @@
 | `game-ori-and-the-will-of-the-wisps-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `game-outer-wilds-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `game-path-of-exile-2-125642.md` | غير مدقق | — |
-| `game-pilotxross-123757.md` | غير مدقق | — |
+| `game-pilotxross-123757.md` | معاينة سليمة؛ لا درجة قبل الإصدار | 2026-11-29 |
 | `game-portal-2-manual.md` | غير مدقق | — |
 | `game-prince-of-persia-the-lost-crown-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `game-red-dead-redemption-2-manual.md` | غير مدقق | — |
 | `game-resident-evil-requiem-2026.md` | غير مدقق | — |
-| `game-rob-run-416015.md` | غير مدقق | — |
+| `game-rob-run-416015.md` | قراءة limited سليمة؛ لا درجة نهائية | 2026-11-29 |
 | `game-roblox-17269.md` | غير مدقق | — |
-| `game-shadowless-351081.md` | غير مدقق | — |
+| `game-shadowless-351081.md` | معاينة سليمة؛ لا درجة قبل الإصدار | 2026-11-29 |
 | `game-silent-hill-f-2025-manual.md` | غير مدقق | — |
 | `game-split-fiction-2025-manual-assisted.md` | غير مدقق | — |
-| `game-star-fighters-116517.md` | غير مدقق | — |
+| `game-star-fighters-116517.md` | يحتاج تحققاً إضافياً؛ لا مصدر رسمي أو وسائط مطابقة | 2026-11-29 |
 | `game-starcraft-417642.md` | غير مدقق | — |
 | `game-stardew-valley-manual.md` | غير مدقق | — |
 | `game-the-legend-of-zelda-ocarina-of-time-405460.md` | غير مدقق | — |
@@ -136,7 +136,7 @@
 | `movie-inception-manual.md` | غير مدقق | — |
 | `movie-interstellar-157336.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-mad-max-fury-road-76341.md` | غير مدقق | — |
-| `movie-model-citizen-1792170.md` | غير مدقق | — |
+| `movie-model-citizen-1792170.md` | تحسين منفذ؛ بقيت قراءة limited بلا درجة | 2026-11-29 |
 | `movie-one-battle-after-another-2025-manual-assisted.md` | غير مدقق | — |
 | `movie-oppenheimer-vibecritic-2026.md` | غير مدقق | — |
 | `movie-other-mommy-1400837.md` | غير مدقق | — |
@@ -177,7 +177,7 @@
 | `series-dark-70523.md` | غير مدقق | — |
 | `series-delhi-crime-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `series-dept-q-2025-manual-assisted.md` | معايرة الدرجة الحسابية؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
-| `series-jimmy-kimmel-live-1489.md` | غير مدقق | — |
+| `series-jimmy-kimmel-live-1489.md` | تحسين منفذ؛ بقيت قراءة limited بلا درجة | 2026-11-29 |
 | `series-kingdom-korean-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `series-pluribus-2025-manual.md` | غير مدقق | — |
 | `series-severance-manual.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
@@ -211,6 +211,19 @@
 | `series-la-nena-2026-manual-assisted.md` | غير مدقق؛ صفحة محدودة بلا درجة | — |
 | `series-ravalear-2026-manual-assisted.md` | غير مدقق؛ صفحة محدودة بلا درجة | — |
 | `series-sohab-alard-2026-manual-assisted.md` | غير مدقق؛ صفحة محدودة بلا درجة | — |
+
+## تدقيق 2026-11-29 — الدفعة 5
+
+- فُحصت **14 صفحة** جديدة من مكتبة المراجعات، مع تحديث سجل التغطية: **53 من 290** صفحة تمت مراجعتها، و**237** ما زالت في قائمة الانتظار.
+- **تحسينات فعلية (3):**
+  - `movie-model-citizen-1792170.md`: توسعة القراءة المحدودة بمعلومات موثقة عن الطاقم والمخرج والمدة والتصنيف والإصدار الرقمي، وربط الإعلان الرسمي وحالة الاستقبال النقدي. بقيت `reviewMode: limited` بلا درجة.
+  - `series-jimmy-kimmel-live-1489.md`: إعادة تحرير القراءة المحدودة استناداً إلى وصف ABC الرسمي لصيغة البرنامج وتوقيت بثه والضيوف والفرقة الموسيقية. بقيت بلا درجة.
+  - `movie-way-of-the-warrior-kid-1280115.md`: تصحيح رابط Apple TV الذي كان يشير إلى معرّف غير صحيح؛ لم تتغير مؤشرات النقاد والجمهور أو حالة `limited`.
+- **جيدة تحريرياً دون إعادة كتابة:** Kingdom وThe Bridge وThe Lunchbox وDelhi Crime وCall My Agent وAmélie. بقي التحقق المباشر من بعض صور الملصقات ومعرّفات الفيديو أو الروابط المباشرة مطلوباً؛ لذلك لا نسجلها كوسائط مؤكدة.
+- **معاينات/قراءات محدودة سليمة:** PilotXross وEON وShadowless بقيت معاينات بلا درجات؛ وROB RUN بقيت قراءة وصول مبكر محدودة بلا درجة. لم تتحول أي منها إلى مراجعة نهائية.
+- **تحتاج تحققاً إضافياً:** Star Fighters لا تملك في الملف الحالي صفحة مطور/ناشر رسمية أو وسائط مطابقة موثوقة؛ أُبقيت معاينة بلا درجة بدلاً من اختلاق تفاصيل.
+- لم تتغير أي درجة تحريرية أو درجات فرعية في هذه الدفعة، ولم تُستبدل بتقييمات الجمهور. لم يُعدّل نظام النشر V3 أو جدوله أو أسراره أو حدود الاستخدام أو إعدادات الإعلانات.
+- حالة الاختبارات والنشر ستُسجل بعد فحص PR والتحقق من النسخة الحية.
 
 ## قاعدة الاستمرار
 
