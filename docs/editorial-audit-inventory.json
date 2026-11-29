@@ -15,7 +15,15 @@
     "articleCorrections": 2,
     "sitePolicyPageUpdated": false,
     "livePagesChecked": 6,
-    "homepageChecked": true
+    "homepageChecked": true,
+    "prNumber": 232,
+    "mergeCommit": "0c93bc9e242a1c8901b2e7dfd87c3c24c02ec89a",
+    "mergedAt": "2026-11-29T08:29:26Z",
+    "previewVerified": true,
+    "previewUrl": "https://bec0f0df.vibecritic.pages.dev",
+    "productionVerified": true,
+    "productionUrl": "https://vibecritic.pages.dev",
+    "testsPassed": true
   },
   "reviewed": [
     {
@@ -323,10 +331,10 @@
     "consent": "No visible consent/CMP interface was found on sampled live pages. This is not recorded as an active ad-serving violation while ads are not currently active; before personalized Google ads are served to EEA/UK/Switzerland users, a Google-certified CMP integrated with IAB TCF is required.",
     "ads": "Live ads.txt is accessible and contains a Google publisher record; robots.txt allows crawling and points to sitemap.xml; sitemap index and sitemap-0.xml are accessible (279 URLs). No publisher ID, ad code, ads.txt, verification setting, or AdSense application setting was changed.",
     "articles": "في تشغيل 2026-11-29 فُحصت ست صفحات من الدفعة السابقة: The Institute وThe Apothecary Diaries وClayface وStreet Fighter وFall 2: Deadpoint وHope. أُصلح نقص الفيديو وروابط النقد في The Institute، وحُدثت أرقام استقبال Hope؛ بقيت الصفحات الأربع الأخرى سليمة، وظلت Apothecary Diaries قراءة limited بلا درجة. مسارا The Altruists القديم وThe Pitt القديم في قائمة الانتظار لم يعودا موجودين بالاسم نفسه؛ لم يُعد إنشاء المقال المحذوف، واستُبدل مسار The Pitt بملفين حاليين في الدفعة التالية.",
-    "media": "ظهرت روابط صور/ملصقات على الصفحات الست الحية (5–6 روابط صور لكل صفحة). خمسة ملفات كانت تحتوي معرّفات فيديو، بينما كان The Institute بلا فيديو؛ أضيف في فرع التدقيق مقطع THE INSTITUTE Trailer من قناة Stephen King. مشغلات YouTube مؤجلة التحميل، لذلك لم يُدّعَ اختبار تشغيلها المباشر.",
-    "preview": "لم يُنشأ نشر معاينة لدفعة 2026-11-29 بعد؛ ينتظر تشغيل فحوص طلب الدمج.",
-    "live": "نجح الجلب المستقل للصفحة الرئيسية وصفحات The Institute وThe Apothecary Diaries وClayface وStreet Fighter وFall 2: Deadpoint وHope بتاريخ 2026-11-29؛ canonical وrobots index,follow وصور Open Graph ظهرت. تغييرات فرع التدقيق لم تكن منشورة على الموقع الحي وقت هذا الفحص.",
-    "ci": "VibeCritic Publishing V3 run 46237176352 اكتمل بنجاح في 2026-11-29 قبل بدء التعديل. لا يوجد تشغيل V3 جارٍ وقت بدء الدفعة. فحوص PR والبناء والنشر المعاين لدفعة التدقيق معلقة حتى فتح طلب الدمج."
+    "media": "في فحص الإنتاج بعد الدمج: ست صور مرتبطة بكل صفحة من الصفحات الست. ظهر iframe في The Institute وThe Apothecary Diaries وStreet Fighter. معرّفات الفيديو موجودة في بقية المقالات لكن أداة الجلب لم تُظهر iframe في Clayface وFall 2 وHope؛ لم يتم اختبار التشغيل اليدوي لكل مشغل. مقطع The Institute المضاف هو THE INSTITUTE Trailer من قناة Stephen King.",
+    "preview": "PR #232: نجح نشر معاينة Cloudflare على https://bec0f0df.vibecritic.pages.dev. جرى فحص الصفحة الرئيسية والصفحات الست؛ ظهر فيديو The Institute وتحديث أرقام Hope. لا يثبت فحص HTML وحده تشغيل كل فيديو يدوياً.",
+    "live": "بعد دمج PR #232 في 2026-11-29 (commit 0c93bc9e242a1c8901b2e7dfd87c3c24c02ec89a)، نجح نشر Cloudflare Pages على https://vibecritic.pages.dev. أُعيد جلب الصفحة الرئيسية والصفحات الست: جميعها أعادت صفحاتها، مع canonical إلى النطاق الإنتاجي وrobots index,follow وصور OG. ظهرت وسائط iframe في The Institute وThe Apothecary Diaries وStreet Fighter؛ لم تُظهر أداة الجلب iframe في Clayface وFall 2 وHope، لذلك لم يُحكم على فشل تشغيلها.",
+    "ci": "نجحت فحوص PR #232: Pull request checks 46242710962 وReview quality and build checks 46242710942. بعد الدمج نجح فحص الجودة والبناء 46242845563، ونجح التحقق من sitemap 46242845552، ونجح نشر Cloudflare Pages للإنتاج. فشل فحص Cloudflare Workers Build لخدمة vibecritic-ai-review-limiter على commit الرئيسي؛ لم تتغير أي ملفات worker في PR، ولم تُمس إعدادات العامل أو أسراره. آخر تشغيل V3 قبل التعديل 46237176352 انتهى بنجاح، ولم يبدأ تشغيل V3 جديد بسبب هذه الدفعة."
   },
   "policyReview": {
     "reviewedAt": "2026-11-24",
@@ -391,7 +399,7 @@
       "batch": "priority batch 4",
       "sourceMainSha": "ba6f7e15b21084116a365755319491f2125eb7ec",
       "branch": "editorial-audit-batch-04-2026-11-29",
-      "branchCommit": "9512557f8537892a7eadf9c3c4c19df0be85c6e2",
+      "branchCommit": "0c93bc9e242a1c8901b2e7dfd87c3c24c02ec89a",
       "articlesChecked": 6,
       "newlyReviewed": 6,
       "revalidated": 0,
@@ -399,7 +407,18 @@
       "livePagesChecked": 6,
       "homepageChecked": true,
       "sitePolicyPageUpdated": false,
-      "notes": "Four articles revalidated without changes; The Institute received verified trailer/source links; Hope's current critic/audience figures were refreshed. No review score changed."
+      "notes": "Four articles revalidated without changes; The Institute received verified trailer/source links; Hope's current critic/audience figures were refreshed. No review score changed.",
+      "pullRequest": 232,
+      "mergedAt": "2026-11-29T08:29:26Z",
+      "previewUrl": "https://bec0f0df.vibecritic.pages.dev",
+      "previewVerified": true,
+      "productionVerified": true,
+      "productionUrl": "https://vibecritic.pages.dev",
+      "qualityChecks": "passed",
+      "pullRequestChecks": "passed",
+      "sitemap": "passed",
+      "cloudflarePages": "production-deployed",
+      "workerBuild": "ai-review-limiter-failed-unrelated-no-worker-files-changed"
     }
   ],
   "staleQueueEntries": [
