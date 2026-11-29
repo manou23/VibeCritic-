@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-29T00:22:14.189Z",
+  "updatedAt": "2026-11-29T00:24:39.238Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5260,6 +5260,238 @@
       "article": null,
       "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 99624, Requested 2259. Please try again in 13h33m27.36s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": "queued"
+    },
+    "game:804753": {
+      "key": "game:804753",
+      "type": "game",
+      "id": "804753",
+      "title": "Dragon’s Dogma 2",
+      "item": {
+        "type": "game",
+        "id": "804753",
+        "name": "Dragon’s Dogma 2",
+        "date": "2024-03-21",
+        "popularity": 814,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-11-29T00:24:01.447Z",
+      "updatedAt": "2026-11-29T00:24:02.095Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Dragon’s Dogma 2",
+        "type": "game",
+        "collectedAt": "2026-11-29T00:24:02.095Z",
+        "sourceId": "game:804753",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/dragons-dogma-2",
+        "overview": "The story begins in an underground gaol where the Dragon's voice echoes in the fog of lost memories. Ascend, Arisen, and best me, in accordance with the dogma of this world. Betwixt the domains of human and beastren, A hero must fulfill their forgotten destiny. What dogma does your heart see through your eyes? ‘Tis a tale of one who shall slay the Dragon and claim the throne.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/dragons-dogma-2",
+            "extract": "The story begins in an underground gaol where the Dragon's voice echoes in the fog of lost memories. Ascend, Arisen, and best me, in accordance with the dogma of this world. Betwixt the domains of human and beastren, A hero must fulfill their forgotten destiny. What dogma does your heart see through your eyes? ‘Tis a tale of one who shall slay the Dragon and claim the throne.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dragon's_Dogma_2",
+            "extract": "Dragon's Dogma 2 is a 2024 action role-playing game developed and published by Capcom. The sequel to Dragon's Dogma (2012), the game is set in a fantasy-themed world parallel to the first game. Players control a customizable character through the game's open world while hunting a dragon that chose them as the \"Arisen\" amid a geopolitical conflict by completing quests and gaining new equipment on the way with the aid of allies known as \"Pawns\".",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — PlayStation",
+            "url": "https://www.youtube.com/watch?v=V2YmTZCsBUU",
+            "extract": "Verified public, embeddable promotional trailer: Dragon's Dogma 2 - Dark Arisen Main Trailer | PS5 Games",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Available evidence does not include a sufficiently supported audience rating (minimum 100 votes) or independent hands-on evidence.",
+        "youtubeVideoId": "V2YmTZCsBUU",
+        "youtubeVideoTitle": "Dragon's Dogma 2 - Dark Arisen Main Trailer | PS5 Games",
+        "youtubeChannel": "PlayStation",
+        "releaseDate": "2024-03-21",
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG"
+        ],
+        "platforms": [
+          "PC",
+          "PlayStation 5",
+          "Xbox Series S/X"
+        ],
+        "developers": [
+          "Capcom"
+        ],
+        "rating": 3.81,
+        "ratingScale": 5,
+        "votes": 94,
+        "poster": "https://media.rawg.io/media/games/679/679d7a18e220025bdd83dff484d6ea64.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:980502": {
+      "key": "game:980502",
+      "type": "game",
+      "id": "980502",
+      "title": "Kingdom Come: Deliverance II",
+      "item": {
+        "type": "game",
+        "id": "980502",
+        "name": "Kingdom Come: Deliverance II",
+        "date": "2025-02-03",
+        "popularity": 808,
+        "source": "RAWG"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-11-29T00:24:02.841Z",
+      "updatedAt": "2026-11-29T00:24:39.238Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Kingdom Come: Deliverance II",
+        "type": "game",
+        "collectedAt": "2026-11-29T00:24:03.497Z",
+        "sourceId": "game:980502",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/kingdom-come-deliverance-ii",
+        "overview": "Kingdom of Bohemia, Early 15th Century: chaos has befallen the kingdom. As invaders pillage this ungoverned land, sowing fear and terror, Henry of Skalitz seeks revenge for his murdered family. Now a trusted member of the rightful king’s allies, Henry is sent to escort Sir Hans Capon on a diplomatic mission. After they are ambushed and nearly killed, the two young men embark on a series of perilous adventures, putting their skills, character and friendship to the ultimate test.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/kingdom-come-deliverance-ii",
+            "extract": "Kingdom of Bohemia, Early 15th Century: chaos has befallen the kingdom. As invaders pillage this ungoverned land, sowing fear and terror, Henry of Skalitz seeks revenge for his murdered family. Now a trusted member of the rightful king’s allies, Henry is sent to escort Sir Hans Capon on a diplomatic mission. After they are ambushed and nearly killed, the two young men embark on a series of perilous adventures, putting their skills, character and friendship to the ultimate test.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kingdom_Come%3A_Deliverance_II",
+            "extract": "Kingdom Come: Deliverance II is a 2025 action role-playing game developed by Warhorse Studios and published by Deep Silver. The second entry in the Kingdom Come series and the sequel to Kingdom Come: Deliverance (2018), the game was released for PlayStation 5, Windows, and Xbox Series X/S on 4 February 2025. The game received generally favorable reviews from critics and sold more than 6 million copies by June 2026. A Nintendo Switch 2 version is scheduled to release in 2027.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Warhorse Studios",
+            "url": "https://www.youtube.com/watch?v=7ynJN-HejlY",
+            "extract": "Verified public, embeddable promotional trailer: Kingdom Come: Deliverance II Official Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 188 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "7ynJN-HejlY",
+        "youtubeVideoTitle": "Kingdom Come: Deliverance II Official Launch Trailer",
+        "youtubeChannel": "Warhorse Studios",
+        "releaseDate": "2025-02-03",
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG"
+        ],
+        "platforms": [
+          "PC",
+          "PlayStation 5",
+          "Xbox Series S/X"
+        ],
+        "developers": [
+          "Warhorse Studios"
+        ],
+        "rating": 4.34,
+        "ratingScale": 5,
+        "votes": 188,
+        "poster": "https://media.rawg.io/media/games/d84/d842fec4ae7bbd782d330f678c980f7f.jpg"
+      },
+      "sections": [],
+      "article": {
+        "headline": "Kingdom Come: Deliverance II — طموح تاريخي واعد، لكن الأدلة المتاحة لا تكفي لحسم جودة التنفيذ",
+        "summary": "تضع Kingdom Come: Deliverance II هنري من سكاليـتز وهانس كابون وسط بوهيميا في أوائل القرن الخامس عشر، في رحلة تنطلق من مهمة دبلوماسية وتتحول، بعد تعرضهما لكمين، إلى سلسلة من المغامرات والاختبارات الشخصية. هذه قاعدة درامية واضحة، وتنسجم مع تصنيف اللعبة بوصفها لعبة تقمص أدوار وأكشن ومغامرة، كما أن استمرارها المباشر بعد الجزء الأول يمنحها سياقاً سردياً محدداً. لكن ملف الأدلة لا يوثق تفاصيل تنفيذ القصة أو القتال أو العالم أو الإخراج والصوت؛ لذلك لا يصح أن تُنسب إليها مزايا تفصيلية أو عيوب تقنية غير مثبتة. المراجعة تحكم على ما يمكن تثبيته، وتتعامل مع عناصر التجربة غير الموثقة بتحفظ. تقييم RAWG الجماهيري مؤشر ثانوي إيجابي، لا بديل عن حكم نقدي مستقل.",
+        "verdict": "تبدو Kingdom Come: Deliverance II، وفق الحقائق المتاحة، تكملة ذات أساس درامي متماسك: بوهيميا مضطربة، بطل يسعى إلى الثأر، ومهمة تجمع هنري بهانس كابون قبل أن تنقلب إلى مغامرة تمتحن علاقتهما وشخصيتيهما. هذه العناصر تمنح المشروع هوية تاريخية واضحة وتوقعاً سردياً معقولاً، لكن الوصف وحده لا يثبت أن الكتابة أو اللعب أو البناء قد حقق ذلك بنجاح. لذلك يأتي الحكم النهائي إيجابياً بحذر، لا بوصفه شهادة تجربة مباشرة ولا ادعاءً بتغطية كل جوانب اللعبة. تقييم RAWG المرتفع نسبياً، المستند إلى 188 صوتاً، يعزز كونها لاقت قبولاً جماهيرياً، لكنه لا يحسم جودة عناصرها منفردة. التوصية الأنسب هي للاعبين المهتمين بألعاب تقمص الأدوار ذات الإطار التاريخي والقصص المرتبطة بشخصياتها، مع التنبيه إلى أن الأدلة المقدمة لا تسمح بتوصية تفصيلية بشأن القتال أو الصوت أو الأداء التقني.",
+        "body": "## مقدمة وسياق العمل\n\nKingdom Come: Deliverance II لعبة أكشن ومغامرة وتقمص أدوار من تطوير Warhorse Studios، وهي الجزء الثاني من سلسلة بدأت مع Kingdom Come: Deliverance. تضعها بيانات المصادر في بوهيميا مطلع القرن الخامس عشر، وتحدد صدورها في 2025 على الحاسب الشخصي وPlayStation 5 وXbox Series X/S. هذه معلومات سياقية موثقة، لكنها لا تكفي وحدها للحكم على جودة التجربة. لا أدّعي أنني لعبت اللعبة؛ ما يلي مراجعة تحريرية مبنية حصراً على ملخص القصة وبيانات التصنيف والمصادر الواردة. كما أن وجود إعلان الإطلاق الرسمي يثبت توفر مادة ترويجية، لا أنه يتيح استنتاج تفاصيل لعب لم يوردها ملف الأدلة.\n\nتنبع أهمية التكملة هنا من أنها تعود إلى بطل معروف وتواصل مساره، لا من افتراض أن كل لاعب يعرف الجزء السابق. كونها امتداداً لعمل 2018 حقيقة، أما مدى نجاحها في الترحيب بالوافدين الجدد أو مكافأة متابعي السلسلة فغير موثق. هذه التفرقة ضرورية: يمكن قراءة المعطيات باعتبارها أساساً لتوقعات نقدية، لكن لا يمكن تحويل التوقع إلى حكم على مشاهد أو أنظمة لم تقدم عنها المصادر وصفاً كافياً.\n\n## الفكرة والقصة أو التجربة\n\nالخط السردي الموثق يضع المملكة في حالة اضطراب، مع غزاة ينهبون أراضيها وينشرون الخوف، بينما يسعى هنري من سكاليـتز إلى الانتقام لمقتل أسرته. يتلقى هنري، بصفته حليفاً موثوقاً للملك الشرعي، مهمة مرافقة السير هانس كابون في مهمة دبلوماسية. ثم يتعرض الشابان لكمين ويكادان يُقتلان، لتبدأ مغامرات محفوفة بالمخاطر تختبر مهاراتهما وشخصيتيهما وصداقتهما. تتجاور هنا دوافع شخصية وسياسية، وهو ما يمنح الحكاية نقطة انطلاق أوضح من حبكة قائمة على التهديد وحده.\n\nلكن الملخص لا يكشف كيف تتطور هذه الدوافع، ولا مقدار حضور الخيارات أو أثر اللاعب في مسار الأحداث. لا نعرف منه إن كانت الخاتمة تفي بوعد الصراع، أو إن كان الجانب السياسي متشابكاً مع الانتقام على نحو مقنع. لذا فإن قوة الفكرة في صياغتها لا ينبغي أن تُعامل دليلاً على تميز كتابة اللعبة النهائية. ما يمكن قوله بثقة هو أن الصداقة بين هنري وهانس مركز معلن في الرحلة، وأن العمل يربط المخاطر العامة باختبار شخصي للعلاقة؛ أما جودة ذلك الربط فتظل غير قابلة للقياس من المصادر المتاحة.\n\n## السرد والشخصيات أو تصميم اللعب\n\nيمنح الملخص هنري وكابون وظيفتين واضحتين داخل القصة: هنري يحمل دافع الثأر، وكابون رفيقه في مهمة دبلوماسية تنقلب إلى سلسلة محن. وإشارة المصدر إلى اختبار الشخصية والصداقة تضع العلاقة بينهما في قلب التصور السردي، لا في هامشه. تلك ركائز واعدة لبناء شخصيتين متباينتين أو متكاملتين، لكن الأدلة لا تحدد ملامح شخصيتيهما الحوارية ولا مقدار التحول الذي يطرأ عليهما. سيكون من غير الدقيق وصفهما بالناضجين أو الآسرين اعتماداً على تعريف موجز للحبكة فقط.\n\nأما اللعب، فالتصنيف يثبت انتماء العمل إلى الأكشن والمغامرة وتقمص الأدوار، ولا يخبرنا بكيفية تنفيذ هذه العناصر. لا يقدم الملف معلومات محددة عن أنظمة القتال أو التقدم أو الاختيارات أو المهام، ولذلك لا يصح أن نصف آليات بعينها أو نقارن عمقها بألعاب أخرى. النتيجة النقدية هنا ليست أن التصميم ناجح أو معيب، بل أن تقييمه يحتاج إلى أدلة فعلية غير موجودة في المادة المقدمة. يظل الوعد الواضح هو مزج رحلة شخصية بسياق تاريخي؛ أما كيفية تحويل ذلك إلى قرارات لعب فمسألة مفتوحة.\n\n## الإخراج والجوانب الفنية\n\nالمعلومات تثبت اسم المطور Warhorse Studios، وتثبت وجود إعلان إطلاق رسمي منشور على قناة الاستوديو. لكنها لا تقدم وصفاً موثقاً لإدارة المشاهد أو بناء المهمات أو مستوى التفاصيل أو الاستقرار التقني. لذلك لا يمكن إسناد أحكام عن الإخراج السينمائي أو حجم العالم أو الأداء على المنصات إلى هذا الملف. حتى الإعلان الرسمي، ما دام محتواه المرئي لم يوصف ضمن الأدلة، لا يبرر أن نستخرج منه مشاهد أو وعوداً بصرية محددة.\n\nمن الممكن تقييم الإطار الإخراجي على مستوى الفكرة فقط: العمل يضع رحلة الثأر الخاصة وسط اضطراب سياسي، ويجعل مهمة المرافقة نقطة تحول درامية. اختيار هذا التقاطع يمنح السرد مجالاً للتنقل بين الشخصي والعام، لكن ذلك لا يثبت أن الانتقالات متوازنة أو أن المهمات تخدمها بكفاءة. لذلك تبقى الدرجة التحريرية لهذا المحور حذرة، لا عقوبة على عيب تقني مجهول ولا مكافأة على جودة لم تثبتها الأدلة.\n\n## الصورة والهوية البصرية\n\nهوية اللعبة التاريخية مستمدة، على نحو موثق، من بوهيميا في أوائل القرن الخامس عشر ومن وصف المملكة المضطربة التي تجتاحها أعمال النهب. هذا يمنح العالم إطاراً زمنياً وجغرافياً واضحاً، ويجعل التاريخ جزءاً من تعريف العمل لا مجرد خلفية عامة. لكن لا توجد في ملف الأدلة تفاصيل موثقة عن تصميم الملابس أو العمارة أو المناظر أو واجهة الاستخدام، ولا وصف مستقل لجودة الرسوم أو اتساقها. لا ينبغي الخلط بين وضوح المكان في الملخص وبين معرفة مظهره على الشاشة.\n\nلهذا لا أستنتج من مادة الإعلان وحدها أسلوباً بصرياً بعينه، ولا أصف مشاهد لم ترد في المصادر النصية. التقييم هنا يقر بميزة الهوية المفهومية: حقبة محددة وسياق تاريخي معلوم يقدمان أساساً لتماسك بصري محتمل. أما التماسك المنجز فعلياً، أو التميز الفني، فلا يمكن إثباته من عنوان اللعبة وملخصها. الدرجة المحدودة في هذا الجانب تعبر عن نقص الدليل المتاح، ولا تعني أن الصورة رديئة.\n\n## الصوت والموسيقى والأداء\n\nلا يقدم ملف الأدلة أسماء ممثلين، أو معلومات عن اللغات والأداء الصوتي، أو وصفاً للموسيقى والمؤثرات. لذلك لا يمكن إصدار حكم موثوق على تجسيد هنري أو كابون، ولا على قدرة الصوت على دعم التوتر أو الإحساس بالمكان. كما لا يجوز اختراع انطباع سمعي اعتماداً على المقطع الترويجي، إذ لا يصف المصدر المرفق محتواه الصوتي. هذا محور يحتاج إلى مراجعة مباشرة أو مصادر مستقلة مفصلة، وكلاهما غير متاح هنا.\n\nوجود صداقة موضوعة في صلب الحبكة يجعل الأداء الصوتي عاملاً مهماً نظرياً في إقناع العلاقة، لكن أهمية العنصر لا تثبت جودة تنفيذه. وبالمثل، قد يكون للموسيقى دور في تثبيت هوية الحقبة، غير أن الملف لا يذكر شيئاً يسمح بالحكم على ذلك. لذا تأتي الدرجة احترازية ومحايدة نسبياً، على أن تُقرأ بوصفها انعكاساً لحدود الأدلة لا ادعاءً بوجود ضعف في الصوت أو الأداء.\n\n## الإيقاع والبناء وتنوع المحتوى\n\nتقدم الحبكة انتقالاً بنيوياً يمكن ملاحظته: مهمة دبلوماسية، ثم كمين، ثم مغامرات خطرة تختبر مهارات البطلين وعلاقتهما. هذا التسلسل يمنح القصة نقطة انطلاق وحدثاً مغيراً للمسار، ويتيح نظرياً تصعيداً يتجاوز هدف الانتقام الفردي. إلا أن الملخص لا يحدد طول الرحلة أو توزيع المهمات أو سرعة تطور الأحداث، ولا يشرح تنوع المحتوى أو تكراره. لذلك لا يمكن وصف الإيقاع بأنه سريع أو مترهل، ولا الادعاء بأن الأنشطة الجانبية غنية أو محدودة.\n\nكذلك لا تكفي تصنيفات الأكشن والمغامرة وتقمص الأدوار للاستنتاج بأن الأنواع الثلاثة متوازنة في التجربة. إنها تسميات مفيدة للتوقع الأولي، وليست وصفاً تفصيلياً لبنية اللعب. حكمي هنا أن الترتيب المعلن للقصة يوفر مساراً درامياً قابلاً للتصعيد، بينما تظل جودة الإيقاع الفعلية وتنوع المحتوى غير مثبتة. وعلى هذا الأساس، لا أرفع الدرجة إلى مستوى يوحي بمعرفة لا يوفرها الملف، ولا أتعامل مع غياب المعلومات كدليل على عيب في البناء.\n\n## نقاط القوة\n\nأوضح نقاط القوة المثبتة هي أن القصة لا تعتمد على أزمة عامة فحسب، بل تمنح هنري دافعاً شخصياً محدداً وسط اضطراب المملكة. كما أن جمعه بهانس كابون في مهمة دبلوماسية، ثم تعريضهما للكمين، يوفر نقطة تحول مفهومة تربط الحدث السياسي بمغامرة الشخصيتين. وتمنح الإشارة الصريحة إلى اختبار الصداقة والشخصية العلاقة بين البطلين وظيفة درامية واضحة. يضاف إلى ذلك تحديد المكان والحقبة، وهو ما يمنح المشروع هوية تاريخية ملموسة، واستمرار السلسلة بعد الجزء الأول يوفر سياقاً معروفاً لمن يتابعها. هذه مزايا في الفكرة والتأسيس، لا شهادة على نجاح تنفيذها في كل تفصيل.\n\n## نقاط الضعف\n\nأبرز قيد نقدي ليس عيباً مؤكداً في اللعبة، بل نقص الأدلة عن عناصر حاسمة: لا وصف كافياً للقتال أو أنظمة تقمص الأدوار، ولا مادة نصية تسمح بتقييم كتابة الحوارات أو تطور الشخصيات، ولا معلومات عن جودة الصورة أو الصوت أو الأداء التقني. كما أن الاعتماد على ملخص موجز يجعل تقييم الإيقاع وتنوع المحتوى محدوداً. هذه الفجوات تمنع حكماً شاملاً واثقاً، وتفرض على المراجعة التمييز بين وعد قصصي واضح وجودة منجزة لا تثبتها المصادر.\n\nأما المؤشر الجماهيري المتاح، فتسجل RAWG تقييماً قدره 4.34 من 5 استناداً إلى 188 صوتاً. النتيجة إيجابية بوصفها انطباعاً جماهيرياً ثانوياً، لكنها لا تكشف أسباب التقييم ولا تمثل مراجعة مستقلة لكل محور. لا ينبغي استخدامها لإثبات جودة القتال أو الإخراج، ولا لتحل محل الحكم التحريري. كما أن وصف ويكيبيديا لتلقي اللعبة مراجعات إيجابية عموماً معلومة استقبال عامة، لكنه لا يعوض غياب تفاصيل المراجعات النقدية من ملف الأدلة.\n\n## لمن يناسب هذا العمل؟\n\nبحسب ما يمكن تثبيته، تبدو اللعبة مناسبة مبدئياً لمن ينجذبون إلى عوالم تاريخية محددة، وإلى قصص تمزج الدوافع الشخصية بالاضطراب السياسي، ولا سيما من يهتمون برحلة تجمع بطلاً يسعى للثأر برفيق تتعرض صداقتهما للاختبار. وقد يجد متابعو الجزء الأول قيمة إضافية في عودة هنري واستمرار السلسلة. لكن لا يمكنني أن أوصي بها على أساس حب قتال بعينه، أو عالم مفتوح غني، أو أداء صوتي مميز، لأن الأدلة لا توثق هذه الصفات. من يبحث عن تقييم عملي للأنظمة أو الأداء على منصة محددة يحتاج إلى مراجعات تفصيلية إضافية.\n\n## الحكم النهائي\n\nتنجح Kingdom Come: Deliverance II، على مستوى الفكرة الموثقة، في تقديم تكملة ذات مسار مفهوم وهوية تاريخية محددة: مهمة دبلوماسية تنقلب إلى مغامرة، ودافع ثأر يلتقي باختبار الصداقة وسط أزمة سياسية. هذه قاعدة تمنحها وزناً سردياً أولياً وتبرر اهتمام محبي ألعاب تقمص الأدوار التاريخية. لكن لا تكفي المعطيات المتاحة لإعلان نجاح القصة في تنفيذ وعودها أو للحكم على اللعب والصورة والصوت والإيقاع بثقة. لذلك فإن الدرجة النهائية متحفظة ومفسرة بالأدلة، لا بتجربة مباشرة مزعومة. توصيتها معقولة لمن يجذبه الإطار والحبكة، مع ضرورة الرجوع إلى تقييمات تفصيلية مستقلة قبل اتخاذ قرار مبني على جودة الأنظمة أو الأداء.",
+        "scores": {
+          "story": 7.2,
+          "visuals": 6,
+          "sound": 6,
+          "pacing": 6.2
+        },
+        "pros": [
+          "دافع هنري الشخصي، الساعي إلى الانتقام لمقتل أسرته، موضوع داخل أزمة سياسية أوسع.",
+          "المهمة الدبلوماسية والكمين يقدمان نقطة تحول واضحة في ملخص القصة.",
+          "العلاقة بين هنري وهانس كابون معلنة بوصفها محوراً تختبره المغامرات.",
+          "تحديد بوهيميا وأوائل القرن الخامس عشر يمنح العمل إطاراً تاريخياً واضحاً.",
+          "تقييم RAWG الجماهيري إيجابي نسبياً، مع التنبيه إلى أنه مؤشر ثانوي مستند إلى 188 صوتاً."
+        ],
+        "cons": [
+          "المعلومات المتاحة لا تكفي لتقييم جودة تنفيذ القصة أو تطور الشخصيات.",
+          "لا توجد تفاصيل موثقة عن أنظمة القتال أو التقدم أو تنوع المحتوى.",
+          "الأدلة لا تصف الصورة أو الموسيقى أو الأداء الصوتي بما يسمح بحكم تفصيلي.",
+          "لا تتوفر معلومات كافية عن الإيقاع الفعلي أو الأداء التقني على المنصات."
+        ],
+        "title": "Kingdom Come: Deliverance II",
+        "type": "game",
+        "sourceId": "game:980502",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/kingdom-come-deliverance-ii",
+        "sourceRating": 4.34,
+        "sourceRatingScale": 5,
+        "sourceVoteCount": 188,
+        "sourceRatingCheckedAt": "2026-11-29T00:24:03.497Z",
+        "audienceScore": 8.7,
+        "releaseDate": "2025-02-03",
+        "poster": "https://media.rawg.io/media/games/d84/d842fec4ae7bbd782d330f678c980f7f.jpg",
+        "backdrop": "https://media.rawg.io/media/games/d84/d842fec4ae7bbd782d330f678c980f7f.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG"
+        ],
+        "platforms": [
+          "PC",
+          "PlayStation 5",
+          "Xbox Series S/X"
+        ],
+        "cast": [],
+        "crew": [],
+        "tags": [
+          "Action",
+          "Adventure",
+          "RPG"
+        ],
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/kingdom-come-deliverance-ii",
+            "extract": "Kingdom of Bohemia, Early 15th Century: chaos has befallen the kingdom. As invaders pillage this ungoverned land, sowing fear and terror, Henry of Skalitz seeks revenge for his murdered family. Now a trusted member of the rightful king’s allies, Henry is sent to escort Sir Hans Capon on a diplomatic mission. After they are ambushed and nearly killed, the two young men embark on a series of perilous adventures, putting their skills, character and friendship to the ultimate test.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kingdom_Come%3A_Deliverance_II",
+            "extract": "Kingdom Come: Deliverance II is a 2025 action role-playing game developed by Warhorse Studios and published by Deep Silver. The second entry in the Kingdom Come series and the sequel to Kingdom Come: Deliverance (2018), the game was released for PlayStation 5, Windows, and Xbox Series X/S on 4 February 2025. The game received generally favorable reviews from critics and sold more than 6 million copies by June 2026. A Nintendo Switch 2 version is scheduled to release in 2027.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Warhorse Studios",
+            "url": "https://www.youtube.com/watch?v=7ynJN-HejlY",
+            "extract": "Verified public, embeddable promotional trailer: Kingdom Come: Deliverance II Official Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "7ynJN-HejlY",
+        "youtubeVideoTitle": "Kingdom Come: Deliverance II Official Launch Trailer",
+        "reviewMode": "review",
+        "score": 6.4
+      },
+      "lastError": null,
+      "provider": "openai",
+      "tokens": 6324,
+      "articlePath": "src/content/reviews/game-kingdom-come-deliverance-ii-980502.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-kingdom-come-deliverance-ii-980502/"
     }
   },
   "providers": {},
@@ -5315,9 +5547,9 @@
       "tokens": 53326
     },
     "2026-11-29": {
-      "articles": 0,
-      "requests": 0,
-      "tokens": 0
+      "articles": 1,
+      "requests": 2,
+      "tokens": 6324
     }
   },
   "history": [],
