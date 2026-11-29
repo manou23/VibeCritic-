@@ -1,4 +1,4 @@
---- 
+---
 title: "Way of the Warrior Kid"
 headline: "Way of the Warrior Kid: رسالة تربوية جيدة يضعفها التنفيذ المتعجل"
 hook: >-
