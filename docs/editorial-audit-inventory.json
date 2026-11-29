@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
   "lastUpdated": "2026-11-29",
-  "sourceMainSha": "ba6f7e15b21084116a365755319491f2125eb7ec",
-  "previousAuditMainSha": "aa18dfc0b3c3e2b6f6407ca610ef02793ab2b78a",
+  "sourceMainSha": "71c2d15f41ecdb70a00eb64ea6854eba4b706b5a",
+  "previousAuditMainSha": "ba6f7e15b21084116a365755319491f2125eb7ec",
   "articleCount": 290,
-  "previousArticleCount": 258,
-  "growthSincePreviousAudit": 32,
-  "reviewedUniqueCount": 39,
-  "pendingCount": 251,
+  "previousArticleCount": 290,
+  "growthSincePreviousAudit": 0,
+  "reviewedUniqueCount": 53,
+  "pendingCount": 237,
   "currentRun": {
-    "articlesChecked": 6,
-    "newlyReviewed": 6,
+    "articlesChecked": 14,
+    "newlyReviewed": 14,
     "revalidated": 0,
-    "articleCorrections": 2,
+    "articleCorrections": 3,
     "sitePolicyPageUpdated": false,
-    "livePagesChecked": 6,
-    "homepageChecked": true,
-    "prNumber": 232,
-    "mergeCommit": "0c93bc9e242a1c8901b2e7dfd87c3c24c02ec89a",
-    "mergedAt": "2026-11-29T08:29:26Z",
-    "previewVerified": true,
-    "previewUrl": "https://bec0f0df.vibecritic.pages.dev",
-    "productionVerified": true,
-    "productionUrl": "https://vibecritic.pages.dev",
-    "testsPassed": true
+    "livePagesChecked": 0,
+    "homepageChecked": false,
+    "prNumber": null,
+    "mergeCommit": null,
+    "mergedAt": null,
+    "previewVerified": false,
+    "previewUrl": null,
+    "productionVerified": false,
+    "productionUrl": null,
+    "testsPassed": false
   },
   "reviewed": [
     {
@@ -322,6 +322,118 @@
       "contentSha": "d81ade51f1c7d008e2d21c8b74bb44adb59e8df9",
       "status": "corrected",
       "note": "حُدّثت بيانات Rotten Tomatoes إلى 79% من 192 مراجعة ومتوسط 7.0/10، وأضيف مؤشر الجمهور 77% من أكثر من 1,000 تقييم موثق؛ لم تتغير درجة VibeCritic 6.6 أو مكوناتها."
+    },
+    {
+      "path": "src/content/reviews/series-kingdom-korean-vibecritic-manual.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "0962bfa1e1731b3f047345a184613d345cfc43f8",
+      "status": "reviewed-needs-media-verification",
+      "note": "التحليل النقدي متماسك والتقييم مفصل؛ لم يُتحقق مستقلاً من ملاءمة معرّف الفيديو والملصق في هذه الدورة، لذلك لم تتغير الدرجة."
+    },
+    {
+      "path": "src/content/reviews/series-jimmy-kimmel-live-1489.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "d984ff0eb182ca615f8e7516f6a9f6a23be0cc69",
+      "status": "corrected-limited",
+      "note": "أعيد بناء القراءة حول صيغة ABC الرسمية وتوقيت البث والضيوف والفرقة؛ بقيت limited بلا درجة نهائية."
+    },
+    {
+      "path": "src/content/reviews/series-the-bridge-bron-vibecritic-manual.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "3e07d7ded9302e4957744fe0a7f76d51bf462900",
+      "status": "reviewed-needs-media-verification",
+      "note": "التحليل متماسك، لكن رابط SVT عام ولم يتأكد معرّف الفيديو والملصق من مصدر مباشر؛ لم تتغير الدرجة."
+    },
+    {
+      "path": "src/content/reviews/movie-the-lunchbox-vibecritic-manual.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "ef449fde9fab910dc42ed10a96efa6280feb6e5a",
+      "status": "reviewed-needs-media-verification",
+      "note": "القراءة النقدية متوازنة ومصدر التوزيع الرسمي موجود؛ بقي التحقق المباشر من ملاءمة معرّف الفيديو والملصق."
+    },
+    {
+      "path": "src/content/reviews/series-delhi-crime-vibecritic-manual.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "6dd9984fc923be353a17a155ae66354d680444c0",
+      "status": "reviewed-needs-media-verification",
+      "note": "التحليل مفصل وصفحة Netflix الرسمية تؤكد بيانات العمل؛ لم يُثبت تطابق معرّف الفيديو والملصق في هذه الدورة."
+    },
+    {
+      "path": "src/content/reviews/series-call-my-agent-vibecritic-manual.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "760fc1a87dcd830f7fbe23038646a4b7ad8532c6",
+      "status": "reviewed-needs-media-verification",
+      "note": "المراجعة متوازنة ومصادر الإنتاج موجودة؛ بقي التحقق من تطابق الفيديو والملصق مع المسلسل الأصلي."
+    },
+    {
+      "path": "src/content/reviews/movie-amelie-vibecritic-manual.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "8680182f7e15a926db96b10bae1c3e514e151774",
+      "status": "reviewed-needs-media-verification",
+      "note": "التحليل الأسلوبي جيد ومصدر BFI موثق؛ لم يُحسم تطابق معرّف الفيديو والملصق في هذه الدورة."
+    },
+    {
+      "path": "src/content/reviews/movie-model-citizen-1792170.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "cc337c3e04c0a679e33001f230c03f7b9153093b",
+      "status": "corrected-limited",
+      "note": "أضيفت بيانات الطاقم والمخرج والمدة والتصنيف والإصدار الرقمي وحالة Rotten Tomatoes، ووُثق الإعلان الرسمي؛ بقيت limited بلا درجة."
+    },
+    {
+      "path": "src/content/reviews/game-pilotxross-123757.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "0449a4f023e3452db2595ba044a095ab75f1921f",
+      "status": "reviewed-preview-no-change",
+      "note": "صفحة Steam تؤكد لعبة طيران VR واشتراط وحدة تحكم وموعداً مخططاً في 19 ديسمبر 2030؛ المعاينة بلا درجة صحيحة."
+    },
+    {
+      "path": "src/content/reviews/game-eon-411926.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "b2aee2295a997176f03bd4010e44fe95ae4f687b",
+      "status": "reviewed-preview-no-change",
+      "note": "بيانات Steam ومناقشة المطور تؤكد أن 2032 زمن القصة لا موعد الإصدار؛ المعاينة بلا درجة صحيحة."
+    },
+    {
+      "path": "src/content/reviews/game-rob-run-416015.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "c95bca092cf529ef045e32d1e4ce17240d5dbf06",
+      "status": "reviewed-limited-no-change",
+      "note": "Steam يؤكد إصدار 4 نوفمبر 2026 والوصول المبكر والاستقبال الإنجليزي Mixed؛ بقيت القراءة limited بلا درجة."
+    },
+    {
+      "path": "src/content/reviews/game-shadowless-351081.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "0f1c4d18ea12108c8f824cd50028fca55f8f8815",
+      "status": "reviewed-preview-no-change",
+      "note": "صفحة Steam تصف مشروع رعب نفسي غير صادر وتعرض موعداً مخططاً في الربع الرابع من 2030 وتحذيرات المحتوى؛ لا درجة."
+    },
+    {
+      "path": "src/content/reviews/game-star-fighters-116517.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "3271ac5578547aac22c51d0153d4ef9d9334681e",
+      "status": "needs-further-verification",
+      "note": "لا تتوفر صفحة مطور/ناشر رسمية أو وسائط مطابقة موثوقة؛ أُبقيت الصفحة معاينة بلا درجة ولم تُختلق معلومات."
+    },
+    {
+      "path": "src/content/reviews/movie-way-of-the-warrior-kid-1280115.md",
+      "reviewedAt": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "contentSha": "89b251e2c77805610f37e05af90d096915b74b6f",
+      "status": "corrected-source-url",
+      "note": "صُحح رابط Apple TV إلى صفحة العمل الرسمية الصحيحة؛ بقيت limited، وفُصلت مؤشرات النقاد والجمهور عن درجة VibeCritic."
     }
   ],
   "siteChecks": {
