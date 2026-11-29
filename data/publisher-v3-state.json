@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-29T10:16:45.392Z",
+  "updatedAt": "2026-11-29T13:03:02.116Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4897,16 +4897,16 @@
         "popularity": 953,
         "source": "RAWG"
       },
-      "status": "waiting",
+      "status": "verifying",
       "stage": 0,
       "attempts": 2,
       "createdAt": "2026-11-28T20:54:24.136Z",
-      "updatedAt": "2026-11-28T22:28:16.339Z",
-      "nextAttemptAt": "2026-11-29T10:14:28.974Z",
+      "updatedAt": "2026-11-29T13:03:02.116Z",
+      "nextAttemptAt": null,
       "evidence": {
         "title": "HELLDIVERS 2",
         "type": "game",
-        "collectedAt": "2026-11-28T22:28:16.272Z",
+        "collectedAt": "2026-11-29T13:02:03.657Z",
         "sourceId": "game:976564",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/helldivers-2",
@@ -4925,17 +4925,17 @@
             "kind": "encyclopedia"
           },
           {
-            "name": "YouTube — PlayStation",
-            "url": "https://www.youtube.com/watch?v=22rg3bHqSVc",
-            "extract": "Verified public, embeddable promotional trailer: Helldivers 2 - \"A United Stand\" Galactic War Trailer | PS5 & PC Games",
+            "name": "YouTube — IGN",
+            "url": "https://www.youtube.com/watch?v=jGd0GJnWYPU",
+            "extract": "Verified public, embeddable promotional trailer: Helldivers 2 - Official 'Secrets Beneath the Sands' Teaser Trailer",
             "kind": "promotional"
           }
         ],
         "reviewReadiness": "audience",
         "reviewReadinessReason": "A source-backed audience average is available from RAWG with 132 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "22rg3bHqSVc",
-        "youtubeVideoTitle": "Helldivers 2 - \"A United Stand\" Galactic War Trailer | PS5 & PC Games",
-        "youtubeChannel": "PlayStation",
+        "youtubeVideoId": "jGd0GJnWYPU",
+        "youtubeVideoTitle": "Helldivers 2 - Official 'Secrets Beneath the Sands' Teaser Trailer",
+        "youtubeChannel": "IGN",
         "releaseDate": "2024-02-08",
         "genres": [
           "Action"
@@ -4954,9 +4954,88 @@
         "poster": "https://media.rawg.io/media/screenshots/755/7552f856f88b0de1dee040121039b079.jpg"
       },
       "sections": [],
-      "article": null,
+      "article": {
+        "headline": "Helldivers 2: فكرة تعاونية واضحة، وحكم فني تحدّه الأدلة المتاحة",
+        "summary": "تقدّم Helldivers 2، وفق وصفها المنشور، لعبة تصويب تعاونية من منظور الشخص الثالث تضع فرقاً يصل عدد أفرادها إلى أربعة في مهام ضمن حرب مجرّية جماعية. أبرز عناصرها الموثقة هي ضرورة التنسيق رغم وجود النيران الصديقة، وتعدد أساليب التعامل مع المهمة، واستخدام الأسلحة والعتاد و«الاستراتيجيمات»، وربط إنجازات الفرق بحملة كونية مشتركة. هذه ركائز تمنح الفكرة وضوحاً وتعد بتعاون ذي عواقب، لكنها لا تكفي وحدها لإثبات جودة التنفيذ أو تنوع المهمات الفعلي. لذلك تركز المراجعة على ما تثبته المصادر، وتتحفظ في تقييم الصورة والصوت والإيقاع حيث لا تتوافر مادة وصفية مستقلة كافية. التوصية مبدئياً للأصدقاء الباحثين عن تصويب جماعي، مع ضرورة فهم أن الحكم الفني هنا محدود الأدلة.",
+        "verdict": "Helldivers 2 تملك، بحسب المعلومات الموثقة، أساساً تعاونياً جذاباً: فريق صغير، نيران صديقة تجعل التنسيق مهماً، خيارات معلنة في أسلوب تنفيذ المهمة، وحرب جماعية تتأثر بنتائج اللاعبين. هذا يمنح تصميمها الموصوف هوية أوضح من مجرد إطلاق النار، ويجعلها مرشحة مناسبة لمن يستمتع باللعب التعاوني والتخطيط الجماعي. لكن الأدلة المتاحة لا تتضمن مراجعات مستقلة مفصلة أو وصفاً كافياً للصورة والصوت وبنية المهمات على امتداد التجربة؛ لذلك لا يصح تحويل الوعود التسويقية إلى يقين بشأن جودة التنفيذ. الحكم إيجابي بحذر على الفكرة والتصميم المعلن، لا ادعاء بتجربة مباشرة أو تزكية فنية مكتملة. أوصي بها لمن يقدّر التعاون المنسق، مع التنبيه إلى أن تقدير عناصرها الفنية يظل محدوداً بالمصادر المقدمة.",
+        "body": "## مقدمة وسياق العمل\n\nHelldivers 2 لعبة تصويب وحركة تعاونية من منظور الشخص الثالث، طورتها Arrowhead Game Studios ونشرتها Sony Interactive Entertainment. صدرت في 8 فبراير 2024، وتتوفر وفق البيانات المقدمة على الحاسب وPlayStation 5 وXbox Series S/X. وهي تتمة للعبة Helldivers الصادرة عام 2015، وتضع اللاعب في صفوف فيلق Helldiver التابع لـSuper Earth في حرب ضد تهديدات مجرية. هذه معلومات كتالوجية وتوصيفية، وليست حصيلة تجربة لعب مباشرة؛ والمراجعة هنا حكم تحريري على ما تثبته المصادر المتاحة، لا ادعاء بأن الكاتب لعب اللعبة.\n\nثمة قيد مهم على هذا الحكم: ملف الأدلة لا يضم مراجعات مستقلة تفصيلية أو تحليلاً موثقاً لتجربة اللعب، بل وصفاً عاماً منشوراً في RAWG، ومعلومة موسوعية عن الإطار العام، ومقطعاً ترويجياً موثقاً من IGN لا يتيح وصفه وحده تقييم جودة التنفيذ. لذلك يمكن تحليل تصميم اللعبة المعلن بقدر معقول، لكن لا يمكن الجزم بأداء تقني أو جودة فنية أو ثبات الإيقاع اعتماداً على هذه المواد وحدها. هذا التحفظ ليس نفياً لجودة العمل، بل فصل ضروري بين الحقيقة والاستنتاج.\n\n## الفكرة والقصة أو التجربة\n\nتستند الفكرة إلى دعاية عسكرية ساخرة في عالم يرفع شعارات الحرية والسلام والديمقراطية بينما يرسل جنوده إلى حرب كونية. هذا التناقض حاضر بوضوح في النص التعريفي، ويمنح إعداد Super Earth ملمحاً تهكمياً محتملاً؛ إلا أن المصادر لا توثق كيف يتطور هذا الأسلوب داخل المهمات أو الشخصيات، لذا لا يصح الحكم على نجاح الكتابة الكوميدية أو عمق العالم. المؤكد أن لب التجربة ليس سرد حبكة مفصلة في المعلومات المتاحة، بل الانضمام إلى فرقة وتنفيذ مهام تسهم في جهد حربي أوسع.\n\nتصف المادة الرسمية فرقاً تصل إلى أربعة Helldivers، ومهمات استراتيجية على كواكب معادية، مع مساهمة إنجاز المهمات والاستيلاء على الكواكب والدفاع عنها في مسار «الحرب المجرية». هذه بنية تمنح الفعل الفردي معنى جماعياً معلناً: المهمة ليست معزولة تماماً عن الصراع الأكبر. لكن لا توجد تفاصيل موثقة عن عدد المهام، تتابع أحداثها، أو مقدار تغير الحرب فعلياً، ولذلك تظل قوة هذا الربط مفهوماً واعداً أكثر من كونها نتيجة يمكن تقييمها نهائياً.\n\n## السرد والشخصيات أو تصميم اللعب\n\nأوضح ركيزة تصميمية موثقة هي التعاون القسري عملياً: الوصف ينبه إلى أن النيران الصديقة جزء مؤكد من الحرب، وأن النصر من دون عمل جماعي غير ممكن. هذه ليست مجرد دعوة عامة إلى اللعب مع الأصدقاء؛ إنها قاعدة معلنة تجعل التموضع والانتباه إلى أعضاء الفريق جزءاً من تصور المواجهة. كما يذكر الوصف خيارات متباينة في التعامل مع المهمة: طلب القوة النارية من الجو، التسلل عبر أرض العدو، أو الاندفاع المباشر إلى القتال. ويضاف إليها تنوع في الأسلحة والدروع والاستراتيجيمات، وهي موارد توصف بأنها قادرة على تغيير مجرى الاشتباك.\n\nتلك العناصر توحي بتصميم يسمح بتكوين أساليب مختلفة، لكنها لا تثبت مقدار التوازن بينها أو مدى عمقها، ولا تكشف شروط فتح الأدوات أو كيفية تنسيق استخدامها. كذلك لا تقدم المصادر شخصيات محددة أو أقواساً درامية يمكن تحليلها. لذا يُقاس الجانب السردي هنا بوضوح الفرضية والعالم المعلن، فيما يستند تقدير اللعب إلى العلاقات بين الفريق والخيارات الموصوفة، لا إلى اختراع تفاصيل عن آليات أو مواقف بعينها.\n\n## الإخراج والجوانب الفنية\n\nمن حيث الإخراج المفاهيمي، تجمع اللعبة بين صورة الجندي المنضبط وخطاب رسمي مبالغ في تمجيد الحرب، وبين مهمة تبدو خطرة في عالم معادٍ. هذا التباين يمنح العلامة السردية اتجاهاً واضحاً، ويجعل الشعارات السياسية جزءاً من هوية العمل لا مجرد خلفية فضائية عامة. أما الحكم على الإخراج داخل اللعب، أو على وضوح المشاهد وانتقالاتها، فلا تسنده الأدلة المتاحة. لا يتضمن الملف وصفاً فنياً مستقلاً للمهمات أو معالجة الكاميرا أو جودة التنفيذ، ولا ينبغي استنتاج ذلك من عنوان إعلان ترويجي.\n\n## الصورة والهوية البصرية\n\nالمعلومات المقدمة تحدد منظور الشخص الثالث، والبيئة العامة بوصفها مجرة معادية، لكنها لا تقدم تحليلاً موثقاً للألوان أو تصميم الكواكب والأعداء أو وضوح المؤثرات. لذلك لا أصف مظهراً بعينه ولا أنسب إلى اللعبة تفاصيل بصرية لم يثبتها الملف. الهوية البصرية المفهومية تستند إلى هيئة قوات Super Earth وإلى لغة الحرب والدعاية؛ وهي هوية قابلة للتمييز على مستوى الفكرة، لكن لا تكفي وحدها للحكم على جودة النماذج أو الأداء البصري أو تنوع البيئات. المقطع المتاح موصوف بأنه إعلان تشويقي، ولا توجد في الأدلة قراءة لمحتواه إطاراً بإطار.\n\n## الصوت والموسيقى والأداء\n\nلا تتضمن المصادر بيانات عن الموسيقى أو المؤثرات أو التمثيل الصوتي أو جودة المزج. وعليه، لا يمكن وصف وقع إطلاق النار أو نبرة الشخصيات أو دور الموسيقى في رفع التوتر، حتى لو بدت هذه عناصر متوقعة في لعبة تصويب. وجود فيديو ترويجي موثق لا يساوي دليلاً كافياً على جودة الصوت داخل اللعبة، كما أن عنوانه لا يثبت محتوى مشاهد أو مقاطع مسموعة. تقييم هذا المحور منخفض الثقة ومحايد، لا اتهام بضعف الصوت ولا مديح له.\n\n## الإيقاع والبناء وتنوع المحتوى\n\nتصف RAWG التجربة بأنها سريعة ومحمومة وعنيفة، وتذكر مهاماً استراتيجية ومجموعة من الخيارات القتالية. هذه أوصاف مصدرها تقديم اللعبة، لا قياس مستقل لإيقاع اللعب. يمكن استنتاج أن الصيغة تستهدف مواجهات نشطة وأن التنويع المقصود يشمل طريقة الاقتراب من المهمة والعتاد والاستراتيجيمات، لكن لا تتوافر أدلة كافية على طول المهمات أو تكرارها أو تصاعد صعوبتها أو مقدار اختلافها الفعلي. كذلك لا يمكن الجزم بأن الحرب الجماعية توفر تغيراً ملموساً ومتواصلاً؛ الموثق هو أن إنجازات اللاعبين تسهم فيها. لذلك تبدو البنية واعدة على الورق، مع بقاء استدامة التنوع والإيقاع سؤالين غير محسومين.\n\n## نقاط القوة\n\nأقوى ما يمكن تثبيته هو وضوح مركز التجربة التعاوني، ووجود النيران الصديقة بوصفها عاملاً معلناً يرفع أهمية التنسيق، لا مجرد خيار إضافي. وتدعم الفكرةَ خياراتٌ متنوعة معلنة بين التسلل والهجوم المباشر وطلب القوة النارية، إلى جانب الأسلحة والدروع والاستراتيجيمات. كذلك تضيف الحرب المجرية إطاراً جماعياً يصل المهام الفردية بالاستيلاء على الكواكب والدفاع عنها، فيما تمنح دعاية Super Earth العالم نبرة سياسية ساخرة محتملة. هذه نقاط قوة في التصميم الموصوف، ولا تعني أن المصادر أثبتت نجاح كل منها أثناء اللعب.\n\n## نقاط الضعف\n\nأبرز نقطة ضعف في التقييم المتاح هي نقص الأدلة التفصيلية: لا توجد مراجعات مستقلة موثقة تشرح جودة التنفيذ أو حدود الأنظمة، ولا معلومات كافية عن تنوع المهمات الفعلي. لا يمكن أيضاً تقييم السرد والشخصيات بما يتجاوز الإطار الدعائي، أو الحكم على الصورة والصوت من وصف كتالوجي. أما النيران الصديقة، فعلى الرغم من أنها قد تعزز التعاون، فمن المنطقي أن تجعل التنسيق مطلباً أساسياً؛ لكن المصادر لا تثبت إن كانت تنتج إحباطاً أو توازناً جيداً، لذا لا أقدم ذلك كعيب محقق. تقييمات الجمهور في RAWG تبلغ 4.24 من 5 استناداً إلى 132 صوتاً، وهي إشارة جماهيرية ثانوية فقط، لا بديل عن هذا الحكم التحريري ولا عن مراجعات مستقلة.\n\n## لمن يناسب هذا العمل؟\n\nوفق تصميمها المعلن، تناسب Helldivers 2 من يبحث عن تصويب تعاوني ضمن فريق صغير، ويستمتع بالتواصل والتنسيق واتخاذ قرار مشترك بشأن أسلوب المهمة. وقد تجذب من يفضل أن ترتبط المهمات بحملة جماعية أوسع، أو من يستهويه عالم يخلط الخطاب العسكري بالدعاية السياسية. في المقابل، لا تكفي الأدلة المقدمة للتوصية بها تحديداً لمن يريد تجربة قصصية فردية عميقة، أو لتأكيد ملاءمتها لمن يفضل اللعب المنفرد؛ فالمصادر لا تفصل تلك الجوانب. المقطع الترويجي الرسمي المتاح يحمل عنوان «Secrets Beneath the Sands»، لكن العنوان وحده لا يبرر استنتاج محتوى إضافي أو اعتبار الإعلان تقييماً للعبة.\n\n## الحكم النهائي\n\nHelldivers 2 تملك أساساً تصميمياً واضحاً ومتماسكاً في وصفها: تعاون رباعي، نيران صديقة تفرض الانتباه للفريق، خيارات معلنة لأسلوب المواجهة، وحرب مشتركة تتصل نتائجها بالكواكب والجهد الجماعي. هذا يكفي لحكم إيجابي حذر على الفكرة، ويجعلها مرشحة للاهتمام لدى محبي التصويب التعاوني. لكنه لا يبرر حكماً قاطعاً على السرد المنفذ أو الصورة أو الصوت أو استدامة المحتوى، لأن ملف الأدلة لا يقدم ما يكفي لتلك الأحكام. الدرجات أدناه تقديرات تحريرية محدودة الثقة، لا نتائج تجربة مباشرة؛ ودرجتا الصورة والصوت محايدتان بسبب غياب الشواهد، لا لأن ضعفهما ثبت. التوصية مشروطة بتفضيل اللعب الجماعي، مع التصريح بوضوح بأن التقييم الفني الكامل يحتاج مصادر مستقلة أكثر تفصيلاً.",
+        "scores": {
+          "story": 7.2,
+          "visuals": 6,
+          "sound": 6,
+          "pacing": 7
+        },
+        "pros": [
+          "تصميم تعاوني واضح لفرق يصل عددها إلى أربعة، مع تأكيد صريح أن التنسيق ضروري.",
+          "النيران الصديقة تمنح التعاون وزناً تصميمياً ملموساً في الوصف الرسمي.",
+          "خيارات معلنة للاقتراب من المهام تشمل التسلل والهجوم المباشر وطلب القوة النارية.",
+          "الأسلحة والدروع والاستراتيجيمات تقدم أساساً معلناً لتخصيص أسلوب الفريق.",
+          "ربط إنجاز المهمات والاستيلاء على الكواكب والدفاع عنها بحرب مجرية جماعية."
+        ],
+        "cons": [
+          "المصادر المقدمة لا تكفي لإثبات تنوع المهمات أو استدامة المحتوى على المدى الطويل.",
+          "لا تتوفر أدلة تفصيلية تسمح بتقييم الصورة أو الموسيقى أو المؤثرات أو الأداء الصوتي.",
+          "المعلومات السردية تشرح الإطار الدعائي والعالم، لكنها لا توثق تطور الشخصيات أو الحبكة.",
+          "وصف الإيقاع بأنه سريع ومحموم صادر عن مادة تعريفية، ولا يصاحبه تحليل مستقل لتجربة اللعب.",
+          "التقييم الجماهيري المذكور محدود بـ132 صوتاً ولا يمكن أن يحل محل مراجعات مستقلة مفصلة."
+        ],
+        "title": "HELLDIVERS 2",
+        "type": "game",
+        "sourceId": "game:976564",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/helldivers-2",
+        "sourceRating": 4.24,
+        "sourceRatingScale": 5,
+        "sourceVoteCount": 132,
+        "sourceRatingCheckedAt": "2026-11-29T13:02:03.657Z",
+        "audienceScore": 8.5,
+        "releaseDate": "2024-02-08",
+        "poster": "https://media.rawg.io/media/screenshots/755/7552f856f88b0de1dee040121039b079.jpg",
+        "backdrop": "https://media.rawg.io/media/screenshots/755/7552f856f88b0de1dee040121039b079.jpg",
+        "genres": [
+          "Action"
+        ],
+        "platforms": [
+          "Xbox Series S/X",
+          "PC",
+          "PlayStation 5"
+        ],
+        "cast": [],
+        "crew": [],
+        "tags": [
+          "Action"
+        ],
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/helldivers-2",
+            "extract": "Digital Deluxe Edition Edition includes: ‘DP-53 Savior of the Free’ Armor Set. ‘Will of the People’ Cape. ‘MP-98 Knight’ Weapon. Super Citizen Status. Stratagem Hero Ship Game. ‘Steeled Veterans’ Premium Warbond. About the Game The Galaxy’s Last Line of Offence. Enlist in the Helldivers and join the fight for freedom across a hostile galaxy in a fast, frantic, and ferocious third-person shooter. URGENT BROADCAST – SUPER EARTH ARMED FORCESFreedom. Peace. Democracy. Your Super Earth-born rights. The key pillars of our civilization. Of our very existence. But the war rages on. And everything is once again under threat. Join the greatest military force the galaxy has ever seen and make this a safe and free place to live. BECOME A LEGENDYou will be assembled into squads of up to four Helldivers and assigned strategic missions. Watch each other’s back – friendly fire is an unfortunate certainty of war, but victory without teamwork is impossible. LOADOUTSRain down freedom from above, sneak through enemy territory, or grit your teeth and charge head-first into the jaws of combat. How you deliver liberty is your choice; you’ll have access to a wide array of explosive firepower, life-saving armor and battle-changing stratagems… the jewel in every Helldiver’s arsenal. REQUISITIONSuper Earth recognises your hard work with valuable Requisition. Use it to access different rewards that benefit you, your squad, your destroyer ship and our overall war effort. THREATSEverything on every planet wants you dead. That’s what we’re dealing with. Each enemy has distinct and unpredictable characteristics, tactics, and behavior – but they all fight ferociously and without fear or morality. THE GALACTIC WARCapturing enemy planets, defending against invasions, and completing missions will contribute to our overall effort. This war will be won or lost depending on the actions of everyone involved. We stand together, or we fall apart.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Helldivers_2",
+            "extract": "Helldivers 2 is a 2024 cooperative multiplayer third-person shooter video game developed by Arrowhead Game Studios and published by Sony Interactive Entertainment. The sequel to Helldivers (2015), the game is set in the 22nd century and follows the Helldiver Corps of Super Earth, a division of shock troops dispatched to combat various threats to humanity and to spread managed democracy.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — IGN",
+            "url": "https://www.youtube.com/watch?v=jGd0GJnWYPU",
+            "extract": "Verified public, embeddable promotional trailer: Helldivers 2 - Official 'Secrets Beneath the Sands' Teaser Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "jGd0GJnWYPU",
+        "youtubeVideoTitle": "Helldivers 2 - Official 'Secrets Beneath the Sands' Teaser Trailer",
+        "reviewMode": "review",
+        "score": 6.6
+      },
       "lastError": "groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
-      "resumeStatus": "queued"
+      "resumeStatus": null,
+      "provider": "openai",
+      "tokens": 6037,
+      "articlePath": "src/content/reviews/game-helldivers-2-976564.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-helldivers-2-976564/"
     },
     "game:616688": {
       "key": "game:616688",
@@ -5705,9 +5784,9 @@
       "tokens": 53326
     },
     "2026-11-29": {
-      "articles": 3,
-      "requests": 6,
-      "tokens": 18583
+      "articles": 4,
+      "requests": 8,
+      "tokens": 24620
     }
   },
   "history": [],
