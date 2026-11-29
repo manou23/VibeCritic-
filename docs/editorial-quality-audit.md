@@ -125,7 +125,7 @@
 | `game-world-of-warcraft-123.md` | غير مدقق | — |
 | `movie-a-separation-vibecritic-manual.md` | تحسين بنيوي ومعايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-all-thats-left-of-you-2025-manual-assisted.md` | غير مدقق | — |
-| `movie-amelie-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `movie-amelie-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق الوسائط متبقٍ | 2026-11-29 |
 | `movie-arrival-329865.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-blade-runner-2049-manual.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-city-of-god-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
@@ -148,11 +148,12 @@
 | `movie-the-dark-knight-155.md` | غير مدقق | — |
 | `movie-the-godfather-238.md` | غير مدقق | — |
 | `movie-the-hunger-games-sunrise-on-the-reaping-1300968.md` | غير مدقق | — |
-| `movie-the-lunchbox-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `movie-the-lunchbox-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق الوسائط متبقٍ | 2026-11-29 |
 | `movie-the-prestige-1124.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `movie-the-shawshank-redemption-278.md` | غير مدقق | — |
 | `movie-the-truman-show-manual.md` | غير مدقق | — |
 | `movie-weapons-2025-manual-assisted.md` | غير مدقق | — |
+| `movie-way-of-the-warrior-kid-1280115.md` | تصحيح رابط Apple TV الرسمي؛ بقيت limited بلا درجة | 2026-11-29 |
 | `movie-whiplash-244786.md` | غير مدقق | — |
 | `movie-ا-بنزر-1567605.md` | غير مدقق | — |
 | `movie-ا-فنجرز-ظهور-دكتور-دووم-1003596.md` | غير مدقق | — |
@@ -172,20 +173,20 @@
 | `series-andor-season-2-2025-manual-assisted.md` | غير مدقق | — |
 | `series-better-call-saul-60059.md` | غير مدقق | — |
 | `series-breaking-bad-1396.md` | غير مدقق | — |
-| `series-call-my-agent-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `series-call-my-agent-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق تطابق الوسائط متبقٍ | 2026-11-29 |
 | `series-chernobyl-vibecritic-2026.md` | غير مدقق | — |
 | `series-dark-70523.md` | غير مدقق | — |
-| `series-delhi-crime-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `series-delhi-crime-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق الوسائط متبقٍ | 2026-11-29 |
 | `series-dept-q-2025-manual-assisted.md` | معايرة الدرجة الحسابية؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `series-jimmy-kimmel-live-1489.md` | تحسين منفذ؛ بقيت قراءة limited بلا درجة | 2026-11-29 |
-| `series-kingdom-korean-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `series-kingdom-korean-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق الوسائط متبقٍ | 2026-11-29 |
 | `series-pluribus-2025-manual.md` | غير مدقق | — |
 | `series-severance-manual.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `series-shogun-126308.md` | غير مدقق | — |
 | `series-stick-248830.md` | غير مدقق | — |
 | `series-the-bear-manual.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
 | `series-the-body-291507.md` | غير مدقق | — |
-| `series-the-bridge-bron-vibecritic-manual.md` | تحسين بنيوي؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
+| `series-the-bridge-bron-vibecritic-manual.md` | جيدة تحريرياً؛ تحقق المصدر والوسائط متبقٍ | 2026-11-29 |
 | `series-the-pitt-2025-manual-assisted.md` | غير مدقق | — |
 | `series-the-studio-2025-manual-assisted.md` | غير مدقق | — |
 | `series-the-white-lotus-season-3-2025-manual-assisted.md` | معايرة الدرجة؛ تدقيق المصادر والوسائط متبقٍ | 2026-11-17 |
