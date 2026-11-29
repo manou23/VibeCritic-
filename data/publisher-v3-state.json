@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-29T00:12:50.522Z",
+  "updatedAt": "2026-11-29T00:22:14.189Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5182,6 +5182,83 @@
       "sections": [],
       "article": null,
       "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 99646, Requested 1763. Please try again in 10h8m41.28s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "resumeStatus": "queued"
+    },
+    "game:718135": {
+      "key": "game:718135",
+      "type": "game",
+      "id": "718135",
+      "title": "Palworld",
+      "item": {
+        "type": "game",
+        "id": "718135",
+        "name": "Palworld",
+        "date": "2024-01-19",
+        "popularity": 877,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-11-29T00:22:12.466Z",
+      "updatedAt": "2026-11-29T00:22:14.188Z",
+      "nextAttemptAt": "2026-11-29T01:22:14.188Z",
+      "evidence": {
+        "title": "Palworld",
+        "type": "game",
+        "collectedAt": "2026-11-29T00:22:13.164Z",
+        "sourceId": "game:718135",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/palworld",
+        "overview": "Q. What is this game about? A. Palworld is a game about living a slow life with mysterious creatures \"Pal\" or throwing yourself into life-and-death battles with poachers. You can make Pals fight, breed, help with farming, or work in factories. You can also sell them off or even slaughter them to eat! That however, is forbidden by law. ■ Survival - This world is full of dangers such as food shortages, harsh weather, and illegal poachers. You must be prepared to do anything if you want to survive. You may even need to consume Pals sometimes... ■ Riding and exploration - Fly, swim, dig holes... you can explore all kinds of places on lands, the sea, and in the sky by riding Pals. ■ Building - Do you want to build a pyramid? You can have a large number of Pals work on the construction. Don't worry; labor laws won't be applied to Pals. ■ Life - Make your life more comfortable by collecting a variety of valuable Pals to light fires, generate power, and mine minerals. ■ Farming - Different Pals are good at different things such as sowing, watering, harvesting, or else. Create attractive farms and orchards with your Pals. There are also Pals that can duplicate themselves when they're planted. ■ Factory and Automation - It is essential for automation to let Pals do the manual work. Build a factory and place Pals in it. They will work forever as long as they're fed until the end of their lifetime. ■ Dungeon Exploration - With Pals, you'll be safe in dangerous areas. If you are in danger, you use Pals to cover your escape! They'll give their lives to protect you. ■ Breeding and Heredity - When you breed Pals, they inherit the parents' characteristics. Mix rare species Pals to raise the strongest Pals! ■ Poaching and Crime - Endangered species Pals live in the hunting prohibited area. If you sneak in and catch them, you'll get tons of money! It's only illegal if you get caught. ■ Multiplayer - This game supports multiplayer. Invite your friends to go on an adventure together. Of course, you can battle and trade with other players!",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/palworld",
+            "extract": "Q. What is this game about? A. Palworld is a game about living a slow life with mysterious creatures \"Pal\" or throwing yourself into life-and-death battles with poachers. You can make Pals fight, breed, help with farming, or work in factories. You can also sell them off or even slaughter them to eat! That however, is forbidden by law. ■ Survival - This world is full of dangers such as food shortages, harsh weather, and illegal poachers. You must be prepared to do anything if you want to survive. You may even need to consume Pals sometimes... ■ Riding and exploration - Fly, swim, dig holes... you can explore all kinds of places on lands, the sea, and in the sky by riding Pals. ■ Building - Do you want to build a pyramid? You can have a large number of Pals work on the construction. Don't worry; labor laws won't be applied to Pals. ■ Life - Make your life more comfortable by collecting a variety of valuable Pals to light fires, generate power, and mine minerals. ■ Farming - Different Pals are good at different things such as sowing, watering, harvesting, or else. Create attractive farms and orchards with your Pals. There are also Pals that can duplicate themselves when they're planted. ■ Factory and Automation - It is essential for automation to let Pals do the manual work. Build a factory and place Pals in it. They will work forever as long as they're fed until the end of their lifetime. ■ Dungeon Exploration - With Pals, you'll be safe in dangerous areas. If you are in danger, you use Pals to cover your escape! They'll give their lives to protect you. ■ Breeding and Heredity - When you breed Pals, they inherit the parents' characteristics. Mix rare species Pals to raise the strongest Pals! ■ Poaching and Crime - Endangered species Pals live in the hunting prohibited area. If you sneak in and catch them, you'll get tons of money! It's only illegal if you get caught. ■ Multiplayer - This game supports multiplayer. Invite your friends to go on an adventure together. Of course, you can battle and trade with other players!",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Palworld",
+            "extract": "Palworld is a monster-taming survival game created and published by Japanese developer Pocketpair. It was announced in 2021 and launched through early access for Windows, Xbox One, and Xbox Series X/S in January 2024, and for the PlayStation 5 in September 2024. The game was fully released on July 10, 2026.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — XBOX",
+            "url": "https://www.youtube.com/watch?v=-gDRefbthKM",
+            "extract": "Verified public, embeddable promotional trailer: Palworld 1.0 Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 153 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "-gDRefbthKM",
+        "youtubeVideoTitle": "Palworld 1.0 Launch Trailer",
+        "youtubeChannel": "XBOX",
+        "releaseDate": "2024-01-19",
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG",
+          "Indie"
+        ],
+        "platforms": [
+          "PlayStation 5",
+          "Xbox Series S/X",
+          "PC"
+        ],
+        "developers": [
+          "Pocketpair"
+        ],
+        "rating": 3.6,
+        "ratingScale": 5,
+        "votes": 153,
+        "poster": "https://media.rawg.io/media/games/4e9/4e9c951414c732923fa72d5b1da49402.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 99624, Requested 2259. Please try again in 13h33m27.36s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": "queued"
     }
   },
