@@ -52,7 +52,7 @@ tags:
 genres:
   - "دراما"
   - "سيرة ذاتية"
-sourceName: "Rotten Tomatoes"
+sourceName: "Rotten Tomatoes / RogerEbert.com / The Guardian / TheWrap / Time Out / Amazon MGM"
 sourceId: "i-play-rocky-2026"
 sourceUrl: "https://www.rottentomatoes.com/m/i_play_rocky"
 aiGenerated: true
@@ -101,6 +101,10 @@ editorialWorkflow: "manual-assisted"
 
 من حيث الإيقاع، يبدو النصف الأول أكثر حيوية لأنه يركز على العقبات والقرارات والمخاطرة. أما النصف الثاني فيصبح أكثر اعتماداً على استدعاء محطات يعرفها محبو الفيلم الأصلي، وهو ما يفسر لماذا قد يشعر بعض المشاهدين أن الحكاية تفقد شيئاً من حدتها قرب النهاية.
 
+## الاستقبال النقدي: إجماع إيجابي مع تحفظات واضحة
+
+حتى 30 نوفمبر 2026، تعرض Rotten Tomatoes نسبة 90% من 213 مراجعة نقدية، بمتوسط 7.6/10، مقابل 98% من أكثر من 1,000 تقييم جمهور موثق. لكن النسبة الإيجابية لا تعني غياب الاختلاف: رأى RogerEbert.com أن النصف الأول أكثر حيوية وأن الجزء الثاني يميل إلى استعادة لحظات Rocky المعروفة، بينما انتقدت The Guardian اعتماد الفيلم على خدمة المعجبين وضعف العمق العاطفي، وذهبت TheWrap إلى أن الحكاية تفتقر إلى الشغف، ولاحظت Time Out أن الإخراج والصورة لا يضيفان كثيراً من المخاطرة الأسلوبية. هذا التباين يفسر لماذا يمكن الاستمتاع بأداء إيبوليتو وتفاصيل الكواليس مع التحفظ على استقلال الفيلم عن الأصل.
+
 ## لمن يناسب الفيلم؟
 
 سيكون **I Play Rocky** أكثر إمتاعاً لمن يحب أفلام السيرة الذاتية وقصص صناعة السينما، ولمن يعرف Rocky ويريد رؤية الظروف التي سبقت ولادته. كما أن أداء إيبوليتو يمنح العمل سبباً مستقلاً للمشاهدة حتى لمن لا يتابع كل تفاصيل تاريخ هوليوود.
@@ -131,4 +135,7 @@ editorialWorkflow: "manual-assisted"
 - [RogerEbert.com – مراجعة Brian Tallerico](https://www.rogerebert.com/reviews/i-play-rocky-peter-farrelly-movie-review-2026)
 - [Amazon MGM Studios – معلومات الفيلم وموعد الإصدار](https://www.aboutamazon.com/news/entertainment/i-play-rocky-trailer-cast-release-date-amazon-mgm-studios)
 - [AFI Fest – بيانات الفيلم والطاقم](https://fest.afi.com/2026/red-carpet-premieres-2026/i-play-rocky/)
+- [The Guardian – مراجعة I Play Rocky](https://www.theguardian.com/film/2026/sep/13/i-play-rocky-review-stallone-biopic): قراءة نقدية ترى أن الفيلم يتحول إلى استعادة حنينية مع عمق عاطفي محدود.
+- [TheWrap – مراجعة I Play Rocky](https://www.thewrap.com/creative-content/movies/i-play-rocky-review-sylvester-stallone/): رأي نقدي أكثر تحفظاً بشأن الشغف والبناء البصري.
+- [Time Out – مراجعة I Play Rocky](https://www.timeout.com/movies/i-play-rocky-review-2026): نقد للإخراج المسطح والاعتماد على استدعاء الفيلم الأصلي.
 - [الإعلان الرسمي – Amazon MGM Studios](https://www.youtube.com/watch?v=V_g_Ut0jO-0)
