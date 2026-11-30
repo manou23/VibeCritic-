@@ -59,7 +59,7 @@ youtubeVideoTitle: "Official Trailer"
 
 ## استقبال النقاد والسياق الخارجي
 
-حتى 30 نوفمبر 2026، تسجل صفحة الموسم الأول في Rotten Tomatoes نسبة 94% من 89 مراجعة نقدية، بمتوسط 8.6/10، مقابل 88% من أكثر من 1,000 تقييم جمهور موثق. وعلى Metacritic يبلغ المتوسط 78/100 استناداً إلى 32 مراجعة نقدية. هذه مؤشرات خارجية مستقلة وليست درجة VibeCritic؛ ويظل تقييم الموقع 8.4/10 مبنياً على محاوره التحريرية، لا على تحويل النسب المئوية إلى درجة مباشرة.
+حتى 30 نوفمبر 2026، تسجل صفحة الموسم الأول في Rotten Tomatoes نسبة 94% من 89 مراجعة نقدية، بمتوسط 8.6/10، مقابل 88% من أكثر من 1,000 تقييم جمهور موثق. وعلى Metacritic يبلغ المتوسط 78 من 100 استناداً إلى 32 مراجعة نقدية. هذه مؤشرات خارجية مستقلة وليست درجة VibeCritic؛ ويظل تقييم الموقع 8.4/10 مبنياً على محاوره التحريرية، لا على تحويل النسب المئوية إلى درجة مباشرة.
 
 ## الحكم النهائي
 
@@ -71,4 +71,4 @@ youtubeVideoTitle: "Official Trailer"
 - [The Guardian — The Pitt Review](https://www.theguardian.com/tv-and-radio/2025/jan/09/the-pitt-review-noah-wyle): مراجعة نقدية لبنية الوقت الحقيقي والواقعية والتمثيل.
 - [The Guardian — What the Doctor Ordered](https://www.theguardian.com/tv-and-radio/2025/apr/10/the-pitt-tv-show-of-the-moment): تحليل طريقة تصوير ضغط قسم الطوارئ وحدود البناء الزمني.
 - [Rotten Tomatoes — The Pitt Season 1](https://www.rottentomatoes.com/tv/the_pitt/s01): 94% من 89 مراجعة نقدية و88% من أكثر من 1,000 تقييم جمهور موثق (تم التحقق في 30 نوفمبر 2026).
-- [Metacritic — The Pitt Season 1](https://www.metacritic.com/tv/the-pitt/season-1/): متوسط نقدي 78/100 من 32 مراجعة.
+- [Metacritic — The Pitt Season 1](https://www.metacritic.com/tv/the-pitt/season-1/): متوسط نقدي 78 من 100 من 32 مراجعة.
