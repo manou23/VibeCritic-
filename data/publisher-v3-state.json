@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-30T10:16:30.319Z",
+  "updatedAt": "2026-11-30T13:17:03.193Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5244,153 +5244,273 @@
         "popularity": 41.6438,
         "source": "TMDB"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-30T10:15:58.829Z",
-      "updatedAt": "2026-11-30T10:16:30.319Z",
+      "updatedAt": "2026-11-30T13:16:06.763Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Dan Da Dan",
-        "type": "series",
-        "collectedAt": "2026-11-30T10:15:59.292Z",
-        "sourceId": "series:240411",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/tv/240411",
-        "overview": "In a bet to prove whether ghosts or aliens exist, two high schoolers face terrifying paranormal threats, gain superpowers and maybe even fall in love?!",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/tv/240411",
-            "extract": "In a bet to prove whether ghosts or aliens exist, two high schoolers face terrifying paranormal threats, gain superpowers and maybe even fall in love?!",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Dandadan",
-            "extract": "Dandadan (ダンダダン), also written as Dan Da Dan, is a Japanese web manga series written and illustrated by Yukinobu Tatsu. It has been serialized in Shueisha's Shōnen Jump+ app and website since April 2021, with its chapters collected in 26 tankōbon volumes as of November 2026. The series follows two teenagers with supernatural powers fighting yōkai and aliens with help from multiple allies.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Netflix Anime",
-            "url": "https://www.youtube.com/watch?v=BZWWBM9bi2g",
-            "extract": "Verified public, embeddable promotional trailer: DAN DA DAN Season 2 | Official Trailer 3 | Netflix Anime",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 997 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "BZWWBM9bi2g",
-        "youtubeVideoTitle": "DAN DA DAN Season 2 | Official Trailer 3 | Netflix Anime",
-        "youtubeChannel": "Netflix Anime",
-        "releaseDate": "2024-10-04",
-        "genres": [
-          "Animation",
-          "Action & Adventure",
-          "Comedy",
-          "Sci-Fi & Fantasy"
-        ],
-        "platforms": [],
-        "cast": [
-          "Shion Wakayama",
-          "Natsuki Hanae",
-          "Mayumi Tanaka",
-          "Nana Mizuki"
-        ],
-        "crew": [],
-        "rating": 8.52,
-        "ratingScale": 10,
-        "votes": 997,
-        "poster": "https://image.tmdb.org/t/p/w780/6qfZAOEUFIrbUH3JvePclx1nXzz.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/uNTrRKIOyKYISthoeizghtXPEOK.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Dan Da Dan: فرضية آسرة، وحكم فني تحدّه الأدلة المتاحة",
-        "summary": "يملك Dan Da Dan نقطة انطلاق واضحة التميّز: مراهقان يختبران وجود الأشباح والكائنات الفضائية، ثم يجدان نفسيهما أمام تهديدات خارقة للطبيعة وقدرات جديدة واحتمال علاقة عاطفية. وتضيف بيانات العمل تصنيفات الحركة والكوميديا والخيال العلمي والفانتازيا، فيما يوسّع وصف المانغا الإطار ليشمل اليوكاي والكائنات الفضائية وحلفاء متعددين. هذه عناصر تمنح المشروع هوية هجينة واعدة، لكنها لا تكفي وحدها لإثبات نجاح التنفيذ. لذلك يظل الحكم هنا متحفّظاً: الفكرة أقوى ما يمكن تقييمه من الملف، أما جودة التحريك والصوت والإيقاع والأداء فلا توفر المواد الموثقة وصفاً مستقلاً كافياً للحسم فيها.",
-        "verdict": "يمتلك Dan Da Dan أساساً سردياً يسهل تمييزه: خلاف حول الأشباح والكائنات الفضائية يتحول إلى مواجهة خارقة تجمع مراهقين وقدرات جديدة واحتمالاً عاطفياً. كما أن امتداد العالم، وفق وصف المانغا المتاح، إلى اليوكاي والكائنات الفضائية وحلفاء آخرين يفتح مجالاً للتنوع. لكن الفكرة والبيانات التعريفية لا تثبت وحدها أن المسلسل يحقق توازناً ناجحاً بين الكوميديا والحركة والرومانسية، ولا تسمح بتقييم الصورة والصوت والإيقاع أو أداء الممثلين بثقة. لذا فالدرجة النهائية تعكس وعد الفرضية مع تحفظ جوهري على محدودية الأدلة، لا ادعاء مشاهدة مباشرة ولا انتقاصاً من جودة غير موثقة. يناسب العمل مبدئياً من ينجذب إلى المزج بين الخيال العلمي والخوارق والكوميديا، مع إبقاء الحكم على التنفيذ الفني مفتوحاً إلى أن تتاح مصادر تحليلية مستقلة أوسع.",
-        "body": "## مقدمة وسياق العمل\n\nتُقدَّم Dan Da Dan في البيانات المتاحة بوصفها سلسلة أنمي من تصنيفات الرسوم المتحركة والحركة والمغامرة والكوميديا والخيال العلمي والفانتازيا، ويُذكر تاريخ 4 أكتوبر 2024 ضمن بياناتها. لكن الملف لا يحدد عدد الحلقات، ولا يشرح بدقة نطاق الموسم الذي ينطبق عليه هذا التاريخ. لذلك ينبغي عدم دمج معلومات المواسم في حكم واحد بلا سند. المقطع الرسمي الموثق يحمل عنوان الإعلان التشويقي الثالث للموسم الثاني، وهو يثبت وجود مادة ترويجية رسمية لذلك الموسم، لا تفاصيل محتواها ولا مستوى إنتاجها. هذه مراجعة تحريرية مبنية على المعلومات الموثقة هنا، لا شهادة مشاهدة مباشرة.\n\n## الفكرة والقصة أو التجربة\n\nالمحور القصصي الموثق بسيط ومثمر: مراهقان يدخلان رهاناً لإثبات وجود الأشباح أو الكائنات الفضائية، ثم يواجهان تهديدات خارقة ويكتسبان قوى، مع احتمال نشوء علاقة عاطفية بينهما. قوة البناء تكمن في أنه لا يكتفي بتقديم خصم غامض، بل يجعل اختلاف الاعتقاد بين الشخصيتين نقطة انطلاق للصراع. وهذا يتيح، على مستوى الفكرة، جمع التوتر بين المألوف والمجهول مع مادة كوميدية وعاطفية. إلا أن الملخص لا يحدد طبيعة الرهان أو مسار المواجهات أو مقدار تطور العلاقة؛ لذا لا يصح تحويل إمكانات الفرضية إلى ادعاءات عن أحداث بعينها أو نجاح الحبكة فعلياً.\n\n## السرد والشخصيات أو تصميم اللعب\n\nالعمل مسلسل سردي، وليس لعبة؛ ومن ثم لا ينطبق عليه تقييم تصميم اللعب أو آلياته. وما يمكن قوله عن الشخصيات محصور في أن مركز الحكاية مراهقان، وأن رابطهما يبدأ من اختلافهما حول وجود الظواهر الخارقة، ثم يتسع إلى مواجهة مشتركة واكتساب قدرات. هذه العلاقة تمنح السرد أساساً للتقابل والتعاون، لكنها لا تكشف وحدها عمق الشخصيتين أو صدق تطورهما أو تمايز أصواتهما. ويذكر وصف المانغا أن هناك حلفاء متعددين يقاتلون اليوكاي والكائنات الفضائية معهما؛ إلا أن ذلك لا يحدد أدوارهم في الأنمي أو طريقة تقديمهم. لذلك يظل تقييم كتابة الشخصيات جزئياً، لا حكماً نهائياً على أدائها الدرامي.\n\n## الإخراج والجوانب الفنية\n\nلا تتضمن الأدلة اسم مخرج أو استوديو أو معلومات إنتاجية تفصيلية، ولا تقديماً نقدياً مستقلاً يصف قرارات الإخراج. وعليه، لا يمكن نسبة أسلوب إخراجي محدد إلى العمل أو الجزم بكيفية تنظيمه للمشاهد والحركة. كذلك، وجود إعلان رسمي للموسم الثاني لا يتيح وحده استنتاج مستوى الإخراج؛ فتوثيق الإعلان يثبت مصدره وعنوانه فحسب، ولا يغني عن تحليل مادته أو مقارنتها بالحلقات. من الناحية التحريرية، هذه فجوة مهمة لأن الفكرة الهجينة تعتمد غالباً على وضوح الانتقال بين نبراتها، لكن احتمال الحاجة إلى هذا التوازن ليس دليلاً على أن المسلسل حققه أو أخفق فيه. التقييم هنا يمتنع عن اختلاق تفصيل فني غير مسند.\n\n## الصورة والهوية البصرية\n\nالمصدر يعرّف العمل على أنه أنمي، ويورد ملصقاً وصورة خلفية، لكنه لا يقدم وصفاً موثقاً للتحريك أو تصميم الشخصيات أو الألوان أو المؤثرات. كما أن عنوان المقطع الترويجي وحده لا يسمح بالحكم على ما يظهر فيه، لذلك لا يمكن تقديم تحليل بصري مزعوم له. ما يمكن استخلاصه بحذر هو أن مادة القصة تجمع ظواهر خارقة وكائنات فضائية، وهي عناصر تتيح إمكانات بصرية متنوعة؛ وهذه ملاحظة عن طبيعة الفرضية، لا مديحاً لجودة تنفيذها. تظل أسئلة ثبات التحريك، ووضوح الحركة، وتميز الهوية الفنية بلا إجابة في ملف الأدلة. ولهذا لا تُمنح الصورة درجة مرتفعة على أساس توقعات النوع، ولا يوصف قصورها كحقيقة.\n\n## الصوت والموسيقى والأداء\n\nيسجل الملف أسماء مؤدين هم شيون واكاياما، وناتسوكي هاناي، ومايومي تاناكا، ونانا ميزوكي، لكنه لا يربط كل اسم بشخصية محددة ولا يصف الأداء الصوتي أو الموسيقى أو المكساج. وجود أسماء معروفة في قائمة الطاقم لا يكفي دليلاً على نجاح الأداء، كما أن غياب بيانات الموسيقى لا يثبت ضعفها. لذلك لا يصح اختراع مشاهد صوتية أو الإشادة بتعبير انفعالي لم تتضمنه المصادر. من الممكن فقط القول إن الأداء الصوتي عنصر جوهري في أنمي يعتمد على شخصيات مراهقة ومواقف خارقة وكوميدية؛ أما ما إذا كان يميز هذه السلسلة أو يحقق اتساقاً بين نبراتها، فلا يمكن حسمه بهذه المادة. الدرجة هنا تعبر عن تقييم حذر محدود، لا عن فحص سمعي مباشر.\n\n## الإيقاع والبناء وتنوع المحتوى\n\nتضع التصنيفات المسجلة العمل عند تقاطع الحركة والمغامرة والكوميديا والخيال العلمي والفانتازيا، ويضيف ملخص القصة احتمال الرومانسية. كما يشير وصف المانغا إلى تعدد المواجهات بين اليوكاي والكائنات الفضائية ووجود حلفاء. هذه المكونات تمنح البناء، من حيث التصميم المفهومي، أكثر من مسار محتمل: صراع بين الشخصيتين، تهديدات خارقة، وتوسع في دائرة الشخصيات. لكنها لا تخبرنا كيف تتوزع هذه العناصر على الحلقات، أو إن كان الانتقال بينها سلساً، أو إن كان التنوع ينتج تصاعداً متماسكاً بدلاً من التشتت. لا توجد في الملف تفاصيل عن عدد الحلقات أو طولها أو استقبال مستقل للإيقاع؛ لذا يكون الحكم على الوتيرة أقل ثقة من الحكم على تنوع الفرضية.\n\n## نقاط القوة\n\nأوضح نقاط القوة المدعومة هي قابلية الفرضية للتميّز: الرهان حول الأشباح والكائنات الفضائية يمنح العلاقة بين بطلي الحكاية محركاً محدداً، بدلاً من الاكتفاء بتقديم عالم خارق بلا مدخل شخصي. كذلك يتيح اجتماع القدرات الجديدة والتهديدات الخارجية انتقالاً مفهوماً من الجدل إلى التعاون، فيما يضيف احتمال الرومانسية بعداً آخر إلى العلاقة المركزية من دون أن يثبت الملخص كيف يُنفذ. وتوسّع الإشارات إلى اليوكاي والكائنات الفضائية والحلفاء نطاق العالم الموصوف في المانغا. أخيراً، تنوع التصنيفات الرسمية يحدد بوضوح طموح العمل الهجين. هذه مكامن قوة في الفكرة والإطار، لا ادعاء بأن كل عنصر نجح على الشاشة.\n\n## نقاط الضعف\n\nأبرز قيد في التقييم أن الملف لا يوفر تحليلاً مستقلاً للحلقات أو شهادات مفصلة عن جودة التنفيذ، ما يجعل الحكم على جوانب أساسية ناقصاً. كما أن الملخص يختزل القصة في فرضية جذابة من دون بيان كيفية تطور الصراع أو الشخصيات؛ لذا لا يمكن إثبات أن الوعد الأولي يتحول إلى سرد متماسك. وتظل الصورة والصوت والإيقاع غير موصوفة بما يكفي لتمييز نقاط تفوقها أو إخفاقها. هذه ليست عيوباً مؤكدة في المسلسل، بل حدود موثقة في الأدلة المتاحة، ويجب ألا تُعرض بوصفها مشكلات تقنية أو فنية ثبت وقوعها. أما متوسط TMDB البالغ 8.52 من 10، استناداً إلى 997 صوتاً، فهو مؤشر جمهور ثانوي فقط، لا بديل عن التقييم التحريري.\n\n## لمن يناسب هذا العمل؟\n\nوفق وصفه وتصنيفاته، قد يناسب المسلسل من يبحث عن قصة تجمع المراهقين والظواهر الخارقة والكائنات الفضائية، ولا يمانع مزج الحركة بالكوميديا والخيال العلمي والفانتازيا. وقد تجذب نقطة الانطلاق مناظرات الاعتقاد والتعاون بين شخصيتين مختلفتين من يفضّل أن تنبثق المواجهة من علاقة مركزية، لا من عالم قتالي منفصل عن الشخصيات. لكن لا ينبغي تقديم هذه التوصية كضمان لنجاح الرومانسية أو خفة الكوميديا أو جودة مشاهد الحركة؛ فالمصادر لا توثق هذه النتائج. من يريد قراراً مبنياً على جودة التحريك أو الموسيقى أو الإيقاع تحديداً يحتاج إلى مراجعات مستقلة أكثر تفصيلاً من ملف البيانات المتاح.\n\n## الحكم النهائي\n\nيستحق Dan Da Dan اهتماماً أولياً بسبب فرضيته المحددة وتداخل محاورها: خلاف حول حقيقة الخوارق، تهديدات فعلية، قدرات جديدة، وإمكان تطور علاقة بين البطلين. ويضيف وصف المانغا اتساعاً في القوى والشخصيات، بينما تؤكد البيانات الرسمية هوية العمل متعددة الأنواع ووجود إعلان للموسم الثاني. لكن هذه المعطيات لا تكفي لتزكية التنفيذ الفني أو السردي الكامل. لذلك فالحكم إيجابي بحذر على مستوى المفهوم، ومتحفظ على مستوى الإنجاز الذي لا تصفه الأدلة. التوصية مناسبة لمحبي هذا المزج، مع التنبيه إلى أن جوانب الصورة والصوت والإيقاع تحتاج إلى مصادر مشاهدة وتحليل مستقلة قبل إصدار حكم واثق عليها.",
-        "scores": {
-          "story": 7.2,
-          "visuals": 6.5,
-          "sound": 6.5,
-          "pacing": 6.5
-        },
-        "pros": [
-          "فرضية واضحة تجمع رهاناً حول الأشباح والكائنات الفضائية بمواجهة تهديدات خارقة.",
-          "العلاقة بين مراهقين مختلفين في الاعتقاد تمنح الصراع مدخلاً شخصياً قابلاً للتطور.",
-          "وجود قدرات جديدة واحتمال عاطفي يوسعان نطاق الفكرة إلى ما يتجاوز مواجهة الخطر وحدها.",
-          "وصف المانغا يشير إلى عالم يضم اليوكاي والكائنات الفضائية وحلفاء متعددين، بما يدعم تنوعاً مفاهيمياً."
-        ],
-        "cons": [
-          "المصادر لا تقدم تفاصيل كافية عن تطور الحبكة أو عمق الشخصيات لإثبات نجاح التنفيذ السردي.",
-          "لا توجد أدلة وصفية مستقلة تسمح بتقييم التحريك أو الهوية البصرية بثقة.",
-          "قائمة المؤدين لا تتضمن معلومات عن جودة الأداء أو الموسيقى أو تصميم الصوت.",
-          "لا يتوفر وصف لبناء الحلقات أو وتيرة الأحداث، ما يحد من الحكم على الإيقاع."
-        ],
-        "title": "Dan Da Dan",
-        "type": "series",
-        "sourceId": "series:240411",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/tv/240411",
-        "sourceRating": 8.52,
-        "sourceRatingScale": 10,
-        "sourceVoteCount": 997,
-        "sourceRatingCheckedAt": "2026-11-30T10:15:59.292Z",
-        "audienceScore": 8.5,
-        "releaseDate": "2024-10-04",
-        "poster": "https://image.tmdb.org/t/p/w780/6qfZAOEUFIrbUH3JvePclx1nXzz.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/uNTrRKIOyKYISthoeizghtXPEOK.jpg",
-        "genres": [
-          "Animation",
-          "Action & Adventure",
-          "Comedy",
-          "Sci-Fi & Fantasy"
-        ],
-        "platforms": [],
-        "cast": [
-          "Shion Wakayama",
-          "Natsuki Hanae",
-          "Mayumi Tanaka",
-          "Nana Mizuki"
-        ],
-        "crew": [],
-        "tags": [
-          "Animation",
-          "Action & Adventure",
-          "Comedy",
-          "Sci-Fi & Fantasy"
-        ],
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/tv/240411",
-            "extract": "In a bet to prove whether ghosts or aliens exist, two high schoolers face terrifying paranormal threats, gain superpowers and maybe even fall in love?!",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Dandadan",
-            "extract": "Dandadan (ダンダダン), also written as Dan Da Dan, is a Japanese web manga series written and illustrated by Yukinobu Tatsu. It has been serialized in Shueisha's Shōnen Jump+ app and website since April 2021, with its chapters collected in 26 tankōbon volumes as of November 2026. The series follows two teenagers with supernatural powers fighting yōkai and aliens with help from multiple allies.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Netflix Anime",
-            "url": "https://www.youtube.com/watch?v=BZWWBM9bi2g",
-            "extract": "Verified public, embeddable promotional trailer: DAN DA DAN Season 2 | Official Trailer 3 | Netflix Anime",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "BZWWBM9bi2g",
-        "youtubeVideoTitle": "DAN DA DAN Season 2 | Official Trailer 3 | Netflix Anime",
-        "reviewMode": "review",
-        "score": 6.7
-      },
+      "article": null,
       "lastError": null,
       "provider": "openai",
       "tokens": 5146,
       "articlePath": "src/content/reviews/series-dan-da-dan-240411.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/series-dan-da-dan-240411/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/series-dan-da-dan-240411/",
+      "publishedAt": "2026-11-30T13:16:06.762Z"
+    },
+    "movie:1570488": {
+      "key": "movie:1570488",
+      "type": "movie",
+      "id": "1570488",
+      "title": "A Dog's Perfect Christmas",
+      "item": {
+        "type": "movie",
+        "id": "1570488",
+        "name": "A Dog's Perfect Christmas",
+        "date": "2026-11-04",
+        "preview": false,
+        "popularity": 46.6095,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-11-30T13:16:11.530Z",
+      "updatedAt": "2026-11-30T13:16:12.115Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "A Dog's Perfect Christmas",
+        "type": "movie",
+        "collectedAt": "2026-11-30T13:16:12.115Z",
+        "sourceId": "movie:1570488",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1570488",
+        "overview": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1570488",
+            "extract": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/A_Dog's_Perfect_Christmas",
+            "extract": "A Dog's Perfect Christmas is a 2026 Christmas film based on the novel of the same name by W. Bruce Cameron. The film stars Dennis Quaid, Milo Ventimiglia, Brooke Lena Johnson, Jennifer Tilly and Mary Steenburgen.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Netflix Philippines",
+            "url": "https://www.youtube.com/watch?v=x8gZXE4QxXA",
+            "extract": "Verified public, embeddable promotional trailer: A Dog’s Perfect Christmas | Official Trailer | Netflix Philippines",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Available evidence does not include a sufficiently supported audience rating (minimum 100 votes) or independent hands-on evidence.",
+        "youtubeVideoId": "x8gZXE4QxXA",
+        "youtubeVideoTitle": "A Dog’s Perfect Christmas | Official Trailer | Netflix Philippines",
+        "youtubeChannel": "Netflix Philippines",
+        "releaseDate": "2026-11-04",
+        "genres": [
+          "Comedy",
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Dennis Quaid",
+          "Milo Ventimiglia",
+          "Brooke Lena Johnson",
+          "Kathleen Rose Perkins",
+          "Jennifer Tilly",
+          "Thomas Haden Church",
+          "Mary Steenburgen",
+          "Ethan Loomis"
+        ],
+        "crew": [
+          "Cathryn Michon"
+        ],
+        "rating": 6.989,
+        "ratingScale": 10,
+        "votes": 95,
+        "poster": "https://image.tmdb.org/t/p/w780/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "movie:1291595": {
+      "key": "movie:1291595",
+      "type": "movie",
+      "id": "1291595",
+      "title": "Insidious: Out of the Further",
+      "item": {
+        "type": "movie",
+        "id": "1291595",
+        "name": "Insidious: Out of the Further",
+        "date": "2026-08-19",
+        "preview": false,
+        "popularity": 44.7181,
+        "source": "TMDB"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-11-30T13:16:14.415Z",
+      "updatedAt": "2026-11-30T13:17:03.193Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Insidious: Out of the Further",
+        "type": "movie",
+        "collectedAt": "2026-11-30T13:16:14.871Z",
+        "sourceId": "movie:1291595",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1291595",
+        "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1291595",
+            "extract": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Insidious%3A_Out_of_the_Further",
+            "extract": "Insidious: Out of the Further is a 2026 American supernatural horror film written and directed by Jacob Chase from a screen story he wrote with David Leslie Johnson-McGoldrick. It serves as a sequel to Insidious: The Red Door (2023) and is the sixth installment in the Insidious franchise. In the film, a young woman who can interact with and bring spirits to the mortal world is soon haunted by malevolent forces. It stars Amelia Eve, Brandon Perea, and Maisie Richardson-Sellers, with Lin Shaye reprising her role from the previous films.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Sony Pictures Canada",
+            "url": "https://www.youtube.com/watch?v=fvoTr3AxhsY",
+            "extract": "Verified public, embeddable promotional trailer: INSIDIOUS: OUT OF THE FURTHER - OFFICIAL TRAILER",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 1131 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "fvoTr3AxhsY",
+        "youtubeVideoTitle": "INSIDIOUS: OUT OF THE FURTHER - OFFICIAL TRAILER",
+        "youtubeChannel": "Sony Pictures Canada",
+        "releaseDate": "2026-08-19",
+        "genres": [
+          "Horror",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Amelia Eve",
+          "Island Austin",
+          "Brandon Perea",
+          "Lin Shaye",
+          "Maisie Richardson-Sellers",
+          "Sam Spruell",
+          "Joseph Lopez",
+          "Robina Beard"
+        ],
+        "crew": [
+          "Jacob Chase"
+        ],
+        "rating": 7.639,
+        "ratingScale": 10,
+        "votes": 1131,
+        "poster": "https://image.tmdb.org/t/p/w780/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg"
+      },
+      "sections": [],
+      "article": {
+        "headline": "Insidious: Out of the Further — فكرة رعب واعدة، وحكم تحدّه فجوات التوثيق",
+        "summary": "يقدّم Insidious: Out of the Further مدخلاً جديداً إلى سلسلة الرعب عبر جيمّا، أمّ شابة تعود إلى منزل طفولتها وتكتشف قدرتها على دخول «العالم الآخر» وإحضار ما يسكنه إلى الواقع. هذه الفكرة تمنح الفيلم خطراً واضحاً يتجاوز مجرد العبور إلى فضاء مخيف، وتصلح أساساً لصراع بين حماية الأسرة وفتح باب لا يمكن ضبط عواقبه. لكن الأدلة المتاحة لا تكشف تفاصيل تطور الحبكة أو بناء الشخصيات أو التنفيذ الفني، لذلك لا يصح تحويل إمكانات الفرضية إلى مديح أو ذمّ لنتيجة لم توثقها المصادر. المحصلة حكم تحريري حذر: اهتمام مبرر بالفكرة وبموقع الفيلم في السلسلة، مع تحفظ جوهري على تقييم عناصره التنفيذية.",
+        "verdict": "يملك Insidious: Out of the Further فرضية رعب محددة وسهلة الفهم: أم تعود إلى بيت نشأتها، وتكتشف أن صلتها بالعالم الآخر لا تتيح لها دخوله فحسب، بل تسمح أيضاً بعبور كائناته إلى عالم الأحياء. هذه نقطة انطلاق قابلة لإنتاج توتر ذي رهانات شخصية، ويعززها موقع الفيلم بوصفه تكملة للجزء السابق وفصلاً سادساً في سلسلة قائمة. مع ذلك، لا تتوافر في ملف الأدلة معلومات كافية للحكم على ما إذا كان السيناريو يحقق هذه الإمكانات، أو على جودة الصورة والصوت والإيقاع والأداء. لذلك تمثل الدرجات تقديراً تحريرياً حذراً لما يمكن الاستدلال عليه، لا ادعاءً بتجربة مشاهدة مباشرة ولا حكماً قاطعاً على جودة التنفيذ. أوصي به مبدئياً لمحبي السلسلة والرعب الخارق المهتمين بهذه الفرضية، مع التحفظ بأن الملف لا يتيح توصية أقوى مبنية على تفاصيل فنية موثقة.",
+        "body": "## مقدمة وسياق العمل\nInsidious: Out of the Further فيلم رعب وإثارة خارقة للطبيعة صدر، وفق بيانات TMDB الواردة في ملف الأدلة، في 19 أغسطس 2026. وتصفه مادة ويكيبيديا بأنه الجزء السادس من سلسلة Insidious وتكملة لـ Insidious: The Red Door الصادر عام 2023. هذه معلومات مهمة لتحديد موقعه، لكنها لا تكفي وحدها لإثبات أن الفيلم يواصل عناصر بعينها من الأجزاء السابقة أو ينجح في تطويرها. لذلك تتعامل هذه المراجعة مع صلته بالسلسلة بوصفها سياقاً معلناً، لا بديلاً عن تحليل مشاهد أو تفاصيل حبكة غير متاحة. كما أن المادة الرسمية المؤكدة هنا تقتصر على وجود إعلان ترويجي منشور عبر قناة Sony Pictures Canada؛ لا يتيح ملف الأدلة وصف محتواه مشهداً بمشهد، ولا يصلح وحده شاهداً على جودة الفيلم النهائي.\n\nهذه مراجعة تحريرية نهائية مبنية على المعلومات الموثقة المتاحة، وليست شهادة مشاهدة مباشرة. والتمييز بين الأمرين ضروري خصوصاً في عمل يعتمد نوعه على التوتر والصورة والصوت: يمكن تقييم الفرضية والبيانات الإنتاجية، لكن لا يمكن الجزم بفاعلية لحظة رعب أو أداء ممثل من قائمة أسماء فقط. لا يورد الملف مراجعات نقدية مستقلة مفصلة أو بيانات عن عناصر التنفيذ، ولذلك سيكون الادعاء بأن مصادره تكفي لإصدار حكم شامل مضللاً. الحكم هنا واضح بشأن ما تثبته المادة، ومتحفظ بشأن ما لا تثبته.\n\n## الفكرة والقصة أو التجربة\nتدور الفرضية حول جيمّا، أم شابة تربي ابنتها في المنزل الذي نشأت فيه، وتكتشف أنها تستطيع السفر إلى «العالم الآخر» وأن لديها قدرة على إحضار ما يعيش هناك إلى العالم الواقعي. هذه هي التفاصيل القصصية التي يؤكدها ملخص TMDB؛ أما طبيعة الكائنات، وظروف الاكتشاف، ومسار المواجهة، فلا يحددها الملف. وعلى مستوى الفكرة، ثمة تصعيد مفهوم في القاعدة الدرامية: الخطر لا يقتصر على أن تعبر البطلة إلى مكان مهدد، بل يتصل بإمكان انتقال التهديد إلى محيطها. وهذا يفتح مجالاً لصراع يتداخل فيه الفضول أو القدرة مع مسؤولية الأم تجاه ابنتها.\n\nلكن ذلك يظل إمكاناً كامناً في الفرضية، لا نتيجة مثبتة في كتابة الفيلم. لا نعرف هل تستخدم القصة القدرة بقواعد واضحة، أو هل تتركها غامضة خدمةً للرعب، ولا نعرف مقدار حضور علاقة جيمّا بابنتها في الأحداث. ومن ثم لا يصح وصف الحبكة بأنها مبتكرة في تنفيذها أو مؤثرة عاطفياً استناداً إلى الملخص وحده. الأنسب هو القول إن نقطة الانطلاق تجمع مكاناً ذا صلة بماضي البطلة، ورابطة أسرية، وحداً فائقاً للطبيعة تتجاوزه الأشياء والكائنات. إنها أدوات مناسبة لنوع الفيلم، لكن جودتها النهائية رهينة بناء لا تكشفه المصادر.\n\n## السرد والشخصيات أو تصميم اللعب\nلأن العمل فيلم، فإن السؤال النقدي هنا يتعلق بكيفية تحويل المقدمة إلى سرد وشخصيات، لا بتصميم اللعب. يوفر الملخص محوراً أولياً لجيمّا: أم شابة تعود إلى بيت طفولتها، وتواجه قدرة تربط عالمها المنزلي بمكان خطر. يجمع هذا المحور بين تاريخ شخصي ومسؤولية حاضرة، ويمكنه أن يمنح قراراتها معنى يتجاوز النجاة الفردية. غير أن الأدلة لا تذكر اختياراتها أو تحولات شخصيتها، ولا تقدم وصفاً لشخصية الابنة أو لدورها الدرامي. لذا لا يمكن تأكيد أن العلاقة الأسرية متطورة أو أن البطلة تمتلك قوساً درامياً مقنعاً.\n\nيسرد ملف العمل أسماء Amelia Eve وIsland Austin وBrandon Perea وLin Shaye وMaisie Richardson-Sellers وSam Spruell وJoseph Lopez وRobina Beard ضمن طاقم التمثيل، ويشير المصدر الموسوعي إلى عودة Lin Shaye إلى دورها من الأفلام السابقة. وهذه معلومة سياقية، لا دليل على مساحة الدور أو جودة الأداء أو طبيعة تفاعل الممثلين. وبالمثل، فإن كون الفيلم تكملة يثير سؤالاً مشروعاً عن مقدار اعتماده على معرفة الأجزاء السابقة، لكن المصادر لا تحدد إن كان مستقلاً بما يكفي للمشاهد الجديد. النتيجة أن عنصر السرد يبدو واعداً في مستوى الفكرة، بينما تظل الشخصيات والأداء الروائي نقاطاً غير قابلة للتقييم التفصيلي هنا.\n\n## الإخراج والجوانب الفنية\nتنسب بيانات الفيلم الكتابة والإخراج إلى Jacob Chase، وتذكر ويكيبيديا أن القصة السينمائية كتبها مع David Leslie Johnson-McGoldrick. هذا يثبت وجود اسمين مرتبطين بالكتابة، لكنه لا يخبرنا كيف وازن الفيلم بين بناء العالم والرعب الأسري أو كيف يدير الانتقالات بين المكانين. لا توجد في الأدلة معلومات موثقة عن أسلوب الإخراج، أو التصوير، أو المونتاج، أو تصميم الإنتاج، ولا تفاصيل كافية عن السيناريو تتجاوز الفرضية. لذلك لا يمكن إسناد نجاح مشهد بعينه إلى المخرج، أو الحكم على وحدة الرؤية، أو اعتبار صلة الكاتب بالمخرج ضماناً لجودة التنفيذ.\n\nعلى المستوى النقدي، ما يمكن قوله هو أن الفكرة تضع على الإخراج مهمة محددة: جعل الحد الفاصل بين العالمين مفهوماً بما يكفي لتتبّع الخطر، مع الإبقاء على ما يكفي من المجهول لصناعة الترقب. كما أن وضع الأحداث في المنزل الذي نشأت فيه جيمّا يتيح، من حيث المبدأ، ربط الفضاء العائلي بالماضي وبالتهديد. إلا أن هذه قراءة لمتطلبات الفرضية وليست وصفاً لخيارات الفيلم الفعلية. لا تتوفر أدلة مستقلة كافية تسمح بمدح الإخراج أو انتقاده، ولهذا تبقى النتيجة في هذا المحور محدودة ومعلنة بدلاً من ملء الفراغ بصفات عامة.\n\n## الصورة والهوية البصرية\nلا يقدم الملف وصفاً موثقاً للتصوير أو الإضاءة أو الألوان أو تصميم «العالم الآخر». وجود ملصق وخلفية ترويجية ورابط إلى إعلان رسمي يؤكد توفر مواد دعائية، لكنه لا يبرهن على أن الفيلم يستخدم لغة بصرية معينة، ولا أن تلك المواد تمثل كل ما في النسخة المعروضة. وبما أن الرعب يعتمد كثيراً على ما يظهر وما يُحجب، فإن تقييم تكوين الكادر أو وضوح فضاء التهديد أو تمييزه بصرياً عن المنزل يحتاج إلى مشاهدة أو إلى مصادر تحليلية موثوقة غير متاحة هنا. لذلك لا أصف الصورة بأنها مظلمة أو مبتكرة، ولا أفترض وجود مؤثرات بعينها.\n\nمع ذلك، تسمح الفرضية بتحديد معيار نقدي لا نتيجة: نجاح الهوية البصرية ينبغي أن يخدم العلاقة بين بيت جيمّا وفضاء «العالم الآخر»، وأن يجعل عبور الكائنات إلى الواقع ذا أثر واضح لا مجرد تبدل في الخلفية. هذا معيار ملائم للحكاية، لكنه لا يخبرنا هل حققه الفيلم. ولهذا تظل الدرجة هنا متوسطة وحذرة، بمعنى أن الأدلة لا تبرر رفعها إلى حكم إيجابي قوي ولا تخول خفضها بسبب عيب بصري غير موثق. لا ينبغي قراءة هذا التحفظ باعتباره اكتشافاً لمشكلة في الصورة؛ إنه حدّ لما يمكن إثباته من المواد المتاحة.\n\n## الصوت والموسيقى والأداء\nلا يحدد ملف الأدلة اسم المؤلف الموسيقي، ولا يصف الموسيقى أو المؤثرات الصوتية أو المزج، كما لا يتضمن معلومات تفصيلية عن الأداء. وفي فيلم رعب خارق، لا تكون هذه العناصر زينة ثانوية: قد تصنع الموسيقى التوقع، وقد يحدد الصوت إحساس المشاهد بمصدر الخطر، وقد يرسخ الأداء الجانب الأسري الذي تفترضه قصة أم وابنتها. لكن أهمية العناصر نظرياً لا تسمح باستنتاج أن الفيلم استخدمها بفاعلية أو أخفق فيها. كما لا يصح اتخاذ وجود الإعلان الرسمي دليلاً كافياً على جودة تصميم الصوت في الفيلم؛ فالملف لا يصف مادته السمعية ولا يثبت أنها ممثلة للصياغة النهائية.\n\nقائمة الممثلين تؤكد اتساع الطاقم وتمنح الفيلم وجوهاً معروفة لدى متابعي السلسلة في حالة Lin Shaye، وفق وصف المصدر الموسوعي، لكنها لا تسمح بتقييم الأداء التمثيلي. لا نملك معلومات عن نبرة الشخصيات أو طبيعة المشاهد أو التوازن بين الأدوار. وعليه، فإن الحكم العادل ليس الادعاء بأن الأداء قوي أو ضعيف، بل الإقرار بأن هذا الجانب لا تدعمه الأدلة بما يكفي. درجة الصوت هنا لا تصف عيباً مثبتاً؛ إنها تقييم حذر يمنع تحويل غياب المعلومات إلى ثناء غير مستحق أو نقد مختلق.\n\n## الإيقاع والبناء وتنوع المحتوى\nلا تتضمن المصادر مدة الفيلم، أو تقسيم أحداثه، أو معلومات عن إيقاعه أو مقدار تنويع مشاهد الرعب. لذلك لا يمكن القول إنه بطيء أو متسارع، ولا الحكم على توزيع لحظات التوتر أو فترات الهدوء. ما تتيحه الفرضية هو ملاحظة تحدٍ بنائي: إذا كانت جيمّا تنتقل بين عالمين وتستطيع جلب كائناتهما، فعلى السرد أن يوضح قواعد القدرة وتبعات استعمالها بما يحافظ على رهانات الخطر. لكن لا دليل على الطريقة التي يعالج بها الفيلم هذا التحدي، ومن غير المنهجي استنتاج نجاحه أو إخفاقه من الملخص.\n\nأما صلة الفيلم بأجزاء السلسلة، فتمنحه موقعاً يمكن أن يجذب جمهوراً يتابع عالم Insidious، لكن الملف لا يحدد مقدار اعتماده على المعرفة السابقة، ولا ما إذا كان يقدم مدخلاً كافياً للمشاهدين الجدد. لا يصح إذن وصفه بأنه يكرر صيغة قديمة أو ينعشها؛ كلا الحكمين يتطلب مقارنة فعلية بين الأفلام. والدرجة المتوسطة في الإيقاع تعكس ضيق المادة التي تسمح بتقييم البناء، لا حكماً بأن المونتاج أو طول الفيلم يعانيان خللاً. هذا تحفظ مهم في قراءة المراجعة: ما لا يرد في الأدلة ليس بالضرورة غائباً عن الفيلم، لكنه يظل غير قابل للتوثيق هنا.\n\n## نقاط القوة\nأوضح عناصر القوة المدعومة هو وضوح الفرضية: القدرة على دخول العالم الآخر وإحضار ما فيه تمنح الصراع اتجاهاً مباشراً ومخاطر تتجاوز البطلة. ويضيف المنزل الذي نشأت فيه جيمّا رابطة بين المكان وماضيها، فيما تجعل رعاية ابنتها الرهانات العائلية جزءاً من نقطة الانطلاق، لا مجرد إطار منفصل عنها. كذلك يضع ارتباط الفيلم بسلسلة قائمة توقعاً نوعياً مفهوماً لجمهور الرعب الخارق، مع عودة Lin Shaye بحسب المصدر الموسوعي. هذه عناصر قابلة للتحديد من الأدلة، لكنها لا تثبت وحدها جودة السيناريو أو نجاح الحنين إلى السلسلة. قيمتها أنها توفر أساساً درامياً وتسويقياً واضحاً يمكن أن يبنى عليه الفيلم، لا أنها تحسم نتيجة البناء.\n\n## نقاط الضعف\nأبرز التحفظات تتعلق بحدود التقييم المتاح، لا بأخطاء مثبتة في الفيلم. لا نملك تفاصيل عن نمو الشخصيات أو معالجة قواعد القدرة، ولا وصفاً موثقاً للصورة والصوت والإيقاع أو أداء الممثلين. كما أن المصادر المقدمة لا تتضمن مراجعات مستقلة تحليلية كافية تسمح بمضاهاة الملخص الترويجي بحكم نقدي أوسع. لذلك لا يمكن الجزم بأن عناصر الفيلم تتجاوز مألوفية فرضية الرعب الخارق أو أنها تقع في فخ التكرار. ويضاف إلى ذلك أن المعلومة عن كونه تكملة لا تكشف مدى اعتماده على الأجزاء السابقة، وهو أمر قد يؤثر في تجربة الجمهور الجديد. هذه نقاط تحفظ محددة: إنها تحد من قوة التوصية واليقين، لا اتهامات بعيوب فنية لم توثق.\n\n## لمن يناسب هذا العمل؟\nيبدو الفيلم، استناداً إلى نوعه وفرضيته وموقعه المعلن في السلسلة، موجهاً بالدرجة الأولى إلى محبي الرعب الخارق ومتابعي Insidious ممن يثير اهتمامهم استكشاف «العالم الآخر» من زاوية بطلة تملك قدرة على عبوره والتأثير في الواقع. وقد يجد المشاهد الجديد في ملخص القصة مدخلاً واضحاً، لكن لا تتوفر معلومات كافية لتأكيد أن الفيلم مستقل سردياً عن الأجزاء السابقة. لذلك تكون التوصية مناسبة لمن ينجذب إلى الفرضية ومستعد لمتابعة فصل جديد من سلسلة، لا لمن يبحث عن ضمان موثق حول مستوى الأداء أو الابتكار البصري أو شدة الرعب. وتقييم جمهور TMDB البالغ 7.639 من 10 استناداً إلى 1131 صوتاً مؤشر جماهيري ثانوي منسوب إلى المنصة؛ لا يحل محل الحكم التحريري ولا يثبت جودة محور بعينه.\n\n## الحكم النهائي\nيمتلك Insidious: Out of the Further أساساً قصصياً صالحاً للرعب: بطلة ذات صلة شخصية بالمكان، وابنة تجعل الخطر ذا بعد عائلي، وقدرة تهدد بنقل ما وراء الواقع إلى داخله. وهذه عناصر تمنح الفيلم سبباً واضحاً للاهتمام، كما أن انتماءه إلى سلسلة معروفة وعودة اسم من أجزائها السابقة يحددان جمهوره المحتمل. لكن الملف لا يتيح فحص ما إذا كانت الكتابة أو الصورة أو الموسيقى أو الإيقاعات ترتقي إلى مستوى هذه الإمكانات. الدرجة النهائية، لذلك، حذرة وليست ادعاءً بأن العمل متوسط في كل جانب أو أنه خالٍ من التميز؛ إنها حكم محدود بما أمكن التحقق منه، مع تنبيه صريح إلى فجوة الأدلة. التوصية مبدئية لمحبي السلسلة والفرضية، أما الحكم الأقوى على الفيلم نفسه فيحتاج مصادر تحليلية موثوقة أكثر تفصيلاً.",
+        "scores": {
+          "story": 6.5,
+          "visuals": 6,
+          "sound": 6,
+          "pacing": 6
+        },
+        "pros": [
+          "فرضية محددة تجمع دخول العالم الآخر بإمكان انتقال كائناته إلى الواقع.",
+          "ربط الخطر ببيت طفولة جيمّا يمنح المكان صلة معلنة بماضي البطلة.",
+          "وجود ابنة في مركز إطار القصة يتيح رهانات أسرية واضحة في الملخص.",
+          "موقعه المعلن كتكملة والجزء السادس يمنح متابعي السلسلة سياقاً معروفاً.",
+          "عودة Lin Shaye مثبتة في المصدر الموسوعي، وهي نقطة سياقية لجمهور السلسلة."
+        ],
+        "cons": [
+          "المصادر لا تكشف تطور جيمّا أو ابنتها بما يكفي لتقييم الشخصيات والكتابة.",
+          "لا تتوفر أدلة موثقة كافية للحكم على الصورة أو الموسيقى أو تصميم الصوت.",
+          "غياب تفاصيل المدة والبناء يمنع تقييم الإيقاع وتوزيع لحظات التوتر.",
+          "لا توضح المعلومات المتاحة مدى استقلال الفيلم عن الأجزاء السابقة للمشاهد الجديد.",
+          "الدرجات الفنية حذرة بسبب نقص التوثيق، ولا تعادل حكماً قائماً على مشاهدة مباشرة."
+        ],
+        "title": "Insidious: Out of the Further",
+        "type": "movie",
+        "sourceId": "movie:1291595",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1291595",
+        "sourceRating": 7.639,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 1131,
+        "sourceRatingCheckedAt": "2026-11-30T13:16:14.871Z",
+        "audienceScore": 7.6,
+        "releaseDate": "2026-08-19",
+        "poster": "https://image.tmdb.org/t/p/w780/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg",
+        "genres": [
+          "Horror",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Amelia Eve",
+          "Island Austin",
+          "Brandon Perea",
+          "Lin Shaye",
+          "Maisie Richardson-Sellers",
+          "Sam Spruell",
+          "Joseph Lopez",
+          "Robina Beard"
+        ],
+        "crew": [
+          "Jacob Chase"
+        ],
+        "tags": [
+          "Horror",
+          "Thriller"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1291595",
+            "extract": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Insidious%3A_Out_of_the_Further",
+            "extract": "Insidious: Out of the Further is a 2026 American supernatural horror film written and directed by Jacob Chase from a screen story he wrote with David Leslie Johnson-McGoldrick. It serves as a sequel to Insidious: The Red Door (2023) and is the sixth installment in the Insidious franchise. In the film, a young woman who can interact with and bring spirits to the mortal world is soon haunted by malevolent forces. It stars Amelia Eve, Brandon Perea, and Maisie Richardson-Sellers, with Lin Shaye reprising her role from the previous films.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Sony Pictures Canada",
+            "url": "https://www.youtube.com/watch?v=fvoTr3AxhsY",
+            "extract": "Verified public, embeddable promotional trailer: INSIDIOUS: OUT OF THE FURTHER - OFFICIAL TRAILER",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "fvoTr3AxhsY",
+        "youtubeVideoTitle": "INSIDIOUS: OUT OF THE FURTHER - OFFICIAL TRAILER",
+        "reviewMode": "review",
+        "score": 6.2
+      },
+      "lastError": null,
+      "provider": "openai",
+      "tokens": 6313,
+      "articlePath": "src/content/reviews/movie-insidious-out-of-the-further-1291595.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-insidious-out-of-the-further-1291595/"
     }
   },
   "providers": {},
@@ -5451,9 +5571,9 @@
       "tokens": 48454
     },
     "2026-11-30": {
-      "articles": 2,
-      "requests": 4,
-      "tokens": 10990
+      "articles": 3,
+      "requests": 6,
+      "tokens": 17303
     }
   },
   "history": [],
