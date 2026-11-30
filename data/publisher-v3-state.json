@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-29T19:16:35.883Z",
+  "updatedAt": "2026-11-30T07:17:20.302Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4670,142 +4670,22 @@
         "popularity": 1000,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 4,
       "createdAt": "2026-11-28T16:16:09.290Z",
-      "updatedAt": "2026-11-29T13:17:04.394Z",
+      "updatedAt": "2026-11-30T07:16:10.242Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Grand Theft Auto VI",
-        "type": "game",
-        "collectedAt": "2026-11-29T13:16:00.841Z",
-        "sourceId": "game:972995",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/grand-theft-aito-vi",
-        "overview": "Grand Theft Auto VI is an upcoming action-adventure game developed and published by Rockstar Games. It is due to be the eighth main Grand Theft Auto game, following Grand Theft Auto V (2013), and the sixteenth entry overall. Set within the fictional US state of Leonida, based on Florida, the story follows the romantic criminal duo of Jason Duval and Lucia Caminos. Players will be able to freely roam Leonida's open world, which features the Miami-inspired Vice City.",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/grand-theft-aito-vi",
-            "extract": "Grand Theft Auto VI is an upcoming action-adventure game developed and published by Rockstar Games. It is due to be the eighth main Grand Theft Auto game, following Grand Theft Auto V (2013), and the sixteenth entry overall. Set within the fictional US state of Leonida, based on Florida, the story follows the romantic criminal duo of Jason Duval and Lucia Caminos. Players will be able to freely roam Leonida's open world, which features the Miami-inspired Vice City.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-            "extract": "Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V, and the sixteenth entry overall. Set in the fictional US state of Leonida, based on Florida, the story follows Jason Duval and Lucia Caminos as they lead a life of crime to secure a better life. Along the way, they uncover a state-wide criminal conspiracy involving corrupt police officers. The game's open world allows players to freely roam Leonida and its Miami-inspired Vice City and engage in various side activities.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — PlayStation",
-            "url": "https://www.youtube.com/watch?v=8L0CzL2V72c",
-            "extract": "Verified public, embeddable promotional trailer: Grand Theft Auto VI - Features Trailer | PS5 Games",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 115 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "8L0CzL2V72c",
-        "youtubeVideoTitle": "Grand Theft Auto VI - Features Trailer | PS5 Games",
-        "youtubeChannel": "PlayStation",
-        "releaseDate": "2026-11-19",
-        "genres": [
-          "Action"
-        ],
-        "platforms": [
-          "Xbox Series S/X",
-          "PlayStation 5"
-        ],
-        "developers": [
-          "Rockstar Games"
-        ],
-        "rating": 3.88,
-        "ratingScale": 5,
-        "votes": 115,
-        "poster": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Grand Theft Auto VI: طموح واضح في السجل المتاح، لكن الأدلة لا تكفي لحكم نهائي على اللعبة",
-        "summary": "تقدّم المعلومات الموثقة عن Grand Theft Auto VI إطاراً أولياً جذاباً: لعبة أكشن ومغامرة من Rockstar Games، تدور في ولاية ليونيدا المستوحاة من فلوريدا، وتضع جيسون دوفال ولوسيا كامِينوس، وهما ثنائي إجرامي ذو علاقة عاطفية، في مركز الحكاية. وتذكر البيانات عالماً مفتوحاً يشمل فايس سيتي وأنشطة جانبية، فيما يثبت وجود مقطع رسمي بعنوان Features Trailer على قناة PlayStation أن مادة ترويجية للعبة منشورة. لكن ملف الأدلة لا يصف محتوى المقطع، ولا يقدم مراجعات مستقلة أو تحليلاً للعب أو الأداء الفني. كما يتعارض وصف RAWG الذي يسمي اللعبة قادمة مع تاريخ إصدار مدرج بعد صدورها. لذلك تنتهي هذه المراجعة إلى حكم تحريري صريح: الفكرة موثقة، أما جودة التنفيذ فلا يمكن تقييمها بمسؤولية من هذه المصادر وحدها.",
-        "verdict": "تملك Grand Theft Auto VI، وفق الوقائع المتاحة، عناصر تأسيسية قابلة للاهتمام: عالم مستوحى من فلوريدا، ومدينة فايس سيتي، وبطلان يشكلان ثنائياً إجرامياً، مع إشارة إلى نشاطات جانبية. هذه معطيات تصف نطاق المشروع وفكرته، لكنها لا تثبت أن السرد مؤثر أو أن العالم ممتع أو أن الصورة والصوت والإيقاع متقنة. والأهم أن ملف الأدلة لا يضم مراجعات مستقلة كافية، ولا وصفاً موثقاً لمحتوى اللعب أو للمقطع الترويجي، كما يحمل تناقضاً بشأن حالة الإصدار. لهذا لا يصح تقديم انطباعات تجربة مباشرة أو إصدار حكم جودة حاسم. الدرجات أدناه حيادية ومؤقتة لعدم كفاية الأدلة، وليست تقييماً نهائياً لجودة اللعبة. التوصية العملية هي انتظار مراجعات لعب مستقلة ومفصلة قبل الشراء على أساس الجودة؛ أما المهتمون بالسلسلة فيمكنهم متابعة المعلومات الرسمية دون اعتبار هذا الملف دليلاً على نجاح التنفيذ.",
-        "body": "## مقدمة وسياق العمل\nتتناول هذه المراجعة Grand Theft Auto VI بوصفها لعبة أكشن ومغامرة من تطوير ونشر Rockstar Games، لا بوصفها تجربة لعب خضتُها بنفسي. هذا التمييز ضروري لأن ملف الأدلة يضم بيانات تعريفية ومصدرًا موسوعيًا ومقطعًا ترويجيًا موثق العنوان، لكنه لا يضم تقارير نقدية مستقلة تفصّل جودة النسخة المنشورة أو اختباراً مباشراً لها. يحدد الملف تاريخاً للإصدار هو 19 نوفمبر 2026، كما أن وقت جمع البيانات يأتي بعد ذلك التاريخ؛ غير أن وصف RAWG ما زال يصف اللعبة بأنها قادمة. في المقابل، مقتطف ويكيبيديا يسميها لعبة صدرت في 2026. يمكن إذن إثبات وجود هذا التعارض، لا حسمه من المادة المقدمة. ومن ثم فهذه قراءة تحريرية نهائية لما تثبته الأدلة، مع الامتناع عن تحويل بيانات التسويق إلى ادعاء بأن جودة المنتج قد اختُبرت أو تأكدت.\n\n## الفكرة والقصة أو التجربة\nالمعطى القصصي المركزي هو علاقة جيسون دوفال ولوسيا كامِينوس، الموصوفين بأنهما ثنائي إجرامي رومانسي. وتضع البيانات أحداث اللعبة في ولاية ليونيدا الخيالية، المستوحاة من فلوريدا، مع فايس سيتي بوصفها مدينة مستوحاة من ميامي. يضيف المقتطف الموسوعي أن الشخصيتين تسعيان إلى حياة أفضل عبر الجريمة، وأنهما تكشفان مؤامرة إجرامية على مستوى الولاية تتورط فيها شرطة فاسدة. هذه تفاصيل تأسيسية تمنح الصراع اتجاهاً اجتماعياً وجنائياً، لكنها لا تكشف كيف تُبنى العلاقة أو كيف تتطور المؤامرة أو ما إذا كانت اختيارات اللاعب تؤثر فيها. لذلك يمكن وصف الفكرة بأنها تجمع بين شراكة عاطفية وعالم من الجريمة والفساد، ولا يمكن الجزم بنضج كتابتها أو أصالتها أو قوة مفاجآتها. أما التجربة المعلنة، فهي التجول بحرية في عالم مفتوح؛ ولا يقدم الملف معلومات موثقة تكفي لتحديد مدى اتساع هذا التجول أو عمقه.\n\n## السرد والشخصيات أو تصميم اللعب\nيمنح وجود بطلين للحكاية احتمالاً درامياً مهماً: أن تتشكل الأحداث من علاقة متبادلة، لا من مسار بطل منفرد. لكن هذا احتمال تحليلي نابع من وصف الشخصيتين كثنائي، وليس دليلاً على جودة الحوار أو توازن الحضور بينهما. لا تتوفر في المواد أسماء كتّاب، أو مقاطع حوار موثقة، أو وصف لمهام بعينها، ولا شرح لكيفية انتقال السرد بين جيسون ولوسيا. وبالمثل، تثبت البيانات أن اللاعب سيستطيع التجول في ليونيدا، لكنها لا تحدد أدوات التنقل أو القتال أو التفاعل، لذا سيكون اختراع آليات تفصيلية تجاوزاً للمصدر. من المفيد كذلك عدم اعتبار الإشارة إلى مؤامرة الشرطة دليلاً على معالجة سياسية عميقة؛ فهي تلخص موضوعاً محتملاً ولا تقدم شواهد على طريقة كتابته. المحصلة أن أساس السرد واضح بما يكفي لفهم الرهان العام، بينما تظل الشخصيات بوصفها أداءً وتطوراً وتصميماً لعبياً غير قابلة للتقييم من هذا الملف.\n\n## الإخراج والجوانب الفنية\nتثبت بيانات التطوير والنشر أن Rockstar Games تقف وراء المشروع، وهي معلومة سياقية لا تكفي وحدها لتقييم جودة الإخراج. لا تتضمن الأدلة وصفاً لمهمة أو نظام لعب، ولا ملاحظات عن الاستقرار التقني، أو معدل الإطارات، أو التحميل، أو واجهة الاستخدام. لذلك لا يمكن نسب مشكلات تقنية إلى اللعبة، كما لا يصح افتراض خلوها منها لمجرد شهرة المطور. كذلك لا توجد مراجعات مستقلة موثقة تسند حكماً على كيفية جمع العالم المفتوح بالقصة أو على اتساق التجربة بين نشاطاتها. من الممكن القول إن الجمع بين مدينة مستوحاة من ميامي وولاية أوسع يوحي بتفاوت في البيئات والنطاق، لكن ذلك استنتاج عن الإطار المعلن، لا تقييم لتنفيذه. والتمييز هنا مهم: ذكر اسم المطور والمنصات يحدد هوية المنتج ووجهة إصداره، ولا يقوم مقام فحص الأداء أو تحليل الإخراج داخل اللعبة.\n\n## الصورة والهوية البصرية\nتؤسس ليونيدا المستوحاة من فلوريدا، وفايس سيتي المستوحاة من ميامي، لاتجاه مكاني محدد وواضح في الهوية المعلنة. يستطيع القارئ استنتاج أن المرجعية الجغرافية جزء أساسي من تصور العالم، لكن لا توجد في الملف أوصاف موثقة للألوان أو تصميم الشوارع أو تنوع المناطق أو جودة الرسوم. يوجد مقطع رسمي منشور بعنوان Grand Theft Auto VI - Features Trailer | PS5 Games على قناة PlayStation، وهذه حقيقة عن وجود مادة ترويجية وعنوانها، وليست دليلاً بذاتها على مستوى الصورة أو مضمون المشاهد. ولأن محتوى الفيديو غير موصوف في الأدلة، لن أنسب إليه لقطات أو تفاصيل فنية. كذلك لا يتيح الملصق المرفق وحده، من دون تحليل موثق له، حكماً شاملاً على الهوية البصرية أثناء اللعب. النتيجة أن التصور الجغرافي واعد من حيث وضوح مرجعيته، أما الإضاءة والتحريك والتفاصيل البصرية والاتساق الفني فتبقى أسئلة مفتوحة لا إجابات مثبتة.\n\n## الصوت والموسيقى والأداء\nلا يحتوي ملف الأدلة على معلومات عن المؤلف الموسيقي أو الأغاني أو تصميم المؤثرات أو طاقم الأداء الصوتي، ولا ينقل ملاحظات مستقلة حول التسجيل أو التمثيل. وبذلك لا يوجد أساس للقول إن الموسيقى تميز اللعبة، أو إن الأصوات تخدم أجواء فايس سيتي، أو إن أداء جيسون ولوسيا مقنع. وجود مقطع ترويجي موثق لا يعوض هذا النقص؛ فالمادة المتاحة لا تقدم وصفاً صوتياً للمقطع ولا تحليلاً لعناصره، كما أن الترويج لا يساوي تجربة الصوت داخل اللعبة. من الإنصاف أيضاً عدم اعتبار غياب البيانات نقصاً في اللعبة نفسها، إذ إنه نقص في ملف الأدلة لا إثبات لضعف العمل. لكن ما دامت درجة الصوت المطلوبة تحكم على عنصر فعلي، فإن أي انطباع تفصيلي أو إشادة محددة سيكون غير مسند. لهذا يظل الحكم هنا محدوداً بحدود المصدر: الجانب الصوتي غير موثق بما يسمح بتقييمه.\n\n## الإيقاع والبناء وتنوع المحتوى\nتذكر البيانات إمكان التجول الحر في عالم مفتوح، وتشير إلى أنشطة جانبية، وهما عنصران يحددان اتساعاً محتملاً للتجربة. لكنهما لا يكشفان تواتر المهمات، أو كيفية توزيعها جغرافياً، أو مقدار التنوع بينها، ولا يوضحان إن كان السرد يوازن جيداً بين النشاط الحر ومسار القصة. لا توجد أيضاً معلومات عن طول اللعبة أو بنائها المرحلي أو تدرج صعوبتها. لذلك لا يمكن وصف الإيقاع بأنه سريع أو بطيء، ولا يصح تحويل عدد العناصر المعلن إلى حكم على جودتها أو على تجنبها التكرار. النقطة النقدية هنا أن الوعد بالعالم المفتوح لا يثبت وحده أن كل مساحة ذات وظيفة أو أن الأنشطة الجانبية ذات قيمة. وبغياب مراجعة مستقلة تشرح التجربة الفعلية، يبقى تنوع المحتوى مذكوراً على مستوى النوع والتصنيف العام فقط، لا على مستوى ما ينجح فيه التصميم أو يتعثر.\n\n## نقاط القوة\nأبرز ما تدعمه الأدلة هو وضوح الإطار القصصي والجغرافي: ثنائي إجرامي محدد بالاسم، وولاية مستوحاة من فلوريدا، ومدينة مرتبطة بمرجعية ميامي. هذه العناصر تساعد على تصور هوية المشروع من دون الحاجة إلى تخمين أحداث غير مذكورة. كما أن وصف العلاقة بأنها رومانسية إجرامية يتيح أساساً لشراكة مركزية، فيما تطرح إشارة المصدر الموسوعي إلى فساد الشرطة ومؤامرة الولاية مجالاً لصراع يتجاوز الجريمة الفردية، وإن كان نجاح معالجته غير مثبت. ويُحسب للمعلومات المتاحة أيضاً تحديد المطور والناشر والمنصات وتاريخ إصدار مدرج، فضلاً عن توثيق مقطع ترويجي رسمي يمكن الرجوع إليه. هذه نقاط قوة في وضوح التعريف بالمشروع ووجود عناصر سردية قابلة للمتابعة، لا شهادة على جودة التجربة النهائية. الفصل بين الإمكان والإنجاز هو جوهر التقييم المنضبط هنا.\n\n## نقاط الضعف\nالقصور الأهم في هذا التقييم هو افتقار ملف الأدلة إلى مراجعات مستقلة مفصلة أو نتائج اختبار للعبة، بما يمنع إصدار حكم موثوق على التنفيذ. كما أن التضارب بين وصف RAWG بأنها قادمة وتاريخ الإصدار المدرج، مع صياغة ويكيبيديا بأنها صدرت في 2026، يجعل حالة الإتاحة غير محسومة داخل الملف نفسه. ومن ناحية المحتوى، لا توجد شواهد عن بنية المهمات، أو عمق الشخصيات، أو جودة الأداء، أو المستوى التقني، أو الموسيقى والصوت، أو الإيقاع؛ لذا لا يمكن معالجة هذه العناصر بوصفها مزايا أو عيوباً مثبتة. هذا لا يعني أن اللعبة تعاني من مشكلات في أي منها، بل يعني أن المادة المقدمة لا تسمح باستنتاج ذلك. أما متوسط RAWG البالغ 3.88 من 5، استناداً إلى 115 صوتاً، فهو مؤشر جمهور محدود ومُنسب إلى المنصة، لا بديل عن مراجعة نقدية أو عن عينة مستقلة تمثل جودة المحاور.\n\n## لمن يناسب هذا العمل؟\nيمكن للمهتمين بسلسلة Grand Theft Auto أو بألعاب الأكشن والعالم المفتوح اعتبار المعلومات المنشورة سبباً لمتابعة اللعبة، خصوصاً إذا جذبتهم عودة فايس سيتي أو فكرة ثنائي إجرامي في قلب الحكاية. لكن هذا لا يساوي توصية شراء مبنية على تقييم جودة؛ فالمصادر هنا لا تشرح ما إذا كان العالم ممتعاً بعد ساعات اللعب، ولا تثبت نجاح السرد أو تنوع الأنشطة. لذلك تناسب هذه القراءة من يريد معرفة ما أُعلن عن الفكرة والسياق، لا من يبحث عن إرشاد موثوق إلى الأداء أو المحتوى الفعلي. للاعب المتردد، النصيحة المسؤولة هي انتظار مراجعات مستقلة بعد اختبار النسخة المنشورة، مع اهتمام خاص بتحليل القصة والصوت والأداء التقني والإيقاع. أما من يكتفي بمتابعة المواد الرسمية، فينبغي أن يميز بين الإعلان عن عناصر اللعبة وبين تقييم جودتها المكتملة.\n\n## الحكم النهائي\nتقدم الأدلة صورة تعريفية ذات عناصر واعدة، لكنها لا تقدم المادة اللازمة لمراجعة جودة مكتملة بالمعنى المعتاد: لا وصفاً محققاً للعب، ولا تحليلاً للمقطع الرسمي، ولا مصادر نقدية مستقلة كافية، فضلاً عن تعارض حالة الإصدار في البيانات. لهذا فإن الحكم النهائي الأكثر نزاهة ليس مدح اللعبة أو إدانتها، بل القول إن فرضيتها موثقة بينما تنفيذها غير قابل للتثبت من الملف وحده. درجات المحاور المدرجة درجات حيادية مؤقتة لا ترمز إلى نجاح أو إخفاق مثبت، وينبغي ألا تُقرأ كتقييم نهائي للعبة. التوصية هي متابعة العمل لمن يهتم بالسلسلة، وتأجيل قرار الشراء القائم على الجودة حتى تتوفر مراجعات موثوقة تختبر النسخة فعلياً. ولا يجوز استنتاج أن غياب الأدلة على عيب ما يثبت خلو اللعبة منه، مثلما لا يثبت وجود عناصر معلنة نجاحها.",
-        "scores": {
-          "story": 6,
-          "visuals": 6,
-          "sound": 6,
-          "pacing": 6
-        },
-        "pros": [
-          "تحديد واضح للبيئة المعلنة: ولاية ليونيدا المستوحاة من فلوريدا ومدينة فايس سيتي المستوحاة من ميامي.",
-          "وجود ثنائي مركزي مسمى، جيسون دوفال ولوسيا كامِينوس، مع إطار علاقة إجرامية رومانسية موثق.",
-          "يشير المقتطف الموسوعي إلى صراع أوسع يتصل بفساد الشرطة ومؤامرة على مستوى الولاية.",
-          "توثيق بيانات المطور والمنصات ومقطع ترويجي رسمي منشور على قناة PlayStation."
-        ],
-        "cons": [
-          "لا يقدم ملف الأدلة مراجعات مستقلة مفصلة أو نتائج اختبار مباشر تتيح تقييم جودة التنفيذ.",
-          "يتعارض وصف RAWG للعبة بأنها قادمة مع تاريخ إصدار 19 نوفمبر 2026 وصياغة المصدر الموسوعي بأنها صدرت في 2026.",
-          "لا توجد معلومات كافية للحكم على الأداء التقني أو تصميم المهمات أو عمق الشخصيات أو تنوع الأنشطة.",
-          "الجوانب البصرية والصوتية والإيقاعية غير موثقة بما يسمح بإصدار أحكام نوعية عليها.",
-          "متوسط RAWG البالغ 3.88 من 5 قائم على 115 صوتاً، وهو مؤشر جماهيري ثانوي لا يقوم مقام التقييم التحريري المستقل."
-        ],
-        "title": "Grand Theft Auto VI",
-        "type": "game",
-        "sourceId": "game:972995",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/grand-theft-aito-vi",
-        "sourceRating": 3.88,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 115,
-        "sourceRatingCheckedAt": "2026-11-29T13:16:00.841Z",
-        "audienceScore": 7.8,
-        "releaseDate": "2026-11-19",
-        "poster": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-        "backdrop": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-        "genres": [
-          "Action"
-        ],
-        "platforms": [
-          "Xbox Series S/X",
-          "PlayStation 5"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/grand-theft-aito-vi",
-            "extract": "Grand Theft Auto VI is an upcoming action-adventure game developed and published by Rockstar Games. It is due to be the eighth main Grand Theft Auto game, following Grand Theft Auto V (2013), and the sixteenth entry overall. Set within the fictional US state of Leonida, based on Florida, the story follows the romantic criminal duo of Jason Duval and Lucia Caminos. Players will be able to freely roam Leonida's open world, which features the Miami-inspired Vice City.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-            "extract": "Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V, and the sixteenth entry overall. Set in the fictional US state of Leonida, based on Florida, the story follows Jason Duval and Lucia Caminos as they lead a life of crime to secure a better life. Along the way, they uncover a state-wide criminal conspiracy involving corrupt police officers. The game's open world allows players to freely roam Leonida and its Miami-inspired Vice City and engage in various side activities.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — PlayStation",
-            "url": "https://www.youtube.com/watch?v=8L0CzL2V72c",
-            "extract": "Verified public, embeddable promotional trailer: Grand Theft Auto VI - Features Trailer | PS5 Games",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "8L0CzL2V72c",
-        "youtubeVideoTitle": "Grand Theft Auto VI - Features Trailer | PS5 Games",
-        "reviewMode": "review",
-        "score": 6
-      },
+      "article": null,
       "lastError": "All AI writer providers failed: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama-3.3-70b-instruct\",\"code\":404},\"user_id\":\"user_3LyU961ZmcBizhleVUGqqzMQLht\"}",
       "resumeStatus": null,
       "provider": "openai",
       "tokens": 11418,
       "articlePath": "src/content/reviews/game-grand-theft-auto-vi-972995.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-grand-theft-auto-vi-972995/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-grand-theft-auto-vi-972995/",
+      "publishedAt": "2026-11-30T07:16:10.242Z"
     },
     "game:868086": {
       "key": "game:868086",
@@ -4820,146 +4700,22 @@
         "popularity": 969,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 2,
       "createdAt": "2026-11-28T20:50:56.347Z",
-      "updatedAt": "2026-11-29T10:16:45.392Z",
+      "updatedAt": "2026-11-30T07:16:09.656Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Silent Hill 2",
-        "type": "game",
-        "collectedAt": "2026-11-29T10:16:03.067Z",
-        "sourceId": "game:868086",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/silent-hill-2-remake",
-        "overview": "Having received a letter from his deceased wife, James heads to where they shared so many memories, in the hope of seeing her one more time: Silent Hill. There, by the lake, he finds a woman eerily similar to her... \"My name...is Maria,\" the woman smiles. Her face, her voice... She's just like her. Experience a master-class in psychological survival horror―lauded as the best in the series―on the latest hardware with chilling visuals and visceral sounds.",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/silent-hill-2-remake",
-            "extract": "Having received a letter from his deceased wife, James heads to where they shared so many memories, in the hope of seeing her one more time: Silent Hill. There, by the lake, he finds a woman eerily similar to her... \"My name...is Maria,\" the woman smiles. Her face, her voice... She's just like her. Experience a master-class in psychological survival horror―lauded as the best in the series―on the latest hardware with chilling visuals and visceral sounds.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Silent_Hill_2",
-            "extract": "Silent Hill 2 is a 2001 survival horror video game developed by Konami's Team Silent and published by Konami for the PlayStation 2. The second installment in the Silent Hill series, Silent Hill 2 centers on James Sunderland, a widower who journeys to the town of Silent Hill after receiving a letter from his dead wife. An extended version containing a bonus scenario, Born from a Wish, and other additions was published for Xbox in December of the same year. In 2002, it was ported to Windows and re-released for the PlayStation 2 as a Greatest Hits version, which includes all bonus content from the Xbox port. A remastered high-definition version was released for the PlayStation 3 and Xbox 360 in 2012 as part of the Silent Hill HD Collection.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — SILENT HILL (Official)",
-            "url": "https://www.youtube.com/watch?v=VDO39mY2gq4",
-            "extract": "Verified public, embeddable promotional trailer: SILENT HILL 2 | Launch Trailer (4K: EN/PEGI) | KONAMI",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 270 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "VDO39mY2gq4",
-        "youtubeVideoTitle": "SILENT HILL 2 | Launch Trailer (4K: EN/PEGI) | KONAMI",
-        "youtubeChannel": "SILENT HILL (Official)",
-        "releaseDate": "2024-10-08",
-        "genres": [
-          "Action",
-          "Adventure"
-        ],
-        "platforms": [
-          "Xbox Series S/X",
-          "PC",
-          "PlayStation 5"
-        ],
-        "developers": [
-          "Bloober Team"
-        ],
-        "rating": 4.46,
-        "ratingScale": 5,
-        "votes": 270,
-        "poster": "https://media.rawg.io/media/games/09b/09b41c1a2c5761c5b1772a4ae238bb0e.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Silent Hill 2: فرضية نفسية قوية، لكن الأدلة المتاحة لا تكفي لحسم جودة تنفيذها",
-        "summary": "تعود نسخة Silent Hill 2 الصادرة في 2024 إلى فرضية رعب نفسي واضحة القوة: جيمس يتلقى رسالة من زوجته المتوفاة، فيتجه إلى مدينة ترتبط بذكرياتهما، ثم يلتقي ماريا التي تشبه زوجته في الوجه والصوت. هذه العناصر تمنح العمل أساساً درامياً واعداً، وتجعله أكثر من مجرد عنوان رعب بحسب الملخص المنشور. لكن ملف الأدلة المتاح محدود: بيانات RAWG، ومعلومات موسوعية عن اللعبة الأصلية، ومقطع إطلاق رسمي، من دون مراجعات مستقلة موثقة أو تفصيل كافٍ لتقييم أسلوب اللعب والإيقاع والتنفيذ الفني. لذلك تأتي هذه المراجعة حكماً تحريرياً نهائياً على السجل المتاح، لا ادعاءً بتجربة مباشرة، وتوازن بين قوة الفكرة وما لا يمكن إثباته.",
-        "verdict": "تملك Silent Hill 2 في نسخة 2024 نقطة انطلاق سردية ذات توتر نفسي واضح: رسالة من زوجة متوفاة، عودة إلى مكان مشترك، ولقاء امرأة تشبهها على نحو يثير الالتباس. هذه عناصر موثقة تمنح العمل أساساً أقوى من فكرة رعب عامة، وتبرر حكماً إيجابياً حذراً على قصته المحتملة. لكن الحكم على اللعبة ككل لا يمكن أن يساوي حكماً على ملخصها أو موادها الترويجية؛ فالملف لا يتيح وصفاً موثوقاً لتصميم اللعب، أو الإيقاع الفعلي، أو جودة الأداء والموسيقى، ولا يتضمن مراجعات مستقلة كافية. لذا فالنتيجة التحريرية تميل إلى التوصية بها لمن يبحث عن رعب نفسي قائم على الغموض والحزن، مع التنبيه إلى أن بعض عناصر التقييم تظل منخفضة الثقة، وأن هذا السجل لا يثبت وحده نجاح التنفيذ.",
-        "body": "## مقدمة وسياق العمل\nصدرت Silent Hill 2 في 8 أكتوبر 2024، ويُسجل ملف RAWG أن تطوير هذه النسخة تولاه Bloober Team، وأنها متاحة على PlayStation 5 وXbox Series S/X والحاسوب الشخصي. وتضعها البيانات ضمن الأكشن والمغامرة، فيما يعرّفها الملخص المنشور بوصفها تجربة رعب نفسي وبقاء. هذا يحدد موقعها العام، لكنه لا يكفي وحده لتوصيف طريقة اللعب أو جودة تحويلها إلى إصدار حديث. كما أن وجود مقطع إطلاق رسمي من قناة SILENT HILL بعنوان Launch Trailer بدقة 4K يؤكد صدور مادة ترويجية رسمية، لا أنه يقدم بذاته مراجعة مستقلة للعمل.\n\nينبغي أيضاً التفريق بين اللعبة الأصلية والنسخة الصادرة في 2024. فالمعلومة الموسوعية في الملف تخص إصدار 2001 من تطوير Team Silent ونشر Konami، بينما سجل RAWG المرتبط بالنسخة الحالية يورد Bloober Team ورابطاً يحمل توصيف remake. لذلك يمكن تثبيت سياق العودة إلى عنوان سابق، لكن لا يصح أن ننسب إلى الإصدار الجديد تفاصيل غير واردة عن مقدار تغييره أو وفائه للأصل. وهذه المراجعة نهائية في نبرتها التحريرية، لكنها محكومة بحدود موادها: لا ادعاء بتجربة شخصية، ولا مصادر مستقلة مفصلة تسمح بتقرير كل جوانب التنفيذ بثقة متساوية.\n\n## الفكرة والقصة أو التجربة\nاللب الدرامي الموثق موجز ومباشر: يتلقى جيمس رسالة من زوجته المتوفاة، فيذهب إلى Silent Hill، المكان الذي جمعهما، على أمل رؤيتها مرة أخرى. وبالقرب من البحيرة يقابل امرأة اسمها ماريا، ويشير الملخص إلى شبهها بزوجته في الوجه والصوت. لا نحتاج إلى إضافة أحداث غير موثقة كي نرى موضع القوة هنا؛ فالدافع يبدأ من الفقد، ثم يضع الشخصية أمام حضور يشبه ما فقدته، لكن لا يساويه ببساطة.\n\nهذه الفكرة تتيح قراءة الرعب باعتباره مرتبطاً بالذاكرة والرغبة والالتباس، لا بالخطر الخارجي وحده. ذلك استنتاج من ترتيب عناصر الملخص، وليس وصفاً لمشاهد بعينها أو تأكيداً لكيفية معالجة اللعبة لها لاحقاً. كما أن عبارة RAWG التي تصفها بأنها تجربة رعب نفسي بقاء تقدم تصنيفاً عاماً، لا برهاناً على عمق الكتابة. من هنا تبدو الفرضية جذابة ومتماسكة على مستوى العرض، بينما يظل الحكم على ما إذا كانت القصة تطورها بثراء أو تكرر دلالتها غير ممكن من البيانات المتاحة.\n\n## السرد والشخصيات أو تصميم اللعب\nيمنح الملخص جيمس مركز السرد، ويؤسس علاقته بزوجته المتوفاة بوصفها محرك الرحلة. أما ماريا فتدخل بوصفها نظيراً مقلقاً: تشابهها المعلن في الوجه والصوت مع الزوجة يجعل حضورها سؤالاً درامياً، لا مجرد اسم إضافي في قائمة الشخصيات. هذه المقابلة وحدها تفتح احتمالاً لدراما عن الاستبدال والذاكرة، لكن لا يصح تحويل الاحتمال إلى ادعاء بشأن تطور الشخصيتين أو جودة الحوار؛ فالمصادر لا تقدم وصفاً للمسارات أو المشاهد أو الأداء التمثيلي.\n\nوبالمثل، لا تتضمن الأدلة شرحاً لأنظمة القتال أو الاستكشاف أو الألغاز أو إدارة الموارد. تصنيف الأكشن والمغامرة، إلى جانب وصف الرعب والبقاء، لا يوضح كيفية توازن هذه المكونات ولا ما إذا كان اللعب يساند السرد أو يزاحمه. لذلك لا يمكن إصدار حكم تفصيلي على تصميم اللعب من دون اختلاق آليات أو نتائج تجربة. القيمة النقدية الممكنة هنا محددة: العلاقة بين جيمس وماريا واعدة سردياً، أما تنفيذها وبناء الشخصيات عبر اللعب فيبقيان غير مثبتين في الملف.\n\n## الإخراج والجوانب الفنية\nتنسب بيانات الإصدار التطوير إلى Bloober Team، ويثبت وجود مقطع إطلاق رسمي من Konami ضمن قناة SILENT HILL. هاتان حقيقتان نافعتان لتحديد المسؤولية والسياق، لكنهما لا تقيسان جودة الإخراج. ولا يحتوي الملف على مقابلات تطوير، أو شرح لقرارات التصميم، أو مقارنة موثقة بين النسخة الأصلية وإصدار 2024. لذلك لا يمكن الجزم بكيفية ترجمة فكرة الرعب النفسي إلى إخراج تفاعلي، أو بما إذا كان البناء يحافظ على توتره خلال اللعب.\n\nمن المهم ألا يتحول تاريخ العنوان إلى حكم مسبق على النسخة الجديدة. تشير المادة الموسوعية إلى أن اللعبة الأصلية صدرت عام 2001 على PlayStation 2، وأنها جزء ثانٍ من سلسلة Silent Hill؛ وهذا يمنح الإصدار الجديد إرثاً سياقياً، لكنه لا يثبت أن النسخة الحديثة نجحت في صونه أو إعادة تفسيره. ومن ثم فإن التقييم المنصف يقر بقيمة العودة إلى مادة ذات فرضية محددة، لكنه يمتنع عن نسب قرارات إخراجية بعينها إلى Bloober Team ما لم تسندها مصادر الملف.\n\n## الصورة والهوية البصرية\nتصف مادة RAWG الترويجية الصور بأنها مثيرة للقشعريرة، كما يحمل المقطع الرسمي إشارة إلى دقة 4K في عنوانه. يمكن الاستناد إلى ذلك للقول إن التسويق يضع الصورة ضمن عناصر الجذب، وإن هناك مقطعاً رسمياً مقدماً بهذه الدقة. لكن هذه ليست معاينة مستقلة لجودة الصورة داخل اللعبة، ولا توضح تصميم البيئات أو وضوح التفاصيل أو ثبات الأداء البصري على المنصات المختلفة. عنوان فيديو بدقة 4K لا يعني أن كل جوانب التنفيذ البصري ممتازة، كما أن وصفاً دعائياً لا يساوي تحليلاً فنياً.\n\nمع ذلك، تخدم الهوية المعروفة للمدينة والبحيرة في الفكرة وظيفة مكانية واضحة: Silent Hill ليست خلفية محايدة، بل موقعاً مرتبطاً بذكريات الزوجين وفق الملخص. هذا يمنح المكان دلالة سردية مؤكدة، لكنه لا يتيح وصف ألوانه أو إضاءته أو تفاصيله الهندسية. لذا تستحق الصورة تقديراً متوسطاً مائلاً إلى الإيجابية في هذا التقييم المحدود، مع ثقة أقل من تقييم الفكرة؛ فالموثق هو حضور مادة ترويجية عالية الدقة ووصف تسويقي، لا خصائص بصرية قابلة للفحص في ملف الأدلة.\n\n## الصوت والموسيقى والأداء\nيوفر الملخص نقطة صوتية محددة واحدة داخل القصة: ماريا تشبه زوجة جيمس في الصوت، كما تشبهها في الوجه. هذه المعلومة تجعل التشابه جزءاً من بناء الالتباس الدرامي، لكنها لا تسمح بتقييم جودة التمثيل الصوتي أو طريقة تسجيله. كذلك تصف RAWG الأصوات بأنها مؤثرة أو شديدة الحضور ضمن صياغة ترويجية، من دون تفصيل للموسيقى أو المؤثرات أو توزيعها أثناء اللعب.\n\nلذلك لا يصح الادعاء بأن الموسيقى ترفع التوتر، أو أن أداء ممثل بعينه ناجح، أو أن المزج الصوتي متقن؛ لا شيء من ذلك موثق هنا. الحكم الأدق هو أن الصوت حاضر في تقديم الفكرة، وأن التشابه الصوتي بين المرأتين عنصر سردي معلن، بينما تبقى جودة التنفيذ السمعي غير محسومة. الدرجة الممنوحة لهذا المحور تعكس هذا التقدير المتحفظ، لا اختباراً مباشراً للمقاطع أو للموسيقى.\n\n## الإيقاع والبناء وتنوع المحتوى\nلا تقدم المصادر معلومات عن طول اللعبة، أو تقسيم فصولها، أو كثافة المواجهات، أو تنوع الألغاز، أو تكرار المهام. ومن ثم لا توجد قاعدة موثوقة لوصف الإيقاع بالبطيء أو المتوازن أو المتسارع. لا يجوز استنتاجه من تصنيف الرعب النفسي وحده، لأن التصنيف لا يحدد مقدار الاستكشاف أو الانتقال بين السرد والاشتباك. كما لا تتوافر بيانات عن المحتوى الإضافي في نسخة 2024؛ والمعلومة الموسوعية عن Born from a Wish تخص إصداراً سابقاً من اللعبة الأصلية، فلا ينبغي نقلها إلى النسخة الحالية بلا سند.\n\nما يمكن قوله هو أن premise اللعبة يضعها أمام تحدٍ بنيوي: الحفاظ على ثقل فقد جيمس وغموض لقاء ماريا من دون أن يصبح التكرار عبئاً. هذا معيار نقدي مستخلص من الفكرة، وليس وصفاً لما يحدث فعلاً في ساعات اللعب. وبسبب غياب أدلة عن البناء والتنوع، يأتي هذا المحور الأقل حسماً في التقييم. انخفاضه لا يعني ثبوت خلل في الإيقاع، بل يعني أن الملف لا يقدم ما يكفي لإثبات نجاحه أو لتبرير درجة مرتفعة بثقة.\n\n## نقاط القوة\nأبرز نقطة قوة مثبتة هي وضوح الخطاف الدرامي: رسالة من زوجة متوفاة تدفع جيمس إلى مكان مشترك بينهما، ثم تظهر امرأة تشبهها. يختصر ذلك الدافع والتوتر في عناصر قليلة يسهل فهمها، من دون أن يلغي مساحة التأويل. ثانياً، العلاقة بين الذاكرة والمكان ليست استنتاجاً بعيداً؛ فالملخص يربط المدينة صراحةً بالذكريات التي شاركها الزوجان، ما يجعل الوصول إليها جزءاً من معنى الرحلة.\n\nثالثاً، التشابه المعلن بين ماريا والزوجة في الوجه والصوت يوفر مفارقة سردية محددة، ويمنح القصة سؤالاً يتجاوز مجرد وصول البطل إلى مدينة غامضة. رابعاً، تتوافر للنسخة منصة إصدار واسعة نسبياً بين الحاسوب وأجهزة الجيل الحالي المذكورة في RAWG، إلى جانب مقطع إطلاق رسمي، ما يجعل سياق صدورها قابلاً للتحقق. وهذه مزايا للفكرة والتوثيق والتقديم العام؛ لا ينبغي الخلط بينها وبين شهادة على جودة اللعب أو اكتمال التنفيذ الفني.\n\n## نقاط الضعف\nأهم قيد هو نقص المادة النقدية المستقلة في ملف الأدلة. لا توجد مراجعات متخصصة أو اختبارات تفصيلية تشرح ما نجح وما تعثر، ولذلك لا يمكن تقديم حكم واثق على اللعب أو الأداء التقني. كما أن المعلومات السردية المتاحة تقتصر على ملخص قصير؛ فهي تكفي لتقييم الفرضية، لكنها لا تكفي لتقييم تطور الشخصيات أو تماسك النهاية أو جودة الحوارات.\n\nويظهر القصور نفسه في الجوانب الفنية: وصف الصور والأصوات صادر في سياق ترويجي، ومقطع الإطلاق الرسمي لا يصح اعتباره بديلاً من تحليل بصري أو سمعي مستقل. أما الإيقاع وتنوع المحتوى فلا ترد عنهما تفاصيل قابلة للاختبار إطلاقاً. هذه ليست اتهامات للعبة بوجود عيوب تقنية أو سردية؛ إنها حدود فعلية لما يمكن إثباته. لكنها تخفض سقف الثقة في الحكم النهائي، وتمنع منح درجات ممتازة لمجرد أن العنوان معروف أو أن ملخصه جذاب.\n\n## لمن يناسب هذا العمل؟\nبحسب الفرضية الموثقة وتصنيف الرعب النفسي والبقاء، يبدو العمل مناسباً لمن ينجذب إلى قصص الفقد والذاكرة والغموض، وإلى رعب يقوم على علاقة الشخصيات بالمكان أكثر مما يكتفي بوصف الخطر. كما قد يهم من يريد متابعة عودة عنوان صدر أصله عام 2001 إلى منصات حديثة، مع الانتباه إلى أن الملف لا يثبت مدى وفاء النسخة الجديدة للأصل أو مقدار اختلافها عنه.\n\nأما من يبحث عن توصية مبنية على تحليل تفصيلي للقتال أو الألغاز أو الأداء التقني، فلن يجد في هذه الأدلة ما يكفي لحسم القرار. كذلك لا يمكنني ضمان ملاءمة الإيقاع أو مستوى التحدي لتفضيلات بعينها، لأن هذه العناصر غير موصوفة. التوصية هنا إذن موجهة إلى أصحاب الفضول تجاه الفكرة والجو النفسي، لا بوصفها شهادة تجربة مباشرة أو بديلاً عن مراجعة لعب مفصلة.\n\n## الحكم النهائي\nSilent Hill 2 تملك، وفق المعلومات المتاحة، أساساً سردياً قوياً ومحدداً: رحلة يقودها الفقد، ومدينة ترتبط بذاكرة شخصية، وامرأة يشكل شبهها بزوجة جيمس المتوفاة مصدر توتر واضح. هذه المقومات تبرر ميلاً إيجابياً في تقييم القصة، وتمنح العمل سبباً وجيهاً لجذب جمهور الرعب النفسي. لكن الملف لا يثبت أن الإخراج أو تصميم اللعب أو الموسيقى أو الإيقاع يرتقي إلى مستوى الفكرة؛ فالمصادر المستقلة التفصيلية غير متوافرة هنا، والمواد الفنية المذكورة إما وصف موجز أو ترويج رسمي.\n\nلهذا فالحكم النهائي إيجابي بتحفظ، لا تزكية مطلقة: العمل يبدو جديراً باهتمام محبي الغموض النفسي، لكن الثقة في تقييمه الكامل محدودة، ويجب ألا تُقرأ درجات المحاور بوصفها نتائج اختبار مباشر. أقوى ما نعرفه هو وعد القصة، وأضعف ما نعرفه هو كيفية تنفيذها عبر ساعات اللعب. والإنصاف يقتضي إبقاء هذا الفارق واضحاً بدلاً من ملئه بتفاصيل غير موثقة.",
-        "scores": {
-          "story": 8,
-          "visuals": 7.2,
-          "sound": 7,
-          "pacing": 6.5
-        },
-        "pros": [
-          "فرضية درامية واضحة تجمع رسالة الزوجة المتوفاة برحلة جيمس إلى مدينة ترتبط بذكرياتهما.",
-          "التشابه الموثق بين ماريا والزوجة في الوجه والصوت يخلق توتراً سردياً محدداً.",
-          "ارتباط المكان بذاكرة الشخصيات يمنح الرحلة دلالة تتجاوز الوصول إلى موقع رعب فحسب.",
-          "صدور النسخة في 2024 على الحاسوب وPlayStation 5 وXbox Series S/X، مع وجود مقطع إطلاق رسمي."
-        ],
-        "cons": [
-          "لا يتضمن ملف الأدلة مراجعات مستقلة تفصيلية تكفي لتقييم تصميم اللعب أو جودة التنفيذ بثقة.",
-          "المعلومات السردية موجزة، ولا تسمح بالحكم على تطور الشخصيات أو تماسك القصة كاملة.",
-          "الأوصاف البصرية والصوتية المتاحة ترويجية، ولا تثبت جودة الصورة أو الموسيقى أو الأداء.",
-          "لا توجد بيانات موثقة عن الإيقاع أو طول اللعبة أو تنوع المحتوى، ما يجعل هذا المحور منخفض الثقة."
-        ],
-        "title": "Silent Hill 2",
-        "type": "game",
-        "sourceId": "game:868086",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/silent-hill-2-remake",
-        "sourceRating": 4.46,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 270,
-        "sourceRatingCheckedAt": "2026-11-29T10:16:03.067Z",
-        "audienceScore": 8.9,
-        "releaseDate": "2024-10-08",
-        "poster": "https://media.rawg.io/media/games/09b/09b41c1a2c5761c5b1772a4ae238bb0e.jpg",
-        "backdrop": "https://media.rawg.io/media/games/09b/09b41c1a2c5761c5b1772a4ae238bb0e.jpg",
-        "genres": [
-          "Action",
-          "Adventure"
-        ],
-        "platforms": [
-          "Xbox Series S/X",
-          "PC",
-          "PlayStation 5"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action",
-          "Adventure"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/silent-hill-2-remake",
-            "extract": "Having received a letter from his deceased wife, James heads to where they shared so many memories, in the hope of seeing her one more time: Silent Hill. There, by the lake, he finds a woman eerily similar to her... \"My name...is Maria,\" the woman smiles. Her face, her voice... She's just like her. Experience a master-class in psychological survival horror―lauded as the best in the series―on the latest hardware with chilling visuals and visceral sounds.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Silent_Hill_2",
-            "extract": "Silent Hill 2 is a 2001 survival horror video game developed by Konami's Team Silent and published by Konami for the PlayStation 2. The second installment in the Silent Hill series, Silent Hill 2 centers on James Sunderland, a widower who journeys to the town of Silent Hill after receiving a letter from his dead wife. An extended version containing a bonus scenario, Born from a Wish, and other additions was published for Xbox in December of the same year. In 2002, it was ported to Windows and re-released for the PlayStation 2 as a Greatest Hits version, which includes all bonus content from the Xbox port. A remastered high-definition version was released for the PlayStation 3 and Xbox 360 in 2012 as part of the Silent Hill HD Collection.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — SILENT HILL (Official)",
-            "url": "https://www.youtube.com/watch?v=VDO39mY2gq4",
-            "extract": "Verified public, embeddable promotional trailer: SILENT HILL 2 | Launch Trailer (4K: EN/PEGI) | KONAMI",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "VDO39mY2gq4",
-        "youtubeVideoTitle": "SILENT HILL 2 | Launch Trailer (4K: EN/PEGI) | KONAMI",
-        "reviewMode": "review",
-        "score": 7.2
-      },
+      "article": null,
       "lastError": "groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
       "resumeStatus": null,
       "provider": "openai",
       "tokens": 6772,
       "articlePath": "src/content/reviews/game-silent-hill-2-868086.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-silent-hill-2-868086/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-silent-hill-2-868086/",
+      "publishedAt": "2026-11-30T07:16:09.656Z"
     },
     "game:976564": {
       "key": "game:976564",
@@ -4974,145 +4730,22 @@
         "popularity": 953,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 2,
       "createdAt": "2026-11-28T20:54:24.136Z",
-      "updatedAt": "2026-11-29T13:03:02.116Z",
+      "updatedAt": "2026-11-30T07:16:09.936Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "HELLDIVERS 2",
-        "type": "game",
-        "collectedAt": "2026-11-29T13:02:03.657Z",
-        "sourceId": "game:976564",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/helldivers-2",
-        "overview": "Digital Deluxe Edition Edition includes: ‘DP-53 Savior of the Free’ Armor Set. ‘Will of the People’ Cape. ‘MP-98 Knight’ Weapon. Super Citizen Status. Stratagem Hero Ship Game. ‘Steeled Veterans’ Premium Warbond. About the Game The Galaxy’s Last Line of Offence. Enlist in the Helldivers and join the fight for freedom across a hostile galaxy in a fast, frantic, and ferocious third-person shooter. URGENT BROADCAST – SUPER EARTH ARMED FORCESFreedom. Peace. Democracy. Your Super Earth-born rights. The key pillars of our civilization. Of our very existence. But the war rages on. And everything is once again under threat. Join the greatest military force the galaxy has ever seen and make this a safe and free place to live. BECOME A LEGENDYou will be assembled into squads of up to four Helldivers and assigned strategic missions. Watch each other’s back – friendly fire is an unfortunate certainty of war, but victory without teamwork is impossible. LOADOUTSRain down freedom from above, sneak through enemy territory, or grit your teeth and charge head-first into the jaws of combat. How you deliver liberty is your choice; you’ll have access to a wide array of explosive firepower, life-saving armor and battle-changing stratagems… the jewel in every Helldiver’s arsenal. REQUISITIONSuper Earth recognises your hard work with valuable Requisition. Use it to access different rewards that benefit you, your squad, your destroyer ship and our overall war effort. THREATSEverything on every planet wants you dead. That’s what we’re dealing with. Each enemy has distinct and unpredictable characteristics, tactics, and behavior – but they all fight ferociously and without fear or morality. THE GALACTIC WARCapturing enemy planets, defending against invasions, and completing missions will contribute to our overall effort. This war will be won or lost depending on the actions of everyone involved. We stand together, or we fall apart.",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/helldivers-2",
-            "extract": "Digital Deluxe Edition Edition includes: ‘DP-53 Savior of the Free’ Armor Set. ‘Will of the People’ Cape. ‘MP-98 Knight’ Weapon. Super Citizen Status. Stratagem Hero Ship Game. ‘Steeled Veterans’ Premium Warbond. About the Game The Galaxy’s Last Line of Offence. Enlist in the Helldivers and join the fight for freedom across a hostile galaxy in a fast, frantic, and ferocious third-person shooter. URGENT BROADCAST – SUPER EARTH ARMED FORCESFreedom. Peace. Democracy. Your Super Earth-born rights. The key pillars of our civilization. Of our very existence. But the war rages on. And everything is once again under threat. Join the greatest military force the galaxy has ever seen and make this a safe and free place to live. BECOME A LEGENDYou will be assembled into squads of up to four Helldivers and assigned strategic missions. Watch each other’s back – friendly fire is an unfortunate certainty of war, but victory without teamwork is impossible. LOADOUTSRain down freedom from above, sneak through enemy territory, or grit your teeth and charge head-first into the jaws of combat. How you deliver liberty is your choice; you’ll have access to a wide array of explosive firepower, life-saving armor and battle-changing stratagems… the jewel in every Helldiver’s arsenal. REQUISITIONSuper Earth recognises your hard work with valuable Requisition. Use it to access different rewards that benefit you, your squad, your destroyer ship and our overall war effort. THREATSEverything on every planet wants you dead. That’s what we’re dealing with. Each enemy has distinct and unpredictable characteristics, tactics, and behavior – but they all fight ferociously and without fear or morality. THE GALACTIC WARCapturing enemy planets, defending against invasions, and completing missions will contribute to our overall effort. This war will be won or lost depending on the actions of everyone involved. We stand together, or we fall apart.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Helldivers_2",
-            "extract": "Helldivers 2 is a 2024 cooperative multiplayer third-person shooter video game developed by Arrowhead Game Studios and published by Sony Interactive Entertainment. The sequel to Helldivers (2015), the game is set in the 22nd century and follows the Helldiver Corps of Super Earth, a division of shock troops dispatched to combat various threats to humanity and to spread managed democracy.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — IGN",
-            "url": "https://www.youtube.com/watch?v=jGd0GJnWYPU",
-            "extract": "Verified public, embeddable promotional trailer: Helldivers 2 - Official 'Secrets Beneath the Sands' Teaser Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 132 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "jGd0GJnWYPU",
-        "youtubeVideoTitle": "Helldivers 2 - Official 'Secrets Beneath the Sands' Teaser Trailer",
-        "youtubeChannel": "IGN",
-        "releaseDate": "2024-02-08",
-        "genres": [
-          "Action"
-        ],
-        "platforms": [
-          "Xbox Series S/X",
-          "PC",
-          "PlayStation 5"
-        ],
-        "developers": [
-          "Arrowhead Game Studios"
-        ],
-        "rating": 4.24,
-        "ratingScale": 5,
-        "votes": 132,
-        "poster": "https://media.rawg.io/media/screenshots/755/7552f856f88b0de1dee040121039b079.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Helldivers 2: فكرة تعاونية واضحة، وحكم فني تحدّه الأدلة المتاحة",
-        "summary": "تقدّم Helldivers 2، وفق وصفها المنشور، لعبة تصويب تعاونية من منظور الشخص الثالث تضع فرقاً يصل عدد أفرادها إلى أربعة في مهام ضمن حرب مجرّية جماعية. أبرز عناصرها الموثقة هي ضرورة التنسيق رغم وجود النيران الصديقة، وتعدد أساليب التعامل مع المهمة، واستخدام الأسلحة والعتاد و«الاستراتيجيمات»، وربط إنجازات الفرق بحملة كونية مشتركة. هذه ركائز تمنح الفكرة وضوحاً وتعد بتعاون ذي عواقب، لكنها لا تكفي وحدها لإثبات جودة التنفيذ أو تنوع المهمات الفعلي. لذلك تركز المراجعة على ما تثبته المصادر، وتتحفظ في تقييم الصورة والصوت والإيقاع حيث لا تتوافر مادة وصفية مستقلة كافية. التوصية مبدئياً للأصدقاء الباحثين عن تصويب جماعي، مع ضرورة فهم أن الحكم الفني هنا محدود الأدلة.",
-        "verdict": "Helldivers 2 تملك، بحسب المعلومات الموثقة، أساساً تعاونياً جذاباً: فريق صغير، نيران صديقة تجعل التنسيق مهماً، خيارات معلنة في أسلوب تنفيذ المهمة، وحرب جماعية تتأثر بنتائج اللاعبين. هذا يمنح تصميمها الموصوف هوية أوضح من مجرد إطلاق النار، ويجعلها مرشحة مناسبة لمن يستمتع باللعب التعاوني والتخطيط الجماعي. لكن الأدلة المتاحة لا تتضمن مراجعات مستقلة مفصلة أو وصفاً كافياً للصورة والصوت وبنية المهمات على امتداد التجربة؛ لذلك لا يصح تحويل الوعود التسويقية إلى يقين بشأن جودة التنفيذ. الحكم إيجابي بحذر على الفكرة والتصميم المعلن، لا ادعاء بتجربة مباشرة أو تزكية فنية مكتملة. أوصي بها لمن يقدّر التعاون المنسق، مع التنبيه إلى أن تقدير عناصرها الفنية يظل محدوداً بالمصادر المقدمة.",
-        "body": "## مقدمة وسياق العمل\n\nHelldivers 2 لعبة تصويب وحركة تعاونية من منظور الشخص الثالث، طورتها Arrowhead Game Studios ونشرتها Sony Interactive Entertainment. صدرت في 8 فبراير 2024، وتتوفر وفق البيانات المقدمة على الحاسب وPlayStation 5 وXbox Series S/X. وهي تتمة للعبة Helldivers الصادرة عام 2015، وتضع اللاعب في صفوف فيلق Helldiver التابع لـSuper Earth في حرب ضد تهديدات مجرية. هذه معلومات كتالوجية وتوصيفية، وليست حصيلة تجربة لعب مباشرة؛ والمراجعة هنا حكم تحريري على ما تثبته المصادر المتاحة، لا ادعاء بأن الكاتب لعب اللعبة.\n\nثمة قيد مهم على هذا الحكم: ملف الأدلة لا يضم مراجعات مستقلة تفصيلية أو تحليلاً موثقاً لتجربة اللعب، بل وصفاً عاماً منشوراً في RAWG، ومعلومة موسوعية عن الإطار العام، ومقطعاً ترويجياً موثقاً من IGN لا يتيح وصفه وحده تقييم جودة التنفيذ. لذلك يمكن تحليل تصميم اللعبة المعلن بقدر معقول، لكن لا يمكن الجزم بأداء تقني أو جودة فنية أو ثبات الإيقاع اعتماداً على هذه المواد وحدها. هذا التحفظ ليس نفياً لجودة العمل، بل فصل ضروري بين الحقيقة والاستنتاج.\n\n## الفكرة والقصة أو التجربة\n\nتستند الفكرة إلى دعاية عسكرية ساخرة في عالم يرفع شعارات الحرية والسلام والديمقراطية بينما يرسل جنوده إلى حرب كونية. هذا التناقض حاضر بوضوح في النص التعريفي، ويمنح إعداد Super Earth ملمحاً تهكمياً محتملاً؛ إلا أن المصادر لا توثق كيف يتطور هذا الأسلوب داخل المهمات أو الشخصيات، لذا لا يصح الحكم على نجاح الكتابة الكوميدية أو عمق العالم. المؤكد أن لب التجربة ليس سرد حبكة مفصلة في المعلومات المتاحة، بل الانضمام إلى فرقة وتنفيذ مهام تسهم في جهد حربي أوسع.\n\nتصف المادة الرسمية فرقاً تصل إلى أربعة Helldivers، ومهمات استراتيجية على كواكب معادية، مع مساهمة إنجاز المهمات والاستيلاء على الكواكب والدفاع عنها في مسار «الحرب المجرية». هذه بنية تمنح الفعل الفردي معنى جماعياً معلناً: المهمة ليست معزولة تماماً عن الصراع الأكبر. لكن لا توجد تفاصيل موثقة عن عدد المهام، تتابع أحداثها، أو مقدار تغير الحرب فعلياً، ولذلك تظل قوة هذا الربط مفهوماً واعداً أكثر من كونها نتيجة يمكن تقييمها نهائياً.\n\n## السرد والشخصيات أو تصميم اللعب\n\nأوضح ركيزة تصميمية موثقة هي التعاون القسري عملياً: الوصف ينبه إلى أن النيران الصديقة جزء مؤكد من الحرب، وأن النصر من دون عمل جماعي غير ممكن. هذه ليست مجرد دعوة عامة إلى اللعب مع الأصدقاء؛ إنها قاعدة معلنة تجعل التموضع والانتباه إلى أعضاء الفريق جزءاً من تصور المواجهة. كما يذكر الوصف خيارات متباينة في التعامل مع المهمة: طلب القوة النارية من الجو، التسلل عبر أرض العدو، أو الاندفاع المباشر إلى القتال. ويضاف إليها تنوع في الأسلحة والدروع والاستراتيجيمات، وهي موارد توصف بأنها قادرة على تغيير مجرى الاشتباك.\n\nتلك العناصر توحي بتصميم يسمح بتكوين أساليب مختلفة، لكنها لا تثبت مقدار التوازن بينها أو مدى عمقها، ولا تكشف شروط فتح الأدوات أو كيفية تنسيق استخدامها. كذلك لا تقدم المصادر شخصيات محددة أو أقواساً درامية يمكن تحليلها. لذا يُقاس الجانب السردي هنا بوضوح الفرضية والعالم المعلن، فيما يستند تقدير اللعب إلى العلاقات بين الفريق والخيارات الموصوفة، لا إلى اختراع تفاصيل عن آليات أو مواقف بعينها.\n\n## الإخراج والجوانب الفنية\n\nمن حيث الإخراج المفاهيمي، تجمع اللعبة بين صورة الجندي المنضبط وخطاب رسمي مبالغ في تمجيد الحرب، وبين مهمة تبدو خطرة في عالم معادٍ. هذا التباين يمنح العلامة السردية اتجاهاً واضحاً، ويجعل الشعارات السياسية جزءاً من هوية العمل لا مجرد خلفية فضائية عامة. أما الحكم على الإخراج داخل اللعب، أو على وضوح المشاهد وانتقالاتها، فلا تسنده الأدلة المتاحة. لا يتضمن الملف وصفاً فنياً مستقلاً للمهمات أو معالجة الكاميرا أو جودة التنفيذ، ولا ينبغي استنتاج ذلك من عنوان إعلان ترويجي.\n\n## الصورة والهوية البصرية\n\nالمعلومات المقدمة تحدد منظور الشخص الثالث، والبيئة العامة بوصفها مجرة معادية، لكنها لا تقدم تحليلاً موثقاً للألوان أو تصميم الكواكب والأعداء أو وضوح المؤثرات. لذلك لا أصف مظهراً بعينه ولا أنسب إلى اللعبة تفاصيل بصرية لم يثبتها الملف. الهوية البصرية المفهومية تستند إلى هيئة قوات Super Earth وإلى لغة الحرب والدعاية؛ وهي هوية قابلة للتمييز على مستوى الفكرة، لكن لا تكفي وحدها للحكم على جودة النماذج أو الأداء البصري أو تنوع البيئات. المقطع المتاح موصوف بأنه إعلان تشويقي، ولا توجد في الأدلة قراءة لمحتواه إطاراً بإطار.\n\n## الصوت والموسيقى والأداء\n\nلا تتضمن المصادر بيانات عن الموسيقى أو المؤثرات أو التمثيل الصوتي أو جودة المزج. وعليه، لا يمكن وصف وقع إطلاق النار أو نبرة الشخصيات أو دور الموسيقى في رفع التوتر، حتى لو بدت هذه عناصر متوقعة في لعبة تصويب. وجود فيديو ترويجي موثق لا يساوي دليلاً كافياً على جودة الصوت داخل اللعبة، كما أن عنوانه لا يثبت محتوى مشاهد أو مقاطع مسموعة. تقييم هذا المحور منخفض الثقة ومحايد، لا اتهام بضعف الصوت ولا مديح له.\n\n## الإيقاع والبناء وتنوع المحتوى\n\nتصف RAWG التجربة بأنها سريعة ومحمومة وعنيفة، وتذكر مهاماً استراتيجية ومجموعة من الخيارات القتالية. هذه أوصاف مصدرها تقديم اللعبة، لا قياس مستقل لإيقاع اللعب. يمكن استنتاج أن الصيغة تستهدف مواجهات نشطة وأن التنويع المقصود يشمل طريقة الاقتراب من المهمة والعتاد والاستراتيجيمات، لكن لا تتوافر أدلة كافية على طول المهمات أو تكرارها أو تصاعد صعوبتها أو مقدار اختلافها الفعلي. كذلك لا يمكن الجزم بأن الحرب الجماعية توفر تغيراً ملموساً ومتواصلاً؛ الموثق هو أن إنجازات اللاعبين تسهم فيها. لذلك تبدو البنية واعدة على الورق، مع بقاء استدامة التنوع والإيقاع سؤالين غير محسومين.\n\n## نقاط القوة\n\nأقوى ما يمكن تثبيته هو وضوح مركز التجربة التعاوني، ووجود النيران الصديقة بوصفها عاملاً معلناً يرفع أهمية التنسيق، لا مجرد خيار إضافي. وتدعم الفكرةَ خياراتٌ متنوعة معلنة بين التسلل والهجوم المباشر وطلب القوة النارية، إلى جانب الأسلحة والدروع والاستراتيجيمات. كذلك تضيف الحرب المجرية إطاراً جماعياً يصل المهام الفردية بالاستيلاء على الكواكب والدفاع عنها، فيما تمنح دعاية Super Earth العالم نبرة سياسية ساخرة محتملة. هذه نقاط قوة في التصميم الموصوف، ولا تعني أن المصادر أثبتت نجاح كل منها أثناء اللعب.\n\n## نقاط الضعف\n\nأبرز نقطة ضعف في التقييم المتاح هي نقص الأدلة التفصيلية: لا توجد مراجعات مستقلة موثقة تشرح جودة التنفيذ أو حدود الأنظمة، ولا معلومات كافية عن تنوع المهمات الفعلي. لا يمكن أيضاً تقييم السرد والشخصيات بما يتجاوز الإطار الدعائي، أو الحكم على الصورة والصوت من وصف كتالوجي. أما النيران الصديقة، فعلى الرغم من أنها قد تعزز التعاون، فمن المنطقي أن تجعل التنسيق مطلباً أساسياً؛ لكن المصادر لا تثبت إن كانت تنتج إحباطاً أو توازناً جيداً، لذا لا أقدم ذلك كعيب محقق. تقييمات الجمهور في RAWG تبلغ 4.24 من 5 استناداً إلى 132 صوتاً، وهي إشارة جماهيرية ثانوية فقط، لا بديل عن هذا الحكم التحريري ولا عن مراجعات مستقلة.\n\n## لمن يناسب هذا العمل؟\n\nوفق تصميمها المعلن، تناسب Helldivers 2 من يبحث عن تصويب تعاوني ضمن فريق صغير، ويستمتع بالتواصل والتنسيق واتخاذ قرار مشترك بشأن أسلوب المهمة. وقد تجذب من يفضل أن ترتبط المهمات بحملة جماعية أوسع، أو من يستهويه عالم يخلط الخطاب العسكري بالدعاية السياسية. في المقابل، لا تكفي الأدلة المقدمة للتوصية بها تحديداً لمن يريد تجربة قصصية فردية عميقة، أو لتأكيد ملاءمتها لمن يفضل اللعب المنفرد؛ فالمصادر لا تفصل تلك الجوانب. المقطع الترويجي الرسمي المتاح يحمل عنوان «Secrets Beneath the Sands»، لكن العنوان وحده لا يبرر استنتاج محتوى إضافي أو اعتبار الإعلان تقييماً للعبة.\n\n## الحكم النهائي\n\nHelldivers 2 تملك أساساً تصميمياً واضحاً ومتماسكاً في وصفها: تعاون رباعي، نيران صديقة تفرض الانتباه للفريق، خيارات معلنة لأسلوب المواجهة، وحرب مشتركة تتصل نتائجها بالكواكب والجهد الجماعي. هذا يكفي لحكم إيجابي حذر على الفكرة، ويجعلها مرشحة للاهتمام لدى محبي التصويب التعاوني. لكنه لا يبرر حكماً قاطعاً على السرد المنفذ أو الصورة أو الصوت أو استدامة المحتوى، لأن ملف الأدلة لا يقدم ما يكفي لتلك الأحكام. الدرجات أدناه تقديرات تحريرية محدودة الثقة، لا نتائج تجربة مباشرة؛ ودرجتا الصورة والصوت محايدتان بسبب غياب الشواهد، لا لأن ضعفهما ثبت. التوصية مشروطة بتفضيل اللعب الجماعي، مع التصريح بوضوح بأن التقييم الفني الكامل يحتاج مصادر مستقلة أكثر تفصيلاً.",
-        "scores": {
-          "story": 7.2,
-          "visuals": 6,
-          "sound": 6,
-          "pacing": 7
-        },
-        "pros": [
-          "تصميم تعاوني واضح لفرق يصل عددها إلى أربعة، مع تأكيد صريح أن التنسيق ضروري.",
-          "النيران الصديقة تمنح التعاون وزناً تصميمياً ملموساً في الوصف الرسمي.",
-          "خيارات معلنة للاقتراب من المهام تشمل التسلل والهجوم المباشر وطلب القوة النارية.",
-          "الأسلحة والدروع والاستراتيجيمات تقدم أساساً معلناً لتخصيص أسلوب الفريق.",
-          "ربط إنجاز المهمات والاستيلاء على الكواكب والدفاع عنها بحرب مجرية جماعية."
-        ],
-        "cons": [
-          "المصادر المقدمة لا تكفي لإثبات تنوع المهمات أو استدامة المحتوى على المدى الطويل.",
-          "لا تتوفر أدلة تفصيلية تسمح بتقييم الصورة أو الموسيقى أو المؤثرات أو الأداء الصوتي.",
-          "المعلومات السردية تشرح الإطار الدعائي والعالم، لكنها لا توثق تطور الشخصيات أو الحبكة.",
-          "وصف الإيقاع بأنه سريع ومحموم صادر عن مادة تعريفية، ولا يصاحبه تحليل مستقل لتجربة اللعب.",
-          "التقييم الجماهيري المذكور محدود بـ132 صوتاً ولا يمكن أن يحل محل مراجعات مستقلة مفصلة."
-        ],
-        "title": "HELLDIVERS 2",
-        "type": "game",
-        "sourceId": "game:976564",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/helldivers-2",
-        "sourceRating": 4.24,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 132,
-        "sourceRatingCheckedAt": "2026-11-29T13:02:03.657Z",
-        "audienceScore": 8.5,
-        "releaseDate": "2024-02-08",
-        "poster": "https://media.rawg.io/media/screenshots/755/7552f856f88b0de1dee040121039b079.jpg",
-        "backdrop": "https://media.rawg.io/media/screenshots/755/7552f856f88b0de1dee040121039b079.jpg",
-        "genres": [
-          "Action"
-        ],
-        "platforms": [
-          "Xbox Series S/X",
-          "PC",
-          "PlayStation 5"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/helldivers-2",
-            "extract": "Digital Deluxe Edition Edition includes: ‘DP-53 Savior of the Free’ Armor Set. ‘Will of the People’ Cape. ‘MP-98 Knight’ Weapon. Super Citizen Status. Stratagem Hero Ship Game. ‘Steeled Veterans’ Premium Warbond. About the Game The Galaxy’s Last Line of Offence. Enlist in the Helldivers and join the fight for freedom across a hostile galaxy in a fast, frantic, and ferocious third-person shooter. URGENT BROADCAST – SUPER EARTH ARMED FORCESFreedom. Peace. Democracy. Your Super Earth-born rights. The key pillars of our civilization. Of our very existence. But the war rages on. And everything is once again under threat. Join the greatest military force the galaxy has ever seen and make this a safe and free place to live. BECOME A LEGENDYou will be assembled into squads of up to four Helldivers and assigned strategic missions. Watch each other’s back – friendly fire is an unfortunate certainty of war, but victory without teamwork is impossible. LOADOUTSRain down freedom from above, sneak through enemy territory, or grit your teeth and charge head-first into the jaws of combat. How you deliver liberty is your choice; you’ll have access to a wide array of explosive firepower, life-saving armor and battle-changing stratagems… the jewel in every Helldiver’s arsenal. REQUISITIONSuper Earth recognises your hard work with valuable Requisition. Use it to access different rewards that benefit you, your squad, your destroyer ship and our overall war effort. THREATSEverything on every planet wants you dead. That’s what we’re dealing with. Each enemy has distinct and unpredictable characteristics, tactics, and behavior – but they all fight ferociously and without fear or morality. THE GALACTIC WARCapturing enemy planets, defending against invasions, and completing missions will contribute to our overall effort. This war will be won or lost depending on the actions of everyone involved. We stand together, or we fall apart.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Helldivers_2",
-            "extract": "Helldivers 2 is a 2024 cooperative multiplayer third-person shooter video game developed by Arrowhead Game Studios and published by Sony Interactive Entertainment. The sequel to Helldivers (2015), the game is set in the 22nd century and follows the Helldiver Corps of Super Earth, a division of shock troops dispatched to combat various threats to humanity and to spread managed democracy.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — IGN",
-            "url": "https://www.youtube.com/watch?v=jGd0GJnWYPU",
-            "extract": "Verified public, embeddable promotional trailer: Helldivers 2 - Official 'Secrets Beneath the Sands' Teaser Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "jGd0GJnWYPU",
-        "youtubeVideoTitle": "Helldivers 2 - Official 'Secrets Beneath the Sands' Teaser Trailer",
-        "reviewMode": "review",
-        "score": 6.6
-      },
+      "article": null,
       "lastError": "groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
       "resumeStatus": null,
       "provider": "openai",
       "tokens": 6037,
       "articlePath": "src/content/reviews/game-helldivers-2-976564.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-helldivers-2-976564/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-helldivers-2-976564/",
+      "publishedAt": "2026-11-30T07:16:09.936Z"
     },
     "game:616688": {
       "key": "game:616688",
@@ -5280,152 +4913,22 @@
         "popularity": 901,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-11-28T22:45:53.907Z",
-      "updatedAt": "2026-11-29T16:16:42.836Z",
+      "updatedAt": "2026-11-30T07:16:10.627Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Hades II",
-        "type": "game",
-        "collectedAt": "2026-11-29T16:16:03.832Z",
-        "sourceId": "game:891238",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/hades-ii",
-        "overview": "The first-ever sequel from Supergiant Games builds on the best aspects of the original god-like rogue-like dungeon crawler in an all-new, action-packed, endlessly replayable experience rooted in the Underworld of Greek myth and its deep connections to the dawn of witchcraft. BATTLE BEYOND THE UNDERWORLD As the immortal Princess of the Underworld, you'll explore a bigger, deeper mythic world, vanquishing the forces of the Titan of Time with the full might of Olympus behind you, in a sweeping story that continually unfolds through your every setback and accomplishment. MASTER WITCHCRAFT AND DARK SORCERY Infuse your legendary weapons of Night with ancient magick, so that none may stand in your way. Become stronger still with powerful Boons from more than a dozen Olympian gods, from Apollo to Zeus. There are nearly limitless ways to build your abilities.",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/hades-ii",
-            "extract": "The first-ever sequel from Supergiant Games builds on the best aspects of the original god-like rogue-like dungeon crawler in an all-new, action-packed, endlessly replayable experience rooted in the Underworld of Greek myth and its deep connections to the dawn of witchcraft. BATTLE BEYOND THE UNDERWORLD As the immortal Princess of the Underworld, you'll explore a bigger, deeper mythic world, vanquishing the forces of the Titan of Time with the full might of Olympus behind you, in a sweeping story that continually unfolds through your every setback and accomplishment. MASTER WITCHCRAFT AND DARK SORCERY Infuse your legendary weapons of Night with ancient magick, so that none may stand in your way. Become stronger still with powerful Boons from more than a dozen Olympian gods, from Apollo to Zeus. There are nearly limitless ways to build your abilities.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Hades_II",
-            "extract": "Hades II is a 2025 roguelike action role-playing game developed and published by Supergiant Games, serving as a sequel to Hades (2020), making it the studio's first sequel. Announced in December 2022, it initially released in early access for Windows in May 2024 and for macOS in October 2024. The full game released in September 2025 for both platforms alongside Nintendo Switch and Nintendo Switch 2, and later for PlayStation 5 and Xbox Series X/S in April 2026. The game follows Melinoë, Princess of the Underworld and sister to Zagreus, the protagonist of the first game. Melinoë aims to defeat Chronos, the Titan of Time, with the aid of other Olympian Gods. Hades II received critical acclaim for its gameplay, art style, music, and voice acting, although its ending on release received some criticism.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — PlayStation Canada",
-            "url": "https://www.youtube.com/watch?v=v30XJc7nuYs",
-            "extract": "Verified public, embeddable promotional trailer: Hades II - Announce Trailer | PS5 Games",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 147 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "v30XJc7nuYs",
-        "youtubeVideoTitle": "Hades II - Announce Trailer | PS5 Games",
-        "youtubeChannel": "PlayStation Canada",
-        "releaseDate": "2025-09-25",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG",
-          "Indie"
-        ],
-        "platforms": [
-          "Xbox Series S/X",
-          "PC",
-          "Nintendo Switch"
-        ],
-        "developers": [
-          "Supergiant Games"
-        ],
-        "rating": 4.36,
-        "ratingScale": 5,
-        "votes": 147,
-        "poster": "https://media.rawg.io/media/games/8fd/8fd2e8317849fd265ad8781c324d4ec2.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Hades II: توسعة طموحة للأسطورة، مع تحفظات على خاتمتها",
-        "summary": "تقدم Hades II متابعةً لطموح Supergiant Games في المزج بين قتال الحركة والبناء المتغير لمحاولات متكررة، وهذه المرة عبر ميلينوئي، أميرة العالم السفلي والساعية إلى هزيمة كرونوس، عملاق الزمن. تشير المعلومات المتاحة إلى عالم أسطوري أوسع، ومباركات من آلهة متعددة، وقصة تتكشف مع التعثر والإنجاز؛ كما نالت اللعبة إشادة نقدية بعناصر اللعب والفن والموسيقى والأداء الصوتي. لكن الحفاوة ليست بلا تحفظ: نهاية النسخة التي صدرت تلقت انتقادات، وهو ما يحد من اكتمال الأثر السردي بحسب المصادر. هذه مراجعة تحريرية مبنية على البيانات الموثقة والمواد الرسمية المنشورة، لا على تجربة لعب مباشرة؛ لذلك تميّز بين ما تؤكده المصادر وما تستنتجه القراءة النقدية، وتبقي الدرجة مستقلة عن متوسط الجمهور.",
-        "verdict": "Hades II تتمة قوية ومتميزة في تصورها العام: بطلة جديدة مرتبطة مباشرة بعالم الجزء الأول، خصم أسطوري واضح، وبنية تعِد بتجدد المحاولات وتعدد تشكيلات القدرات. وتدعم الإشادة المنشورة بعناصر اللعب والفن والموسيقى والأداء الصوتي الحكم بأنها عمل متماسك لا يكتفي بإعادة الاسم، بل يوسع نطاق الأسطورة والرحلة. مع ذلك، لا تسمح المعلومات المتاحة بتفصيل كل جوانب التنفيذ أو الادعاء بتقييم تجربة اللعب مباشرة، كما أن الانتقاد الموثق للخاتمة يضعف اكتمال القصة ويبرر التحفظ في محور السرد. المحصلة توصية واضحة لمحبي ألعاب الحركة ذات المحاولات المتكررة والأساطير اليونانية، مع تنبيه لمن يجعل الإغلاق القصصي أولوية قصوى. متوسط RAWG مؤشر جماهيري ثانوي فحسب، وليس أساس هذا الحكم التحريري.",
-        "body": "## مقدمة وسياق العمل\nصدرت Hades II في سبتمبر 2025 بوصفها أول تتمة من تطوير Supergiant Games، بعد إتاحة مبكرة بدأت على الحاسوب في 2024 وفق المعلومات المنشورة في ملف الأدلة. وهي لعبة حركة وأدوار مستقلة، تتصل مباشرة بعالم Hades وبالأساطير اليونانية، لكنها تنقل مركز الرحلة إلى شخصية أخرى. هذا السياق مهم: قيمة التتمة لا تُقاس بمجرد عودة عالم معروف، بل بقدرتها على توسيعه مع الاحتفاظ بما جعل بنيته قابلة للتجدد. ملف RAWG يصف عالماً أسطورياً أعمق وتجربة متجددة، فيما تقدم صفحة ويكيبيديا خطها العام ومعلومات الإصدار. أما إعلان PlayStation الرسمي فيثبت وجود مادة ترويجية مخصصة لـPS5، ولا يكفي وحده لإثبات تفاصيل اللعب أو جودة الأداء. هذه مراجعة تحريرية بعد الإصدار، لكنها ليست شهادة لعب مباشرة؛ لذلك تستند الأحكام التالية إلى تلك البيانات والإشادات المنشورة، وتفصل الاستنتاج عن الحقيقة المؤكدة.\n\n## الفكرة والقصة أو التجربة\nتضع اللعبة ميلينوئي، أميرة العالم السفلي وشقيقة زاغريوس بحسب ويكيبيديا، في مواجهة كرونوس، عملاق الزمن. ويصف RAWG غايتها بأنها هزيمة قوى هذا الخصم بمساندة آلهة الأولمب، ضمن قصة تتكشف مع كل تعثر وإنجاز. الفكرة تجمع بذلك بين صراع شخصي داخل عائلة أسطورية وبين خصم ذي دلالة زمنية، وتتيح صيغة المحاولات المتكررة أن تكون العودة جزءاً من طريقة تقدم الحكاية، لا مجرد إعادة للمحتوى نفسه. لكن لا تتوافر في ملف الأدلة تفاصيل كافية عن الحوارات أو تحولات الحبكة أو مصائر الشخصيات، لذا لا يصح اختلاق أمثلة درامية أو الادعاء بأن كل مسارات السرد ناجحة. المعلومة النقدية الأهم هنا أن نهاية اللعبة عند إصدارها تلقت انتقادات؛ وهذا يفرض التمييز بين جاذبية الفرضية واتساع السرد من جهة، وبين اكتمال الخاتمة من جهة أخرى. الفكرة واعدة ومتصلة عضوياً بالبنية، غير أن أثرها النهائي لا يبدو محسوماً لصالحها بالكامل.\n\n## السرد والشخصيات أو تصميم اللعب\nبحسب وصف RAWG، تتقدم القصة عبر ما تحققه البطلة وما تواجهه من إخفاق، بينما تتيح البنية بناء القدرات بطرائق كثيرة. وتذكر البيانات مباركات يقدمها أكثر من اثني عشر إلهاً، من أبولو إلى زيوس، إلى جانب أسلحة ليلية يمكن إشباعها بالسحر القديم. هذه عناصر موثقة تشير إلى تعدد خيارات التخصيص، وتؤسس لإمكان اختلاف المحاولات من دون أن نحدد آليات دقيقة لم يوردها الملف. أما على مستوى الشخصيات، فالمعروف هو مركزية ميلينوئي وصلتها بزاغريوس وخصومتها مع كرونوس، إضافة إلى مساعدة الأولمبيين؛ ولا تتوافر مادة كافية للحكم على عمق كل شخصية أو كتابة حواراتها. لذا تكمن قوة التصميم المثبتة في التقاء نمو القوة بتقدم الحكاية، وفي التنوع المقصود للبناء، لا في ادعاء تفاصيل عن القتال أو ذكاء الخصوم. الإشادة النقدية العامة باللعب تعزز الانطباع الإيجابي، لكنها لا تعوض غياب وصف مستقل أكثر تفصيلاً لآليات التنفيذ.\n\n## الإخراج والجوانب الفنية\nتتحدث المصادر عن مشروع يوسع جوانب الجزء السابق ويقدم عالماً أسطورياً أكبر وأعمق، مع بنية قابلة لإعادة اللعب على نطاق واسع. هذه مؤشرات إخراجية على طموح واضح في توحيد الموضوع والأنظمة: السحر والأسلحة والمباركات ليست إضافات منفصلة عن سياق الساحرة والعالم السفلي، وفق الوصف الرسمي الوارد في RAWG. كما تذكر ويكيبيديا أن اللعبة تلقت إشادة نقدية عامة بطريقة اللعب، وهو ما يدعم تقييم نجاحها الإجمالي، لا حكماً تفصيلياً على كل قرار تصميمي. لا يقدم ملف الأدلة معلومات كافية عن بنية المراحل أو تنوع الأعداء أو واجهات الاستخدام أو مستوى الصعوبة، ولذلك لا يمكن الجزم بمدى صقل كل جزء أو بكيفية توازن الخيارات. والحكم المنصف أن الرؤية تبدو متماسكة على مستوى الفكرة الموثقة: توسعة للعالم مع تنوع في البناء وتقدم متكرر. أما وصفها بأنها ابتكار جذري أو تحديد مواضع تفوقها الدقيقة فسيكون تجاوزاً لما تسمح به الشواهد.\n\n## الصورة والهوية البصرية\nالإشادة المنشورة بالأسلوب الفني حاضرة في ملخص ويكيبيديا، كما يؤكد وجود إعلان رسمي لقناة PlayStation Canada أن العمل حظي بترويج مرئي لمنصة PS5. لكن وجود المقطع لا يثبت وحده جودة الصورة داخل اللعب، ولا ينبغي تحويل الإعلان إلى مشاهدة نقدية بديلة. الثابت إذن هو أن الهوية الفنية عُدت من نقاط التقدير لدى النقاد، وأن الإطار الأسطوري يمنح المشروع أساساً بصرياً واضحاً؛ أما الألوان والتكوينات والرسوم المتحركة والتفاصيل التقنية فلا يقدم ملف الأدلة وصفاً مستقلاً موثقاً لها. لذلك تعكس درجة هذا المحور سمعة فنية إيجابية موثقة، مع سقف تحفظ يمنع إطلاق أحكام تفصيلية غير مسنودة. والتمييز مهم بين هوية ذات صدى نقدي وبين تحليل عناصرها الجزئية: الأولى مدعومة، والثاني يحتاج إلى مصادر أو مشاهدة لا تتوافر هنا. النتيجة تقييم إيجابي، لا ادعاء بمعرفة مشاهد بعينها أو أداء اللعبة البصري على كل منصة.\n\n## الصوت والموسيقى والأداء\nتعد الموسيقى والأداء الصوتي من الجوانب التي تذكرها ويكيبيديا ضمن ما حظي بإشادة نقدية، وهي قرينة مباشرة على استقبال إيجابي لهذه العناصر. لكن الأدلة لا تتضمن أسماء مؤدين أو تفاصيل عن التأليف أو الآلات أو توزيع الموسيقى بين المواجهات والمقاطع السردية؛ لذا لا يمكن نسبة خصائص بعينها إلى العمل أو وصف مشهد صوتي محدد. ما يمكن قوله هو أن التقدير المنشور يشمل الصوت بوصفه جزءاً من نجاح اللعبة، وأن وجود شخصيات أسطورية متعددة ينسجم من حيث المبدأ مع أهمية الأداء في تقديم عالمها، من دون أن نخلط هذا الاستنتاج بمعلومة مؤكدة عن جودة أداء كل شخصية. درجة المحور تعبر عن الإشادة العامة، وتبقى دون مستوى حكم استثنائي لأن الملف لا يقدم تحليلًا مستقلاً أوسع أو تفاصيل مقارنة. بهذا القدر، يبدو الصوت ركيزة داعمة للصورة العامة، لكن الأدلة لا تسمح بتقديمه باعتباره العنصر الحاسم الذي يحمل التجربة وحده.\n\n## الإيقاع والبناء وتنوع المحتوى\nتصف RAWG اللعبة بأنها قابلة لإعادة اللعب باستمرار، وتربط انكشاف قصتها بالتعثر والإنجاز؛ كما تشير إلى عدد كبير من مصادر المباركات وإلى إمكانات واسعة لبناء القدرات. هذه المعطيات تسند حكماً إيجابياً على الإيقاع البنيوي: تكرار المحاولة ليس موصوفاً كإعادة محضة، بل كجزء من التقدم، والتنوع المحتمل في التركيبات يهيئ أسباباً للعودة. مع ذلك، لا نعرف من الملف طول المحاولات أو توازنها أو مقدار التكرار الفعلي بين المناطق، ولا توجد معلومات كافية لتقرير إن كانت وتيرة السرد تتباطأ في مواضع معينة. هنا ينبغي أيضاً ألا نخفي أثر الخاتمة المنتقدة: حتى إن كان التقدم المتكرر جذاباً، فإن النهاية محل التحفظ تؤثر في الإحساس بإغلاق الرحلة ككل. الدرجة تعكس قوة واضحة في تصميم التجدد وتنوع البناء، مع قدر من الحذر تجاه الإيقاع القصصي النهائي الذي لا تصفه المصادر بما يكفي.\n\n## نقاط القوة\nأبرز مكاسب Hades II، وفق ما تثبته البيانات، أنها لا تعتمد على مجرد تكرار عنوان سابق: تمنح القيادة لميلينوئي، وتضعها في صراع مع كرونوس، وتوسع المجال الأسطوري بما تصفه RAWG بأنه عالم أكبر وأعمق. ويأتي بعد ذلك تلاقي المحاولة المتكررة مع تقدم القصة، وهو تصور يخدم نوع اللعبة ويجعل الإخفاق والإنجاز جزءاً من الرحلة المعلنة. كذلك يمنح تعدد الآلهة والمباركات، مع تنوع وسائل تقوية الأسلحة وبناء القدرات، أساساً قوياً لإعادة اللعب. وأخيراً، تتفق الإشادات النقدية المنشورة على حضور اللعب والفن والموسيقى والأداء الصوتي ضمن الجوانب الإيجابية. هذه ليست تفاصيل عن كل لحظة أو نظام، لكنها مجموعة مزايا ملموسة ومسنودة تكفي لتفسير مكانة العمل بوصفه تتمة طموحة ذات أكثر من مصدر جذب، لا مجرد عودة شكلية إلى عالم مألوف.\n\n## نقاط الضعف\nالتحفظ الأوضح الذي يرد في الأدلة يتعلق بالنهاية: تذكر ويكيبيديا أن خاتمة اللعبة عند صدورها تعرضت لبعض النقد. لا تتوافر تفاصيل تحدد طبيعة الاعتراض، لذلك لا يصح وصفها بأنها مبتورة أو غير مفهومة، لكن وجود هذا النقد يجعل اكتمال الأثر السردي موضع سؤال مشروع. وثمة حد آخر في تقييم هذا الملف نفسه: وصف اللعب والإخراج والصوت يأتي في معظمه على هيئة إشادة عامة أو بيانات تعريفية، ولا يقدم مشاهد أو تحليلاً تفصيلياً يمكنه إثبات جودة كل نظام أو إظهار قصوره. هذا ليس عيباً مؤكداً في اللعبة، بل قيد معرفي ينبغي ألا يموه في مراجعة أمينة. أما تكرار المحاولات فقد يكون أقل جاذبية لمن لا يفضل هذا النوع البنيوي، غير أن الأدلة لا تثبت أن التكرار تحول إلى رتابة؛ لذا يُذكر بوصفه اعتبارات ملاءمة لا عيباً محققاً.\n\n## لمن يناسب هذا العمل؟\nتوصى اللعبة أساساً لمن يحب ألعاب الحركة ذات المحاولات المتكررة، ويرغب في بناء قدرات متغير ضمن عالم يستلهم الأساطير اليونانية. كما تبدو خياراً مناسباً لمن تابع Hades ويريد العودة إلى ذلك الإطار من خلال بطلة جديدة وصراع مختلف، مع التنبيه إلى أن ملف الأدلة لا يحدد مقدار المعرفة السابقة المطلوب لفهم القصة. تعدد الآلهة والمباركات والأسلحة يدعم جاذبيتها لمن يستمتع بتجريب تركيبات متنوعة، بينما قد يكون التحفظ المتعلق بالخاتمة مهماً لمن يضع الإغلاق السردي المحكم فوق عناصر اللعب المتجددة. ولا ينبغي اعتبار متوسط RAWG، البالغ 4.36 من 5 استناداً إلى 147 صوتاً، بديلاً عن هذا التقدير؛ إنه مؤشر جمهور محدود الحجم ومنسوب إلى منصته. كذلك تتباين المنصات المذكورة بين بيانات RAWG التي تسرد الحاسوب وNintendo Switch وXbox Series، وبيانات الإصدار التي تذكر وصولاً لاحقاً إلى PS5 وSwitch 2، مع وجود إعلان رسمي لـPS5؛ لذا يستحسن الرجوع إلى متجر المنصة قبل الشراء.\n\n## الحكم النهائي\nHades II تتمة جديرة بالتوصية، لأن الأدلة ترسم مشروعاً يجمع بين بطلة ذات صلة بالعالم السابق، وخصم أسطوري محدد، وتقدم حكائي يرتبط بالمحاولات، وخيارات واسعة لبناء القدرات. كما أن تلقي اللعب والأسلوب الفني والموسيقى والأداء الصوتي إشادة نقدية يمنح الحكم الإيجابي أساساً يتجاوز بيانات التسويق وحدها. في المقابل، لا يصح إغفال النقد الموجه إلى النهاية، ولا تحويل الإشادات العامة إلى ادعاء بأن جميع جوانب التنفيذ ممتازة. لهذا يأتي التقييم مرتفعاً في الصورة والصوت، وجيداً جداً في بنية اللعب والإيقاع، وأكثر تحفظاً في القصة حيث يظهر قيد الخاتمة. إنها توصية لمحبي النوع وعالم الأساطير، مع تحذير صريح لمن يشترط خاتمة سردية لا تثير الجدل. هذا حكم تحريري مستند إلى الأدلة المتاحة، لا انطباع تجربة مباشرة.",
-        "scores": {
-          "story": 7.6,
-          "visuals": 8.5,
-          "sound": 8.4,
-          "pacing": 8.1
-        },
-        "pros": [
-          "بطلة جديدة وصراع واضح مع كرونوس، ضمن امتداد لعالم Hades.",
-          "تقدم القصة مرتبط بالتعثر والإنجاز بحسب وصف RAWG.",
-          "تنوع موثق في المباركات والآلهة وسبل بناء القدرات.",
-          "إشادة نقدية منشورة باللعب والأسلوب الفني والموسيقى والأداء الصوتي."
-        ],
-        "cons": [
-          "تلقت نهاية اللعبة عند الإصدار انتقادات، بما يضع اكتمال الأثر السردي موضع تحفظ.",
-          "المصادر المتاحة لا تقدم تفاصيل كافية للحكم على عمق الشخصيات أو جودة الحوارات.",
-          "لا تتوافر معلومات موثقة كافية عن توازن المحاولات أو تكرار المحتوى أو الإيقاع التفصيلي.",
-          "الأدلة الفنية والصوتية المتاحة إشادات عامة، لا تحليلاً موثقاً للعناصر الجزئية أو أدائها على كل منصة."
-        ],
-        "title": "Hades II",
-        "type": "game",
-        "sourceId": "game:891238",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/hades-ii",
-        "sourceRating": 4.36,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 147,
-        "sourceRatingCheckedAt": "2026-11-29T16:16:03.832Z",
-        "audienceScore": 8.7,
-        "releaseDate": "2025-09-25",
-        "poster": "https://media.rawg.io/media/games/8fd/8fd2e8317849fd265ad8781c324d4ec2.jpg",
-        "backdrop": "https://media.rawg.io/media/games/8fd/8fd2e8317849fd265ad8781c324d4ec2.jpg",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG",
-          "Indie"
-        ],
-        "platforms": [
-          "Xbox Series S/X",
-          "PC",
-          "Nintendo Switch"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action",
-          "Adventure",
-          "RPG",
-          "Indie"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/hades-ii",
-            "extract": "The first-ever sequel from Supergiant Games builds on the best aspects of the original god-like rogue-like dungeon crawler in an all-new, action-packed, endlessly replayable experience rooted in the Underworld of Greek myth and its deep connections to the dawn of witchcraft. BATTLE BEYOND THE UNDERWORLD As the immortal Princess of the Underworld, you'll explore a bigger, deeper mythic world, vanquishing the forces of the Titan of Time with the full might of Olympus behind you, in a sweeping story that continually unfolds through your every setback and accomplishment. MASTER WITCHCRAFT AND DARK SORCERY Infuse your legendary weapons of Night with ancient magick, so that none may stand in your way. Become stronger still with powerful Boons from more than a dozen Olympian gods, from Apollo to Zeus. There are nearly limitless ways to build your abilities.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Hades_II",
-            "extract": "Hades II is a 2025 roguelike action role-playing game developed and published by Supergiant Games, serving as a sequel to Hades (2020), making it the studio's first sequel. Announced in December 2022, it initially released in early access for Windows in May 2024 and for macOS in October 2024. The full game released in September 2025 for both platforms alongside Nintendo Switch and Nintendo Switch 2, and later for PlayStation 5 and Xbox Series X/S in April 2026. The game follows Melinoë, Princess of the Underworld and sister to Zagreus, the protagonist of the first game. Melinoë aims to defeat Chronos, the Titan of Time, with the aid of other Olympian Gods. Hades II received critical acclaim for its gameplay, art style, music, and voice acting, although its ending on release received some criticism.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — PlayStation Canada",
-            "url": "https://www.youtube.com/watch?v=v30XJc7nuYs",
-            "extract": "Verified public, embeddable promotional trailer: Hades II - Announce Trailer | PS5 Games",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "v30XJc7nuYs",
-        "youtubeVideoTitle": "Hades II - Announce Trailer | PS5 Games",
-        "reviewMode": "review",
-        "score": 8.1
-      },
+      "article": null,
       "lastError": "All AI writer providers failed: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama-3.3-70b-instruct\",\"code\":404},\"user_id\":\"user_3LyU961ZmcBizhleVUGqqzMQLht\"}",
       "resumeStatus": null,
       "provider": "openai",
       "tokens": 5889,
       "articlePath": "src/content/reviews/game-hades-ii-891238.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-hades-ii-891238/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-hades-ii-891238/",
+      "publishedAt": "2026-11-30T07:16:10.627Z"
     },
     "game:994603": {
       "key": "game:994603",
@@ -5440,146 +4943,22 @@
         "popularity": 886,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 2,
       "createdAt": "2026-11-28T22:49:13.838Z",
-      "updatedAt": "2026-11-29T07:16:33.167Z",
+      "updatedAt": "2026-11-30T07:16:09.134Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Split Fiction",
-        "type": "game",
-        "collectedAt": "2026-11-29T07:16:01.082Z",
-        "sourceId": "game:994603",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/split-fiction",
-        "overview": "Embrace mind-blowing moments as you’re pulled deep into the many worlds of Split Fiction, a boundary-pushing co-op action adventure from the studio behind 2021 Game of the Year Winner, It Takes Two. Mio and Zoe are contrasting writers – one writes sci-fi and the other writes fantasy – who become trapped in their own stories after being hooked up to a machine designed to steal their creative ideas. They’ll have to rely on each other to break free with their memories in-tact, working together to master a variety of abilities and overcome diverse challenges while jumping between sci-fi and fantasy worlds in this unexpected tale of friendship. Split Fiction is a unique action-adventure experience that keeps you on the edge of your couch with unexpected moments. One minute you’re taming adorable dragons and the next you’re fighting as cyber ninjas, escaping terrifying trolls, or dodging hover cars thrown by a robotic parking attendant. It’s weird, it’s wild, and it’s designed to be shared. Grab your co-op partner and get ready to overcome any obstacle thrown your way.",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/split-fiction",
-            "extract": "Embrace mind-blowing moments as you’re pulled deep into the many worlds of Split Fiction, a boundary-pushing co-op action adventure from the studio behind 2021 Game of the Year Winner, It Takes Two. Mio and Zoe are contrasting writers – one writes sci-fi and the other writes fantasy – who become trapped in their own stories after being hooked up to a machine designed to steal their creative ideas. They’ll have to rely on each other to break free with their memories in-tact, working together to master a variety of abilities and overcome diverse challenges while jumping between sci-fi and fantasy worlds in this unexpected tale of friendship. Split Fiction is a unique action-adventure experience that keeps you on the edge of your couch with unexpected moments. One minute you’re taming adorable dragons and the next you’re fighting as cyber ninjas, escaping terrifying trolls, or dodging hover cars thrown by a robotic parking attendant. It’s weird, it’s wild, and it’s designed to be shared. Grab your co-op partner and get ready to overcome any obstacle thrown your way.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Split_Fiction",
-            "extract": "Split Fiction is a 2025 action-adventure game developed by Hazelight Studios and published by Electronic Arts. As a cooperative multiplayer-only game, it follows authors Mio Hudson and Zoe Foster after they become imprisoned in the world of their stories when they are connected to a machine designed to steal creative ideas.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Electronic Arts",
-            "url": "https://www.youtube.com/watch?v=SMrP5tla-S4",
-            "extract": "Verified public, embeddable promotional trailer: Split Fiction | Official Accolades Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 264 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "SMrP5tla-S4",
-        "youtubeVideoTitle": "Split Fiction | Official Accolades Trailer",
-        "youtubeChannel": "Electronic Arts",
-        "releaseDate": "2025-03-06",
-        "genres": [
-          "Action",
-          "Adventure"
-        ],
-        "platforms": [
-          "PlayStation 5",
-          "Xbox Series S/X",
-          "PC"
-        ],
-        "developers": [
-          "Hazelight"
-        ],
-        "rating": 4.39,
-        "ratingScale": 5,
-        "votes": 264,
-        "poster": "https://media.rawg.io/media/games/02a/02ac22b3b90717dabaa535640c38534c.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Split Fiction: خيال تعاوني واسع الفكرة، تحكمه الأدلة المتاحة أكثر مما تحسمه",
-        "summary": "تقدم Split Fiction مغامرة تعاونية حصرية للعب الجماعي، تضع الكاتبتين ميو وزوي داخل عوالم قصصهما بعد وقوعهما في قبضة آلة مصممة لسرقة الأفكار الإبداعية. جوهر جاذبيتها الموثق هو التباين بين الخيال العلمي والفانتازيا، وتبدل طبيعة العوالم والتحديات، واعتماد الشخصيتين على التعاون للهرب. هذه عناصر تمنحها هوية واضحة ووعداً بتجربة مشتركة متنوعة، لكنها لا تكفي وحدها للحكم على جودة التنفيذ التفصيلي أو كتابة الحوارات أو الموسيقى. لذلك تفصل هذه المراجعة بين إمكانات التصميم التي تدعمها المعلومات المنشورة، وبين الجوانب التي لا تقدم الأدلة المتاحة أساساً موثوقاً لتقييمها. رأي RAWG الإيجابي مؤشر جماهيري ثانوي، لا بديل عن الحكم التحريري.",
-        "verdict": "Split Fiction مشروع مغامرة تعاونية قوي الفكرة: كاتبتان متباينتان، وعوالم تجمع الخيال العلمي بالفانتازيا، وحبكة تضع التعاون في قلب محاولة النجاة واستعادة الذكريات. هذا التماسك بين موضوع القصة وصيغة اللعب يمنحها أساساً جيداً، كما أن تنوع البيئات والتحديات الموصوف يفتح مجالاً لتجربة متجددة لا تقوم على قالب واحد. لكن الأدلة المتاحة لا توثق تفاصيل كافية عن جودة السرد الفعلية، أو الإخراج البصري، أو الصوت، أو تفاوت الإيقاع؛ لذا لا يصح تحويل الوعد التصميمي إلى مديح مؤكد لهذه العناصر. التوصية الأقوى هنا لمن يبحث عن مغامرة لا تُلعب منفرداً ويستطيع مشاركة التجربة مع شريك متعاون، مع التنبيه إلى أن تقييم بعض جوانب التنفيذ محدود توثيقياً. النتيجة عمل ذو هوية واعدة ومبررات واضحة للاهتمام، لا حكم مطلق على تفاصيل لا تثبتها المصادر.",
-        "body": "## مقدمة وسياق العمل\nصدرت Split Fiction في السادس من مارس 2025، وهي لعبة أكشن ومغامرة طورتها Hazelight ونشرتها Electronic Arts، ومتاحة على PlayStation 5 وXbox Series S/X والحاسوب الشخصي. وتصفها المواد التعريفية بأنها تجربة تعاونية لا تدعم اللعب المنفرد، وهو اختيار تصميمي أساسي لا تفصيل جانبي: العمل موجّه إلى مشاركة شخصين، وتبنى فكرته السردية على اعتماد بطلتين إحداهما على الأخرى. لا أدّعي هنا تجربة اللعبة مباشرة؛ فهذه مراجعة تحريرية تستند إلى معلومات RAWG والبيانات التعريفية المنشورة ومصدر موسوعي، وإلى وجود إعلان رسمي بعنوان Official Accolades Trailer. محتوى الأدلة لا يتضمن وصفاً مستقلاً مفصلاً لمشاهد الإعلان، ولذلك لا أستنتج منه جودة فنية أو جوائز بعينها.\n\n## الفكرة والقصة أو التجربة\nتبدأ الفكرة من ميو وزوي، كاتبتين مختلفتين: الأولى تكتب الخيال العلمي، والثانية الفانتازيا. تتصلان بآلة صممت لسرقة الأفكار الإبداعية، فتجدان نفسيهما محصورتين داخل عوالم قصصهما، وتصبح محاولة الهرب مع الحفاظ على ذكرياتهما هدفهما المشترك. الفرضية عملية وذات دلالة: مصدر الخطر هو انتزاع الإبداع، ومصدر الحل هو تعاون صاحبتَي الإبداع بدلاً من تنافسهما. كما تتيح مقابلة النوعين تبريراً طبيعياً للانتقال بين عوالم متباينة. مع ذلك، لا تكشف المعلومات المتاحة عن كيفية تطور هذا الصراع أو عمق معالجة سرقة الأفكار، ولا عن تفاصيل الخاتمة؛ لذا يظل الحكم هنا على متانة المدخل ووضوحه، لا على نجاح كل منعطف قصصي.\n\n## السرد والشخصيات أو تصميم اللعب\nتمنح الثنائية المتضادة ميو وزوي نقطة انطلاق واضحة: اختلاف التخصص والخيال بينهما يصلح لبناء حوار وتوتر، فيما يضعهما الاحتجاز في حكاياتهما في موقف يفرض الاعتماد المتبادل. والمعلومة المؤكدة عن التجربة أنها تعاونية، متعددة اللاعبين حصراً، وأن الشخصيتين تحتاجان إلى العمل معاً لتجاوز التحديات. يذكر الوصف أيضاً قدرات متنوعة، لكنه لا يفصل ماهيتها أو كيفية توزيعها بين اللاعبتين؛ لذلك لا يصح وصف آليات محددة أو الادعاء بتوازنها. نقدياً، هناك انسجام واعد بين بنية الشخصيات وطبيعة اللعب: التعاون ليس إضافة إلى القصة بل شرطها. أما مدى تطور الشخصيتين، أو جودة الحوار، أو مقدار ما يملكه كل لاعب من استقلالية، فلا يمكن حسمه من ملف الأدلة وحده.\n\n## الإخراج والجوانب الفنية\nيعرض الوصف نطاقاً واسعاً من المواقف: ترويض تنانين لطيفة، والقتال بصفة نينجا سايبورغ، والهروب من متصيدين مخيفين، وتفادي سيارات طائرة يقذفها حارس آلي لموقف سيارات. هذه الأمثلة تدعم انطباعاً تحريرياً بأن الإخراج يستهدف المفاجأة والتبدل، لا المحافظة على نبرة أو نشاط واحد طوال الوقت. كما أن التنقل بين الخيال العلمي والفانتازيا يوفر مبدأ تنظيمياً لهذا التنوع بدلاً من أن يكون مجرد تجميع عشوائي لأنواع مألوفة. لكن الأمثلة الوصفية لا تثبت جودة تنفيذ كل مقطع، ولا تكشف عن وضوح التوجيه أو نعومة الانتقال أو التفاصيل التقنية. لذا تنصب الإشادة على اتساع الفكرة الإخراجية، لا على نجاح كل لحظة فيها.\n\n## الصورة والهوية البصرية\nللعبة هوية مفهومية قابلة للتحديد من دون افتراض تفاصيل غير منشورة: عالم خيال علمي يقابل عوالم فانتازية، مع انتقالات بين بيئات ومواقف متباعدة في طبيعتها. هذا التقابل يمنح المصممين مادة لبناء تمايز بصري، ويجعل تنوع المحتوى جزءاً من وعد العمل الأساسي. غير أن الأدلة لا تقدم وصفاً موثقاً للألوان أو نماذج الشخصيات أو جودة التحريك أو الدقة التقنية، كما أن صورة الغلاف ووجود إعلان رسمي لا يكفيان وحدهما لإصدار حكم تفصيلي على الصورة أثناء اللعب. لذلك تُمنح الهوية البصرية تقديراً للفكرة والتباين المعلن، مع ثقة محدودة في تقييم جودة التنفيذ نفسها. هذا تحفظ معرفي، لا ادعاء بأن الصورة ضعيفة.\n\n## الصوت والموسيقى والأداء\nلا يتضمن ملف الأدلة معلومات موثقة عن الموسيقى أو المؤثرات أو التمثيل الصوتي أو اللغات المتاحة. ومن ثم لا يمكنني وصف نبرة أداء ميو وزوي، أو الادعاء بأن الموسيقى ترفع التوتر، أو مقارنة الأصوات ببيئات الخيال العلمي والفانتازيا. غياب هذه المادة يمنع حكماً نقدياً نوعياً مسؤولاً، خصوصاً أن الصوت قد يكون عنصراً مهماً في توضيح التباين بين العالمين وفي دعم التواصل أثناء اللعب التعاوني. الدرجة المرفقة لهذا المحور محايدة تحفظياً بسبب نقص التوثيق، وليست حكماً بأن الصوت متوسط فعلياً أو خالٍ من المزايا. ولا ينبغي قراءة هذا المحور بمعزل عن محدودية الأدلة التي يستند إليها.\n\n## الإيقاع والبناء وتنوع المحتوى\nتعدّد الأمثلة المعلنة يوحي ببناء يقوم على تغيير النشاط والمشهد: من مواجهة أو هرب إلى ترويض كائنات، ومن عالم فانتازي إلى سياق مستقبلي. كما أن الوصف يعد بتحديات متنوعة وقدرات متعددة وبمفاجآت غير متوقعة؛ وهي إشارات تدعم احتمال أن يكون الإيقاع قائماً على التجدد. لكن لا تتوافر معلومات عن طول اللعبة، أو توزيع الفصول، أو مقدار تكرار الأفكار، أو صعوبة التحديات، ولا عن مدى توازن وقت اللعب بين الأنشطة. لذلك لا يصح تحويل التنوع التسويقي إلى تأكيد بأن الإيقاع متماسك من البداية إلى النهاية. تقديري الإيجابي هنا يخص تنوع التصميم المعلن واتساقه مع هوية اللعبة، مع إبقاء الحكم على تنفيذه الزمني محدوداً.\n\n## نقاط القوة\nأبرز نقاط القوة المدعومة هي وضوح الفرضية: كاتبتان من مجالين متقابلين تُحتجزان في عوالم قصصهما. يضاف إلى ذلك التوافق بين مضمون القصة وطبيعة اللعب التعاوني الإلزامي، ما يمنح العمل هوية محددة لا تعتمد فقط على تبادل البيئات. كذلك يوسع الجمع بين الخيال العلمي والفانتازيا مجال التنوع، وتؤكد الأمثلة المنشورة اختلاف أنواع المواقف والتحديات. وأخيراً، توفر فكرة إنقاذ الذكريات واستعادة الحرية هدفاً مفهوماً يجمع الشخصيتين. هذه مزايا في التصميم المعلن، وليست شهادة على جودة كل حوار أو مرحلة؛ فالتمييز بين الوعد والتنفيذ ضروري في حدود المصادر المتاحة.\n\n## نقاط الضعف\nأول قيد ملموس هو أن اللعبة لا تتيح، وفق المصادر، تجربة فردية؛ وهذا يستبعد من لا يملك شريكاً مناسباً أو يفضل اللعب منفرداً. وثانيها أن اتساع الأنواع والأنشطة قد يخلق تفاوتاً في التجربة، لكن الأدلة لا تكشف كيف عولج هذا الاحتمال، ولذلك يبقى سؤالاً مفتوحاً لا عيباً مثبتاً. وثالثها محدودية المعلومات المستقلة عن السرد الفعلي والصوت والصورة والأداء والإيقاع؛ وهي فجوة تمنع مراجعة تنفيذية حاسمة، لا برهان على قصور اللعبة نفسها. كذلك لا تقدم المواد المتاحة تفاصيل كافية عن عمق الشخصيات أو تطور التحديات. هذه حدود في تقييمنا وفي قابلية الوصول، وينبغي ألا تُعرض على أنها مشكلات تقنية أو عيوب لعب مؤكدة.\n\n## لمن يناسب هذا العمل؟\nتناسب Split Fiction من يبحث عن مغامرة تعاونية، ويملك شريكاً يرغب في مشاركة اللعب، ويستمتع بالتنقل بين الخيال العلمي والفانتازيا وبالتنوع في المواقف المعلنة. وقد تجذب من يرى في تعاون الشخصيتين امتداداً لطريقة اللعب، لا مجرد شرط للبدء. في المقابل، لا تبدو الخيار الملائم لمن يريد حملة فردية، لأن الوصف يصنفها لعبة جماعية حصراً. ومن يضع الموسيقى أو الأداء الصوتي أو جودة الصورة التفصيلية في مقدمة أولوياته يحتاج إلى مصادر أو مشاهدة مباشرة قبل اتخاذ قرار؛ فالأدلة هنا لا تكفي للتوصية بناء على تلك الجوانب. هذا التحديد أدق من إطلاق توصية عامة لكل جمهور الأكشن والمغامرة.\n\n## الحكم النهائي\nتنجح Split Fiction، وفق ما تثبته المعلومات المنشورة، في امتلاك تصور مترابط: بطلتان تلتقيان داخل عوالم متباينة، ومهمة مشتركة تترجم إلى لعب تعاوني، ونطاق من الأنشطة يَعِد بتغيير مستمر. هذه ركائز تمنحها شخصية واضحة وتجعلها جديرة بالاهتمام لدى جمهور اللعب المشترك. في المقابل، لا يمكن تقديم حكم تفصيلي على جودة الكتابة أو الصوت أو الصورة أو انتظام الإيقاع من دون أدلة إضافية؛ لذلك جاءت الدرجات متفاوتة الثقة، ومحور الصوت محايداً تحفظياً. تسجل RAWG تقييماً جماهيرياً قدره 4.39 من 5 استناداً إلى 264 صوتاً، وهو مؤشر ثانوي منسوب إلى المنصة ولا يحل محل التقييم التحريري. الخلاصة: تجربة ذات وعد تصميمي متماسك، موصى بها أساساً للشريكين الباحثين عن مغامرة تعاونية، مع تجنب الادعاء بأن كل جوانب تنفيذها قد ثبتت جودتها هنا.",
-        "scores": {
-          "story": 7.6,
-          "visuals": 7.2,
-          "sound": 6,
-          "pacing": 7.5
-        },
-        "pros": [
-          "فرضية واضحة تجمع كاتبتين من عالمي الخيال العلمي والفانتازيا داخل قصصهما.",
-          "ترابط بين موضوع الاعتماد المتبادل وصيغة اللعب التعاوني الحصرية.",
-          "تنوع معلن في البيئات والأنشطة، من التنانين إلى النينجا السايبورغ والسيارات الطائرة.",
-          "هدف قصصي مفهوم يتمثل في الهرب والحفاظ على الذكريات."
-        ],
-        "cons": [
-          "اشتراط اللعب التعاوني يستبعد من يبحث عن تجربة فردية.",
-          "المصادر المتاحة لا توثق بما يكفي جودة تطور الشخصيات والحوار أو تنفيذ الحبكة.",
-          "لا توجد أدلة كافية لتقييم الموسيقى والأداء الصوتي أو جودة الصورة التفصيلية.",
-          "التنوع المعلن لا يكشف وحده عن توازن الإيقاع أو تكرار الأنشطة على امتداد اللعبة."
-        ],
-        "title": "Split Fiction",
-        "type": "game",
-        "sourceId": "game:994603",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/split-fiction",
-        "sourceRating": 4.39,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 264,
-        "sourceRatingCheckedAt": "2026-11-29T07:16:01.082Z",
-        "audienceScore": 8.8,
-        "releaseDate": "2025-03-06",
-        "poster": "https://media.rawg.io/media/games/02a/02ac22b3b90717dabaa535640c38534c.jpg",
-        "backdrop": "https://media.rawg.io/media/games/02a/02ac22b3b90717dabaa535640c38534c.jpg",
-        "genres": [
-          "Action",
-          "Adventure"
-        ],
-        "platforms": [
-          "PlayStation 5",
-          "Xbox Series S/X",
-          "PC"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action",
-          "Adventure"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/split-fiction",
-            "extract": "Embrace mind-blowing moments as you’re pulled deep into the many worlds of Split Fiction, a boundary-pushing co-op action adventure from the studio behind 2021 Game of the Year Winner, It Takes Two. Mio and Zoe are contrasting writers – one writes sci-fi and the other writes fantasy – who become trapped in their own stories after being hooked up to a machine designed to steal their creative ideas. They’ll have to rely on each other to break free with their memories in-tact, working together to master a variety of abilities and overcome diverse challenges while jumping between sci-fi and fantasy worlds in this unexpected tale of friendship. Split Fiction is a unique action-adventure experience that keeps you on the edge of your couch with unexpected moments. One minute you’re taming adorable dragons and the next you’re fighting as cyber ninjas, escaping terrifying trolls, or dodging hover cars thrown by a robotic parking attendant. It’s weird, it’s wild, and it’s designed to be shared. Grab your co-op partner and get ready to overcome any obstacle thrown your way.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Split_Fiction",
-            "extract": "Split Fiction is a 2025 action-adventure game developed by Hazelight Studios and published by Electronic Arts. As a cooperative multiplayer-only game, it follows authors Mio Hudson and Zoe Foster after they become imprisoned in the world of their stories when they are connected to a machine designed to steal creative ideas.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Electronic Arts",
-            "url": "https://www.youtube.com/watch?v=SMrP5tla-S4",
-            "extract": "Verified public, embeddable promotional trailer: Split Fiction | Official Accolades Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "SMrP5tla-S4",
-        "youtubeVideoTitle": "Split Fiction | Official Accolades Trailer",
-        "reviewMode": "review",
-        "score": 7.2
-      },
+      "article": null,
       "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 99646, Requested 1763. Please try again in 10h8m41.28s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": null,
       "provider": "openai",
       "tokens": 5487,
       "articlePath": "src/content/reviews/game-split-fiction-994603.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-split-fiction-994603/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-split-fiction-994603/",
+      "publishedAt": "2026-11-30T07:16:09.134Z"
     },
     "game:718135": {
       "key": "game:718135",
@@ -5594,152 +4973,22 @@
         "popularity": 877,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-11-29T00:22:12.466Z",
-      "updatedAt": "2026-11-29T19:16:35.883Z",
+      "updatedAt": "2026-11-30T07:16:10.852Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Palworld",
-        "type": "game",
-        "collectedAt": "2026-11-29T19:16:01.209Z",
-        "sourceId": "game:718135",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/palworld",
-        "overview": "Q. What is this game about? A. Palworld is a game about living a slow life with mysterious creatures \"Pal\" or throwing yourself into life-and-death battles with poachers. You can make Pals fight, breed, help with farming, or work in factories. You can also sell them off or even slaughter them to eat! That however, is forbidden by law. ■ Survival - This world is full of dangers such as food shortages, harsh weather, and illegal poachers. You must be prepared to do anything if you want to survive. You may even need to consume Pals sometimes... ■ Riding and exploration - Fly, swim, dig holes... you can explore all kinds of places on lands, the sea, and in the sky by riding Pals. ■ Building - Do you want to build a pyramid? You can have a large number of Pals work on the construction. Don't worry; labor laws won't be applied to Pals. ■ Life - Make your life more comfortable by collecting a variety of valuable Pals to light fires, generate power, and mine minerals. ■ Farming - Different Pals are good at different things such as sowing, watering, harvesting, or else. Create attractive farms and orchards with your Pals. There are also Pals that can duplicate themselves when they're planted. ■ Factory and Automation - It is essential for automation to let Pals do the manual work. Build a factory and place Pals in it. They will work forever as long as they're fed until the end of their lifetime. ■ Dungeon Exploration - With Pals, you'll be safe in dangerous areas. If you are in danger, you use Pals to cover your escape! They'll give their lives to protect you. ■ Breeding and Heredity - When you breed Pals, they inherit the parents' characteristics. Mix rare species Pals to raise the strongest Pals! ■ Poaching and Crime - Endangered species Pals live in the hunting prohibited area. If you sneak in and catch them, you'll get tons of money! It's only illegal if you get caught. ■ Multiplayer - This game supports multiplayer. Invite your friends to go on an adventure together. Of course, you can battle and trade with other players!",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/palworld",
-            "extract": "Q. What is this game about? A. Palworld is a game about living a slow life with mysterious creatures \"Pal\" or throwing yourself into life-and-death battles with poachers. You can make Pals fight, breed, help with farming, or work in factories. You can also sell them off or even slaughter them to eat! That however, is forbidden by law. ■ Survival - This world is full of dangers such as food shortages, harsh weather, and illegal poachers. You must be prepared to do anything if you want to survive. You may even need to consume Pals sometimes... ■ Riding and exploration - Fly, swim, dig holes... you can explore all kinds of places on lands, the sea, and in the sky by riding Pals. ■ Building - Do you want to build a pyramid? You can have a large number of Pals work on the construction. Don't worry; labor laws won't be applied to Pals. ■ Life - Make your life more comfortable by collecting a variety of valuable Pals to light fires, generate power, and mine minerals. ■ Farming - Different Pals are good at different things such as sowing, watering, harvesting, or else. Create attractive farms and orchards with your Pals. There are also Pals that can duplicate themselves when they're planted. ■ Factory and Automation - It is essential for automation to let Pals do the manual work. Build a factory and place Pals in it. They will work forever as long as they're fed until the end of their lifetime. ■ Dungeon Exploration - With Pals, you'll be safe in dangerous areas. If you are in danger, you use Pals to cover your escape! They'll give their lives to protect you. ■ Breeding and Heredity - When you breed Pals, they inherit the parents' characteristics. Mix rare species Pals to raise the strongest Pals! ■ Poaching and Crime - Endangered species Pals live in the hunting prohibited area. If you sneak in and catch them, you'll get tons of money! It's only illegal if you get caught. ■ Multiplayer - This game supports multiplayer. Invite your friends to go on an adventure together. Of course, you can battle and trade with other players!",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Palworld",
-            "extract": "Palworld is a monster-taming survival game created and published by Japanese developer Pocketpair. It was announced in 2021 and launched through early access for Windows, Xbox One, and Xbox Series X/S in January 2024, and for the PlayStation 5 in September 2024. The game was fully released on July 10, 2026.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — XBOX",
-            "url": "https://www.youtube.com/watch?v=-gDRefbthKM",
-            "extract": "Verified public, embeddable promotional trailer: Palworld 1.0 Launch Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 153 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "-gDRefbthKM",
-        "youtubeVideoTitle": "Palworld 1.0 Launch Trailer",
-        "youtubeChannel": "XBOX",
-        "releaseDate": "2024-01-19",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG",
-          "Indie"
-        ],
-        "platforms": [
-          "PlayStation 5",
-          "Xbox Series S/X",
-          "PC"
-        ],
-        "developers": [
-          "Pocketpair"
-        ],
-        "rating": 3.6,
-        "ratingScale": 5,
-        "votes": 153,
-        "poster": "https://media.rawg.io/media/games/4e9/4e9c951414c732923fa72d5b1da49402.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Palworld: اتساع الفكرة أكبر من قدرة الأدلة على حسم جودة التنفيذ",
-        "summary": "تجمع Palworld بين البقاء والاستكشاف وترويض المخلوقات والبناء والزراعة والأتمتة، وتمنح هذه الأنظمة الموصوفة للاعب مسارات متباينة لصنع أهدافه، من الرحلات والقتال إلى إدارة قاعدة وتربية المخلوقات. تكمن جاذبيتها الفكرية في هذا التداخل، وفي المفارقة بين رفقة الكائنات واستغلالها بوصفها قوة عاملة أو مورداً. لكن ملف الأدلة المتاح يوثق التصور والخصائص العامة أكثر مما يوثق جودة التنفيذ: لا يقدم تحليلاً مستقلاً للسرد أو الرسوم أو الصوت أو الإيقاع، ولا مشاهدة مباشرة للعبة. لذلك ترجّح هذه المراجعة قيمة التصميم واتساعه، مع التحفظ في الحكم على العناصر التي لا تسندها المصادر.",
-        "verdict": "Palworld عمل ذو فكرة تصميمية قوية وواضحة الجاذبية: يربط الاستكشاف والبقاء بجمع المخلوقات وتوظيفها في القتال والعمل والزراعة والإنتاج، فينشأ من ذلك مجال واسع للأهداف الشخصية والتعاون. وفي المقابل، يطرح هذا الاتساع سؤالاً مشروعاً عن مدى تماسك الأنظمة وعن كلفة تحويل الرفقة إلى مورد، لكن المصادر المتاحة تثبت وجود هذه الأنظمة ولا تكفي للحكم على عمقها أو توازنها في اللعب الفعلي. حكمي إيجابي بحذر؛ أوصي بها لمن يبحث عن لعبة بقاء وبناء قابلة لتعدد أساليب اللعب، خصوصاً مع الأصدقاء، ولمن ينجذب إلى إدارة الأنظمة أكثر من متابعة قصة موثقة المعالم. أما من يريد حكماً حاسماً على جودة الإخراج والصوت والإيقاع، فعليه التعامل مع هذه المراجعة ودرجاتها بوصفها تقديراً محدود الثقة، لا بديلاً عن أدلة تنفيذية مستقلة.",
-        "body": "## مقدمة وسياق العمل\nصدرت Palworld من Pocketpair في الوصول المبكر خلال يناير 2024، ثم انتقلت إلى الإصدار الكامل في 10 يوليو 2026 وفق المعلومات الموسوعية الواردة في ملف الأدلة. وتدرج البيانات المتاحة اللعبة ضمن الأكشن والمغامرة وتقمص الأدوار والألعاب المستقلة، مع منصات تشمل الحاسوب وPlayStation 5 وXbox Series. هذه مراجعة تحريرية بعد الإصدار، لكنها ليست شهادة لعب مباشرة: مادتها وصف RAWG للأنظمة، ومعلومة الإصدار الموسوعية، ووجود إعلان إطلاق رسمي من قناة XBOX. الإعلان الترويجي ليس مراجعة مستقلة، ووجوده لا يثبت وحده جودة الصورة أو الصوت. لذلك أميز هنا بين ما توثقه المصادر عن تصميم اللعبة وبين ما يمكن استنتاجه بحذر من ذلك التصميم، ولا أنسب إلى التجربة مشاهد أو عيوباً لم يثبتها الملف.\n\n## الفكرة والقصة أو التجربة\nالفكرة المركزية، بحسب الوصف المتاح، هي الجمع بين البقاء في عالم خطر وبين بناء علاقة عملية مع مخلوقات Pal: يمكن أن تقاتل، أو تساعد في الزراعة والتصنيع، أو تُربّى وتُستخدم في التنقل. هذه ليست إضافة تجميلية إلى لعبة بقاء فحسب؛ إنها الحلقة التي تصل بين جمع الكائنات وتوسيع القاعدة وتحسين القدرة على الاستكشاف والإنتاج. وتضيف المنظومة توتراً أخلاقياً مقصوداً أو على الأقل واضحاً في صياغتها: الكائنات رفقاء في المغامرة، لكنها أيضاً عمال أو موارد قابلة للبيع والذبح وفق وصف RAWG. لا تتوفر في الأدلة تفاصيل عن حبكة خطية أو شخصيات مكتوبة، لذا لا يصح اختلاق مسار قصصي أو تقييم تطور درامي. ما يمكن قوله إن التجربة تبدو مبنية على صناعة أهداف متعاقبة من أنظمتها، لا على قصة موثقة المعالم.\n\n## السرد والشخصيات أو تصميم اللعب\nفي الجانب الذي تسمح الأدلة بتحليله، قوة التصميم هي تعدد وظائف المخلوقات نفسها: القتال والتكاثر والعمل في المزارع والمصانع والانتقال عبر البر والبحر والجو. وتذكر المادة إمكان وراثة الصفات عند التزاوج، ما يمنح الجمع والتربية غاية تتجاوز إكمال مجموعة؛ فالاختيار قد يرتبط بإعداد فريق أو تحسين صفات. كذلك تتصل المخاطر، ومنها نقص الطعام والطقس القاسي والصيادون غير القانونيين، بحاجات البقاء بدلاً من جعل الاستكشاف نشاطاً منفصلاً تماماً. لكن هذا الوصف لا يكشف دقة التحكم، أو عدالة المواجهات، أو مقدار ما يضيفه كل كائن فعلياً من اختلاف. كما لا توجد معلومات كافية عن شخصيات بشرية أو كتابة حوارية. لذا يظهر التميز في هندسة العلاقات بين الأنظمة، لا في سرد شخصيات لا يصفها الملف.\n\n## الإخراج والجوانب الفنية\nالمادة المتاحة لا تتضمن شهادة عن الإخراج داخل اللعبة، أو أداء تقني مقاس، أو مقارنة بين المنصات، ولا تسرد أخطاء أو مشكلات تشغيل. ومن غير المنصف تحويل غياب هذه البيانات إلى اتهام بوجود خلل، مثلما لا يصح اعتباره دليلاً على صقل استثنائي. يمكن تقييم الطموح التنظيمي فقط: عدد الأنشطة الموصوفة كبير، ونجاحها فنياً يتطلب أن تبقى واجهات البناء والتربية والعمل مفهومة وأن تتفاعل الأنظمة من دون عبء إداري مرهق. هذا استنتاج عن متطلبات التصميم، لا تقرير عن تحققها. كذلك لا تقدم المصادر تفاصيل عن إعدادات الوصول أو الاستقرار بعد الإصدار الكامل. لذلك يظل الحكم هنا محصوراً في وضوح التصور واتساعه، مع ترك الأداء الفعلي مفتوحاً لغياب اختبارات مستقلة موثقة في ملف الأدلة.\n\n## الصورة والهوية البصرية\nتعطي الفكرة مجالاً بصرياً محتملاً للتنوع: وصف الاستكشاف يذكر اليابسة والبحر والسماء، كما يجعل المخلوقات محور التنقل والعمل والقتال. لكن الملف لا يصف أسلوب الرسم أو تصميم الكائنات تفصيلاً، ولا يقدم لقطات مشروحة تسمح بمقارنة البيئات أو قراءة جودة التحريك. وعنوان إعلان الإطلاق الرسمي يثبت وجود مادة ترويجية للإصدار الكامل، لكنه لا يكفي وحده لإسناد حكم على جودة الصورة، ولا أتعامل معه كما لو أنني شاهدته. لهذا أستطيع تقدير اتساع المجال البصري الذي يوحي به التصميم، لا جودة تنفيذه أو تماسك هويته الفنية. الدرجة في هذا المحور تحفظية لهذا السبب، ولا ينبغي قراءتها بوصفها ادعاءً بأن الرسوم متوسطة أو ضعيفة؛ الأدلة ببساطة لا تحسم المسألة.\n\n## الصوت والموسيقى والأداء\nلا يتضمن ملف الأدلة وصفاً للموسيقى أو المؤثرات أو الأداء الصوتي، ولا يورد أسماء مؤدين أو مقطوعات أو تحليلاً مستقلاً للمزج الصوتي. وعليه، لا يمكنني الادعاء بأن الموسيقى تصنع أجواء بعينها، أو أن أصوات المخلوقات تمنحها شخصية، أو أن الأداء التمثيلي ناجح أو متعثر. يمكن ملاحظة أن تنوع النشاط الموصوف يضع تحدياً صوتياً واضحاً على أي لعبة من هذا النوع: التمييز بين الاستكشاف والقتال والعمل في القاعدة، وإبقاء الإشارات المهمة مسموعة وسط تعدد الأنظمة. غير أن هذا وصف لما يحتاجه التصميم، لا لما حققته اللعبة فعلاً. الدرجة المنخفضة الثقة هنا تعكس نقص الشواهد المباشرة، لا حكماً سلبياً على أذن اللاعب أو جودة العمل الصوتي.\n\n## الإيقاع والبناء وتنوع المحتوى\nيمنح توزيع الأنشطة Palworld قابلية لتغيير وتيرة اللعب على مستوى الفكرة: يمكن التوجه إلى الاستكشاف أو القتال، أو العودة إلى البناء والزراعة، أو الانشغال بالتربية والأتمتة. كما أن وجود الأبراج المحصنة، بحسب وصف RAWG، يضيف نوعاً آخر من الاستكشاف، بينما يتيح تعدد اللاعبين المغامرة والتبادل والقتال بين اللاعبين. هذا التنوع نقطة قوة محتملة لأنه يقدم بدائل حين يرغب اللاعب في ترك نشاط لآخر، لكنه لا يثبت وحده أن الانتقال بينها سلس أو أن المحتوى موزع بإيقاع متوازن. لا نعرف من الأدلة مقدار التكرار، أو زمن التقدم، أو ما إذا كانت الأتمتة تقلل الأعمال الروتينية فعلاً. وبذلك يستند التقدير الإيجابي إلى تنوع الأنظمة الموثق، فيما يظل الحكم على تدفقها وتجددها في التطبيق محدوداً.\n\n## نقاط القوة\nأبرز ما تدعمه الأدلة هو ترابط استخدامات المخلوقات: فهي ليست مقتصرة على القتال، بل تدخل في النقل والزراعة والبناء والإنتاج، ما يمنح الجمع وظيفة عملية. وتوفر التربية والوراثة هدفاً إضافياً للاهتمام بالخصائص، بينما تضع مخاطر البقاء سبباً لاستثمار الموارد والاستعداد. كذلك يتيح البناء والأتمتة مساحة لصنع قاعدة تؤدي أعمالاً متعددة، وتضيف خيارات اللعب الجماعي إمكان المغامرة والتبادل والمواجهة مع الآخرين. هذه نقاط قوة على مستوى تصميم التجربة المعلن، وليست ضماناً بأن كل نظام متوازن أو ممتع بالتساوي. ميزتها الأهم أن اللعبة، كما يصفها المصدر، لا تختزل نفسها في نشاط واحد؛ فهي تتيح للاعب الانتقال بين الجمع والاستكشاف والإدارة، وتمنح قراراته العملية أكثر من غرض محتمل.\n\n## نقاط الضعف\nالمأخذ الأول المؤكد في هذه المراجعة يتعلق بحدود المعلومات، لا بخلل مثبت داخل اللعبة: لا تتوفر مراجعات مستقلة أو تفاصيل تنفيذية تسمح بالحكم بثقة على السرد والرسوم والصوت والأداء. أما على مستوى التصور، فجمع البقاء والتربية والبناء والتصنيع والتقدم قد ينتج تجربة واسعة، لكنه يفرض خطراً تصميمياً يتمثل في التشتت أو تحول الإدارة إلى أعمال متكررة؛ ولا يثبت الملف وقوع ذلك، لذلك أطرحه كسؤال لا كعيب محسوم. وهناك توتر أخلاقي ظاهر في تقديم المخلوقات كرفاق وعمال وموارد قابلة للبيع أو الذبح، وقد يكون هذا التناقض جزءاً من نبرة ساخرة، لكن المصادر لا توضح كيف تعالجه اللعبة سردياً. كذلك لا توجد بيانات كافية لتقييم عمق القصة أو توازن اللعب الجماعي.\n\n## لمن يناسب هذا العمل؟\nتبدو Palworld مرشحة لمن يحب ألعاب البقاء التي تمنحه أكثر من مسار للعمل: استكشاف مناطق مختلفة، جمع مخلوقات، تطوير قاعدة، أو تخصيص وقت للزراعة والإنتاج. وقد تناسب من يستمتع بتربية الكائنات ومقارنة خصائصها، أو من يفضل تبادل الأدوار مع أصدقاء، إذ يذكر الوصف اللعب الجماعي والتبادل والقتال بين اللاعبين. في المقابل، لا أستطيع أن أوصي بها استناداً إلى قصة قوية أو أداء صوتي مميز، لأن الأدلة لا تثبت ذلك. ومن يطلب تجربة سردية محكمة أو تقييماً موثوقاً للأداء التقني ينبغي ألا يستنتج هذه المزايا من تنوع الأنظمة وحده. الاختيار الأنسب هو من يرى في إدارة الأنظمة وصنع أهدافه الشخصية قيمة أساسية، ويتقبل المفارقة بين رفقة المخلوقات واستغلالها.\n\n## الحكم النهائي\nالحكم التحريري إيجابي، لكن بدرجة ثقة محدودة في الجوانب التنفيذية. ما تسنده المعلومات هو تصور واسع يربط البقاء بالاستكشاف وجمع المخلوقات والتربية والبناء والزراعة والأتمتة، ويمنح كل منها صلة بأخرى بدلاً من عرضها كأنشطة منفصلة. كما أن تعدد اللاعبين يوسع الاحتمالات الاجتماعية وفق الوصف المتاح. في المقابل، لا تكفي المصادر لإعلان نجاح السرد أو الصورة أو الصوت أو الإيقاع، ولا لإثبات عيوب تقنية أو علاج المخاطر المحتملة مثل التكرار والتشتت. لذلك تستحق اللعبة توصية مشروطة لعشاق البقاء والإدارة والتجميع، لا حكماً مطلقاً بأنها تجربة متقنة في كل عناصرها. والدرجات أدناه تقديرات تحريرية حذرة مستندة إلى الدليل المحدود؛ أما متوسط RAWG، إن ذُكر، فيبقى مؤشراً جماهيرياً ثانوياً لا بديلاً عن التقييم المستقل.",
-        "scores": {
-          "story": 6.8,
-          "visuals": 6.2,
-          "sound": 6,
-          "pacing": 7.4
-        },
-        "pros": [
-          "تتعدد وظائف مخلوقات Pal بين القتال والتنقل والزراعة والبناء والعمل في المصانع.",
-          "التربية والوراثة تضيفان غاية عملية لجمع المخلوقات وتطوير خصائصها.",
-          "تصل أنظمة البقاء والاستكشاف وإدارة القاعدة ضمن تصور واحد متعدد المسارات.",
-          "الوصف يذكر اللعب الجماعي والتبادل والقتال بين اللاعبين."
-        ],
-        "cons": [
-          "الأدلة المتاحة لا تكفي للحكم على جودة التنفيذ أو التوازن بين الأنظمة.",
-          "لا توجد تفاصيل موثقة تسمح بتقييم الحبكة أو الشخصيات أو الكتابة.",
-          "لا يتضمن الملف شواهد مستقلة كافية على الصورة أو الصوت أو الأداء التقني.",
-          "اتساع الأنشطة يثير احتمال التشتت أو التكرار، لكن المصادر لا تحسم إن كان ذلك يقع فعلاً."
-        ],
-        "title": "Palworld",
-        "type": "game",
-        "sourceId": "game:718135",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/palworld",
-        "sourceRating": 3.6,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 153,
-        "sourceRatingCheckedAt": "2026-11-29T19:16:01.209Z",
-        "audienceScore": 7.2,
-        "releaseDate": "2024-01-19",
-        "poster": "https://media.rawg.io/media/games/4e9/4e9c951414c732923fa72d5b1da49402.jpg",
-        "backdrop": "https://media.rawg.io/media/games/4e9/4e9c951414c732923fa72d5b1da49402.jpg",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG",
-          "Indie"
-        ],
-        "platforms": [
-          "PlayStation 5",
-          "Xbox Series S/X",
-          "PC"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action",
-          "Adventure",
-          "RPG",
-          "Indie"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/palworld",
-            "extract": "Q. What is this game about? A. Palworld is a game about living a slow life with mysterious creatures \"Pal\" or throwing yourself into life-and-death battles with poachers. You can make Pals fight, breed, help with farming, or work in factories. You can also sell them off or even slaughter them to eat! That however, is forbidden by law. ■ Survival - This world is full of dangers such as food shortages, harsh weather, and illegal poachers. You must be prepared to do anything if you want to survive. You may even need to consume Pals sometimes... ■ Riding and exploration - Fly, swim, dig holes... you can explore all kinds of places on lands, the sea, and in the sky by riding Pals. ■ Building - Do you want to build a pyramid? You can have a large number of Pals work on the construction. Don't worry; labor laws won't be applied to Pals. ■ Life - Make your life more comfortable by collecting a variety of valuable Pals to light fires, generate power, and mine minerals. ■ Farming - Different Pals are good at different things such as sowing, watering, harvesting, or else. Create attractive farms and orchards with your Pals. There are also Pals that can duplicate themselves when they're planted. ■ Factory and Automation - It is essential for automation to let Pals do the manual work. Build a factory and place Pals in it. They will work forever as long as they're fed until the end of their lifetime. ■ Dungeon Exploration - With Pals, you'll be safe in dangerous areas. If you are in danger, you use Pals to cover your escape! They'll give their lives to protect you. ■ Breeding and Heredity - When you breed Pals, they inherit the parents' characteristics. Mix rare species Pals to raise the strongest Pals! ■ Poaching and Crime - Endangered species Pals live in the hunting prohibited area. If you sneak in and catch them, you'll get tons of money! It's only illegal if you get caught. ■ Multiplayer - This game supports multiplayer. Invite your friends to go on an adventure together. Of course, you can battle and trade with other players!",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Palworld",
-            "extract": "Palworld is a monster-taming survival game created and published by Japanese developer Pocketpair. It was announced in 2021 and launched through early access for Windows, Xbox One, and Xbox Series X/S in January 2024, and for the PlayStation 5 in September 2024. The game was fully released on July 10, 2026.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — XBOX",
-            "url": "https://www.youtube.com/watch?v=-gDRefbthKM",
-            "extract": "Verified public, embeddable promotional trailer: Palworld 1.0 Launch Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "-gDRefbthKM",
-        "youtubeVideoTitle": "Palworld 1.0 Launch Trailer",
-        "reviewMode": "review",
-        "score": 6.6
-      },
+      "article": null,
       "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-NZwHKQHwKjcQO1et2CLggVNX on tokens per min (TPM): Limit 100000, Used 99624, Requested 2259. Please try again in 13h33m27.36s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": null,
       "provider": "openai",
       "tokens": 6527,
       "articlePath": "src/content/reviews/game-palworld-718135.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-palworld-718135/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-palworld-718135/",
+      "publishedAt": "2026-11-30T07:16:10.852Z"
     },
     "game:804753": {
       "key": "game:804753",
@@ -5829,149 +5078,300 @@
         "popularity": 808,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-29T00:24:02.841Z",
-      "updatedAt": "2026-11-29T00:24:39.238Z",
+      "updatedAt": "2026-11-30T07:16:08.857Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Kingdom Come: Deliverance II",
-        "type": "game",
-        "collectedAt": "2026-11-29T00:24:03.497Z",
-        "sourceId": "game:980502",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/kingdom-come-deliverance-ii",
-        "overview": "Kingdom of Bohemia, Early 15th Century: chaos has befallen the kingdom. As invaders pillage this ungoverned land, sowing fear and terror, Henry of Skalitz seeks revenge for his murdered family. Now a trusted member of the rightful king’s allies, Henry is sent to escort Sir Hans Capon on a diplomatic mission. After they are ambushed and nearly killed, the two young men embark on a series of perilous adventures, putting their skills, character and friendship to the ultimate test.",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/kingdom-come-deliverance-ii",
-            "extract": "Kingdom of Bohemia, Early 15th Century: chaos has befallen the kingdom. As invaders pillage this ungoverned land, sowing fear and terror, Henry of Skalitz seeks revenge for his murdered family. Now a trusted member of the rightful king’s allies, Henry is sent to escort Sir Hans Capon on a diplomatic mission. After they are ambushed and nearly killed, the two young men embark on a series of perilous adventures, putting their skills, character and friendship to the ultimate test.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Kingdom_Come%3A_Deliverance_II",
-            "extract": "Kingdom Come: Deliverance II is a 2025 action role-playing game developed by Warhorse Studios and published by Deep Silver. The second entry in the Kingdom Come series and the sequel to Kingdom Come: Deliverance (2018), the game was released for PlayStation 5, Windows, and Xbox Series X/S on 4 February 2025. The game received generally favorable reviews from critics and sold more than 6 million copies by June 2026. A Nintendo Switch 2 version is scheduled to release in 2027.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Warhorse Studios",
-            "url": "https://www.youtube.com/watch?v=7ynJN-HejlY",
-            "extract": "Verified public, embeddable promotional trailer: Kingdom Come: Deliverance II Official Launch Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 188 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "7ynJN-HejlY",
-        "youtubeVideoTitle": "Kingdom Come: Deliverance II Official Launch Trailer",
-        "youtubeChannel": "Warhorse Studios",
-        "releaseDate": "2025-02-03",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "platforms": [
-          "PC",
-          "PlayStation 5",
-          "Xbox Series S/X"
-        ],
-        "developers": [
-          "Warhorse Studios"
-        ],
-        "rating": 4.34,
-        "ratingScale": 5,
-        "votes": 188,
-        "poster": "https://media.rawg.io/media/games/d84/d842fec4ae7bbd782d330f678c980f7f.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Kingdom Come: Deliverance II — طموح تاريخي واعد، لكن الأدلة المتاحة لا تكفي لحسم جودة التنفيذ",
-        "summary": "تضع Kingdom Come: Deliverance II هنري من سكاليـتز وهانس كابون وسط بوهيميا في أوائل القرن الخامس عشر، في رحلة تنطلق من مهمة دبلوماسية وتتحول، بعد تعرضهما لكمين، إلى سلسلة من المغامرات والاختبارات الشخصية. هذه قاعدة درامية واضحة، وتنسجم مع تصنيف اللعبة بوصفها لعبة تقمص أدوار وأكشن ومغامرة، كما أن استمرارها المباشر بعد الجزء الأول يمنحها سياقاً سردياً محدداً. لكن ملف الأدلة لا يوثق تفاصيل تنفيذ القصة أو القتال أو العالم أو الإخراج والصوت؛ لذلك لا يصح أن تُنسب إليها مزايا تفصيلية أو عيوب تقنية غير مثبتة. المراجعة تحكم على ما يمكن تثبيته، وتتعامل مع عناصر التجربة غير الموثقة بتحفظ. تقييم RAWG الجماهيري مؤشر ثانوي إيجابي، لا بديل عن حكم نقدي مستقل.",
-        "verdict": "تبدو Kingdom Come: Deliverance II، وفق الحقائق المتاحة، تكملة ذات أساس درامي متماسك: بوهيميا مضطربة، بطل يسعى إلى الثأر، ومهمة تجمع هنري بهانس كابون قبل أن تنقلب إلى مغامرة تمتحن علاقتهما وشخصيتيهما. هذه العناصر تمنح المشروع هوية تاريخية واضحة وتوقعاً سردياً معقولاً، لكن الوصف وحده لا يثبت أن الكتابة أو اللعب أو البناء قد حقق ذلك بنجاح. لذلك يأتي الحكم النهائي إيجابياً بحذر، لا بوصفه شهادة تجربة مباشرة ولا ادعاءً بتغطية كل جوانب اللعبة. تقييم RAWG المرتفع نسبياً، المستند إلى 188 صوتاً، يعزز كونها لاقت قبولاً جماهيرياً، لكنه لا يحسم جودة عناصرها منفردة. التوصية الأنسب هي للاعبين المهتمين بألعاب تقمص الأدوار ذات الإطار التاريخي والقصص المرتبطة بشخصياتها، مع التنبيه إلى أن الأدلة المقدمة لا تسمح بتوصية تفصيلية بشأن القتال أو الصوت أو الأداء التقني.",
-        "body": "## مقدمة وسياق العمل\n\nKingdom Come: Deliverance II لعبة أكشن ومغامرة وتقمص أدوار من تطوير Warhorse Studios، وهي الجزء الثاني من سلسلة بدأت مع Kingdom Come: Deliverance. تضعها بيانات المصادر في بوهيميا مطلع القرن الخامس عشر، وتحدد صدورها في 2025 على الحاسب الشخصي وPlayStation 5 وXbox Series X/S. هذه معلومات سياقية موثقة، لكنها لا تكفي وحدها للحكم على جودة التجربة. لا أدّعي أنني لعبت اللعبة؛ ما يلي مراجعة تحريرية مبنية حصراً على ملخص القصة وبيانات التصنيف والمصادر الواردة. كما أن وجود إعلان الإطلاق الرسمي يثبت توفر مادة ترويجية، لا أنه يتيح استنتاج تفاصيل لعب لم يوردها ملف الأدلة.\n\nتنبع أهمية التكملة هنا من أنها تعود إلى بطل معروف وتواصل مساره، لا من افتراض أن كل لاعب يعرف الجزء السابق. كونها امتداداً لعمل 2018 حقيقة، أما مدى نجاحها في الترحيب بالوافدين الجدد أو مكافأة متابعي السلسلة فغير موثق. هذه التفرقة ضرورية: يمكن قراءة المعطيات باعتبارها أساساً لتوقعات نقدية، لكن لا يمكن تحويل التوقع إلى حكم على مشاهد أو أنظمة لم تقدم عنها المصادر وصفاً كافياً.\n\n## الفكرة والقصة أو التجربة\n\nالخط السردي الموثق يضع المملكة في حالة اضطراب، مع غزاة ينهبون أراضيها وينشرون الخوف، بينما يسعى هنري من سكاليـتز إلى الانتقام لمقتل أسرته. يتلقى هنري، بصفته حليفاً موثوقاً للملك الشرعي، مهمة مرافقة السير هانس كابون في مهمة دبلوماسية. ثم يتعرض الشابان لكمين ويكادان يُقتلان، لتبدأ مغامرات محفوفة بالمخاطر تختبر مهاراتهما وشخصيتيهما وصداقتهما. تتجاور هنا دوافع شخصية وسياسية، وهو ما يمنح الحكاية نقطة انطلاق أوضح من حبكة قائمة على التهديد وحده.\n\nلكن الملخص لا يكشف كيف تتطور هذه الدوافع، ولا مقدار حضور الخيارات أو أثر اللاعب في مسار الأحداث. لا نعرف منه إن كانت الخاتمة تفي بوعد الصراع، أو إن كان الجانب السياسي متشابكاً مع الانتقام على نحو مقنع. لذا فإن قوة الفكرة في صياغتها لا ينبغي أن تُعامل دليلاً على تميز كتابة اللعبة النهائية. ما يمكن قوله بثقة هو أن الصداقة بين هنري وهانس مركز معلن في الرحلة، وأن العمل يربط المخاطر العامة باختبار شخصي للعلاقة؛ أما جودة ذلك الربط فتظل غير قابلة للقياس من المصادر المتاحة.\n\n## السرد والشخصيات أو تصميم اللعب\n\nيمنح الملخص هنري وكابون وظيفتين واضحتين داخل القصة: هنري يحمل دافع الثأر، وكابون رفيقه في مهمة دبلوماسية تنقلب إلى سلسلة محن. وإشارة المصدر إلى اختبار الشخصية والصداقة تضع العلاقة بينهما في قلب التصور السردي، لا في هامشه. تلك ركائز واعدة لبناء شخصيتين متباينتين أو متكاملتين، لكن الأدلة لا تحدد ملامح شخصيتيهما الحوارية ولا مقدار التحول الذي يطرأ عليهما. سيكون من غير الدقيق وصفهما بالناضجين أو الآسرين اعتماداً على تعريف موجز للحبكة فقط.\n\nأما اللعب، فالتصنيف يثبت انتماء العمل إلى الأكشن والمغامرة وتقمص الأدوار، ولا يخبرنا بكيفية تنفيذ هذه العناصر. لا يقدم الملف معلومات محددة عن أنظمة القتال أو التقدم أو الاختيارات أو المهام، ولذلك لا يصح أن نصف آليات بعينها أو نقارن عمقها بألعاب أخرى. النتيجة النقدية هنا ليست أن التصميم ناجح أو معيب، بل أن تقييمه يحتاج إلى أدلة فعلية غير موجودة في المادة المقدمة. يظل الوعد الواضح هو مزج رحلة شخصية بسياق تاريخي؛ أما كيفية تحويل ذلك إلى قرارات لعب فمسألة مفتوحة.\n\n## الإخراج والجوانب الفنية\n\nالمعلومات تثبت اسم المطور Warhorse Studios، وتثبت وجود إعلان إطلاق رسمي منشور على قناة الاستوديو. لكنها لا تقدم وصفاً موثقاً لإدارة المشاهد أو بناء المهمات أو مستوى التفاصيل أو الاستقرار التقني. لذلك لا يمكن إسناد أحكام عن الإخراج السينمائي أو حجم العالم أو الأداء على المنصات إلى هذا الملف. حتى الإعلان الرسمي، ما دام محتواه المرئي لم يوصف ضمن الأدلة، لا يبرر أن نستخرج منه مشاهد أو وعوداً بصرية محددة.\n\nمن الممكن تقييم الإطار الإخراجي على مستوى الفكرة فقط: العمل يضع رحلة الثأر الخاصة وسط اضطراب سياسي، ويجعل مهمة المرافقة نقطة تحول درامية. اختيار هذا التقاطع يمنح السرد مجالاً للتنقل بين الشخصي والعام، لكن ذلك لا يثبت أن الانتقالات متوازنة أو أن المهمات تخدمها بكفاءة. لذلك تبقى الدرجة التحريرية لهذا المحور حذرة، لا عقوبة على عيب تقني مجهول ولا مكافأة على جودة لم تثبتها الأدلة.\n\n## الصورة والهوية البصرية\n\nهوية اللعبة التاريخية مستمدة، على نحو موثق، من بوهيميا في أوائل القرن الخامس عشر ومن وصف المملكة المضطربة التي تجتاحها أعمال النهب. هذا يمنح العالم إطاراً زمنياً وجغرافياً واضحاً، ويجعل التاريخ جزءاً من تعريف العمل لا مجرد خلفية عامة. لكن لا توجد في ملف الأدلة تفاصيل موثقة عن تصميم الملابس أو العمارة أو المناظر أو واجهة الاستخدام، ولا وصف مستقل لجودة الرسوم أو اتساقها. لا ينبغي الخلط بين وضوح المكان في الملخص وبين معرفة مظهره على الشاشة.\n\nلهذا لا أستنتج من مادة الإعلان وحدها أسلوباً بصرياً بعينه، ولا أصف مشاهد لم ترد في المصادر النصية. التقييم هنا يقر بميزة الهوية المفهومية: حقبة محددة وسياق تاريخي معلوم يقدمان أساساً لتماسك بصري محتمل. أما التماسك المنجز فعلياً، أو التميز الفني، فلا يمكن إثباته من عنوان اللعبة وملخصها. الدرجة المحدودة في هذا الجانب تعبر عن نقص الدليل المتاح، ولا تعني أن الصورة رديئة.\n\n## الصوت والموسيقى والأداء\n\nلا يقدم ملف الأدلة أسماء ممثلين، أو معلومات عن اللغات والأداء الصوتي، أو وصفاً للموسيقى والمؤثرات. لذلك لا يمكن إصدار حكم موثوق على تجسيد هنري أو كابون، ولا على قدرة الصوت على دعم التوتر أو الإحساس بالمكان. كما لا يجوز اختراع انطباع سمعي اعتماداً على المقطع الترويجي، إذ لا يصف المصدر المرفق محتواه الصوتي. هذا محور يحتاج إلى مراجعة مباشرة أو مصادر مستقلة مفصلة، وكلاهما غير متاح هنا.\n\nوجود صداقة موضوعة في صلب الحبكة يجعل الأداء الصوتي عاملاً مهماً نظرياً في إقناع العلاقة، لكن أهمية العنصر لا تثبت جودة تنفيذه. وبالمثل، قد يكون للموسيقى دور في تثبيت هوية الحقبة، غير أن الملف لا يذكر شيئاً يسمح بالحكم على ذلك. لذا تأتي الدرجة احترازية ومحايدة نسبياً، على أن تُقرأ بوصفها انعكاساً لحدود الأدلة لا ادعاءً بوجود ضعف في الصوت أو الأداء.\n\n## الإيقاع والبناء وتنوع المحتوى\n\nتقدم الحبكة انتقالاً بنيوياً يمكن ملاحظته: مهمة دبلوماسية، ثم كمين، ثم مغامرات خطرة تختبر مهارات البطلين وعلاقتهما. هذا التسلسل يمنح القصة نقطة انطلاق وحدثاً مغيراً للمسار، ويتيح نظرياً تصعيداً يتجاوز هدف الانتقام الفردي. إلا أن الملخص لا يحدد طول الرحلة أو توزيع المهمات أو سرعة تطور الأحداث، ولا يشرح تنوع المحتوى أو تكراره. لذلك لا يمكن وصف الإيقاع بأنه سريع أو مترهل، ولا الادعاء بأن الأنشطة الجانبية غنية أو محدودة.\n\nكذلك لا تكفي تصنيفات الأكشن والمغامرة وتقمص الأدوار للاستنتاج بأن الأنواع الثلاثة متوازنة في التجربة. إنها تسميات مفيدة للتوقع الأولي، وليست وصفاً تفصيلياً لبنية اللعب. حكمي هنا أن الترتيب المعلن للقصة يوفر مساراً درامياً قابلاً للتصعيد، بينما تظل جودة الإيقاع الفعلية وتنوع المحتوى غير مثبتة. وعلى هذا الأساس، لا أرفع الدرجة إلى مستوى يوحي بمعرفة لا يوفرها الملف، ولا أتعامل مع غياب المعلومات كدليل على عيب في البناء.\n\n## نقاط القوة\n\nأوضح نقاط القوة المثبتة هي أن القصة لا تعتمد على أزمة عامة فحسب، بل تمنح هنري دافعاً شخصياً محدداً وسط اضطراب المملكة. كما أن جمعه بهانس كابون في مهمة دبلوماسية، ثم تعريضهما للكمين، يوفر نقطة تحول مفهومة تربط الحدث السياسي بمغامرة الشخصيتين. وتمنح الإشارة الصريحة إلى اختبار الصداقة والشخصية العلاقة بين البطلين وظيفة درامية واضحة. يضاف إلى ذلك تحديد المكان والحقبة، وهو ما يمنح المشروع هوية تاريخية ملموسة، واستمرار السلسلة بعد الجزء الأول يوفر سياقاً معروفاً لمن يتابعها. هذه مزايا في الفكرة والتأسيس، لا شهادة على نجاح تنفيذها في كل تفصيل.\n\n## نقاط الضعف\n\nأبرز قيد نقدي ليس عيباً مؤكداً في اللعبة، بل نقص الأدلة عن عناصر حاسمة: لا وصف كافياً للقتال أو أنظمة تقمص الأدوار، ولا مادة نصية تسمح بتقييم كتابة الحوارات أو تطور الشخصيات، ولا معلومات عن جودة الصورة أو الصوت أو الأداء التقني. كما أن الاعتماد على ملخص موجز يجعل تقييم الإيقاع وتنوع المحتوى محدوداً. هذه الفجوات تمنع حكماً شاملاً واثقاً، وتفرض على المراجعة التمييز بين وعد قصصي واضح وجودة منجزة لا تثبتها المصادر.\n\nأما المؤشر الجماهيري المتاح، فتسجل RAWG تقييماً قدره 4.34 من 5 استناداً إلى 188 صوتاً. النتيجة إيجابية بوصفها انطباعاً جماهيرياً ثانوياً، لكنها لا تكشف أسباب التقييم ولا تمثل مراجعة مستقلة لكل محور. لا ينبغي استخدامها لإثبات جودة القتال أو الإخراج، ولا لتحل محل الحكم التحريري. كما أن وصف ويكيبيديا لتلقي اللعبة مراجعات إيجابية عموماً معلومة استقبال عامة، لكنه لا يعوض غياب تفاصيل المراجعات النقدية من ملف الأدلة.\n\n## لمن يناسب هذا العمل؟\n\nبحسب ما يمكن تثبيته، تبدو اللعبة مناسبة مبدئياً لمن ينجذبون إلى عوالم تاريخية محددة، وإلى قصص تمزج الدوافع الشخصية بالاضطراب السياسي، ولا سيما من يهتمون برحلة تجمع بطلاً يسعى للثأر برفيق تتعرض صداقتهما للاختبار. وقد يجد متابعو الجزء الأول قيمة إضافية في عودة هنري واستمرار السلسلة. لكن لا يمكنني أن أوصي بها على أساس حب قتال بعينه، أو عالم مفتوح غني، أو أداء صوتي مميز، لأن الأدلة لا توثق هذه الصفات. من يبحث عن تقييم عملي للأنظمة أو الأداء على منصة محددة يحتاج إلى مراجعات تفصيلية إضافية.\n\n## الحكم النهائي\n\nتنجح Kingdom Come: Deliverance II، على مستوى الفكرة الموثقة، في تقديم تكملة ذات مسار مفهوم وهوية تاريخية محددة: مهمة دبلوماسية تنقلب إلى مغامرة، ودافع ثأر يلتقي باختبار الصداقة وسط أزمة سياسية. هذه قاعدة تمنحها وزناً سردياً أولياً وتبرر اهتمام محبي ألعاب تقمص الأدوار التاريخية. لكن لا تكفي المعطيات المتاحة لإعلان نجاح القصة في تنفيذ وعودها أو للحكم على اللعب والصورة والصوت والإيقاع بثقة. لذلك فإن الدرجة النهائية متحفظة ومفسرة بالأدلة، لا بتجربة مباشرة مزعومة. توصيتها معقولة لمن يجذبه الإطار والحبكة، مع ضرورة الرجوع إلى تقييمات تفصيلية مستقلة قبل اتخاذ قرار مبني على جودة الأنظمة أو الأداء.",
-        "scores": {
-          "story": 7.2,
-          "visuals": 6,
-          "sound": 6,
-          "pacing": 6.2
-        },
-        "pros": [
-          "دافع هنري الشخصي، الساعي إلى الانتقام لمقتل أسرته، موضوع داخل أزمة سياسية أوسع.",
-          "المهمة الدبلوماسية والكمين يقدمان نقطة تحول واضحة في ملخص القصة.",
-          "العلاقة بين هنري وهانس كابون معلنة بوصفها محوراً تختبره المغامرات.",
-          "تحديد بوهيميا وأوائل القرن الخامس عشر يمنح العمل إطاراً تاريخياً واضحاً.",
-          "تقييم RAWG الجماهيري إيجابي نسبياً، مع التنبيه إلى أنه مؤشر ثانوي مستند إلى 188 صوتاً."
-        ],
-        "cons": [
-          "المعلومات المتاحة لا تكفي لتقييم جودة تنفيذ القصة أو تطور الشخصيات.",
-          "لا توجد تفاصيل موثقة عن أنظمة القتال أو التقدم أو تنوع المحتوى.",
-          "الأدلة لا تصف الصورة أو الموسيقى أو الأداء الصوتي بما يسمح بحكم تفصيلي.",
-          "لا تتوفر معلومات كافية عن الإيقاع الفعلي أو الأداء التقني على المنصات."
-        ],
-        "title": "Kingdom Come: Deliverance II",
-        "type": "game",
-        "sourceId": "game:980502",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/kingdom-come-deliverance-ii",
-        "sourceRating": 4.34,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 188,
-        "sourceRatingCheckedAt": "2026-11-29T00:24:03.497Z",
-        "audienceScore": 8.7,
-        "releaseDate": "2025-02-03",
-        "poster": "https://media.rawg.io/media/games/d84/d842fec4ae7bbd782d330f678c980f7f.jpg",
-        "backdrop": "https://media.rawg.io/media/games/d84/d842fec4ae7bbd782d330f678c980f7f.jpg",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "platforms": [
-          "PC",
-          "PlayStation 5",
-          "Xbox Series S/X"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/kingdom-come-deliverance-ii",
-            "extract": "Kingdom of Bohemia, Early 15th Century: chaos has befallen the kingdom. As invaders pillage this ungoverned land, sowing fear and terror, Henry of Skalitz seeks revenge for his murdered family. Now a trusted member of the rightful king’s allies, Henry is sent to escort Sir Hans Capon on a diplomatic mission. After they are ambushed and nearly killed, the two young men embark on a series of perilous adventures, putting their skills, character and friendship to the ultimate test.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Kingdom_Come%3A_Deliverance_II",
-            "extract": "Kingdom Come: Deliverance II is a 2025 action role-playing game developed by Warhorse Studios and published by Deep Silver. The second entry in the Kingdom Come series and the sequel to Kingdom Come: Deliverance (2018), the game was released for PlayStation 5, Windows, and Xbox Series X/S on 4 February 2025. The game received generally favorable reviews from critics and sold more than 6 million copies by June 2026. A Nintendo Switch 2 version is scheduled to release in 2027.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Warhorse Studios",
-            "url": "https://www.youtube.com/watch?v=7ynJN-HejlY",
-            "extract": "Verified public, embeddable promotional trailer: Kingdom Come: Deliverance II Official Launch Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "7ynJN-HejlY",
-        "youtubeVideoTitle": "Kingdom Come: Deliverance II Official Launch Trailer",
-        "reviewMode": "review",
-        "score": 6.4
-      },
+      "article": null,
       "lastError": null,
       "provider": "openai",
       "tokens": 6324,
       "articlePath": "src/content/reviews/game-kingdom-come-deliverance-ii-980502.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-kingdom-come-deliverance-ii-980502/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-kingdom-come-deliverance-ii-980502/",
+      "publishedAt": "2026-11-30T07:16:08.857Z"
+    },
+    "movie:1480665": {
+      "key": "movie:1480665",
+      "type": "movie",
+      "id": "1480665",
+      "title": "The Hunchback, Soul of Paris",
+      "item": {
+        "type": "movie",
+        "id": "1480665",
+        "name": "The Hunchback, Soul of Paris",
+        "date": "2026-11-27",
+        "preview": false,
+        "popularity": 86.4326,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-11-30T07:16:13.545Z",
+      "updatedAt": "2026-11-30T07:16:13.983Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "The Hunchback, Soul of Paris",
+        "type": "movie",
+        "collectedAt": "2026-11-30T07:16:13.982Z",
+        "sourceId": "movie:1480665",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1480665",
+        "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1480665",
+            "extract": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Hunchback%2C_Soul_of_Paris",
+            "extract": "The Hunchback, Soul of Paris is a 2026 French historical drama film directed by Jean-François Richet and released on Netflix. It recounts the life of Quasimodo, who in the film inspires Victor Hugo to create the character of the same name in his 1831 novel Notre-Dame de Paris.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — X CINEWOW OFFICIAL ",
+            "url": "https://www.youtube.com/watch?v=purMYiCnETQ",
+            "extract": "Verified public, embeddable promotional trailer: The hunchback soul of paris | Trailer HINDI ",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Available evidence does not include a sufficiently supported audience rating (minimum 100 votes) or independent hands-on evidence.",
+        "youtubeVideoId": "purMYiCnETQ",
+        "youtubeVideoTitle": "The hunchback soul of paris | Trailer HINDI ",
+        "youtubeChannel": "X CINEWOW OFFICIAL ",
+        "releaseDate": "2026-11-27",
+        "genres": [
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Vincent Cassel",
+          "Karim Leklou",
+          "Daphné Patakia",
+          "Benjamin Voisin",
+          "Noémie Lvovsky",
+          "Sébastien Pouderoux",
+          "Eli Nachmani",
+          "Alexis Rosenstiehl"
+        ],
+        "crew": [
+          "Jean-François Richet"
+        ],
+        "rating": 6.673,
+        "ratingScale": 10,
+        "votes": 55,
+        "poster": "https://image.tmdb.org/t/p/w780/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "series:334504": {
+      "key": "series:334504",
+      "type": "series",
+      "id": "334504",
+      "title": "The Lonely Snow Widow and the Cursed Ring",
+      "item": {
+        "type": "series",
+        "id": "334504",
+        "name": "The Lonely Snow Widow and the Cursed Ring",
+        "date": "2026-10-05",
+        "preview": false,
+        "popularity": 47.902,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-11-30T07:16:15.034Z",
+      "updatedAt": "2026-11-30T07:16:15.400Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for The Lonely Snow Widow and the Cursed Ring"
+    },
+    "movie:1101383": {
+      "key": "movie:1101383",
+      "type": "movie",
+      "id": "1101383",
+      "title": "The End of Oak Street",
+      "item": {
+        "type": "movie",
+        "id": "1101383",
+        "name": "The End of Oak Street",
+        "date": "2026-08-12",
+        "preview": false,
+        "popularity": 47.7821,
+        "source": "TMDB"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-11-30T07:16:16.543Z",
+      "updatedAt": "2026-11-30T07:17:20.302Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "The End of Oak Street",
+        "type": "movie",
+        "collectedAt": "2026-11-30T07:16:17.051Z",
+        "sourceId": "movie:1101383",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1101383",
+        "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1101383",
+            "extract": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_End_of_Oak_Street",
+            "extract": "The End of Oak Street is a 2026 American science fiction survival film written, co-produced, and directed by David Robert Mitchell and starring Anne Hathaway, Ewan McGregor, Maisy Stella, and Christian Convery, with supporting roles by Jordan Alexa Davis, P. J. Byrne, and Emily Kuroda. It tells the story of a family whose suburban neighborhood has been transported from 1982 into the age of dinosaurs.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Warner Bros. India",
+            "url": "https://www.youtube.com/watch?v=8an-jA_cLTs",
+            "extract": "Verified public, embeddable promotional trailer: ది ఎండ్ ఆఫ్ ఓక్ స్ట్రీట్ (The End of Oak Street) | Official Telugu Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 2628 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "8an-jA_cLTs",
+        "youtubeVideoTitle": "ది ఎండ్ ఆఫ్ ఓక్ స్ట్రీట్ (The End of Oak Street) | Official Telugu Trailer",
+        "youtubeChannel": "Warner Bros. India",
+        "releaseDate": "2026-08-12",
+        "genres": [
+          "Science Fiction",
+          "Mystery",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Anne Hathaway",
+          "Ewan McGregor",
+          "Maisy Stella",
+          "Christian Convery",
+          "Jordan Alexa Davis",
+          "P.J. Byrne",
+          "Hudson Meek",
+          "Anne Gee Byrd"
+        ],
+        "crew": [
+          "David Robert Mitchell",
+          "David Robert Mitchell"
+        ],
+        "rating": 6.975,
+        "ratingScale": 10,
+        "votes": 2628,
+        "poster": "https://image.tmdb.org/t/p/w780/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg"
+      },
+      "sections": [],
+      "article": {
+        "headline": "The End of Oak Street: فكرة بقاء واعدة، وحكم تحريري تحكمه حدود الأدلة",
+        "summary": "يقدّم The End of Oak Street فرضية خيال علمي واضحة وقابلة لإثارة التوتر: حدث كوني غامض ينتزع حيّ Oak Street من ضاحيته وينقله إلى مكان مجهول، فتتوقف نجاة عائلة بلات على تماسكها وسط بيئة لم تعد مألوفة. وتضيف مادة موسوعية إلى ذلك أن الحكاية تبدأ في عام 1982 وتنتهي بالعائلة في عصر الديناصورات، فيما تنسب العمل إلى الكاتب والمخرج ديفيد روبرت ميتشل وتذكر طاقم البطولة. لكن الملف المتاح لا يتضمن مراجعات مستقلة للعمل أو تفاصيل موثقة عن التنفيذ البصري والسمعي والإيقاع، لذلك لا يصح تحويل جاذبية الفكرة إلى حكم جازم على جودة الفيلم. هذه مراجعة تحريرية نهائية لما تثبته الأدلة، مع توضيح ما لا تثبته.",
+        "verdict": "يمتلك The End of Oak Street أساساً قصصياً مشوقاً: اقتلاع حيّ كامل من سياقه، ثم اختبار قدرة أسرة على التماسك في محيط مجهول، مع الإشارة الموسوعية إلى انتقال الحكاية من عام 1982 إلى زمن الديناصورات. هذه عناصر تمنح الفيلم هوية نوعية قابلة للتسويق وتفتح باباً لتوتر عائلي ومغامرة بقاء، لكنها لا تكفي وحدها لإثبات أن التنفيذ يفي بوعدها. لا تتوافر في ملف الأدلة مراجعات مستقلة أو معلومات تفصيلية موثقة تسمح بالحكم على جودة الإخراج، أو الأداء، أو الموسيقى، أو الإيقاع. لذلك فالخلاصة إيجابية بحذر تجاه الفكرة، ومتحفظة تجاه الإنجاز السينمائي الذي لا يمكن قياسه بأمانة من هذه المواد وحدها. التوصية الأقرب: اعتباره خياراً محتملاً لمحبي الخيال العلمي والبقاء، لا توصية حاسمة قبل توفر مصادر نقدية أوسع.",
+        "body": "## مقدمة وسياق العمل\nThe End of Oak Street فيلم أمريكي من الخيال العلمي والغموض والإثارة، ويورد سجل TMDB تاريخ إصداره في 12 أغسطس 2026. وتنسب مادة ويكيبيديا الفيلم إلى ديفيد روبرت ميتشل كتابةً وإخراجاً ومشاركةً في الإنتاج، وتذكر آن هاثاواي وإيوان ماكغريغور ومايسي ستيلا وكريستيان كونفيري ضمن أبطاله. هذه حقائق تعريفية، لا أحكام على مستوى الصنعة. كما يتضمن الملف إعلاناً رسمياً باللغة التيلوغوية منشوراً على قناة Warner Bros. India، لكنه لا يقدم وصفاً موثقاً لمشاهد الإعلان أو مراجعات نقدية مستقلة. لذلك لا أدّعي مشاهدة الفيلم، ولا أتعامل مع البيانات التعريفية باعتبارها بديلاً عن مشاهدة نقدية أو مصادر تحليلية كافية. ما يلي حكم تحريري نهائي في حدود ما تثبته المواد المتاحة، مع فصل واضح بين أساس الفكرة وبين ما يظل غير قابل للتقييم.\n\n## الفكرة والقصة أو التجربة\nيصف ملخص TMDB حدثاً كونياً غامضاً يمزق حيّ Oak Street من ضاحيته وينقله إلى مكان غير معروف، ثم يجعل بقاء عائلة بلات معتمداً على بقائها متماسكة بينما تواجه محيطاً صار غير مألوف. وتضيف المادة الموسوعية أن الانتقال يبدأ من عام 1982 وينتهي بالعائلة في عصر الديناصورات. تتجاور هنا نقطتان سرديتان واضحتان: تحوّل المكان المألوف إلى أرض مجهولة، وضرورة الاعتماد على الأسرة تحت ضغط الخطر. قوة الفرضية أنها تجمع تهديداً واسع النطاق بتجربة منزلية محددة؛ فالحي، لا فرد واحد، هو ما يُقتلع من بيئته، بينما تتركز عاقبة الحدث على وحدة عائلية. لكن المصادر لا تشرح سبب الظاهرة أو قواعدها أو كيفية تطور الأحداث، ولا ينبغي اختراع إجابات لهذه الأسئلة. لذلك يمكن وصف المدخل بأنه جذاب وواعد، لا الجزم بأن الفيلم يمنحه معالجة عميقة أو خاتمة مقنعة.\n\n## السرد والشخصيات أو تصميم اللعب\nهذا فيلم، لا لعبة، لذا ينصب السؤال على السرد والشخصيات لا على تصميم اللعب. عائلة بلات هي مركز الملخص المتاح، ونجاتها مرتبطة بتماسكها؛ وهي نقطة انطلاق تمنح العلاقات الأسرية وظيفة عملية في الحبكة بدلاً من جعلها مجرد تفصيل جانبي. غير أن الملف لا يحدد أفراد العائلة أو طبائعهم أو تحولاتهم، ولا يقدم معلومات عن الحوار أو بناء الشخصيات الثانوية. وجود ممثلين معروفين في قائمة الطاقم يثبت مشاركتهم بحسب البيانات، لكنه لا يثبت جودة الأداء أو مقدار ما أتيح لكل دور. كما لا تتوفر مادة مستقلة تكشف إن كان الفيلم يوازن بين لغز الحدث وصراع الأسرة، أو يكتفي بالتنقل بينهما. لهذا يبدو الوعد الدرامي قابلاً للتصديق على مستوى الفكرة، لكن تقييم تنفيذه يظل مفتوحاً. ومن الإنصاف ألا تُنسب للشخصيات صفات أو قرارات لا تذكرها المصادر.\n\n## الإخراج والجوانب الفنية\nتسمي المادة الموسوعية ديفيد روبرت ميتشل كاتباً ومخرجاً، لكن الملف لا يورد تصريحات له عن مقصده ولا تحليلات موثقة لخياراته الإخراجية. لذلك لا يمكن الجزم بكيفية تنظيم المشاهد أو بناء التوتر أو إدارة الانتقال بين الحياة الضاحية والخطر، حتى لو كانت هذه تحديات تفرضها الفرضية على أي معالجة سينمائية. كذلك لا تتوفر معلومات ثابتة عن المؤثرات أو مواقع التصوير أو تصميم الإنتاج، فلا يصح وصفها بالجودة أو القصور. الحكم الممكن أضيق: الفكرة تتطلب من إخراجها أن يجعل التحول الكوني مفهوماً بما يكفي كي يتابع المشاهد العواقب، وأن يحافظ على حضور الأسرة وسط اتساع الخطر. هذا استنتاج عن متطلبات المشروع، وليس ادعاءً بأن الفيلم حققها بالفعل. وتبقى درجة هذا المحور محدودة لأن الأدلة تسجل اسم المخرج ولا تكشف قراراته الفنية.\n\n## الصورة والهوية البصرية\nتتضمن المواد رابطاً لصورة الملصق وخلفية فنية، فضلاً عن وجود إعلان رسمي، لكنها لا تقدم وصفاً موثقاً لتكوينات الفيلم أو ألوانه أو تصميم بيئته، ولا تحليلاً مستقلاً للصور المتحركة. وتسمح الإشارة الموسوعية إلى عصر الديناصورات بفهم أن القصة تضع محيطاً ما قبل تاريخي في مواجهة حيّ ضاحوي من عام 1982؛ ومن حيث التصور، يتيح هذا التباين مجالاً لهوية بصرية تقوم على اصطدام المألوف بعالم مختلف جذرياً. إلا أن إمكاناً بصرياً كهذا ليس دليلاً على نجاح التنفيذ، ولا يكفي الملصق أو عنوان الإعلان لإثبات مستوى المؤثرات أو وضوح الجغرافيا أو تميز التصميم. بناءً على ذلك، لا أستنتج أن الصورة قوية أو ضعيفة. الدرجة المنخفضة الثقة هنا تحفظية، وتعكس غياب مادة تسمح بتقييمها، لا حكماً سلبياً على شكل الفيلم الفعلي.\n\n## الصوت والموسيقى والأداء\nلا يحتوي ملف الأدلة على معلومات عن المؤلف الموسيقي، أو تصميم الصوت، أو الأغاني، أو تفاصيل الأداء، ولا يورد اقتباسات نقدية عن هذه العناصر. وجود إعلان ترويجي رسمي يعني أن مادة دعائية صوتية منشورة، لكنه لا يثبت وحده جودة الموسيقى أو الحوار أو المزج الصوتي، ولا يسمح بتعميم الانطباع من إعلان على الفيلم. كذلك فإن أسماء هاثاواي وماكغريغور وستيلا وكونفيري معلومات عن الطاقم، وليست تقويماً لأدائهم. يمكن للفرضية، منطقياً، أن تستفيد من صوت يوازن بين رهبة المكان وقرب التوتر العائلي، لكن ذلك يصف ما قد يحتاجه العمل لا ما أنجزه. لذا لا أقدم مديحاً أو انتقاداً سمعياً غير مسند. الدرجة المخصصة لهذا الجانب محافظة للغاية، ومقصود بها الإقرار بأن الأدلة المتاحة لا تتيح حكماً نوعياً موثوقاً على الصوت أو التمثيل.\n\n## الإيقاع والبناء وتنوع المحتوى\nلا تذكر المصادر مدة الفيلم أو بنيته أو تواتر التحولات فيه، ولا تتوفر مراجعات تشرح إن كان التوتر يتصاعد بتوازن أو تتكرر فيه المحاولات. لذلك لا يمكن إصدار حكم واقعي على سرعة السرد، أو توزيع المعلومات، أو مقدار الوقت الذي تمنحه الحكاية لكل من الغموض والعائلة والبقاء. لكن تركيب الفكرة يضع أمام الفيلم مهمة بنائية محددة: عليه أن يجعل انتقال الحي مفهوماً بالقدر الكافي، وأن يحول المكان المجهول إلى مصدر تطور لا مجرد خلفية، وأن يبقي الرابطة العائلية ذات أثر ملموس في النجاة. إن نجح في ذلك، تتيح الفرضية تنوعاً بين الاستكشاف والتهديد والقرار الأسري؛ وإن تعثر، قد تتغلب فكرة الحدث الكبير على الشخصيات. هذا احتمال تحليلي مشروط، لا وصف لما يحدث فعلاً. وبغياب بيانات عن التنفيذ، تبقى درجة الإيقاع أقل يقيناً من تقدير إمكان الفكرة.\n\n## نقاط القوة\nأبرز ما يسنده الملف هو وضوح المحرك القصصي: حدث كوني يقتلع حيّاً كاملاً، لا مجرد شخصية منفردة، ويضع سكانه أمام واقع مجهول. وثمة محور عاطفي مفهوم في اعتماد بقاء عائلة بلات على تماسكها، بما يربط الخطر الخارجي بعلاقة إنسانية محددة. وإضافة عصر الديناصورات، كما تذكره المادة الموسوعية، تمنح الفرضية تبايناً زمنياً ومكانياً يمكن أن يميزها عن قصص البقاء التي تكتفي ببيئة معاصرة. كذلك يجمع الطاقم المعلن أسماء معروفة، وهو عامل قد يجذب جمهوراً إلى المشروع من دون أن يكون برهاناً على جودة الأداء. وأخيراً، يحدد تصنيف الفيلم في TMDB الخيال العلمي والغموض والإثارة، وهي أوصاف تنسجم مع لبّ الفكرة. هذه نقاط قوة في التصور والتموضع، لا ادعاء بأنها تحولت حتماً إلى نجاح فني.\n\n## نقاط الضعف\nالمشكلة الأهم في الحكم على العمل هي نقص الأدلة التحليلية: لا تتضمن المصادر المتاحة مراجعات مستقلة، ولا معلومات كافية عن الصورة أو الموسيقى أو الإيقاع أو الأداء. وهذا لا يثبت وجود عيوب في الفيلم، لكنه يمنع بناء مديح تفصيلي أو توصية حاسمة تستند إلى جودة التنفيذ. على مستوى الفرضية، يبقى الحدث الكوني موصوفاً بأنه غامض، ولا تقدم البيانات المتاحة قواعده أو تفسيره؛ وقد يكون الغموض مقصوداً، لكن لا يمكن معرفة إن كان منتجاً درامياً أم مجرد فجوة معلومات. كذلك فإن الجمع بين أزمة عائلية ومكان مجهول وعصر الديناصورات يحمل طموحاً نوعياً واضحاً، لكنه يخلق تحدياً في توزيع التركيز لا نملك دليلاً على كيفية حله. وأخيراً، متوسط TMDB لا يعوض نقص النقد المستقل، ولا يصح استخدامه لملء هذه الفراغات.\n\n## لمن يناسب هذا العمل؟\nبحسب الفكرة الموثقة، قد يهم الفيلم من ينجذب إلى الخيال العلمي الذي يجعل اضطراب العالم اختباراً لعلاقة عائلية، أو إلى قصص البقاء التي تنطلق من مكان مألوف يتحول إلى بيئة غريبة. وقد يلفت أيضاً من يفضل المزج بين لغز كوني ومخاطر مغامرة، ومن يتابع أفلاماً تضم أسماء الطاقم المذكورة. لكن هذه توصية مبنية على الوصف والأنواع المسجلة، لا على تأكيد لتجربة مشاهدة ناجحة أو مناسبة لجميع الأذواق. من يبحث عن مراجعة تفصيلية للأداء أو المؤثرات أو إيقاع المشاهد لن يجد في الأدلة الحالية أساساً كافياً لتوقع مستوى تلك العناصر. الأنسب التعامل معه بوصفه خياراً محتملاً لأصحاب الاهتمام بالفرضية، مع الرجوع إلى مصادر نقدية إضافية قبل بناء قرار مشاهدة نهائي على جودة التنفيذ.\n\n## الحكم النهائي\nيملك The End of Oak Street فرضية يسهل تمييزها: حيّ ضاحوي يُنتزع من موضعه، وعائلة لا تنجو إلا بتماسكها، مع امتداد الحكاية بحسب المادة الموسوعية إلى عصر الديناصورات. هذا أساس واعد للخيال العلمي والبقاء، ويكفي لتبرير الاهتمام بالفيلم، لكنه لا يكفي وحده لإثبات نجاح السرد أو الصورة أو الأداء. لا توجد في ملف الأدلة مراجعات مستقلة أو تفاصيل فنية تسند حكماً أقوى، ولهذا جاءت الدرجات متحفظة، ولا سيما في العناصر التي لا تتوفر عنها معلومات. يسجل TMDB متوسطاً جماهيرياً قدره 6.975 من 10 استناداً إلى 2628 صوتاً؛ وهو مؤشر جماهيري ثانوي منسوب إلى المنصة، لا درجة VibeCritic ولا بديلاً عن التقييم التحريري. المحصلة: ترشيح مشروط لمحبي الفكرة، مع تحفظ صريح على تعذر تقييم الإنجاز السينمائي من الأدلة المتاحة.",
+        "scores": {
+          "story": 7,
+          "visuals": 5,
+          "sound": 5,
+          "pacing": 5
+        },
+        "pros": [
+          "فرضية محددة تجمع اقتلاع حيّ كامل من سياقه مع تهديد البقاء في مكان مجهول.",
+          "جعل تماسك عائلة بلات شرطاً للنجاة، ما يمنح الخطر الخارجي محوراً إنسانياً واضحاً.",
+          "الإشارة الموسوعية إلى الانتقال من عام 1982 إلى عصر الديناصورات تضيف تبايناً زمنياً ومكانياً مميزاً للفكرة.",
+          "طاقم معلن يضم آن هاثاواي وإيوان ماكغريغور ومايسي ستيلا وكريستيان كونفيري."
+        ],
+        "cons": [
+          "لا يتضمن ملف الأدلة مراجعات مستقلة كافية تسمح بتقييم جودة الفيلم بعد صدوره.",
+          "المعلومات المتاحة لا توثق تفاصيل الإخراج أو الصورة أو المؤثرات أو الموسيقى أو الأداء.",
+          "لا يوضح الملخص قواعد الحدث الكوني أو تطور الحبكة، ما يحد من إمكان الحكم على تماسك السرد.",
+          "غياب معلومات موثقة عن مدة الفيلم وبنائه يمنع تقييماً حاسماً للإيقاع وتوزيع عناصر القصة."
+        ],
+        "title": "The End of Oak Street",
+        "type": "movie",
+        "sourceId": "movie:1101383",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1101383",
+        "sourceRating": 6.975,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 2628,
+        "sourceRatingCheckedAt": "2026-11-30T07:16:17.051Z",
+        "audienceScore": 7,
+        "releaseDate": "2026-08-12",
+        "poster": "https://image.tmdb.org/t/p/w780/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+        "genres": [
+          "Science Fiction",
+          "Mystery",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Anne Hathaway",
+          "Ewan McGregor",
+          "Maisy Stella",
+          "Christian Convery",
+          "Jordan Alexa Davis",
+          "P.J. Byrne",
+          "Hudson Meek",
+          "Anne Gee Byrd"
+        ],
+        "crew": [
+          "David Robert Mitchell",
+          "David Robert Mitchell"
+        ],
+        "tags": [
+          "Science Fiction",
+          "Mystery",
+          "Thriller"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1101383",
+            "extract": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_End_of_Oak_Street",
+            "extract": "The End of Oak Street is a 2026 American science fiction survival film written, co-produced, and directed by David Robert Mitchell and starring Anne Hathaway, Ewan McGregor, Maisy Stella, and Christian Convery, with supporting roles by Jordan Alexa Davis, P. J. Byrne, and Emily Kuroda. It tells the story of a family whose suburban neighborhood has been transported from 1982 into the age of dinosaurs.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Warner Bros. India",
+            "url": "https://www.youtube.com/watch?v=8an-jA_cLTs",
+            "extract": "Verified public, embeddable promotional trailer: ది ఎండ్ ఆఫ్ ఓక్ స్ట్రీట్ (The End of Oak Street) | Official Telugu Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "8an-jA_cLTs",
+        "youtubeVideoTitle": "ది ఎండ్ ఆఫ్ ఓక్ స్ట్రీట్ (The End of Oak Street) | Official Telugu Trailer",
+        "reviewMode": "review",
+        "score": 5.6
+      },
+      "lastError": null,
+      "provider": "openai",
+      "tokens": 5844,
+      "articlePath": "src/content/reviews/movie-the-end-of-oak-street-1101383.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-the-end-of-oak-street-1101383/"
     }
   },
   "providers": {},
@@ -6030,6 +5430,11 @@
       "articles": 7,
       "requests": 15,
       "tokens": 48454
+    },
+    "2026-11-30": {
+      "articles": 1,
+      "requests": 2,
+      "tokens": 5844
     }
   },
   "history": [],
