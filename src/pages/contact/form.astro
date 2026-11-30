@@ -39,7 +39,7 @@ const sent = Astro.url.searchParams.get('sent') === '1';
  </div>
 </section>
 <style>
-.info-page{box-sizing:border-box;width:min(1080px,calc(100% - 32px));max-width:100%;margin:0 auto;padding:clamp(48px,8vw,100px) 0;color:var(--vc-text)}
+.info-page{box-sizing:border-box;width:min(1080px,calc(100% - 40px));max-width:100%;margin:0 auto;padding:clamp(48px,8vw,100px) 0;color:var(--vc-text)}
 .info-hero{max-width:760px;margin-bottom:34px}.info-kicker{font:800 11px/1.5 ui-monospace,monospace;letter-spacing:.16em;color:var(--vc-accent);margin:0 0 17px}
 .info-hero h1{font-size:clamp(38px,7vw,66px);line-height:1.15;margin:0 0 16px}.info-hero>p:last-child{font-size:16px;line-height:2;color:var(--vc-muted)}
 .contact-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);gap:20px;align-items:start}
@@ -55,5 +55,67 @@ const sent = Astro.url.searchParams.get('sent') === '1';
 .success-message{display:grid;gap:5px;margin:0 0 20px;padding:17px 20px;border:1px solid #23865b;border-radius:14px;background:color-mix(in srgb,#23865b 10%,var(--vc-surface));color:var(--vc-text);line-height:1.8}.success-message strong{color:#23865b}.success-message span{font-size:13px}
 .honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
 @media(max-width:760px){.contact-layout{grid-template-columns:1fr}.field-row{grid-template-columns:1fr;gap:0}}
+</style>
+<style is:global>
+/* Contact page: explicit mobile layout override (kept local to this route). */
+@media screen and (max-width: 760px) {
+  html, body { max-width: 100%; overflow-x: hidden; }
+  body:has(.info-page) #main-content { width: 100%; max-width: 100%; min-width: 0; overflow-x: clip; }
+  body:has(.info-page) .info-page {
+    display: block !important;
+    position: relative !important;
+    inset-inline: auto !important;
+    transform: none !important;
+    box-sizing: border-box !important;
+    width: calc(100% - 28px) !important;
+    max-width: 560px !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+    padding: 28px 0 44px !important;
+    visibility: visible !important;
+  }
+  body:has(.info-page) .info-hero,
+  body:has(.info-page) .contact-layout,
+  body:has(.info-page) .contact-form,
+  body:has(.info-page) .contact-aside,
+  body:has(.info-page) .contact-aside article {
+    box-sizing: border-box !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+  body:has(.info-page) .contact-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    gap: 14px !important;
+    align-items: stretch !important;
+  }
+  body:has(.info-page) .contact-form,
+  body:has(.info-page) .contact-aside article {
+    width: 100% !important;
+    padding: 20px 16px !important;
+  }
+  body:has(.info-page) .contact-aside {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    gap: 12px !important;
+  }
+  body:has(.info-page) .field-row {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0 !important;
+  }
+  body:has(.info-page) .contact-form input:not([type=hidden]),
+  body:has(.info-page) .contact-form select,
+  body:has(.info-page) .contact-form textarea {
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    font-size: 16px !important;
+  }
+}
 </style>
 </Base>
