@@ -39,21 +39,21 @@ const sent = Astro.url.searchParams.get('sent') === '1';
  </div>
 </section>
 <style>
-.info-page{width:min(1080px,calc(100% - 40px));margin:0 auto;padding:clamp(48px,8vw,100px) 0;color:var(--vc-text)}
+.info-page{box-sizing:border-box;width:min(1080px,calc(100% - 32px));max-width:100%;margin:0 auto;padding:clamp(40px,7vw,88px) 0;color:var(--vc-text);font-size:16px;line-height:1.7}
 .info-hero{max-width:760px;margin-bottom:34px}.info-kicker{font:800 11px/1.5 ui-monospace,monospace;letter-spacing:.16em;color:var(--vc-accent);margin:0 0 17px}
 .info-hero h1{font-size:clamp(38px,7vw,66px);line-height:1.15;margin:0 0 16px}.info-hero>p:last-child{font-size:16px;line-height:2;color:var(--vc-muted)}
 .contact-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);gap:20px;align-items:start}
 .contact-form,.contact-aside article{border:1px solid var(--vc-border);border-radius:20px;background:var(--vc-surface);padding:clamp(20px,4vw,30px)}
 .form-heading{margin-bottom:24px}.form-heading>span,.contact-aside article>span{font:750 10px/1.5 ui-monospace,monospace;letter-spacing:.12em;color:var(--vc-accent)}
-.form-heading h2,.contact-aside h2{font-size:22px;margin:10px 0}.form-heading p,.contact-aside p{font-size:13px;line-height:2;color:var(--vc-muted)}
-.contact-form label{display:grid;gap:8px;margin:0 0 17px;font-size:13px;font-weight:750}
-.contact-form input:not([type=hidden]),.contact-form select,.contact-form textarea{width:100%;border:1px solid var(--vc-border);border-radius:11px;background:var(--vc-bg);color:var(--vc-text);padding:13px 14px;font:inherit;font-size:14px;outline:none}
+.form-heading h2,.contact-aside h2{font-size:22px;margin:10px 0}.form-heading p,.contact-aside p{font-size:15px;line-height:2;color:var(--vc-muted)}
+.contact-form label{display:grid;gap:9px;margin:0 0 18px;font-size:15px;line-height:1.7;font-weight:750}
+.contact-form input:not([type=hidden]),.contact-form select,.contact-form textarea{box-sizing:border-box;min-width:0;width:100%;border:1px solid var(--vc-border);border-radius:11px;background:var(--vc-bg);color:var(--vc-text);padding:14px 15px;font:inherit;font-size:16px;line-height:1.6;outline:none}
 .contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--vc-accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--vc-accent) 16%,transparent)}
 .contact-form textarea{resize:vertical;min-height:150px}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .contact-form button{display:flex;justify-content:center;align-items:center;gap:12px;width:100%;border:0;border-radius:12px;padding:14px 18px;background:var(--vc-accent);color:white;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer}
 .form-privacy{font-size:11px;line-height:1.9;color:var(--vc-muted);margin:13px 0 0}.contact-aside{display:grid;gap:14px}.contact-aside article h2{font-size:18px}.contact-aside a{display:inline-block;margin-top:8px;color:var(--vc-accent-deep);font-weight:800;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}
 .success-message{display:grid;gap:5px;margin:0 0 20px;padding:17px 20px;border:1px solid #23865b;border-radius:14px;background:color-mix(in srgb,#23865b 10%,var(--vc-surface));color:var(--vc-text);line-height:1.8}.success-message strong{color:#23865b}.success-message span{font-size:13px}
 .honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
-@media(max-width:760px){.contact-layout{grid-template-columns:1fr}.field-row{grid-template-columns:1fr;gap:0}}
+@media(max-width:760px){.info-page{width:calc(100% - 28px);padding:34px 0 52px}.info-hero{margin-bottom:24px}.info-hero h1{font-size:clamp(34px,9vw,48px);line-height:1.25}.info-hero>p:last-child{font-size:15px}.contact-layout{grid-template-columns:minmax(0,1fr);gap:14px}.contact-form,.contact-aside article{min-width:0;padding:20px 16px;border-radius:16px}.field-row{grid-template-columns:minmax(0,1fr);gap:0}.contact-form button{min-height:50px}.contact-aside{gap:12px}}
 </style>
 </Base>
