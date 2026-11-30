@@ -39,147 +39,21 @@ const sent = Astro.url.searchParams.get('sent') === '1';
  </div>
 </section>
 <style>
-.info-page{box-sizing:border-box;width:min(1080px,calc(100% - 32px));max-width:100%;margin:0 auto;padding:clamp(40px,7vw,88px) 0;color:var(--vc-text);font-size:16px;line-height:1.7}
+.info-page{box-sizing:border-box;width:min(1080px,calc(100% - 32px));max-width:100%;margin:0 auto;padding:clamp(48px,8vw,100px) 0;color:var(--vc-text)}
 .info-hero{max-width:760px;margin-bottom:34px}.info-kicker{font:800 11px/1.5 ui-monospace,monospace;letter-spacing:.16em;color:var(--vc-accent);margin:0 0 17px}
 .info-hero h1{font-size:clamp(38px,7vw,66px);line-height:1.15;margin:0 0 16px}.info-hero>p:last-child{font-size:16px;line-height:2;color:var(--vc-muted)}
 .contact-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);gap:20px;align-items:start}
 .contact-form,.contact-aside article{border:1px solid var(--vc-border);border-radius:20px;background:var(--vc-surface);padding:clamp(20px,4vw,30px)}
 .form-heading{margin-bottom:24px}.form-heading>span,.contact-aside article>span{font:750 10px/1.5 ui-monospace,monospace;letter-spacing:.12em;color:var(--vc-accent)}
-.form-heading h2,.contact-aside h2{font-size:22px;margin:10px 0}.form-heading p,.contact-aside p{font-size:15px;line-height:2;color:var(--vc-muted)}
-.contact-form label{display:grid;gap:9px;margin:0 0 18px;font-size:15px;line-height:1.7;font-weight:750}
-.contact-form input:not([type=hidden]),.contact-form select,.contact-form textarea{box-sizing:border-box;min-width:0;width:100%;border:1px solid var(--vc-border);border-radius:11px;background:var(--vc-bg);color:var(--vc-text);padding:14px 15px;font:inherit;font-size:16px;line-height:1.6;outline:none}
+.form-heading h2,.contact-aside h2{font-size:22px;margin:10px 0}.form-heading p,.contact-aside p{font-size:13px;line-height:2;color:var(--vc-muted)}
+.contact-form label{display:grid;gap:8px;margin:0 0 17px;font-size:13px;font-weight:750}
+.contact-form input:not([type=hidden]),.contact-form select,.contact-form textarea{box-sizing:border-box;min-width:0;width:100%;border:1px solid var(--vc-border);border-radius:11px;background:var(--vc-bg);color:var(--vc-text);padding:13px 14px;font:inherit;font-size:16px;outline:none}
 .contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--vc-accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--vc-accent) 16%,transparent)}
 .contact-form textarea{resize:vertical;min-height:150px}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .contact-form button{display:flex;justify-content:center;align-items:center;gap:12px;width:100%;border:0;border-radius:12px;padding:14px 18px;background:var(--vc-accent);color:white;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer}
 .form-privacy{font-size:11px;line-height:1.9;color:var(--vc-muted);margin:13px 0 0}.contact-aside{display:grid;gap:14px}.contact-aside article h2{font-size:18px}.contact-aside a{display:inline-block;margin-top:8px;color:var(--vc-accent-deep);font-weight:800;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}
 .success-message{display:grid;gap:5px;margin:0 0 20px;padding:17px 20px;border:1px solid #23865b;border-radius:14px;background:color-mix(in srgb,#23865b 10%,var(--vc-surface));color:var(--vc-text);line-height:1.8}.success-message strong{color:#23865b}.success-message span{font-size:13px}
 .honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
-@media(max-width:760px){.info-page{display:block!important;visibility:visible!important;box-sizing:border-box;width:calc(100% - 28px);max-width:100%;min-height:0;margin-inline:auto;padding:30px 0 48px;overflow:visible}.info-hero{display:block;max-width:100%;margin:0 0 22px}.info-hero h1{font-size:clamp(32px,8vw,44px);line-height:1.3;overflow-wrap:anywhere}.info-hero>p:last-child{font-size:15px}.contact-layout{display:flex!important;flex-direction:column;align-items:stretch;width:100%;gap:14px}.contact-form,.contact-aside,.contact-aside article{display:block;box-sizing:border-box;visibility:visible;min-width:0;width:100%;max-width:100%;padding:19px 15px;border-radius:15px}.contact-form{order:0}.contact-aside{display:grid;order:1;gap:12px;padding:0;border:0;background:transparent}.contact-aside article{margin:0}.field-row{display:grid;grid-template-columns:minmax(0,1fr);gap:0}.contact-form label{font-size:15px}.contact-form input:not([type=hidden]),.contact-form select,.contact-form textarea{width:100%;min-width:0;font-size:16px}.contact-form textarea{min-height:140px}.contact-form button{min-height:50px}.form-heading h2{font-size:21px}.form-privacy{font-size:12px}}
-</style>
-
-<style is:global>
-/* Contact page: explicit mobile layout override (kept local to this route). */
-@media screen and (max-width: 760px) {
-  html, body { max-width: 100%; overflow-x: hidden; }
-  body:has(.info-page) #main-content { width: 100%; max-width: 100%; min-width: 0; overflow-x: clip; }
-  body:has(.info-page) .info-page {
-    display: block !important;
-    position: relative !important;
-    inset-inline: auto !important;
-    transform: none !important;
-    box-sizing: border-box !important;
-    width: calc(100% - 28px) !important;
-    max-width: 560px !important;
-    min-width: 0 !important;
-    margin: 0 auto !important;
-    padding: 28px 0 44px !important;
-    visibility: visible !important;
-  }
-  body:has(.info-page) .info-hero,
-  body:has(.info-page) .contact-layout,
-  body:has(.info-page) .contact-form,
-  body:has(.info-page) .contact-aside,
-  body:has(.info-page) .contact-aside article {
-    box-sizing: border-box !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-  }
-  body:has(.info-page) .contact-layout {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    width: 100% !important;
-    gap: 14px !important;
-    align-items: stretch !important;
-  }
-  body:has(.info-page) .contact-form,
-  body:has(.info-page) .contact-aside article {
-    width: 100% !important;
-    padding: 20px 16px !important;
-  }
-  body:has(.info-page) .contact-aside {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    width: 100% !important;
-    gap: 12px !important;
-  }
-  body:has(.info-page) .field-row {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    gap: 0 !important;
-  }
-  body:has(.info-page) .contact-form input:not([type=hidden]),
-  body:has(.info-page) .contact-form select,
-  body:has(.info-page) .contact-form textarea {
-    display: block !important;
-    box-sizing: border-box !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    font-size: 16px !important;
-  }
-}
-
-/* Desktop-site mode on narrow physical screens: avoid the miniature desktop canvas. */
-/* Contact page: explicit mobile layout override (kept local to this route). */
-@media screen and (max-device-width: 760px) {
-  html, body { max-width: 100%; overflow-x: hidden; }
-  body:has(.info-page) #main-content { width: 100%; max-width: 100%; min-width: 0; overflow-x: clip; }
-  body:has(.info-page) .info-page {
-    display: block !important;
-    position: relative !important;
-    inset-inline: auto !important;
-    transform: none !important;
-    box-sizing: border-box !important;
-    width: calc(100% - 28px) !important;
-    max-width: 560px !important;
-    min-width: 0 !important;
-    margin: 0 auto !important;
-    padding: 28px 0 44px !important;
-    visibility: visible !important;
-  }
-  body:has(.info-page) .info-hero,
-  body:has(.info-page) .contact-layout,
-  body:has(.info-page) .contact-form,
-  body:has(.info-page) .contact-aside,
-  body:has(.info-page) .contact-aside article {
-    box-sizing: border-box !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-  }
-  body:has(.info-page) .contact-layout {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    width: 100% !important;
-    gap: 14px !important;
-    align-items: stretch !important;
-  }
-  body:has(.info-page) .contact-form,
-  body:has(.info-page) .contact-aside article {
-    width: 100% !important;
-    padding: 20px 16px !important;
-  }
-  body:has(.info-page) .contact-aside {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    width: 100% !important;
-    gap: 12px !important;
-  }
-  body:has(.info-page) .field-row {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    gap: 0 !important;
-  }
-  body:has(.info-page) .contact-form input:not([type=hidden]),
-  body:has(.info-page) .contact-form select,
-  body:has(.info-page) .contact-form textarea {
-    display: block !important;
-    box-sizing: border-box !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    font-size: 16px !important;
-  }
-}
-
+@media(max-width:760px){.contact-layout{grid-template-columns:1fr}.field-row{grid-template-columns:1fr;gap:0}}
 </style>
 </Base>
