@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-29",
-  "sourceMainSha": "71c2d15f41ecdb70a00eb64ea6854eba4b706b5a",
-  "previousAuditMainSha": "ba6f7e15b21084116a365755319491f2125eb7ec",
-  "articleCount": 290,
+  "lastUpdated": "2026-11-30",
+  "sourceMainSha": "dae1da52d113445dac92e5bd94001be56a893371",
+  "previousAuditMainSha": "71c2d15f41ecdb70a00eb64ea6854eba4b706b5a",
+  "articleCount": 296,
   "previousArticleCount": 290,
-  "growthSincePreviousAudit": 0,
-  "reviewedUniqueCount": 53,
-  "pendingCount": 237,
+  "growthSincePreviousAudit": 6,
+  "reviewedUniqueCount": 60,
+  "pendingCount": 236,
   "currentRun": {
-    "articlesChecked": 14,
-    "newlyReviewed": 14,
+    "articlesChecked": 7,
+    "newlyReviewed": 7,
     "revalidated": 0,
-    "articleCorrections": 3,
+    "articleCorrections": 4,
     "sitePolicyPageUpdated": false,
-    "livePagesChecked": 3,
+    "livePagesChecked": 0,
     "homepageChecked": false,
-    "prNumber": 233,
+    "prNumber": null,
     "mergeCommit": null,
     "mergedAt": null,
-    "previewVerified": true,
-    "previewUrl": "https://febc1f85.vibecritic.pages.dev",
+    "previewVerified": false,
+    "previewUrl": null,
     "productionVerified": false,
     "productionUrl": null,
-    "testsPassed": true
+    "testsPassed": false
   },
   "reviewed": [
     {
@@ -434,6 +434,62 @@
       "contentSha": "89b251e2c77805610f37e05af90d096915b74b6f",
       "status": "corrected-source-url",
       "note": "صُحح رابط Apple TV إلى صفحة العمل الرسمية الصحيحة؛ بقيت limited، وفُصلت مؤشرات النقاد والجمهور عن درجة VibeCritic."
+    },
+    {
+      "path": "src/content/reviews/series-the-pitt-2025-manual-assisted.md",
+      "reviewedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "contentSha": "5802f8a48fbbe90656b8dd1094e3435f8fb0e166",
+      "status": "corrected-removed-duplicate-verdict-added-critic-context",
+      "note": "أزيل تكرار الحكم داخل المتن، وأضيف سياق استقبال النقاد: Rotten Tomatoes 94% من 89 مراجعة وMetacritic 78/100 من 32 مراجعة؛ بقي تقييم VibeCritic 8.4/10."
+    },
+    {
+      "path": "src/content/reviews/series-the-pitt-season-2-2026.md",
+      "reviewedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "contentSha": "dd1323d12ed63b611e23115cfe80c66d983aac4d",
+      "status": "corrected-reordered-verdict-added-critic-context",
+      "note": "نُقل تحليل أثر الصيغة قبل الحكم النهائي، وأضيف استقبال النقاد: Rotten Tomatoes 99% من 211 مراجعة وMetacritic 92/100 من 30 مراجعة؛ بقي التقييم 8.9/10."
+    },
+    {
+      "path": "src/content/reviews/series-the-hunting-wives-244447.md",
+      "reviewedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "contentSha": "9dfd422ba2a611e2e1a27ed557d471d6f22decdf",
+      "status": "reviewed-no-change",
+      "note": "المادة متوازنة وموسومة limited بلا درجة VibeCritic؛ تأكدت صفحة Netflix من عرض الموسم الثاني في 26 نوفمبر بثماني حلقات، وبقي مؤشر RT عند 89% من 9 مراجعات مع أقل من 50 تقييماً جماهيرياً."
+    },
+    {
+      "path": "src/content/reviews/series-yellowjackets-s04-e01-hivemind-2026.md",
+      "reviewedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "contentSha": "ec78163e767c51a39ca0eae44549263faefc6494",
+      "status": "reviewed-no-change",
+      "note": "نطاق المادة حلقة Hivemind الأولى فقط؛ Paramount يؤكد أن الموسم الرابع هو الأخير وأن الحلقة صدرت 20 نوفمبر 2026. صفحة RT للحلقة تعرض أربع مراجعات نقدية فقط؛ بقي التقييم 7.5/10 خاصاً بالحلقة."
+    },
+    {
+      "path": "src/content/reviews/series-percy-jackson-season-3-premiere-episodes-1-2-2026.md",
+      "reviewedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "contentSha": "4db326c1e36e732920bf5ee44549263faefc6494",
+      "status": "reviewed-no-change",
+      "note": "Disney يؤكد عرض حلقتين في 20 نوفمبر وموسماً من 8 حلقات؛ صفحة RT لكل من الحلقتين 1 و2 تعرض مراجعتين نقديتين فقط. بقيت المادة محصورة في الحلقتين والتقييم 7.8/10 دون تعميم على الموسم."
+    },
+    {
+      "path": "src/content/reviews/movie-hunger-games-sunrise-on-the-reaping-2026.md",
+      "reviewedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "contentSha": "15cfe31880def8d17749d32af554cd251e842649",
+      "status": "corrected-score-table-mismatch-added-current-reception",
+      "note": "صُحح اختلاف جدول المحاور مع الدرجة النهائية من 7.3 إلى 7.1 لتتطابق مع البيانات والمحاور؛ أضيفت مؤشرات RT الحالية 68% من 210 مراجعات و94% من أكثر من 5,000 تقييم جمهور. لم تتغير الدرجة التحريرية."
+    },
+    {
+      "path": "src/content/reviews/movie-i-play-rocky-2026.md",
+      "reviewedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "contentSha": "1ce3409df9f3ac1b31dd9c67ee851c3e6e9b120c",
+      "status": "corrected-balanced-critic-context",
+      "note": "أضيفت مؤشرات RT الحالية 90% من 213 مراجعة ومتوسط 7.6/10 و98% جمهور، مع مصادر مضادة من The Guardian وTheWrap وTime Out لتوضيح حدود الحنين والعمق العاطفي. بقي تقييم VibeCritic 7.5/10."
     }
   ],
   "siteChecks": {
@@ -461,14 +517,14 @@
     "summary": "Rechecked the official AdSense Program Policies (last updated August 4, 2026), Google Publisher Policies, Google Search Essentials, helpful-content guidance, and consent requirements on 2026-11-24. Confirmed restrictions on copyright infringement, misrepresentation, deceptive navigation, and ads on non-content pages. Google's Search guidance warns against scaled content made mainly for rankings, including automated or AI-produced pages that add little value; it explicitly states there is no preferred word count. A Google-certified CMP integrated with IAB TCF is required for personalized ads to users in the EEA, UK, and Switzerland. This is a compliance review, not an AdSense approval prediction."
   },
   "nextBatch": [
-    "src/content/reviews/series-the-pitt-2025-manual-assisted.md",
-    "src/content/reviews/series-the-pitt-season-2-2026.md",
-    "src/content/reviews/series-the-hunting-wives-244447.md",
-    "src/content/reviews/movie-way-of-the-warrior-kid-1280115.md",
-    "src/content/reviews/series-yellowjackets-s04-e01-hivemind-2026.md",
-    "src/content/reviews/series-percy-jackson-season-3-premiere-episodes-1-2-2026.md",
-    "src/content/reviews/movie-hunger-games-sunrise-on-the-reaping-2026.md",
-    "src/content/reviews/movie-i-play-rocky-2026.md"
+    "src/content/reviews/game-grand-theft-auto-vi-972995.md",
+    "src/content/reviews/game-hades-ii-891238.md",
+    "src/content/reviews/game-helldivers-2-976564.md",
+    "src/content/reviews/game-palworld-718135.md",
+    "src/content/reviews/game-silent-hill-2-868086.md",
+    "src/content/reviews/movie-the-end-of-oak-street-1101383.md",
+    "src/content/reviews/series-black-doves-season-2-2026.md",
+    "src/content/reviews/series-young-sherlock-2026-review.md"
   ],
   "deferred": [
     {
@@ -531,6 +587,32 @@
       "sitemap": "passed",
       "cloudflarePages": "production-deployed",
       "workerBuild": "ai-review-limiter-failed-unrelated-no-worker-files-changed"
+    },
+    {
+      "date": "2026-11-29",
+      "batch": "priority batch 5",
+      "sourceMainSha": "71c2d15f41ecdb70a00eb64ea6854eba4b706b5a",
+      "branch": "audit/editorial-batch-05-2026-11-29",
+      "branchCommit": "70f701a55eea93790dac30bbd3fe4e22ee9c38e3",
+      "articlesChecked": 14,
+      "newlyReviewed": 14,
+      "revalidated": 0,
+      "articleCorrections": 3,
+      "livePagesChecked": 3,
+      "homepageChecked": true,
+      "sitePolicyPageUpdated": false,
+      "notes": "PR #233 was merged at 2026-11-29T08:59:23Z. On 2026-11-30 the production homepage and the Model Citizen, Jimmy Kimmel Live, and Way of the Warrior Kid pages were fetched successfully; the two limited readings remained without VibeCritic scores.",
+      "pullRequest": 233,
+      "mergedAt": "2026-11-29T08:59:23Z",
+      "mergeCommit": "38cf52a6846f6da705bb10c81d31c24532388d1b",
+      "previewUrl": "https://febc1f85.vibecritic.pages.dev",
+      "previewVerified": true,
+      "productionVerified": true,
+      "productionUrl": "https://vibecritic.pages.dev",
+      "qualityChecks": "passed",
+      "pullRequestChecks": "passed",
+      "sitemap": "passed",
+      "cloudflarePages": "production-content-verified"
     }
   ],
   "staleQueueEntries": [
