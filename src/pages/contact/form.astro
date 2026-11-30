@@ -129,65 +129,13 @@ const sent = Astro.url.searchParams.get('sent') === '1';
   }
 }
 
-/* Desktop-site mode on narrow physical screens: avoid the miniature desktop canvas. */
-/* Contact page: explicit mobile layout override (kept local to this route). */
-@media screen and (max-device-width: 760px) {
-  html, body { max-width: 100%; overflow-x: hidden; }
-  body:has(.info-page) #main-content { width: 100%; max-width: 100%; min-width: 0; overflow-x: clip; }
+/* Size-only adjustment for desktop-site mode on a phone.
+   Keep the original desktop layout, columns, colors, and component styling. */
+@media screen and (min-width: 761px) and (max-device-width: 760px) {
   body:has(.info-page) .info-page {
-    display: block !important;
-    position: relative !important;
-    inset-inline: auto !important;
-    transform: none !important;
-    box-sizing: border-box !important;
-    width: calc(100% - 28px) !important;
-    max-width: 560px !important;
-    min-width: 0 !important;
-    margin: 0 auto !important;
-    padding: 28px 0 44px !important;
-    visibility: visible !important;
-  }
-  body:has(.info-page) .info-hero,
-  body:has(.info-page) .contact-layout,
-  body:has(.info-page) .contact-form,
-  body:has(.info-page) .contact-aside,
-  body:has(.info-page) .contact-aside article {
-    box-sizing: border-box !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-  }
-  body:has(.info-page) .contact-layout {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    width: 100% !important;
-    gap: 14px !important;
-    align-items: stretch !important;
-  }
-  body:has(.info-page) .contact-form,
-  body:has(.info-page) .contact-aside article {
-    width: 100% !important;
-    padding: 20px 16px !important;
-  }
-  body:has(.info-page) .contact-aside {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    width: 100% !important;
-    gap: 12px !important;
-  }
-  body:has(.info-page) .field-row {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    gap: 0 !important;
-  }
-  body:has(.info-page) .contact-form input:not([type=hidden]),
-  body:has(.info-page) .contact-form select,
-  body:has(.info-page) .contact-form textarea {
-    display: block !important;
-    box-sizing: border-box !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    font-size: 16px !important;
+    zoom: 1.6;
+    width: calc(100% / 1.6);
+    max-width: none;
   }
 }
 
