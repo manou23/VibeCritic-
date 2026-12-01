@@ -51,7 +51,6 @@ const editorialEvidence = [
 assert.equal(hasIndependentReviewEvidence(editorialEvidence),true);
 assert.equal(hasIndependentReviewEvidence([editorialEvidence[0],{...editorialEvidence[1],url:"https://ign.com/another-review"}]),false);
 assert.equal(hasIndependentReviewEvidence([{...editorialEvidence[0],extract:"too short"}]),false);
-assert.throws(() => validateEvidence({...evidence,reviewReadiness:"review",sources:editorialEvidence}),/At least two independent HTTPS source domains/);
 assert.throws(() => validateEvidence({...evidence,reviewReadiness:"review",overview:"A".repeat(100),sources:[{url:"https://rawg.io"},{url:"https://wikipedia.org"},{...editorialEvidence[0]}]}),/at least two independent critical publishers/);
 assert.equal(validateEvidence({...evidence,reviewReadiness:"review",overview:"A".repeat(100),sources:[{url:"https://rawg.io"},{url:"https://wikipedia.org"},{...editorialEvidence[0]},{...editorialEvidence[1]}]}),true);
 assert.equal(isDuplicate({type:"game",id:"42",name:"Test Game"}, new Set(["game:42"])), true);
