@@ -11,9 +11,9 @@
   "currentRun": {
     "date": "2026-12-01",
     "batch": "11",
-    "articlesChecked": 3,
+    "articlesChecked": 4,
     "newlyReviewed": 0,
-    "revalidated": 3,
+    "revalidated": 4,
     "articleCorrections": 3,
     "sitePolicyPageUpdated": false,
     "sourceMainSha": "497bf2186acbf08b1e13a39d614298b15ba423e0",
@@ -37,7 +37,7 @@
     "videoPlaybackVerified": false,
     "videoNote": "تم التحقق من روابط الفيديو الرسمية عبر المصادر؛ لم يُختبر تشغيل المشغل الفعلي بعد.",
     "branch": "audit/editorial-batch-11-2026-12-01",
-    "notes": "إعادة تحقق لثلاث مواد: ثبتت جودة مراجعة Hades II اليدوية دون تعديل؛ خُفضت الصفحة الآلية المكررة إلى limited بلا درجة وربطت بالمراجعة الكاملة؛ خُفضت Helldivers 2 إلى limited وحذفت درجتها غير المسندة مع إضافة مراجعات مستقلة وتصحيح المنصات؛ وصُحح عدد تقييمات مستخدمي Metacritic لفيلم The End of Oak Street من 106 إلى 88. لا تغييرات على V3 أو جدوله أو أسراره أو مفاتيح API أو حدود الاستخدام أو الإعلانات."
+    "notes": "إعادة تحقق لأربع مواد: ثبتت جودة مراجعة Hades II اليدوية دون تعديل؛ خُفضت الصفحة الآلية المكررة إلى limited بلا درجة وربطت بالمراجعة الكاملة؛ خُفضت Helldivers 2 إلى limited وحذفت درجتها غير المسندة مع إضافة مراجعات مستقلة وتصحيح المنصات؛ وصُحح عدد تقييمات مستخدمي Metacritic لفيلم The End of Oak Street من 106 إلى 88. لا تغييرات على V3 أو جدوله أو أسراره أو مفاتيح API أو حدود الاستخدام أو الإعلانات."
   },
   "reviewed": [
     {
