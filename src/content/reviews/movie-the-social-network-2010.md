@@ -13,11 +13,11 @@ poster: "https://m.media-amazon.com/images/M/MV5BOWQ5MDBjNTQtZWFmYS00YzQ0LWFjOWQ
 backdrop: "https://movieplayer.net-cdn.it/t/images/2020/09/23/the-social-network-capolavoro-fincher-parla-tutti-noi_jpg_1280x720_crop_q85.jpg"
 youtubeVideoId: "mWoUgftTj3Y"
 youtubeVideoTitle: "The Social Network - In Theaters This October | Sony Pictures"
-score: 9.1
-storyScore: 9.2
-visualsScore: 8.9
-soundScore: 9.3
-pacingScore: 9.2
+score: 8.9
+storyScore: 9.0
+visualsScore: 8.7
+soundScore: 9.1
+pacingScore: 8.9
 reviewMode: review
 pros:
   - "سيناريو سريع الإيقاع يحوّل النقاشات القانونية والتقنية إلى صراع درامي مفهوم ومشحون."
@@ -56,7 +56,7 @@ crew:
   - "Kirk Baxter"
   - "Trent Reznor"
   - "Atticus Ross"
-sourceName: "Sony Pictures / Sony Pictures Museum / AFI / Library of Congress / Rotten Tomatoes"
+sourceName: "Sony Pictures / Sony Pictures Museum / AFI / Library of Congress / Rotten Tomatoes / Metacritic / IMDb"
 sourceId: "movie:the-social-network:2010:vibecritic-editorial"
 sourceUrl: "https://www.sonypictures.com/movies/thesocialnetwork"
 aiGenerated: false
@@ -108,12 +108,14 @@ mediaVerified: true
 
 يستحق The Social Network مكانته لأنه يحول موضوعاً حديثاً نسبياً إلى دراما كلاسيكية عن الطموح والخيانة والملكية. السيناريو محكم، والإخراج منضبط، والأداءات متوازنة، والموسيقى والمونتاج يمنحان الفيلم نبضاً لا يهدأ. والأهم أنه لا يختزل القصة في سؤال من اخترع Facebook، بل في الثمن الإنساني الذي يمكن أن يدفعه الناس عندما يصبح النجاح أكبر من قدرتهم على الحفاظ على علاقاتهم.
 
-تقييم VibeCritic البالغ 9.1/10 يعكس تميز البناء السينمائي والحوار والأداء، مع التحفظ على الاختزال التاريخي وبعض الشخصيات الثانوية. إنه فيلم يستحق العودة إليه، ليس لأنه يشرح تاريخ شبكة اجتماعية فحسب، بل لأنه يكشف كيف يمكن لفكرة أن تكبر أسرع من أصحابها.
+تقييم VibeCritic البالغ 8.9/10 يضع الفيلم في فئة الأعمال الممتازة، لكنه لا يمنحه درجة شبه كاملة. فإلى جانب قوة السيناريو والإخراج والأداء، هناك اختزال تاريخي واضح، ومساحة محدودة لبعض الشخصيات النسائية، كما أن التميز التقني والحوار لا يعوضان بالكامل محدودية العمق العاطفي لبعض العلاقات. يتقاطع هذا الحكم مع الإشادة النقدية الواسعة (95/100 في Metacritic ومتوسط 9.0/10 لدى نقاد Rotten Tomatoes)، مع الاحتفاظ بمسافة عن متوسط الجمهور الأقل على IMDb. إنه فيلم يستحق العودة إليه، لا لأنه يشرح تاريخ شبكة اجتماعية فحسب، بل لأنه يكشف كيف يمكن لفكرة أن تكبر أسرع من أصحابها.
 
 **مصادر ومراجع للتحقق والمتابعة:**
 - [Sony Pictures — The Social Network](https://www.sonypictures.com/movies/thesocialnetwork) — الصفحة الرسمية للفيلم.
 - [Sony Pictures Museum — بيانات الفيلم والطاقم](https://www.sonypicturesmuseum.com/collection/film/780/social-network-the.html) — سنة الإنتاج والمخرج والكاتب والطاقم.
 - [AFI — The Social Network](https://watch.afi.com/movie/the-social-network) — بيانات الإصدار والمدة والطاقم ووصف البناء السردي.
 - [Library of Congress — مقابلة آرون سوركين](https://www.loc.gov/static/programs/national-film-preservation-board/documents/Interview_Aaron-Sorkin.pdf) — حديث الكاتب عن بناء السيناريو وعلاقته بالزمن والإيقاع.
-- [Rotten Tomatoes — The Social Network](https://www.rottentomatoes.com/m/the-social-network) — بيانات الاستقبال النقدي والجماهيري، منفصلة عن تقييم VibeCritic.
+- [Rotten Tomatoes — The Social Network](https://www.rottentomatoes.com/m/the-social-network) — نسبة النقاد ومتوسط تقييماتهم واستقبال الجمهور.
+- [Metacritic — The Social Network](https://www.metacritic.com/movie/the-social-network/) — متوسط النقاد ومستخدمي الموقع.
+- [IMDb — The Social Network](https://www.imdb.com/title/tt1285016/) — تقييم الجمهور واسع التصويت.
 - [Sony Pictures — الإعلان الترويجي](https://www.youtube.com/watch?v=mWoUgftTj3Y) — مادة فيديو رسمية من Sony Pictures.
