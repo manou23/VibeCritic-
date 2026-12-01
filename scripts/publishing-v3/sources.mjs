@@ -26,16 +26,17 @@ function xmlValue(block, tag) {
   const match = block.match(new RegExp("<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">", "i"));
   return match ? decodeHtml(match[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1").replace(/<[^>]+>/g," ").trim()) : "";
 }
-function rssReviewItems(xml) {
-  return [...String(xml || "").matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].map(([_,block]) => {
-    const source = block.match(/<source\b[^>]*url=["']([^"']+)["'][^>]*>([\s\S]*?)<\/source>/i);
+function rssReviewItems(xml,provider="") {
+  return [...String(xml || "").matchAll(/<item(?:\\s[^>]*)?>([\\s\\S]*?)<\\/item>/gi)].map(([_,block]) => {
+    const source = block.match(/<source\\b[^>]*url=["']([^"']+)["'][^>]*>([\\s\\S]*?)<\\/source>/i);
     return {
       title:xmlValue(block,"title"),
       link:xmlValue(block,"link"),
       description:xmlValue(block,"description"),
       publishedAt:xmlValue(block,"pubDate"),
-      publisher:source ? decodeHtml(source[2].replace(/<[^>]+>/g," ").trim()) : "",
-      publisherUrl:source?.[1] || ""
+      publisher:source ? decodeHtml(source[2].replace(/<[^>]+>/g," ").trim()) : xmlValue(block,"news:source"),
+      publisherUrl:source?.[1] || xmlValue(block,"news:sourceurl"),
+      discoveryProvider:provider
     };
   }).filter(item=>item.title && item.link);
 }
@@ -45,21 +46,26 @@ function articleStructuredText(html,{allowMeta=false} = {}) {
     if (!value) return;
     if (Array.isArray(value)) return value.forEach(visit);
     if (typeof value !== "object") return;
-    for (const key of ["articleBody"]) {
-      if (typeof value[key] === "string" && value[key].length > 100) values.push(value[key]);
-    }
+    if (typeof value.articleBody === "string" && value.articleBody.length > 100) values.push(value.articleBody);
     for (const child of Object.values(value)) if (child && typeof child === "object") visit(child);
   };
-  for (const match of String(html || "").matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+  for (const match of String(html || "").matchAll(/<script[^>]+type=["']application\\/ld\\+json["'][^>]*>([\\s\\S]*?)<\\/script>/gi)) {
     try { visit(JSON.parse(match[1].trim())); } catch {}
   }
   const articleBody = values.sort((a,b)=>b.length-a.length)[0];
-  if (articleBody) return clean(decodeHtml(articleBody)).slice(0,7000);
-  const paragraphs = [...String(html || "").matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
+  if (articleBody) return clean(decodeHtml(articleBody)).slice(0,10000);
+
+  // Prefer the article/main region and exclude navigation, comments, scripts and footer boilerplate.
+  const sourceHtml = String(html || "").replace(/<(script|style|nav|footer|header|aside|form)[^>]*>[\\s\\S]*?<\\/\\1>/gi," ");
+  const scoped = sourceHtml.match(/<article\\b[^>]*>([\\s\\S]*?)<\\/article>/i)?.[1]
+    || sourceHtml.match(/<main\\b[^>]*>([\\s\\S]*?)<\\/main>/i)?.[1]
+    || sourceHtml;
+  const paragraphs = [...scoped.matchAll(/<p\\b[^>]*>([\\s\\S]*?)<\\/p>/gi)]
     .map(match=>clean(decodeHtml(match[1].replace(/<[^>]+>/g," "))))
-    .filter(value=>value.length>70);
+    .filter(value=>value.length>70 && !/cookie preferences|subscribe to our newsletter|sign up for|advertisement|all rights reserved/i.test(value));
+  const uniqueParagraphs = [...new Set(paragraphs)];
   const meta = allowMeta ? (String(html || "").match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]+content=["']([^"']+)["']/i)?.[1] || "") : "";
-  return clean([meta,...paragraphs.slice(0,14)].join(" ")).slice(0,7000);
+  return clean([meta,...uniqueParagraphs.slice(0,24)].join(" ")).slice(0,10000);
 }
 async function fetchOfficialSource(value) {
   let url;
@@ -85,48 +91,70 @@ export function hasIndependentReviewEvidence(sources, minimum = 2) {
   }
   return domains.size >= minimum;
 }
-async function collectIndependentReviews(title,type) {
+export function buildReviewSearchFeeds(title,type) {
   const label = type === "game" ? "video game" : type === "series" ? "TV series" : "film";
-  const query = '"' + title + '" ' + label + ' review';
-  const feedUrl = "https://news.google.com/rss/search?q=" + encodeURIComponent(query) + "&hl=en-US&gl=US&ceid=US:en";
-  let xml = "";
-  try {
-    const response = await fetch(feedUrl,{headers:{"user-agent":"VibeCriticPublisher/3.0","accept":"application/rss+xml, application/xml, text/xml"},signal:AbortSignal.timeout(15000)});
-    if (!response.ok) return [];
-    xml = await response.text();
-  } catch { return []; }
-  const titleTokens = [...new Set(normalizeWords(title))];
-  if (!titleTokens.length) return [];
-  const candidates = rssReviewItems(xml).filter(item=>{
-    const sourceUrl = item.publisherUrl || item.link;
-    if (!isTrustedReviewUrl(sourceUrl) || !/review/i.test(item.title)) return false;
-    const words = normalizeWords(item.title);
-    const overlap = titleTokens.filter(token=>words.includes(token)).length;
-    return overlap >= Math.min(2,titleTokens.length);
-  }).slice(0,8);
-  const fetched = await Promise.all(candidates.map(async item=>{
+  const variants = [
+    '"' + title + '" ' + label + ' review',
+    '"' + title + '" ' + label + ' critic review',
+    '"' + title + '" ' + label + ' reviews analysis'
+  ];
+  return [
+    ...variants.map(query=>({provider:"Google News",query,url:"https://news.google.com/rss/search?q="+encodeURIComponent(query)+"&hl=en-US&gl=US&ceid=US:en"})),
+    ...variants.slice(0,2).map(query=>({provider:"Bing News",query,url:"https://www.bing.com/news/search?q="+encodeURIComponent(query)+"&format=rss&setlang=en-us"}))
+  ];
+}
+async function collectIndependentReviews(title,type) {
+  const feeds = buildReviewSearchFeeds(title,type);
+  const feedResults = await Promise.all(feeds.map(async feed=>{
     try {
-      const response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
-      if (!response.ok || !response.url || !isTrustedReviewUrl(response.url)) return null;
-      const html = await response.text();
-      const extract = articleStructuredText(html);
-      if (extract.length < 500) return null;
-      return {
-        name:item.publisher || new URL(response.url).hostname,
-        title:item.title,
-        url:response.url,
-        extract,
-        publishedAt:item.publishedAt,
-        kind:"independent-review"
-      };
-    } catch { return null; }
+      const response = await fetch(feed.url,{headers:{"user-agent":"VibeCriticPublisher/3.0","accept":"application/rss+xml, application/xml, text/xml"},signal:AbortSignal.timeout(12000)});
+      if (!response.ok) return [];
+      return rssReviewItems(await response.text(),feed.provider);
+    } catch { return []; }
   }));
+  const titleTokens = [...new Set(normalizeWords(title))];
+  if (!titleTokens.length) return {sources:[],feedsSearched:feeds.length};
+  const aggregatorHost = host => ["news.google.com","www.bing.com","bing.com"].includes(host);
+  const candidates = [...new Map(feedResults.flat().map(item=>[item.link,item])).values()].filter(item=>{
+    const words = normalizeWords(item.title+" "+item.description);
+    const overlap = titleTokens.filter(token=>words.includes(token)).length;
+    const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(item.title+" "+item.description);
+    let publisherTrusted = isTrustedReviewUrl(item.publisherUrl);
+    let linkHost = "";
+    try { linkHost = new URL(item.link).hostname.toLowerCase(); } catch {}
+    return reviewSignal && overlap >= Math.min(2,titleTokens.length) &&
+      (publisherTrusted || isTrustedReviewUrl(item.link) || aggregatorHost(linkHost));
+  }).slice(0,32);
+
+  const fetched = [];
+  for (let index=0; index<candidates.length; index+=8) {
+    const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
+      try {
+        const response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+        if (!response.ok || !response.url || !isTrustedReviewUrl(response.url)) return null;
+        const html = await response.text();
+        const extract = articleStructuredText(html);
+        if (extract.length < 500) return null;
+        const host = new URL(response.url).hostname.toLowerCase().replace(/^www\\./,"");
+        return {
+          name:item.publisher || host,
+          title:item.title,
+          url:response.url,
+          extract,
+          publishedAt:item.publishedAt,
+          discoveryProvider:item.discoveryProvider,
+          kind:"independent-review"
+        };
+      } catch { return null; }
+    }));
+    fetched.push(...batch.filter(Boolean));
+  }
   const unique = new Map();
-  for (const source of fetched.filter(Boolean)) {
-    const host = new URL(source.url).hostname.toLowerCase().replace(/^www\./,"");
+  for (const source of fetched) {
+    const host = new URL(source.url).hostname.toLowerCase().replace(/^www\\./,"");
     if (!unique.has(host)) unique.set(host,source);
   }
-  return [...unique.values()].slice(0,4);
+  return {sources:[...unique.values()].slice(0,8),feedsSearched:feeds.length};
 }
 
 const clean = value => String(value ?? "").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
@@ -199,7 +227,7 @@ async function wikiEvidence(title) {
   if (normalize(page.title) !== target) throw new Error("Independent source title mismatch");
   let extract = clean(page.extract);
   if (extract.length < 100) {
-    const full = await get("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exintro=1&format=json&redirects=1&titles=" + encodeURIComponent(hit.title));
+    const full = await get("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exchars=6000&format=json&redirects=1&titles=" + encodeURIComponent(hit.title));
     const pages = Object.values(full.query?.pages || {});
     const fallback = clean(pages[0]?.extract);
     if (fallback.length > extract.length) extract = fallback;
@@ -354,7 +382,7 @@ export async function collectEvidence(candidate) {
   if (candidate.type === "game") {
     const data = await get("https://api.rawg.io/api/games/" + encodeURIComponent(candidate.id) + "?key=" + encodeURIComponent(env.RAWG_API_KEY));
     primary = { name:"RAWG", url:data.slug ? "https://rawg.io/games/" + data.slug : "https://rawg.io", extract:clean(data.description_raw || data.description) };
-    metadata = { homepage:data.website || "", releaseDate:data.released || "", genres:(data.genres||[]).map(x=>x.name), platforms:(data.platforms||[]).map(x=>x.platform?.name).filter(Boolean), developers:(data.developers||[]).map(x=>x.name), rating:data.rating||null, ratingScale:5, votes:data.ratings_count||0, poster:data.background_image||"" };
+    metadata = { homepage:data.website || "", releaseDate:data.released || "", genres:(data.genres||[]).map(x=>x.name), platforms:(data.platforms||[]).map(x=>x.platform?.name).filter(Boolean), developers:(data.developers||[]).map(x=>x.name), publishers:(data.publishers||[]).map(x=>x.name), tags:(data.tags||[]).slice(0,12).map(x=>x.name), metacritic:data.metacritic||null, esrbRating:data.esrb_rating?.name||"", playtime:data.playtime||null, rating:data.rating||null, ratingScale:5, votes:data.ratings_count||0, poster:data.background_image||"" };
   } else {
     const kind = candidate.type === "series" ? "tv" : "movie";
     const [data,credits] = await Promise.all([
@@ -362,7 +390,7 @@ export async function collectEvidence(candidate) {
       get(tmdb(kind + "/" + candidate.id + "/credits")).catch(()=>({cast:[],crew:[]}))
     ]);
     primary = { name:"TMDB", url:"https://www.themoviedb.org/" + kind + "/" + candidate.id, extract:clean(data.overview) };
-    metadata = { homepage:data.homepage || "", releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,8).map(x=>x.name), crew:(credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).slice(0,8).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
+    metadata = { homepage:data.homepage || "", releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:(credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).slice(0,10).map(x=>x.name), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [independent, youtubeTrailer, editorialReviews, officialSource] = await Promise.all([
