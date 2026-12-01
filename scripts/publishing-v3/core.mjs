@@ -56,7 +56,7 @@ export function validateEvidence(evidence) {
     const reviewSources = sources.filter(source => source?.kind === "independent-review" && String(source.extract || "").trim().length >= 250);
     const reviewDomains = new Set();
     for (const source of reviewSources) {
-      try { reviewDomains.add(new URL(source.url).hostname.toLowerCase().replace(/^www\\./,"")); } catch {}
+      try { reviewDomains.add(new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")); } catch {}
     }
     if (reviewDomains.size < 2) throw new Error("A scored editorial review requires full-text evidence from at least two independent critical publishers");
   }
