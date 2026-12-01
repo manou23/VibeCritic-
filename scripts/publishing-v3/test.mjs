@@ -4,7 +4,7 @@ import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate } from "./sources.mjs";
+import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -42,6 +42,18 @@ assert.equal(chooseJob(state, 11000), null);
 assert.throws(() => validateEvidence({ title:"x", type:"game", overview:"short", sources:[] }), /two independent/);
 const evidence = { title:"x", type:"game", overview:"A".repeat(100), sources:[{url:"https://one.example/a"},{url:"https://two.example/b"}] };
 assert.equal(validateEvidence(evidence), true);
+assert.equal(isTrustedReviewUrl("https://www.ign.com/articles/example-review"),true);
+assert.equal(isTrustedReviewUrl("https://unknown-review-blog.example/review"),false);
+const editorialEvidence = [
+  {kind:"independent-review",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(300)},
+  {kind:"independent-review",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(300)}
+];
+assert.equal(hasIndependentReviewEvidence(editorialEvidence),true);
+assert.equal(hasIndependentReviewEvidence([editorialEvidence[0],{...editorialEvidence[1],url:"https://ign.com/another-review"}]),false);
+assert.equal(hasIndependentReviewEvidence([{...editorialEvidence[0],extract:"too short"}]),false);
+assert.throws(() => validateEvidence({...evidence,reviewReadiness:"review",sources:editorialEvidence}),/At least two independent HTTPS source domains/);
+assert.throws(() => validateEvidence({...evidence,reviewReadiness:"review",overview:"A".repeat(100),sources:[{url:"https://rawg.io"},{url:"https://wikipedia.org"},{...editorialEvidence[0]}]}),/at least two independent critical publishers/);
+assert.equal(validateEvidence({...evidence,reviewReadiness:"review",overview:"A".repeat(100),sources:[{url:"https://rawg.io"},{url:"https://wikipedia.org"},{...editorialEvidence[0]},{...editorialEvidence[1]}]}),true);
 assert.equal(isDuplicate({type:"game",id:"42",name:"Test Game"}, new Set(["game:42"])), true);
 assert.equal(redirectedToDifferentPath({redirected:true,url:"https://vibecritic.pages.dev/reviews/old/"}, "https://vibecritic.pages.dev/reviews/new/"), true);
 assert.equal(redirectedToDifferentPath({redirected:true,url:"https://vibecritic.pages.dev/reviews/new/"}, "https://vibecritic.pages.dev/reviews/new/"), false);
