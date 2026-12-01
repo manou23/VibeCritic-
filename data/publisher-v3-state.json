@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T07:16:48.364Z",
+  "updatedAt": "2026-12-01T10:17:43.073Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5652,156 +5652,101 @@
         "popularity": 71.2474,
         "source": "TMDB"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-01T07:16:04.137Z",
-      "updatedAt": "2026-12-01T07:16:48.363Z",
+      "updatedAt": "2026-12-01T10:16:04.288Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Whalefall",
-        "type": "movie",
-        "collectedAt": "2026-12-01T07:16:04.640Z",
-        "sourceId": "movie:1255833",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/1255833",
-        "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/1255833",
-            "extract": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Whale_fall",
-            "extract": "A whale fall occurs when the carcass of a whale has fallen onto the ocean floor, typically at a depth greater than 1,000 m (3,300 ft), putting them in the bathyal or abyssal zones. On the sea floor, these carcasses can create complex localized ecosystems that supply sustenance to deep-sea organisms for decades. In some circumstances, particularly in cases with lower water temperatures, they can be found at much shallower depths, with at least one natural instance recorded at 150 m and multiple experimental instances in the range of 30–382 m (100–1,300 ft). Whale falls were first observed in the late 1970s with the development of deep-sea robotic exploration. Since then, several natural and experimental whale falls have been monitored through the use of observations from submersibles and remotely operated underwater vehicles (ROVs) in order to understand patterns of ecological succession on the deep seafloor.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — 20th Century Studios Malaysia",
-            "url": "https://www.youtube.com/watch?v=JVlKXxwHqYM",
-            "extract": "Verified public, embeddable promotional trailer: Whalefall | Official Trailer | In Cinemas 15 October",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 168 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "JVlKXxwHqYM",
-        "youtubeVideoTitle": "Whalefall | Official Trailer | In Cinemas 15 October",
-        "youtubeChannel": "20th Century Studios Malaysia",
-        "releaseDate": "2026-10-14",
-        "genres": [
-          "Thriller"
-        ],
-        "platforms": [],
-        "cast": [
-          "Austin Abrams",
-          "Josh Brolin",
-          "Elisabeth Shue",
-          "John Ortiz",
-          "Jane Levy",
-          "Emily Rudd",
-          "Kamy D. Bruder",
-          "Mark Meloro Jr."
-        ],
-        "crew": [
-          "Brian Duffield"
-        ],
-        "rating": 6.607,
-        "ratingScale": 10,
-        "votes": 168,
-        "poster": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Whalefall: فرضية نجاة مشحونة، لكن الأدلة المتاحة لا تكشف كيف تحولت إلى فيلم",
-        "summary": "تضعنا خلاصة Whalefall أمام فكرة إثارة واضحة: جاي غاردينر، بعد وفاة والده، يغوص قبالة ساحل كاليفورنيا الأوسط بحثاً عن رفاته، ثم يجد نفسه داخل بطن حوت عنبر ومعه ساعة واحدة من الأكسجين. ويقترح الملخص أن دروس الأب قد تكون مفتاح النجاة، ما يمنح صراع البقاء بُعداً عائلياً ونفسياً يتجاوز الخطر الجسدي. هذه نقطة انطلاق واعدة على مستوى الفكرة، لكنها لا تكفي وحدها للحكم على نجاح السرد أو الصورة أو الموسيقى أو الإيقاع. لذلك تأتي هذه المراجعة حكماً تحريرياً محدوداً بما تثبته البيانات الرسمية المتاحة، لا ادعاءً بمشاهدة الفيلم؛ أما متوسط TMDB البالغ 6.607 من 10، المبني على 168 صوتاً، فيظل مؤشراً جماهيرياً ثانوياً لا بديلاً عن التقييم النقدي.",
-        "verdict": "يمتلك Whalefall نواة إثارة يسهل فهم رهاناتها: بطل محاصر، مهلة أكسجين محدودة، وماضٍ عائلي قد يصبح أداة عملية للنجاة. وإضافة البحث عن رفات الأب تجعل الفرضية أكثر تحديداً من مجرد مواجهة جسدية مع حيوان ضخم. لكن ملف الأدلة لا يتضمن سوى خلاصة قصصية وبيانات تعريفية وإشارة إلى وجود إعلان رسمي؛ ولا يقدم معلومات موثقة كافية عن تنفيذ الحبكة أو التمثيل أو الصورة أو الصوت أو الإيقاع. لذلك لا يصح تحويل جاذبية الفكرة إلى مديح لفيلم كامل، ولا اختلاق عيوب إنتاجية لمجرد استكمال مراجعة تقليدية. الحكم هنا إيجابي بحذر تجاه أساس الحكاية، ومتحفظ تجاه حصيلتها السينمائية. قد يناسب العمل محبي إثارة النجاة والرهانات المحدودة زمنياً، لكن التوصية تظل مشروطة بقبول أن المعلومات المتاحة لا تسمح بتأكيد جودة التجربة الفعلية.",
-        "body": "## مقدمة وسياق العمل\nتعرّف البيانات المتاحة Whalefall بوصفه فيلماً من نوع الإثارة، بتاريخ إصدار 14 أكتوبر 2026، وتورد له ملخصاً مركزياً لا يتجاوز جوهر محنته. كما تسجل أسماء ممثلين منهم أوستن أبرامز وجوش برولين وإليزابيث شو، وتذكر براين دافيلد ضمن قائمة الطاقم من دون تحديد صفته في البيانات المقدمة. ويوجد إعلان رسمي بعنوان «Whalefall | Official Trailer | In Cinemas 15 October» على قناة 20th Century Studios Malaysia. وجود الإعلان يثبت توفر مادة ترويجية رسمية، لكنه لا يجعل تفاصيل محتواه البصري أو الصوتي معلومة هنا؛ لذلك لا أتعامل معه كما لو أنني شاهدته، ولا أنسب إليه لقطات أو أداءات بعينها. هذه مراجعة تحريرية نهائية بالقدر الذي تسمح به الوثائق، لا شهادة مشاهدة مباشرة ولا ادعاء بأن المصادر تكفي لتقييم كل عناصر الفيلم. والفارق مهم: يمكن تحليل تصميم الفكرة المعلن، لكن لا يمكن الجزم بفاعلية تنفيذ لم ترد عنه أدلة.\n\n## الفكرة والقصة أو التجربة\nتقوم الحكاية، وفق ملخص TMDB، على جاي غاردينر الذي يذهب للغوص قبالة الساحل الأوسط لكاليفورنيا بحثاً عن رفات والده بعد وفاته، ثم يبتلعه حوت عنبر ضخم. يضع الملخص أمامه ساعة واحدة من الأكسجين، ويصل بين فرص النجاة والدروس التي تلقاها من الأب. هذه العناصر تمنح الفرضية أكثر من مصدر للتوتر: خطر مادي محدد، ووقت ينفد، وعلاقة عائلية تبدو متصلة بسبب الرحلة نفسها وبما قد يحتاجه الابن للخروج. ومن هنا تنشأ إمكانية قراءة الصراع باعتباره اختباراً لما يبقى من أثر الأب، لا مجرد حساب للهواء المتبقي. لكن هذا استنتاج من صياغة الملخص، لا معلومة عن الطريقة التي يطور بها الفيلم تلك العلاقة. ولا نعرف من الأدلة ما طبيعة الدروس، أو كيف توظفها الحكاية، أو ما إذا كان البحث عن الرفات يحمل منعطفات إضافية. كما أن الخلفية الموسوعية عن سقوط الحيتان تشرح ظاهرة بيئية مختلفة، ولا تثبت أن الفيلم يتناولها؛ فلا يصح استنتاج مسار قصصي أو علمي منها.\n\n## السرد والشخصيات أو تصميم اللعب\nلأنه فيلم، فالمعيار هنا هو السرد والشخصيات لا تصميم اللعب. الملخص يحدد جاي بوصفه محور الحكاية، ويمنح الأب حضوراً مؤثراً رغم أن البحث يدور حول رفاته؛ وتنبع قيمة هذا الاختيار المحتملة من جعل الماضي ذا صلة مباشرة بمشكلة الحاضر. إنه رابط درامي قابل لأن يوازن بين البقاء والتحول الشخصي، شرط أن تُمنح العلاقة تفاصيل تتجاوز العبارة العامة عن «الدروس». لا تقدم المواد المتاحة أسماء شخصيات أخرى مرتبطة بأدوار محددة، ولا تصف الحوارات أو مسارات الشخصيات أو طبيعة حضور أفراد طاقم التمثيل المذكورين. لذلك لا يمكن الحكم على عمق جاي، أو على تطور علاقته بوالده، أو على أداء أبرامز وبرولين وشو، ولا حتى تحديد مقدار ظهورهم. العدد المعروف للأسماء لا يساوي تعدد وجهات النظر داخل الفيلم. نقدياً، تظل الفكرة السردية واعدة، لكن تقييم كتابتها يظل معلقاً على تفاصيل غير موجودة في ملف الأدلة.\n\n## الإخراج والجوانب الفنية\nلا يتضمن الملف معلومات عن أسلوب الإخراج أو التصوير أو المونتاج أو المؤثرات أو ظروف الإنتاج، كما لا يحدد دور براين دافيلد في قائمة الطاقم. وبناء على ذلك، لا يصح وصف الإخراج بأنه متماسك أو مرتبك، ولا نسبة قرارات فنية إليه من دون مصدر. ما يمكن قوله هو أن الفرضية تضع تحدياً فنياً واضحاً على مستوى المفهوم: نقل مكان مغلق وخطر جسدي مستمر إلى تجربة سينمائية قابلة للتطور، بدلاً من أن تصبح الفكرة وحدها بديلاً عن البناء. هذا معيار نقدي مستخلص من طبيعة الملخص، وليس تقريراً عن نتيجة الفيلم. ولا نملك مادة موثقة تكشف كيف عولج هذا التحدي أو ما إذا كان العمل يعتمد على المؤثرات العملية أو الرقمية. لذلك فإن أي مدح أو انتقاد محدد للتنفيذ الفني سيتجاوز الأدلة. وأفضل حكم مسؤول هنا هو إبقاء الإخراج في خانة غير المحسوم، لا ملء النقص بعبارات تقدير عامة توحي بمعرفة غير متاحة.\n\n## الصورة والهوية البصرية\nالمتاح في الملف صورة ملصق وخلفية تعريفية، إلى جانب الإشارة إلى إعلان رسمي، لكن هذه المعلومات لا تكفي لتقييم التصوير السينمائي أو تصميم المكان أو الألوان أو حركة الكاميرا. ولا يتضمن وصف الإعلان، سوى عنوانه وكونه ترويجياً، تفصيلاً لمشاهده. لذلك لا أستنتج من موضوع الحوت أن الفيلم يقدم صوراً مظلمة أو مشاهد تحت الماء بعينها، ولا أصف المؤثرات أو مستوى إظهار الحوت. يمكن فقط تحديد سؤال بصري تفرضه الحبكة كما وردت: كيف سيوضح العمل ضيق الحيز والخطر والمهلة من دون أن يفقد المتلقي وضوحه؟ هذا سؤال عن متطلبات الفكرة، لا إجابة عن جودتها. أما خلفية الملصق أو صورته فلا تثبت وحدها هوية بصرية متكاملة على امتداد الفيلم. وعليه، فإن محور الصورة لا ينال حكماً فنياً إيجابياً أو سلبياً من هذه المواد؛ نقص الوصف هنا حد للمراجعة لا عيب مثبت في الفيلم.\n\n## الصوت والموسيقى والأداء\nلا تحتوي الأدلة على معلومات عن الموسيقى أو تصميم الصوت أو الحوار، ولذلك لا توجد قاعدة موثوقة للحديث عن أثر الصمت أو الضجيج أو الأداء الصوتي في مشاهد الخطر. كما أن قائمة الممثلين لا تتيح تقييم أدائهم، ولا تحدد أي مشهد أو دور يتسنى الاستناد إليه. يمكن افتراض أن وجود خطر جسدي ومهلة زمنية يجعل الصوت مجالاً مهماً لبناء التوتر، لكن أهمية العنصر في هذا النوع لا تثبت نجاحه في هذا الفيلم. والتمييز بين الاثنين ضروري حتى لا يتحول وصف ما يتطلبه العمل إلى ادعاء بأن العمل حققه. كذلك لا نملك بيانات عن اللغة أو الموسيقى أو التسجيل أو المزج. لهذا يبقى محور الصوت والأداء غير قابل للحسم من ملف الأدلة الحالي، بدلاً من اختلاق إشادة أو ملاحظة سلبية لا تسندها مادة محددة.\n\n## الإيقاع والبناء وتنوع المحتوى\nتمنح مهلة الأكسجين، بحسب الملخص، القصة ساعة واحدة داخل عالم الحكاية، وهي أداة واضحة لتحديد الرهان وتوليد ضغط زمني. لكن وجود حد زمني في الفكرة لا يكشف وحده عن إيقاع الفيلم: لا نعرف المدة الفعلية، أو طريقة توزيع الأحداث، أو مقدار العودة إلى الماضي، أو ما إذا كان البناء يتنوع بين الخطر الجسدي والعلاقة العائلية. ويمكن أن تتيح دروس الأب صلة بين الماضي ومطالب اللحظة الراهنة، غير أن ذلك يظل احتمالاً مستنداً إلى صياغة الملخص، لا وصفاً لمشاهد أو انتقالات مثبتة. لا يقدم ملف الأدلة معلومات عن عدد المواقع أو بنية الفصول أو التطورات التي ترفع التوتر، ولذلك لا يصح وصف الفيلم بالمشدود أو المترهل. نقدياً، تبدو الفرضية ذات محرك درامي واضح، لكن جودة تنظيم هذا المحرك وتنوعه هما بالضبط ما لا يمكن إثباته هنا. وهذه فجوة أساسية تمنع تحويل الوعد الإيقاعي إلى حكم على التجربة المكتملة.\n\n## نقاط القوة\nتتمثل أبرز نقاط القوة التي يمكن إثباتها في تصميم الفكرة المعلن، لا في تفاصيل تنفيذ لم توثقها المصادر. أولاً، يضع الملخص محنة محددة بوضوح: غواص داخل حوت عنبر، ووقت أكسجين محدود. ثانياً، يربط رحلة جاي بهدف شخصي واضح هو البحث عن رفات والده، بما يضيف سبباً عاطفياً إلى الخطر. ثالثاً، تقترح الإشارة إلى دروس الأب أن الماضي قد يؤدي وظيفة داخل الصراع، بدلاً من أن يكون خلفية منفصلة تماماً عنه. رابعاً، تتيح قائمة الممثلين للمهتم معرفة عدد من الأسماء المرتبطة بالعمل، بينما يثبت وجود إعلان رسمي أن للشركة مادة ترويجية منشورة. هذه نقاط تخص المعطيات المتاحة والفرضية المعلنة؛ ولا تعني حكماً مسبقاً بنجاح الأداء أو الإعلان أو النتيجة الفنية.\n\n## نقاط الضعف\nأهم مواطن التحفظ تتعلق بما لا تسمح الأدلة بتقييمه، لا بادعاء وجود عيوب مشاهدة. أولاً، لا نملك وصفاً موثقاً لتطور الحبكة، ولذلك يظل نجاح العلاقة بين الحزن والبقاء غير محسوم. ثانياً، لا تتوفر مادة كافية لتقييم التصوير والمؤثرات والهوية البصرية، رغم مركزية ظرف مكاني استثنائي في الفرضية. ثالثاً، غياب المعلومات عن الموسيقى والصوت والأداء يمنع الحكم على الوسائل التي قد تحمل التوتر. رابعاً، لا تبيّن البيانات أدوار معظم الأسماء المدرجة أو طبيعة مساهمة براين دافيلد، ما يحد من تحليل الصنعة والشخصيات. هذه قيود في ملف المراجعة، ولا يصح تقديمها على أنها أخطاء في الفيلم نفسه. أما متوسط TMDB البالغ 6.607 من 10، المستند إلى 168 صوتاً، فهو مؤشر استقبال جماهيري ثانوي فحسب؛ لا يشرح عناصر النجاح أو الإخفاق ولا يحل محل التقييم التحريري.\n\n## لمن يناسب هذا العمل؟\nعلى مستوى الفكرة المعلنة، قد يجذب Whalefall من يفضلون قصص النجاة ذات الرهان الزمني الواضح، أو الحكايات التي تضع علاقة عائلية في قلب ظرف مادي ضاغط. كما قد يثير فضول من تستوقفهم فرضية محنة داخل حيوان بحري، مع الانتباه إلى أن المصادر لا تثبت شكل تصويرها أو مقدار حضورها على الشاشة. أما من يبحث عن حكم تفصيلي على جودة التمثيل أو الصورة أو الصوت، فلن يجد في ملف الأدلة أساساً كافياً لاتخاذ قرار مطمئن. لا أستطيع أن أوصي به بوصفه تجربة ناجحة مؤكدة؛ التوصية المنصفة هي اعتباره خياراً محتملاً لمحبي الفرضية، مع مراجعة مواد مشاهدة أو نقد مستقل موثوق قبل تكوين توقعات أقوى. هذا التفريق يحفظ جاذبية الفكرة من جهة، ولا يحولها إلى ضمان لجودة الفيلم من جهة أخرى.\n\n## الحكم النهائي\nيملك Whalefall أساساً قصصياً قابلاً للإثارة: بحث عن الأب، مأزق بقاء محدد، ومهلة زمنية تمنح الصراع وضوحاً أولياً. كما أن جعل دروس الأب جزءاً من احتمال النجاة يفتح باباً لمعنى عاطفي لا توفره فرضية الخطر وحدها. لكن المتاح لا يثبت كيف تُكتب هذه العناصر أو تؤدى أو تُصوّر أو تُبنى إيقاعياً. لذلك يصدر الحكم النهائي هنا على الفكرة الموثقة، مع تحفظ صريح على الفيلم بوصفه تجربة مكتملة. درجة story تعكس تقديراً حذراً لقوة premise لا جودة السيناريو النهائي؛ أما درجات الصورة والصوت والإيقاع فهي قيم محايدة اضطرارية لعدم وجود أدلة تكفي لتقديرها، وليست ادعاءً بأن تلك الجوانب متوسطة فعلاً. هذا حكم أقل حسماً مما تتطلبه مراجعة مشاهدة، لكنه الأكثر أمانة للمعلومات المتاحة.",
-        "scores": {
-          "story": 6.5,
-          "visuals": 5,
-          "sound": 5,
-          "pacing": 5
-        },
-        "pros": [
-          "فرضية نجاة ذات رهان واضح: جاي محاصر داخل حوت عنبر مع ساعة واحدة من الأكسجين وفق الملخص.",
-          "البحث عن رفات الأب يمنح رحلة الغوص دافعاً شخصياً يتجاوز الخطر الجسدي.",
-          "ربط دروس الأب باحتمال النجاة يفتح مجالاً لدمج الصراع العائلي في محنة البقاء.",
-          "تتوفر قائمة رسمية بأسماء من طاقم التمثيل، وإعلان ترويجي منشور على قناة 20th Century Studios Malaysia."
-        ],
-        "cons": [
-          "لا تتوفر أدلة موثقة كافية للحكم على تنفيذ الحبكة أو تطور الشخصيات.",
-          "المعلومات المتاحة لا تسمح بتقييم الصورة أو المؤثرات أو الهوية البصرية.",
-          "لا توجد تفاصيل موثوقة عن الموسيقى أو تصميم الصوت أو أداء الممثلين.",
-          "المصادر لا توضح أدوار معظم أفراد الطاقم أو مساهمة براين دافيلد المحددة."
-        ],
-        "title": "Whalefall",
-        "type": "movie",
-        "sourceId": "movie:1255833",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/1255833",
-        "sourceRating": 6.607,
-        "sourceRatingScale": 10,
-        "sourceVoteCount": 168,
-        "sourceRatingCheckedAt": "2026-12-01T07:16:04.640Z",
-        "audienceScore": 6.6,
-        "releaseDate": "2026-10-14",
-        "poster": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
-        "genres": [
-          "Thriller"
-        ],
-        "platforms": [],
-        "cast": [
-          "Austin Abrams",
-          "Josh Brolin",
-          "Elisabeth Shue",
-          "John Ortiz",
-          "Jane Levy",
-          "Emily Rudd",
-          "Kamy D. Bruder",
-          "Mark Meloro Jr."
-        ],
-        "crew": [
-          "Brian Duffield"
-        ],
-        "tags": [
-          "Thriller"
-        ],
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/1255833",
-            "extract": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Whale_fall",
-            "extract": "A whale fall occurs when the carcass of a whale has fallen onto the ocean floor, typically at a depth greater than 1,000 m (3,300 ft), putting them in the bathyal or abyssal zones. On the sea floor, these carcasses can create complex localized ecosystems that supply sustenance to deep-sea organisms for decades. In some circumstances, particularly in cases with lower water temperatures, they can be found at much shallower depths, with at least one natural instance recorded at 150 m and multiple experimental instances in the range of 30–382 m (100–1,300 ft). Whale falls were first observed in the late 1970s with the development of deep-sea robotic exploration. Since then, several natural and experimental whale falls have been monitored through the use of observations from submersibles and remotely operated underwater vehicles (ROVs) in order to understand patterns of ecological succession on the deep seafloor.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — 20th Century Studios Malaysia",
-            "url": "https://www.youtube.com/watch?v=JVlKXxwHqYM",
-            "extract": "Verified public, embeddable promotional trailer: Whalefall | Official Trailer | In Cinemas 15 October",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "JVlKXxwHqYM",
-        "youtubeVideoTitle": "Whalefall | Official Trailer | In Cinemas 15 October",
-        "reviewMode": "review",
-        "score": 5.5
-      },
+      "article": null,
       "lastError": null,
       "provider": "openai",
       "tokens": 6227,
       "articlePath": "src/content/reviews/movie-whalefall-1255833.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-whalefall-1255833/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-whalefall-1255833/",
+      "publishedAt": "2026-12-01T10:16:04.288Z"
+    },
+    "series:82452": {
+      "key": "series:82452",
+      "type": "series",
+      "id": "82452",
+      "title": "Avatar: The Last Airbender",
+      "item": {
+        "type": "series",
+        "id": "82452",
+        "name": "Avatar: The Last Airbender",
+        "date": "2024-02-22",
+        "preview": false,
+        "popularity": 37.7965,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-01T10:16:10.210Z",
+      "updatedAt": "2026-12-01T10:17:43.072Z",
+      "nextAttemptAt": "2026-12-01T11:17:43.072Z",
+      "evidence": {
+        "title": "Avatar: The Last Airbender",
+        "type": "series",
+        "collectedAt": "2026-12-01T10:16:11.048Z",
+        "sourceId": "series:82452",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/82452",
+        "overview": "A young boy known as the Avatar must master the four elemental powers to save a world at war — and fight a ruthless enemy bent on stopping him.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/82452",
+            "extract": "A young boy known as the Avatar must master the four elemental powers to save a world at war — and fight a ruthless enemy bent on stopping him.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Avatar%3A_The_Last_Airbender",
+            "extract": "Avatar: The Last Airbender is an American animated fantasy action television series created by Michael Dante DiMartino and Bryan Konietzko. Produced by Nickelodeon Animation Studios, it originally aired on Nickelodeon for three seasons from February 2005 to July 2008.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Netflix India",
+            "url": "https://www.youtube.com/watch?v=kuRkHywnepw",
+            "extract": "Verified public, embeddable promotional trailer: Avatar: The Last Airbender: Season 2 | Official Trailer | Netflix",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 1420 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "kuRkHywnepw",
+        "youtubeVideoTitle": "Avatar: The Last Airbender: Season 2 | Official Trailer | Netflix",
+        "youtubeChannel": "Netflix India",
+        "releaseDate": "2024-02-22",
+        "genres": [
+          "Action & Adventure",
+          "Sci-Fi & Fantasy",
+          "Drama",
+          "Family"
+        ],
+        "platforms": [],
+        "cast": [
+          "Gordon Cormier",
+          "Kiawentiio",
+          "Ian Ousley",
+          "Dallas Liu",
+          "Miyako"
+        ],
+        "crew": [],
+        "rating": 7.761,
+        "ratingScale": 10,
+        "votes": 1420,
+        "poster": "https://image.tmdb.org/t/p/w780/lzZpWEaqzP0qVA5nkCc5ASbNcSy.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/xUB3xFMgsHgPmdWnUWkHTJ03vHa.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Invalid score: story",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -5868,7 +5813,7 @@
     },
     "2026-12-01": {
       "articles": 1,
-      "requests": 2,
+      "requests": 4,
       "tokens": 6227
     }
   },
