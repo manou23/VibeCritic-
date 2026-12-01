@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T17:01:02.137Z",
+  "updatedAt": "2026-12-01T19:17:02.272Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5838,148 +5838,173 @@
         "popularity": 769,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-01T17:00:16.535Z",
-      "updatedAt": "2026-12-01T17:01:02.137Z",
+      "updatedAt": "2026-12-01T19:16:16.261Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null,
+      "provider": "openai",
+      "tokens": 6330,
+      "articlePath": "src/content/reviews/game-sons-of-the-forest-398405.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-sons-of-the-forest-398405/",
+      "publishedAt": "2026-12-01T19:16:16.261Z"
+    },
+    "game:891532": {
+      "key": "game:891532",
+      "type": "game",
+      "id": "891532",
+      "title": "Death Stranding 2: On The Beach",
+      "item": {
+        "type": "game",
+        "id": "891532",
+        "name": "Death Stranding 2: On The Beach",
+        "date": "2025-06-26",
+        "popularity": 758,
+        "source": "RAWG"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T19:16:22.192Z",
+      "updatedAt": "2026-12-01T19:17:02.272Z",
       "nextAttemptAt": null,
       "evidence": {
-        "title": "Sons of the Forest",
+        "title": "Death Stranding 2: On The Beach",
         "type": "game",
-        "collectedAt": "2026-12-01T17:00:17.285Z",
-        "sourceId": "game:398405",
+        "collectedAt": "2026-12-01T19:16:23.351Z",
+        "sourceId": "game:891532",
         "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/sons-of-the-forest",
-        "overview": "An entirely new experience from the makers of the ‘The Forest’ Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator. A Survival Horror Simulator Experience complete freedom to tackle the world how you want. You decide what you do, where to go and how best to survive. There are no NPC's barking orders at you or giving you missions you don't want to do. You give the orders, you choose what happens next. Fight Demons Enter a world where nowhere is safe and fight against a range of mutated creatures, some who are almost human like, and others who are like nothing you have ever seen before. Armed with pistols, axes, stun batons and more, protect yourself and those you care for. Build and Craft Feel every interaction; Break sticks to make fires. Use an axe to cut out windows and floors. Build a small cabin, or a sea-side compound, the choice is yours. Changing Seasons Pluck fresh salmon directly from streams in spring and summer. Collect and store meat for the cold winter months. You're not alone on this island, so as winter rolls in and food and resources become scarce you won't be the only one looking for a meal. Co-op Gameplay Survive alone, or with friends. Share items and work together to build defenses. Bring back-up to explore above and below ground.",
+        "sourceUrl": "https://rawg.io/games/death-stranding-2",
+        "overview": "Embark on an inspiring mission of human connection beyond the UCA. Sam—with companions by his side—sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected? Step by step, legendary game creator Hideo Kojima changes the world once again.",
         "sources": [
           {
             "name": "RAWG",
-            "url": "https://rawg.io/games/sons-of-the-forest",
-            "extract": "An entirely new experience from the makers of the ‘The Forest’ Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator. A Survival Horror Simulator Experience complete freedom to tackle the world how you want. You decide what you do, where to go and how best to survive. There are no NPC's barking orders at you or giving you missions you don't want to do. You give the orders, you choose what happens next. Fight Demons Enter a world where nowhere is safe and fight against a range of mutated creatures, some who are almost human like, and others who are like nothing you have ever seen before. Armed with pistols, axes, stun batons and more, protect yourself and those you care for. Build and Craft Feel every interaction; Break sticks to make fires. Use an axe to cut out windows and floors. Build a small cabin, or a sea-side compound, the choice is yours. Changing Seasons Pluck fresh salmon directly from streams in spring and summer. Collect and store meat for the cold winter months. You're not alone on this island, so as winter rolls in and food and resources become scarce you won't be the only one looking for a meal. Co-op Gameplay Survive alone, or with friends. Share items and work together to build defenses. Bring back-up to explore above and below ground.",
+            "url": "https://rawg.io/games/death-stranding-2",
+            "extract": "Embark on an inspiring mission of human connection beyond the UCA. Sam—with companions by his side—sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected? Step by step, legendary game creator Hideo Kojima changes the world once again.",
             "kind": "catalog-metadata"
           },
           {
             "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Sons_of_the_Forest",
-            "extract": "Sons of the Forest is a survival horror video game developed by Endnight Games and published by Newnight. Serving as the sequel to the 2018 video game The Forest, the story centers on a protagonist sent to a mysterious island to search for a missing CEO and his family, while facing cannibalistic monsters and uncovering an ancient secret buried deep underground. The game was released via early access on February 23, 2023, for Microsoft Windows on Steam, before its full release on February 22, 2024.",
+            "url": "https://en.wikipedia.org/wiki/Death_Stranding_2%3A_On_the_Beach",
+            "extract": "Death Stranding 2: On the Beach is a 2025 action-adventure game developed by Kojima Productions and published by Sony Interactive Entertainment. It is co-written, co-produced, designed, and directed by Hideo Kojima. Serving as the sequel to Death Stranding (2019), On the Beach features the previous game's central characters, including Sam, Fragile, and Higgs, reprised by Norman Reedus, Léa Seydoux, and Troy Baker, respectively. They are joined by a cast consisting of Elle Fanning, Shioli Kutsuna, Luca Marinelli, Alastair Duncan, Alissa Jung, Debra Wilson, and Tommie Earl Jenkins, as well as the likenesses of filmmakers George Miller, Fatih Akin, Guillermo del Toro, and Nicolas Winding Refn, the latter two returning from the previous game.",
             "kind": "encyclopedia"
           },
           {
-            "name": "YouTube — IGN",
-            "url": "https://www.youtube.com/watch?v=8sghWJKPWno",
-            "extract": "Verified public, embeddable promotional trailer: Sons of the Forest - Exclusive Official Release Date Trailer",
+            "name": "YouTube — PlayStation Italia",
+            "url": "https://www.youtube.com/watch?v=gqqrOf4U4bw",
+            "extract": "Verified public, embeddable promotional trailer: Death Stranding 2: On The Beach | \"No Rain No Rainbow\" Launch Trailer | PC",
             "kind": "promotional"
           }
         ],
         "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 133 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "8sghWJKPWno",
-        "youtubeVideoTitle": "Sons of the Forest - Exclusive Official Release Date Trailer",
-        "youtubeChannel": "IGN",
-        "releaseDate": "2024-02-22",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 116 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "gqqrOf4U4bw",
+        "youtubeVideoTitle": "Death Stranding 2: On The Beach | \"No Rain No Rainbow\" Launch Trailer | PC",
+        "youtubeChannel": "PlayStation Italia",
+        "releaseDate": "2025-06-26",
         "genres": [
           "Action",
-          "Adventure",
-          "Simulation",
-          "Indie"
+          "Adventure"
         ],
         "platforms": [
-          "PC"
+          "PC",
+          "PlayStation 5"
         ],
         "developers": [
-          "Endnight Games"
+          "Kojima Productions"
         ],
-        "rating": 3.63,
+        "rating": 4.36,
         "ratingScale": 5,
-        "votes": 133,
-        "poster": "https://media.rawg.io/media/games/7a0/7a092fa63811a7f6ed90f456a8887e91.jpg"
+        "votes": 116,
+        "poster": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg"
       },
       "sections": [],
       "article": {
-        "headline": "Sons of the Forest: حرية البقاء ووعد الرعب في جزيرة غامضة",
-        "summary": "تقدّم Sons of the Forest تصوراً واضح الجاذبية لرعب البقاء: جزيرة معزولة، مهمة بحث ملتبسة، وحشية تهدد اللاعب، ومساحة واسعة لتقرير كيفية الاستكشاف وجمع الموارد والبناء، منفرداً أو مع آخرين. وتمنحها عناصر مثل تعاقب الفصول وندرة الطعام المعلنة أساساً لتوتر بيئي يتجاوز المواجهة المباشرة. لكن الأدلة المتاحة هنا توثق الفكرة والأنظمة الموصوفة أكثر مما توثق تنفيذها الفعلي؛ فلا تكفي للحكم التفصيلي على جودة الصورة أو الصوت أو إيقاع اللعب كما يظهر في التجربة. لذلك تأتي هذه المراجعة حكماً تحريرياً نهائياً حذراً: تقدّر طموح التصميم الموثق، وتفصل بين إمكاناته وبين ما لا تثبته المصادر، من دون ادعاء تجربة مباشرة.",
-        "verdict": "تستند قيمة Sons of the Forest، وفق ما توثقه المصادر المتاحة، إلى جمعها بين رعب البقاء والاستكشاف والبناء والتعاون ضمن جزيرة لا تفرض مساراً واحداً على اللاعب. هذا يمنحها هوية تصميمية مفهومة، ويجعل الحرية وتبدل الظروف الموسمية أكثر من مجرد زينة في وصفها. في المقابل، لا تقدم الأدلة تفاصيل مستقلة كافية لتأكيد مستوى تنفيذ هذه الأفكار، ولا تسمح بتقييم موثوق للصوت أو جودة الإيقاع الفعلي أو المتانة التقنية. كما أن اختلاف صياغة هدف القصة بين المصادر يترك جانباً من إطارها السردي غير محسوم. المحصلة إيجابية بحذر: خيار واعد لمحبي البقاء المفتوح الذين يستمتعون بصنع أهدافهم والتعاون، وأقل ضماناً لمن يريد رعباً قصصياً موجهاً أو حكماً تقنياً قائماً على اختبار موثق.",
-        "body": "## مقدمة وسياق العمل\nصدرت Sons of the Forest على الحاسوب في 22 فبراير 2024، وهي لعبة رعب وبقاء من تطوير Endnight Games، وتُقدَّم بوصفها امتداداً للعبة The Forest الصادرة عام 2018. تصفها بيانات RAWG بأنها تجمع الحركة والمغامرة والمحاكاة، وتضعها في عالم مفتوح يتيح البقاء منفرداً أو بالتعاون. هذا السياق يحدد طموحها: ليست مغامرة رعب خطية فقط، بل محاولة لضم النجاة اليومية والبناء والاستكشاف إلى تهديدات الجزيرة. تعتمد هذه المراجعة على المعلومات الموثقة في ملف الأدلة، لا على لعب مباشر؛ لذلك سيكون الحكم واضحاً في ما تقوله المصادر، ومتحفظاً حيث لا توفر دليلاً كافياً. ويتضمن الملف مادة ترويجية رسمية بعنوان إعلان موعد الإصدار على قناة IGN، لكنه لا يورد تحليلاً مستقلاً لمحتوى العرض أو تفاصيل مشاهد منه.\n\n## الفكرة والقصة أو التجربة\nتضع اللعبة اللاعب في جزيرة نائية مرتبطة بمهمة العثور على ملياردير مفقود، وسط تهديدات من آكلي لحوم البشر ومخلوقات متحولة، مع سر قديم مدفون تحت الأرض. هنا يوجد اختلاف مهم في وصف الهدف: يقدم RAWG البحث عن ملياردير مفقود، بينما تقول ويكيبيديا إن الشخصية تبحث عن رئيس تنفيذي مفقود وعائلته. لا تسمح الأدلة المتاحة بحسم هذا التفاوت، ولذلك لا يصح بناء قراءة دقيقة لتفاصيل الشخصيات أو مسار الحبكة عليه. ما يمكن تأكيده هو أن القصة تؤسس ظرفاً يبرر العزلة والخطر والاستكشاف، وأن السر المدفون يمنح الرحلة وجهة تتجاوز جمع المؤن وحده. أما مقدار حضور السرد، أو كيفية كشفه، أو عمق بنائه الدرامي، فلا توثقه المواد المقدمة بما يكفي.\n\nالتجربة المعلنة أوسع من هدف القصة: للاعب أن يختار أين يذهب وكيف يواجه متطلبات البقاء، من دون شخصيات غير لاعبة تملي عليه المهمات، وفق وصف RAWG. هذه الحرية نقطة تصميمية ذات أثرين. فهي تتيح للاعب أن يضع أولوياته بنفسه، لكنها تجعل نجاح التجربة معتمداً على قدرة الأنظمة على توليد أهداف ذات معنى، لا على مجرد ترك مساحة فارغة. وجود مهمة بحث واضحة وسر تحت الأرض يوفران إطاراً عاماً، لكن الملف لا يشرح كيف يتوازن هذا الإطار مع حرية التجوال؛ لذا يبقى ذلك وعداً تصميمياً لا نتيجة مثبتة.\n\n## السرد والشخصيات أو تصميم اللعب\nتتضح أنظمة اللعب الموثقة حول ثلاث ركائز: الاستكشاف، وصناعة الأدوات والبناء، والدفاع عن النفس. يذكر RAWG أفعالاً محددة مثل كسر العصي لصنع النار، واستخدام الفأس لقطع النوافذ والأرضيات، وبناء مأوى صغير أو مجمع قرب البحر. هذه الأمثلة تشير إلى تصميم يريد وصل التفاعل المادي بهدف البقاء، بدلاً من حصر التصنيع في قائمة مجردة. وتُذكر أسلحة مثل المسدسات والفؤوس والهراوات الصاعقة لمواجهة مخلوقات متفاوتة، لكن لا تتوفر معلومات كافية عن تنوع القتال أو توازنه أو سلوك الأعداء، فلا يمكن الجزم بمدى تطوره.\n\nالتعاون خيار معلن إلى جانب اللعب المنفرد: يمكن مشاركة العناصر والعمل معاً لبناء الدفاعات واستكشاف مناطق فوق الأرض وتحتها. هذا يوسع خيارات التجربة من دون أن يجعل المجموعة شرطاً معلناً للنجاة. وتظل المواسم جزءاً من تصميم الموارد؛ فالأسماك الطازجة متاحة في الربيع والصيف بحسب الوصف، بينما يتطلب الشتاء جمع اللحم وتخزينه، مع منافسة الآخرين على الغذاء والموارد. هذا الربط بين الزمن والاحتياج يوحي بأن العالم ليس مجرد خلفية، بل بيئة تؤثر في التخطيط. غير أن الأدلة لا تحدد عمق هذه الأنظمة أو مدى تكرارها، ولا تثبت كيف تتفاعل عملياً خلال اللعب.\n\n## الإخراج والجوانب الفنية\nمن منظور الإخراج، تبدو الفكرة قائمة على مقابلة بين حرية اللاعب وبيئة معادية لا توفر الأمان. تصميم عالم يسمح بالاختيار، في مقابل ضغط الجوع والبرد والتهديدات، يمنح اللعبة أساساً لتوتر ينشأ من القرار نفسه: أين يستكشف اللاعب، ومتى يعود إلى الموارد، وما الذي يبنيه. هذه قراءة للاستراتيجية الموصوفة وليست شهادة على نجاح تنفيذها في كل لحظة. لا يقدم ملف الأدلة معلومات عن الواجهة أو سهولة الاستخدام أو أداء اللعبة أو مستوى تحسينها، ومن ثم لا يمكن إصدار حكم موثوق على هذه الجوانب، إيجاباً أو سلباً. كما لا ينبغي تحويل غياب هذه البيانات إلى ادعاء بوجود مشكلات تقنية.\n\n## الصورة والهوية البصرية\nتنبع الهوية البصرية الموثقة أساساً من عناصر المكان والموضوع: جزيرة نائية، غابات ومجارٍ مائية ضمن وصف البيئة، انتقال بين المواسم، ومخلوقات متحولة بعضها قريب من هيئة البشر وبعضها غريب عنها. تمنح هذه المكونات العالم تبايناً محتملاً بين موارد الطبيعة ومصدر الرعب، كما أن ذكر الاستكشاف تحت الأرض يوسع المجال المكاني المعلن. لكن هذه أوصاف للعالم، وليست تقييماً لجودة الرسوم أو الإضاءة أو تصميم الوجوه أو ثبات الأداء البصري. لا يتضمن الملف تحليلاً بصرياً مستقلاً أو وصفاً تفصيلياً للقطات العرض الرسمي، لذلك تظل الدرجة هنا تقديراً منخفض الثقة لا ادعاءً بأن الجانب الفني قد اختُبر مباشرة.\n\n## الصوت والموسيقى والأداء\nلا تتضمن الأدلة وصفاً للموسيقى أو المؤثرات أو التمثيل الصوتي، ولا تتيح تقييماً لأداء الممثلين أو لمدى إسهام الصوت في بناء الخوف. لذلك لا يصح اختلاق تفاصيل عن أصوات البيئة أو طريقة تقديم الشخصيات أو جودة المزج الصوتي. وجود مادة ترويجية رسمية على يوتيوب لا يكفي وحده للحكم على الصوت داخل اللعبة، ولا سيما أن الملف لا يورد تحليلاً لمحتواها السمعي. الدرجة الموضوعة لهذا المحور محافظة بوضوح، وتعكس محدودية ما يمكن إثباته من الملف، لا نتيجة اختبار للصوت أو حكماً بأن أداءه ضعيف.\n\n## الإيقاع والبناء وتنوع المحتوى\nيأتي الإيقاع المعلن من التناوب بين البحث عن الموارد، والبناء، والاستكشاف، والدفاع، مع تغير الاحتياجات وفق الفصول وإمكان خوض التجربة بمفردك أو مع الأصدقاء. هذا يمنح البنية أكثر من نشاط، ويتيح للاعب تقرير ما يستحق وقته بدلاً من تلقي سلسلة مهام مفروضة. ومن جهة أخرى، قد تؤدي حرية ترتيب الأنشطة إلى تفاوت الإيقاع بين اللاعبين، وقد تحتاج إلى مبادرة ذاتية كي لا يصبح البقاء تكراراً لجمع المواد؛ وهذا استنتاج من طبيعة التصميم الموصوف، وليس نتيجة موثقة عن التجربة الفعلية. لا يحدد الملف مدة اللعبة أو كثافة المناطق أو مقدار تغير التحديات بمرور الوقت، لذلك لا يمكن تقرير ما إذا كانت الأنظمة تحافظ على جدة التجربة حتى النهاية.\n\n## نقاط القوة\nأبرز عناصر الجذب الموثقة هو اجتماع البناء والصناعة والنجاة في عالم مفتوح، مع أمثلة ملموسة على تفاعل اللاعب مع المواد، بدلاً من الاكتفاء بوصف عام للبقاء. وتدعم حرية اختيار المسار هوية التجربة، فيما يضيف تعاقب الفصول ضغطاً مرتبطاً بتخزين الغذاء وشح الموارد. كذلك يمنح خيار اللعب التعاوني مساحة للتشارك في المؤن والدفاع والاستكشاف، من غير أن يلغي خيار اللعب المنفرد. وأخيراً، يوفر وجود مهمة بحث وسر تحت الأرض دافعاً استكشافياً يتجاوز متطلبات الطعام والمأوى، حتى وإن كانت الأدلة لا تكشف مقدار ما يحققه هذا الدافع سردياً.\n\n## نقاط الضعف\nأهم حدود الحكم أن المواد المتاحة لا تثبت جودة التنفيذ، خصوصاً في الجوانب السمعية والبصرية والإيقاعية والتقنية؛ وهذا نقص في الأدلة، لا عيب مؤكد في اللعبة. أما على مستوى التصميم المعلن، فغياب المهمات المفروضة قد لا يلائم من يفضل توجيهاً قصصياً متواصلاً، وقد يجعل صنع الأهداف عبئاً على بعض اللاعبين. كما أن جمع الرعب والقتال والبناء وإدارة الموارد يطرح تحدياً في الحفاظ على توازنها، لكن الملف لا يقدم ما يكفي لتأكيد أن هذا التوازن نجح أو أخفق. ويزيد اختلاف وصف الشخص المفقود بين RAWG وويكيبيديا من صعوبة بناء حكم محدد على نقطة انطلاق الحبكة.\n\n## لمن يناسب هذا العمل؟\nتبدو اللعبة مناسبة لمن يبحث عن رعب بقاء يتيح له اختيار خطواته، ويستمتع بجمع الموارد وصنع الأدوات وبناء مأوى، أو يريد مشاركة هذه الأنشطة مع الأصدقاء. وقد تجذب أيضاً من يفضل استكشاف عالم يتغير احتياجه الغذائي مع الفصول، ويقبل بأن تكون له مسؤولية تحديد أهدافه اليومية. أما من يطلب حبكة موثقة التفاصيل، أو تجربة خطية تقوده بوضوح من حدث إلى آخر، أو حكماً مؤكداً على جودة الصوت والرسوم والأداء التقني قبل الشراء، فلن يجد في ملف الأدلة ما يكفي لضمان أن اللعبة تلبي هذه التوقعات. التوصية هنا مرتبطة بنوع التصميم المعلن، لا بادعاء تجربة شخصية.\n\n## الحكم النهائي\nتقدم Sons of the Forest تصوراً متماسكاً ومغرياً لرعب البقاء: حرية في اتخاذ القرار، وأنظمة معلنة للبناء والصناعة، ضغط موسمي على الموارد، وخيار للتعاون أو اللعب منفرداً. هذه مكونات تمنحها أساساً قوياً وتفسر جاذبيتها لمن يفضلون أن يصنعوا خطتهم بأنفسهم. لكن الحكم على مدى نجاحها النهائي في تحويل هذا الأساس إلى سرد مؤثر، أو إيقاع متنوع، أو تجربة مصقولة بصرياً وسمعياً، يتجاوز ما تثبته المصادر هنا. لذلك فالنتيجة إيجابية ولكن متحفظة: توصية لمحبي البقاء المفتوح والرعب التعاوني، مع تنبيه واضح إلى أن التفاصيل الفنية والتجريبية غير محسومة في الأدلة، لا إلى عيوب ثبتت من تجربة مباشرة.",
+        "headline": "Death Stranding 2: On the Beach — مشروع طموح لا تكفي الأدلة المتاحة للحكم على تنفيذه",
+        "summary": "تقدّم المعلومات الموثقة عن Death Stranding 2: On the Beach أساساً واضحاً لفهم موقع اللعبة: مغامرة وحركة من تطوير Kojima Productions، تتمحور حول رحلة سام ورفاقه لإنقاذ البشرية، وتعيد شخصيات أساسية من الجزء الأول ضمن عمل كتبه وأخرجه هيديو كوجيما. كما تؤكد صدورها في 2025 على PlayStation 5 والحاسب الشخصي. لكن ملف الأدلة لا يتضمن مراجعات مستقلة مفصلة، ولا وصفاً موثقاً لأنظمة اللعب أو الإخراج الفني أو الموسيقى أو الإيقاع. لذلك لا يصح تحويل طموح الفكرة أو شهرة فريق العمل إلى تزكية لجودة التجربة. الحكم هنا نهائي بقدر ما تسمح به المادة: الفرضية والسياق واعدان، أما نجاح التنفيذ فيبقى غير مثبت.",
+        "verdict": "تبدو Death Stranding 2: On the Beach، وفق الحقائق المتاحة، تتمة ذات طموح موضوعي واضح: مواصلة عالم الجزء الأول، وإعادة سام وشخصيات محورية، ومساءلة معنى الاتصال بينما يخوض الأبطال مهمة لإنقاذ البشرية. هذه عناصر تمنحها هوية أولية قوية، لكنها لا تكفي وحدها لإثبات أن القصة مؤثرة أو أن اللعب متنوع أو أن الجوانب الفنية متقنة. لا يشتمل الملف على أدلة مستقلة كافية عن هذه الجوانب، ولذلك لا أقدّم حكماً متخيلاً على تجربة لم أوثقها، ولا أتعامل مع متوسط الجمهور كبديل عن النقد. التوصية الممكنة محدودة: قد تهم محبي السلسلة ومن يتابعون أعمال كوجيما، لكن التوصية الحاسمة للآخرين تتطلب معلومات موثقة أكثر عن التنفيذ الفعلي.",
+        "body": "## مقدمة وسياق العمل\nصدرت Death Stranding 2: On the Beach في 2025، وتصفها البيانات المتاحة بأنها لعبة حركة ومغامرة من تطوير Kojima Productions، على PlayStation 5 والحاسب الشخصي. وهي تتمة للعبة Death Stranding الصادرة عام 2019، ويُنسب إليها التأليف والإنتاج المشترك والتصميم والإخراج لهيديو كوجيما. هذه حقائق تمنح العمل سياقاً واضحاً: إنه ليس بداية مستقلة، بل عودة إلى عالم وشخصيات سبق تقديمها. لكن ملف الأدلة لا يضم مراجعات نقدية مستقلة مفصلة أو تقارير تجربة، بل بيانات فهرسة ومعلومات موسوعية ومقطعاً ترويجياً رسمياً. لذلك فهذه مراجعة تحريرية لما يمكن إثباته، لا ادعاء بتجربة اللعب أو مشاهدة المقطع، ولا حكم يتجاوز المادة المتاحة.\n\n## الفكرة والقصة أو التجربة\nتصف خلاصة RAWG سام ورفاقه وهم ينطلقون في رحلة جديدة لإنقاذ البشرية من الانقراض، خارج نطاق UCA، وسط عالم تحيط به أعداء وعقبات ذات طابع غير مألوف. وتضع الخلاصة سؤالاً موضوعياً لافتاً في المركز: هل كان ينبغي لنا أن نتواصل؟ هذه الفكرة تواصل، على مستوى الوصف، انشغال السلسلة بالصلة بين البشر، وتربطها بمهمة ذات رهانات وجودية. لكنها لا تكشف تفاصيل الحبكة أو كيفية تطور السؤال أو ما إذا كان السرد يقدّم إجابة مقنعة. ومن ثم يمكن وصف نقطة الانطلاق بأنها واعدة ومحددة، لا اعتبارها دليلاً على قصة ناجحة. لا تتوفر هنا معلومات كافية عن بنية المهام أو الخيارات أو مقدار ما يتيحه العمل للاعب من تأثير في مجرى الأحداث.\n\n## السرد والشخصيات أو تصميم اللعب\nتؤكد المعلومات الموسوعية عودة سام وفراغايل وهيغز، بأداء نورمان ريدس وليا سيدو وتروي بيكر، إلى جانب طاقم يضم Elle Fanning وShioli Kutsuna وLuca Marinelli وآخرين. ويذكر المصدر أيضاً عودة أسماء سينمائية معروفة في تجسيد الشخصيات أو صورها، من بينها Guillermo del Toro وNicolas Winding Refn، مع انضمام George Miller وFatih Akin. اتساع الطاقم حقيقة مهمة لفهم حجم المشروع وطريقة تقديم عالمه، لكنه لا يسمح بالحكم على عمق الشخصيات أو جودة الأداء أو الانسجام بينها. أما تصميم اللعب، فالمادة لا توثق آليات محددة ولا تشرح كيف توازن اللعبة بين الحركة والمغامرة. لذلك لا يصح اختراع تفاصيل عن القتال أو الاستكشاف أو إدارة الموارد. الثابت فقط هو تصنيفها العام، وهو أوسع من أن يصف وحده طبيعة التجربة.\n\n## الإخراج والجوانب الفنية\nتجمع نسبة التأليف والإخراج والتصميم إلى كوجيما بين جوانب رئيسية من قيادة المشروع، وهي معلومة تساعد على فهم وحدة الرؤية المعلنة. كما أن استمرار العمل من تطوير Kojima Productions يثبت صلة مؤسسية مباشرة بالجزء الأول. لكن اسم المخرج أو سجل الفريق لا يقوم مقام تحليل نتيجة التنفيذ؛ فلا تتضمن الأدلة وصفاً موثقاً للمشاهد أو بنية الإخراج أو جودة الرسوم المتحركة أو استقرار الأداء التقني. لا توجد كذلك بيانات عن الدقة أو معدل الإطارات أو فروق النسختين. لهذا لا يمكن تحويل السمعة أو حجم الأسماء المشاركة إلى أحكام من قبيل «إخراج متقن» أو «تقنيات متطورة». التقييم المنضبط هنا هو أن القيادة الإبداعية معلومة، بينما أثرها الفني في المنتج النهائي غير قابل للقياس من هذا الملف.\n\n## الصورة والهوية البصرية\nيشير وصف RAWG إلى عالم يواجه فيه الأبطال أعداء وعقبات غير مألوفة، ويصفه بعبارات توحي بنبرة مقلقة. هذه إشارة عامة إلى المزاج القصصي، وليست وصفاً موثقاً للألوان أو تصميم البيئات أو وضوح الصورة أو تمايز المناطق. ويتوفر رابط لمقطع إطلاق رسمي من PlayStation Italia بعنوان «No Rain No Rainbow»، لكن وجود رابط وعنوان لا يثبت وحده ما يظهر في المقطع، ولا يجيز نسبة خصائص بصرية بعينها إلى اللعبة. لذلك لا يمكن تقييم جودة التحريك أو تصميم الشخصيات أو التكوين البصري، كما لا تتوفر مقارنة موثقة بين نسختي الحاسب وPlayStation 5. يمكن القول إن عنوان العمل وعالمه المعلن يتيحان توقع هوية خاصة، لكن التوقع ليس نتيجة نقدية، ولا ينبغي أن يحل محل أدلة مشاهدة أو تحليل مستقلة.\n\n## الصوت والموسيقى والأداء\nتسجل البيانات أسماء ممثلين عائدين ومنضمين إلى الطاقم، وهذا يثبت اتساع الحضور التمثيلي، لا جودة الأداء الصوتي أو اتساقه أو ملاءمته للشخصيات. كما أن عنوان المقطع الترويجي يتضمن عبارة «No Rain No Rainbow»، لكن الملف لا يقدم معلومات عن مؤلف الموسيقى أو المسارات أو تصميم المؤثرات، ولا يشرح صلة العبارة بالموسيقى داخل اللعبة. بناء على ذلك لا يمكنني وصف الموسيقى بأنها مؤثرة، أو المؤثرات بأنها غامرة، أو الأداء بأنه استثنائي؛ فهذه أحكام تتطلب مادة مسموعة موثقة وتحليلاً لها. المعلومة التي يمكن تثبيتها هي وجود طاقم معروف ومتعدد الأسماء، مع بقاء أثره السمعي والأدائي غير محسوم. ومن غير المنصف احتساب شهرة الممثلين دليلاً تلقائياً على نجاح الشخصيات.\n\n## الإيقاع والبناء وتنوع المحتوى\nلا تقدم المصادر المتاحة وصفاً لمدة اللعبة، أو توزيع فصولها، أو تنوع المهام، أو وتيرة الانتقال بين السرد واللعب. كذلك لا توثق مقدار الحرية في الاستكشاف، أو تكرار الأنشطة، أو وجود أطوار إضافية. وصفها بأنها لعبة حركة ومغامرة يحدد فئتها العامة، لكنه لا يكشف إن كان الإيقاع متماسكاً أو إن كان المحتوى يتجدد على امتداد الرحلة. ومن هنا لا يمكن الجزم بأنها بطيئة أو سريعة، ولا مدح تنوعها أو انتقاد التكرار فيها. هذه فجوة أساسية لأن الإيقاع عنصر مؤثر في تجربة لعبة بهذا الحجم المفترض، إلا أن «الحجم» نفسه غير موثق في ملف الأدلة. لذا تظل درجة هذا المحور احترازية، ولا ينبغي قراءتها بوصفها خلاصة اختبار مباشر.\n\n## نقاط القوة\nأبرز ما تدعمه الأدلة إيجابياً هو وضوح الفرضية المركزية: مهمة إنقاذ البشرية موصولة بسؤال عن جدوى الاتصال، لا بمجرد هدف عملي معزول. وثانياً، تعود شخصيات أساسية من الجزء الأول، ما يمنح التتمة استمرارية معلومة لمحبي العالم السابق. وثالثاً، يجمع المشروع بين كوجيما بوصفه كاتباً ومخرجاً ومصمماً، وبين Kojima Productions بوصفها المطور، وهو إطار إبداعي واضح لا يحتاج إلى تخمين. ورابعاً، يضم طاقم التمثيل أسماء عائدة وأخرى جديدة، ما يثبت اتساع شبكة الشخصيات المشاركة. وأخيراً، صدورها على الحاسب وPlayStation 5 يتيح وجودها على منصتين موثقتين. هذه نقاط قوة في الفكرة والسياق والتقديم المعلن، لا شهادة على أن التنفيذ قد نجح في تحويلها إلى تجربة ممتازة.\n\n## نقاط الضعف\nأوضح تحفظ نقدي هو قصور ملف الأدلة عن إثبات جودة التجربة نفسها: لا توجد مراجعات مستقلة مفصلة، ولا معلومات مباشرة عن اللعب أو الصورة أو الصوت أو الإيقاع. وهذا قصور في أساس الحكم، وليس عيباً يمكن نسبته إلى اللعبة. وعلى مستوى العمل كما تصفه البيانات، اعتمادها بوصفها تتمة وشخصياتها المرتبطة بالجزء الأول قد يجعل فهم سياقها السابق مهماً للوافدين الجدد؛ لكنه احتمال معقول لا دليل على أن اللعبة تفشل في استقبالهم. كذلك لا تتيح المنصات المذكورة وحدها معرفة مدى سهولة الوصول أو جودة كل نسخة. لا أدرج هنا مشكلات تقنية أو عيوب سردية مزعومة، لأنها غير مثبتة. والنتيجة أن قائمة السلبيات المنصفة تتعلق أساساً بما لا يمكن التحقق منه، لا بادعاءات عن عيوب لم توثقها المصادر.\n\n## لمن يناسب هذا العمل؟\nوفق ما هو معلوم، تبدو اللعبة ذات صلة خاصة بمن تابع Death Stranding الأولى، لأن العمل استمرار لها ويعيد شخصياتها المحورية. كما قد تهم من يتابع مشاريع كوجيما، أو ينجذب إلى قصص تضع الاتصال الإنساني ومصير البشرية ضمن أسئلتها المعلنة. لكن هذا ترشيح مبني على الموضوع والسياق، لا على تأكيد أن أسلوب اللعب يلائم تفضيلات بعينها؛ فلا تتوفر تفاصيل كافية عن درجة الحركة أو الاستكشاف أو التعقيد. أما من يبحث عن توصية قاطعة بناءً على جودة التنفيذ، فيحتاج إلى مراجعات مستقلة أوسع أو أدلة مباشرة على مكونات التجربة. ويذكر RAWG متوسطاً جماهيرياً قدره 4.36 من 5 استناداً إلى 116 صوتاً. هذا مؤشر ثانوي منسوب للمنصة، لا بديل عن الحكم التحريري، ولا يكفي وحده لاستنتاج أسباب رضا المصوتين.\n\n## الحكم النهائي\nDeath Stranding 2: On the Beach تملك أساساً مفاهيمياً واضحاً، واستمرارية معروفة، وطاقماً وقيادة إبداعية موثقين؛ وهذه عناصر تمنحها حضوراً أولياً جديراً باهتمام جمهور السلسلة. لكن الأدلة المقدمة لا تكشف كيف نُفذت القصة، أو كيف يعمل اللعب فعلياً، أو ما مستوى الجوانب البصرية والسمعية والإيقاعية. لذلك لا يمكن إصدار تزكية نوعية مكتملة بأمانة، ولا يصح سد الفراغ بانطباعات متخيلة. الدرجة الإجمالية هنا تعكس حكماً احترازياً على محدودية ما أمكن إثباته، لا تقريراً بأن اللعبة متوسطة الجودة. أوصي بها مبدئياً لمتابعي الجزء الأول والمهتمين بموضوعها، مع التحفظ على تقديم توصية أوسع إلى أن تتوافر مصادر نقدية مستقلة تفصيلية.",
         "scores": {
-          "story": 7.2,
-          "visuals": 6.8,
-          "sound": 6,
-          "pacing": 6.8
+          "story": 5.5,
+          "visuals": 5,
+          "sound": 5,
+          "pacing": 5
         },
         "pros": [
-          "تصميم معلن يجمع الاستكشاف والبناء والصناعة والدفاع عن النفس، مع أمثلة محددة على صنع النار وقطع مواد البناء.",
-          "حرية اختيار ما يفعله اللاعب وأين يذهب، بدلاً من الاعتماد على شخصيات غير لاعبة تفرض المهمات.",
-          "تعاقب الفصول مرتبط بتوفر الغذاء والحاجة إلى التخزين والاستعداد للشتاء.",
-          "اللعب المنفرد والتعاوني خياران معلنان، مع مشاركة العناصر وبناء الدفاعات واستكشاف المناطق.",
-          "مهمة البحث عن شخص مفقود وسر مدفون يوفران إطاراً لاستكشاف الجزيرة يتجاوز جمع الموارد وحده."
+          "فرضية معلنة تربط مهمة إنقاذ البشرية بسؤال فلسفي عن الاتصال بين البشر.",
+          "عودة سام وفراغايل وهيغز، بما يوفر استمرارية موثقة مع الجزء الأول.",
+          "قيادة إبداعية واضحة؛ هيديو كوجيما منسوب إليه التأليف والإخراج والتصميم.",
+          "طاقم تمثيل واسع يضم أسماء عائدة ومنضمة حديثاً وفق البيانات المتاحة.",
+          "صدور موثق على PlayStation 5 والحاسب الشخصي."
         ],
         "cons": [
-          "الحرية وغياب المهمات المفروضة قد لا يناسبان من يفضل توجيهاً سردياً مستمراً؛ وهذا استنتاج من التصميم الموصوف.",
-          "تعدد أنظمة البقاء والرعب والبناء يخلق تحدياً في توازنها، ولا تقدم الأدلة ما يثبت كيف عالجته اللعبة.",
-          "المصادر المتاحة لا تكفي للحكم التفصيلي على جودة الصوت أو الصورة أو الإيقاع الفعلي أو الأداء التقني.",
-          "تختلف المصادر في وصف هدف البحث، بين ملياردير مفقود ورئيس تنفيذي مفقود وعائلته، ما يحد من دقة قراءة إطار القصة."
+          "الأدلة المتاحة لا تكفي للحكم على جودة تنفيذ القصة أو تطور الشخصيات.",
+          "لا توجد معلومات موثقة كافية عن آليات اللعب أو تنوع المهام.",
+          "لا يمكن تقييم الصورة أو الموسيقى أو الأداء أو الإيقاع من البيانات المقدمة.",
+          "ارتباط العمل بالجزء الأول قد يجعل معرفة السياق السابق مهمة لبعض الوافدين الجدد، لكن أثر ذلك غير موثق."
         ],
-        "title": "Sons of the Forest",
+        "title": "Death Stranding 2: On The Beach",
         "type": "game",
-        "sourceId": "game:398405",
+        "sourceId": "game:891532",
         "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/sons-of-the-forest",
-        "sourceRating": 3.63,
+        "sourceUrl": "https://rawg.io/games/death-stranding-2",
+        "sourceRating": 4.36,
         "sourceRatingScale": 5,
-        "sourceVoteCount": 133,
-        "sourceRatingCheckedAt": "2026-12-01T17:00:17.285Z",
-        "audienceScore": 7.3,
-        "releaseDate": "2024-02-22",
-        "poster": "https://media.rawg.io/media/games/7a0/7a092fa63811a7f6ed90f456a8887e91.jpg",
-        "backdrop": "https://media.rawg.io/media/games/7a0/7a092fa63811a7f6ed90f456a8887e91.jpg",
+        "sourceVoteCount": 116,
+        "sourceRatingCheckedAt": "2026-12-01T19:16:23.351Z",
+        "audienceScore": 8.7,
+        "releaseDate": "2025-06-26",
+        "poster": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg",
+        "backdrop": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg",
         "genres": [
           "Action",
-          "Adventure",
-          "Simulation",
-          "Indie"
+          "Adventure"
         ],
         "platforms": [
-          "PC"
+          "PC",
+          "PlayStation 5"
         ],
         "cast": [],
         "crew": [],
         "tags": [
           "Action",
-          "Adventure",
-          "Simulation",
-          "Indie"
+          "Adventure"
         ],
         "sources": [
           {
             "name": "RAWG",
-            "url": "https://rawg.io/games/sons-of-the-forest",
-            "extract": "An entirely new experience from the makers of the ‘The Forest’ Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator. A Survival Horror Simulator Experience complete freedom to tackle the world how you want. You decide what you do, where to go and how best to survive. There are no NPC's barking orders at you or giving you missions you don't want to do. You give the orders, you choose what happens next. Fight Demons Enter a world where nowhere is safe and fight against a range of mutated creatures, some who are almost human like, and others who are like nothing you have ever seen before. Armed with pistols, axes, stun batons and more, protect yourself and those you care for. Build and Craft Feel every interaction; Break sticks to make fires. Use an axe to cut out windows and floors. Build a small cabin, or a sea-side compound, the choice is yours. Changing Seasons Pluck fresh salmon directly from streams in spring and summer. Collect and store meat for the cold winter months. You're not alone on this island, so as winter rolls in and food and resources become scarce you won't be the only one looking for a meal. Co-op Gameplay Survive alone, or with friends. Share items and work together to build defenses. Bring back-up to explore above and below ground.",
+            "url": "https://rawg.io/games/death-stranding-2",
+            "extract": "Embark on an inspiring mission of human connection beyond the UCA. Sam—with companions by his side—sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected? Step by step, legendary game creator Hideo Kojima changes the world once again.",
             "kind": "catalog-metadata"
           },
           {
             "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Sons_of_the_Forest",
-            "extract": "Sons of the Forest is a survival horror video game developed by Endnight Games and published by Newnight. Serving as the sequel to the 2018 video game The Forest, the story centers on a protagonist sent to a mysterious island to search for a missing CEO and his family, while facing cannibalistic monsters and uncovering an ancient secret buried deep underground. The game was released via early access on February 23, 2023, for Microsoft Windows on Steam, before its full release on February 22, 2024.",
+            "url": "https://en.wikipedia.org/wiki/Death_Stranding_2%3A_On_the_Beach",
+            "extract": "Death Stranding 2: On the Beach is a 2025 action-adventure game developed by Kojima Productions and published by Sony Interactive Entertainment. It is co-written, co-produced, designed, and directed by Hideo Kojima. Serving as the sequel to Death Stranding (2019), On the Beach features the previous game's central characters, including Sam, Fragile, and Higgs, reprised by Norman Reedus, Léa Seydoux, and Troy Baker, respectively. They are joined by a cast consisting of Elle Fanning, Shioli Kutsuna, Luca Marinelli, Alastair Duncan, Alissa Jung, Debra Wilson, and Tommie Earl Jenkins, as well as the likenesses of filmmakers George Miller, Fatih Akin, Guillermo del Toro, and Nicolas Winding Refn, the latter two returning from the previous game.",
             "kind": "encyclopedia"
           },
           {
-            "name": "YouTube — IGN",
-            "url": "https://www.youtube.com/watch?v=8sghWJKPWno",
-            "extract": "Verified public, embeddable promotional trailer: Sons of the Forest - Exclusive Official Release Date Trailer",
+            "name": "YouTube — PlayStation Italia",
+            "url": "https://www.youtube.com/watch?v=gqqrOf4U4bw",
+            "extract": "Verified public, embeddable promotional trailer: Death Stranding 2: On The Beach | \"No Rain No Rainbow\" Launch Trailer | PC",
             "kind": "promotional"
           }
         ],
-        "youtubeVideoId": "8sghWJKPWno",
-        "youtubeVideoTitle": "Sons of the Forest - Exclusive Official Release Date Trailer",
+        "youtubeVideoId": "gqqrOf4U4bw",
+        "youtubeVideoTitle": "Death Stranding 2: On The Beach | \"No Rain No Rainbow\" Launch Trailer | PC",
         "reviewMode": "review",
-        "score": 6.8
+        "score": 5.2
       },
       "lastError": null,
       "provider": "openai",
-      "tokens": 6330,
-      "articlePath": "src/content/reviews/game-sons-of-the-forest-398405.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-sons-of-the-forest-398405/"
+      "tokens": 5980,
+      "articlePath": "src/content/reviews/game-death-stranding-2-on-the-beach-891532.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-death-stranding-2-on-the-beach-891532/"
     }
   },
   "providers": {},
@@ -6045,9 +6070,9 @@
       "tokens": 34942
     },
     "2026-12-01": {
-      "articles": 4,
-      "requests": 11,
-      "tokens": 30078
+      "articles": 5,
+      "requests": 13,
+      "tokens": 36058
     }
   },
   "history": [],
