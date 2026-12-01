@@ -12,7 +12,7 @@ const trendReviews=[
  ...(gta6Feature?[{id:'manual-review-game-grand-theft-auto-vi-2026',sourceId:'manual-review-game-grand-theft-auto-vi-2026',type:'game',title:gta6Feature.data.title,summary:gta6Feature.data.summary,poster:optimizeImage(gta6Feature.data.poster),backdrop:optimizeImage(gta6Feature.data.backdrop||gta6Feature.data.poster,'backdrop'),source:'مقال يدوي جديد',review:gta6Feature,href:url(`reviews/${gta6Feature.id}/`),external:false,preview:false}]:[]),
  ...trending.filter(item=>!['gta-vi-2026','manual-review-game-grand-theft-auto-vi-2026'].includes(item.sourceId)&&['مرتفع','متوسط'].includes(item.trendConfidence)).map(item=>{
   const review=reviews.find(entry=>entry.data.type===item.type&&entry.data.sourceId===item.sourceId);
-  return {...item,title:review?.data.title||item.title,summary:review?.data.summary||item.summary,poster:optimizeImage(item.poster),backdrop:optimizeImage(item.backdrop||item.poster,'backdrop'),review,href:review?url(`reviews/${review.id}/`):item.sourceUrl,external:!review,preview:false};
+  return {...item,title:review?.data.title||item.title,summary:review?.data.summary||item.summary,poster:optimizeImage(item.poster),backdrop:optimizeImage(item.backdrop||item.poster,'backdrop'),review,href:review?url(`reviews/${review.id}/`):url(`ai-review/?title=${encodeURIComponent(item.title)}&kind=${encodeURIComponent(item.type)}`),external:false,preview:false};
  }).filter(item=>item.href)
 ].slice(0,9);
 const spotlight=trendReviews[0]||null;
@@ -66,7 +66,7 @@ const latestReviews=reviews
   <h1 class="spotlight-title">{spotlight?.title||'أبرز مؤشرات الرواج'}</h1>
   <p class="discovery-description spotlight-description">{spotlight?.summary||'اكتشف الأعمال التي تسجل مؤشرات شعبية موثوقة لدى مصادر البيانات.'}</p>
   <div class="discovery-actions">
-   {spotlight&&<a class="discovery-primary spotlight-link" href={spotlight.href} target={spotlight.external?"_blank":undefined} rel={spotlight.external?"noopener noreferrer":undefined}>{spotlight.external?"اكتشف العمل":"اقرأ المراجعة"} <span>↗</span></a>}
+   {spotlight&&<a class="discovery-primary spotlight-link" href={spotlight.href} target={spotlight.external?"_blank":undefined} rel={spotlight.external?"noopener noreferrer":undefined}>{spotlight.review?"اقرأ المراجعة":"أنشئ مراجعة داخل VibeCritic"} <span>↗</span></a>}
    <a class="discovery-secondary" href="#trending">كل الترندات</a>
   </div>
  </div>
@@ -78,7 +78,7 @@ const latestReviews=reviews
  </div>
  <div class="spotlight-progress" aria-hidden="true"><span></span></div>
  <div class="spotlight-data" hidden>
-  {trendReviews.map(item=><i data-title={item.title} data-summary={item.summary||''} data-backdrop={item.backdrop||item.poster||''} data-backdrop-srcset={responsiveImageSrcSet(item.backdrop||item.poster)} data-poster={item.poster||''} data-type={item.type} data-source={item.source||''} data-href={item.href} data-external={String(item.external)} data-preview={String(item.preview||false)}></i>)}
+  {trendReviews.map(item=><i data-title={item.title} data-summary={item.summary||''} data-backdrop={item.backdrop||item.poster||''} data-backdrop-srcset={responsiveImageSrcSet(item.backdrop||item.poster)} data-poster={item.poster||''} data-type={item.type} data-source={item.source||''} data-href={item.href} data-external={String(item.external)} data-review={String(Boolean(item.review))} data-preview={String(item.preview||false)}></i>)}
  </div>
 </section>
 <section class="wrap catalog-section home-latest-section" id="latest-reviews">
@@ -156,7 +156,7 @@ if(hero){
    if(title)title.textContent=item.title||'ترند عالمي';
    if(summary)summary.textContent=item.summary||'هذا العمل ضمن أبرز الأعمال وفق مؤشرات الشعبية المتاحة.';
    if(category)category.textContent=(labels[item.type]||'ترند عالمي')+' · '+(item.source||'TRENDING');
-   if(link){link.href=item.href;if(item.external==='true'){link.target='_blank';link.rel='noopener noreferrer';link.textContent='اكتشف العمل ↗';}else{link.removeAttribute('target');link.removeAttribute('rel');link.textContent=item.preview==='true'?'اقرأ التحليل الاستباقي ↗':'اقرأ المراجعة ↗';}}
+   if(link){link.href=item.href;link.removeAttribute('target');link.removeAttribute('rel');link.textContent=item.preview==='true'?'اقرأ التحليل الاستباقي ↗':item.external==='true'?'أنشئ مراجعة داخل VibeCritic ↗':item.review==='true'?'اقرأ المراجعة ↗':'أنشئ مراجعة داخل VibeCritic ↗';}
    if(count)count.textContent=String(current+1).padStart(2,'0');
    hero.querySelector('.spotlight-copy')?.classList.remove('is-changing');
   },reduced?0:220);
