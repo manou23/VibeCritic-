@@ -6,6 +6,17 @@ import path from 'node:path';
 const root = path.resolve('src/content/reviews');
 const files = (await fs.readdir(root)).filter(name => name.endsWith('.md')).sort();
 const failures = [];
+const seenWorks = new Map();
+const normalizeWorkTitle = value => String(value || '')
+  .toLocaleLowerCase('ar')
+  .normalize('NFKD')
+  .replace(/\p{M}/gu, '')
+  .replace(/[أإآٱ]/g, 'ا')
+  .replace(/ة/g, 'ه')
+  .replace(/ى/g, 'ي')
+  .replace(/[^\p{L}\p{N}]+/gu, ' ')
+  .trim()
+  .replace(/\s+/g, ' ');
 
 for (const file of files) {
   const fullPath = path.join(root, file);
@@ -18,6 +29,22 @@ for (const file of files) {
 
   const frontmatter = match[1];
   const body = match[2] || '';
+  const readField = key => {
+    const line = frontmatter.split(/\r?\n/).find(item => item.startsWith(key + ':'));
+    return line ? line.slice(key.length + 1).trim().replace(/^['"]|['"]$/g, '') : '';
+  };
+  const workTitle = normalizeWorkTitle(readField('originalTitle') || readField('title'));
+  const workType = readField('type').toLowerCase();
+  const releaseDate = readField('releaseDate');
+  if (workTitle && workType && releaseDate) {
+    const workKey = [workType, workTitle, releaseDate].join('|');
+    const previous = seenWorks.get(workKey);
+    if (previous) {
+      failures.push(file + ': duplicate review for the same work (' + previous + '); keep one canonical article and redirect the other URL');
+    } else {
+      seenWorks.set(workKey, file);
+    }
+  }
   const modeMatch = frontmatter.match(/^reviewMode:\s*(["']?)(review|audience|preview|limited)\1\s*$/m);
   const reviewMode = modeMatch?.[2] || 'review';
   if (frontmatter.match(/^reviewMode:/m) && !modeMatch) {
