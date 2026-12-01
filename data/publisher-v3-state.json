@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T21:21:41.100Z",
+  "updatedAt": "2026-12-01T22:20:25.162Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6379,6 +6379,242 @@
       "provider": "openai",
       "tokens": 7411,
       "resumeStatus": "ready"
+    },
+    "movie:1269325": {
+      "key": "movie:1269325",
+      "type": "movie",
+      "id": "1269325",
+      "title": "Drishyam: The Conclusion",
+      "item": {
+        "type": "movie",
+        "id": "1269325",
+        "name": "Drishyam: The Conclusion",
+        "date": "2026-10-01",
+        "preview": false,
+        "popularity": 38.1311,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T22:19:35.137Z",
+      "updatedAt": "2026-12-01T22:19:36.681Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Drishyam: The Conclusion",
+        "type": "movie",
+        "collectedAt": "2026-12-01T22:19:36.680Z",
+        "sourceId": "movie:1269325",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1269325",
+        "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1269325",
+            "extract": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Drishyam%3A_The_Conclusion",
+            "extract": "Drishyam: The Conclusion is a 2026 Indian Hindi-language crime thriller film co-written, produced, and directed by Abhishek Pathak. Produced by Panorama Studios and Star Studio18, it is a sequel to Drishyam 2 (2022). Unlike its predecessors, the film features an original story and is not narratively connected to its Malayalam counterpart. The film stars Ajay Devgn, Tabu, Shriya Saran, Jaideep Ahlawat, Rajat Kapoor, Prakash Raj, Ishita Dutta and Mrunal Jadhav. Principal photography took place from December 2025 to June 2026 primarily in Mumbai and Goa. Drishyam: The Conclusion was released in theatres on 2 October 2026, coinciding with Gandhi Jayanti. The film received positive reviews from critics. It is currently the 3rd highest-grossing Hindi film of 2026, the 4th highest-grossing Indian film of 2026 and the 11th highest grossing Hindi film domestically. == Plot == Six months after Vijay Salgaonkar was released due to lack of evidence, the case against the Salgaonkar family has been closed due to a lack of evidence. Devastated by her inability to prove Vijay's involvement in her son Sameer's death, Meera Deshmukh's mental state deteriorates. Her husband, Mahesh, eventually asks SP...",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Netflix India",
+            "url": "https://www.youtube.com/watch?v=44cAEZ0s_ac",
+            "extract": "Verified public, embeddable promotional trailer: Drishyam: The Conclusion | Official Trailer | Ajay Devgn, Jaideep, Prakash Raj | Netflix India",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 5,
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "44cAEZ0s_ac",
+        "youtubeVideoTitle": "Drishyam: The Conclusion | Official Trailer | Ajay Devgn, Jaideep, Prakash Raj | Netflix India",
+        "youtubeChannel": "Netflix India",
+        "homepage": "",
+        "releaseDate": "2026-10-01",
+        "genres": [
+          "Crime",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Ajay Devgn",
+          "Jaideep Ahlawat",
+          "Tabu",
+          "Shriya Saran",
+          "Rajat Kapoor",
+          "Prakash Raj",
+          "Ishita Dutta",
+          "Mrunal Jadhav",
+          "Kamlesh Sawant",
+          "Saurabh Shukla"
+        ],
+        "crew": [
+          "Abhishek Pathak"
+        ],
+        "productionCompanies": [
+          "Viacom18 Studios",
+          "Panorama Studios",
+          "Pen Studios"
+        ],
+        "networks": [],
+        "runtime": 148,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "hi",
+        "productionCountries": [
+          "India"
+        ],
+        "rating": 7.9,
+        "ratingScale": 10,
+        "votes": 22,
+        "poster": "https://image.tmdb.org/t/p/w780/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/slSC0xYHynkHAwIdLPqfW9Blcow.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "movie:1204680": {
+      "key": "movie:1204680",
+      "type": "movie",
+      "id": "1204680",
+      "title": "Coyote vs. Acme",
+      "item": {
+        "type": "movie",
+        "id": "1204680",
+        "name": "Coyote vs. Acme",
+        "date": "2026-08-20",
+        "preview": false,
+        "popularity": 36.7951,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-01T22:19:41.720Z",
+      "updatedAt": "2026-12-01T22:20:25.162Z",
+      "nextAttemptAt": "2026-12-01T23:20:25.162Z",
+      "evidence": {
+        "title": "Coyote vs. Acme",
+        "type": "movie",
+        "collectedAt": "2026-12-01T22:19:43.827Z",
+        "sourceId": "movie:1204680",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1204680",
+        "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1204680",
+            "extract": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Coyote_vs._Acme",
+            "extract": "Coyote vs. Acme is a 2026 American legal comedy film directed by Dave Green and written by Samy Burch, who developed the story with James Gunn and Jeremy Slater. Loosely based on the 1990 New Yorker magazine article \"Coyote v. Acme\" by Ian Frazier (itself using elements from the Looney Tunes franchise), it follows Wile E. Coyote as he enlists a billboard attorney to sue the Acme Corporation for repeatedly selling him faulty products. The film, combining live action and animation, stars Will Forte, Lana Condor, Tone Bell, Luis Guzmán, Martha Kelly, P. J. Byrne, Kenneth Choi, and John Cena, with Eric Bauza leading the voice cast in his final film voicing Looney Tunes characters in his lifetime before his death on October 25, 2026. Development began in 2015 with Gunn pitching Coyote vs. Acme to Warner Bros., which led to Slater writing an early draft of the screenplay. In 2018, Chris McKay signed on as producer and Jon and Josh Silberman as screenwriters. Green was hired to direct in December 2019, with Burch joining the following year. Cena, Forte, and Condor were cast in early 2022. Live-action filming took place in New Mexico from March to May 2022. The film was produced by Warner Animation...",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — coyotevsacme.com",
+            "url": "https://coyotevsacme.com/",
+            "extract": "Watch the trailer, find screenings &amp; book tickets for Coyote vs Acme on the official site. In theaters August 28 2026 brought to you by Ketchup Entertainment. Directed by: Dave Green. Starring: Will Forte, Lana Condor, Tone Bell, And John Cena",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — FilmSpot Trailer",
+            "url": "https://www.youtube.com/watch?v=--7XTrevGuY",
+            "extract": "Verified public, embeddable promotional trailer: COYOTE VS ACME Official Final Trailer (NEW 2026)",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 5,
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 1599 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "--7XTrevGuY",
+        "youtubeVideoTitle": "COYOTE VS ACME Official Final Trailer (NEW 2026)",
+        "youtubeChannel": "FilmSpot Trailer",
+        "homepage": "https://coyotevsacme.com",
+        "releaseDate": "2026-08-20",
+        "genres": [
+          "Comedy",
+          "Adventure",
+          "Family",
+          "Animation"
+        ],
+        "platforms": [],
+        "cast": [
+          "Will Forte",
+          "Lana Condor",
+          "John Cena",
+          "Tone Bell",
+          "Martha Kelly",
+          "Luis Guzmán",
+          "P.J. Byrne",
+          "John Early",
+          "Nancy Linehan Charles",
+          "Kenneth Choi"
+        ],
+        "crew": [
+          "Dave Green"
+        ],
+        "productionCompanies": [
+          "Troll Court Entertainment",
+          "Keylight Pictures",
+          "Warner Animation Group",
+          "Warner Bros. Pictures"
+        ],
+        "networks": [],
+        "runtime": 103,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 8.2,
+        "ratingScale": 10,
+        "votes": 1599,
+        "poster": "https://image.tmdb.org/t/p/w780/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Article strengths/limitations are incomplete",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -6445,7 +6681,7 @@
     },
     "2026-12-01": {
       "articles": 7,
-      "requests": 17,
+      "requests": 19,
       "tokens": 49830
     }
   },
