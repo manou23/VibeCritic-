@@ -79,13 +79,10 @@ const result = await withRunLock(async () => {
         const completedProvider = job.provider;
         transition(job,"published",{publishedAt:new Date().toISOString(),article:null,evidence:null});
         await saveState(state);
-        job = chooseJob(state);
-        if (!job) {
-          const candidate = await discoverCandidate(state);
-          if (!candidate) return { action:"published", key:completedKey, articlePath:completedPath, url:completedUrl, provider:completedProvider };
-          job = enqueue(state,candidate).job;
-          await saveState(state);
-        }
+        // A run may also have restored an older audience-only draft using OpenAI.
+        // End after verification so the same process cannot spend its remaining
+        // OpenAI request allowance on a second candidate and fail mid-cycle.
+        return { action:"published", key:completedKey, articlePath:completedPath, url:completedUrl, provider:completedProvider };
       }
     }
     if (job.status === "queued") {
