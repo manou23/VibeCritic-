@@ -4,9 +4,12 @@ V3 is a clean, isolated publishing engine. It does not import V2 runtime modules
 
 ## Pipeline
 1. Discover one unpublished candidate from TMDB or RAWG with a verified release date in 2024 or later; reject pre-2024, missing, and invalid dates. Future-dated candidates remain eligible only when explicitly marked as a near-term preview.
-2. Collect catalog evidence plus a separate encyclopedia source.
-3. Validate identity, source domains, and evidence completeness.
-4. Generate one complete Arabic critical review using explicitly enabled free-only providers.
+2. Collect catalog metadata, an encyclopedia article extract, an official website extract when available, and a verified official trailer.
+3. Search Google News RSS with three title-specific query variants and Bing News RSS with two additional variants; follow candidate links and retain only full-text reviews from the trusted publisher allowlist.
+4. Deduplicate reviews by publisher domain, extract substantive article text from structured article data or article/main paragraphs, and require at least two distinct trusted publishers with 500+ characters each before a scored editorial review is eligible.
+5. Record source coverage and publisher diversity in the evidence dossier. The writer must cite named publishers in the article body, compare their points of agreement/disagreement, and keep catalog facts, official statements, critic opinions, and VibeCritic synthesis separate.
+6. Validate identity, source domains, and evidence completeness.
+7. Generate one complete Arabic critical review using OpenAI only, without changing the configured writing provider.
 5. Validate length, score fields, pros/cons, verdict, and sources.
 6. Create a new Markdown file with exclusive-create semantics; never overwrite existing content.
 7. Verify the public article URL before marking the job published.
