@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T23:05:30.324Z",
+  "updatedAt": "2026-12-01T23:24:30.202Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6337,16 +6337,16 @@
         "popularity": 36.7951,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "verifying",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-12-01T22:19:41.720Z",
-      "updatedAt": "2026-12-01T22:20:25.162Z",
-      "nextAttemptAt": "2026-12-01T23:20:25.162Z",
+      "updatedAt": "2026-12-01T23:24:30.202Z",
+      "nextAttemptAt": null,
       "evidence": {
         "title": "Coyote vs. Acme",
         "type": "movie",
-        "collectedAt": "2026-12-01T22:19:43.827Z",
+        "collectedAt": "2026-12-01T23:23:34.304Z",
         "sourceId": "movie:1204680",
         "sourceName": "TMDB",
         "sourceUrl": "https://www.themoviedb.org/movie/1204680",
@@ -6372,8 +6372,8 @@
           },
           {
             "name": "YouTube — FilmSpot Trailer",
-            "url": "https://www.youtube.com/watch?v=--7XTrevGuY",
-            "extract": "Verified public, embeddable promotional trailer: COYOTE VS ACME Official Final Trailer (NEW 2026)",
+            "url": "https://www.youtube.com/watch?v=wgP7OPhTaaM",
+            "extract": "Verified public, embeddable promotional trailer: COYOTE VS ACME : 5 Minute Trailer (4K ULTRA HD) NEW 2026",
             "kind": "promotional"
           }
         ],
@@ -6383,7 +6383,7 @@
             "Google News RSS",
             "Bing News RSS"
           ],
-          "feedsSearched": 5,
+          "feedsSearched": 17,
           "independentReviewCount": 0,
           "distinctReviewPublishers": [],
           "officialSourceCollected": true,
@@ -6392,8 +6392,8 @@
         },
         "reviewReadiness": "audience",
         "reviewReadinessReason": "A source-backed audience average is available from TMDB with 1599 votes; independent critical coverage was insufficient for an editorial review.",
-        "youtubeVideoId": "--7XTrevGuY",
-        "youtubeVideoTitle": "COYOTE VS ACME Official Final Trailer (NEW 2026)",
+        "youtubeVideoId": "wgP7OPhTaaM",
+        "youtubeVideoTitle": "COYOTE VS ACME : 5 Minute Trailer (4K ULTRA HD) NEW 2026",
         "youtubeChannel": "FilmSpot Trailer",
         "homepage": "https://coyotevsacme.com",
         "releaseDate": "2026-08-20",
@@ -6442,9 +6442,104 @@
         "backdrop": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
       },
       "sections": [],
-      "article": null,
+      "article": {
+        "headline": "«Coyote vs. Acme»: قراءة في متوسط الجمهور وحدود ما تثبته المصادر",
+        "summary": "تدور «Coyote vs. Acme» حول محاكمة يقيمها وايل إي. كايوتي ضد شركة أكمي بعد إخفاق منتجاتها في ملاحقته للعدّاء Roadrunner؛ وهذه هي الفكرة التي يوردها ملخص TMDB، وتنسجم مع وصف ويكيبيديا للفيلم بوصفه كوميديا قانونية تمزج التمثيل الحي والرسوم المتحركة. يسجل TMDB متوسط جمهور قدره 8.2 من 10 استناداً إلى 1599 صوتاً، لكن هذه الدرجة ليست تقييماً تحريرياً صادراً عن VibeCritic. لا تتضمن المواد مراجعات نقدية مستقلة يمكن تحليلها، لذلك تظل القراءة هنا محصورة في البيانات المتاحة، مع التنبيه إلى اختلاف تاريخ الإصدار بين المصادر.",
+        "verdict": "المتاح يسمح بتحديد نقطة الانطلاق الدرامية وبعض الوقائع الإنتاجية، لكنه لا يكفي للحكم على التنفيذ أو التجربة الفنية. متوسط TMDB، البالغ 8.2 من 10 من 1599 صوتاً، يصف استجابات مستخدمي المنصة كما تظهر في بياناتها، ولا يمثل درجة تحريرية من VibeCritic ولا بديلاً عن مراجعات منشورة. كذلك فإن وجود إعلان ترويجي مفهرس لا يثبت وحده جودة الصورة أو الصوت أو السرد، ولا نستند هنا إلى مشاهدة مباشرة. لذلك فالأدق اعتبار هذا النص قراءة معلوماتية مشروطة: يوضح ما تقوله المصادر، ويسجل ما بينها من اختلاف، ويترك جوانب الجودة غير محسومة إلى أن تتوفر مراجعات مستقلة أو أدلة أوسع.",
+        "body": "### الفكرة: خصومة قانونية تنطلق من إخفاقات أكمي\n\nتقدم البيانات المتاحة «Coyote vs. Acme» بوصفه فيلماً كوميدياً تدور فكرته حول وايل إي. كايوتي ومحاولته مقاضاة شركة أكمي. يوضح ملخص TMDB أن منتجات الشركة تخفق معه مراراً أثناء سعيه الدؤوب وراء Roadrunner، فيستعين بمحامٍ يعمل في مجال اللوحات الإعلانية لرفع دعوى ضدها. هذه هي نقطة الارتكاز التي يمكن مناقشتها بثقة: تحويل إخفاقات أدوات المطاردة المتكررة إلى نزاع بين شخصية كرتونية وشركة تبيع منتجاتها. أما كيفية تطوير الفيلم لهذه الفكرة، أو ما إذا كان يحقق توازناً ناجحاً بين الكوميديا والمحاكمة، فلا تحسمه خلاصة الفهرسة وحدها.\n\nويضيف وصف ويكيبيديا أن الفيلم يستند بصورة غير مباشرة إلى مقال إيان فريزر المنشور في مجلة «The New Yorker» عام 1990، وأن حكايته تستخدم عناصر من عالم Looney Tunes. وتصفه الصفحة بأنه كوميديا قانونية تجمع التمثيل الحي والرسوم المتحركة. هذه المعلومات توسع سياق المشروع، لكنها لا تثبت وحدها مقدار حضور المقال في السيناريو، ولا طبيعة المزج البصري أو أثره. لذا ينبغي التمييز بين وصف الفكرة والنوع كما تنقله المصادر، وبين تقييم تنفيذها الذي يحتاج إلى مشاهدة أو نقد مستقل غير متوفر في ملف الأدلة.\n\n### متوسط الجمهور ليس مراجعة تحريرية\n\nيسجل TMDB متوسطاً قدره 8.2 من 10، اعتماداً على 1599 صوتاً. هذه النتيجة تخص منصة TMDB ومقياسها، وينبغي عرضها كما هي من دون تحويلها إلى حكم مستقل أو اشتقاق درجات فرعية منها. والأهم أن الدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic؛ فالمعلومات المتاحة لا تقدم مراجعة تحريرية للموقع، ولا تتيح نسبة رأي نقدي محدد إلى ناقد أو ناشر مستقل. الرقم يثبت وجود متوسط جمهور موثق في بيانات المصدر وعدد الأصوات المرتبط به، لكنه لا يوضح خصائص المصوتين أو أسباب تقييمهم أو مدى تمثيلهم لجميع المشاهدين.\n\nويؤكد ملف البحث هذا الحد: لا توجد مراجعات تحريرية مسجلة، كما أن عدد المراجعات المستقلة المعثور عليها هو صفر، ولا يورد أسماء ناشرين نقديين يمكن الاستناد إلى آرائهم. لذلك لا يصح تقديم متوسط TMDB على أنه إجماع نقاد، أو اختزاله إلى توصية مهنية. كما لا يمكن استنتاج أن التصويت يعبّر عن جودة عنصر بعينه، مثل الكتابة أو الأداء أو الإخراج؛ فالمتوسط إجمالي، ولا تشرح البيانات ما الذي دفع المستخدمين إلى اختيار درجاتهم. القراءة المسؤولة تحافظ على الفصل بين إشارة الجمهور وبين النقد المنشور، وتصرح بغياب الأخير بدلاً من ملء الفراغ بتخمينات.\n\n### بيانات الإنتاج وما تثبته فعلاً\n\nبحسب صفحة الفيلم الرسمية، أخرج ديف غرين العمل، ويشارك في بطولته ويل فورتي ولانا كوندور وتون بيل وجون سينا، كما تدعو الصفحة إلى مشاهدة الإعلان والبحث عن العروض وحجز التذاكر. ويورد ملف الفهرسة أسماء إضافية، منها مارثا كيلي ولويس غوزمان وبي. جاي. بيرن وكينيث تشوي، إلى جانب شركات إنتاج وتوزيع مسجلة. هذه أسماء وبيانات إنتاج قابلة للنقل مع نسبتها إلى مصادرها؛ لكنها لا تبرهن على مستوى الأداء، أو مساحة كل ممثل، أو طبيعة الشخصيات الثانوية. ذكر فريق العمل مفيد لفهم هوية المشروع، وليس بديلاً عن تقييم ما يقدمه أفراد الفريق على الشاشة.\n\nوتسجل بيانات الفهرسة مدة قدرها 103 دقائق، وتصنيفات كوميديا ومغامرة وعائلة ورسوم متحركة، إلى جانب حالة «صدر». هذه حقائق كتالوجية كما تظهر في الملف، وليست أحكاماً على الإيقاع أو ملاءمة الفيلم لفئة عمرية أو مقدار الرسوم المتحركة فيه. كما يظهر اختلاف ينبغي عدم تسويته بلا دليل: تاريخ الإصدار في ملف الفهرسة هو 20 أغسطس 2026، بينما يعلن الموقع الرسمي العرض في دور السينما يوم 28 أغسطس 2026. لا تشرح المواد سبب الفرق، ولذلك لا يمكن الجزم من هذه الأدلة وحدها بأي التاريخين يعبّر عن إطلاق الفيلم على نحو شامل، أو ما إذا كان الاختلاف مرتبطاً بنطاق جغرافي أو تحديث للبيانات.\n\n### الإعلان والحدود المعرفية\n\nيوجد في الملف رابط إلى مادة ترويجية على يوتيوب بعنوان «COYOTE VS ACME : 5 Minute Trailer (4K ULTRA HD) NEW 2026»، من قناة FilmSpot Trailer، ومصنفة بوصفها إعلاناً ترويجياً. وجود الرابط وعنوانه يثبتان أن مادة دعائية مفهرسة، لا أن الإعلان عُرض أو خضع لتحليل بصري في هذه القراءة. لذلك لا نستنتج منه جودة الصورة أو الصوت، ولا نقرر أن أسلوب المونتاج أو الإيقاع ينجح أو يفشل. وكذلك فإن عدم وجود منصة بث مسجلة في خانة المنصات لا يثبت غياب الفيلم عن كل خدمة؛ إنه فقط يعني أن الملف لا يقدم معلومة موثقة هناك.\n\nالخلاصة أن المصادر تمنح القارئ أساساً واضحاً للتعرف إلى الفرضية، وبعض عناصر الإنتاج، ومتوسط الجمهور على TMDB، لكنها لا توفر مادة نقدية كافية لتقرير جودة التجربة. لا يوجد هنا وصف موثق لتفاصيل السرد بعد انطلاق الدعوى، ولا تحليل لأداء الممثلين، ولا قياس مستقل للنجاح الفني أو استقبال النقاد. وحتى ملخص القصة، مهما كان محدداً، يشرح الإعداد لا مجمل الفيلم. وبناء على ذلك، تُعرض البيانات كما وردت، مع نسب كل معلومة إلى مصدرها، ويظل الحكم على التنفيذ مفتوحاً بدلاً من تقديم انطباع لم تنتجه الأدلة.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
+        "pros": [
+          "ملخص TMDB يحدد بوضوح فرضية الدعوى التي يرفعها وايل إي. كايوتي ضد شركة أكمي بعد إخفاق منتجاتها.",
+          "تذكر صفحة الفيلم الرسمية المخرج ديف غرين وأسماء من طاقم البطولة، ومنها ويل فورتي ولانا كوندور وجون سينا.",
+          "يصف مصدر ويكيبيديا العمل بأنه يجمع التمثيل الحي والرسوم المتحركة، ويضعه ضمن سياق مقال إيان فريزر وعالم Looney Tunes.",
+          "يوفر TMDB متوسط جمهور محدداً بمقياس واضح وعدد أصوات موثق: 8.2 من 10 استناداً إلى 1599 صوتاً."
+        ],
+        "cons": [
+          "لا تتضمن الأدلة مراجعات نقدية مستقلة أو أسماء ناشرين يمكن نقل أحكامهم وتحليلها.",
+          "لا تكشف بيانات متوسط TMDB عن أسباب تصويت المستخدمين أو خصائصهم، ولا تبرر اعتباره رأياً نقدياً.",
+          "تختلف تواريخ الإصدار بين ملف الفهرسة والموقع الرسمي، ولا توضح المصادر سبب هذا الاختلاف.",
+          "وجود رابط إعلان ترويجي وبيانات مدة وتصنيف لا يحسم جودة الصورة أو الصوت أو السرد أو الأداء."
+        ],
+        "title": "Coyote vs. Acme",
+        "type": "movie",
+        "sourceId": "movie:1204680",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1204680",
+        "sourceRating": 8.2,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 1599,
+        "sourceRatingCheckedAt": "2026-12-01T23:23:34.304Z",
+        "audienceScore": 8.2,
+        "releaseDate": "2026-08-20",
+        "poster": "https://image.tmdb.org/t/p/w780/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+        "genres": [
+          "Comedy",
+          "Adventure",
+          "Family",
+          "Animation"
+        ],
+        "platforms": [],
+        "cast": [
+          "Will Forte",
+          "Lana Condor",
+          "John Cena",
+          "Tone Bell",
+          "Martha Kelly",
+          "Luis Guzmán",
+          "P.J. Byrne",
+          "John Early",
+          "Nancy Linehan Charles",
+          "Kenneth Choi"
+        ],
+        "crew": [
+          "Dave Green"
+        ],
+        "tags": [
+          "Comedy",
+          "Adventure",
+          "Family",
+          "Animation"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1204680",
+            "extract": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Coyote_vs._Acme",
+            "extract": "Coyote vs. Acme is a 2026 American legal comedy film directed by Dave Green and written by Samy Burch, who developed the story with James Gunn and Jeremy Slater. Loosely based on the 1990 New Yorker magazine article \"Coyote v. Acme\" by Ian Frazier (itself using elements from the Looney Tunes franchise), it follows Wile E. Coyote as he enlists a billboard attorney to sue the Acme Corporation for repeatedly selling him faulty products. The film, combining live action and animation, stars Will Forte, Lana Condor, Tone Bell, Luis Guzmán, Martha Kelly, P. J. Byrne, Kenneth Choi, and John Cena, with Eric Bauza leading the voice cast in his final film voicing Looney Tunes characters in his lifetime before his death on October 25, 2026. Development began in 2015 with Gunn pitching Coyote vs. Acme to Warner Bros., which led to Slater writing an early draft of the screenplay. In 2018, Chris McKay signed on as producer and Jon and Josh Silberman as screenwriters. Green was hired to direct in December 2019, with Burch joining the following year. Cena, Forte, and Condor were cast in early 2022. Live-action filming took place in New Mexico from March to May 2022. The film was produced by Warner Animation...",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — coyotevsacme.com",
+            "url": "https://coyotevsacme.com/",
+            "extract": "Watch the trailer, find screenings &amp; book tickets for Coyote vs Acme on the official site. In theaters August 28 2026 brought to you by Ketchup Entertainment. Directed by: Dave Green. Starring: Will Forte, Lana Condor, Tone Bell, And John Cena",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — FilmSpot Trailer",
+            "url": "https://www.youtube.com/watch?v=wgP7OPhTaaM",
+            "extract": "Verified public, embeddable promotional trailer: COYOTE VS ACME : 5 Minute Trailer (4K ULTRA HD) NEW 2026",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "wgP7OPhTaaM",
+        "youtubeVideoTitle": "COYOTE VS ACME : 5 Minute Trailer (4K ULTRA HD) NEW 2026",
+        "reviewMode": "audience"
+      },
       "lastError": "Article strengths/limitations are incomplete",
-      "resumeStatus": "queued"
+      "resumeStatus": null,
+      "provider": "openai",
+      "tokens": 8135,
+      "editorialReview": {
+        "skipped": true,
+        "reason": "Gemini editorial review skipped: service temporarily unavailable (HTTP 503); local article validation remains required"
+      },
+      "articlePath": "src/content/reviews/movie-coyote-vs-acme-1204680.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-coyote-vs-acme-1204680/"
     },
     "movie:533535": {
       "key": "movie:533535",
@@ -7012,9 +7107,9 @@
       "tokens": 34942
     },
     "2026-12-01": {
-      "articles": 8,
-      "requests": 25,
-      "tokens": 60853
+      "articles": 9,
+      "requests": 28,
+      "tokens": 68988
     }
   },
   "history": [],
