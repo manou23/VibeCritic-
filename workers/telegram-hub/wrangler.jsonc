@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vibecritic-telegram-hub",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-19",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "vars": {
+    "SITE_URL": "https://vibecritic.pages.dev",
+    "RSS_URL": "https://vibecritic.pages.dev/rss.xml"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "entertainment-db",
+      "database_id": "ec7b1c8f-c1e1-4f18-823c-de51ba468399"
+    }
+  ],
+  "triggers": {
+    "crons": ["*/15 * * * *"]
+  }
+}
