@@ -91,3 +91,114 @@
 @media(max-width:900px){
  .category-featured-work,.category-hero-index,.category-edition-mark,.category-discovery-note{display:none!important}
 }
+
+/* Category editions — asymmetric editorial archive for desktop.
+   Mobile keeps the existing card grid and spacing unchanged. */
+.category-edition-section--game{--edition-accent:#b5e66b}
+.category-edition-section--movie{--edition-accent:#f2a66b}
+.category-edition-section--series{--edition-accent:#79d9e8}
+.category-edition-section .catalog-heading{
+  position:relative;
+  align-items:flex-end;
+  padding:0 0 22px;
+  border-bottom:1px solid color-mix(in srgb,var(--edition-accent) 42%,var(--vc-border));
+}
+.category-edition-section .catalog-heading .catalog-eyebrow{
+  color:var(--edition-accent);
+  font-size:9px;
+  letter-spacing:.2em;
+}
+.category-edition-section .catalog-heading h2{
+  margin-top:8px;
+  font-size:clamp(28px,3.2vw,42px);
+  letter-spacing:-.055em;
+}
+.category-edition-section .catalog-total{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:48px;
+  min-height:42px;
+  padding:0 12px;
+  border:1px solid color-mix(in srgb,var(--edition-accent) 42%,var(--vc-border));
+  border-radius:9px;
+  color:var(--edition-accent);
+  font-size:13px;
+  font-weight:950;
+  font-variant-numeric:tabular-nums;
+}
+@media(min-width:901px){
+  .category-edition-section .category-review-grid{
+    grid-template-columns:repeat(6,minmax(0,1fr));
+    grid-auto-rows:minmax(118px,auto);
+    grid-auto-flow:dense;
+    gap:18px 14px;
+  }
+  .category-edition-section .category-review-item:first-child{
+    grid-column:span 2;
+    grid-row:span 2;
+    min-height:100%;
+  }
+  .category-edition-section .category-review-item:first-child .review-card{
+    display:grid;
+    grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+    min-height:100%;
+    border-color:color-mix(in srgb,var(--edition-accent) 44%,var(--vc-border));
+    background:
+      radial-gradient(ellipse at 0 100%,color-mix(in srgb,var(--edition-accent) 12%,transparent),transparent 58%),
+      var(--vc-surface);
+    box-shadow:0 18px 44px rgba(0,0,0,.12);
+  }
+  .category-edition-section .category-review-item:first-child .review-poster-wrap{
+    grid-column:1;
+    grid-row:1;
+    height:100%;
+    min-height:100%;
+    aspect-ratio:auto;
+  }
+  .category-edition-section .category-review-item:first-child .review-poster{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+  .category-edition-section .category-review-item:first-child .review-content{
+    grid-column:2;
+    grid-row:1;
+    justify-content:center;
+    gap:15px;
+    padding:clamp(16px,2vw,26px);
+  }
+  .category-edition-section .category-review-item:first-child .review-content::before{
+    content:"LATEST IN THIS EDITION";
+    color:var(--edition-accent);
+    font-size:8px;
+    font-weight:1000;
+    letter-spacing:.16em;
+  }
+  .category-edition-section .category-review-item:first-child .review-title{
+    font-size:clamp(17px,1.65vw,24px);
+    line-height:1.5;
+  }
+  .category-edition-section .category-review-item:first-child .review-headline{
+    -webkit-line-clamp:4;
+    font-size:11px;
+    line-height:1.95;
+  }
+  .category-edition-section .category-review-item:first-child .review-date{
+    margin-top:8px;
+    padding-top:13px;
+    border-top:1px solid var(--vc-border);
+  }
+  .category-edition-section .category-review-item:first-child .review-score{
+    border:1px solid color-mix(in srgb,var(--edition-accent) 60%,transparent);
+    box-shadow:0 8px 24px rgba(0,0,0,.28);
+  }
+}
+@media(min-width:901px) and (max-width:1100px){
+  .category-edition-section .category-review-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){
+  .category-edition-section .category-review-item:first-child .review-card{transition:none}
+}
