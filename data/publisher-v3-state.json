@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T23:01:47.523Z",
+  "updatedAt": "2026-12-01T23:05:30.324Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6574,6 +6574,379 @@
       "article": null,
       "lastError": "Article is too short: 631 words",
       "resumeStatus": "queued"
+    },
+    "game:1004511": {
+      "key": "game:1004511",
+      "type": "game",
+      "id": "1004511",
+      "title": "Resident Evil 9: Requiem",
+      "item": {
+        "type": "game",
+        "id": "1004511",
+        "name": "Resident Evil 9: Requiem",
+        "date": "2026-02-27",
+        "popularity": 651,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T23:04:37.655Z",
+      "updatedAt": "2026-12-01T23:04:39.332Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Resident Evil 9: Requiem"
+    },
+    "game:420000": {
+      "key": "game:420000",
+      "type": "game",
+      "id": "420000",
+      "title": "Tiny Bunny",
+      "item": {
+        "type": "game",
+        "id": "420000",
+        "name": "Tiny Bunny",
+        "date": "2025-12-05",
+        "popularity": 647,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T23:04:41.965Z",
+      "updatedAt": "2026-12-01T23:04:42.540Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Tiny Bunny"
+    },
+    "game:51432": {
+      "key": "game:51432",
+      "type": "game",
+      "id": "51432",
+      "title": "The Wolf Among Us 2",
+      "item": {
+        "type": "game",
+        "id": "51432",
+        "name": "The Wolf Among Us 2",
+        "date": "2025-12-31",
+        "popularity": 640,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T23:04:43.417Z",
+      "updatedAt": "2026-12-01T23:04:44.313Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "The Wolf Among Us 2",
+        "type": "game",
+        "collectedAt": "2026-12-01T23:04:44.312Z",
+        "sourceId": "game:51432",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/wolf-among-us-2",
+        "overview": "Play as Bigby, “The Big Bad Wolf” and Sheriff of Fabletown, as you return to a gritty detective noir world where there are no fairy tale endings. The Wolf Among Us 2 picks up six months after the events of season one. It’s winter in New York City and a new case threatens to cross the line between Fabletown and the NYPD. How you choose to approach it could determine the future of the Fable community.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/wolf-among-us-2",
+            "extract": "Play as Bigby, “The Big Bad Wolf” and Sheriff of Fabletown, as you return to a gritty detective noir world where there are no fairy tale endings. The Wolf Among Us 2 picks up six months after the events of season one. It’s winter in New York City and a new case threatens to cross the line between Fabletown and the NYPD. How you choose to approach it could determine the future of the Fable community.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Wolf_Among_Us_2",
+            "extract": "The Wolf Among Us 2 is an upcoming episodic adventure game developed by Telltale Games and Trick Studios and published by Telltale and PM Studios. It is a sequel to the 2013 game The Wolf Among Us, with the title taking place six months following the events of the previous title. Until 2023, AdHoc Studio was contracted to develop the game for Telltale and had scripted the full season, but pulled out due to creative differences. It is set to be released in 2027, and will consist of five episodes like the first game. == Development == When The Wolf Among Us was completed in July 2014, Telltale Games thought about developing a second season. By this point, however, they were already committed to other projects, such as Tales from the Borderlands, Minecraft: Story Mode, and Game of Thrones. The company was aware of a strong interest in a second season through the intervening years, and they were looking for the right time to develop it. A second yet-to-be-named season was announced at San Diego Comic-Con 2017 and was originally set to premiere in 2018 for personal computers, consoles, and mobile devices. Both Adam Harrington and Erin Yvette were to reprise their roles as Bigby Wolf and...",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — XBOX",
+            "url": "https://www.youtube.com/watch?v=lORW-qWNrLo",
+            "extract": "Verified public, embeddable promotional trailer: The Wolf Among Us 2 - OFFICIAL Full Trailer (2022)",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 5,
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "lORW-qWNrLo",
+        "youtubeVideoTitle": "The Wolf Among Us 2 - OFFICIAL Full Trailer (2022)",
+        "youtubeChannel": "XBOX",
+        "homepage": "https://www.telltale.com/the-wolf-among-us-2/",
+        "releaseDate": "",
+        "genres": [
+          "Adventure"
+        ],
+        "platforms": [
+          "Xbox Series S/X",
+          "PlayStation 4",
+          "PC",
+          "Xbox One",
+          "PlayStation 5"
+        ],
+        "developers": [
+          "Telltale Games",
+          "Adhoc Games"
+        ],
+        "publishers": [
+          "Telltale Games",
+          "Adhoc Games",
+          "LCG Entertainment"
+        ],
+        "tags": [
+          "Atmospheric",
+          "Fantasy",
+          "Violent",
+          "Dark",
+          "Nudity",
+          "Mystery",
+          "Choices Matter",
+          "Mature",
+          "Cinematic",
+          "Story",
+          "Detective",
+          "Episodic"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": null,
+        "rating": 3.5,
+        "ratingScale": 5,
+        "votes": 24,
+        "poster": "https://media.rawg.io/media/games/845/84539f8f33fea2c753cca0ce3a6d168f.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:258363": {
+      "key": "game:258363",
+      "type": "game",
+      "id": "258363",
+      "title": "Blade and Sorcery",
+      "item": {
+        "type": "game",
+        "id": "258363",
+        "name": "Blade and Sorcery",
+        "date": "2024-06-17",
+        "popularity": 624,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T23:04:45.666Z",
+      "updatedAt": "2026-12-01T23:04:46.535Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Blade and Sorcery"
+    },
+    "game:337273": {
+      "key": "game:337273",
+      "type": "game",
+      "id": "337273",
+      "title": "Dispatch",
+      "item": {
+        "type": "game",
+        "id": "337273",
+        "name": "Dispatch",
+        "date": "2025-10-22",
+        "popularity": 622,
+        "source": "RAWG"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T23:04:47.717Z",
+      "updatedAt": "2026-12-01T23:05:30.323Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Dispatch",
+        "type": "game",
+        "collectedAt": "2026-12-01T23:04:48.964Z",
+        "sourceId": "game:337273",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/dispatch-2",
+        "overview": "Dispatch is a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/dispatch-2",
+            "extract": "Dispatch is a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dispatch",
+            "extract": "Dispatch or dispatches may refer to: == Arts and entertainment == Dispatch (band), an American jam band Dispatch (EP), their 2011 extended-play release Dispatches (book), a 1977 book by Michael Herr about the Vietnam War Dispatch (video game), a 2025 video game developed by AdHoc Studio == Media == === Newspapers === ==== United States ==== Desert Dispatch, Barstow, California Cordele Dispatch, Georgia The Dispatch / The Rock Island Argus, daily newspaper of East Moline, Illinois Dispatch, which merged to form The Commercial Dispatch, Mississippi St. Louis Dispatch, which merged to form the St. Louis Post-Dispatch, daily newspaper of St. Louis, Missouri Hudson Dispatch, New Jersey New York Dispatch, New York, New York The Dispatch (Lexington), Lexington, North Carolina The Daily Dispatch, Henderson, North Carolina The Columbus Dispatch, daily newspaper of Columbus, Ohio Pittsburgh Dispatch, Pittsburgh, Pennsylvania The York Dispatch, York, Pennsylvania Dallas Dispatch, Texas Richmond Dispatch, which merged to form the Richmond Times-Dispatch, daily newspaper of Richmond, Virginia Dispatch, which merged to form The Herald-Dispatch, West Virginia ==== Elsewhere ==== The Dispatch (Jammu and Kashmir...",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — XBOX",
+            "url": "https://www.youtube.com/watch?v=6Oxrq__9JHc",
+            "extract": "Verified public, embeddable promotional trailer: Dispatch Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 5,
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 252 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "6Oxrq__9JHc",
+        "youtubeVideoTitle": "Dispatch Launch Trailer",
+        "youtubeChannel": "XBOX",
+        "homepage": "",
+        "releaseDate": "2025-10-22",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Strategy",
+          "Casual",
+          "Indie"
+        ],
+        "platforms": [
+          "Nintendo Switch",
+          "PlayStation 5",
+          "PC"
+        ],
+        "developers": [
+          "AdHoc Studio"
+        ],
+        "publishers": [
+          "AdHoc Studio"
+        ],
+        "tags": [
+          "Atmospheric",
+          "Horror",
+          "Pixel Graphics",
+          "Dark",
+          "creepy",
+          "8-Bit",
+          "ascii",
+          "glitch"
+        ],
+        "metacritic": null,
+        "esrbRating": "Adults Only",
+        "playtime": null,
+        "rating": 4.4,
+        "ratingScale": 5,
+        "votes": 252,
+        "poster": "https://media.rawg.io/media/games/2f6/2f6c45362818859574ac0e37edf3d3c4.jpg"
+      },
+      "sections": [],
+      "article": {
+        "headline": "Dispatch: متوسط جمهور موثق وفجوة نقدية تمنع الحكم التحريري",
+        "summary": "تقدّم البيانات المتاحة عن Dispatch وصفاً للعبة بوصفها كوميديا عن بيئة عمل الأبطال الخارقين، تتمحور حول إدارة فريق من الأبطال وإرسالهم إلى حالات طوارئ، مع تداخل سياسات المكتب والعلاقات الشخصية ومسعى البطل إلى أن يصبح بطلاً. ويسجل RAWG متوسط جمهور قدره 4.4 من 5، مستنداً إلى 252 صوتاً؛ وهذه قراءة جماهيرية منسوبة إلى المنصة وليست درجة تحريرية صادرة عن VibeCritic. في المقابل، لا تتضمن المادة المتاحة مراجعات نقدية مستقلة، ولا مصدراً رسمياً جُمعت مادته البحثية. لذلك يمكن عرض الفرضية والبيانات الوصفية والمتوسط، لكن لا يمكن حسم مستوى التنفيذ أو جودة التجربة.",
+        "verdict": "الحكم الأكثر انضباطاً هنا هو أن Dispatch تملك فرضية معلنة تجمع إدارة فريق أبطال خارقين مع قرارات إرسالهم إلى الطوارئ وشؤون العمل والعلاقات، وأن جمهور RAWG منحها متوسطاً موثقاً قدره 4.4 من 5 عبر 252 صوتاً. هذا مؤشر على تقييم المستخدمين المسجلين في تلك المنصة، لا على إجماع نقدي ولا على تقييم مستقل من VibeCritic. كما أن غياب المراجعات المستقلة في ملف البحث، وغياب مصدر رسمي مجمّع، يتركان أسئلة مهمة بلا جواب: كيف تنفذ اللعبة أنظمتها؟ وهل تتوازن عناصرها؟ لا تكفي المعلومات المتاحة للإجابة، ومن ثم ينبغي قراءة هذا النص كعرض تحليلي محدود بالأدلة لا كتوصية مبنية على تجربة مباشرة.",
+        "body": "### فرضية العمل: أبطال داخل مكتب\n\nتضع البيانات الوصفية المنشورة في RAWG لعبة Dispatch ضمن تصور يجمع الكوميديا المرتبطة بمكان العمل وعالم الأبطال الخارقين. ووفق وصف المنصة، تتمثل المهمة في إدارة فريق مختل وظيفياً من أبطال غير اعتياديين، ثم اختيار من يُرسل إلى حالات الطوارئ المنتشرة في المدينة. ويضيف الوصف عناصر أخرى إلى هذه الفرضية: موازنة سياسات المكتب والعلاقات الشخصية، إلى جانب سعي الشخصية نفسها إلى أن تصبح بطلاً. هذه معلومات عن الإطار المعلن، وليست دليلاً على طريقة كتابة كل موقف أو على نتيجة الخيارات أثناء اللعب.\n\nتبدو أهمية الوصف في أنه يقدم أكثر من فعل واحد: إدارة أفراد، واتخاذ قرار بشأن الاستجابة، والتعامل مع محيط مهني وشخصي. لكن لفظ «الخيارات مهمة» الوارد في تعريف RAWG يظل تعبيراً عن تصور اللعبة كما تعرضه بطاقة الفهرسة؛ لا تكشف البيانات مقدار أثر كل خيار، ولا إن كان يغيّر مسار الأحداث أو يقتصر على إدارة المهمة. لذلك يصح الحديث عن عناصر الفرضية التي يسميها المصدر، ولا يصح تحويلها إلى حكم بأن القرارات عميقة أو أن العلاقات مؤثرة فعلاً.\n\n### ما تقوله بطاقة الفهرسة وما لا تقوله\n\nيسجل RAWG النوع بوصفه أكشن ومغامرة واستراتيجية وعادية ومستقلة، كما يدرج AdHoc Studio مطوراً وناشراً. ويورد الملف تاريخ إصدار هو 22 أكتوبر 2025، ومنصات Nintendo Switch وPlayStation 5 والحاسوب الشخصي. هذه بيانات تعريفية محددة، تساعد على توضيح موضع اللعبة في الفهرس ونطاق المنصات المسجل، لكنها لا تثبت وحدها توافر كل نسخة حالياً أو اختلاف محتواها بين المنصات. كما أن تصنيفات الأنواع لا تكشف مقدار حضور كل عنصر أو كيفية تفاعله مع غيره.\n\nوتتضمن بطاقة RAWG وسوماً منها: أجواء، ورعب، ورسوم بكسلية، وداكن، ومخيف، و8-Bit، وASCII، وخلل رقمي. ينبغي التعامل معها باعتبارها وسوماً فهرسية لا مراجعة فنية. وجود وسم «رسوم بكسلية» لا يبرهن على جودة الصورة أو أسلوبها في الحركة، كما أن وسوم الرعب والظلام لا تكفي لوصف النبرة الفعلية أو مدى حضورها. كذلك لا تتيح البيانات أحكاماً عن الصوت أو الأداء أو الإيقاع؛ ولا يصح استنتاج أي من ذلك من صورة الغلاف أو بيانات الإعلان.\n\n### متوسط الجمهور: رقم منسوب لا حكم تحريري\n\nالمتوسط المتاح هو 4.4 من 5، ومصدره RAWG، وعدد الأصوات المسجل 252. هذه هي قراءة الجمهور كما تعرضها المنصة، ويجب إبقاؤها مرتبطة بمصدرها ومقياسها وحجم المشاركة المذكور، لا تقديمها كأنها نتيجة قياس مستقل أجرته VibeCritic. والدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic. كما لا تتضمن الأدلة توزيع الأصوات أو تاريخ احتسابها أو تفاصيل هوية المشاركين، لذا لا يمكن معرفة مدى تباين الآراء أو تفسير أسباب التقييم من المتوسط وحده.\n\nوجود 252 صوتاً يجعل الرقم أكثر تحديداً من انطباع فردي، لكنه لا يزيل حدود بيانات المنصة ولا يحوله إلى إجماع شامل. المتوسط يختصر الاستجابات في قيمة واحدة؛ ولا يخبرنا إن كان أصحاب الأصوات يفضلون إدارة الفريق أو الكوميديا أو الخيارات، ولا ما إذا كانت آراؤهم متفقة على جانب بعينه. لذلك يفيد الرقم في نقل مؤشر جمهور RAWG بدقة، لا في إثبات جودة عناصر اللعبة أو توقع تجربة كل لاعب.\n\n### غياب التغطية النقدية وحدود الاستنتاج\n\nيذكر ملف البحث أن عدد المراجعات المستقلة التي عُثر عليها صفر، وأن عدد ناشري المراجعات المستقلين صفر أيضاً، كما يحدد جاهزية المادة بأنها مناسبة لقراءة الجمهور بسبب توافر متوسط RAWG. ويقول الملف إن البحث شمل خمسة خلاصات إخبارية، لكنه لا يقدم مراجعات نقدية منها. كذلك يشير إلى أن جمع المصادر الرسمية لم ينجح. هذه حدود مؤثرة: لا توجد هنا قراءات منشورة يمكن نسب تحليل تفصيلي إليها، ولا مادة رسمية مجمعة تسمح بمقارنة الوصف الترويجي بما تحقق في المنتج.\n\nيوجد مقطع ترويجي بعنوان «Dispatch Launch Trailer» على قناة XBOX، موصوف في الملف بأنه إعلان ترويجي عام قابل للتضمين. وجوده يثبت توفر مادة دعائية بهذا العنوان والقناة وفق سجل الأدلة، لكنه لا يجعلها مراجعة ولا يغني عن مصادر موثقة عن الأنظمة أو المحتوى. كما أن ورود اقتباس من ويكيبيديا يذكر اللعبة وسنة 2025 لا يعوض غياب مصدر نقدي أو رسمي؛ أما وصف الفكرة التفصيلي في الملف فمصدره RAWG.\n\nوعليه، يستطيع القارئ أن يتعرف إلى الإطار المعلن، وأسماء المطور والناشر، والمنصات والتصنيفات المسجلة، وأن يضع متوسط الجمهور في سياقه الصحيح. لكنه لا يستطيع من هذه الأدلة وحدها حسم جودة التنفيذ أو توازن الإدارة أو أثر القرارات، ولا تقييم الصورة والصوت والسرد. الفصل بين ما تسجله الفهارس وما يثبته النقد ضروري هنا: الأول يرسم ملامح تعريفية، والثاني غائب عن المادة المتاحة، فلا ينبغي ملء الفراغ بتخمينات.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
+        "pros": [
+          "يصف RAWG فرضية محددة تجمع إدارة فريق من الأبطال وإرسالهم إلى حالات طوارئ.",
+          "يتضمن الوصف عناصر سياقية معلنة هي سياسات المكتب والعلاقات الشخصية ومسعى الشخصية إلى أن تصبح بطلاً.",
+          "يعرض RAWG متوسطاً جماهيرياً موثقاً قدره 4.4 من 5 مع ذكر عدد الأصوات: 252.",
+          "تسجل بطاقة الفهرسة المطور والناشر والمنصات وتاريخ الإصدار، ما يوفر معلومات تعريفية محددة."
+        ],
+        "cons": [
+          "لا يتضمن ملف البحث أي مراجعات مستقلة أو ناشرين نقديين يمكن الاستناد إلى آرائهم.",
+          "لا يقدم ملف الأدلة مصدراً رسمياً مجمّعاً يتيح التحقق من تفاصيل التنفيذ أو مقارنة المنتج بالوصف.",
+          "لا يوضح متوسط RAWG توزيع الأصوات أو أسباب التقييم، لذلك لا يحسم تباين آراء المشاركين.",
+          "الوسوم والبيانات الوصفية لا تكفي لإثبات جودة الصورة أو الصوت أو السرد أو توازن الأنظمة."
+        ],
+        "title": "Dispatch",
+        "type": "game",
+        "sourceId": "game:337273",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/dispatch-2",
+        "sourceRating": 4.4,
+        "sourceRatingScale": 5,
+        "sourceVoteCount": 252,
+        "sourceRatingCheckedAt": "2026-12-01T23:04:48.964Z",
+        "audienceScore": 8.8,
+        "releaseDate": "2025-10-22",
+        "poster": "https://media.rawg.io/media/games/2f6/2f6c45362818859574ac0e37edf3d3c4.jpg",
+        "backdrop": "https://media.rawg.io/media/games/2f6/2f6c45362818859574ac0e37edf3d3c4.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Strategy",
+          "Casual",
+          "Indie"
+        ],
+        "platforms": [
+          "Nintendo Switch",
+          "PlayStation 5",
+          "PC"
+        ],
+        "cast": [],
+        "crew": [],
+        "tags": [
+          "Action",
+          "Adventure",
+          "Strategy",
+          "Casual",
+          "Indie"
+        ],
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/dispatch-2",
+            "extract": "Dispatch is a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dispatch",
+            "extract": "Dispatch or dispatches may refer to: == Arts and entertainment == Dispatch (band), an American jam band Dispatch (EP), their 2011 extended-play release Dispatches (book), a 1977 book by Michael Herr about the Vietnam War Dispatch (video game), a 2025 video game developed by AdHoc Studio == Media == === Newspapers === ==== United States ==== Desert Dispatch, Barstow, California Cordele Dispatch, Georgia The Dispatch / The Rock Island Argus, daily newspaper of East Moline, Illinois Dispatch, which merged to form The Commercial Dispatch, Mississippi St. Louis Dispatch, which merged to form the St. Louis Post-Dispatch, daily newspaper of St. Louis, Missouri Hudson Dispatch, New Jersey New York Dispatch, New York, New York The Dispatch (Lexington), Lexington, North Carolina The Daily Dispatch, Henderson, North Carolina The Columbus Dispatch, daily newspaper of Columbus, Ohio Pittsburgh Dispatch, Pittsburgh, Pennsylvania The York Dispatch, York, Pennsylvania Dallas Dispatch, Texas Richmond Dispatch, which merged to form the Richmond Times-Dispatch, daily newspaper of Richmond, Virginia Dispatch, which merged to form The Herald-Dispatch, West Virginia ==== Elsewhere ==== The Dispatch (Jammu and Kashmir...",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — XBOX",
+            "url": "https://www.youtube.com/watch?v=6Oxrq__9JHc",
+            "extract": "Verified public, embeddable promotional trailer: Dispatch Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "6Oxrq__9JHc",
+        "youtubeVideoTitle": "Dispatch Launch Trailer",
+        "reviewMode": "audience"
+      },
+      "lastError": null,
+      "provider": "openai",
+      "tokens": 7345,
+      "editorialReview": {
+        "skipped": true,
+        "reason": "Gemini editorial review skipped: service temporarily unavailable (HTTP 503); local article validation remains required"
+      },
+      "articlePath": "src/content/reviews/game-dispatch-337273.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-dispatch-337273/"
     }
   },
   "providers": {},
@@ -6639,9 +7012,9 @@
       "tokens": 34942
     },
     "2026-12-01": {
-      "articles": 7,
-      "requests": 22,
-      "tokens": 53508
+      "articles": 8,
+      "requests": 25,
+      "tokens": 60853
     }
   },
   "history": [],
