@@ -121,6 +121,17 @@ const criticalSources = [
 ];
 const article = { title:"x", sourceId:"game:42", type:"game", body, verdict:"حكم نقدي", pros:["a","b","c"], cons:["a","b"], scores:{story:7,visuals:7,sound:7,pacing:7}, score:7, sources:[...evidence.sources,...criticalSources], youtubeVideoId:"AbCdEfGhI_1", youtubeVideoTitle:"Official Test Trailer" };
 assert.ok(validateArticle(article).words >= 650);
+const gameFeeds = buildReviewSearchFeeds("Dispatch","game");
+assert.ok(gameFeeds.some(feed=>feed.query.includes("site:ign.com")));
+assert.ok(gameFeeds.some(feed=>feed.query.includes("site:gamespot.com")));
+assert.ok(gameFeeds.some(feed=>feed.query.includes("site:eurogamer.net")));
+assert.ok(gameFeeds.some(feed=>feed.query.includes("site:pcgamer.com")));
+assert.ok(gameFeeds.every(feed=>feed.url.startsWith("https://")));
+const filmFeeds = buildReviewSearchFeeds("Example Film","movie");
+assert.ok(filmFeeds.some(feed=>feed.query.includes("site:variety.com")));
+assert.ok(filmFeeds.some(feed=>feed.query.includes("site:rogerebert.com")));
+const seriesFeeds = buildReviewSearchFeeds("Example Series","series");
+assert.ok(seriesFeeds.some(feed=>feed.query.includes("site:theguardian.com")));
 assert.throws(() => validateArticle({...article,body:body.replace("IGN","Unknown")}),/identify at least two independent critical publishers/);
 
 // Limited-evidence candidates must be rejected before any AI writing or publication.
