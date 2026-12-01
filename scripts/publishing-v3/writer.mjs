@@ -155,9 +155,11 @@ export async function writeArticle(evidence) {
     generation = { provider:retry.provider, tokens:(Number(first.tokens)||0)+(Number(retry.tokens)||0), requests:(Number(first.requests)||1)+(Number(retry.requests)||1) };
   }
 
-  let editorial = { skipped:true, reason:"Audience rating is source-attributed and must not receive an AI-generated editorial score." };
+  let editorial;
   try {
-    if (result.article.reviewMode !== "audience") editorial = await reviewArticle(result.article,evidence);
+    // Every publishable format receives the same factuality, usefulness and repetition audit.
+    // Audience mode is checked for attribution and evidence quality, never for an editorial score.
+    editorial = await reviewArticle(result.article,evidence);
   } catch (error) {
     error.requests = (Number(generation.requests)||1) + Math.max(1,Number(error.requests)||0);
     throw error;
