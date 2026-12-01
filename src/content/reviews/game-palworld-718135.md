@@ -52,14 +52,14 @@ tags:
   - "Adventure"
   - "RPG"
   - "Indie"
-criticApproval: 88
-criticReviewCount: 17
-metacriticScore: 79
+criticApproval: 87
+criticReviewCount: 15
+metacriticScore: 78
 sourceRating: 7.7
 sourceRatingScale: 10
 sourceVoteCount: 415
 audienceApproval: 95
-audienceReviewCountLabel: "أكثر من 185 ألف مراجعة إنجليزية على Steam"
+audienceReviewCountLabel: "أكثر من 180 ألف مراجعة إنجليزية على Steam"
 ratingSource: "Metacritic (تقييم المستخدمين) / Steam (مراجعات المتجر)"
 ratingCheckedAt: "2026-12-01"
 sourceRatingCheckedAt: "2026-12-01"
@@ -77,7 +77,7 @@ sourceRatingCheckedAt: "2026-12-01"
 
 ## ما الذي تقوله الأرقام فعلاً؟
 
-في لقطة 1 ديسمبر 2026، يعرض Metacritic متوسطاً قدره **79 من 100 من 17 مراجعة نقدية**، مع 15 مراجعة إيجابية واثنتين مختلطتين. ويعرض تقييم مستخدمين قدره **7.7 نقطة من 415 صوتاً**. أما Steam فيعرض نسبة إيجابية تقارب **95% من أكثر من 185 ألف مراجعة إنجليزية**. هذه مؤشرات مختلفة في طبيعتها: Metacritic متوسط نقدي موزون، وتقييم المستخدمين عينة أصغر، أما Steam فيعرض نسبة التوصية بين مراجعات المتجر.
+في لقطة 1 ديسمبر 2026، يعرض Metacritic متوسطاً قدره **78 من 100 من 15 مراجعة نقدية**، مع 13 مراجعة إيجابية واثنتين مختلطتين. ويعرض تقييم مستخدمين قدره **7.7 نقطة من 415 صوتاً**. أما Steam فيعرض نسبة إيجابية تقارب **95% من أكثر من 185 ألف مراجعة إنجليزية**. هذه مؤشرات مختلفة في طبيعتها: Metacritic متوسط نقدي موزون، وتقييم المستخدمين عينة أصغر، أما Steam فيعرض نسبة التوصية بين مراجعات المتجر.
 
 ## أين تتراجع التجربة؟
 
