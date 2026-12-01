@@ -10,6 +10,7 @@ reviewMode: review
 type: game
 date: 2026-11-15
 releaseDate: "2017-12-04"
+platforms: ["Android", "iOS"]
 poster: "https://images.igdb.com/igdb/image/upload/t_cover_big/co52c7.jpg"
 youtubeVideoId: "oq2Rz2I11l0"
 youtubeVideoTitle: "Free Fire Official Trailer"
@@ -38,7 +39,7 @@ genres:
   - "Battle Royale"
   - "Shooter"
 creator: "Garena"
-sourceName: "Garena / MMO Culture / Common Sense Media / Clubic"
+sourceName: "Garena Official / Sea Group / MMO Culture / Common Sense Media / Clubic"
 sourceId: "87622"
 sourceUrl: "https://ff.garena.com/en"
 aiGenerated: false
@@ -93,6 +94,6 @@ Free Fire تؤدي وظيفتها الأساسية جيداً: باتل رويا
 - [MMO Culture — Free Fire Game Review (2026)](https://mmoculture.com/reviews/free-fire-review/) — مراجعة حديثة تناقش دورة اللعب القصيرة، العروض الشرائية، السحب العشوائي، التكرار، المطابقة والدردشة.
 - [Common Sense Media — Garena Free Fire: Parents' Guide & App Review](https://www.commonsensemedia.org/app-reviews/garena-free-fire) — تقييم ملاءمة التطبيق ومخاطر الدردشة، مع ملاحظات حول شعور بعض اللاعبين بضغط الشراء.
 - [Clubic — Garena Free Fire](https://www.clubic.com/telecharger-fiche434398-garena-free-fire.html) — عرض محدث في سبتمبر 2026 لهيكل اللعبة وأوضاعها ونسخة MAX وتقييم المستخدمين.
-- [Garena Free Fire — Official Website](https://ff.garena.com/en) — مرجع رسمي لتحديد طبيعة اللعبة وتحديثاتها، وليس مصدراً مستقلاً للحكم النقدي.
+- [Garena — Official Launch](https://ff.garena.com/en/article/7/) — يؤكد إعلان الإطلاق الرسمي في 4 ديسمبر 2017 ويوجه اللاعبين إلى App Store وGoogle Play.\n- [Garena Free Fire — Official Website](https://ff.garena.com/en) — مرجع رسمي لتحديد طبيعة اللعبة وتحديثاتها، وليس مصدراً مستقلاً للحكم النقدي.\n\nتاريخ 4 ديسمبر 2017 في بيانات المقال هو تاريخ الإطلاق الرسمي كما أعلنته Garena. قد تعرض بعض قواعد البيانات الثانوية تاريخاً مختلفاً، لكن الإعلان الرسمي هو المرجع المعتمد هنا.
 
 > منهجية: تقييم تحريري بحثي للنسخة الحالية، لا يدّعي اختباراً مباشراً لكل جهاز أو كل تحديث. الدرجة لا تُستنتج من متوسط المستخدمين وحده، بل من وزن عناصر اللعب والعرض والصوت والاستدامة مع توضيح حدود الأدلة.
