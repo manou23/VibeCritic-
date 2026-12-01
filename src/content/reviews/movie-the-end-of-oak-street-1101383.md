@@ -59,9 +59,9 @@ tags:
 criticApproval: 86
 criticReviewCount: 351
 metacriticScore: 69
-sourceRating: 5.7
+sourceRating: 6.2
 sourceRatingScale: 10
-sourceVoteCount: 317
+sourceVoteCount: 106
 audienceApproval: 76
 audienceReviewCountLabel: "أكثر من 2,500 تقييم موثق على Rotten Tomatoes"
 ratingSource: "Rotten Tomatoes / Metacritic"
@@ -95,7 +95,7 @@ sourceRatingCheckedAt: "2026-12-01"
 
 ## استقبال النقاد والجمهور
 
-في لقطة 1 ديسمبر 2026، يعرض Rotten Tomatoes نسبة **86% من 351 مراجعة نقدية**، مع **76% من أكثر من 2,500 تقييم موثق للجمهور**. في المقابل، يعرض Metacritic متوسطاً قدره **69 من 100 من 52 مراجعة نقدية**، وتقييماً للمستخدمين قدره **5.7 نقطة من 317 صوتاً**. لا يوجد تعارض ضروري بين الرقمين: Rotten Tomatoes يقيس نسبة المراجعات الإيجابية، بينما Metacritic يحسب متوسطاً موزوناً للدرجات، ولذلك يمكن أن تكون نسبة الإعجاب مرتفعة مع بقاء المتوسط في نطاق «جيد» لا «ممتاز».
+في لقطة 1 ديسمبر 2026، يعرض Rotten Tomatoes نسبة **86% من 351 مراجعة نقدية**، مع **76% من أكثر من 2,500 تقييم موثق للجمهور**. في المقابل، يعرض Metacritic متوسطاً قدره **69 من 100 من 50 مراجعة نقدية**، وتقييماً للمستخدمين قدره **6.2 نقطة من 106 أصوات**. لا يوجد تعارض ضروري بين الرقمين: Rotten Tomatoes يقيس نسبة المراجعات الإيجابية، بينما Metacritic يحسب متوسطاً موزوناً للدرجات، ولذلك يمكن أن تكون نسبة الإعجاب مرتفعة مع بقاء المتوسط في نطاق «جيد» لا «ممتاز».
 
 تصف مراجعات RogerEbert.com وIndieWire الفيلم بأنه مغامرة شعبية ذات روح واضحة، بينما تمنح مراجعات أخرى وزناً أكبر لمحدودية الشخصيات ومألوفية بعض الحلول. هذا التباين هو سبب تجنب تقديمه كتحفة أو كفشل.
 
@@ -107,7 +107,7 @@ sourceRatingCheckedAt: "2026-12-01"
 
 - [Warner Bros. Pictures — Official Movie Site](https://www.endofoakstreet.com/): الملخص والطاقم وتفاصيل الإنتاج وتاريخ الإصدار الدولي.
 - [Rotten Tomatoes — The End of Oak Street](https://www.rottentomatoes.com/m/the_end_of_oak_street): مؤشرا النقاد والجمهور ومراجعات منشورة.
-- [Metacritic — Critic Reviews](https://www.metacritic.com/movie/the-end-of-oak-street/critic-reviews/): المتوسط وتوزيع 52 مراجعة نقدية.
+- [Metacritic — Critic Reviews](https://www.metacritic.com/movie/the-end-of-oak-street/critic-reviews/): المتوسط وتوزيع 50 مراجعة نقدية.
 - [RogerEbert.com — Review](https://www.rogerebert.com/reviews/the-end-of-oak-street-anne-hathaway-ewan-mcgregor-film-review-2026): قراءة إيجابية للبناء والهوية.
 - [IndieWire — Review](https://www.indiewire.com/criticism/movies/the-end-of-oak-street-dinosaur-movie-review-1235210068/): قراءة في روح المغامرة والحنين السينمائي.
 - [Time — Review and context](https://time.com/article/2026/08/10/the-end-of-oak-street-jurassic-park-comparison/): قراءة في المقارنة مع أفلام المخلوقات السابقة.
