@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-30T19:16:58.421Z",
+  "updatedAt": "2026-12-01T07:16:48.364Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5622,152 +5622,186 @@
         "popularity": 39.7564,
         "source": "TMDB"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-30T19:16:17.897Z",
-      "updatedAt": "2026-11-30T19:16:58.421Z",
+      "updatedAt": "2026-12-01T07:16:00.433Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Landman",
-        "type": "series",
-        "collectedAt": "2026-11-30T19:16:18.408Z",
-        "sourceId": "series:157741",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/tv/157741",
-        "overview": "Set in the proverbial boomtowns of West-Texas and a modern-day tale of fortune-seeking in the world of oil rigs, the series is an upstairs/downstairs story of roughnecks and wildcat billionaires that are fueling a boom so big it’s reshaping our climate, our economy and our geopolitics.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/tv/157741",
-            "extract": "Set in the proverbial boomtowns of West-Texas and a modern-day tale of fortune-seeking in the world of oil rigs, the series is an upstairs/downstairs story of roughnecks and wildcat billionaires that are fueling a boom so big it’s reshaping our climate, our economy and our geopolitics.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Landman",
-            "extract": "Landman may refer to:Landsman (rank), a defunct naval rating Landman, a person whose work is focused on mineral rights, to lands subject to oil (petroleum) and natural gas exploration, development and production Landman (surname) Landman , a television series created by Taylor Sheridan adapting the podcast Boomtown Landman, Kazakhstan, a rural locality",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Landman Official",
-            "url": "https://www.youtube.com/watch?v=mhzQawESdqg",
-            "extract": "Verified public, embeddable promotional trailer: Landman Season 2 Final Trailer | Paramount+",
-            "kind": "promotional"
-          }
-        ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 686 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "mhzQawESdqg",
-        "youtubeVideoTitle": "Landman Season 2 Final Trailer | Paramount+",
-        "youtubeChannel": "Landman Official",
-        "releaseDate": "2024-11-17",
-        "genres": [
-          "Drama"
-        ],
-        "platforms": [],
-        "cast": [
-          "Billy Bob Thornton",
-          "Demi Moore",
-          "Andy Garcia",
-          "Ali Larter",
-          "Jacob Lofland",
-          "Michelle Randolph",
-          "Paulina Chávez",
-          "Kayla Wallace"
-        ],
-        "crew": [],
-        "rating": 8.2,
-        "ratingScale": 10,
-        "votes": 686,
-        "poster": "https://image.tmdb.org/t/p/w780/hYthRgS1nvQkGILn9YmqsF8kSk6.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Landman: عالم نفطي واسع الطموح، لكن الأدلة المتاحة لا تكفي للحكم على إنجازه الدرامي",
-        "summary": "تضع Landman عالم النفط في غرب تكساس ضمن إطار درامي يربط البحث عن الثروة بحياة العاملين في الحقول وبنفوذ أصحاب رؤوس الأموال، مع أثر معلن يمتد إلى المناخ والاقتصاد والجغرافيا السياسية. هذه فرضية ذات مجال اجتماعي واقتصادي واضح، وتضم قائمة الممثلين أسماء بارزة، كما يوجد إعلان رسمي للموسم الثاني. لكن ملف الأدلة لا يقدّم ملخصات حلقات أو معلومات عن كتابة المسلسل وإخراجه وموسيقاه وإيقاعه، ولا مراجعات مستقلة كافية للتحقق من جودة التنفيذ. لذلك يميّز هذا التقييم بين ما تثبته البيانات وما لا تسمح باستنتاجه، ولا يتظاهر بأنه مشاهدة مباشرة أو حكم مكتمل على تجربة المسلسل.",
-        "verdict": "تملك Landman، وفق الوصف الموثق وحده، نقطة انطلاق درامية واعدة: عالم نفطي محدد، وتفاوت اجتماعي صريح بين العمال وأصحاب الثروة، ورهانات تتجاوز المكان إلى الاقتصاد والمناخ والسياسة. غير أن صلاحية الفكرة لا تثبت نجاح معالجتها، وملف الأدلة لا يتيح فحص الشخصيات أو الحلقات أو الصناعة الفنية، كما أن متوسط TMDB مؤشر جمهور لا يقوم مقام النقد المستقل. وعليه، فهذا حكم نهائي على حدود ما يمكن قوله بمسؤولية من الملف، لا ادعاء بأن المسلسل فشل أو نجح في عناصر لم توثقها المصادر. التوصية العملية هي اعتبار العمل خياراً محتملاً لمحبي الدراما الاجتماعية المرتبطة بصناعة النفط، مع مراجعة مصادر نقدية أو مشاهدة العمل قبل اتخاذ قرار مبني على تفاصيل التنفيذ.",
-        "body": "## مقدمة وسياق العمل\n\nتُعرّف قاعدة TMDB مسلسل Landman بأنه دراما تدور في مدن الازدهار النفطي في غرب تكساس، وتصفه بأنه حكاية «من الأعلى إلى الأسفل» تجمع عمال الحقول وأصحاب الثروات الذين يغذّون طفرة نفطية. وتضيف إلى هذا الإطار آثاراً معلنة على المناخ والاقتصاد والجغرافيا السياسية. هذه معلومات عن الفرضية والتقديم العام، وليست دليلاً على الكيفية التي تظهر بها تلك الآثار في الحلقات. بدأ المسلسل، بحسب البيانات، في 17 نوفمبر 2024، وتوجد مادة ترويجية رسمية بعنوان الإعلان الختامي للموسم الثاني على قناة Landman Official. لا يتضمن الملف ما يكفي لتأكيد تفاصيل مواسمه أو تلخيص أحداثه، لذا لا أتعامل مع الإعلان بوصفه بديلاً عن مشاهدة العمل. هذه مراجعة تحريرية لا تدّعي مشاهدة المسلسل، وتفصل بين المعطى الموثق وما يمكن استنتاجه منه.\n\n## الفكرة والقصة أو التجربة\n\nالعنصر الأكثر وضوحاً في المعلومات المتاحة هو اختيار النفط بوصفه محوراً يجمع المصالح الاقتصادية والعلاقات الطبقية والنتائج العامة. ويتيح وصف «من الأعلى إلى الأسفل» قراءة تعدد المواقع الاجتماعية في القصة: العمال من جهة، وأصحاب الثروات من جهة أخرى. أما القول إن هذا البناء ينجح في توزيع التعاطف، أو يقدّم رؤية متوازنة لصناعة النفط، فسيكون تجاوزاً للأدلة؛ إذ لا توجد تفاصيل عن أحداث بعينها أو عن الطريقة التي يعالج بها المسلسل أطراف هذا الصراع. ما يمكن تقييمه هو اتساع الفرضية: إنها لا تحصر الرهان في البحث عن المال، بل تربطه بتبعات أوسع. لكن الاتساع وحده لا يثبت عمق المعالجة، وقد يظل مجرد خلفية موضوعية ما لم تمنحه الكتابة حضوراً فعلياً، وهو أمر لا يثبته الملف.\n\n## السرد والشخصيات أو تصميم اللعب\n\nهذا مسلسل درامي، لا لعبة، ولذلك لا ينطبق عليه تقييم تصميم اللعب أو آلياته. أما السرد والشخصيات، فالمعلومات المتاحة لا تتجاوز التوصيف العام وقائمة الممثلين. يرد فيها بيلي بوب ثورنتون وديمي مور وآندي غارسيا وعلي لارتر، إلى جانب جاكوب لوفلاند وميشيل راندولف وبولينـا تشافيز وكايلا والاس. وجود هذه الأسماء حقيقة موثقة، لكنه لا يكشف أدوارهم أو طبيعة العلاقات بينهم أو مستوى أدائهم. ومن ثم لا يصح أن أنسب إلى شخصية بعينها تحولاً درامياً أو أن أصف حواراً أو أداءً لم يرد وصفه في المصادر. يمكن القول فقط إن اتساع القائمة يوحي بتعدد شخصيات محتمل، لا إنه يثبت نجاح بناء جماعي أو يمنح العمل قيمة تمثيلية محددة. الحكم على التماسك والتطور يتطلب معلومات عن الحلقات ومصادر نقدية تتناولها.\n\n## الإخراج والجوانب الفنية\n\nلا يحتوي ملف الأدلة على أسماء المخرجين أو كتّاب الحلقات أو تفاصيل الإنتاج، ولا على تحليلات مستقلة للصنعة الفنية. لذلك لا يمكن إصدار حكم موثوق على إدارة المشاهد، أو ضبط النبرة، أو كيفية تحويل خلفية الصناعة النفطية إلى دراما. كما لا يصلح الإعلان الرسمي، المعنون للموسم الثاني، دليلاً كافياً على جودة إخراج المسلسل كاملاً؛ فالمعلومات المسجلة تثبت وجود الإعلان وعنوانه وقناته فقط، ولا تقدم وصفاً لمحتواه. إن نسبة أسلوب بصري أو إيقاع إخراجي إلى العمل هنا ستكون تخميناً. هذه فجوة جوهرية في أساس أي مراجعة فنية، ولا ينبغي تمويهها بعبارات عامة عن الواقعية أو الضخامة. لذا يقتصر الحكم على أن الفكرة تهيئ مجالاً يسمح بتداخل المصالح الشخصية والصناعية، أما نجاح التنفيذ فغير محسوم في هذا الملف.\n\n## الصورة والهوية البصرية\n\nتتضمن البيانات رابطاً إلى ملصق العمل وصورة خلفية، لكنها لا تتضمن وصفاً موثقاً لعناصرهما أو تحليلاً للتصوير والألوان والديكورات. ووجود صورة ترويجية لا يسمح وحده بالحكم على لغة الصورة في الحلقات؛ كما لا تكفي تسمية غرب تكساس لاستنتاج أن المسلسل يقدم مواقع طبيعية أو منشآت نفطية بطريقة واقعية أو مميزة. من الممكن استنتاج أن البيئة النفطية مركز في الهوية المفهومية للعمل، لأن وصف TMDB يضع الحقول ومدن الازدهار في صلب الفرضية. لكنه استنتاج عن الموضوع لا عن الشكل. لذلك لا أمنح العمل فضلاً بصرياً محدداً ولا أسجل عليه عيباً في الصورة استناداً إلى ما لا نعرفه. يحتاج هذا المحور إلى مشاهدة أو وصف نقدي موثق، ولا يوفر الملف أياً منهما بصورة تسمح بتقييم فعلي.\n\n## الصوت والموسيقى والأداء\n\nلا يذكر الملف الموسيقى التصويرية أو تصميم الصوت أو أسماء مؤلفي الموسيقى، ولا يقدم وصفاً للأداء التمثيلي. قائمة الممثلين تثبت المشاركين المذكورين في بيانات TMDB، لكنها لا تبرهن على جودة الأداء أو تفاوت أدوارهم. كما لا يجوز استنتاج استخدام أصوات مواقع العمل أو موسيقى بعينها من موضوع المسلسل؛ فذلك قد يبدو مناسباً لبيئة النفط، لكنه يظل افتراضاً غير موثق. النتيجة النقدية هنا ليست أن الصوت ضعيف أو أن التمثيل قوي، بل أن الأدلة لا تتيح اختبار هذين الحكمين. وبما أن هذه العناصر قد تؤثر جوهرياً في الإحساس بالمكان وفي صدقية العلاقات، فإن غيابها يمنع اكتمال التقييم. ينبغي أن يظل هذا النقص ظاهراً في أي خلاصة أمينة بدلاً من ملئه بمديح أو انتقاد إنشائي.\n\n## الإيقاع والبناء وتنوع المحتوى\n\nلا يوفر الملف عدد الحلقات أو مددها أو ملخصاتها، ولا معلومات موثقة عن توزيع القصة بين الشخصيات أو امتدادها عبر المواسم. لذلك لا يمكن تقدير الإيقاع أو وصف حلقات بأنها بطيئة أو متسارعة، ولا الحكم على ما إذا كانت موضوعات العمل تتوازن أم تتزاحم. وجود إعلان رسمي للموسم الثاني يثبت أن هناك مادة ترويجية تحمل هذا العنوان، لكنه لا يكفي لإثبات مسار سردي ناجح أو استمرارية نوعية. في المقابل، تتيح الفرضية نفسها أكثر من مجال محتمل للدراما، من العمل النفطي إلى المال والآثار العامة، وهذه سعة موضوعية يمكن أن تفتح أبواباً متعددة. لكنها تظل إمكانية لا نتيجة مشاهدة. لذلك يكون الحكم المنضبط أن تنوع المحتوى غير قابل للتقييم من البيانات المتاحة، وأن الدرجة الخاصة بالإيقاع لا ينبغي فهمها كقياس موثق لجودة البناء.\n\n## نقاط القوة\n\nأبرز نقاط القوة التي يمكن إسنادها إلى الملف تتعلق بالتصميم المفهومي لا بنجاح التنفيذ. أولاً، يحدد العمل مكاناً وصناعة واضحين بدلاً من الاكتفاء بموضوع اجتماعي مجرد: مدن الازدهار النفطي في غرب تكساس. ثانياً، يضم وصفه منظوراً طبقياً معلناً يجمع العمال وأصحاب الثروات، ما يتيح إطاراً متعدد المواقع الاجتماعية. ثالثاً، تربط الفرضية الطفرة النفطية بتأثيرات مناخية واقتصادية وجيوسياسية، فتمنح موضوعها مجالاً أوسع من النزاع الفردي على المال. رابعاً، تسجل قاعدة البيانات مجموعة ممثلين تضم أسماء معروفة، وتؤكد البيانات وجود إعلان رسمي للموسم الثاني. هذه نقاط قوة في عرض المشروع وتحديد عالمه، لا براهين على أن السيناريو أو الأداء أو الإخراج قد حققها على الشاشة.\n\n## نقاط الضعف\n\nأهم التحفظات تخص نقص الأدلة، لا عيوباً مؤكدة في المسلسل. لا توجد في الملف تفاصيل كافية عن الحبكة الفعلية أو تطور الشخصيات، ولذلك يتعذر اختبار ما إذا كانت الطموحات الاجتماعية والاقتصادية تتحول إلى دراما مقنعة. كما تغيب أسماء الطاقم الإبداعي ومعلومات الإنتاج، فلا يمكن تقييم الإخراج والصورة والصوت أو نسب إنجاز فني إلى صانعي العمل. ولا تتوافر مراجعات مستقلة متعددة تسمح بمقارنة الآراء أو التحقق من أن وصف العمل الترويجي يوافق تجربة المشاهدة. أما متوسط TMDB البالغ 8.2 من 10، المستند إلى 686 صوتاً في البيانات المقدمة، فهو مؤشر جمهور ثانوي فحسب؛ لا يثبت جودة المحاور منفردة، ولا يحل محل حكم تحريري مستقل. هذه القيود تجعل أي حكم قطعي على مستوى العمل نفسه غير مسؤول.\n\n## لمن يناسب هذا العمل؟\n\nاستناداً إلى الفرضية الموثقة، قد يجذب المسلسل من يهتمون بالدراما الاجتماعية المرتبطة بالثروة والعمل والصناعات ذات الأثر العام، أو بمنظور يضع العاملين وأصحاب النفوذ ضمن العالم الدرامي نفسه. وقد يجد المهتمون بموضوع النفط في غرب تكساس سبباً أولياً لاستكشافه، لأن المكان والصناعة جزء معلن من تقديمه. لكن هذه توصية مشروطة بالفكرة، لا بضمان أن المعالجة عميقة أو متوازنة؛ فالملف لا يقدم ما يكفي للحكم على ذلك. من يبحث عن إثباتات حول أداء الممثلين أو مستوى الكتابة أو الإيقاع، ينبغي أن يرجع إلى مراجعات مستقلة مفصلة أو يشاهد العمل، لا أن يعتمد على الملخص التسويقي وحده. ولا توجد بيانات عن المنصات ضمن الملف، لذلك لا أقدم توصية مشاهدة مرتبطة بخدمة محددة.\n\n## الحكم النهائي\n\nتقدم Landman فرضية محددة ذات رهانات اجتماعية واقتصادية واسعة، وقائمة ممثلين بارزة، ومادة ترويجية رسمية للموسم الثاني؛ وهذه عناصر تجعلها جديرة بالاهتمام الأولي لدى جمهور الدراما المرتبطة بعالم النفط والمال. لكن الملف المتاح لا يتيح الفصل بين طموح الفكرة ونجاح تنفيذها، ولا يدعم حكماً فنياً متكاملاً على القصة أو الصورة أو الصوت أو الإيقاع. لهذا فالحكم النهائي هنا هو أن العمل واعد من حيث الإطار المعلن، بينما تبقى جودته الدرامية غير محسومة بالأدلة المقدمة. لا أزعم أن هذه مراجعة مشاهدة مباشرة، ولا أوصي به بوصفه إنجازاً مؤكداً؛ أوصي به كخيار محتمل مع التحقق من مصادر نقدية مستقلة قبل اتخاذ حكم نهائي على التجربة.",
-        "scores": {
-          "story": 6,
-          "visuals": 6,
-          "sound": 6,
-          "pacing": 6
-        },
-        "pros": [
-          "فرضية موثقة تضع النفط ومدن الازدهار في غرب تكساس في مركز العمل.",
-          "إطار معلن يجمع العمال وأصحاب الثروات، بما يتيح منظوراً اجتماعياً متعدد المواقع.",
-          "ربط موضوع الطفرة النفطية بتبعات مناخية واقتصادية وجيوسياسية في وصف TMDB.",
-          "تضم قائمة الممثلين المسجلة بيلي بوب ثورنتون وديمي مور وآندي غارسيا وعلي لارتر، مع وجود إعلان رسمي للموسم الثاني."
-        ],
-        "cons": [
-          "لا تتوفر تفاصيل موثقة عن تطور الحبكة أو الشخصيات تكفي للحكم على نجاح السرد.",
-          "غياب معلومات الطاقم الإبداعي والتحليلات الفنية يمنع تقييم الإخراج والصورة والصوت والأداء.",
-          "لا يتيح الملف بيانات كافية عن بنية الحلقات أو مددها لتقييم الإيقاع وتنوع المحتوى.",
-          "المصادر النقدية المستقلة غير كافية؛ ومتوسط TMDB مؤشر جمهور ثانوي لا يعوض هذا النقص."
-        ],
-        "title": "Landman",
-        "type": "series",
-        "sourceId": "series:157741",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/tv/157741",
-        "sourceRating": 8.2,
-        "sourceRatingScale": 10,
-        "sourceVoteCount": 686,
-        "sourceRatingCheckedAt": "2026-11-30T19:16:18.408Z",
-        "audienceScore": 8.2,
-        "releaseDate": "2024-11-17",
-        "poster": "https://image.tmdb.org/t/p/w780/hYthRgS1nvQkGILn9YmqsF8kSk6.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg",
-        "genres": [
-          "Drama"
-        ],
-        "platforms": [],
-        "cast": [
-          "Billy Bob Thornton",
-          "Demi Moore",
-          "Andy Garcia",
-          "Ali Larter",
-          "Jacob Lofland",
-          "Michelle Randolph",
-          "Paulina Chávez",
-          "Kayla Wallace"
-        ],
-        "crew": [],
-        "tags": [
-          "Drama"
-        ],
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/tv/157741",
-            "extract": "Set in the proverbial boomtowns of West-Texas and a modern-day tale of fortune-seeking in the world of oil rigs, the series is an upstairs/downstairs story of roughnecks and wildcat billionaires that are fueling a boom so big it’s reshaping our climate, our economy and our geopolitics.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Landman",
-            "extract": "Landman may refer to:Landsman (rank), a defunct naval rating Landman, a person whose work is focused on mineral rights, to lands subject to oil (petroleum) and natural gas exploration, development and production Landman (surname) Landman , a television series created by Taylor Sheridan adapting the podcast Boomtown Landman, Kazakhstan, a rural locality",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Landman Official",
-            "url": "https://www.youtube.com/watch?v=mhzQawESdqg",
-            "extract": "Verified public, embeddable promotional trailer: Landman Season 2 Final Trailer | Paramount+",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "mhzQawESdqg",
-        "youtubeVideoTitle": "Landman Season 2 Final Trailer | Paramount+",
-        "reviewMode": "review",
-        "score": 6
-      },
+      "article": null,
       "lastError": null,
       "provider": "openai",
       "tokens": 5689,
       "articlePath": "src/content/reviews/series-landman-157741.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/series-landman-157741/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/series-landman-157741/",
+      "publishedAt": "2026-12-01T07:16:00.433Z"
+    },
+    "movie:1255833": {
+      "key": "movie:1255833",
+      "type": "movie",
+      "id": "1255833",
+      "title": "Whalefall",
+      "item": {
+        "type": "movie",
+        "id": "1255833",
+        "name": "Whalefall",
+        "date": "2026-10-14",
+        "preview": false,
+        "popularity": 71.2474,
+        "source": "TMDB"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T07:16:04.137Z",
+      "updatedAt": "2026-12-01T07:16:48.363Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Whalefall",
+        "type": "movie",
+        "collectedAt": "2026-12-01T07:16:04.640Z",
+        "sourceId": "movie:1255833",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1255833",
+        "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1255833",
+            "extract": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Whale_fall",
+            "extract": "A whale fall occurs when the carcass of a whale has fallen onto the ocean floor, typically at a depth greater than 1,000 m (3,300 ft), putting them in the bathyal or abyssal zones. On the sea floor, these carcasses can create complex localized ecosystems that supply sustenance to deep-sea organisms for decades. In some circumstances, particularly in cases with lower water temperatures, they can be found at much shallower depths, with at least one natural instance recorded at 150 m and multiple experimental instances in the range of 30–382 m (100–1,300 ft). Whale falls were first observed in the late 1970s with the development of deep-sea robotic exploration. Since then, several natural and experimental whale falls have been monitored through the use of observations from submersibles and remotely operated underwater vehicles (ROVs) in order to understand patterns of ecological succession on the deep seafloor.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — 20th Century Studios Malaysia",
+            "url": "https://www.youtube.com/watch?v=JVlKXxwHqYM",
+            "extract": "Verified public, embeddable promotional trailer: Whalefall | Official Trailer | In Cinemas 15 October",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 168 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "JVlKXxwHqYM",
+        "youtubeVideoTitle": "Whalefall | Official Trailer | In Cinemas 15 October",
+        "youtubeChannel": "20th Century Studios Malaysia",
+        "releaseDate": "2026-10-14",
+        "genres": [
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Austin Abrams",
+          "Josh Brolin",
+          "Elisabeth Shue",
+          "John Ortiz",
+          "Jane Levy",
+          "Emily Rudd",
+          "Kamy D. Bruder",
+          "Mark Meloro Jr."
+        ],
+        "crew": [
+          "Brian Duffield"
+        ],
+        "rating": 6.607,
+        "ratingScale": 10,
+        "votes": 168,
+        "poster": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg"
+      },
+      "sections": [],
+      "article": {
+        "headline": "Whalefall: فرضية نجاة مشحونة، لكن الأدلة المتاحة لا تكشف كيف تحولت إلى فيلم",
+        "summary": "تضعنا خلاصة Whalefall أمام فكرة إثارة واضحة: جاي غاردينر، بعد وفاة والده، يغوص قبالة ساحل كاليفورنيا الأوسط بحثاً عن رفاته، ثم يجد نفسه داخل بطن حوت عنبر ومعه ساعة واحدة من الأكسجين. ويقترح الملخص أن دروس الأب قد تكون مفتاح النجاة، ما يمنح صراع البقاء بُعداً عائلياً ونفسياً يتجاوز الخطر الجسدي. هذه نقطة انطلاق واعدة على مستوى الفكرة، لكنها لا تكفي وحدها للحكم على نجاح السرد أو الصورة أو الموسيقى أو الإيقاع. لذلك تأتي هذه المراجعة حكماً تحريرياً محدوداً بما تثبته البيانات الرسمية المتاحة، لا ادعاءً بمشاهدة الفيلم؛ أما متوسط TMDB البالغ 6.607 من 10، المبني على 168 صوتاً، فيظل مؤشراً جماهيرياً ثانوياً لا بديلاً عن التقييم النقدي.",
+        "verdict": "يمتلك Whalefall نواة إثارة يسهل فهم رهاناتها: بطل محاصر، مهلة أكسجين محدودة، وماضٍ عائلي قد يصبح أداة عملية للنجاة. وإضافة البحث عن رفات الأب تجعل الفرضية أكثر تحديداً من مجرد مواجهة جسدية مع حيوان ضخم. لكن ملف الأدلة لا يتضمن سوى خلاصة قصصية وبيانات تعريفية وإشارة إلى وجود إعلان رسمي؛ ولا يقدم معلومات موثقة كافية عن تنفيذ الحبكة أو التمثيل أو الصورة أو الصوت أو الإيقاع. لذلك لا يصح تحويل جاذبية الفكرة إلى مديح لفيلم كامل، ولا اختلاق عيوب إنتاجية لمجرد استكمال مراجعة تقليدية. الحكم هنا إيجابي بحذر تجاه أساس الحكاية، ومتحفظ تجاه حصيلتها السينمائية. قد يناسب العمل محبي إثارة النجاة والرهانات المحدودة زمنياً، لكن التوصية تظل مشروطة بقبول أن المعلومات المتاحة لا تسمح بتأكيد جودة التجربة الفعلية.",
+        "body": "## مقدمة وسياق العمل\nتعرّف البيانات المتاحة Whalefall بوصفه فيلماً من نوع الإثارة، بتاريخ إصدار 14 أكتوبر 2026، وتورد له ملخصاً مركزياً لا يتجاوز جوهر محنته. كما تسجل أسماء ممثلين منهم أوستن أبرامز وجوش برولين وإليزابيث شو، وتذكر براين دافيلد ضمن قائمة الطاقم من دون تحديد صفته في البيانات المقدمة. ويوجد إعلان رسمي بعنوان «Whalefall | Official Trailer | In Cinemas 15 October» على قناة 20th Century Studios Malaysia. وجود الإعلان يثبت توفر مادة ترويجية رسمية، لكنه لا يجعل تفاصيل محتواه البصري أو الصوتي معلومة هنا؛ لذلك لا أتعامل معه كما لو أنني شاهدته، ولا أنسب إليه لقطات أو أداءات بعينها. هذه مراجعة تحريرية نهائية بالقدر الذي تسمح به الوثائق، لا شهادة مشاهدة مباشرة ولا ادعاء بأن المصادر تكفي لتقييم كل عناصر الفيلم. والفارق مهم: يمكن تحليل تصميم الفكرة المعلن، لكن لا يمكن الجزم بفاعلية تنفيذ لم ترد عنه أدلة.\n\n## الفكرة والقصة أو التجربة\nتقوم الحكاية، وفق ملخص TMDB، على جاي غاردينر الذي يذهب للغوص قبالة الساحل الأوسط لكاليفورنيا بحثاً عن رفات والده بعد وفاته، ثم يبتلعه حوت عنبر ضخم. يضع الملخص أمامه ساعة واحدة من الأكسجين، ويصل بين فرص النجاة والدروس التي تلقاها من الأب. هذه العناصر تمنح الفرضية أكثر من مصدر للتوتر: خطر مادي محدد، ووقت ينفد، وعلاقة عائلية تبدو متصلة بسبب الرحلة نفسها وبما قد يحتاجه الابن للخروج. ومن هنا تنشأ إمكانية قراءة الصراع باعتباره اختباراً لما يبقى من أثر الأب، لا مجرد حساب للهواء المتبقي. لكن هذا استنتاج من صياغة الملخص، لا معلومة عن الطريقة التي يطور بها الفيلم تلك العلاقة. ولا نعرف من الأدلة ما طبيعة الدروس، أو كيف توظفها الحكاية، أو ما إذا كان البحث عن الرفات يحمل منعطفات إضافية. كما أن الخلفية الموسوعية عن سقوط الحيتان تشرح ظاهرة بيئية مختلفة، ولا تثبت أن الفيلم يتناولها؛ فلا يصح استنتاج مسار قصصي أو علمي منها.\n\n## السرد والشخصيات أو تصميم اللعب\nلأنه فيلم، فالمعيار هنا هو السرد والشخصيات لا تصميم اللعب. الملخص يحدد جاي بوصفه محور الحكاية، ويمنح الأب حضوراً مؤثراً رغم أن البحث يدور حول رفاته؛ وتنبع قيمة هذا الاختيار المحتملة من جعل الماضي ذا صلة مباشرة بمشكلة الحاضر. إنه رابط درامي قابل لأن يوازن بين البقاء والتحول الشخصي، شرط أن تُمنح العلاقة تفاصيل تتجاوز العبارة العامة عن «الدروس». لا تقدم المواد المتاحة أسماء شخصيات أخرى مرتبطة بأدوار محددة، ولا تصف الحوارات أو مسارات الشخصيات أو طبيعة حضور أفراد طاقم التمثيل المذكورين. لذلك لا يمكن الحكم على عمق جاي، أو على تطور علاقته بوالده، أو على أداء أبرامز وبرولين وشو، ولا حتى تحديد مقدار ظهورهم. العدد المعروف للأسماء لا يساوي تعدد وجهات النظر داخل الفيلم. نقدياً، تظل الفكرة السردية واعدة، لكن تقييم كتابتها يظل معلقاً على تفاصيل غير موجودة في ملف الأدلة.\n\n## الإخراج والجوانب الفنية\nلا يتضمن الملف معلومات عن أسلوب الإخراج أو التصوير أو المونتاج أو المؤثرات أو ظروف الإنتاج، كما لا يحدد دور براين دافيلد في قائمة الطاقم. وبناء على ذلك، لا يصح وصف الإخراج بأنه متماسك أو مرتبك، ولا نسبة قرارات فنية إليه من دون مصدر. ما يمكن قوله هو أن الفرضية تضع تحدياً فنياً واضحاً على مستوى المفهوم: نقل مكان مغلق وخطر جسدي مستمر إلى تجربة سينمائية قابلة للتطور، بدلاً من أن تصبح الفكرة وحدها بديلاً عن البناء. هذا معيار نقدي مستخلص من طبيعة الملخص، وليس تقريراً عن نتيجة الفيلم. ولا نملك مادة موثقة تكشف كيف عولج هذا التحدي أو ما إذا كان العمل يعتمد على المؤثرات العملية أو الرقمية. لذلك فإن أي مدح أو انتقاد محدد للتنفيذ الفني سيتجاوز الأدلة. وأفضل حكم مسؤول هنا هو إبقاء الإخراج في خانة غير المحسوم، لا ملء النقص بعبارات تقدير عامة توحي بمعرفة غير متاحة.\n\n## الصورة والهوية البصرية\nالمتاح في الملف صورة ملصق وخلفية تعريفية، إلى جانب الإشارة إلى إعلان رسمي، لكن هذه المعلومات لا تكفي لتقييم التصوير السينمائي أو تصميم المكان أو الألوان أو حركة الكاميرا. ولا يتضمن وصف الإعلان، سوى عنوانه وكونه ترويجياً، تفصيلاً لمشاهده. لذلك لا أستنتج من موضوع الحوت أن الفيلم يقدم صوراً مظلمة أو مشاهد تحت الماء بعينها، ولا أصف المؤثرات أو مستوى إظهار الحوت. يمكن فقط تحديد سؤال بصري تفرضه الحبكة كما وردت: كيف سيوضح العمل ضيق الحيز والخطر والمهلة من دون أن يفقد المتلقي وضوحه؟ هذا سؤال عن متطلبات الفكرة، لا إجابة عن جودتها. أما خلفية الملصق أو صورته فلا تثبت وحدها هوية بصرية متكاملة على امتداد الفيلم. وعليه، فإن محور الصورة لا ينال حكماً فنياً إيجابياً أو سلبياً من هذه المواد؛ نقص الوصف هنا حد للمراجعة لا عيب مثبت في الفيلم.\n\n## الصوت والموسيقى والأداء\nلا تحتوي الأدلة على معلومات عن الموسيقى أو تصميم الصوت أو الحوار، ولذلك لا توجد قاعدة موثوقة للحديث عن أثر الصمت أو الضجيج أو الأداء الصوتي في مشاهد الخطر. كما أن قائمة الممثلين لا تتيح تقييم أدائهم، ولا تحدد أي مشهد أو دور يتسنى الاستناد إليه. يمكن افتراض أن وجود خطر جسدي ومهلة زمنية يجعل الصوت مجالاً مهماً لبناء التوتر، لكن أهمية العنصر في هذا النوع لا تثبت نجاحه في هذا الفيلم. والتمييز بين الاثنين ضروري حتى لا يتحول وصف ما يتطلبه العمل إلى ادعاء بأن العمل حققه. كذلك لا نملك بيانات عن اللغة أو الموسيقى أو التسجيل أو المزج. لهذا يبقى محور الصوت والأداء غير قابل للحسم من ملف الأدلة الحالي، بدلاً من اختلاق إشادة أو ملاحظة سلبية لا تسندها مادة محددة.\n\n## الإيقاع والبناء وتنوع المحتوى\nتمنح مهلة الأكسجين، بحسب الملخص، القصة ساعة واحدة داخل عالم الحكاية، وهي أداة واضحة لتحديد الرهان وتوليد ضغط زمني. لكن وجود حد زمني في الفكرة لا يكشف وحده عن إيقاع الفيلم: لا نعرف المدة الفعلية، أو طريقة توزيع الأحداث، أو مقدار العودة إلى الماضي، أو ما إذا كان البناء يتنوع بين الخطر الجسدي والعلاقة العائلية. ويمكن أن تتيح دروس الأب صلة بين الماضي ومطالب اللحظة الراهنة، غير أن ذلك يظل احتمالاً مستنداً إلى صياغة الملخص، لا وصفاً لمشاهد أو انتقالات مثبتة. لا يقدم ملف الأدلة معلومات عن عدد المواقع أو بنية الفصول أو التطورات التي ترفع التوتر، ولذلك لا يصح وصف الفيلم بالمشدود أو المترهل. نقدياً، تبدو الفرضية ذات محرك درامي واضح، لكن جودة تنظيم هذا المحرك وتنوعه هما بالضبط ما لا يمكن إثباته هنا. وهذه فجوة أساسية تمنع تحويل الوعد الإيقاعي إلى حكم على التجربة المكتملة.\n\n## نقاط القوة\nتتمثل أبرز نقاط القوة التي يمكن إثباتها في تصميم الفكرة المعلن، لا في تفاصيل تنفيذ لم توثقها المصادر. أولاً، يضع الملخص محنة محددة بوضوح: غواص داخل حوت عنبر، ووقت أكسجين محدود. ثانياً، يربط رحلة جاي بهدف شخصي واضح هو البحث عن رفات والده، بما يضيف سبباً عاطفياً إلى الخطر. ثالثاً، تقترح الإشارة إلى دروس الأب أن الماضي قد يؤدي وظيفة داخل الصراع، بدلاً من أن يكون خلفية منفصلة تماماً عنه. رابعاً، تتيح قائمة الممثلين للمهتم معرفة عدد من الأسماء المرتبطة بالعمل، بينما يثبت وجود إعلان رسمي أن للشركة مادة ترويجية منشورة. هذه نقاط تخص المعطيات المتاحة والفرضية المعلنة؛ ولا تعني حكماً مسبقاً بنجاح الأداء أو الإعلان أو النتيجة الفنية.\n\n## نقاط الضعف\nأهم مواطن التحفظ تتعلق بما لا تسمح الأدلة بتقييمه، لا بادعاء وجود عيوب مشاهدة. أولاً، لا نملك وصفاً موثقاً لتطور الحبكة، ولذلك يظل نجاح العلاقة بين الحزن والبقاء غير محسوم. ثانياً، لا تتوفر مادة كافية لتقييم التصوير والمؤثرات والهوية البصرية، رغم مركزية ظرف مكاني استثنائي في الفرضية. ثالثاً، غياب المعلومات عن الموسيقى والصوت والأداء يمنع الحكم على الوسائل التي قد تحمل التوتر. رابعاً، لا تبيّن البيانات أدوار معظم الأسماء المدرجة أو طبيعة مساهمة براين دافيلد، ما يحد من تحليل الصنعة والشخصيات. هذه قيود في ملف المراجعة، ولا يصح تقديمها على أنها أخطاء في الفيلم نفسه. أما متوسط TMDB البالغ 6.607 من 10، المستند إلى 168 صوتاً، فهو مؤشر استقبال جماهيري ثانوي فحسب؛ لا يشرح عناصر النجاح أو الإخفاق ولا يحل محل التقييم التحريري.\n\n## لمن يناسب هذا العمل؟\nعلى مستوى الفكرة المعلنة، قد يجذب Whalefall من يفضلون قصص النجاة ذات الرهان الزمني الواضح، أو الحكايات التي تضع علاقة عائلية في قلب ظرف مادي ضاغط. كما قد يثير فضول من تستوقفهم فرضية محنة داخل حيوان بحري، مع الانتباه إلى أن المصادر لا تثبت شكل تصويرها أو مقدار حضورها على الشاشة. أما من يبحث عن حكم تفصيلي على جودة التمثيل أو الصورة أو الصوت، فلن يجد في ملف الأدلة أساساً كافياً لاتخاذ قرار مطمئن. لا أستطيع أن أوصي به بوصفه تجربة ناجحة مؤكدة؛ التوصية المنصفة هي اعتباره خياراً محتملاً لمحبي الفرضية، مع مراجعة مواد مشاهدة أو نقد مستقل موثوق قبل تكوين توقعات أقوى. هذا التفريق يحفظ جاذبية الفكرة من جهة، ولا يحولها إلى ضمان لجودة الفيلم من جهة أخرى.\n\n## الحكم النهائي\nيملك Whalefall أساساً قصصياً قابلاً للإثارة: بحث عن الأب، مأزق بقاء محدد، ومهلة زمنية تمنح الصراع وضوحاً أولياً. كما أن جعل دروس الأب جزءاً من احتمال النجاة يفتح باباً لمعنى عاطفي لا توفره فرضية الخطر وحدها. لكن المتاح لا يثبت كيف تُكتب هذه العناصر أو تؤدى أو تُصوّر أو تُبنى إيقاعياً. لذلك يصدر الحكم النهائي هنا على الفكرة الموثقة، مع تحفظ صريح على الفيلم بوصفه تجربة مكتملة. درجة story تعكس تقديراً حذراً لقوة premise لا جودة السيناريو النهائي؛ أما درجات الصورة والصوت والإيقاع فهي قيم محايدة اضطرارية لعدم وجود أدلة تكفي لتقديرها، وليست ادعاءً بأن تلك الجوانب متوسطة فعلاً. هذا حكم أقل حسماً مما تتطلبه مراجعة مشاهدة، لكنه الأكثر أمانة للمعلومات المتاحة.",
+        "scores": {
+          "story": 6.5,
+          "visuals": 5,
+          "sound": 5,
+          "pacing": 5
+        },
+        "pros": [
+          "فرضية نجاة ذات رهان واضح: جاي محاصر داخل حوت عنبر مع ساعة واحدة من الأكسجين وفق الملخص.",
+          "البحث عن رفات الأب يمنح رحلة الغوص دافعاً شخصياً يتجاوز الخطر الجسدي.",
+          "ربط دروس الأب باحتمال النجاة يفتح مجالاً لدمج الصراع العائلي في محنة البقاء.",
+          "تتوفر قائمة رسمية بأسماء من طاقم التمثيل، وإعلان ترويجي منشور على قناة 20th Century Studios Malaysia."
+        ],
+        "cons": [
+          "لا تتوفر أدلة موثقة كافية للحكم على تنفيذ الحبكة أو تطور الشخصيات.",
+          "المعلومات المتاحة لا تسمح بتقييم الصورة أو المؤثرات أو الهوية البصرية.",
+          "لا توجد تفاصيل موثوقة عن الموسيقى أو تصميم الصوت أو أداء الممثلين.",
+          "المصادر لا توضح أدوار معظم أفراد الطاقم أو مساهمة براين دافيلد المحددة."
+        ],
+        "title": "Whalefall",
+        "type": "movie",
+        "sourceId": "movie:1255833",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1255833",
+        "sourceRating": 6.607,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 168,
+        "sourceRatingCheckedAt": "2026-12-01T07:16:04.640Z",
+        "audienceScore": 6.6,
+        "releaseDate": "2026-10-14",
+        "poster": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+        "genres": [
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Austin Abrams",
+          "Josh Brolin",
+          "Elisabeth Shue",
+          "John Ortiz",
+          "Jane Levy",
+          "Emily Rudd",
+          "Kamy D. Bruder",
+          "Mark Meloro Jr."
+        ],
+        "crew": [
+          "Brian Duffield"
+        ],
+        "tags": [
+          "Thriller"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1255833",
+            "extract": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Whale_fall",
+            "extract": "A whale fall occurs when the carcass of a whale has fallen onto the ocean floor, typically at a depth greater than 1,000 m (3,300 ft), putting them in the bathyal or abyssal zones. On the sea floor, these carcasses can create complex localized ecosystems that supply sustenance to deep-sea organisms for decades. In some circumstances, particularly in cases with lower water temperatures, they can be found at much shallower depths, with at least one natural instance recorded at 150 m and multiple experimental instances in the range of 30–382 m (100–1,300 ft). Whale falls were first observed in the late 1970s with the development of deep-sea robotic exploration. Since then, several natural and experimental whale falls have been monitored through the use of observations from submersibles and remotely operated underwater vehicles (ROVs) in order to understand patterns of ecological succession on the deep seafloor.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — 20th Century Studios Malaysia",
+            "url": "https://www.youtube.com/watch?v=JVlKXxwHqYM",
+            "extract": "Verified public, embeddable promotional trailer: Whalefall | Official Trailer | In Cinemas 15 October",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "JVlKXxwHqYM",
+        "youtubeVideoTitle": "Whalefall | Official Trailer | In Cinemas 15 October",
+        "reviewMode": "review",
+        "score": 5.5
+      },
+      "lastError": null,
+      "provider": "openai",
+      "tokens": 6227,
+      "articlePath": "src/content/reviews/movie-whalefall-1255833.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-whalefall-1255833/"
     }
   },
   "providers": {},
@@ -5831,6 +5865,11 @@
       "articles": 6,
       "requests": 12,
       "tokens": 34942
+    },
+    "2026-12-01": {
+      "articles": 1,
+      "requests": 2,
+      "tokens": 6227
     }
   },
   "history": [],
