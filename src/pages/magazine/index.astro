@@ -4,7 +4,7 @@ import MagazineNav from '../../components/MagazineNav.astro';
 import ReviewCard from '../../components/ReviewCard.astro';
 import { getCollection } from 'astro:content';
 import { url } from '../../consts';
-const reviews=(await getCollection('reviews')).sort((a,b)=>(b.data.publishedAt??b.data.date).valueOf()-(a.data.publishedAt??a.data.date).valueOf());
+const reviews=(await getCollection('reviews')).filter(review=>['review','audience'].includes(review.data.reviewMode??'review')).sort((a,b)=>(b.data.publishedAt??b.data.date).valueOf()-(a.data.publishedAt??a.data.date).valueOf());
 const latest=reviews.slice(0,6);
 ---
 <Base title="المجلة" description="مساحة VibeCritic للترشيحات والقوائم والقراءات التحريرية في عالم الأفلام والمسلسلات والألعاب.">
@@ -15,7 +15,7 @@ const latest=reviews.slice(0,6);
  <p>أفكار واختيارات تساعدك على اكتشاف عملك القادم؛ من ترشيحات المشاهدة واللعب إلى القوائم والقراءات التحريرية.</p>
 </section>
 <section class="wrap catalog-section">
- <div class="catalog-heading"><div><p class="catalog-eyebrow">FRESH FROM VIBECRITIC</p><h2>أحدث المراجعات</h2><p>اكتشف أحدث ما أضيف إلى مكتبة الموقع.</p></div><a class="catalog-more" href={url('catalog/')}>كل المكتبة ←</a></div>
+ <div class="catalog-heading"><div><p class="catalog-eyebrow">FRESH FROM VIBECRITIC</p><h2>أحدث المراجعات</h2><p>اكتشف أحدث المراجعات المكتملة، مع فصل القراءات الاستباقية والمواد محدودة الأدلة عن التقييمات النهائية.</p></div><a class="catalog-more" href={url('catalog/')}>كل المكتبة ←</a></div>
  {latest.length>0?<div class="catalog-rail">{latest.map(review=><ReviewCard review={review}/>)}</div>:<div class="catalog-empty">سيظهر المحتوى هنا عند نشر مراجعات جديدة.</div>}
 </section>
 <style>
