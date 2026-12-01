@@ -54,14 +54,16 @@ assert.equal(hasIndependentReviewEvidence([{...editorialEvidence[0],extract:"too
 const gameFeeds = buildReviewSearchFeeds("Example Game","game");
 const movieFeeds = buildReviewSearchFeeds("Example Film","movie");
 const seriesFeeds = buildReviewSearchFeeds("Example Series","series");
-assert.equal(gameFeeds.length,5);
-assert.equal(new Set(gameFeeds.map(feed=>feed.provider)).size,2);
-assert.ok(gameFeeds.filter(feed=>feed.provider==="Google News").length===3);
-assert.ok(gameFeeds.filter(feed=>feed.provider==="Bing News").length===2);
-assert.ok(gameFeeds.every(feed=>feed.url.startsWith("https://")));
-assert.ok(gameFeeds.some(feed=>feed.query.includes("video game critic review")));
-assert.ok(movieFeeds.every(feed=>feed.query.includes("film")));
-assert.ok(seriesFeeds.every(feed=>feed.query.includes("TV series")));
+assert.equal(gameFeeds.length,16);
+assert.equal(movieFeeds.length,17);
+assert.equal(seriesFeeds.length,17);
+assert.equal(new Set(gameFeeds.map(feed=>feed.provider)).size,13);
+assert.ok(gameFeeds.slice(0,5).filter(feed=>feed.provider==="Google News").length===3);
+assert.ok(gameFeeds.slice(0,5).filter(feed=>feed.provider==="Bing News").length===2);
+assert.ok([...gameFeeds,...movieFeeds,...seriesFeeds].every(feed=>feed.url.startsWith("https://")));
+assert.ok(gameFeeds.slice(0,5).some(feed=>feed.query.includes("video game critic review")));
+assert.ok(movieFeeds.slice(0,5).every(feed=>feed.query.includes("film")));
+assert.ok(seriesFeeds.slice(0,5).every(feed=>feed.query.includes("TV series")));
 
 assert.throws(() => validateEvidence({...evidence,reviewReadiness:"review",overview:"A".repeat(100),sources:[{url:"https://rawg.io"},{url:"https://wikipedia.org"},{...editorialEvidence[0]}]}),/at least two independent critical publishers/);
 assert.equal(validateEvidence({...evidence,reviewReadiness:"review",overview:"A".repeat(100),sources:[{url:"https://rawg.io"},{url:"https://wikipedia.org"},{...editorialEvidence[0]},{...editorialEvidence[1]}]}),true);
@@ -121,17 +123,16 @@ const criticalSources = [
 ];
 const article = { title:"x", sourceId:"game:42", type:"game", body, verdict:"حكم نقدي", pros:["a","b","c"], cons:["a","b"], scores:{story:7,visuals:7,sound:7,pacing:7}, score:7, sources:[...evidence.sources,...criticalSources], youtubeVideoId:"AbCdEfGhI_1", youtubeVideoTitle:"Official Test Trailer" };
 assert.ok(validateArticle(article).words >= 650);
-const gameFeeds = buildReviewSearchFeeds("Dispatch","game");
-assert.ok(gameFeeds.some(feed=>feed.query.includes("site:ign.com")));
-assert.ok(gameFeeds.some(feed=>feed.query.includes("site:gamespot.com")));
-assert.ok(gameFeeds.some(feed=>feed.query.includes("site:eurogamer.net")));
-assert.ok(gameFeeds.some(feed=>feed.query.includes("site:pcgamer.com")));
-assert.ok(gameFeeds.every(feed=>feed.url.startsWith("https://")));
-const filmFeeds = buildReviewSearchFeeds("Example Film","movie");
-assert.ok(filmFeeds.some(feed=>feed.query.includes("site:variety.com")));
-assert.ok(filmFeeds.some(feed=>feed.query.includes("site:rogerebert.com")));
-const seriesFeeds = buildReviewSearchFeeds("Example Series","series");
-assert.ok(seriesFeeds.some(feed=>feed.query.includes("site:theguardian.com")));
+const targetedGameFeeds = buildReviewSearchFeeds("Dispatch","game");
+assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:ign.com")));
+assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:gamespot.com")));
+assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:eurogamer.net")));
+assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:pcgamer.com")));
+const targetedFilmFeeds = buildReviewSearchFeeds("Example Film","movie");
+assert.ok(targetedFilmFeeds.some(feed=>feed.query.includes("site:variety.com")));
+assert.ok(targetedFilmFeeds.some(feed=>feed.query.includes("site:rogerebert.com")));
+const targetedSeriesFeeds = buildReviewSearchFeeds("Example Series","series");
+assert.ok(targetedSeriesFeeds.some(feed=>feed.query.includes("site:theguardian.com")));
 assert.throws(() => validateArticle({...article,body:body.replace("IGN","Unknown")}),/identify at least two independent critical publishers/);
 
 // Limited-evidence candidates must be rejected before any AI writing or publication.
