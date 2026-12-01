@@ -82,7 +82,10 @@ if (!robots.includes(new URL('sitemap.xml', site).href)) {
   throw new Error('robots.txt لا يشير إلى ملف sitemap.xml المباشر.');
 }
 
-// The duplicate English article is consolidated into the already indexed Arabic URL.
+// The English duplicate redirects to the Arabic editorial page. That target is
+// currently a limited-evidence reading and correctly carries noindex, so neither
+// URL should be advertised in the XML sitemap until the Arabic page becomes a
+// complete, indexable review.
 const redirects = await read('_redirects');
 const duplicatePath = '/reviews/series-the-remarried-empress-279246/';
 const canonicalPath = '/reviews/series-%D8%A7%D9%84%D8%A7-%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%B2%D9%88%D8%AC%D8%A9-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-279246/';
@@ -93,8 +96,8 @@ if (!redirects.split(/\r?\n/).some(line => line.trim() === redirectRule)) {
 if (seen.has(new URL(duplicatePath, site).href)) {
   throw new Error('The duplicate Remarried Empress URL must not remain in the sitemap.');
 }
-if (!seen.has(new URL(canonicalPath, site).href)) {
-  throw new Error('The canonical indexed Remarried Empress URL is missing from the sitemap.');
+if (seen.has(new URL(canonicalPath, site).href)) {
+  throw new Error('The limited-evidence Remarried Empress target must remain excluded from the sitemap while it is noindex.');
 }
 
 // Every review must ship its own share metadata and structured review/article data.
