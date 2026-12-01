@@ -24,7 +24,7 @@ editorialWorkflow: automated
 poster: "https://media.rawg.io/media/games/737/737ea5662211d2e0bbd6f5989189e4f1.jpg"
 backdrop: "https://media.rawg.io/media/screenshots/1dc/1dc3b778f00b6d2c3de8a9b3035ed2df_j1vHdmy.jpg"
 youtubeVideoId: "BSd7lg9Imzo"
-youtubeVideoTitle: "Apex Legends - Official Gameplay Trailer (GameSpot Trailers)"
+youtubeVideoTitle: "Apex Legends - Official Gameplay Trailer"
 platforms:
   - "PC"
   - "PlayStation 4"
