@@ -45,8 +45,8 @@ assert.equal(validateEvidence(evidence), true);
 assert.equal(isTrustedReviewUrl("https://www.ign.com/articles/example-review"),true);
 assert.equal(isTrustedReviewUrl("https://unknown-review-blog.example/review"),false);
 const editorialEvidence = [
-  {kind:"independent-review",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(300)},
-  {kind:"independent-review",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(300)}
+  {kind:"independent-review",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
+  {kind:"independent-review",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(600)}
 ];
 assert.equal(hasIndependentReviewEvidence(editorialEvidence),true);
 assert.equal(hasIndependentReviewEvidence([editorialEvidence[0],{...editorialEvidence[1],url:"https://ign.com/another-review"}]),false);
