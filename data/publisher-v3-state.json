@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T23:24:30.202Z",
+  "updatedAt": "2026-12-01T23:25:40.243Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6557,14 +6557,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-01T22:20:53.846Z",
-      "updatedAt": "2026-12-01T22:21:39.193Z",
-      "nextAttemptAt": "2026-12-01T23:21:39.193Z",
+      "updatedAt": "2026-12-01T23:25:40.242Z",
+      "nextAttemptAt": "2026-12-02T01:25:40.242Z",
       "evidence": {
         "title": "Deadpool & Wolverine",
         "type": "movie",
-        "collectedAt": "2026-12-01T22:20:55.337Z",
+        "collectedAt": "2026-12-01T23:24:58.771Z",
         "sourceId": "movie:533535",
         "sourceName": "TMDB",
         "sourceUrl": "https://www.themoviedb.org/movie/533535",
@@ -6601,7 +6601,7 @@
             "Google News RSS",
             "Bing News RSS"
           ],
-          "feedsSearched": 5,
+          "feedsSearched": 17,
           "independentReviewCount": 0,
           "distinctReviewPublishers": [],
           "officialSourceCollected": true,
@@ -6667,7 +6667,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "Article is too short: 631 words",
+      "lastError": "Audience article must state its rating source and verified vote count",
       "resumeStatus": "queued"
     },
     "game:1004511": {
@@ -7108,7 +7108,7 @@
     },
     "2026-12-01": {
       "articles": 9,
-      "requests": 28,
+      "requests": 30,
       "tokens": 68988
     }
   },
