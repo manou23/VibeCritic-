@@ -38,13 +38,13 @@ function rssReviewItems(xml) {
     };
   }).filter(item=>item.title && item.link);
 }
-function articleStructuredText(html) {
+function articleStructuredText(html,{allowMeta=false} = {}) {
   const values = [];
   const visit = value => {
     if (!value) return;
     if (Array.isArray(value)) return value.forEach(visit);
     if (typeof value !== "object") return;
-    for (const key of ["articleBody","headline","description"]) {
+    for (const key of ["articleBody"]) {
       if (typeof value[key] === "string" && value[key].length > 100) values.push(value[key]);
     }
     for (const child of Object.values(value)) if (child && typeof child === "object") visit(child);
@@ -57,7 +57,7 @@ function articleStructuredText(html) {
   const paragraphs = [...String(html || "").matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
     .map(match=>clean(decodeHtml(match[1].replace(/<[^>]+>/g," "))))
     .filter(value=>value.length>70);
-  const meta = String(html || "").match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]+content=["']([^"']+)["']/i)?.[1] || "";
+  const meta = allowMeta ? (String(html || "").match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]+content=["']([^"']+)["']/i)?.[1] || "") : "";
   return clean([meta,...paragraphs.slice(0,14)].join(" ")).slice(0,7000);
 }
 async function fetchOfficialSource(value) {
@@ -68,7 +68,7 @@ async function fetchOfficialSource(value) {
     const response = await fetch(url.href,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(12000)});
     if (!response.ok || !response.url || new URL(response.url).protocol !== "https:") return null;
     const html = await response.text();
-    const extract = articleStructuredText(html);
+    const extract = articleStructuredText(html,{allowMeta:true});
     if (extract.length < 120) return null;
     return {name:"Official website — "+new URL(response.url).hostname,url:response.url,extract,kind:"official"};
   } catch { return null; }
@@ -76,7 +76,7 @@ async function fetchOfficialSource(value) {
 export function hasIndependentReviewEvidence(sources, minimum = 2) {
   const domains = new Set();
   for (const source of sources || []) {
-    if (source?.kind !== "independent-review" || String(source.extract || "").length < 250) continue;
+    if (source?.kind !== "independent-review" || String(source.extract || "").length < 500) continue;
     try {
       const url = new URL(source.url);
       if (isTrustedReviewUrl(url.href)) domains.add(url.hostname.toLowerCase().replace(/^www\./,""));
@@ -108,7 +108,7 @@ async function collectIndependentReviews(title,type) {
       if (!response.ok || !response.url || !isTrustedReviewUrl(response.url)) return null;
       const html = await response.text();
       const extract = articleStructuredText(html);
-      if (extract.length < 250) return null;
+      if (extract.length < 500) return null;
       return {
         name:item.publisher || new URL(response.url).hostname,
         title:item.title,
