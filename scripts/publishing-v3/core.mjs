@@ -71,7 +71,10 @@ export function validateArticle(article, { minWords = 650, minCharacters = 3200 
   } else if (reviewMode === "audience") {
     if (article.score != null || article.scores != null) throw new Error("Audience article must not contain an editorial score");
     if (!Number.isFinite(article.audienceScore) || article.audienceScore < 0 || article.audienceScore > 10) throw new Error("Invalid normalized audience score");
-    if (!Number.isFinite(article.sourceRating) || !Number.isFinite(article.sourceRatingScale) || article.sourceRatingScale <= 0 || !Number.isInteger(article.sourceVoteCount) || article.sourceVoteCount < 100 || !article.sourceName) throw new Error("Audience rating source or vote threshold is invalid");
+    if (!Number.isFinite(article.sourceRating) || article.sourceRating <= 0 || !Number.isFinite(article.sourceRatingScale) || article.sourceRatingScale <= 0 || article.sourceRatingScale > 10 || article.sourceRating > article.sourceRatingScale || !Number.isInteger(article.sourceVoteCount) || article.sourceVoteCount < 100 || !article.sourceName) throw new Error("Audience rating source or vote threshold is invalid");
+    const expectedAudienceScore = Math.round(article.sourceRating / article.sourceRatingScale * 100) / 10;
+    if (!Number.isFinite(article.audienceScore) || Math.abs(article.audienceScore - expectedAudienceScore) > 0.01) throw new Error("Audience score must match the source average normalized to 10");
+    if (!String(article.body || "").includes("ليست درجة تحريرية صادرة عن VibeCritic")) throw new Error("Audience article must clearly attribute its rating to the source, not VibeCritic");
   } else if (reviewMode === "preview") {
     if (article.score != null || article.scores != null) throw new Error("Preview article must not contain numeric score metadata");
     if (!article.releaseDate || !(article.releaseDate > new Date().toISOString().slice(0,10))) throw new Error("Unrated preview must have a verified future release date");
