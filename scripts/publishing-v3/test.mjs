@@ -114,9 +114,14 @@ assert.ok(publishedIdentityKeys("series","279246","الإمبراطورة الم
 assert.ok(publishedIdentityKeys("series","series:279246","The Remarried Empress").includes("series:279246"));
 assert.ok(publishedIdentityKeys("game","manual-assisted-game-death-stranding-2-2025-manual-assisted","Death Stranding 2: On the Beach","2025-06-26",["891532"]).includes("game:891532"));
 assert.ok(publishedIdentityKeys("game","manual-assisted-game-death-stranding-2-2025-manual-assisted","Death Stranding 2: On the Beach","2025-06-26").includes("work:game:deathstranding2onthebeach:2025-06-26"));
-const body = ["## تحليل السرد والبناء\n\n"+("تحليل نقدي مفصل يشرح البناء الفني والسردي ويوازن بين نقاط القوة والقيود في هذا القسم. ").repeat(45),"## قراءة العناصر الفنية\n\n"+("تفصيل نقدي يربط الخيارات الفنية بالأثر الدرامي ويشرح حدود الأدلة المتاحة للقارئ. ").repeat(45),"## الإيقاع والحكم النهائي\n\n"+("تقييم متوازن يوضح عناصر النجاح ومواطن القصور دون تكرار أو ادعاء تجربة مباشرة. ").repeat(45)].join("\n\n");
-const article = { title:"x", sourceId:"game:42", type:"game", body, verdict:"حكم نقدي", pros:["a","b","c"], cons:["a","b"], scores:{story:7,visuals:7,sound:7,pacing:7}, score:7, sources:evidence.sources, youtubeVideoId:"AbCdEfGhI_1", youtubeVideoTitle:"Official Test Trailer" };
+const body = ["## تحليل السرد والبناء\n\nيعرض IGN وGameSpot قراءتين نقديتين مستقلتين لهذا العمل. "+("تحليل نقدي مفصل يشرح البناء الفني والسردي ويوازن بين نقاط القوة والقيود في هذا القسم. ").repeat(45),"## قراءة العناصر الفنية\n\n"+("تفصيل نقدي يربط الخيارات الفنية بالأثر الدرامي ويشرح حدود الأدلة المتاحة للقارئ. ").repeat(45),"## الإيقاع والحكم النهائي\n\n"+("تقييم متوازن يوضح عناصر النجاح ومواطن القصور دون تكرار أو ادعاء تجربة مباشرة. ").repeat(45)].join("\n\n");
+const criticalSources = [
+  {kind:"independent-review",name:"IGN",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
+  {kind:"independent-review",name:"GameSpot",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(600)}
+];
+const article = { title:"x", sourceId:"game:42", type:"game", body, verdict:"حكم نقدي", pros:["a","b","c"], cons:["a","b"], scores:{story:7,visuals:7,sound:7,pacing:7}, score:7, sources:[...evidence.sources,...criticalSources], youtubeVideoId:"AbCdEfGhI_1", youtubeVideoTitle:"Official Test Trailer" };
 assert.ok(validateArticle(article).words >= 650);
+assert.throws(() => validateArticle({...article,body:body.replace("IGN","Unknown")}),/identify at least two independent critical publishers/);
 
 // Limited-evidence candidates must be rejected before any AI writing or publication.
 const limitedEvidence = {
@@ -160,6 +165,7 @@ assert.equal(audienceResult.article.score,undefined);
 assert.equal(audienceResult.article.scores,undefined);
 assert.equal(audienceResult.article.sourceVoteCount,1200);
 assert.ok(validateArticle(audienceResult.article,{minWords:650,minCharacters:3200}).words>=650);
+assert.throws(() => validateArticle({...audienceResult.article,sourceVoteCount:1300}),/state its rating source and verified vote count/);
 const audienceMarkdown=renderMarkdown(audienceResult.article);
 assert.match(audienceMarkdown,/reviewMode: audience/);
 assert.match(audienceMarkdown,/^audienceScore: 8[.]40$/m);
@@ -294,6 +300,16 @@ const checkedLimited = await geminiReviewer.reviewArticle({title:"Test",body:"م
 assert.equal(checkedLimited.skipped,false);
 assert.match(limitedReviewPrompt,/قراءة معلوماتية محدودة الأدلة/);
 assert.match(limitedReviewPrompt,/لا ترفض لمجرد أن الأدلة لا تسمح بتحليل الجودة الفنية/);
+let audienceReviewPrompt = "";
+globalThis.fetch = async (url, options) => {
+  audienceReviewPrompt = JSON.parse(options.body).contents[0].parts[0].text;
+  return {ok:true,json:async()=>({candidates:[{content:{parts:[{text:JSON.stringify({approved:true,score:8.1,factualRisk:"low",repetition:"low",exaggeration:"low",issues:[],notes:"إسناد الجمهور واضح"})}]}}]})};
+};
+const checkedAudience = await geminiReviewer.reviewArticle({title:"Test",body:"مقال",reviewMode:"audience"}, {title:"Test",sources:[]});
+assert.equal(checkedAudience.skipped,false);
+assert.match(audienceReviewPrompt,/تحليل مبني على تقييم الجمهور/);
+assert.match(audienceReviewPrompt,/القيمة المضافة للقارئ/);
+assert.match(audienceReviewPrompt,/أسماء مصادره النقدية/);
 globalThis.fetch = async () => { throw new DOMException("simulated Gemini timeout","TimeoutError"); };
 const timeoutReview = await geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]});
 assert.equal(timeoutReview.skipped,true);

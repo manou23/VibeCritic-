@@ -5,6 +5,7 @@ import { enqueue, transition, chooseJob, validateEvidence, redirectedToDifferent
 import { discoverCandidate, collectEvidence, isPublishedCandidate } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import { writeArticle } from "./writer.mjs";
+import { reviewArticle } from "./editorial-reviewer.mjs";
 import { publishArticle, articleFilePath } from "./publisher.mjs";
 
 const result = await withRunLock(async () => {
@@ -124,6 +125,7 @@ const result = await withRunLock(async () => {
       job.article = generated.article;
       job.provider = generated.provider;
       job.tokens = generated.tokens;
+      job.editorialReview = generated.editorialReview || null;
       transition(job,"reviewing");
       await saveState(state);
       transition(job,"ready");
@@ -134,16 +136,16 @@ const result = await withRunLock(async () => {
         await saveState(state);
         return { action:"rejected", key:job.key, reason:job.lastError };
       }
-      // Migrate a previously generated audience-only draft to the established VibeCritic editorial review format.
-      // Reuse its saved evidence and replace only the draft; do not enqueue or count a second article.
-      if (job.article?.reviewMode === "audience") {
-        if (!job.evidence) throw new Error("Cannot restore editorial scoring: saved evidence is missing");
-        const restored = await writeArticle(job.evidence);
-        job.article = restored.article;
-        job.provider = restored.provider;
-        job.tokens = restored.tokens;
-        daily.requests += Number(restored.requests)||1;
-        daily.tokens += Number(restored.tokens)||0;
+      // Re-audit a previously generated audience draft without regenerating it or spending
+      // another OpenAI writing request. Its source score remains an audience score.
+      if (job.article?.reviewMode === "audience" && !job.editorialReview) {
+        if (!job.evidence) throw new Error("Cannot audit the saved audience article: evidence is missing");
+        const editorial = await reviewArticle(job.article,job.evidence);
+        job.editorialReview = editorial.skipped
+          ? { skipped:true, reason:editorial.reason }
+          : editorial.review;
+        daily.requests += Number(editorial.requests)||0;
+        daily.tokens += Number(editorial.tokens)||0;
         await saveState(state);
       }
       job.articlePath = articleFilePath(job.article);
