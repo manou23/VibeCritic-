@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T20:39:19.556Z",
+  "updatedAt": "2026-12-01T21:21:41.100Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6163,151 +6163,222 @@
         "popularity": 652,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-01T20:38:40.407Z",
-      "updatedAt": "2026-12-01T20:39:19.556Z",
+      "updatedAt": "2026-12-01T21:20:52.997Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Stellar Blade",
-        "type": "game",
-        "collectedAt": "2026-12-01T20:38:41.356Z",
-        "sourceId": "game:476122",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/project-eve-tba",
-        "overview": "Project Eve is an action-adventure game that takes place in the not-too-distant future on the ruined Earth against unknown enemies. Accompany the powerful heroine Eve, join forces with comrades along the way, and take up the challenge against the tough adventure.",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/project-eve-tba",
-            "extract": "Project Eve is an action-adventure game that takes place in the not-too-distant future on the ruined Earth against unknown enemies. Accompany the powerful heroine Eve, join forces with comrades along the way, and take up the challenge against the tough adventure.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Stellar_Blade",
-            "extract": "Stellar Blade is a 2024 action-adventure game developed by Shift Up. Players take control of the protagonist, Eve, as she embarks on a mission to save humanity from a relentless war against an alien race known as the Naytibas in a distant future. Throughout her journey, Eve is joined by her squad and other survivors as they fight to reclaim Earth.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Official website — www.stellar-blade.com",
-            "url": "https://www.stellar-blade.com/ns2/",
-            "extract": "STELLAR BLADE COMPLETE EDITION is coming to Nintendo Switch 2 on November 5th, 2026. Pre-order now. The future of humanity hangs in the balance in Stellar Blade, a story-driven action adventure. Experience the acclaimed PlayStation5 and PC hit Stellar Blade&trade; from SHIFT UP, now optimized for NINTENDO SWITCH&trade; Praised for its exhilarating combat, stunning visuals, and immersive world, Stellar Blade continues to win over players worldwide.",
-            "kind": "official"
-          },
-          {
-            "name": "YouTube — SHIFT UP Official Channel",
-            "url": "https://www.youtube.com/watch?v=trMkpK0EwSo",
-            "extract": "Verified public, embeddable promotional trailer: Stellar Blade - Live Action Launch Trailer - Nintendo Switch 2",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 0,
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 106 votes; independent critical coverage was insufficient for an editorial review.",
-        "youtubeVideoId": "trMkpK0EwSo",
-        "youtubeVideoTitle": "Stellar Blade - Live Action Launch Trailer - Nintendo Switch 2",
-        "youtubeChannel": "SHIFT UP Official Channel",
-        "homepage": "https://www.stellar-blade.com/",
-        "releaseDate": "2024-04-26",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "platforms": [
-          "PC",
-          "PlayStation 5"
-        ],
-        "developers": [
-          "SHIFT UP"
-        ],
-        "rating": 4.22,
-        "ratingScale": 5,
-        "votes": 106,
-        "poster": "https://media.rawg.io/media/games/fbd/fbdef5455da4c4033bed896e1540f6a1.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Stellar Blade: ما الذي يقوله متوسط الجمهور، وما الذي لا تثبته المصادر؟",
-        "summary": "تقدم البيانات المتاحة عن Stellar Blade صورة موثقة لكنها محدودة: اللعبة من تطوير SHIFT UP، وتضع اللاعب، وفق وصف ويكيبيديا، في دور Eve ضمن مسعى لإنقاذ البشرية ومواجهة النايتبا، بينما يصفها الموقع الرسمي بأنها مغامرة حركة ذات قصة. أما الإشارة الرقمية المتاحة فهي متوسط جمهور RAWG: ‏4.22 من 5، استناداً إلى 106 أصوات. هذه نتيجة جمهور المنصة وليست تقييماً تحريرياً، ولا توجد في ملف الأدلة مراجعات نقدية مستقلة كافية لصوغ حكم نقدي بديل. لذلك يمكن تحليل ما تقوله المصادر واختلاف نطاقها، لكن لا يمكن إثبات جودة اللعب أو الصورة أو الصوت أو السرد من هذه البيانات وحدها.",
-        "verdict": "الخلاصة أن Stellar Blade تحظى، وفق سجل RAWG المتاح، بمتوسط جمهور مقداره 4.22 من 5 من أصل 106 أصوات؛ وهذا يصف استجابات مستخدمي المنصة ولا يمثل درجة تحريرية صادرة عن VibeCritic. تؤكد المصادر هوية اللعبة العامة ومطورها وإطارها القصصي، كما يعلن الموقع الرسمي عن إصدار Complete Edition على Nintendo Switch 2 بتاريخ 5 نوفمبر 2026. لكنها لا تقدم مراجعات مستقلة كافية، ولا أدلة تسمح بالحكم المباشر على تنفيذ القتال أو جودة الصورة والصوت أو تماسك السرد. الأنسب إذن قراءة النتيجة بوصفها إشارة جمهور محدودة النطاق، مع إبقاء ما يتجاوزها مفتوحاً للتحقق.",
-        "body": "### متوسط الجمهور: رقم محدود الدلالة\n\nالمعلومة الرقمية الأساسية هنا هي متوسط مستخدمي RAWG: ‏4.22 من 5، محسوباً من 106 أصوات. ينبغي نقل هذا الرقم كما هو، مع اسم المنصة ومقياسها وحجم المشاركات، لا تحويله إلى حكم نقدي شامل. إنه متوسط جمهور مسجل على RAWG، وليس درجة تحريرية صادرة عن VibeCritic، ولا يبيّن ملف الأدلة طريقة اختيار المصوتين أو توزيع الأصوات أو تاريخ كل مشاركة. لذلك يثبت الرقم وجود استجابات مستخدمين ومتوسطها المسجل في المصدر، لكنه لا يكشف وحده أسباب التقييم أو مدى تمثيل المصوتين لجميع اللاعبين.\n\nوالتمييز بين هذا المتوسط وبين النقد التحريري جوهري. يشير ملف الأدلة صراحة إلى عدم كفاية التغطية النقدية المستقلة لإعداد مراجعة تحريرية، ويحدد جاهزية المادة بأنها قائمة على الجمهور. لا توجد هنا مراجعات منشورة لناقد أو مؤسسة يمكن تلخيص حججها أو مقارنتها برأي الجمهور؛ ومن ثم فإن نسبة موقف نقدي إلى جهة غير موجودة ستكون اختلاقاً. كما لا يصح اعتبار متوسط RAWG إجماعاً، أو استنتاج أن كل جانب من جوانب اللعبة نال الرضا نفسه. إنما يظل رقماً واحداً في سجل منصة، مع عدد أصوات معلوم وحدود منهجية غير مفصلة في المادة المتاحة.\n\n### فرضية اللعبة: وصف عام لا تجربة موصوفة\n\nتقدم بيانات RAWG وصفاً فهرسياً للعبة تحت عنوان Project Eve، بوصفها مغامرة حركة تقع على أرض مدمرة في مستقبل غير بعيد، وتواجه فيها البطلة أعداء مجهولين وتخوض تحدياً بمساعدة رفاق. أما ويكيبيديا فتعرّف Stellar Blade بأنها لعبة مغامرة وحركة صدرت عام 2024 وطورتها SHIFT UP، وتحدد النايتبا بوصفهم خصماً فضائياً، وتضع رحلة Eve في إطار إنقاذ البشرية واستعادة الأرض. هذان الوصفان يساعدان على فهم الإطار العام، لكنهما لا يقدمان تفاصيل تكفي لتقييم بناء المهام أو تطور الشخصيات أو إيقاع السرد.\n\nومن المهم ألا تختلط صياغة الفهرسة بالتحليل المباشر. وصف RAWG أعمّ، فيما يضيف ملخص ويكيبيديا أسماء وعناصر محددة؛ ولا يتيح أي منهما وحده فحص كيفية تنفيذ تلك العناصر داخل اللعب. كذلك لا توجد في الأدلة شهادة مشاهدة أو تجربة فعلية يمكن الاستناد إليها. لذلك لا يمكن الجزم بأن القتال عميق أو متنوع، أو أن العالم مقنع، أو أن رحلة Eve مؤثرة، لمجرد ورود هذه الموضوعات في الوصف. الحديث المنضبط يقتصر على ما تعلنه المصادر عن النوع والإطار والشخصيات، لا على جودة التنفيذ.\n\n### الإعلان الرسمي ومعلومات الإصدار\n\nيصف الموقع الرسمي Stellar Blade بأنها مغامرة حركة ذات قصة، ويعلن أن Complete Edition قادمة إلى Nintendo Switch 2 في 5 نوفمبر 2026، مع إتاحة الطلب المسبق بحسب النص المقتبس. كما يروّج الموقع للعبة بعبارات مثل القتال المثير والصور المبهرة والعالم الغامر، ويصفها بأنها حققت نجاحاً على PlayStation 5 والحاسوب الشخصي. هذه أقوال ترويجية من الناشر الرسمي، وينبغي أن تبقى منسوبة إليه لا أن تُعرض كأنها نتائج مستقلة أو أحكام تحققها هذه المادة. لا تتضمن الأدلة مراجعات فنية أو قياسات أداء تدعم تلك الصفات.\n\nتسجل بيانات الفهرسة منصتي PC وPlayStation 5، فيما يضيف الإعلان الرسمي إصدار Switch 2 المقرر في التاريخ المذكور. هذا اختلاف في نطاق المعلومات لا يلزم أن يكون تناقضاً: فالقائمة الفهرسية لا تعرض بالضرورة كل الإصدارات المستقبلية أو المعلنة، بينما يتناول الإعلان طبعة بعينها. ويورد الملف أيضاً مقطعاً ترويجياً بعنوان «Live Action Launch Trailer» من القناة الرسمية لـSHIFT UP. وجود المقطع يثبت توفر مادة ترويجية بهذا الاسم، لا محتوى اللعب الفعلي ولا خصائصه البصرية أو الصوتية.\n\n### ما تسمح به الأدلة وما تتركه مفتوحاً\n\nتسمح المصادر بتحديد المطور، والنوع العام، والشخصية المحورية والإطار القصصي، وبنقل متوسط RAWG وعدد الأصوات، فضلاً عن الإشارة إلى إعلان نسخة Switch 2. لكنها لا تحسم مستوى الأداء على المنصات المختلفة، ولا جودة الرسوم أو تصميم الصوت، ولا مدى نجاح السرد أو تنوع القتال. كما أن ملف الأدلة لا يحتوي على مراجعات مستقلة كافية، لذا لا توجد قاعدة موثقة لموازنة استقبال الجمهور بتقييمات النقاد أو لاستخلاص نقاط قوة وضعف فنية مؤكدة.\n\nوعليه، فإن القراءة الأكثر دقة ليست تحويل رقم الجمهور إلى توصية مطلقة، بل وضعه في سياقه: متوسط RAWG المسجل يعكس أصواتاً على منصة محددة، بينما الأوصاف الرسمية والفهرسية تقدم معلومات تعريفية أو ترويجية متفاوتة الغرض. أي حكم يتجاوز ذلك يحتاج إلى مراجعات نقدية أو بيانات لعب وأداء غير متوفرة هنا. هذه الحدود لا تنفي قيمة المتوسط ولا تثبت عكسه؛ إنها تحدد فقط ما يمكن قوله بأمان، وتمنع تقديم انطباع غير موثق بوصفه حقيقة.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
-        "pros": [
-          "تتوفر بيانات تعريفية تسمي المطور SHIFT UP وتحدد إطار اللعبة العام وشخصية Eve.",
-          "يوفر RAWG متوسط جمهور معلناً مع مقياس واضح وعدد أصوات محدد.",
-          "يعلن الموقع الرسمي عن إصدار Complete Edition على Nintendo Switch 2 وتاريخ طرحه."
-        ],
-        "cons": [
-          "لا تتضمن الأدلة تغطية نقدية مستقلة كافية لصياغة تقييم تحريري قائم على مراجعات.",
-          "لا تكفي الأوصاف الفهرسية والإعلانات لإثبات جودة القتال أو الصورة أو الصوت أو السرد.",
-          "لا يوضح ملف الأدلة منهج جمع أصوات RAWG أو مدى تمثيلها لعموم اللاعبين."
-        ],
-        "title": "Stellar Blade",
-        "type": "game",
-        "sourceId": "game:476122",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/project-eve-tba",
-        "sourceRating": 4.22,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 106,
-        "sourceRatingCheckedAt": "2026-12-01T20:38:41.356Z",
-        "audienceScore": 8.4,
-        "releaseDate": "2024-04-26",
-        "poster": "https://media.rawg.io/media/games/fbd/fbdef5455da4c4033bed896e1540f6a1.jpg",
-        "backdrop": "https://media.rawg.io/media/games/fbd/fbdef5455da4c4033bed896e1540f6a1.jpg",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "platforms": [
-          "PC",
-          "PlayStation 5"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/project-eve-tba",
-            "extract": "Project Eve is an action-adventure game that takes place in the not-too-distant future on the ruined Earth against unknown enemies. Accompany the powerful heroine Eve, join forces with comrades along the way, and take up the challenge against the tough adventure.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Stellar_Blade",
-            "extract": "Stellar Blade is a 2024 action-adventure game developed by Shift Up. Players take control of the protagonist, Eve, as she embarks on a mission to save humanity from a relentless war against an alien race known as the Naytibas in a distant future. Throughout her journey, Eve is joined by her squad and other survivors as they fight to reclaim Earth.",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Official website — www.stellar-blade.com",
-            "url": "https://www.stellar-blade.com/ns2/",
-            "extract": "STELLAR BLADE COMPLETE EDITION is coming to Nintendo Switch 2 on November 5th, 2026. Pre-order now. The future of humanity hangs in the balance in Stellar Blade, a story-driven action adventure. Experience the acclaimed PlayStation5 and PC hit Stellar Blade&trade; from SHIFT UP, now optimized for NINTENDO SWITCH&trade; Praised for its exhilarating combat, stunning visuals, and immersive world, Stellar Blade continues to win over players worldwide.",
-            "kind": "official"
-          },
-          {
-            "name": "YouTube — SHIFT UP Official Channel",
-            "url": "https://www.youtube.com/watch?v=trMkpK0EwSo",
-            "extract": "Verified public, embeddable promotional trailer: Stellar Blade - Live Action Launch Trailer - Nintendo Switch 2",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "trMkpK0EwSo",
-        "youtubeVideoTitle": "Stellar Blade - Live Action Launch Trailer - Nintendo Switch 2",
-        "reviewMode": "audience"
-      },
+      "article": null,
       "lastError": null,
       "provider": "openai",
       "tokens": 3075,
       "articlePath": "src/content/reviews/game-stellar-blade-476122.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-stellar-blade-476122/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-stellar-blade-476122/",
+      "publishedAt": "2026-12-01T21:20:52.997Z"
+    },
+    "movie:1419406": {
+      "key": "movie:1419406",
+      "type": "movie",
+      "id": "1419406",
+      "title": "The Shadow's Edge",
+      "item": {
+        "type": "movie",
+        "id": "1419406",
+        "name": "The Shadow's Edge",
+        "date": "2025-08-16",
+        "preview": false,
+        "popularity": 38.471,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-01T21:20:57.066Z",
+      "updatedAt": "2026-12-01T21:21:41.099Z",
+      "nextAttemptAt": "2026-12-01T22:21:41.099Z",
+      "evidence": {
+        "title": "The Shadow's Edge",
+        "type": "movie",
+        "collectedAt": "2026-12-01T21:20:58.295Z",
+        "sourceId": "movie:1419406",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1419406",
+        "overview": "Macau Police brings the tracking expert police officer out of retirement to help catch a dangerous group of professional thieves.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1419406",
+            "extract": "Macau Police brings the tracking expert police officer out of retirement to help catch a dangerous group of professional thieves.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Shadow's_Edge",
+            "extract": "The Shadow's Edge (simplified Chinese: 捕风追影; traditional Chinese: 捕風追影) is a 2025 action thriller film directed and written by Larry Yang. A Chinese-Hong Kong co-production, the film is loosely adapted from the Hong Kong action thriller Eye in the Sky (2007) by Yau Nai-hoi. It stars Jackie Chan as a retired surveillance expert who returns to investigate a series of heists orchestrated by a long-time fugitive played by Tony Leung Ka-fai, and in turn he is joined by a rookie policewoman played by Zhang Zifeng. The cast also includes Ci Sha and Wen Junhui. The film entered pre-production in 2023 and marks the second collaboration between Larry Yang and Jackie Chan after Ride On (2023). Principal photography began in October 2024, primarily in Macau, and wrapped in January 2025. Post-production continued until mid-2025, featuring a score composed by French musician Nicolas Errèra. The film had its world premiere at Emperor Cinemas, Taikoo Li Sanlitun, Beijing on 3 August 2025, followed by theatrical releases in China on 16 August and in Hong Kong on 11 September. It received generally positive reviews from critics and earned four nominations in the 44th Hong Kong Film Awards, with Tony...",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Shout! Studios",
+            "url": "https://www.youtube.com/watch?v=HZXVnn6GnVM",
+            "extract": "Verified public, embeddable promotional trailer: The Shadow’s Edge - Official Trailer | RENT OR OWN NOV 3",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 5,
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 1641 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "HZXVnn6GnVM",
+        "youtubeVideoTitle": "The Shadow’s Edge - Official Trailer | RENT OR OWN NOV 3",
+        "youtubeChannel": "Shout! Studios",
+        "homepage": "",
+        "releaseDate": "2025-08-16",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Jackie Chan",
+          "Zhang Zifeng",
+          "Tony Leung Ka-fai",
+          "Ci Sha",
+          "JUN",
+          "Zhou Zhengjie",
+          "Wang Ziyi",
+          "Lang Yueting",
+          "Lin Qiunan",
+          "Zhenwei Wang"
+        ],
+        "crew": [
+          "Larry Yang Zi",
+          "Larry Yang Zi"
+        ],
+        "productionCompanies": [
+          "iQIYI Pictures （重复 同 iQiyi Motion Pictures）",
+          "Tao Piao Piao 淘票票",
+          "Hairun Pictures Company",
+          "Dong Fang Chen Xiang"
+        ],
+        "networks": [],
+        "runtime": 142,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "zh",
+        "productionCountries": [
+          "China",
+          "Hong Kong SAR China"
+        ],
+        "rating": 8.4,
+        "ratingScale": 10,
+        "votes": 1641,
+        "poster": "https://image.tmdb.org/t/p/w780/cHKo3m8N1fwvEy2ZEr0xGmmMODV.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg"
+      },
+      "sections": [],
+      "article": {
+        "headline": "حافة الظل: ما الذي تقوله بيانات الجمهور، وما الذي تتركه بلا حسم؟",
+        "summary": "تدور المعلومات المتاحة عن فيلم حافة الظل حول مطاردة لصوص محترفين، وعودة خبير تتبّع متقاعد لمساعدة شرطة ماكاو. ويصفه ملف الموسوعة بأنه فيلم حركة وإثارة من إخراج وكتابة لاري يانغ، وبطولة جاكي شان وتوني ليونغ كا فاي وتشانغ زيفنغ، فيما يسجل TMDB متوسط جمهور قدره 8.4 من 10 استناداً إلى 1641 صوتاً. هذا الرقم متوسط جمهور منسوب إلى TMDB، وليس درجة تحريرية صادرة عن VibeCritic. لا تتضمن المواد المتاحة مراجعات نقدية مستقلة كافية، لذلك لا يمكن تحويل بيانات الفهرسة أو الإعلان إلى حكم على التنفيذ أو التجربة.",
+        "verdict": "تتيح الأدلة تقديم صورة محدودة ولكن مفيدة: الفيلم عمل صيني-هونغ كونغي صدر في 2025، وتتمحور حكايته المسجلة حول استدعاء خبير تتبّع متقاعد لملاحقة مجموعة لصوص، مع تفاصيل إضافية عن شخصياته ومساره الإنتاجي في ملف ويكيبيديا. أما متوسط TMDB، وهو 8.4/10 من 1641 صوتاً، فيعبّر عن تقييمات المستخدمين في تلك المنصة وحدها، ولا يمثل رأياً نقدياً مستقلاً ولا درجة تحريرية من VibeCritic. لا توجد هنا مراجعات مستقلة كافية لتقييم الإيقاع أو الأداء أو الصورة أو الصوت؛ لذا يبقى الحكم على هذه الجوانب غير محسوم، ويقتصر الاستنتاج المسؤول على وصف ما توثقه المصادر وحدودها.",
+        "body": "### بين متوسط الجمهور وحدود الحكم النقدي\n\nتبدأ القراءة المنضبطة لهذا الفيلم من فصل أنواع المعلومات بعضها عن بعض. يسجل TMDB متوسط جمهور يبلغ 8.4 من 10، اعتماداً على 1641 صوتاً. هذه حصيلة تقييمات المستخدمين كما تعرضها المنصة، لا نتيجة مراجعة شاهدت الفيلم ولا خلاصة قياس نقدي مستقل. وهي كذلك ليست درجة تحريرية صادرة عن VibeCritic؛ فذكرها هنا يحافظ على نسبتها إلى مصدرها، ولا يحولها إلى حكم خاص بالمقال. كثرة الأصوات تمنح الرقم سياقاً أوضح من متوسط مجهول العدد، لكنها لا تكشف وحدها من هم المصوتون، أو دوافعهم، أو كيفية توزيع تقييماتهم.\n\nولا ينبغي التعامل مع الرقم بوصفه بديلاً عن مراجعات النقاد. ملف الأدلة يذكر عدم توافر تغطية نقدية مستقلة كافية، ويسجل صفراً للمصادر التحريرية المستقلة التي جُمعت. لذلك لا يمكن بناء مقارنة بين استقبال الجمهور واستقبال النقاد من هذه المادة، ولا يصح وصف التقييم المرتفع بأنه إجماع نقدي. إنه مؤشر جمهور خاص بـTMDB في وقت جمع البيانات، وليس قياساً شاملاً لكل المشاهدين أو لكل المنصات. لا تتوافر هنا بيانات عن تغير المتوسط بمرور الوقت، أو عن درجات منصات أخرى، ولذلك يجب إبقاء الاستنتاج ضمن هذا النطاق.\n\n### الحكاية كما تعرضها بيانات الفهرسة\n\nيقدم ملخص TMDB نقطة الانطلاق السردية بوضوح: شرطة ماكاو تستدعي ضابطاً خبيراً في التتبع، كان قد تقاعد، للمساعدة في القبض على مجموعة خطرة من اللصوص المحترفين. يثبت هذا الملخص وجود مهمة مطاردة وعودة إلى العمل، لكنه لا يشرح كيف تتطور العملية، ولا طبيعة العلاقة بين الشخصيات، ولا مآل المواجهة. ومن ثم لا تكفي صياغة الفهرسة للحكم على تماسك الحبكة أو مفاجآتها أو طريقة توزيع المعلومات.\n\nوتضيف ويكيبيديا أن الفيلم من كتابة وإخراج لاري يانغ، وأن جاكي شان يؤدي دور خبير مراقبة متقاعد يعود للتحقيق في سلسلة سرقات يقودها هارب قديم يجسده توني ليونغ كا فاي. كما تذكر انضمام شرطية مبتدئة تؤديها تشانغ زيفنغ، وتصف العمل بأنه مقتبس بحرية من فيلم Eye in the Sky الصادر عام 2007. هذه معلومات منسوبة إلى مادة موسوعية، وليست مراجعة فنية. وهي توسع صورة الفرضية والشخصيات، لكنها لا تثبت مقدار الاختلاف عن الفيلم السابق أو نجاح الاقتباس في بناء عمل مستقل.\n\n### ما تثبته بيانات الإنتاج والإصدار\n\nبحسب الملف الموسوعي، الفيلم إنتاج صيني-هونغ كونغي، وقد بدأ تصويره الرئيسي في أكتوبر 2024، مع تصوير أساسي في ماكاو، وانتهى في يناير 2025، ثم استمرت مرحلة ما بعد الإنتاج حتى منتصف العام. ويورد الملف أن عرضه العالمي الأول كان في بكين في 3 أغسطس 2025، وأنه وصل إلى دور العرض في الصين في 16 أغسطس، ثم هونغ كونغ في 11 سبتمبر. أما بيانات TMDB فتسجل تاريخ إصدار 16 أغسطس 2025، ومدة تبلغ 142 دقيقة، ولغة أصلية صينية. اختلاف هذه التفاصيل في مستوى التفصيل لا يثبت تعارضاً؛ فلكل مدخل غرضه وطريقة عرضه.\n\nهذه الوقائع تمنح القارئ إطاراً زمنياً ومكانياً، لكنها لا تكشف كيف استُخدمت ماكاو داخل المشاهد، أو ما إذا كان التصوير فيها يضيف قيمة درامية. كذلك لا تثبت مدة 142 دقيقة أن الفيلم مطول أو متوازن الإيقاع؛ إنها مدة فهرسة فحسب. ويورد الملف أسماء شركات إنتاج عدة، منها iQIYI Pictures وTao Piao Piao وHairun Pictures Company وDong Fang Chen Xiang، إلا أن إدراج الشركات لا يسمح باستنتاج حجم مساهمة كل منها أو طبيعتها. وحتى معلومة أن الموسيقى ألّفها نيكولا إيريرا تظل اعتماداً إنتاجياً، لا وصفاً لجودة الصوت أو أثره.\n\n### الإعلان والمعلومات التي لا يقدمها\n\nالمادة المرئية المتاحة في ملف الأدلة محددة بوصفها إعلاناً ترويجياً موثقاً من قناة Shout! Studios، وعنوانها يعلن أن الفيلم متاح للاستئجار أو الشراء ابتداءً من 3 نوفمبر. يثبت ذلك وجود مادة دعائية بهذه الصيغة، لكنه لا يجعل الإعلان مصدراً محايداً لتقييم الفيلم. كما لا يجوز استنتاج جودة التصوير أو المونتاج أو الموسيقى أو الأداء من وجود الإعلان أو عنوانه، ولا الادعاء بأن المقال شاهد العمل. لا تتضمن الأدلة وصفاً تفصيلياً لمحتوى المقطع أو تحليلاً لمشاهده.\n\nوتنقل ويكيبيديا أن الفيلم تلقى مراجعات إيجابية عموماً، وأنه نال أربعة ترشيحات في جوائز هونغ كونغ السينمائية الرابعة والأربعين. ينبغي إبقاء هذين الأمرين منسوبين إلى المصدر الموسوعي، لا تقديمهما كخلاصة موثقة بمراجعات مسماة ضمن ملفنا. فلا توجد أسماء ناشرين نقديين مستقلين أو اقتباسات محددة يمكن فحصها هنا، ولا تفاصيل عن فئات الترشيحات أو نتائجها. وبغياب هذه البيانات، لا يمكن قياس مدى الاتفاق النقدي أو تفسير أسباب التقدير المزعوم.\n\n### المحصلة: قراءة حذرة لا حكم بديل\n\nتقدم المصادر أساساً صالحاً للتعريف بالفيلم: نوعه المسجل، فرضيته العامة، بعض أبطاله، معلومات إنتاجه وإصداره، ومتوسط الجمهور على TMDB. لكنها لا تقدم مادة كافية لتقرير ما إذا كانت المطاردة مشوقة، أو الشخصيات مكتوبة بعمق، أو أداء الممثلين مقنعاً، أو التنفيذ التقني متقناً. هذه أسئلة تتطلب مشاهدة ومراجعات مستقلة محددة، لا بيانات فهرسة أو إعلاناً. لذلك تظل القراءة هنا تحليلاً لحدود الأدلة لا مراجعة مشاهدة.\n\nوالنتيجة العملية أن متوسط 8.4/10 من 1641 صوتاً يستحق النقل بأمانة بوصفه رأي جمهور TMDB، مع التنبيه إلى أنه ليس درجة تحريرية من VibeCritic. أما وصف ويكيبيديا للاستقبال الإيجابي والترشيحات فيُعرض بوصفه معلومة منسوبة، لا بديلاً عن تغطية نقدية متاحة للفحص. بذلك يمكن للقارئ معرفة ما تقوله البيانات وما لا تقوله: توجد فرضية واضحة ومعلومات إنتاج وإصدار، لكن الحكم على جودة التجربة الفنية يظل غير محسوم ضمن الأدلة المقدمة.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
+        "pros": [
+          "تتوافر فرضية أساسية واضحة من TMDB، مع معلومات إضافية عن الشخصيات منسوبة إلى ويكيبيديا.",
+          "يعرض الملف بيانات إصدار وإنتاج ومدة، ما يوفر إطاراً تعريفياً للفيلم.",
+          "متوسط الجمهور منشور مع مصدر محدد وعدد أصوات معلوم: TMDB، و1641 صوتاً."
+        ],
+        "cons": [
+          "لا تتوافر في ملف الأدلة مراجعات نقدية مستقلة كافية أو ناشرون نقديون محددون.",
+          "متوسط الجمهور لا يوضح هوية المصوتين أو توزيع تقييماتهم، ولا يمثل جميع المنصات.",
+          "بيانات الفهرسة والإعلان لا تحسم جودة السرد أو الأداء أو الصورة أو الصوت."
+        ],
+        "title": "The Shadow's Edge",
+        "type": "movie",
+        "sourceId": "movie:1419406",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1419406",
+        "sourceRating": 8.4,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 1641,
+        "sourceRatingCheckedAt": "2026-12-01T21:20:58.295Z",
+        "audienceScore": 8.4,
+        "releaseDate": "2025-08-16",
+        "poster": "https://image.tmdb.org/t/p/w780/cHKo3m8N1fwvEy2ZEr0xGmmMODV.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg",
+        "genres": [
+          "Action",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Jackie Chan",
+          "Zhang Zifeng",
+          "Tony Leung Ka-fai",
+          "Ci Sha",
+          "JUN",
+          "Zhou Zhengjie",
+          "Wang Ziyi",
+          "Lang Yueting",
+          "Lin Qiunan",
+          "Zhenwei Wang"
+        ],
+        "crew": [
+          "Larry Yang Zi",
+          "Larry Yang Zi"
+        ],
+        "tags": [
+          "Action",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1419406",
+            "extract": "Macau Police brings the tracking expert police officer out of retirement to help catch a dangerous group of professional thieves.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Shadow's_Edge",
+            "extract": "The Shadow's Edge (simplified Chinese: 捕风追影; traditional Chinese: 捕風追影) is a 2025 action thriller film directed and written by Larry Yang. A Chinese-Hong Kong co-production, the film is loosely adapted from the Hong Kong action thriller Eye in the Sky (2007) by Yau Nai-hoi. It stars Jackie Chan as a retired surveillance expert who returns to investigate a series of heists orchestrated by a long-time fugitive played by Tony Leung Ka-fai, and in turn he is joined by a rookie policewoman played by Zhang Zifeng. The cast also includes Ci Sha and Wen Junhui. The film entered pre-production in 2023 and marks the second collaboration between Larry Yang and Jackie Chan after Ride On (2023). Principal photography began in October 2024, primarily in Macau, and wrapped in January 2025. Post-production continued until mid-2025, featuring a score composed by French musician Nicolas Errèra. The film had its world premiere at Emperor Cinemas, Taikoo Li Sanlitun, Beijing on 3 August 2025, followed by theatrical releases in China on 16 August and in Hong Kong on 11 September. It received generally positive reviews from critics and earned four nominations in the 44th Hong Kong Film Awards, with Tony...",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Shout! Studios",
+            "url": "https://www.youtube.com/watch?v=HZXVnn6GnVM",
+            "extract": "Verified public, embeddable promotional trailer: The Shadow’s Edge - Official Trailer | RENT OR OWN NOV 3",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "HZXVnn6GnVM",
+        "youtubeVideoTitle": "The Shadow’s Edge - Official Trailer | RENT OR OWN NOV 3",
+        "reviewMode": "audience"
+      },
+      "lastError": "OpenAI per-run request limit reached (2)",
+      "provider": "openai",
+      "tokens": 7411,
+      "resumeStatus": "ready"
     }
   },
   "providers": {},
@@ -6373,9 +6444,9 @@
       "tokens": 34942
     },
     "2026-12-01": {
-      "articles": 6,
-      "requests": 15,
-      "tokens": 42419
+      "articles": 7,
+      "requests": 17,
+      "tokens": 49830
     }
   },
   "history": [],
