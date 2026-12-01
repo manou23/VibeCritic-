@@ -14,30 +14,52 @@ const tmdb = (endpoint, params={}) => {
   for (const [key,value] of Object.entries(params)) if (value != null) url.searchParams.set(key,String(value));
   return url.toString();
 };
-export function publishedIdentityKeys(type, sourceId, title) {
+const normalizeWorkTitle = value => String(value || "")
+  .toLocaleLowerCase("ar")
+  .normalize("NFKD")
+  .replace(/\p{M}/gu, "")
+  .replace(/[أإآٱ]/g, "ا")
+  .replace(/ة/g, "ه")
+  .replace(/ى/g, "ي")
+  .replace(/[^\p{L}\p{N}]+/gu, "")
+  .trim();
+export function publishedIdentityKeys(type, sourceId, title, releaseDate = "", aliases = []) {
   const keys = [];
-  const id = String(sourceId || "").trim();
-  if (id) {
+  for (const value of [sourceId, ...(Array.isArray(aliases) ? aliases : [aliases])]) {
+    const id = String(value || "").trim();
+    if (!id) continue;
     keys.push(id);
     const typed = id.match(/^(game|movie|series):(.+)$/);
     if (typed) keys.push(typed[1] + ":" + typed[2]);
     else if (/^\d+$/.test(id) && ["game","movie","series"].includes(type)) keys.push(type + ":" + id);
   }
-  const normalizedTitle = String(title || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
-  if (normalizedTitle) keys.push("title:" + normalizedTitle);
+  const normalizedTitle = normalizeWorkTitle(title);
+  if (normalizedTitle) {
+    keys.push("title:" + normalizedTitle);
+    if (type && releaseDate) keys.push("work:" + type + ":" + normalizedTitle + ":" + String(releaseDate).trim());
+  }
   return [...new Set(keys)];
 }
-async function publishedKeys() {
+async function publishedKeys(excludeFile = "") {
   const keys = new Set();
+  const excludedName = String(excludeFile || "").split("/").pop();
   for (const file of await fs.readdir(ROOT).catch(()=>[])) {
-    if (!file.endsWith(".md")) continue;
-    const text = await fs.readFile(ROOT + "/" + file,"utf8");
-    const id = text.match(/^sourceId:\s*["']?([^"'\n]+)["']?/m)?.[1];
-    const type = text.match(/^type:\s*(game|movie|series)\s*$/m)?.[1];
-    const title = text.match(/^title:\s*["']?([^"'\n]+)["']?/m)?.[1];
-    for (const key of publishedIdentityKeys(type, id, title)) keys.add(key);
+    if (!file.endsWith(".md") || (excludedName && file === excludedName)) continue;
+    const content = await fs.readFile(ROOT + "/" + file,"utf8");
+    const field = name => {
+      const match = content.match(new RegExp("^" + name + ":\\s*(?:[\"']([^\"']*)[\"']|([^\\r\\n]+))", "m"));
+      return String(match?.[1] ?? match?.[2] ?? "").trim();
+    };
+    const type = field("type").toLowerCase();
+    const title = field("originalTitle") || field("title");
+    const aliases = [field("rawgSourceId"),field("tmdbSourceId"),field("tmdbId")].filter(Boolean);
+    for (const key of publishedIdentityKeys(type,field("sourceId"),title,field("releaseDate"),aliases)) keys.add(key);
   }
   return keys;
+}
+export async function isPublishedCandidate(candidate, { excludeFile = "" } = {}) {
+  const used = await publishedKeys(excludeFile);
+  return publishedIdentityKeys(candidate?.type,candidate?.id,candidate?.name,candidate?.date).some(key=>used.has(key));
 }
 async function wikiEvidence(title) {
   const search = await get("https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srsearch=" + encodeURIComponent(title) + "&srlimit=5");
@@ -128,8 +150,7 @@ export function selectEligibleCandidate(candidates, { used = new Set(), jobs = {
   const eligible = [...unique.values()].filter(x =>
     ["game","movie","series"].includes(x.type) &&
     isEligibleReleaseDate(x.date,today,x.preview) &&
-    !used.has(x.type + ":" + x.id) &&
-    !used.has("title:" + String(x.name).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"")) &&
+    !publishedIdentityKeys(x.type,x.id,x.name,x.date).some(key=>used.has(key)) &&
     !jobs[x.type + ":" + x.id]
   );
   eligible.sort((a,b) => (counts[a.type] ?? 0) - (counts[b.type] ?? 0) || Number(b.popularity || 0) - Number(a.popularity || 0));
