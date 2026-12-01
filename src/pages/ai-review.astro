@@ -109,6 +109,15 @@ function render(r,provider,trailer){
  trailerBox.hidden=false;
  resultBox.hidden=false;resultBox.scrollIntoView({behavior:'smooth',block:'start'});
 }
+// Pre-fill the AI review form when a trending work has no published VibeCritic review yet.
+const requestedTitle=new URLSearchParams(window.location.search).get('title');
+const requestedKind=new URLSearchParams(window.location.search).get('kind');
+if(requestedTitle&&titleInput){titleInput.value=requestedTitle.slice(0,120);}
+if(['movie','game','series'].includes(requestedKind||'')){
+ const option=form?.querySelector<HTMLInputElement>(`input[name="kind"][value="${requestedKind}"]`);
+ if(option)option.checked=true;
+}
+
 form?.addEventListener('submit',async event=>{
  event.preventDefault();const title=titleInput.value.trim(),kind=String(new FormData(form).get('kind')||'movie');
  submitButton.disabled=true;submitButton.querySelector('span').textContent='جارٍ إعداد المراجعة...';resultBox.hidden=true;status('يجري إعداد التحليل النقدي وتجربة المزوّدات المتاحة. قد يستغرق ذلك لحظات.');
