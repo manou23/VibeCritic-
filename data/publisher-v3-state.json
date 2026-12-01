@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T20:13:28.005Z",
+  "updatedAt": "2026-12-01T20:39:19.556Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5867,103 +5867,400 @@
         "popularity": 758,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-01T19:16:22.192Z",
-      "updatedAt": "2026-12-01T20:13:28.005Z",
+      "updatedAt": "2026-12-01T20:38:30.315Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Candidate already has a published review (matched by catalog ID, original title or release date); skipped without another AI attempt.",
+      "provider": "openai",
+      "tokens": 5980,
+      "articlePath": "src/content/reviews/game-death-stranding-2-on-the-beach-891532.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-death-stranding-2-on-the-beach-891532/"
+    },
+    "game:635386": {
+      "key": "game:635386",
+      "type": "game",
+      "id": "635386",
+      "title": "Symphonia",
+      "item": {
+        "type": "game",
+        "id": "635386",
+        "name": "Symphonia",
+        "date": "2024-12-05",
+        "popularity": 758,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T20:38:32.568Z",
+      "updatedAt": "2026-12-01T20:38:33.364Z",
       "nextAttemptAt": null,
       "evidence": {
-        "title": "Death Stranding 2: On The Beach",
+        "title": "Symphonia",
         "type": "game",
-        "collectedAt": "2026-12-01T19:16:23.351Z",
-        "sourceId": "game:891532",
+        "collectedAt": "2026-12-01T20:38:33.363Z",
+        "sourceId": "game:635386",
         "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/death-stranding-2",
-        "overview": "Embark on an inspiring mission of human connection beyond the UCA. Sam—with companions by his side—sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected? Step by step, legendary game creator Hideo Kojima changes the world once again.",
+        "sourceUrl": "https://rawg.io/games/symphonia-2",
+        "overview": "In the realm of Symphonia, music acts as a source of life and energy. But since the founders and their orchestra vanished the inhabitants are divided, and the world slowly falls into silence. What if there was a way to gather a new orchestra? That's the question Philemon, the mysterious musician in Symphonia, will have to answer. Embody a mysterious violinist, brought back to life in a declining world. Your violin and bow are both your instrument and a means of transport. Catapult yourself through the world, and complete levels by solving exciting platforming challenges while re-activating the machinery that brings life and energy back to this world. Discover a musical world, based on the symphonic orchestra, and filled with colourful characters. Each area in Symphonia has its own distinct feel and characters, and each room is hand-crafted. Meet prodigious musicians and try to convince them to join the orchestra. A unique soundtrack, based on the romantic musical period, crafted by composer Olivier Esman. Enjoy the performance of the Scoring Orchestra Paris, recorded specifically for Symphonia and written by composer Olivier Esman and his partners Alexandre Bucas-Français and Lou Corroyer. Play engrossing concerts, each centred around one of the families of instruments – Strings, Brass and Woodwinds. Explore, navigate, play the violin, gather musicians. Awaken Symphonia.Experience and overcome great platforming challenges with all of Philemon's abilitiesDiscover various environments which combine music and machineryPlay the violin to activate level elements and bring life to the realmGather musical Prodigies and play breathtaking concerts to bring music, joy, and glory, back to the land",
         "sources": [
           {
             "name": "RAWG",
-            "url": "https://rawg.io/games/death-stranding-2",
-            "extract": "Embark on an inspiring mission of human connection beyond the UCA. Sam—with companions by his side—sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected? Step by step, legendary game creator Hideo Kojima changes the world once again.",
+            "url": "https://rawg.io/games/symphonia-2",
+            "extract": "In the realm of Symphonia, music acts as a source of life and energy. But since the founders and their orchestra vanished the inhabitants are divided, and the world slowly falls into silence. What if there was a way to gather a new orchestra? That's the question Philemon, the mysterious musician in Symphonia, will have to answer. Embody a mysterious violinist, brought back to life in a declining world. Your violin and bow are both your instrument and a means of transport. Catapult yourself through the world, and complete levels by solving exciting platforming challenges while re-activating the machinery that brings life and energy back to this world. Discover a musical world, based on the symphonic orchestra, and filled with colourful characters. Each area in Symphonia has its own distinct feel and characters, and each room is hand-crafted. Meet prodigious musicians and try to convince them to join the orchestra. A unique soundtrack, based on the romantic musical period, crafted by composer Olivier Esman. Enjoy the performance of the Scoring Orchestra Paris, recorded specifically for Symphonia and written by composer Olivier Esman and his partners Alexandre Bucas-Français and Lou Corroyer. Play engrossing concerts, each centred around one of the families of instruments – Strings, Brass and Woodwinds. Explore, navigate, play the violin, gather musicians. Awaken Symphonia.Experience and overcome great platforming challenges with all of Philemon's abilitiesDiscover various environments which combine music and machineryPlay the violin to activate level elements and bring life to the realmGather musical Prodigies and play breathtaking concerts to bring music, joy, and glory, back to the land",
             "kind": "catalog-metadata"
           },
           {
             "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Death_Stranding_2%3A_On_the_Beach",
-            "extract": "Death Stranding 2: On the Beach is a 2025 action-adventure game developed by Kojima Productions and published by Sony Interactive Entertainment. It is co-written, co-produced, designed, and directed by Hideo Kojima. Serving as the sequel to Death Stranding (2019), On the Beach features the previous game's central characters, including Sam, Fragile, and Higgs, reprised by Norman Reedus, Léa Seydoux, and Troy Baker, respectively. They are joined by a cast consisting of Elle Fanning, Shioli Kutsuna, Luca Marinelli, Alastair Duncan, Alissa Jung, Debra Wilson, and Tommie Earl Jenkins, as well as the likenesses of filmmakers George Miller, Fatih Akin, Guillermo del Toro, and Nicolas Winding Refn, the latter two returning from the previous game.",
+            "url": "https://en.wikipedia.org/wiki/Symphonia",
+            "extract": "Symphonia is a much-discussed word, applied at different times to the bagpipe, the drum, the hurdy-gurdy, and finally a kind of clavichord. The sixth of the musical instruments enumerated in Book of Daniel, Daniel 3, translated \"dulcimer\" in the 17th-century King James Bible; in all probability it refers to the bagpipe.",
             "kind": "encyclopedia"
           },
           {
-            "name": "YouTube — PlayStation Italia",
-            "url": "https://www.youtube.com/watch?v=gqqrOf4U4bw",
-            "extract": "Verified public, embeddable promotional trailer: Death Stranding 2: On The Beach | \"No Rain No Rainbow\" Launch Trailer | PC",
+            "name": "YouTube — ID@XBOX",
+            "url": "https://www.youtube.com/watch?v=WqPFKQ-8dXY",
+            "extract": "Verified public, embeddable promotional trailer: Symphonia Launch Trailer",
             "kind": "promotional"
           }
         ],
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 116 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "gqqrOf4U4bw",
-        "youtubeVideoTitle": "Death Stranding 2: On The Beach | \"No Rain No Rainbow\" Launch Trailer | PC",
-        "youtubeChannel": "PlayStation Italia",
-        "releaseDate": "2025-06-26",
+        "editorialReviewSources": 0,
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "WqPFKQ-8dXY",
+        "youtubeVideoTitle": "Symphonia Launch Trailer",
+        "youtubeChannel": "ID@XBOX",
+        "homepage": "https://www.symphonia-game.com/",
+        "releaseDate": "2024-12-05",
         "genres": [
           "Action",
-          "Adventure"
+          "Adventure",
+          "Indie"
+        ],
+        "platforms": [
+          "PC",
+          "macOS"
+        ],
+        "developers": [
+          "ISART DIGITAL",
+          "Sunny Peak"
+        ],
+        "rating": 2.05,
+        "ratingScale": 5,
+        "votes": 21,
+        "poster": "https://media.rawg.io/media/screenshots/e79/e798477413a08e16369dc064dc55524b.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:705616": {
+      "key": "game:705616",
+      "type": "game",
+      "id": "705616",
+      "title": "Warhammer 40,000: Space Marine II",
+      "item": {
+        "type": "game",
+        "id": "705616",
+        "name": "Warhammer 40,000: Space Marine II",
+        "date": "2024-09-09",
+        "popularity": 694,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T20:38:34.766Z",
+      "updatedAt": "2026-12-01T20:38:35.339Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Warhammer 40,000: Space Marine II"
+    },
+    "game:881537": {
+      "key": "game:881537",
+      "type": "game",
+      "id": "881537",
+      "title": "Once Human",
+      "item": {
+        "type": "game",
+        "id": "881537",
+        "name": "Once Human",
+        "date": "2024-07-10",
+        "popularity": 669,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T20:38:36.663Z",
+      "updatedAt": "2026-12-01T20:38:37.396Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Once Human",
+        "type": "game",
+        "collectedAt": "2026-12-01T20:38:37.396Z",
+        "sourceId": "game:881537",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/once-human",
+        "overview": "The apocalypse changed everything. Human, animal, plant… all are infested by an alien creature – Stardust. As a Meta-Human, you can survive the contamination and use the power of Stardust. Play alone or join others to fight, build and explore. When the world is in chaos, you are our last hope. Survive in the wilderness You wake up in the middle of nowhere. You'll have to brace yourself for the cruelty of nature (from monsters to lack of food); however, Stardust's influence does not restrict to living things, it also affects the soil and water. Eating polluted food and drinking dirty water will reduce your Sanity. When your Sanity drops, your max HP would drop accordingly. To eat or not to eat, it's a question. Fight against monsters Battle numerous enemies that are once human, and challenge bosses from another dimension to gain powerful items and ease Stardust pollution. You are not only fighting for yourself, but also fighting for the survivors. Customize weapons With about 100 gun blueprints divided into seven categories for you to collect and craft, every loot grants you something new. Did I mention accessories and gun perks? Right, they are the heroes here. If our current weapon cannot satisfy your need, you can add different parts and perks, upgrade your firearm to your heart's content. Build territory Use Territory Core to build a house of your own. You can keep a practical style, jamming everything needed in a small room; or you can design a townhouse with a patio, kitchen, garage… The best part is, you can relocate your territory any time you want! Find out the truth Delve into the truth of Stardust, find out where it came from, and what it wants. In the journey of seeking truth, you may feel alone, but you are never alone. There are several factions in the world, some can be violent and hostile, others might be friendly and helpful. Explore human settlements to learn their stories or exterminate bosses without leaving a name for survivors to praise, the choices are yours.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/once-human",
+            "extract": "The apocalypse changed everything. Human, animal, plant… all are infested by an alien creature – Stardust. As a Meta-Human, you can survive the contamination and use the power of Stardust. Play alone or join others to fight, build and explore. When the world is in chaos, you are our last hope. Survive in the wilderness You wake up in the middle of nowhere. You'll have to brace yourself for the cruelty of nature (from monsters to lack of food); however, Stardust's influence does not restrict to living things, it also affects the soil and water. Eating polluted food and drinking dirty water will reduce your Sanity. When your Sanity drops, your max HP would drop accordingly. To eat or not to eat, it's a question. Fight against monsters Battle numerous enemies that are once human, and challenge bosses from another dimension to gain powerful items and ease Stardust pollution. You are not only fighting for yourself, but also fighting for the survivors. Customize weapons With about 100 gun blueprints divided into seven categories for you to collect and craft, every loot grants you something new. Did I mention accessories and gun perks? Right, they are the heroes here. If our current weapon cannot satisfy your need, you can add different parts and perks, upgrade your firearm to your heart's content. Build territory Use Territory Core to build a house of your own. You can keep a practical style, jamming everything needed in a small room; or you can design a townhouse with a patio, kitchen, garage… The best part is, you can relocate your territory any time you want! Find out the truth Delve into the truth of Stardust, find out where it came from, and what it wants. In the journey of seeking truth, you may feel alone, but you are never alone. There are several factions in the world, some can be violent and hostile, others might be friendly and helpful. Explore human settlements to learn their stories or exterminate bosses without leaving a name for survivors to praise, the choices are yours.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Once_Human",
+            "extract": "Once Human may refer to:Once Human , a 2024 post-apocalyptic survival game Once Human (band), a heavy-metal band founded in 2014",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.oncehuman.game",
+            "url": "https://www.oncehuman.game/",
+            "extract": "The Visional Wheel turns in Once Human S5! Dive into a free-to-play multiplayer survival game where a Maestro warps reality. Build your base, team up for PvE raids, and strike back with beats to survive this post-apocalyptic MMO! Once Human fully supports cross-platform play. You can join your friends on the same server regardless of the platform you're using.",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — XBOX",
+            "url": "https://www.youtube.com/watch?v=jTbZmTO4auk",
+            "extract": "Verified public, embeddable promotional trailer: Once Human Season 5: Dissonant Resonance - Gameplay Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "jTbZmTO4auk",
+        "youtubeVideoTitle": "Once Human Season 5: Dissonant Resonance - Gameplay Trailer",
+        "youtubeChannel": "XBOX",
+        "homepage": "https://www.oncehuman.game",
+        "releaseDate": "2024-07-10",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Simulation"
+        ],
+        "platforms": [
+          "Android",
+          "iOS",
+          "PC"
+        ],
+        "developers": [
+          "Starry Studio"
+        ],
+        "rating": 2.8,
+        "ratingScale": 5,
+        "votes": 50,
+        "poster": "https://media.rawg.io/media/games/7b2/7b25b5a9557510f5bc706a3b2e4dd0fe.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:301516": {
+      "key": "game:301516",
+      "type": "game",
+      "id": "301516",
+      "title": "Last Epoch",
+      "item": {
+        "type": "game",
+        "id": "301516",
+        "name": "Last Epoch",
+        "date": "2024-02-21",
+        "popularity": 658,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T20:38:38.937Z",
+      "updatedAt": "2026-12-01T20:38:39.584Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Last Epoch",
+        "type": "game",
+        "collectedAt": "2026-12-01T20:38:39.584Z",
+        "sourceId": "game:301516",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/last-epoch",
+        "overview": "Last Epoch combines time travel, exciting dungeon crawling, engrossing character customization and endless replayability to create an Action RPG for veterans and newcomers alike. Travel through the world of Eterra’s past and face dark empires, wrathful gods and untouched wilds – to find a way to save time itself from The Void. Key Features 15 Mastery Classes Begin your adventure as a base class which can then specialize into one of three Mastery Classes. When specializing into a certain Mastery you will be able to access new skills and specialize your playstyle! 100+ Skill Trees Every active skill has its own augment tree that can completely change how the skill functions. Transform your skeletons into archers, your lightning blast into chain lightning, or make your serpent strike summon snakes to fight alongside you! Hunt Rare & Powerful Loot Fill your arsenal with magic items you craft to perfection, change the rules of your build with powerful unique and set items, and always have that next upgrade just on the horizon with Last Epoch's randomized loot system. Time Travel The world of Eterra is home to many factions and secrets. Travel to different points in time to change the world's fate, and fight to set it onto a new path. Endless replayability With a wealth of classes and skills to customize, deep game systems, randomized loot, and continuing development, Last Epoch is a game that will keep you coming back. Easy to Learn, Hard to Master We're committed to making our gameplay approachable through breaking up the required learning and being transparent. At the same time, overcoming some of the most challenging content will require deep knowledge and pushing your build to its limits.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/last-epoch",
+            "extract": "Last Epoch combines time travel, exciting dungeon crawling, engrossing character customization and endless replayability to create an Action RPG for veterans and newcomers alike. Travel through the world of Eterra’s past and face dark empires, wrathful gods and untouched wilds – to find a way to save time itself from The Void. Key Features 15 Mastery Classes Begin your adventure as a base class which can then specialize into one of three Mastery Classes. When specializing into a certain Mastery you will be able to access new skills and specialize your playstyle! 100+ Skill Trees Every active skill has its own augment tree that can completely change how the skill functions. Transform your skeletons into archers, your lightning blast into chain lightning, or make your serpent strike summon snakes to fight alongside you! Hunt Rare & Powerful Loot Fill your arsenal with magic items you craft to perfection, change the rules of your build with powerful unique and set items, and always have that next upgrade just on the horizon with Last Epoch's randomized loot system. Time Travel The world of Eterra is home to many factions and secrets. Travel to different points in time to change the world's fate, and fight to set it onto a new path. Endless replayability With a wealth of classes and skills to customize, deep game systems, randomized loot, and continuing development, Last Epoch is a game that will keep you coming back. Easy to Learn, Hard to Master We're committed to making our gameplay approachable through breaking up the required learning and being transparent. At the same time, overcoming some of the most challenging content will require deep knowledge and pushing your build to its limits.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Last_Epoch",
+            "extract": "Last Epoch is a time-travel themed, loot-based hack and slash action role-playing game developed and published by Eleventh Hour Games.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — lastepoch.com",
+            "url": "https://lastepoch.com/",
+            "extract": "Last Epoch is a time travel action-RPG. Face dark empires, wrathful Gods and untouched wilds to find a way to save Eterra and time itself from The Void. Every skill has its own augment tree that allows you to control, alter, and empower your playstyle. Evolve your Skeletal Warriors into stealthy assassins or dead-eye archers; transform your classic Fireball into an unrelenting flamethrower or a heat-seeking pyro-bomb; change your trusty Javelin into a devastating lightning storm or take a defensive approach with a holy battle standard of protection for you and your allies. Learn more Your adventure transcends time when a mysterious force sends you into a ruined future. Only by uncovering the secrets of the past will you be able to reforge the future and save the world of Eterra from the Void. Learn more Fill your arsenal with magic items that you can craft to perfection, change the rules of your build with powerful unique and set items, and know that next upgrade just on the horizon with Last Epoch's deep and randomized loot system. Last Epoch's community-revered crafting system features robust and deterministic upgrade mechanics, allowing you to control your character's power progression. Learn more Choose how you want to play - Hardcore for the thrill of permanent death, Solo Self-Found for the rugged individualist. More Challenge Modes are coming soon. Team up with other players or go offline and rely on your strength alone. A lone wolf can conquer the dangers in Eterra, but a party of travelers is a force to be reckoned with. Constant evolution. Each Season comes with original content, reset leaderboards, and a new economy - the perfect opportunity to adventure with a fresh start. Ascend the ranks of the leaderboards. Compare your growth to that of players above and below you and see just how much further you need to climb to reach the top. The team working on Last Epoch is a dedicated group of ARPG enthusiasts and is passionate about the work being done. We make it our purpose to be a part of our amazing community, and to have you join us in the conversation, feedback, and joy of making Last Epoch. © 2026 Eleventh Hour Games • Terms of Service • Privacy Policy • Cookie Settings",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — PlayStation Australia",
+            "url": "https://www.youtube.com/watch?v=8WMQJtk6weA",
+            "extract": "Verified public, embeddable promotional trailer: Last Epoch | State of Play: September 2025 - Orobyss Expansion Announcement Trailer | PS5",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "8WMQJtk6weA",
+        "youtubeVideoTitle": "Last Epoch | State of Play: September 2025 - Orobyss Expansion Announcement Trailer | PS5",
+        "youtubeChannel": "PlayStation Australia",
+        "homepage": "https://lastepochgame.com/",
+        "releaseDate": "2024-02-21",
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG",
+          "Indie"
+        ],
+        "platforms": [
+          "Linux",
+          "macOS",
+          "PC"
+        ],
+        "developers": [
+          "Eleventh Hour Games"
+        ],
+        "rating": 3.58,
+        "ratingScale": 5,
+        "votes": 90,
+        "poster": "https://media.rawg.io/media/games/dd8/dd8f2a04d55c3556dc3cbdc59158df80.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:476122": {
+      "key": "game:476122",
+      "type": "game",
+      "id": "476122",
+      "title": "Stellar Blade",
+      "item": {
+        "type": "game",
+        "id": "476122",
+        "name": "Stellar Blade",
+        "date": "2024-04-26",
+        "popularity": 652,
+        "source": "RAWG"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T20:38:40.407Z",
+      "updatedAt": "2026-12-01T20:39:19.556Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Stellar Blade",
+        "type": "game",
+        "collectedAt": "2026-12-01T20:38:41.356Z",
+        "sourceId": "game:476122",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/project-eve-tba",
+        "overview": "Project Eve is an action-adventure game that takes place in the not-too-distant future on the ruined Earth against unknown enemies. Accompany the powerful heroine Eve, join forces with comrades along the way, and take up the challenge against the tough adventure.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/project-eve-tba",
+            "extract": "Project Eve is an action-adventure game that takes place in the not-too-distant future on the ruined Earth against unknown enemies. Accompany the powerful heroine Eve, join forces with comrades along the way, and take up the challenge against the tough adventure.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Stellar_Blade",
+            "extract": "Stellar Blade is a 2024 action-adventure game developed by Shift Up. Players take control of the protagonist, Eve, as she embarks on a mission to save humanity from a relentless war against an alien race known as the Naytibas in a distant future. Throughout her journey, Eve is joined by her squad and other survivors as they fight to reclaim Earth.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.stellar-blade.com",
+            "url": "https://www.stellar-blade.com/ns2/",
+            "extract": "STELLAR BLADE COMPLETE EDITION is coming to Nintendo Switch 2 on November 5th, 2026. Pre-order now. The future of humanity hangs in the balance in Stellar Blade, a story-driven action adventure. Experience the acclaimed PlayStation5 and PC hit Stellar Blade&trade; from SHIFT UP, now optimized for NINTENDO SWITCH&trade; Praised for its exhilarating combat, stunning visuals, and immersive world, Stellar Blade continues to win over players worldwide.",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — SHIFT UP Official Channel",
+            "url": "https://www.youtube.com/watch?v=trMkpK0EwSo",
+            "extract": "Verified public, embeddable promotional trailer: Stellar Blade - Live Action Launch Trailer - Nintendo Switch 2",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 106 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "trMkpK0EwSo",
+        "youtubeVideoTitle": "Stellar Blade - Live Action Launch Trailer - Nintendo Switch 2",
+        "youtubeChannel": "SHIFT UP Official Channel",
+        "homepage": "https://www.stellar-blade.com/",
+        "releaseDate": "2024-04-26",
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG"
         ],
         "platforms": [
           "PC",
           "PlayStation 5"
         ],
         "developers": [
-          "Kojima Productions"
+          "SHIFT UP"
         ],
-        "rating": 4.36,
+        "rating": 4.22,
         "ratingScale": 5,
-        "votes": 116,
-        "poster": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg"
+        "votes": 106,
+        "poster": "https://media.rawg.io/media/games/fbd/fbdef5455da4c4033bed896e1540f6a1.jpg"
       },
       "sections": [],
       "article": {
-        "headline": "Death Stranding 2: On the Beach — مشروع طموح لا تكفي الأدلة المتاحة للحكم على تنفيذه",
-        "summary": "تقدّم المعلومات الموثقة عن Death Stranding 2: On the Beach أساساً واضحاً لفهم موقع اللعبة: مغامرة وحركة من تطوير Kojima Productions، تتمحور حول رحلة سام ورفاقه لإنقاذ البشرية، وتعيد شخصيات أساسية من الجزء الأول ضمن عمل كتبه وأخرجه هيديو كوجيما. كما تؤكد صدورها في 2025 على PlayStation 5 والحاسب الشخصي. لكن ملف الأدلة لا يتضمن مراجعات مستقلة مفصلة، ولا وصفاً موثقاً لأنظمة اللعب أو الإخراج الفني أو الموسيقى أو الإيقاع. لذلك لا يصح تحويل طموح الفكرة أو شهرة فريق العمل إلى تزكية لجودة التجربة. الحكم هنا نهائي بقدر ما تسمح به المادة: الفرضية والسياق واعدان، أما نجاح التنفيذ فيبقى غير مثبت.",
-        "verdict": "تبدو Death Stranding 2: On the Beach، وفق الحقائق المتاحة، تتمة ذات طموح موضوعي واضح: مواصلة عالم الجزء الأول، وإعادة سام وشخصيات محورية، ومساءلة معنى الاتصال بينما يخوض الأبطال مهمة لإنقاذ البشرية. هذه عناصر تمنحها هوية أولية قوية، لكنها لا تكفي وحدها لإثبات أن القصة مؤثرة أو أن اللعب متنوع أو أن الجوانب الفنية متقنة. لا يشتمل الملف على أدلة مستقلة كافية عن هذه الجوانب، ولذلك لا أقدّم حكماً متخيلاً على تجربة لم أوثقها، ولا أتعامل مع متوسط الجمهور كبديل عن النقد. التوصية الممكنة محدودة: قد تهم محبي السلسلة ومن يتابعون أعمال كوجيما، لكن التوصية الحاسمة للآخرين تتطلب معلومات موثقة أكثر عن التنفيذ الفعلي.",
-        "body": "## مقدمة وسياق العمل\nصدرت Death Stranding 2: On the Beach في 2025، وتصفها البيانات المتاحة بأنها لعبة حركة ومغامرة من تطوير Kojima Productions، على PlayStation 5 والحاسب الشخصي. وهي تتمة للعبة Death Stranding الصادرة عام 2019، ويُنسب إليها التأليف والإنتاج المشترك والتصميم والإخراج لهيديو كوجيما. هذه حقائق تمنح العمل سياقاً واضحاً: إنه ليس بداية مستقلة، بل عودة إلى عالم وشخصيات سبق تقديمها. لكن ملف الأدلة لا يضم مراجعات نقدية مستقلة مفصلة أو تقارير تجربة، بل بيانات فهرسة ومعلومات موسوعية ومقطعاً ترويجياً رسمياً. لذلك فهذه مراجعة تحريرية لما يمكن إثباته، لا ادعاء بتجربة اللعب أو مشاهدة المقطع، ولا حكم يتجاوز المادة المتاحة.\n\n## الفكرة والقصة أو التجربة\nتصف خلاصة RAWG سام ورفاقه وهم ينطلقون في رحلة جديدة لإنقاذ البشرية من الانقراض، خارج نطاق UCA، وسط عالم تحيط به أعداء وعقبات ذات طابع غير مألوف. وتضع الخلاصة سؤالاً موضوعياً لافتاً في المركز: هل كان ينبغي لنا أن نتواصل؟ هذه الفكرة تواصل، على مستوى الوصف، انشغال السلسلة بالصلة بين البشر، وتربطها بمهمة ذات رهانات وجودية. لكنها لا تكشف تفاصيل الحبكة أو كيفية تطور السؤال أو ما إذا كان السرد يقدّم إجابة مقنعة. ومن ثم يمكن وصف نقطة الانطلاق بأنها واعدة ومحددة، لا اعتبارها دليلاً على قصة ناجحة. لا تتوفر هنا معلومات كافية عن بنية المهام أو الخيارات أو مقدار ما يتيحه العمل للاعب من تأثير في مجرى الأحداث.\n\n## السرد والشخصيات أو تصميم اللعب\nتؤكد المعلومات الموسوعية عودة سام وفراغايل وهيغز، بأداء نورمان ريدس وليا سيدو وتروي بيكر، إلى جانب طاقم يضم Elle Fanning وShioli Kutsuna وLuca Marinelli وآخرين. ويذكر المصدر أيضاً عودة أسماء سينمائية معروفة في تجسيد الشخصيات أو صورها، من بينها Guillermo del Toro وNicolas Winding Refn، مع انضمام George Miller وFatih Akin. اتساع الطاقم حقيقة مهمة لفهم حجم المشروع وطريقة تقديم عالمه، لكنه لا يسمح بالحكم على عمق الشخصيات أو جودة الأداء أو الانسجام بينها. أما تصميم اللعب، فالمادة لا توثق آليات محددة ولا تشرح كيف توازن اللعبة بين الحركة والمغامرة. لذلك لا يصح اختراع تفاصيل عن القتال أو الاستكشاف أو إدارة الموارد. الثابت فقط هو تصنيفها العام، وهو أوسع من أن يصف وحده طبيعة التجربة.\n\n## الإخراج والجوانب الفنية\nتجمع نسبة التأليف والإخراج والتصميم إلى كوجيما بين جوانب رئيسية من قيادة المشروع، وهي معلومة تساعد على فهم وحدة الرؤية المعلنة. كما أن استمرار العمل من تطوير Kojima Productions يثبت صلة مؤسسية مباشرة بالجزء الأول. لكن اسم المخرج أو سجل الفريق لا يقوم مقام تحليل نتيجة التنفيذ؛ فلا تتضمن الأدلة وصفاً موثقاً للمشاهد أو بنية الإخراج أو جودة الرسوم المتحركة أو استقرار الأداء التقني. لا توجد كذلك بيانات عن الدقة أو معدل الإطارات أو فروق النسختين. لهذا لا يمكن تحويل السمعة أو حجم الأسماء المشاركة إلى أحكام من قبيل «إخراج متقن» أو «تقنيات متطورة». التقييم المنضبط هنا هو أن القيادة الإبداعية معلومة، بينما أثرها الفني في المنتج النهائي غير قابل للقياس من هذا الملف.\n\n## الصورة والهوية البصرية\nيشير وصف RAWG إلى عالم يواجه فيه الأبطال أعداء وعقبات غير مألوفة، ويصفه بعبارات توحي بنبرة مقلقة. هذه إشارة عامة إلى المزاج القصصي، وليست وصفاً موثقاً للألوان أو تصميم البيئات أو وضوح الصورة أو تمايز المناطق. ويتوفر رابط لمقطع إطلاق رسمي من PlayStation Italia بعنوان «No Rain No Rainbow»، لكن وجود رابط وعنوان لا يثبت وحده ما يظهر في المقطع، ولا يجيز نسبة خصائص بصرية بعينها إلى اللعبة. لذلك لا يمكن تقييم جودة التحريك أو تصميم الشخصيات أو التكوين البصري، كما لا تتوفر مقارنة موثقة بين نسختي الحاسب وPlayStation 5. يمكن القول إن عنوان العمل وعالمه المعلن يتيحان توقع هوية خاصة، لكن التوقع ليس نتيجة نقدية، ولا ينبغي أن يحل محل أدلة مشاهدة أو تحليل مستقلة.\n\n## الصوت والموسيقى والأداء\nتسجل البيانات أسماء ممثلين عائدين ومنضمين إلى الطاقم، وهذا يثبت اتساع الحضور التمثيلي، لا جودة الأداء الصوتي أو اتساقه أو ملاءمته للشخصيات. كما أن عنوان المقطع الترويجي يتضمن عبارة «No Rain No Rainbow»، لكن الملف لا يقدم معلومات عن مؤلف الموسيقى أو المسارات أو تصميم المؤثرات، ولا يشرح صلة العبارة بالموسيقى داخل اللعبة. بناء على ذلك لا يمكنني وصف الموسيقى بأنها مؤثرة، أو المؤثرات بأنها غامرة، أو الأداء بأنه استثنائي؛ فهذه أحكام تتطلب مادة مسموعة موثقة وتحليلاً لها. المعلومة التي يمكن تثبيتها هي وجود طاقم معروف ومتعدد الأسماء، مع بقاء أثره السمعي والأدائي غير محسوم. ومن غير المنصف احتساب شهرة الممثلين دليلاً تلقائياً على نجاح الشخصيات.\n\n## الإيقاع والبناء وتنوع المحتوى\nلا تقدم المصادر المتاحة وصفاً لمدة اللعبة، أو توزيع فصولها، أو تنوع المهام، أو وتيرة الانتقال بين السرد واللعب. كذلك لا توثق مقدار الحرية في الاستكشاف، أو تكرار الأنشطة، أو وجود أطوار إضافية. وصفها بأنها لعبة حركة ومغامرة يحدد فئتها العامة، لكنه لا يكشف إن كان الإيقاع متماسكاً أو إن كان المحتوى يتجدد على امتداد الرحلة. ومن هنا لا يمكن الجزم بأنها بطيئة أو سريعة، ولا مدح تنوعها أو انتقاد التكرار فيها. هذه فجوة أساسية لأن الإيقاع عنصر مؤثر في تجربة لعبة بهذا الحجم المفترض، إلا أن «الحجم» نفسه غير موثق في ملف الأدلة. لذا تظل درجة هذا المحور احترازية، ولا ينبغي قراءتها بوصفها خلاصة اختبار مباشر.\n\n## نقاط القوة\nأبرز ما تدعمه الأدلة إيجابياً هو وضوح الفرضية المركزية: مهمة إنقاذ البشرية موصولة بسؤال عن جدوى الاتصال، لا بمجرد هدف عملي معزول. وثانياً، تعود شخصيات أساسية من الجزء الأول، ما يمنح التتمة استمرارية معلومة لمحبي العالم السابق. وثالثاً، يجمع المشروع بين كوجيما بوصفه كاتباً ومخرجاً ومصمماً، وبين Kojima Productions بوصفها المطور، وهو إطار إبداعي واضح لا يحتاج إلى تخمين. ورابعاً، يضم طاقم التمثيل أسماء عائدة وأخرى جديدة، ما يثبت اتساع شبكة الشخصيات المشاركة. وأخيراً، صدورها على الحاسب وPlayStation 5 يتيح وجودها على منصتين موثقتين. هذه نقاط قوة في الفكرة والسياق والتقديم المعلن، لا شهادة على أن التنفيذ قد نجح في تحويلها إلى تجربة ممتازة.\n\n## نقاط الضعف\nأوضح تحفظ نقدي هو قصور ملف الأدلة عن إثبات جودة التجربة نفسها: لا توجد مراجعات مستقلة مفصلة، ولا معلومات مباشرة عن اللعب أو الصورة أو الصوت أو الإيقاع. وهذا قصور في أساس الحكم، وليس عيباً يمكن نسبته إلى اللعبة. وعلى مستوى العمل كما تصفه البيانات، اعتمادها بوصفها تتمة وشخصياتها المرتبطة بالجزء الأول قد يجعل فهم سياقها السابق مهماً للوافدين الجدد؛ لكنه احتمال معقول لا دليل على أن اللعبة تفشل في استقبالهم. كذلك لا تتيح المنصات المذكورة وحدها معرفة مدى سهولة الوصول أو جودة كل نسخة. لا أدرج هنا مشكلات تقنية أو عيوب سردية مزعومة، لأنها غير مثبتة. والنتيجة أن قائمة السلبيات المنصفة تتعلق أساساً بما لا يمكن التحقق منه، لا بادعاءات عن عيوب لم توثقها المصادر.\n\n## لمن يناسب هذا العمل؟\nوفق ما هو معلوم، تبدو اللعبة ذات صلة خاصة بمن تابع Death Stranding الأولى، لأن العمل استمرار لها ويعيد شخصياتها المحورية. كما قد تهم من يتابع مشاريع كوجيما، أو ينجذب إلى قصص تضع الاتصال الإنساني ومصير البشرية ضمن أسئلتها المعلنة. لكن هذا ترشيح مبني على الموضوع والسياق، لا على تأكيد أن أسلوب اللعب يلائم تفضيلات بعينها؛ فلا تتوفر تفاصيل كافية عن درجة الحركة أو الاستكشاف أو التعقيد. أما من يبحث عن توصية قاطعة بناءً على جودة التنفيذ، فيحتاج إلى مراجعات مستقلة أوسع أو أدلة مباشرة على مكونات التجربة. ويذكر RAWG متوسطاً جماهيرياً قدره 4.36 من 5 استناداً إلى 116 صوتاً. هذا مؤشر ثانوي منسوب للمنصة، لا بديل عن الحكم التحريري، ولا يكفي وحده لاستنتاج أسباب رضا المصوتين.\n\n## الحكم النهائي\nDeath Stranding 2: On the Beach تملك أساساً مفاهيمياً واضحاً، واستمرارية معروفة، وطاقماً وقيادة إبداعية موثقين؛ وهذه عناصر تمنحها حضوراً أولياً جديراً باهتمام جمهور السلسلة. لكن الأدلة المقدمة لا تكشف كيف نُفذت القصة، أو كيف يعمل اللعب فعلياً، أو ما مستوى الجوانب البصرية والسمعية والإيقاعية. لذلك لا يمكن إصدار تزكية نوعية مكتملة بأمانة، ولا يصح سد الفراغ بانطباعات متخيلة. الدرجة الإجمالية هنا تعكس حكماً احترازياً على محدودية ما أمكن إثباته، لا تقريراً بأن اللعبة متوسطة الجودة. أوصي بها مبدئياً لمتابعي الجزء الأول والمهتمين بموضوعها، مع التحفظ على تقديم توصية أوسع إلى أن تتوافر مصادر نقدية مستقلة تفصيلية.",
-        "scores": {
-          "story": 5.5,
-          "visuals": 5,
-          "sound": 5,
-          "pacing": 5
-        },
+        "headline": "Stellar Blade: ما الذي يقوله متوسط الجمهور، وما الذي لا تثبته المصادر؟",
+        "summary": "تقدم البيانات المتاحة عن Stellar Blade صورة موثقة لكنها محدودة: اللعبة من تطوير SHIFT UP، وتضع اللاعب، وفق وصف ويكيبيديا، في دور Eve ضمن مسعى لإنقاذ البشرية ومواجهة النايتبا، بينما يصفها الموقع الرسمي بأنها مغامرة حركة ذات قصة. أما الإشارة الرقمية المتاحة فهي متوسط جمهور RAWG: ‏4.22 من 5، استناداً إلى 106 أصوات. هذه نتيجة جمهور المنصة وليست تقييماً تحريرياً، ولا توجد في ملف الأدلة مراجعات نقدية مستقلة كافية لصوغ حكم نقدي بديل. لذلك يمكن تحليل ما تقوله المصادر واختلاف نطاقها، لكن لا يمكن إثبات جودة اللعب أو الصورة أو الصوت أو السرد من هذه البيانات وحدها.",
+        "verdict": "الخلاصة أن Stellar Blade تحظى، وفق سجل RAWG المتاح، بمتوسط جمهور مقداره 4.22 من 5 من أصل 106 أصوات؛ وهذا يصف استجابات مستخدمي المنصة ولا يمثل درجة تحريرية صادرة عن VibeCritic. تؤكد المصادر هوية اللعبة العامة ومطورها وإطارها القصصي، كما يعلن الموقع الرسمي عن إصدار Complete Edition على Nintendo Switch 2 بتاريخ 5 نوفمبر 2026. لكنها لا تقدم مراجعات مستقلة كافية، ولا أدلة تسمح بالحكم المباشر على تنفيذ القتال أو جودة الصورة والصوت أو تماسك السرد. الأنسب إذن قراءة النتيجة بوصفها إشارة جمهور محدودة النطاق، مع إبقاء ما يتجاوزها مفتوحاً للتحقق.",
+        "body": "### متوسط الجمهور: رقم محدود الدلالة\n\nالمعلومة الرقمية الأساسية هنا هي متوسط مستخدمي RAWG: ‏4.22 من 5، محسوباً من 106 أصوات. ينبغي نقل هذا الرقم كما هو، مع اسم المنصة ومقياسها وحجم المشاركات، لا تحويله إلى حكم نقدي شامل. إنه متوسط جمهور مسجل على RAWG، وليس درجة تحريرية صادرة عن VibeCritic، ولا يبيّن ملف الأدلة طريقة اختيار المصوتين أو توزيع الأصوات أو تاريخ كل مشاركة. لذلك يثبت الرقم وجود استجابات مستخدمين ومتوسطها المسجل في المصدر، لكنه لا يكشف وحده أسباب التقييم أو مدى تمثيل المصوتين لجميع اللاعبين.\n\nوالتمييز بين هذا المتوسط وبين النقد التحريري جوهري. يشير ملف الأدلة صراحة إلى عدم كفاية التغطية النقدية المستقلة لإعداد مراجعة تحريرية، ويحدد جاهزية المادة بأنها قائمة على الجمهور. لا توجد هنا مراجعات منشورة لناقد أو مؤسسة يمكن تلخيص حججها أو مقارنتها برأي الجمهور؛ ومن ثم فإن نسبة موقف نقدي إلى جهة غير موجودة ستكون اختلاقاً. كما لا يصح اعتبار متوسط RAWG إجماعاً، أو استنتاج أن كل جانب من جوانب اللعبة نال الرضا نفسه. إنما يظل رقماً واحداً في سجل منصة، مع عدد أصوات معلوم وحدود منهجية غير مفصلة في المادة المتاحة.\n\n### فرضية اللعبة: وصف عام لا تجربة موصوفة\n\nتقدم بيانات RAWG وصفاً فهرسياً للعبة تحت عنوان Project Eve، بوصفها مغامرة حركة تقع على أرض مدمرة في مستقبل غير بعيد، وتواجه فيها البطلة أعداء مجهولين وتخوض تحدياً بمساعدة رفاق. أما ويكيبيديا فتعرّف Stellar Blade بأنها لعبة مغامرة وحركة صدرت عام 2024 وطورتها SHIFT UP، وتحدد النايتبا بوصفهم خصماً فضائياً، وتضع رحلة Eve في إطار إنقاذ البشرية واستعادة الأرض. هذان الوصفان يساعدان على فهم الإطار العام، لكنهما لا يقدمان تفاصيل تكفي لتقييم بناء المهام أو تطور الشخصيات أو إيقاع السرد.\n\nومن المهم ألا تختلط صياغة الفهرسة بالتحليل المباشر. وصف RAWG أعمّ، فيما يضيف ملخص ويكيبيديا أسماء وعناصر محددة؛ ولا يتيح أي منهما وحده فحص كيفية تنفيذ تلك العناصر داخل اللعب. كذلك لا توجد في الأدلة شهادة مشاهدة أو تجربة فعلية يمكن الاستناد إليها. لذلك لا يمكن الجزم بأن القتال عميق أو متنوع، أو أن العالم مقنع، أو أن رحلة Eve مؤثرة، لمجرد ورود هذه الموضوعات في الوصف. الحديث المنضبط يقتصر على ما تعلنه المصادر عن النوع والإطار والشخصيات، لا على جودة التنفيذ.\n\n### الإعلان الرسمي ومعلومات الإصدار\n\nيصف الموقع الرسمي Stellar Blade بأنها مغامرة حركة ذات قصة، ويعلن أن Complete Edition قادمة إلى Nintendo Switch 2 في 5 نوفمبر 2026، مع إتاحة الطلب المسبق بحسب النص المقتبس. كما يروّج الموقع للعبة بعبارات مثل القتال المثير والصور المبهرة والعالم الغامر، ويصفها بأنها حققت نجاحاً على PlayStation 5 والحاسوب الشخصي. هذه أقوال ترويجية من الناشر الرسمي، وينبغي أن تبقى منسوبة إليه لا أن تُعرض كأنها نتائج مستقلة أو أحكام تحققها هذه المادة. لا تتضمن الأدلة مراجعات فنية أو قياسات أداء تدعم تلك الصفات.\n\nتسجل بيانات الفهرسة منصتي PC وPlayStation 5، فيما يضيف الإعلان الرسمي إصدار Switch 2 المقرر في التاريخ المذكور. هذا اختلاف في نطاق المعلومات لا يلزم أن يكون تناقضاً: فالقائمة الفهرسية لا تعرض بالضرورة كل الإصدارات المستقبلية أو المعلنة، بينما يتناول الإعلان طبعة بعينها. ويورد الملف أيضاً مقطعاً ترويجياً بعنوان «Live Action Launch Trailer» من القناة الرسمية لـSHIFT UP. وجود المقطع يثبت توفر مادة ترويجية بهذا الاسم، لا محتوى اللعب الفعلي ولا خصائصه البصرية أو الصوتية.\n\n### ما تسمح به الأدلة وما تتركه مفتوحاً\n\nتسمح المصادر بتحديد المطور، والنوع العام، والشخصية المحورية والإطار القصصي، وبنقل متوسط RAWG وعدد الأصوات، فضلاً عن الإشارة إلى إعلان نسخة Switch 2. لكنها لا تحسم مستوى الأداء على المنصات المختلفة، ولا جودة الرسوم أو تصميم الصوت، ولا مدى نجاح السرد أو تنوع القتال. كما أن ملف الأدلة لا يحتوي على مراجعات مستقلة كافية، لذا لا توجد قاعدة موثقة لموازنة استقبال الجمهور بتقييمات النقاد أو لاستخلاص نقاط قوة وضعف فنية مؤكدة.\n\nوعليه، فإن القراءة الأكثر دقة ليست تحويل رقم الجمهور إلى توصية مطلقة، بل وضعه في سياقه: متوسط RAWG المسجل يعكس أصواتاً على منصة محددة، بينما الأوصاف الرسمية والفهرسية تقدم معلومات تعريفية أو ترويجية متفاوتة الغرض. أي حكم يتجاوز ذلك يحتاج إلى مراجعات نقدية أو بيانات لعب وأداء غير متوفرة هنا. هذه الحدود لا تنفي قيمة المتوسط ولا تثبت عكسه؛ إنها تحدد فقط ما يمكن قوله بأمان، وتمنع تقديم انطباع غير موثق بوصفه حقيقة.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
         "pros": [
-          "فرضية معلنة تربط مهمة إنقاذ البشرية بسؤال فلسفي عن الاتصال بين البشر.",
-          "عودة سام وفراغايل وهيغز، بما يوفر استمرارية موثقة مع الجزء الأول.",
-          "قيادة إبداعية واضحة؛ هيديو كوجيما منسوب إليه التأليف والإخراج والتصميم.",
-          "طاقم تمثيل واسع يضم أسماء عائدة ومنضمة حديثاً وفق البيانات المتاحة.",
-          "صدور موثق على PlayStation 5 والحاسب الشخصي."
+          "تتوفر بيانات تعريفية تسمي المطور SHIFT UP وتحدد إطار اللعبة العام وشخصية Eve.",
+          "يوفر RAWG متوسط جمهور معلناً مع مقياس واضح وعدد أصوات محدد.",
+          "يعلن الموقع الرسمي عن إصدار Complete Edition على Nintendo Switch 2 وتاريخ طرحه."
         ],
         "cons": [
-          "الأدلة المتاحة لا تكفي للحكم على جودة تنفيذ القصة أو تطور الشخصيات.",
-          "لا توجد معلومات موثقة كافية عن آليات اللعب أو تنوع المهام.",
-          "لا يمكن تقييم الصورة أو الموسيقى أو الأداء أو الإيقاع من البيانات المقدمة.",
-          "ارتباط العمل بالجزء الأول قد يجعل معرفة السياق السابق مهمة لبعض الوافدين الجدد، لكن أثر ذلك غير موثق."
+          "لا تتضمن الأدلة تغطية نقدية مستقلة كافية لصياغة تقييم تحريري قائم على مراجعات.",
+          "لا تكفي الأوصاف الفهرسية والإعلانات لإثبات جودة القتال أو الصورة أو الصوت أو السرد.",
+          "لا يوضح ملف الأدلة منهج جمع أصوات RAWG أو مدى تمثيلها لعموم اللاعبين."
         ],
-        "title": "Death Stranding 2: On The Beach",
+        "title": "Stellar Blade",
         "type": "game",
-        "sourceId": "game:891532",
+        "sourceId": "game:476122",
         "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/death-stranding-2",
-        "sourceRating": 4.36,
+        "sourceUrl": "https://rawg.io/games/project-eve-tba",
+        "sourceRating": 4.22,
         "sourceRatingScale": 5,
-        "sourceVoteCount": 116,
-        "sourceRatingCheckedAt": "2026-12-01T19:16:23.351Z",
-        "audienceScore": 8.7,
-        "releaseDate": "2025-06-26",
-        "poster": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg",
-        "backdrop": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg",
+        "sourceVoteCount": 106,
+        "sourceRatingCheckedAt": "2026-12-01T20:38:41.356Z",
+        "audienceScore": 8.4,
+        "releaseDate": "2024-04-26",
+        "poster": "https://media.rawg.io/media/games/fbd/fbdef5455da4c4033bed896e1540f6a1.jpg",
+        "backdrop": "https://media.rawg.io/media/games/fbd/fbdef5455da4c4033bed896e1540f6a1.jpg",
         "genres": [
           "Action",
-          "Adventure"
+          "Adventure",
+          "RPG"
         ],
         "platforms": [
           "PC",
@@ -5973,38 +6270,44 @@
         "crew": [],
         "tags": [
           "Action",
-          "Adventure"
+          "Adventure",
+          "RPG"
         ],
         "sources": [
           {
             "name": "RAWG",
-            "url": "https://rawg.io/games/death-stranding-2",
-            "extract": "Embark on an inspiring mission of human connection beyond the UCA. Sam—with companions by his side—sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected? Step by step, legendary game creator Hideo Kojima changes the world once again.",
+            "url": "https://rawg.io/games/project-eve-tba",
+            "extract": "Project Eve is an action-adventure game that takes place in the not-too-distant future on the ruined Earth against unknown enemies. Accompany the powerful heroine Eve, join forces with comrades along the way, and take up the challenge against the tough adventure.",
             "kind": "catalog-metadata"
           },
           {
             "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Death_Stranding_2%3A_On_the_Beach",
-            "extract": "Death Stranding 2: On the Beach is a 2025 action-adventure game developed by Kojima Productions and published by Sony Interactive Entertainment. It is co-written, co-produced, designed, and directed by Hideo Kojima. Serving as the sequel to Death Stranding (2019), On the Beach features the previous game's central characters, including Sam, Fragile, and Higgs, reprised by Norman Reedus, Léa Seydoux, and Troy Baker, respectively. They are joined by a cast consisting of Elle Fanning, Shioli Kutsuna, Luca Marinelli, Alastair Duncan, Alissa Jung, Debra Wilson, and Tommie Earl Jenkins, as well as the likenesses of filmmakers George Miller, Fatih Akin, Guillermo del Toro, and Nicolas Winding Refn, the latter two returning from the previous game.",
+            "url": "https://en.wikipedia.org/wiki/Stellar_Blade",
+            "extract": "Stellar Blade is a 2024 action-adventure game developed by Shift Up. Players take control of the protagonist, Eve, as she embarks on a mission to save humanity from a relentless war against an alien race known as the Naytibas in a distant future. Throughout her journey, Eve is joined by her squad and other survivors as they fight to reclaim Earth.",
             "kind": "encyclopedia"
           },
           {
-            "name": "YouTube — PlayStation Italia",
-            "url": "https://www.youtube.com/watch?v=gqqrOf4U4bw",
-            "extract": "Verified public, embeddable promotional trailer: Death Stranding 2: On The Beach | \"No Rain No Rainbow\" Launch Trailer | PC",
+            "name": "Official website — www.stellar-blade.com",
+            "url": "https://www.stellar-blade.com/ns2/",
+            "extract": "STELLAR BLADE COMPLETE EDITION is coming to Nintendo Switch 2 on November 5th, 2026. Pre-order now. The future of humanity hangs in the balance in Stellar Blade, a story-driven action adventure. Experience the acclaimed PlayStation5 and PC hit Stellar Blade&trade; from SHIFT UP, now optimized for NINTENDO SWITCH&trade; Praised for its exhilarating combat, stunning visuals, and immersive world, Stellar Blade continues to win over players worldwide.",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — SHIFT UP Official Channel",
+            "url": "https://www.youtube.com/watch?v=trMkpK0EwSo",
+            "extract": "Verified public, embeddable promotional trailer: Stellar Blade - Live Action Launch Trailer - Nintendo Switch 2",
             "kind": "promotional"
           }
         ],
-        "youtubeVideoId": "gqqrOf4U4bw",
-        "youtubeVideoTitle": "Death Stranding 2: On The Beach | \"No Rain No Rainbow\" Launch Trailer | PC",
-        "reviewMode": "review",
-        "score": 5.2
+        "youtubeVideoId": "trMkpK0EwSo",
+        "youtubeVideoTitle": "Stellar Blade - Live Action Launch Trailer - Nintendo Switch 2",
+        "reviewMode": "audience"
       },
       "lastError": null,
       "provider": "openai",
-      "tokens": 5980,
-      "articlePath": "src/content/reviews/game-death-stranding-2-on-the-beach-891532.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-death-stranding-2-on-the-beach-891532/"
+      "tokens": 3075,
+      "articlePath": "src/content/reviews/game-stellar-blade-476122.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-stellar-blade-476122/"
     }
   },
   "providers": {},
@@ -6070,9 +6373,9 @@
       "tokens": 34942
     },
     "2026-12-01": {
-      "articles": 5,
-      "requests": 13,
-      "tokens": 36058
+      "articles": 6,
+      "requests": 15,
+      "tokens": 42419
     }
   },
   "history": [],
