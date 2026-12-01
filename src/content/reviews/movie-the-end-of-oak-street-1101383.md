@@ -22,8 +22,8 @@ aiGenerated: true
 editorialWorkflow: automated
 poster: "https://image.tmdb.org/t/p/w780/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg"
 backdrop: "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg"
-youtubeVideoId: "kTM1zGMg0h4"
-youtubeVideoTitle: "The End of Oak Street | Official Trailer | Filmed For IMAX"
+youtubeVideoId: "3oB9AxspVow"
+youtubeVideoTitle: "The End of Oak Street | Official Trailer"
 genres:
   - "Science Fiction"
   - "Mystery"
