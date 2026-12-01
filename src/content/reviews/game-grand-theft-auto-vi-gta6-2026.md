@@ -1,15 +1,15 @@
 ---
 title: "جراند ثفت أوتو VI"
 originalTitle: "Grand Theft Auto VI"
-headline: "GTA VI قبل الإطلاق: هل تستطيع روكستار إعادة تعريف العالم المفتوح؟"
-hook: "قبل أيام من العودة إلى فايس سيتي، لا يكفي أن نسأل كم سيكون عالم GTA VI كبيراً؛ السؤال الأهم هو ما إذا كانت تفاصيله وأنظمته وشخصيتا جيسون ولوسيا ستصنعان تجربة متماسكة تستحق الانتظار."
-summary: "قراءة استباقية شاملة للعبة Grand Theft Auto VI قبل إصدارها المعلن في 19 نوفمبر 2026. تحلل ما عرضته Rockstar رسمياً عن ولاية ليونيدا وVice City وجيسون ولوسيا والعالم المفتوح والصوت، وتفصل بين المؤكد والتوقعات وما لا يمكن الحكم عليه قبل تجربة النسخة النهائية."
-verdict: "تملك GTA VI مقومات حدث استثنائي: عودة إلى فايس سيتي، ثنائية جيسون ولوسيا، عالم ليونيدا، وإنتاج بصري وموسيقي واضح الهوية. لكن حجم التوقعات لا يثبت وحده جودة الأنظمة أو ثبات الأداء أو عمق المحتوى. هذه قراءة استباقية وليست مراجعة نسخة نهائية؛ لا توجد درجة رقمية قبل صدور اللعبة واختبارها؛ هذه القراءة تقيم الوعود المنشورة والأسئلة المفتوحة فقط."
-reviewVersion: 1
+headline: "GTA VI قبل الإطلاق: معاينة أرشيفية لما كان معروفاً قبل 19 نوفمبر"
+hook: "نُشرت هذه المعاينة في 14 نوفمبر 2026 قبل صدور اللعبة. بقيت مفيدة كسجل للتوقعات السابقة للإطلاق، لكنها لا تصف حالة النسخة الصادرة اليوم."
+summary: "معاينة استباقية مؤرشفة لـ Grand Theft Auto VI، تحفظ ما كان معلناً قبل إطلاق 19 نوفمبر 2026، من دون تحويل التوقعات إلى حقائق أو منح درجة نهائية."
+verdict: "هذه الصفحة وثيقة ما قبل الإطلاق، وليست مراجعة حالية للنسخة الصادرة. لا تمنح درجة نهائية. للاطلاع على معلومات ما بعد الإطلاق واستقبال النقاد، انتقل إلى ملف الإطلاق المحدود المرتبط أدناه."
+reviewVersion: 2
 type: game
 date: 2026-11-14
 releaseDate: "2026-11-19"
-reviewMode: preview
+reviewMode: "preview"
 poster: "https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg"
 backdrop: "https://www.rockstargames.com/VI/_next/static/media/mobile.0mi46.hy2kwfa.jpg"
 youtubeVideoId: "rz1B4B2yBZY"
@@ -38,7 +38,7 @@ genres:
   - "Adventure"
   - "Open World"
 creator: "Rockstar Games"
-sourceName: "Rockstar Games"
+sourceName: "Rockstar Games / PlayStation Blog / مصادر ما قبل الإطلاق"
 sourceId: "gta-vi-2026"
 sourceUrl: "https://www.rockstargames.com/VI"
 aiGenerated: false
@@ -55,6 +55,9 @@ rawgDevelopers:
 gameStores:
   - name: "PlayStation Store"
 ---
+
+> **أرشيف معاينة ما قبل الإطلاق:** أُعدت هذه الصفحة قبل 19 نوفمبر 2026. لا تُحدّث توقعاتها تلقائياً بعد الإصدار، ولا ينبغي قراءتها بوصفها مراجعة للنسخة النهائية. للاطلاع على معلومات الإطلاق واستقبال النقاد بعد صدور اللعبة، راجع [ملف الإطلاق المحدود](https://vibecritic.pages.dev/reviews/game-grand-theft-auto-vi-972995/) و[القراءة البحثية الأوسع](https://vibecritic.pages.dev/reviews/game-grand-theft-auto-vi-manual/).
+
 
 > **تنبيه تحريري مهم:** هذه قراءة استباقية منشورة في 14 نوفمبر 2026، قبل موعد الإصدار المعلن في 19 نوفمبر 2026. تستند إلى عروض Rockstar وصفحاتها الرسمية والمعلومات المنشورة حتى تاريخ الكتابة. لا نزعم أننا لعبنا النسخة النهائية، ولا نقدم حكماً على الأداء الفعلي أو جودة المهمات التي لم تُكشف.
 
@@ -88,4 +91,4 @@ gameStores:
 
 **المصادر الأساسية:** [الموقع الرسمي للعبة](https://www.rockstargames.com/VI) · [المعاينة المطولة الرسمية](https://www.rockstargames.com/newswire/article/4k138k8okkk483/grand-theft-auto-vi-an-extended-look-now-playing) · [عرض الإطلاق الرسمي](https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer) · [منصة الإصدارات والنسخ لدى دعم Rockstar](https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions).
 
-> **ملاحظة VibeCritic:** قراءة استباقية تحريرية يدوية، لا تدّعي تجربة لعب مباشرة أو اختباراً تقنياً للنسخة النهائية. الدرجة مؤقتة وقابلة للمراجعة بعد الإطلاق.
+> **ملاحظة VibeCritic:** قراءة استباقية تحريرية يدوية، لا تدّعي تجربة لعب مباشرة أو اختباراً تقنياً للنسخة النهائية. هذه المعاينة مؤقتة وقابلة للتحديث بعد الإطلاق.
