@@ -21,7 +21,7 @@ export function buildTrendingData({ tmdbItems = [], gameItems = [], now = new Da
       source: 'TMDB', sourceRank: numeric(x.popularity), popularity: numeric(x.popularity),
       sourceMetricName: 'TMDB weekly trending popularity', sourceMetricValue: numeric(x.popularity),
       trendConfidence: 'مرتفع'
-    })).filter(x => x.poster).sort((a,b) => b.popularity-a.popularity).slice(0,3);
+    })).filter(x => x.poster).sort((a,b) => b.popularity-a.popularity).slice(0,12);
 
   const series = tmdbItems.filter(x => x.media_type === 'tv' && x.id && clean(x.name))
     .map(x => ({
@@ -32,7 +32,7 @@ export function buildTrendingData({ tmdbItems = [], gameItems = [], now = new Da
       source: 'TMDB', sourceRank: numeric(x.popularity), popularity: numeric(x.popularity),
       sourceMetricName: 'TMDB weekly trending popularity', sourceMetricValue: numeric(x.popularity),
       trendConfidence: 'مرتفع'
-    })).filter(x => x.poster).sort((a,b) => b.popularity-a.popularity).slice(0,3);
+    })).filter(x => x.poster).sort((a,b) => b.popularity-a.popularity).slice(0,12);
 
   const games = gameItems.filter(x => x.id && clean(x.name))
     .map(x => ({
@@ -43,11 +43,11 @@ export function buildTrendingData({ tmdbItems = [], gameItems = [], now = new Da
       source: 'RAWG', sourceRank: numeric(x.added), popularity: numeric(x.added),
       sourceMetricName: 'RAWG added count (cumulative snapshot)', sourceMetricValue: numeric(x.added),
       trendConfidence: 'متوسط'
-    })).filter(x => x.poster.startsWith('https://')).sort((a,b) => b.popularity-a.popularity).slice(0,3);
+    })).filter(x => x.poster.startsWith('https://')).sort((a,b) => b.popularity-a.popularity).slice(0,12);
 
   const groups = [movies, series, games];
   const output = [];
-  for (let position = 0; position < 3; position++) {
+  for (let position = 0; position < 12; position++) {
     for (const group of groups) if (group[position]) output.push({ ...group[position], trendRank: position + 1 });
   }
   if (output.length < 3 || !movies.length || !series.length || !games.length) {
