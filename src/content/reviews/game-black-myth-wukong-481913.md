@@ -84,7 +84,7 @@ tags:
 
 - [Steam — Black Myth: Wukong](https://store.steampowered.com/app/2358720/Black_Myth_Wukong/): المطور والناشر والوصف الرسمي ونسخة PC.
 - [Xbox — Black Myth: Wukong](https://www.xbox.com/en-US/games/store/game/9NWQ1Q1FR0C9): إصدار Xbox Series X|S وتاريخه وخصائص اللعبة.
-- [GameSpot — Black Myth: Wukong review](https://www.gamespot.com/reviews/black-myth-wukong-review/1900-6418261/): قراءة نقدية للقتال والزعماء.
+- [GameSpot — Black Myth: Wukong review](https://www.gamespot.com/reviews/black-myth-wukong-review-monkey-business/1900-6418269/): قراءة نقدية للقتال والزعماء.
 - [GamesRadar+ — Black Myth: Wukong review](https://www.gamesradar.com/games/action-rpg/black-myth-wukong-review/): القتال والاستكشاف وتصميم المراحل.
 - [NME — Black Myth: Wukong review](https://www.nme.com/reviews/game-reviews/black-myth-wukong-review-pc-ps5-xbox-3784959): نسخة PC والصورة وأنظمة التقدم.
 - [Push Square — Black Myth: Wukong review](https://www.pushsquare.com/reviews/ps5/black-myth-wukong): بنية المناطق والاستكشاف على PS5.
