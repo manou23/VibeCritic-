@@ -18,7 +18,7 @@ visualsScore: 8.8
 soundScore: 8.9
 pacingScore: 8.6
 reviewMode: review
-platforms: ["PC", "Nintendo Switch", "PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X|S"]
+platforms: ["PC", "Mac", "Nintendo Switch", "PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X|S"]
 gameStores:
   - name: "Steam"
   - name: "Nintendo Store"
