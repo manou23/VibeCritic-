@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T22:20:25.162Z",
+  "updatedAt": "2026-12-01T22:21:39.195Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6615,6 +6615,135 @@
       "article": null,
       "lastError": "Article strengths/limitations are incomplete",
       "resumeStatus": "queued"
+    },
+    "movie:533535": {
+      "key": "movie:533535",
+      "type": "movie",
+      "id": "533535",
+      "title": "Deadpool & Wolverine",
+      "item": {
+        "type": "movie",
+        "id": "533535",
+        "name": "Deadpool & Wolverine",
+        "date": "2024-07-24",
+        "preview": false,
+        "popularity": 36.5656,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-01T22:20:53.846Z",
+      "updatedAt": "2026-12-01T22:21:39.193Z",
+      "nextAttemptAt": "2026-12-01T23:21:39.193Z",
+      "evidence": {
+        "title": "Deadpool & Wolverine",
+        "type": "movie",
+        "collectedAt": "2026-12-01T22:20:55.337Z",
+        "sourceId": "movie:533535",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/533535",
+        "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/533535",
+            "extract": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+            "extract": "Deadpool & Wolverine is a 2024 American superhero film based on Marvel Comics featuring the characters Deadpool and Wolverine. Produced by Marvel Studios, Maximum Effort, and 21 Laps Entertainment, and distributed by Walt Disney Studios Motion Pictures, it is the 34th film in the Marvel Cinematic Universe (MCU) and the sequel to Deadpool (2016) and Deadpool 2 (2018). The film was directed by Shawn Levy, who wrote the screenplay with Ryan Reynolds, Rhett Reese, Paul Wernick, and Zeb Wells. Reynolds and Hugh Jackman respectively star as Wade Wilson / Deadpool and Logan / Wolverine, alongside Emma Corrin, Morena Baccarin, Rob Delaney, Leslie Uggams, Aaron Stanford, and Matthew Macfadyen. In the film, Deadpool works with a reluctant Wolverine from another universe to stop the Time Variance Authority (TVA) from destroying his own universe. Development on a third Deadpool film began at 20th Century Fox by November 2016, but was moved to Marvel Studios when Fox was acquired by Disney in March 2019. Wendy Molyneux and Lizzie Molyneux-Logelin joined in November 2020 as writers. Levy was hired to direct in March 2022, when Reese and Wernick returned from the previous films for rewrites. The creative...",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.marvel.com",
+            "url": "https://www.marvel.com/movies/deadpool-and-wolverine",
+            "extract": "The official Marvel movie page for Deadpool &amp; Wolverine. Learn all about the cast, characters, plot, release date, &amp; more! Clicking 'Learn More' will take you to a WEBTOON-operated landing page where their terms of use and privacy policy apply.",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — Marvel Studios Canada",
+            "url": "https://www.youtube.com/watch?v=43vAluWB14Y",
+            "extract": "Verified public, embeddable promotional trailer: Deadpool & Wolverine | Official Trailer | In Theatres July 26",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 5,
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 9924 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "43vAluWB14Y",
+        "youtubeVideoTitle": "Deadpool & Wolverine | Official Trailer | In Theatres July 26",
+        "youtubeChannel": "Marvel Studios Canada",
+        "homepage": "https://www.marvel.com/movies/deadpool-and-wolverine",
+        "releaseDate": "2024-07-24",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Science Fiction"
+        ],
+        "platforms": [],
+        "cast": [
+          "Ryan Reynolds",
+          "Hugh Jackman",
+          "Emma Corrin",
+          "Matthew Macfadyen",
+          "Dafne Keen",
+          "Jon Favreau",
+          "Morena Baccarin",
+          "Rob Delaney",
+          "Leslie Uggams",
+          "Jennifer Garner"
+        ],
+        "crew": [
+          "Shawn Levy",
+          "Rhett Reese",
+          "Paul Wernick",
+          "Ryan Reynolds",
+          "Shawn Levy",
+          "Zeb Wells"
+        ],
+        "productionCompanies": [
+          "Marvel Studios",
+          "Maximum Effort",
+          "21 Laps Entertainment",
+          "20th Century Studios",
+          "Kevin Feige Productions",
+          "TSG Entertainment"
+        ],
+        "networks": [],
+        "runtime": 128,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 7.586,
+        "ratingScale": 10,
+        "votes": 9924,
+        "poster": "https://image.tmdb.org/t/p/w780/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Article is too short: 631 words",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -6681,7 +6810,7 @@
     },
     "2026-12-01": {
       "articles": 7,
-      "requests": 19,
+      "requests": 21,
       "tokens": 49830
     }
   },
