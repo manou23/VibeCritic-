@@ -203,3 +203,305 @@ html.dark-mode{background:#090811}
   .dark-mode .review-card,.dark-mode .catalog-poster-card,.dark-mode .trend-card,
   .dark-mode .theme-toggle,.dark-mode .header-search{transition:none}
 }
+
+
+/* PREMIUM REDESIGN — composition, hierarchy and component geometry (desktop first).
+   Existing mobile layout is intentionally left untouched. */
+:root{
+  --vc-premium-radius:22px;
+  --vc-premium-radius-card:16px;
+  --vc-premium-glass:rgba(19,15,31,.78);
+  --vc-premium-shadow:0 22px 60px rgba(0,0,0,.30);
+}
+.dark-mode body{background:#090811}
+.dark-mode main{isolation:isolate}
+.dark-mode .wrap{max-width:1360px}
+
+/* Navigation becomes a compact floating control bar, not a recoloured strip. */
+@media(min-width:761px){
+  .dark-mode .site-header{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(9,8,17,.82);
+    border-bottom:1px solid rgba(190,170,255,.12);
+    box-shadow:0 12px 38px rgba(0,0,0,.22);
+  }
+  .dark-mode .site-nav{
+    min-height:88px;
+    display:grid;
+    grid-template-columns:auto minmax(0,1fr) auto auto;
+    align-items:center;
+    gap:clamp(18px,2.4vw,38px);
+    max-width:1440px;
+    padding-inline:clamp(24px,4vw,64px);
+  }
+  .dark-mode .brand{transform:scale(1.12);transform-origin:right center}
+  .dark-mode .site-links{
+    justify-content:center;
+    gap:clamp(14px,1.8vw,28px);
+    font-size:12px;
+    white-space:nowrap;
+  }
+  .dark-mode .site-links a{padding:12px 0}
+  .dark-mode .site-links a[aria-current="page"]:after{bottom:1px;height:3px}
+  .dark-mode .header-search,.dark-mode .theme-toggle{
+    min-width:44px;min-height:44px;
+    display:inline-flex;align-items:center;justify-content:center;
+    border-radius:13px;
+  }
+}
+
+/* Cinematic spotlight: wider stage, deliberate editorial alignment and layered depth. */
+.dark-mode .spotlight-slider{
+  position:relative;
+  min-height:clamp(500px,53vw,660px);
+  margin-block:28px 54px;
+  border:1px solid rgba(196,173,255,.22);
+  border-radius:var(--vc-premium-radius);
+  background:#0d0a16;
+  box-shadow:var(--vc-premium-shadow);
+  isolation:isolate;
+}
+.dark-mode .spotlight-backdrops{inset:0;border-radius:inherit}
+.dark-mode .spotlight-image{
+  object-position:center 28%;
+  filter:saturate(.82) contrast(1.06);
+}
+.dark-mode .spotlight-image.is-active{opacity:.9}
+.dark-mode .spotlight-slider .discovery-shade{
+  background:
+    linear-gradient(0deg,rgba(7,6,13,.98) 0%,rgba(7,6,13,.82) 19%,rgba(7,6,13,.2) 72%,rgba(7,6,13,.04) 100%),
+    linear-gradient(90deg,rgba(7,6,13,.86) 0%,rgba(7,6,13,.42) 48%,rgba(7,6,13,.02) 100%);
+}
+.dark-mode .spotlight-copy{
+  width:min(760px,72%);
+  padding:clamp(36px,5vw,72px);
+  margin:0;
+  text-align:right;
+  transform:translateY(-10px);
+}
+.dark-mode .spotlight-title{
+  max-width:760px;
+  margin-block:18px 16px;
+  font-size:clamp(38px,5.4vw,72px);
+  line-height:1.12;
+  letter-spacing:-1.8px;
+}
+.dark-mode .spotlight-description{
+  max-width:590px;
+  font-size:clamp(14px,1.3vw,17px);
+  line-height:2;
+  color:#e2dced;
+}
+.dark-mode .spotlight-category{
+  padding:8px 13px;
+  border-radius:999px;
+  background:rgba(15,11,25,.72);
+  border-color:rgba(210,190,255,.42);
+  font-size:11px;
+}
+.dark-mode .spotlight-controls{left:28px;bottom:26px;gap:12px}
+.dark-mode .spotlight-controls button{width:44px;height:44px}
+.dark-mode .spotlight-progress{height:4px}
+.dark-mode .spotlight-progress span{background:linear-gradient(90deg,#7951db,#d5bdff)}
+
+/* Editorial section headings gain a real hierarchy and breathing room. */
+.dark-mode .catalog-section{padding-block:26px 22px}
+.dark-mode .catalog-heading{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:28px;
+  margin-bottom:22px;
+  padding-bottom:17px;
+  border-bottom:1px solid rgba(190,170,255,.14);
+}
+.dark-mode .catalog-heading h2,.dark-mode .section-title{
+  font-size:clamp(23px,2.3vw,32px);
+  line-height:1.25;
+  letter-spacing:-1px;
+}
+.dark-mode .catalog-eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:9px;
+  font-size:10px;
+  font-weight:950;
+}
+.dark-mode .catalog-eyebrow:before{
+  content:"";
+  width:22px;height:2px;
+  border-radius:3px;
+  background:linear-gradient(90deg,#8b5cf6,#d8b4fe);
+}
+
+/* Review cards become taller editorial poster cards with a distinct information footer. */
+.dark-mode .review-card,
+.dark-mode .catalog-poster-card,
+.dark-mode .trend-card{
+  border-radius:var(--vc-premium-radius-card);
+  border:1px solid rgba(190,170,255,.16);
+  background:#12101d;
+  box-shadow:0 12px 32px rgba(0,0,0,.20);
+}
+.dark-mode .review-poster-wrap{aspect-ratio:2/2.75;background:#0d0b15}
+.dark-mode .review-poster{
+  filter:saturate(.9);
+  transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .4s ease;
+}
+.dark-mode .review-card:hover .review-poster{
+  transform:scale(1.055);
+  filter:saturate(1.08);
+}
+.dark-mode .review-type{
+  top:14px;right:14px;
+  padding:7px 11px;
+  border-radius:999px;
+  background:rgba(9,8,17,.82);
+  border:1px solid rgba(220,205,255,.24);
+  color:#eee6ff;
+  font-size:9px;
+  letter-spacing:.3px;
+}
+.dark-mode .review-score{
+  left:14px;bottom:14px;
+  min-width:48px;
+  text-align:center;
+  padding:8px 11px;
+  border-radius:10px;
+  background:linear-gradient(145deg,#e1d4ff,#9671f2);
+  color:#160d28;
+  font-size:15px;
+  font-weight:1000;
+}
+.dark-mode .review-content{
+  min-height:142px;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  padding:16px 17px 15px;
+}
+.dark-mode .review-title{
+  font-size:15px;
+  line-height:1.55;
+  font-weight:950;
+}
+.dark-mode .review-headline{
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+  margin-top:7px;
+  font-size:11px;
+  line-height:1.75;
+}
+.dark-mode .review-date{
+  margin-top:auto;
+  padding-top:11px;
+  font-size:9px;
+  color:#9188a3;
+  border-color:rgba(190,170,255,.13);
+}
+.dark-mode .catalog-rail{gap:18px;padding:8px 2px 22px}
+.dark-mode .catalog-rail>*{flex-basis:205px}
+.dark-mode .catalog-rail>.review-card,
+.dark-mode .catalog-rail>div{width:205px}
+.dark-mode .catalog-poster{aspect-ratio:2/2.8}
+.dark-mode .catalog-poster-info{padding:14px}
+.dark-mode .catalog-poster-info h3{font-size:14px;line-height:1.55}
+.dark-mode .catalog-rank{font-size:34px;top:12px;right:14px}
+
+/* Review detail page: editorial title stage + a deliberate two-column reading layout. */
+@media(min-width:900px){
+  .dark-mode .article-page{max-width:1320px;padding-top:54px}
+  .dark-mode .article-back{margin-bottom:30px;font-size:12px}
+  .dark-mode .article-header{
+    max-width:1040px;
+    margin:0 auto 42px;
+    padding:34px 42px 38px;
+    border:1px solid rgba(190,170,255,.15);
+    border-radius:20px;
+    background:linear-gradient(125deg,rgba(27,21,43,.94),rgba(15,12,24,.88));
+    box-shadow:0 18px 48px rgba(0,0,0,.2);
+  }
+  .dark-mode .article-header h1{
+    max-width:900px;
+    margin:22px 0 18px;
+    font-size:clamp(42px,5vw,66px);
+    line-height:1.16;
+    letter-spacing:-1.8px;
+  }
+  .dark-mode .article-deck{max-width:820px;font-size:18px;line-height:1.95}
+  .dark-mode .article-meta{gap:10px;margin-top:24px}
+  .dark-mode .article-backdrop{
+    margin:42px 0 54px;
+    border-radius:20px;
+    border-color:rgba(190,170,255,.2);
+    box-shadow:0 28px 75px rgba(0,0,0,.34);
+  }
+  .dark-mode .article-backdrop img{
+    height:clamp(380px,38vw,560px);
+    max-height:560px;
+    object-fit:cover;
+    object-position:center 32%;
+  }
+  .dark-mode .article-layout{
+    grid-template-columns:minmax(0,1fr) 310px;
+    gap:clamp(38px,5vw,76px);
+    max-width:1200px;
+    margin-inline:auto;
+  }
+  .dark-mode .article-aside{top:112px}
+  .dark-mode .article-poster{
+    border-radius:16px;
+    box-shadow:12px 12px 0 rgba(167,139,250,.16);
+  }
+  .dark-mode .article-score-wrap{
+    margin-top:24px;
+    padding:20px;
+    border-radius:16px;
+    background:linear-gradient(145deg,#1c1730,#12101d);
+    border-color:rgba(190,170,255,.2);
+  }
+  .dark-mode .article-main{padding:0 0 30px}
+  .dark-mode .article-summary{
+    padding:26px 30px;
+    margin-bottom:38px;
+    border:1px solid rgba(190,170,255,.16);
+    border-radius:16px;
+    background:rgba(20,16,31,.72);
+  }
+  .dark-mode .article-body{
+    max-width:820px;
+    margin-inline:auto;
+    font-size:17px;
+    line-height:2.2;
+  }
+  .dark-mode .article-body h2{
+    margin-top:2.2em;
+    padding:12px 18px 12px 0;
+    border-right:3px solid #a78bfa;
+    border-radius:0 8px 8px 0;
+    background:linear-gradient(90deg,transparent,rgba(167,139,250,.10));
+    font-size:27px;
+  }
+  .dark-mode .article-verdict-grid{gap:16px;margin-top:48px}
+  .dark-mode .verdict-panel{
+    padding:24px;
+    border-radius:16px;
+    background:linear-gradient(145deg,#1a1628,#12101d);
+  }
+}
+
+/* Wider screens use a more spacious page canvas; do not touch phone geometry. */
+@media(min-width:1200px){
+  .dark-mode .wrap{padding-inline:clamp(28px,4vw,68px)}
+  .dark-mode .catalog-rail>*{flex-basis:220px}
+  .dark-mode .catalog-rail>.review-card,
+  .dark-mode .catalog-rail>div{width:220px}
+}
+@media(prefers-reduced-motion:reduce){
+  .dark-mode .spotlight-image,.dark-mode .review-poster{transition:none!important}
+}
