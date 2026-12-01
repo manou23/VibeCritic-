@@ -1,40 +1,45 @@
 {
   "schemaVersion": 1,
   "lastUpdated": "2026-12-01",
-  "sourceMainSha": "96d60223a758e2a9379442f22ab8cb5c5d3befb9",
-  "previousAuditMainSha": "dae1da52d113445dac92e5bd94001be56a893371",
+  "sourceMainSha": "7706c12c07b0dbc420c33d557fd961cf8aa5f513",
+  "previousAuditMainSha": "96d60223a758e2a9379442f22ab8cb5c5d3befb9",
   "articleCount": 302,
   "previousArticleCount": 296,
   "growthSincePreviousAudit": 6,
-  "reviewedUniqueCount": 66,
-  "pendingCount": 236,
+  "reviewedUniqueCount": 78,
+  "pendingCount": 224,
   "currentRun": {
-    "articlesChecked": 6,
-    "newlyReviewed": 6,
+    "date": "2026-12-01",
+    "batch": "8",
+    "articlesChecked": 12,
+    "newlyReviewed": 12,
     "revalidated": 0,
-    "articleCorrections": 6,
+    "articleCorrections": 5,
     "sitePolicyPageUpdated": false,
+    "sourceMainSha": "7706c12c07b0dbc420c33d557fd961cf8aa5f513",
     "livePagesChecked": 0,
     "homepageChecked": false,
-    "prNumber": null,
+    "prNumber": 236,
     "mergeCommit": null,
     "mergedAt": null,
-    "previewVerified": false,
-    "previewUrl": null,
+    "previewVerified": true,
+    "previewUrl": "https://5c8704fb.vibecritic.pages.dev",
     "productionVerified": false,
     "productionUrl": "https://vibecritic.pages.dev",
-    "testsPassed": false,
-    "pullRequestChecks": "pending",
-    "qualityChecks": "pending",
-    "sitemap": "pending",
-    "cloudflarePages": "pending",
+    "testsPassed": true,
+    "pullRequestChecks": "success",
+    "qualityChecks": "success",
+    "sitemap": "success",
+    "cloudflarePages": "preview-deployed",
     "workerBuild": "not-run",
-    "canonicalAndRobots": "pending",
-    "imageLinks": "not-yet-checked",
+    "canonicalAndRobots": "verified-on-preview",
+    "imageLinks": "all-five-preview-pages-render-image-URL-references; image-byte-load-not-tested",
     "videoPlaybackVerified": false,
-    "videoNote": "عُدلت وصُححت عناوين فيديو Kaiju No. 8 إلى إعلان TOHO للموسم الثاني. تعذر تأكيد تشغيل جميع مشغلات YouTube يدوياً؛ لا يُسجل ذلك كنجاح.",
-    "branch": "audit/editorial-batch-07-2026-12-01",
-    "notes": "الدفعة السابعة بدأت من main SHA 96d60223a758e2a9379442f22ab8cb5c5d3befb9 بعد اكتمال آخر تشغيل V3 وعدم وجود تشغيلات نشطة. فُحصت ستة ملفات أضافتها دورات V3 بعد الجرد السابق. كانت جميعها موسومة review بدرجات رقمية رغم أن المتون نفسها تقر بنقص الأدلة؛ تكرر فيها قالب عام وأقسام غير ملائمة للوسيط، واقتصرت المصادر على TMDB/Wikipedia/إعلان. حُولت إلى limited، وأزيلت الدرجات غير المسندة، وأضيفت مصادر نقدية/رسمية وبيانات استقبال منفصلة. لم تتغير إعدادات V3 أو الإعلانات."
+    "videoNote": "عُثر على روابط YouTube ذات الصلة في صفحات المعاينة الخمس، لكن لم يُختبر تشغيل المشغلات فعلياً؛ لذلك لا يُسجل تشغيل الفيديو كنجاح.",
+    "branch": "audit/editorial-batch-08b-2026-12-01",
+    "notes": "الدفعة الثامنة بدأت من main SHA 7706c12c07b0dbc420c33d557fd961cf8aa5f513 بعد اكتمال أحدث فحوص main وعدم وجود GitHub Actions نشطة. فُحصت 12 مادة غير مسجلة سابقاً: 3 سليمة دون تغيير، و5 حُسنت فعلياً، و4 تحتاج تحققاً إضافياً. أضيفت مصادر رسمية ونقدية حيث ثبتت، وصُححت المنصات وتواريخ الإصدار المؤكدة. لم تتغير أي درجة تحريرية أو إعدادات V3 أو الإعلانات أو الأسرار أو مفاتيح API.",
+    "prUrl": "https://github.com/manou23/VibeCritic-/pull/236",
+    "previewPagesChecked": 5
   },
   "reviewed": [
     {
@@ -549,6 +554,102 @@
       "contentSha": "b4f9203bffd0fbb210ce32228effac87846e2c0e",
       "status": "corrected-to-limited",
       "note": "أزيلت الدرجة المتوسطة الاعتباطية، وأعيد بناء التحليل حول الموسمين؛ أضيفت مؤشرات RT (78% للموسم الأول و83% للثاني، و80% إجمالاً) ومراجعات Chicago Sun-Times وDigital Trends وEsquire، مع توضيح التوازن بين أداء Thornton ومشكلات بناء الشخصيات. بقيت بلا درجة."
+    },
+    {
+      "path": "src/content/reviews/game-dynasty-warriors-3-complete-edition-remastered-2026.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "40b3ba7b052595d3f298111c43f564c910c80827",
+      "status": "reviewed-no-change",
+      "note": "مقالة متوازنة نسبياً؛ تاريخ الإصدار والمنصات ومراجعتا TechRadar وPush Square وروابط العرض الرسمي متسقة. لم يظهر سبب موثق لتغيير النص."
+    },
+    {
+      "path": "src/content/reviews/game-elden-ring-vibecritic-2026.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "8a03a6c0259516b81b515085ecb313f89062e601",
+      "status": "corrected-depth-and-platform-update",
+      "note": "وُسع التحليل من 388 إلى نحو 628 كلمة مع تفصيل الاستكشاف وبناء الشخصية وحدود الصعوبة؛ أضيف reviewMode، وأُدرجت نسخة Tarnished Edition على Switch 2 بتاريخ 28 أغسطس 2026 مع التفريق بينها وبين Tarnished Pack. بقيت الدرجة 8.3 ومحاورها كما هي."
+    },
+    {
+      "path": "src/content/reviews/game-forza-horizon-6-2026-manual-assisted.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "5a72f388e0f0ffc7406a926d0e53369d5a43c29b",
+      "status": "reviewed-no-change",
+      "note": "التحليل والمصادر الرسمية والنقدية تغطي الإصدار والمنصات، والمقال يضم وسائط موثقة؛ لم يظهر خطأ مؤكد يستدعي التعديل."
+    },
+    {
+      "path": "src/content/reviews/game-free-fire-87622.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "ceebfa1cb30b487a4b8e9dc7290a26452966db2c",
+      "status": "corrected-platforms-and-launch-source",
+      "note": "حقل platforms كان فارغاً رغم أن اللعبة محمولة؛ أضيف Android وiOS، وأضيف إعلان Garena الرسمي الذي يؤكد الإطلاق في 4 ديسمبر 2017 ويوجه إلى متجري App Store وGoogle Play. لم تتغير الدرجة."
+    },
+    {
+      "path": "src/content/reviews/game-ghost-of-yotei-2025-manual.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "39570321f915031c5285c46b5dab9d96af1129d3",
+      "status": "reviewed-no-change",
+      "note": "مراجعة متوازنة ومصادر PlayStation وVGC وTom's Guide موجودة؛ لم يظهر خطأ مؤكد في تاريخ الإصدار أو منصة PS5."
+    },
+    {
+      "path": "src/content/reviews/game-god-of-war-2018-58175.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "bd524775152700bc6d1388293356f2bcaa780459",
+      "status": "corrected-metadata-and-rebuilt-analysis",
+      "note": "أضيف تاريخ الإصدار الرسمي 20 أبريل 2018، وصُحح العنوان الأصلي والمصدر الأساسي إلى PlayStation؛ أعيد بناء التحليل حول الفأس واستدعائه ودور أتريوس والكاميرا والاستكشاف وتكرار بعض المواجهات. بقيت الدرجة 8.6 ومحاورها."
+    },
+    {
+      "path": "src/content/reviews/game-hades-ii-2025.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "cb708ae6978ba2e7b528123dc2a6b7db368b7841",
+      "status": "needs-verification-mode-and-platform-scope",
+      "note": "المقال أوسع من المتوسط لكنه يفتقد reviewMode رغم وجود درجة، ويعرض PC فقط؛ يحتاج تدقيق نطاق المنصات وحالة المراجعة قبل أي تعديل."
+    },
+    {
+      "path": "src/content/reviews/game-hades-ii-891238.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "af01d412a018aec380d60fccace1ed01ae864f13",
+      "status": "needs-verification-possible-duplicate-and-platform-scope",
+      "note": "هناك مقال ثانٍ للعمل نفسه مع درجة وبنية ومصادر RAWG/Wikipedia محدودة ومنصة Xbox فقط؛ يلزم مقارنة النصين وتوثيق المنصات قبل تقرير معالجة التكرار."
+    },
+    {
+      "path": "src/content/reviews/game-hades-manual.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "264553be73ffeb916bc9a913aa4e88a74c8ae750",
+      "status": "corrected-depth-and-platforms",
+      "note": "وُسع التحليل من نحو 398 إلى 673 كلمة مع تفاصيل الأسلحة والبركات وMirror of Night والتقدم والسرد وحدود التكرار؛ أضيفت مراجعات Destructoid وRPG Site وPolygon، وأُضيف دعم macOS المثبت في صفحة Steam. بقيت الدرجة 8.8."
+    },
+    {
+      "path": "src/content/reviews/game-helldivers-2-976564.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "b78b5d25698ff5c1f7f452bd46d8fa99d43a623c",
+      "status": "needs-verification-platforms-and-evidence",
+      "note": "المقال طويل نسبياً لكنه يعتمد أساساً على RAWG وWikipedia ومقطع IGN، ويعرض Xbox وحده؛ يحتاج تدقيق المنصات الحالية ومصادر نقدية مستقلة قبل تعديل الدرجة أو المحتوى."
+    },
+    {
+      "path": "src/content/reviews/game-hollow-knight-manual.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "c27198d05b8e2373c71e4fd8ceca966f5396223a",
+      "status": "corrected-depth-and-platforms",
+      "note": "وُسع التحليل من نحو 477 إلى 652 كلمة مع شرح الخرائط والمقاعد وCharms والظل واستعادة Geo ومحطات Stag؛ أضيفت مراجعتا Nintendo World Report وGameFAQs، وصُححت المنصات لتشمل Mac وLinux وفق متطلبات Steam. بقيت الدرجة 8.9."
+    },
+    {
+      "path": "src/content/reviews/game-hollow-knight-silksong-292844.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "e4fbe9fa51158c29f20940bd8e1db1c8acd763ec",
+      "status": "needs-verification-audience-source",
+      "note": "الصفحة موسومة audience بلا درجة تحريرية، وهذا تصنيف يجب الحفاظ عليه؛ يلزم التحقق من مصدر التقييم وعدد الأصوات والمنصات قبل أي تحديث."
     }
   ],
   "siteChecks": {
