@@ -45,6 +45,16 @@ for (const file of files) {
       seenWorks.set(workKey, file);
     }
   }
+  const sourceIds = ['sourceId','rawgSourceId','tmdbSourceId','tmdbId']
+    .map(key => readField(key))
+    .filter(Boolean)
+    .map(id => /^(game|movie|series):/.test(id) ? id : (['game','movie','series'].includes(workType) ? workType + ':' + id : id));
+  for (const sourceId of sourceIds) {
+    const sourceKey = 'source:' + sourceId;
+    const previous = seenWorks.get(sourceKey);
+    if (previous && previous !== file) failures.push(file + ': duplicate catalog identity (' + previous + '); keep one canonical article and redirect the other URL');
+    else seenWorks.set(sourceKey,file);
+  }
   const modeMatch = frontmatter.match(/^reviewMode:\s*(["']?)(review|audience|preview|limited)\1\s*$/m);
   const reviewMode = modeMatch?.[2] || 'review';
   if (frontmatter.match(/^reviewMode:/m) && !modeMatch) {
