@@ -16,14 +16,22 @@ const findPublishedTrendReview=(item:typeof trending[number])=>reviews.find(entr
   && entry.data.reviewMode==='review'
   && (sourceId===item.sourceId||sourceId===`${item.type}:${item.sourceId}`||sourceId===trendSourceAliases[item.sourceId]);
 });
-const trendReviews=[
- ...(gta6Feature?[{id:'manual-review-game-grand-theft-auto-vi-2026',sourceId:'manual-review-game-grand-theft-auto-vi-2026',type:'game',title:gta6Feature.data.title,summary:gta6Feature.data.summary,poster:optimizeImage(gta6Feature.data.poster),backdrop:optimizeImage(gta6Feature.data.backdrop||gta6Feature.data.poster,'backdrop'),source:'مقال منشور',review:gta6Feature,href:url(`reviews/${gta6Feature.id}/`),external:false,preview:false}]:[]),
- ...trending.filter(item=>!['gta-vi-2026','manual-review-game-grand-theft-auto-vi-2026'].includes(item.sourceId)&&['مرتفع','متوسط'].includes(item.trendConfidence)).map(item=>{
+const matchedTrendReviews=trending
+ .filter(item=>!['gta-vi-2026','manual-review-game-grand-theft-auto-vi-2026'].includes(item.sourceId)&&['مرتفع','متوسط'].includes(item.trendConfidence))
+ .map(item=>{
   const review=findPublishedTrendReview(item);
   if(!review)return null;
   return {...item,title:review.data.title,summary:review.data.summary||item.summary,poster:optimizeImage(review.data.poster||item.poster),backdrop:optimizeImage(review.data.backdrop||review.data.poster||item.backdrop||item.poster,'backdrop'),review,href:url(`reviews/${review.id}/`),external:false,preview:false};
- }).filter((item):item is NonNullable<typeof item>=>Boolean(item))
-].slice(0,9);
+ }).filter((item):item is NonNullable<typeof item>=>Boolean(item));
+// اعرض حتى ثلاثة مقالات منشورة لكل فئة، ثم وزّعها بالتناوب لمنع هيمنة قسم واحد.
+const trendByType={
+ game:[...(gta6Feature?[{id:'manual-review-game-grand-theft-auto-vi-2026',sourceId:'manual-review-game-grand-theft-auto-vi-2026',type:'game',title:gta6Feature.data.title,summary:gta6Feature.data.summary,poster:optimizeImage(gta6Feature.data.poster),backdrop:optimizeImage(gta6Feature.data.backdrop||gta6Feature.data.poster,'backdrop'),source:'مقال منشور',review:gta6Feature,href:url(`reviews/${gta6Feature.id}/`),external:false,preview:false}]:[]),...matchedTrendReviews.filter(item=>item.type==='game')].slice(0,3),
+ movie:matchedTrendReviews.filter(item=>item.type==='movie').slice(0,3),
+ series:matchedTrendReviews.filter(item=>item.type==='series').slice(0,3)
+};
+const trendReviews=Array.from({length:3},(_,position)=>[
+ trendByType.game[position],trendByType.movie[position],trendByType.series[position]
+]).flat().filter(Boolean);
 const spotlight=trendReviews[0]||null;
 const todayInAlgeria=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Algiers'}).format(new Date());
 const isUpcomingReview=review=>{
