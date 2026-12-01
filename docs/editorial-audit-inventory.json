@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "lastUpdated": "2026-12-01",
-  "sourceMainSha": "0d5e5f72f9de639e3a9bb3af418560b025e24d2e",
-  "previousAuditMainSha": "eb04bbf87c57ff751fa0ec3caf1488edbe7a5232",
+  "sourceMainSha": "497bf2186acbf08b1e13a39d614298b15ba423e0",
+  "previousAuditMainSha": "0d5e5f72f9de639e3a9bb3af418560b025e24d2e",
   "articleCount": 302,
   "previousArticleCount": 302,
   "growthSincePreviousAudit": 0,
@@ -10,34 +10,34 @@
   "pendingCount": 210,
   "currentRun": {
     "date": "2026-12-01",
-    "batch": "10",
-    "articlesChecked": 7,
-    "newlyReviewed": 7,
-    "revalidated": 0,
-    "articleCorrections": 7,
+    "batch": "11",
+    "articlesChecked": 3,
+    "newlyReviewed": 0,
+    "revalidated": 3,
+    "articleCorrections": 3,
     "sitePolicyPageUpdated": false,
-    "sourceMainSha": "0d5e5f72f9de639e3a9bb3af418560b025e24d2e",
+    "sourceMainSha": "497bf2186acbf08b1e13a39d614298b15ba423e0",
     "livePagesChecked": 0,
     "homepageChecked": false,
-    "prNumber": 239,
+    "prNumber": 240,
     "mergeCommit": null,
     "mergedAt": null,
     "previewVerified": false,
-    "previewUrl": "https://74bedff6.vibecritic.pages.dev",
+    "previewUrl": null,
     "productionVerified": false,
     "productionUrl": "https://vibecritic.pages.dev",
-    "testsPassed": true,
-    "pullRequestChecks": "passed",
-    "qualityChecks": "passed",
-    "sitemap": "passed",
-    "cloudflarePages": "preview-deployed",
+    "testsPassed": false,
+    "pullRequestChecks": "pending",
+    "qualityChecks": "pending",
+    "sitemap": "pending",
+    "cloudflarePages": "pending",
     "workerBuild": "not-run-no-worker-files-changed",
     "canonicalAndRobots": "pending",
     "imageLinks": "pending-live-check",
     "videoPlaybackVerified": false,
-    "videoNote": "تم اختيار مقاطع رسمية لـPalworld وSilent Hill 2 وThe End of Oak Street. لم يُختبر التشغيل الفعلي بعد؛ سيُفحص وجود مراجع الصور والفيديو في صفحات المعاينة والإنتاج، ولن يُسجل تشغيل الفيديو كنجاح دون اختبار المشغل.",
-    "branch": "audit/editorial-batch-10-2026-12-01",
-    "notes": "الدفعة العاشرة تراجع 7 ملفات غير مسجلة سابقاً. أزيلت درجة GTA VI 6.0 غير المدعومة وأعيد تصنيف الصفحة limited؛ بقيت معاينة GTA VI preview مع وسم أرشيفي، وبقي الملف البحثي manual limited بلا درجة. حُدث Palworld مع إبقاء 6.6، وأعيدت معايرة Silent Hill 2 من 7.2 إلى 8.4 وThe End of Oak Street من 5.6 إلى 7.0 استناداً إلى مراجعات مستقلة ومؤشرات استقبال. بقي Apex 2026 عند 6.6. لا حذف عشوائياً، ولا تغييرات على V3 أو الإعلانات أو الأسرار. تحقق إضافي بعد مراجعة المصادر: صُحح Metacritic لـThe End of Oak Street إلى 69/100 من 50 مراجعة وتقييم المستخدمين 6.2/10 من 106 أصوات؛ بقي تاريخ الإصدار الدولي 12 أغسطس وفق Warner Bros. كما أزيل تكرار خاتمة معاينة GTA VI وأزيلت عبارة الدرجة المؤقتة لتظل preview بلا درجة. تحديث سجل التقدم: حُدثت بصمات المحتوى للملفات الثلاثة التي صُححت بعد المراجعة (Palworld، معاينة GTA VI، وThe End of Oak Street). أُعيد ترتيب الدفعة التالية لتبدأ بتكرار Hades II غير المدعوم ثم Helldivers 2 ذي الدرجة غير المسندة. فحوص PR #239 الحالية نجحت، ونُشرت معاينة Cloudflare؛ لم تُفحص الصفحات الحية داخل المتصفح بعد."
+    "videoNote": "تم التحقق من روابط الفيديو الرسمية عبر المصادر؛ لم يُختبر تشغيل المشغل الفعلي بعد.",
+    "branch": "audit/editorial-batch-11-2026-12-01",
+    "notes": "إعادة تحقق لثلاث مواد: ثبتت جودة مراجعة Hades II اليدوية دون تعديل؛ خُفضت الصفحة الآلية المكررة إلى limited بلا درجة وربطت بالمراجعة الكاملة؛ خُفضت Helldivers 2 إلى limited وحذفت درجتها غير المسندة مع إضافة مراجعات مستقلة وتصحيح المنصات؛ وصُحح عدد تقييمات مستخدمي Metacritic لفيلم The End of Oak Street من 106 إلى 88. لا تغييرات على V3 أو جدوله أو أسراره أو مفاتيح API أو حدود الاستخدام أو الإعلانات."
   },
   "reviewed": [
     {
@@ -606,16 +606,16 @@
       "reviewedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
       "contentSha": "cb708ae6978ba2e7b528123dc2a6b7db368b7841",
-      "status": "needs-verification-mode-and-platform-scope",
-      "note": "المقال أوسع من المتوسط لكنه يفتقد reviewMode رغم وجود درجة، ويعرض PC فقط؛ يحتاج تدقيق نطاق المنصات وحالة المراجعة قبل أي تعديل."
+      "status": "good-no-change-verified",
+      "note": "المراجعة اليدوية هي المرجع الكامل الأفضل للعبة: تحليل منظم للقتال والتقدم والسرد والصورة والصوت والإيقاع، مع FAQ رسمي ومراجعات GameSpot وPC Gamer وGamesRadar. المنصات الحالية مؤكدة عبر Supergiant: PC وSwitch وSwitch 2 وPS5 وXbox Series X|S. لم تحتج إلى تعديل."
     },
     {
       "path": "src/content/reviews/game-hades-ii-891238.md",
       "reviewedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
-      "contentSha": "af01d412a018aec380d60fccace1ed01ae864f13",
-      "status": "needs-verification-possible-duplicate-and-platform-scope",
-      "note": "هناك مقال ثانٍ للعمل نفسه مع درجة وبنية ومصادر RAWG/Wikipedia محدودة ومنصة Xbox فقط؛ يلزم مقارنة النصين وتوثيق المنصات قبل تقرير معالجة التكرار."
+      "contentSha": "6ba2f4f567a215dbfdfa4c95d547471d8e7d2318",
+      "status": "duplicate-demoted-to-limited-no-score",
+      "note": "خُفضت الصفحة المكررة إلى limited بلا درجة أو درجات فرعية، وأعيدت صياغتها كقراءة موجزة موثقة مع إحالة واضحة إلى المراجعة اليدوية الكاملة. صُححت المنصات والمصادر والفيديو إلى مراجع Supergiant الرسمية."
     },
     {
       "path": "src/content/reviews/game-hades-manual.md",
@@ -629,9 +629,9 @@
       "path": "src/content/reviews/game-helldivers-2-976564.md",
       "reviewedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
-      "contentSha": "b78b5d25698ff5c1f7f452bd46d8fa99d43a623c",
-      "status": "needs-verification-platforms-and-evidence",
-      "note": "المقال طويل نسبياً لكنه يعتمد أساساً على RAWG وWikipedia ومقطع IGN، ويعرض Xbox وحده؛ يحتاج تدقيق المنصات الحالية ومصادر نقدية مستقلة قبل تعديل الدرجة أو المحتوى."
+      "contentSha": "e56b9a01ea59509d1330903933273f94420255c5",
+      "status": "limited-reclassified-no-score-evidence-expanded",
+      "note": "أعيد تصنيف الصفحة limited وحُذفت الدرجة غير المسندة؛ أضيفت مصادر Arrowhead وXbox Wire وPC Gamer وIGN وTechRadar وThe Guardian وTom's Guide، وصُححت منصات Xbox وتاريخ إطلاقه. لا ادعاء بتجربة مباشرة أو تقييم نهائي."
     },
     {
       "path": "src/content/reviews/game-hollow-knight-manual.md",
@@ -749,9 +749,9 @@
       "path": "src/content/reviews/movie-the-end-of-oak-street-1101383.md",
       "reviewedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
-      "contentSha": "8c698a914a0ee7944e5c2c945da7dec3d6c57ce8",
+      "contentSha": "e1e6ea48760981c94391d56f0ed6940aa81aef44",
       "status": "research-review-rebuilt-score-recalibrated",
-      "note": "استُبدل النص العام بقراءة متوازنة مدعومة بـRotten Tomatoes 86%/351 وMetacritic 69/52 ومؤشرات الجمهور، وأضيف إعلان Warner Bros الدولي. عُدلت الدرجة غير المسندة من 5.6 إلى 7.0 وفق المحاور 7.2/7.4/6.5/6.8؛ لا ادعاء بمشاهدة مباشرة. حُفظ رابط IMAX الرسمي الموثق للفيديو، وأُعيد backdrop إلى صورة TMDB الأصلية الموثقة بدلاً من مسار مشاركة غير متحقق، وأضيفت مراجعة Associated Press."
+      "note": "استُبدل النص العام بقراءة متوازنة مدعومة بـRotten Tomatoes 86%/351 وMetacritic 69/50 وتقييم مستخدمين 6.2/88، وأضيف إعلان Warner Bros الرسمي. عُدلت الدرجة غير المسندة من 5.6 إلى 7.0 وفق المحاور 7.2/7.4/6.5/6.8؛ لا ادعاء بمشاهدة مباشرة."
     },
     {
       "path": "src/content/reviews/apex-2026.md",
@@ -787,8 +787,6 @@
     "summary": "Rechecked the official AdSense Program Policies (last updated August 4, 2026), Google Publisher Policies, Google Search Essentials, helpful-content guidance, and consent requirements on 2026-11-24. Confirmed restrictions on copyright infringement, misrepresentation, deceptive navigation, and ads on non-content pages. Google's Search guidance warns against scaled content made mainly for rankings, including automated or AI-produced pages that add little value; it explicitly states there is no preferred word count. A Google-certified CMP integrated with IAB TCF is required for personalized ads to users in the EEA, UK, and Switzerland. This is a compliance review, not an AdSense approval prediction."
   },
   "nextBatch": [
-    "src/content/reviews/game-hades-ii-891238.md",
-    "src/content/reviews/game-helldivers-2-976564.md",
     "src/content/reviews/series-black-doves-season-2-2026.md",
     "src/content/reviews/game-journey-vibecritic-manual.md",
     "src/content/reviews/movie-shoplifters-vibecritic-manual.md",
@@ -996,16 +994,21 @@
       "newlyReviewed": 7,
       "revalidated": 0,
       "articleCorrections": 7,
-      "pullRequest": null,
-      "mergedAt": null,
-      "mergeCommit": null,
+      "pullRequest": 239,
+      "mergedAt": "2026-12-01T11:00:35Z",
+      "mergeCommit": "497bf2186acbf08b1e13a39d614298b15ba423e0",
       "previewVerified": false,
       "productionVerified": false,
-      "qualityChecks": "pending",
-      "pullRequestChecks": "pending",
-      "sitemap": "pending",
-      "cloudflarePages": "pending",
-      "notes": "7 ملفات حُسنت في الفرع؛ ينتظر هذا السجل نتائج الفحوص والمعاينة والدمج والتحقق من الإنتاج."
+      "qualityChecks": "passed",
+      "pullRequestChecks": "passed",
+      "sitemap": "passed",
+      "cloudflarePages": "deployment-check-success",
+      "notes": "فُحصت 7 ملفات وحُسنت؛ دُمج PR #239 في main بالالتزام 497bf21. نجحت فحوص PR والجودة والبناء وsitemap وCloudflare Pages؛ نجح بناء publishing-heartbeat وفشل بناء ai-review-limiter في فحص منفصل دون تغيير ملفاته. لم تُفحص صفحات الإنتاج مباشرة. صُحح سجل The End of Oak Street إلى Metacritic 69/50 وتقييم المستخدمين 6.2/88.",
+      "branchCommit": "64c3d63d981f18f14cd8cdfbf5a741fdba951a00",
+      "previewUrl": "https://74bedff6.vibecritic.pages.dev",
+      "productionUrl": "https://vibecritic.pages.dev",
+      "livePagesChecked": 0,
+      "workerBuild": "publishing-heartbeat-success; ai-review-limiter-failed-unrelated-no-worker-files-changed"
     }
   ],
   "staleQueueEntries": [
