@@ -76,6 +76,21 @@ export function validateArticle(article, { minWords = 650, minCharacters = 3200 
   if (reviewMode === "review") {
     for (const k of ["story","visuals","sound","pacing"]) if (!Number.isFinite(article.scores?.[k]) || article.scores[k] < 0 || article.scores[k] > 10) throw new Error("Invalid score: " + k);
     if (!Number.isFinite(article.score) || article.score <= 0 || article.score > 10) throw new Error("Invalid weighted score");
+    const criticalSources = (article.sources || []).filter(source => source?.kind === "independent-review" && String(source.extract || "").trim().length >= 500);
+    const sourceDomains = new Set();
+    const sourceLabels = [];
+    for (const source of criticalSources) {
+      try {
+        const host = new URL(source.url).hostname.toLowerCase().replace(/^www\\./,"");
+        sourceDomains.add(host);
+        sourceLabels.push(String(source.name || host.split(".")[0]).toLowerCase().replace(/[^a-z0-9]+/g,""));
+        sourceLabels.push(host.split(".")[0].replace(/[^a-z0-9]+/g,""));
+      } catch {}
+    }
+    if (sourceDomains.size < 2) throw new Error("Scored review must retain two full-text independent critical sources");
+    const normalizedBody = String(article.body || "").toLowerCase().replace(/[^a-z0-9]+/g,"");
+    const mentionedPublishers = new Set(sourceLabels.filter(label => label.length >= 3 && normalizedBody.includes(label)));
+    if (mentionedPublishers.size < 2) throw new Error("Scored review must identify at least two independent critical publishers in its analysis");
   } else if (reviewMode === "audience") {
     if (article.score != null || article.scores != null) throw new Error("Audience article must not contain an editorial score");
     if (!Number.isFinite(article.audienceScore) || article.audienceScore < 0 || article.audienceScore > 10) throw new Error("Invalid normalized audience score");
@@ -83,6 +98,8 @@ export function validateArticle(article, { minWords = 650, minCharacters = 3200 
     const expectedAudienceScore = Math.round(article.sourceRating / article.sourceRatingScale * 100) / 10;
     if (!Number.isFinite(article.audienceScore) || Math.abs(article.audienceScore - expectedAudienceScore) > 0.01) throw new Error("Audience score must match the source average normalized to 10");
     if (!String(article.body || "").includes("ليست درجة تحريرية صادرة عن VibeCritic")) throw new Error("Audience article must clearly attribute its rating to the source, not VibeCritic");
+    const audienceText = [article.headline,article.summary,article.verdict,article.body].join(" ");
+    if (!audienceText.includes(String(article.sourceName)) || !audienceText.includes(String(article.sourceVoteCount))) throw new Error("Audience article must state its rating source and verified vote count");
   } else if (reviewMode === "preview") {
     if (article.score != null || article.scores != null) throw new Error("Preview article must not contain numeric score metadata");
     if (!article.releaseDate || !(article.releaseDate > new Date().toISOString().slice(0,10))) throw new Error("Unrated preview must have a verified future release date");
