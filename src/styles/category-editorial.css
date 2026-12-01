@@ -1,3 +1,5 @@
+/* Desktop-only category redesign. The pre-existing mobile category layout is deliberately retained. */
+@media(min-width:901px){
 /* VibeCritic category editions — structural desktop redesign; existing mobile layout remains intact. */
 .category-discovery{
  position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.72fr);
@@ -84,3 +86,8 @@
  .category-review-item .review-headline{font-size:9px}
 }
 @media(prefers-reduced-motion:reduce){.category-review-item{animation:none}.category-featured-work,.category-review-item .review-card,.category-review-item .review-poster{transition:none}}
+
+}
+@media(max-width:900px){
+ .category-featured-work,.category-hero-index,.category-edition-mark,.category-discovery-note{display:none!important}
+}
