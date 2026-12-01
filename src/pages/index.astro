@@ -7,7 +7,7 @@ import trending from '../data/trending.json';
 const reviews=(await getCollection('reviews')).sort((a,b)=>(b.data.publishedAt??b.data.date).valueOf()-(a.data.publishedAt??a.data.date).valueOf());
 const byType={game:reviews.filter(x=>x.data.type==='game'),series:reviews.filter(x=>x.data.type==='series'),movie:reviews.filter(x=>x.data.type==='movie')};
 // ضع المقال اليدوي الأحدث لـ GTA VI في واجهة مؤشرات الرواج بدلاً من القراءة الاستباقية القديمة.
-const gta6Feature=reviews.find(review=>review.data.sourceId==='manual-review-game-grand-theft-auto-vi-2026');
+const gta6Feature=reviews.find(review=>review.data.type==='game'&&review.data.reviewMode==='review'&&(review.data.sourceId==='game:972995'||review.id==='game-grand-theft-auto-vi-972995'));
 // اربط الترند بالمراجعة المنشورة عبر معرّف المصدر الموحّد، ولا تعرض عملاً بلا مقال منشور.
 const trendSourceAliases:Record<string,string>={'1300968':'hunger-games-sunrise-reaping-2026'};
 const findPublishedTrendReview=(item:typeof trending[number])=>reviews.find(entry=>{
@@ -17,7 +17,7 @@ const findPublishedTrendReview=(item:typeof trending[number])=>reviews.find(entr
   && (sourceId===item.sourceId||sourceId===`${item.type}:${item.sourceId}`||sourceId===trendSourceAliases[item.sourceId]);
 });
 const matchedTrendReviews=trending
- .filter(item=>!['gta-vi-2026','manual-review-game-grand-theft-auto-vi-2026'].includes(item.sourceId)&&['مرتفع','متوسط'].includes(item.trendConfidence))
+ .filter(item=>!(item.type==='game'&&(['3498','972995'].includes(item.sourceId)||/^grand theft auto v$/i.test(item.title)))&&!['gta-vi-2026','manual-review-game-grand-theft-auto-vi-2026'].includes(item.sourceId)&&['مرتفع','متوسط'].includes(item.trendConfidence))
  .map(item=>{
   const review=findPublishedTrendReview(item);
   if(!review)return null;
