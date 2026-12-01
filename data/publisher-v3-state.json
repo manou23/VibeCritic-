@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T16:16:58.123Z",
+  "updatedAt": "2026-12-01T17:01:02.137Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5712,149 +5712,274 @@
         "popularity": 796,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-01T16:16:11.240Z",
-      "updatedAt": "2026-12-01T16:16:58.123Z",
+      "updatedAt": "2026-12-01T17:00:03.820Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null,
+      "provider": "openai",
+      "tokens": 5984,
+      "articlePath": "src/content/reviews/game-indiana-jones-and-the-great-circle-975393.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-indiana-jones-and-the-great-circle-975393/",
+      "publishedAt": "2026-12-01T17:00:03.820Z"
+    },
+    "game:327209": {
+      "key": "game:327209",
+      "type": "game",
+      "id": "327209",
+      "title": "Songs of Conquest",
+      "item": {
+        "type": "game",
+        "id": "327209",
+        "name": "Songs of Conquest",
+        "date": "2024-05-20",
+        "popularity": 795,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T17:00:08.997Z",
+      "updatedAt": "2026-12-01T17:00:10.058Z",
       "nextAttemptAt": null,
       "evidence": {
-        "title": "Indiana Jones and the Great Circle",
+        "title": "Songs of Conquest",
         "type": "game",
-        "collectedAt": "2026-12-01T16:16:12.895Z",
-        "sourceId": "game:975393",
+        "collectedAt": "2026-12-01T17:00:10.058Z",
+        "sourceId": "game:327209",
         "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/indiana-jones-and-the-great-circle",
-        "overview": "Uncover one of history’s greatest mysteries in a first-person, single-player adventure. The year is 1937, sinister forces are scouring the globe for the secret to an ancient power connected to the Great Circle, and only one person can stop them - Indiana Jones™. Live the adventure as Indy in a thrilling story full of exploration, immersive action, and intriguing puzzles. As the brilliant archaeologist – famed for his keen intellect, cunning resourcefulness, and trademark humor – you will travel the world in a race against enemy forces to discover the secrets to one of the greatest mysteries of all time. Travel from the halls of Marshall College to the heart of the Vatican, the pyramids of Egypt, the sunken temples of Sukhothai, and beyond. When a break-in in the dead of night ends in a confrontation with a mysterious colossal man, you must set out to discover the world-shattering secret behind the theft of a seemingly unimportant artifact. Forging new alliances and facing familiar enemies, you’ll engage with intriguing characters, use guile and wits to solve ancient riddles, and survive intense set-pieces.",
+        "sourceUrl": "https://rawg.io/games/songs-of-conquest",
+        "overview": "Songs of Conquest is a turn based game where you build a kingdom, raise armies and control powerful magicians called wielders. You’ll quest around for loot, fight monsters, optimize build orders and strategies to pick off the enemy teams. We call it Classic Adventure Strategy, for short. Combat will be a major part of the game. You’ll recruit troops and your wielders will command them on the battlefield. The wielders harness a magic called “The essence”. By combining your wielders skills with the essence of the troops you get access to powerful spells.",
         "sources": [
           {
             "name": "RAWG",
-            "url": "https://rawg.io/games/indiana-jones-and-the-great-circle",
-            "extract": "Uncover one of history’s greatest mysteries in a first-person, single-player adventure. The year is 1937, sinister forces are scouring the globe for the secret to an ancient power connected to the Great Circle, and only one person can stop them - Indiana Jones™. Live the adventure as Indy in a thrilling story full of exploration, immersive action, and intriguing puzzles. As the brilliant archaeologist – famed for his keen intellect, cunning resourcefulness, and trademark humor – you will travel the world in a race against enemy forces to discover the secrets to one of the greatest mysteries of all time. Travel from the halls of Marshall College to the heart of the Vatican, the pyramids of Egypt, the sunken temples of Sukhothai, and beyond. When a break-in in the dead of night ends in a confrontation with a mysterious colossal man, you must set out to discover the world-shattering secret behind the theft of a seemingly unimportant artifact. Forging new alliances and facing familiar enemies, you’ll engage with intriguing characters, use guile and wits to solve ancient riddles, and survive intense set-pieces.",
+            "url": "https://rawg.io/games/songs-of-conquest",
+            "extract": "Songs of Conquest is a turn based game where you build a kingdom, raise armies and control powerful magicians called wielders. You’ll quest around for loot, fight monsters, optimize build orders and strategies to pick off the enemy teams. We call it Classic Adventure Strategy, for short. Combat will be a major part of the game. You’ll recruit troops and your wielders will command them on the battlefield. The wielders harness a magic called “The essence”. By combining your wielders skills with the essence of the troops you get access to powerful spells.",
             "kind": "catalog-metadata"
           },
           {
             "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Great_Circle",
-            "extract": "Indiana Jones and the Great Circle is a 2024 action-adventure video game developed by MachineGames and published by Bethesda Softworks. It is based on the Indiana Jones franchise and features an original narrative set between the events of Raiders of the Lost Ark (1981) and Indiana Jones and the Last Crusade (1989). The story follows archaeologist Indiana Jones in 1937 as he attempts to thwart various groups who are seeking to harness a power connected to the Great Circle, a group of mysterious sites around the world that form a perfect circle on a map. The game is primarily first-person, with third-person being employed for cutscenes and contextual elements such as environmental interaction. The player controls Jones as he navigates through a mix of linear, story-sensitive areas and wider, exploratory landscapes in locations such as Vatican City, the Giza pyramid complex, and Sukhothai.",
+            "url": "https://en.wikipedia.org/wiki/Songs_of_Conquest",
+            "extract": "Songs of Conquest is a turn-based strategy game developed by Lavapotion and published by Coffee Stain Publishing. Inspired by 90s classics such as Heroes of Might and Magic III, the game was released in early access on May 10, 2022 for Microsoft Windows and macOS. It allows players to choose from four unique factions, expand their kingdoms, and wage battle by controlling powerful magicians called Wielders. The game was released out of early access on May 20, 2024. The PlayStation 5 and Xbox Series X/S port released on November 12, 2024, and Android and iOS port released on March 13, 2025. The Nintendo Switch port released on June 17 2025.",
             "kind": "encyclopedia"
           },
           {
-            "name": "YouTube — XBOX",
-            "url": "https://www.youtube.com/watch?v=tSHjJdlDym8",
-            "extract": "Verified public, embeddable promotional trailer: Official Launch Trailer: Indiana Jones and the Great Circle",
+            "name": "YouTube — PlayStation",
+            "url": "https://www.youtube.com/watch?v=4u-kzmic4O8",
+            "extract": "Verified public, embeddable promotional trailer: Songs of Conquest - Vanir Launch Trailer | PS5 Games",
+            "kind": "promotional"
+          }
+        ],
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Available evidence does not include a sufficiently supported audience rating (minimum 100 votes) or independent hands-on evidence.",
+        "youtubeVideoId": "4u-kzmic4O8",
+        "youtubeVideoTitle": "Songs of Conquest - Vanir Launch Trailer | PS5 Games",
+        "youtubeChannel": "PlayStation",
+        "releaseDate": "2024-05-20",
+        "genres": [
+          "Adventure",
+          "Strategy"
+        ],
+        "platforms": [
+          "macOS",
+          "PC"
+        ],
+        "developers": [
+          "Lavapotion"
+        ],
+        "rating": 3.85,
+        "ratingScale": 5,
+        "votes": 73,
+        "poster": "https://media.rawg.io/media/games/f08/f08d246877a729a89ad00c8d3da43348.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:616693": {
+      "key": "game:616693",
+      "type": "game",
+      "id": "616693",
+      "title": "Replaced",
+      "item": {
+        "type": "game",
+        "id": "616693",
+        "name": "Replaced",
+        "date": "2026-04-14",
+        "popularity": 785,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T17:00:13.840Z",
+      "updatedAt": "2026-12-01T17:00:14.601Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Replaced"
+    },
+    "game:398405": {
+      "key": "game:398405",
+      "type": "game",
+      "id": "398405",
+      "title": "Sons of the Forest",
+      "item": {
+        "type": "game",
+        "id": "398405",
+        "name": "Sons of the Forest",
+        "date": "2024-02-22",
+        "popularity": 769,
+        "source": "RAWG"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-01T17:00:16.535Z",
+      "updatedAt": "2026-12-01T17:01:02.137Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Sons of the Forest",
+        "type": "game",
+        "collectedAt": "2026-12-01T17:00:17.285Z",
+        "sourceId": "game:398405",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/sons-of-the-forest",
+        "overview": "An entirely new experience from the makers of the ‘The Forest’ Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator. A Survival Horror Simulator Experience complete freedom to tackle the world how you want. You decide what you do, where to go and how best to survive. There are no NPC's barking orders at you or giving you missions you don't want to do. You give the orders, you choose what happens next. Fight Demons Enter a world where nowhere is safe and fight against a range of mutated creatures, some who are almost human like, and others who are like nothing you have ever seen before. Armed with pistols, axes, stun batons and more, protect yourself and those you care for. Build and Craft Feel every interaction; Break sticks to make fires. Use an axe to cut out windows and floors. Build a small cabin, or a sea-side compound, the choice is yours. Changing Seasons Pluck fresh salmon directly from streams in spring and summer. Collect and store meat for the cold winter months. You're not alone on this island, so as winter rolls in and food and resources become scarce you won't be the only one looking for a meal. Co-op Gameplay Survive alone, or with friends. Share items and work together to build defenses. Bring back-up to explore above and below ground.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/sons-of-the-forest",
+            "extract": "An entirely new experience from the makers of the ‘The Forest’ Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator. A Survival Horror Simulator Experience complete freedom to tackle the world how you want. You decide what you do, where to go and how best to survive. There are no NPC's barking orders at you or giving you missions you don't want to do. You give the orders, you choose what happens next. Fight Demons Enter a world where nowhere is safe and fight against a range of mutated creatures, some who are almost human like, and others who are like nothing you have ever seen before. Armed with pistols, axes, stun batons and more, protect yourself and those you care for. Build and Craft Feel every interaction; Break sticks to make fires. Use an axe to cut out windows and floors. Build a small cabin, or a sea-side compound, the choice is yours. Changing Seasons Pluck fresh salmon directly from streams in spring and summer. Collect and store meat for the cold winter months. You're not alone on this island, so as winter rolls in and food and resources become scarce you won't be the only one looking for a meal. Co-op Gameplay Survive alone, or with friends. Share items and work together to build defenses. Bring back-up to explore above and below ground.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sons_of_the_Forest",
+            "extract": "Sons of the Forest is a survival horror video game developed by Endnight Games and published by Newnight. Serving as the sequel to the 2018 video game The Forest, the story centers on a protagonist sent to a mysterious island to search for a missing CEO and his family, while facing cannibalistic monsters and uncovering an ancient secret buried deep underground. The game was released via early access on February 23, 2023, for Microsoft Windows on Steam, before its full release on February 22, 2024.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — IGN",
+            "url": "https://www.youtube.com/watch?v=8sghWJKPWno",
+            "extract": "Verified public, embeddable promotional trailer: Sons of the Forest - Exclusive Official Release Date Trailer",
             "kind": "promotional"
           }
         ],
         "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 197 votes; this is not an independent VibeCritic score.",
-        "youtubeVideoId": "tSHjJdlDym8",
-        "youtubeVideoTitle": "Official Launch Trailer: Indiana Jones and the Great Circle",
-        "youtubeChannel": "XBOX",
-        "releaseDate": "2024-12-09",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 133 votes; this is not an independent VibeCritic score.",
+        "youtubeVideoId": "8sghWJKPWno",
+        "youtubeVideoTitle": "Sons of the Forest - Exclusive Official Release Date Trailer",
+        "youtubeChannel": "IGN",
+        "releaseDate": "2024-02-22",
         "genres": [
           "Action",
-          "Shooter",
-          "Adventure"
+          "Adventure",
+          "Simulation",
+          "Indie"
         ],
         "platforms": [
-          "PC",
-          "PlayStation 5",
-          "Xbox Series S/X"
+          "PC"
         ],
         "developers": [
-          "Machine Games"
+          "Endnight Games"
         ],
-        "rating": 4.27,
+        "rating": 3.63,
         "ratingScale": 5,
-        "votes": 197,
-        "poster": "https://media.rawg.io/media/games/824/824c0f8d6a591ef5828d7546664fc87c.jpg"
+        "votes": 133,
+        "poster": "https://media.rawg.io/media/games/7a0/7a092fa63811a7f6ed90f456a8887e91.jpg"
       },
       "sections": [],
       "article": {
-        "headline": "Indiana Jones and the Great Circle: مغامرة واعدة بفكرة وفية، وحكمها التنفيذي يحتاج أدلة أوسع",
-        "summary": "تقدّم Indiana Jones and the Great Circle مغامرة أكشن فردية تقع عام 1937، بين Raiders of the Lost Ark وIndiana Jones and the Last Crusade، وتدور حول أثر مسروق وقوة غامضة ترتبط بمواقع تشكّل دائرة حول العالم. يلفت تصميمها المعلن إلى مزج منظور الشخص الأول بمناطق قصصية خطية ومساحات أوسع للاستكشاف، مع انتقالات بين مواقع مثل الفاتيكان والجيزة وسوخوثاي. هذه عناصر تمنح المشروع أساساً مناسباً لشخصية إندي، لكنها لا تكفي وحدها لإثبات نجاح السرد أو جودة اللعب أو الصوت والصورة في التطبيق. لذلك يوازن الحكم بين جاذبية الفكرة ووضوح هويتها وبين حدود الأدلة المتاحة، من دون ادعاء تجربة مباشرة أو تحويل التقييم الجماهيري إلى حكم تحريري.",
-        "verdict": "تملك Indiana Jones and the Great Circle أساساً جذاباً ومحدداً: مغامرة أصلية في زمن ملائم للشخصية، ومطاردة عالمية لأثر غامض، وبنية معلنة تجمع التقدم القصصي بالاستكشاف. كما أن تنويع المواقع والمنظور الأول يمنحانها فرصة لصوغ هوية لعب خاصة بدلاً من الاكتفاء باستعارة شكل الأفلام. لكن الأدلة المتاحة هنا توثق الفكرة والإطار العام أكثر مما توثق جودة التنفيذ؛ فلا تكفي لتقرير نجاح الشخصيات أو الألغاز أو الإخراج أو الأداء الصوتي، ولا تسمح بمقارنة موثوقة بين المنصات. المحصلة حكم إيجابي بحذر: العمل يبدو اختياراً منطقياً لمحبي مغامرات إندي والاستكشاف، لكن لا ينبغي قراءة هذا التقييم بوصفه شهادة تجربة مباشرة أو برهاناً على تفوق كل عناصره. أما متوسط RAWG فهو مؤشر جمهور محدود، لا بديل عن هذا الحكم التحريري.",
-        "body": "## مقدمة وسياق العمل\nصدرت Indiana Jones and the Great Circle في 9 ديسمبر 2024، وطورتها MachineGames ونشرتها Bethesda Softworks، وهي لعبة مغامرات وأكشن فردية متاحة للحاسب وPlayStation 5 وXbox Series S/X. يقدمها وصف RAWG بوصفها مغامرة بمنظور الشخص الأول، فيما يوضح مصدر ويكيبيديا أنها تقع زمنياً بين Raiders of the Lost Ark وIndiana Jones and the Last Crusade. هذه معلومات تحدد موضعها داخل السلسلة ونوع التجربة المقصود، لكنها لا تثبت وحدها نجاح التنفيذ. هذه مراجعة تحريرية نهائية للمعلومات الموثقة الواردة، لا انطباعاً عن لعب مباشر: لا تتضمن الأدلة سجلاً لتجربة اللعبة أو مراجعات نقدية مستقلة مفصلة، ولذلك سأفصل بين ما يثبته الوصف وما يمكن استنتاجه بحذر. ويتوفر كذلك إعلان الإطلاق الرسمي من قناة XBOX، إلا أن بياناته لا تصف محتواه لقطةً أو صوتاً، فلا أستنتج منه تفاصيل فنية بعينها.\n\n## الفكرة والقصة أو التجربة\nتبدأ الحكاية المعلنة عام 1937، حين تسرق جهة مجهولة قطعة تبدو غير مهمة، ويقود اقتحام ليلي إلى مواجهة رجل ضخم غامض. ينطلق إندي بعد ذلك لكشف سر يرتبط بقوة قديمة وبـ«الدائرة العظمى»، فيما تسعى قوى معادية إلى بلوغها قبله. هذه نقطة انطلاق واضحة لمغامرة تجمع لغزاً أثرياً وسباقاً حول العالم، وتناسب بطلًا يجمع البحث الأثري والمخاطرة. أما طبيعة القوى المتنافسة أو تفاصيل التحولات الدرامية فلا تشرحها المواد المتاحة، لذلك لا يصح اختلاق دوافع أو أحداث إضافية.\n\nتتوزع الرحلة، بحسب الوصف، بين قاعات كلية مارشال والفاتيكان وأهرامات مصر ومعابد سوخوثاي الغارقة، مع ذكر مصدر آخر لمجمع أهرامات الجيزة ومواقع استكشاف أوسع. هذا التنوع الجغرافي يتيح مبدئياً مقابلة مواقع تاريخية مختلفة ضمن هدف مترابط، بدلاً من حصر المغامرة في بيئة واحدة. والاستنتاج أن هذا الاتساع يخدم إحساس الرحلة العالمية معقول، لكنه يظل استنتاجاً من قائمة المواقع، لا دليلاً على أن لكل منطقة طابعاً سردياً متماسكاً أو حضوراً متوازناً. الفكرة واعدة، أما قوة الحبكة النهائية فغير قابلة للحسم من الملخص وحده.\n\n## السرد والشخصيات أو تصميم اللعب\nتصف المصادر إندي بأنه عالم آثار لامع، يعتمد الذكاء والدهاء وروح الدعابة، وتذكر وجود شخصيات مثيرة للاهتمام وحلفاء جدد وأعداء مألوفين. هذه سمات متوافقة مع هوية الشخصية كما يعرضها الوصف، لكن لا توجد معلومات موثقة كافية عن كتابة الحوارات أو تطور الشخصيات المساندة أو جودة الأداء الدرامي. لذا لا أستطيع الجزم بأن حضور إندي ينجح في التقاط نبرته السينمائية، ولا أن الشخصيات الأخرى تتجاوز وظيفة تحريك الحبكة.\n\nعلى مستوى اللعب، الثابت أن التجربة فردية ومن منظور الشخص الأول في معظمها، مع استخدام منظور الشخص الثالث في المشاهد السينمائية وبعض التفاعلات السياقية. وتجمع البنية، وفق ويكيبيديا، بين مناطق خطية مرتبطة بالقصة وبيئات أوسع للاستكشاف؛ فيما يذكر وصف RAWG الاستكشاف والحركة والألغاز والتعامل مع الأعداء. يفتح هذا المزيج مجالاً للتناوب بين متابعة المهمة والتوقف لفحص المحيط وحل الألغاز. لكن لا تتوفر تفاصيل موثوقة عن التحكم أو عمق الألغاز أو كيفية توظيف أدوات إندي، ولذلك لا يصح تقديمها كآليات محددة أو تقييم سلاستها. الحكم الممكن هنا هو أن التصميم المعلن ملائم لشخصية تعتمد الملاحظة والارتجال، لا أن كل عنصر فيه ناجح بالضرورة.\n\n## الإخراج والجوانب الفنية\nالجمع بين منظور أول ومشاهد أو تفاعلات بمنظور ثالث قرار إخراجي معروف في وصف اللعبة، ويمنح صناعها مجالاً للتبديل بين الإحساس بالقرب من فعل اللاعب وبين تقديم لحظات قصصية خارجه. كذلك يهيئ التناوب بين مسارات قصصية ومناطق مفتوحة نسبياً إيقاعاً بصرياً ومكانياً متغيراً على الورق. غير أن البيانات لا تشرح إخراج المشاهد أو تصميم المهمات أو جودة الانتقال بين المنظورين؛ وأي مديح حاسم لهذه الجوانب سيكون تجاوزاً للأدلة. لا توجد أيضاً معطيات عن الأداء التقني أو معدل الإطارات أو الأعطال، لذلك لا أصف اللعبة بأنها مستقرة أو متعثرة على أي منصة.\n\n## الصورة والهوية البصرية\nتستند الهوية المعلنة إلى أماكن تاريخية متباينة وإلى بطل معروف بعالم الآثار، وهو أساس يمنح اللعبة فرصة لتشكيل مشاهد تختلف في العمارة والبيئة. لكن مصدر الأدلة لا يقدم وصفاً فنياً للمواد أو الإضاءة أو تصميم الشخصيات، كما أن إدراج إعلان إطلاق رسمي لا يكفي وحده، من دون تحليل موثق لمحتواه، لإصدار حكم تفصيلي على الصورة. لذلك لا أزعم أن البيئات نابضة أو أن تفاصيلها دقيقة، ولا أستنتج مستوى الرسوم أو جودة الأداء البصري من اسم المنصة أو نوع اللعبة. التقييم هنا محدود: التنوع المكاني عنصر محتمل القوة، أما إنجازه المرئي الفعلي فغير مثبت في الملف.\n\n## الصوت والموسيقى والأداء\nلا تتضمن المواد المتاحة معلومات عن الموسيقى أو المؤثرات أو طاقم الأداء الصوتي، ولا وصفاً موثقاً لكيفية تقديم شخصية إندي صوتياً. اسم إعلان الإطلاق وقناته يثبتان وجود مادة ترويجية رسمية فقط؛ ولا يثبتان وحدهما جودة تصميم الصوت أو ملاءمة الموسيقى. لهذه الأسباب لا أنسب إلى اللعبة لحناً أو أداءً بعينه، ولا أدعي أن الصوت يعيد خلق أجواء الأفلام أو يقصر عنها. درجة هذا المحور تعكس نقص الأدلة، لا حكماً سلبياً على ما يسمعه اللاعب فعلياً.\n\n## الإيقاع والبناء وتنوع المحتوى\nالمعلومة الأوضح عن البناء هي الجمع بين مناطق خطية مرتبطة بالقصة ومساحات أوسع للاستكشاف. من حيث المبدأ، يمكن لهذا التناوب أن يوازن دفع الحبكة مع حرية التوقف للبحث، وتمنح الرحلة بين الفاتيكان والجيزة وسوخوثاي اختلافاً محتملاً في السياق والمكان. لكن لا يرد في الأدلة حجم كل منطقة، أو عدد المهمات، أو مدة الحملة، أو مقدار الأنشطة الاختيارية، أو انتظام الألغاز ومقاطع الحركة. ومن ثم لا يمكن وصف الإيقاع بأنه متماسك أو متكرر، ولا الجزم بأن التنوع الجغرافي يتحول إلى تنوع فعلي في اللعب. التقييم الأكثر إنصافاً هو أن الهيكل يَعِد بتغيير الوتيرة، بينما تظل جودة التوازن بين أجزائه مجهولة.\n\n## نقاط القوة\nأبرز نقاط القوة المؤكدة هي وضوح الفكرة المركزية: لغز أثري مرتبط بمواقع عالمية، لا مجرد مغامرة عامة بلا هدف جامع. كما أن تحديد الأحداث في 1937، بين فيلمين معروفين من السلسلة، يمنح القصة موضعاً زمنياً مفهوماً ويتيح تقديم حكاية أصلية ضمن إطار مألوف. تعدد المواقع المعلنة، من كلية مارشال إلى الفاتيكان والجيزة وسوخوثاي، يهيئ لاتساع الرحلة. وتبدو صيغة اللاعب الفردي والمنظور الأول، مع مناطق استكشاف أوسع وأخرى خطية، ملائمة لمزج البحث بالمغامرة. هذه مزايا في التصور والبناء المعلن، لا شهادات على جودة كل منطقة أو لحظة لعب.\n\n## نقاط الضعف\nالمأخذ النقدي الأهم يتعلق بحدود ما يمكن إثباته، لا بعيب تقني مختلق: لا يقدم الملف مراجعات لعب مستقلة مفصلة أو وصفاً اختبارياً يسمح بقياس جودة السرد والصورة والصوت والإيقاع. كما أن ملخص القصة لا يكشف تطور الشخصيات أو مدى إحكام اللغز، بينما تظل آليات الألغاز والحركة موصوفة بعبارات عامة. وإعلان الإطلاق، رغم رسميته، لا يعوض غياب الأدلة التحليلية على التنفيذ. لذلك فإن الأحكام القوية بشأن الأداء على الحاسب أو وحدات التحكم، أو بشأن التكرار والمدة، ستكون غير مسؤولة. أما متوسط RAWG البالغ 4.27 من 5، استناداً إلى 197 صوتاً، فهو مؤشر جمهور ثانوي محدود، وليس دليلاً نقدياً مستقلاً ولا أساساً لدرجات هذه المراجعة.\n\n## لمن يناسب هذا العمل؟\nتبدو اللعبة مرشحة للاهتمام لدى محبي شخصية إندي، ولدى من يفضلون مغامرات فردية تتصل فيها المواقع التاريخية بلغز محوري، خصوصاً من يجدون في منظور الشخص الأول والاستكشاف مزيجاً جذاباً. كما قد تلائم من يفضلون الانتقال بين تقدم قصصي ومناطق تسمح بالتجول، وفق البنية المعلنة. أما من يبحث عن تقييم موثوق لعمق القتال أو جودة الألغاز أو الأداء التقني على منصة بعينها، فلن يجد في الأدلة المتاحة ما يكفي لاتخاذ قرار على هذه الأسس. التوصية هنا مشروطة بالاهتمام بالفكرة والعالم، لا بضمان تجربة تنفيذية لم تثبتها المصادر.\n\n## الحكم النهائي\nIndiana Jones and the Great Circle مشروع ذو هوية مفهومة ومقومات مناسبة لمغامرة عن إندي: قصة أصلية في زمن محدد، أثر غامض، وجهات متنوعة، وبنية توازن نظرياً بين المسار القصصي والاستكشاف. هذه العناصر تمنحها أساساً إيجابياً، لكن الوصف التعريفي لا يساوي برهاناً على نجاح السرد أو جودة الفن والصوت أو إحكام الإيقاع. لذلك يأتي الحكم لصالح جاذبية التصور، مع تحفظ واضح على تقييم التنفيذ بسبب ضيق ملف الأدلة وغياب مراجعات مستقلة تفصيلية فيه. أوصي بها مبدئياً لمن يريد مغامرة إندي فردية ويجد فكرتها جذابة، مع التنبيه إلى أن هذه المراجعة لا تدّعي تجربة مباشرة، ولا ينبغي اعتبارها حكماً شاملاً على الأداء التقني أو كل جوانب اللعب.",
+        "headline": "Sons of the Forest: حرية البقاء ووعد الرعب في جزيرة غامضة",
+        "summary": "تقدّم Sons of the Forest تصوراً واضح الجاذبية لرعب البقاء: جزيرة معزولة، مهمة بحث ملتبسة، وحشية تهدد اللاعب، ومساحة واسعة لتقرير كيفية الاستكشاف وجمع الموارد والبناء، منفرداً أو مع آخرين. وتمنحها عناصر مثل تعاقب الفصول وندرة الطعام المعلنة أساساً لتوتر بيئي يتجاوز المواجهة المباشرة. لكن الأدلة المتاحة هنا توثق الفكرة والأنظمة الموصوفة أكثر مما توثق تنفيذها الفعلي؛ فلا تكفي للحكم التفصيلي على جودة الصورة أو الصوت أو إيقاع اللعب كما يظهر في التجربة. لذلك تأتي هذه المراجعة حكماً تحريرياً نهائياً حذراً: تقدّر طموح التصميم الموثق، وتفصل بين إمكاناته وبين ما لا تثبته المصادر، من دون ادعاء تجربة مباشرة.",
+        "verdict": "تستند قيمة Sons of the Forest، وفق ما توثقه المصادر المتاحة، إلى جمعها بين رعب البقاء والاستكشاف والبناء والتعاون ضمن جزيرة لا تفرض مساراً واحداً على اللاعب. هذا يمنحها هوية تصميمية مفهومة، ويجعل الحرية وتبدل الظروف الموسمية أكثر من مجرد زينة في وصفها. في المقابل، لا تقدم الأدلة تفاصيل مستقلة كافية لتأكيد مستوى تنفيذ هذه الأفكار، ولا تسمح بتقييم موثوق للصوت أو جودة الإيقاع الفعلي أو المتانة التقنية. كما أن اختلاف صياغة هدف القصة بين المصادر يترك جانباً من إطارها السردي غير محسوم. المحصلة إيجابية بحذر: خيار واعد لمحبي البقاء المفتوح الذين يستمتعون بصنع أهدافهم والتعاون، وأقل ضماناً لمن يريد رعباً قصصياً موجهاً أو حكماً تقنياً قائماً على اختبار موثق.",
+        "body": "## مقدمة وسياق العمل\nصدرت Sons of the Forest على الحاسوب في 22 فبراير 2024، وهي لعبة رعب وبقاء من تطوير Endnight Games، وتُقدَّم بوصفها امتداداً للعبة The Forest الصادرة عام 2018. تصفها بيانات RAWG بأنها تجمع الحركة والمغامرة والمحاكاة، وتضعها في عالم مفتوح يتيح البقاء منفرداً أو بالتعاون. هذا السياق يحدد طموحها: ليست مغامرة رعب خطية فقط، بل محاولة لضم النجاة اليومية والبناء والاستكشاف إلى تهديدات الجزيرة. تعتمد هذه المراجعة على المعلومات الموثقة في ملف الأدلة، لا على لعب مباشر؛ لذلك سيكون الحكم واضحاً في ما تقوله المصادر، ومتحفظاً حيث لا توفر دليلاً كافياً. ويتضمن الملف مادة ترويجية رسمية بعنوان إعلان موعد الإصدار على قناة IGN، لكنه لا يورد تحليلاً مستقلاً لمحتوى العرض أو تفاصيل مشاهد منه.\n\n## الفكرة والقصة أو التجربة\nتضع اللعبة اللاعب في جزيرة نائية مرتبطة بمهمة العثور على ملياردير مفقود، وسط تهديدات من آكلي لحوم البشر ومخلوقات متحولة، مع سر قديم مدفون تحت الأرض. هنا يوجد اختلاف مهم في وصف الهدف: يقدم RAWG البحث عن ملياردير مفقود، بينما تقول ويكيبيديا إن الشخصية تبحث عن رئيس تنفيذي مفقود وعائلته. لا تسمح الأدلة المتاحة بحسم هذا التفاوت، ولذلك لا يصح بناء قراءة دقيقة لتفاصيل الشخصيات أو مسار الحبكة عليه. ما يمكن تأكيده هو أن القصة تؤسس ظرفاً يبرر العزلة والخطر والاستكشاف، وأن السر المدفون يمنح الرحلة وجهة تتجاوز جمع المؤن وحده. أما مقدار حضور السرد، أو كيفية كشفه، أو عمق بنائه الدرامي، فلا توثقه المواد المقدمة بما يكفي.\n\nالتجربة المعلنة أوسع من هدف القصة: للاعب أن يختار أين يذهب وكيف يواجه متطلبات البقاء، من دون شخصيات غير لاعبة تملي عليه المهمات، وفق وصف RAWG. هذه الحرية نقطة تصميمية ذات أثرين. فهي تتيح للاعب أن يضع أولوياته بنفسه، لكنها تجعل نجاح التجربة معتمداً على قدرة الأنظمة على توليد أهداف ذات معنى، لا على مجرد ترك مساحة فارغة. وجود مهمة بحث واضحة وسر تحت الأرض يوفران إطاراً عاماً، لكن الملف لا يشرح كيف يتوازن هذا الإطار مع حرية التجوال؛ لذا يبقى ذلك وعداً تصميمياً لا نتيجة مثبتة.\n\n## السرد والشخصيات أو تصميم اللعب\nتتضح أنظمة اللعب الموثقة حول ثلاث ركائز: الاستكشاف، وصناعة الأدوات والبناء، والدفاع عن النفس. يذكر RAWG أفعالاً محددة مثل كسر العصي لصنع النار، واستخدام الفأس لقطع النوافذ والأرضيات، وبناء مأوى صغير أو مجمع قرب البحر. هذه الأمثلة تشير إلى تصميم يريد وصل التفاعل المادي بهدف البقاء، بدلاً من حصر التصنيع في قائمة مجردة. وتُذكر أسلحة مثل المسدسات والفؤوس والهراوات الصاعقة لمواجهة مخلوقات متفاوتة، لكن لا تتوفر معلومات كافية عن تنوع القتال أو توازنه أو سلوك الأعداء، فلا يمكن الجزم بمدى تطوره.\n\nالتعاون خيار معلن إلى جانب اللعب المنفرد: يمكن مشاركة العناصر والعمل معاً لبناء الدفاعات واستكشاف مناطق فوق الأرض وتحتها. هذا يوسع خيارات التجربة من دون أن يجعل المجموعة شرطاً معلناً للنجاة. وتظل المواسم جزءاً من تصميم الموارد؛ فالأسماك الطازجة متاحة في الربيع والصيف بحسب الوصف، بينما يتطلب الشتاء جمع اللحم وتخزينه، مع منافسة الآخرين على الغذاء والموارد. هذا الربط بين الزمن والاحتياج يوحي بأن العالم ليس مجرد خلفية، بل بيئة تؤثر في التخطيط. غير أن الأدلة لا تحدد عمق هذه الأنظمة أو مدى تكرارها، ولا تثبت كيف تتفاعل عملياً خلال اللعب.\n\n## الإخراج والجوانب الفنية\nمن منظور الإخراج، تبدو الفكرة قائمة على مقابلة بين حرية اللاعب وبيئة معادية لا توفر الأمان. تصميم عالم يسمح بالاختيار، في مقابل ضغط الجوع والبرد والتهديدات، يمنح اللعبة أساساً لتوتر ينشأ من القرار نفسه: أين يستكشف اللاعب، ومتى يعود إلى الموارد، وما الذي يبنيه. هذه قراءة للاستراتيجية الموصوفة وليست شهادة على نجاح تنفيذها في كل لحظة. لا يقدم ملف الأدلة معلومات عن الواجهة أو سهولة الاستخدام أو أداء اللعبة أو مستوى تحسينها، ومن ثم لا يمكن إصدار حكم موثوق على هذه الجوانب، إيجاباً أو سلباً. كما لا ينبغي تحويل غياب هذه البيانات إلى ادعاء بوجود مشكلات تقنية.\n\n## الصورة والهوية البصرية\nتنبع الهوية البصرية الموثقة أساساً من عناصر المكان والموضوع: جزيرة نائية، غابات ومجارٍ مائية ضمن وصف البيئة، انتقال بين المواسم، ومخلوقات متحولة بعضها قريب من هيئة البشر وبعضها غريب عنها. تمنح هذه المكونات العالم تبايناً محتملاً بين موارد الطبيعة ومصدر الرعب، كما أن ذكر الاستكشاف تحت الأرض يوسع المجال المكاني المعلن. لكن هذه أوصاف للعالم، وليست تقييماً لجودة الرسوم أو الإضاءة أو تصميم الوجوه أو ثبات الأداء البصري. لا يتضمن الملف تحليلاً بصرياً مستقلاً أو وصفاً تفصيلياً للقطات العرض الرسمي، لذلك تظل الدرجة هنا تقديراً منخفض الثقة لا ادعاءً بأن الجانب الفني قد اختُبر مباشرة.\n\n## الصوت والموسيقى والأداء\nلا تتضمن الأدلة وصفاً للموسيقى أو المؤثرات أو التمثيل الصوتي، ولا تتيح تقييماً لأداء الممثلين أو لمدى إسهام الصوت في بناء الخوف. لذلك لا يصح اختلاق تفاصيل عن أصوات البيئة أو طريقة تقديم الشخصيات أو جودة المزج الصوتي. وجود مادة ترويجية رسمية على يوتيوب لا يكفي وحده للحكم على الصوت داخل اللعبة، ولا سيما أن الملف لا يورد تحليلاً لمحتواها السمعي. الدرجة الموضوعة لهذا المحور محافظة بوضوح، وتعكس محدودية ما يمكن إثباته من الملف، لا نتيجة اختبار للصوت أو حكماً بأن أداءه ضعيف.\n\n## الإيقاع والبناء وتنوع المحتوى\nيأتي الإيقاع المعلن من التناوب بين البحث عن الموارد، والبناء، والاستكشاف، والدفاع، مع تغير الاحتياجات وفق الفصول وإمكان خوض التجربة بمفردك أو مع الأصدقاء. هذا يمنح البنية أكثر من نشاط، ويتيح للاعب تقرير ما يستحق وقته بدلاً من تلقي سلسلة مهام مفروضة. ومن جهة أخرى، قد تؤدي حرية ترتيب الأنشطة إلى تفاوت الإيقاع بين اللاعبين، وقد تحتاج إلى مبادرة ذاتية كي لا يصبح البقاء تكراراً لجمع المواد؛ وهذا استنتاج من طبيعة التصميم الموصوف، وليس نتيجة موثقة عن التجربة الفعلية. لا يحدد الملف مدة اللعبة أو كثافة المناطق أو مقدار تغير التحديات بمرور الوقت، لذلك لا يمكن تقرير ما إذا كانت الأنظمة تحافظ على جدة التجربة حتى النهاية.\n\n## نقاط القوة\nأبرز عناصر الجذب الموثقة هو اجتماع البناء والصناعة والنجاة في عالم مفتوح، مع أمثلة ملموسة على تفاعل اللاعب مع المواد، بدلاً من الاكتفاء بوصف عام للبقاء. وتدعم حرية اختيار المسار هوية التجربة، فيما يضيف تعاقب الفصول ضغطاً مرتبطاً بتخزين الغذاء وشح الموارد. كذلك يمنح خيار اللعب التعاوني مساحة للتشارك في المؤن والدفاع والاستكشاف، من غير أن يلغي خيار اللعب المنفرد. وأخيراً، يوفر وجود مهمة بحث وسر تحت الأرض دافعاً استكشافياً يتجاوز متطلبات الطعام والمأوى، حتى وإن كانت الأدلة لا تكشف مقدار ما يحققه هذا الدافع سردياً.\n\n## نقاط الضعف\nأهم حدود الحكم أن المواد المتاحة لا تثبت جودة التنفيذ، خصوصاً في الجوانب السمعية والبصرية والإيقاعية والتقنية؛ وهذا نقص في الأدلة، لا عيب مؤكد في اللعبة. أما على مستوى التصميم المعلن، فغياب المهمات المفروضة قد لا يلائم من يفضل توجيهاً قصصياً متواصلاً، وقد يجعل صنع الأهداف عبئاً على بعض اللاعبين. كما أن جمع الرعب والقتال والبناء وإدارة الموارد يطرح تحدياً في الحفاظ على توازنها، لكن الملف لا يقدم ما يكفي لتأكيد أن هذا التوازن نجح أو أخفق. ويزيد اختلاف وصف الشخص المفقود بين RAWG وويكيبيديا من صعوبة بناء حكم محدد على نقطة انطلاق الحبكة.\n\n## لمن يناسب هذا العمل؟\nتبدو اللعبة مناسبة لمن يبحث عن رعب بقاء يتيح له اختيار خطواته، ويستمتع بجمع الموارد وصنع الأدوات وبناء مأوى، أو يريد مشاركة هذه الأنشطة مع الأصدقاء. وقد تجذب أيضاً من يفضل استكشاف عالم يتغير احتياجه الغذائي مع الفصول، ويقبل بأن تكون له مسؤولية تحديد أهدافه اليومية. أما من يطلب حبكة موثقة التفاصيل، أو تجربة خطية تقوده بوضوح من حدث إلى آخر، أو حكماً مؤكداً على جودة الصوت والرسوم والأداء التقني قبل الشراء، فلن يجد في ملف الأدلة ما يكفي لضمان أن اللعبة تلبي هذه التوقعات. التوصية هنا مرتبطة بنوع التصميم المعلن، لا بادعاء تجربة شخصية.\n\n## الحكم النهائي\nتقدم Sons of the Forest تصوراً متماسكاً ومغرياً لرعب البقاء: حرية في اتخاذ القرار، وأنظمة معلنة للبناء والصناعة، ضغط موسمي على الموارد، وخيار للتعاون أو اللعب منفرداً. هذه مكونات تمنحها أساساً قوياً وتفسر جاذبيتها لمن يفضلون أن يصنعوا خطتهم بأنفسهم. لكن الحكم على مدى نجاحها النهائي في تحويل هذا الأساس إلى سرد مؤثر، أو إيقاع متنوع، أو تجربة مصقولة بصرياً وسمعياً، يتجاوز ما تثبته المصادر هنا. لذلك فالنتيجة إيجابية ولكن متحفظة: توصية لمحبي البقاء المفتوح والرعب التعاوني، مع تنبيه واضح إلى أن التفاصيل الفنية والتجريبية غير محسومة في الأدلة، لا إلى عيوب ثبتت من تجربة مباشرة.",
         "scores": {
-          "story": 7.6,
-          "visuals": 5,
-          "sound": 5,
-          "pacing": 6.5
+          "story": 7.2,
+          "visuals": 6.8,
+          "sound": 6,
+          "pacing": 6.8
         },
         "pros": [
-          "حبكة ذات لغز جامع واضح: أثر مسروق وقوة قديمة مرتبطة بالدائرة العظمى.",
-          "إطار زمني محدد عام 1937، بين Raiders of the Lost Ark وIndiana Jones and the Last Crusade.",
-          "تنوع جغرافي معلن يشمل كلية مارشال والفاتيكان والجيزة وسوخوثاي.",
-          "بنية معلنة تمزج المنظور الأول بمناطق خطية ومساحات أوسع للاستكشاف.",
-          "صيغة مغامرة فردية تتوافق مع مركزية إندي والرحلة السردية."
+          "تصميم معلن يجمع الاستكشاف والبناء والصناعة والدفاع عن النفس، مع أمثلة محددة على صنع النار وقطع مواد البناء.",
+          "حرية اختيار ما يفعله اللاعب وأين يذهب، بدلاً من الاعتماد على شخصيات غير لاعبة تفرض المهمات.",
+          "تعاقب الفصول مرتبط بتوفر الغذاء والحاجة إلى التخزين والاستعداد للشتاء.",
+          "اللعب المنفرد والتعاوني خياران معلنان، مع مشاركة العناصر وبناء الدفاعات واستكشاف المناطق.",
+          "مهمة البحث عن شخص مفقود وسر مدفون يوفران إطاراً لاستكشاف الجزيرة يتجاوز جمع الموارد وحده."
         ],
         "cons": [
-          "الأدلة المتاحة لا تتضمن مراجعات مستقلة مفصلة تكفي للحكم على جودة التنفيذ.",
-          "لا توجد معلومات كافية عن تطور الشخصيات أو كتابة الحوارات أو عمق الألغاز.",
-          "لا يقدم الملف تفاصيل موثقة تسمح بتقييم الصورة أو الموسيقى أو الأداء الصوتي.",
-          "لا تتوفر بيانات عن مدة اللعبة أو انتظام الإيقاع أو الأداء التقني على المنصات."
+          "الحرية وغياب المهمات المفروضة قد لا يناسبان من يفضل توجيهاً سردياً مستمراً؛ وهذا استنتاج من التصميم الموصوف.",
+          "تعدد أنظمة البقاء والرعب والبناء يخلق تحدياً في توازنها، ولا تقدم الأدلة ما يثبت كيف عالجته اللعبة.",
+          "المصادر المتاحة لا تكفي للحكم التفصيلي على جودة الصوت أو الصورة أو الإيقاع الفعلي أو الأداء التقني.",
+          "تختلف المصادر في وصف هدف البحث، بين ملياردير مفقود ورئيس تنفيذي مفقود وعائلته، ما يحد من دقة قراءة إطار القصة."
         ],
-        "title": "Indiana Jones and the Great Circle",
+        "title": "Sons of the Forest",
         "type": "game",
-        "sourceId": "game:975393",
+        "sourceId": "game:398405",
         "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/indiana-jones-and-the-great-circle",
-        "sourceRating": 4.27,
+        "sourceUrl": "https://rawg.io/games/sons-of-the-forest",
+        "sourceRating": 3.63,
         "sourceRatingScale": 5,
-        "sourceVoteCount": 197,
-        "sourceRatingCheckedAt": "2026-12-01T16:16:12.895Z",
-        "audienceScore": 8.5,
-        "releaseDate": "2024-12-09",
-        "poster": "https://media.rawg.io/media/games/824/824c0f8d6a591ef5828d7546664fc87c.jpg",
-        "backdrop": "https://media.rawg.io/media/games/824/824c0f8d6a591ef5828d7546664fc87c.jpg",
+        "sourceVoteCount": 133,
+        "sourceRatingCheckedAt": "2026-12-01T17:00:17.285Z",
+        "audienceScore": 7.3,
+        "releaseDate": "2024-02-22",
+        "poster": "https://media.rawg.io/media/games/7a0/7a092fa63811a7f6ed90f456a8887e91.jpg",
+        "backdrop": "https://media.rawg.io/media/games/7a0/7a092fa63811a7f6ed90f456a8887e91.jpg",
         "genres": [
           "Action",
-          "Shooter",
-          "Adventure"
+          "Adventure",
+          "Simulation",
+          "Indie"
         ],
         "platforms": [
-          "PC",
-          "PlayStation 5",
-          "Xbox Series S/X"
+          "PC"
         ],
         "cast": [],
         "crew": [],
         "tags": [
           "Action",
-          "Shooter",
-          "Adventure"
+          "Adventure",
+          "Simulation",
+          "Indie"
         ],
         "sources": [
           {
             "name": "RAWG",
-            "url": "https://rawg.io/games/indiana-jones-and-the-great-circle",
-            "extract": "Uncover one of history’s greatest mysteries in a first-person, single-player adventure. The year is 1937, sinister forces are scouring the globe for the secret to an ancient power connected to the Great Circle, and only one person can stop them - Indiana Jones™. Live the adventure as Indy in a thrilling story full of exploration, immersive action, and intriguing puzzles. As the brilliant archaeologist – famed for his keen intellect, cunning resourcefulness, and trademark humor – you will travel the world in a race against enemy forces to discover the secrets to one of the greatest mysteries of all time. Travel from the halls of Marshall College to the heart of the Vatican, the pyramids of Egypt, the sunken temples of Sukhothai, and beyond. When a break-in in the dead of night ends in a confrontation with a mysterious colossal man, you must set out to discover the world-shattering secret behind the theft of a seemingly unimportant artifact. Forging new alliances and facing familiar enemies, you’ll engage with intriguing characters, use guile and wits to solve ancient riddles, and survive intense set-pieces.",
+            "url": "https://rawg.io/games/sons-of-the-forest",
+            "extract": "An entirely new experience from the makers of the ‘The Forest’ Sent to find a missing billionaire on a remote island, you find yourself in a cannibal-infested hellscape. Craft, build, and struggle to survive, alone or with friends, in this terrifying new open-world survival horror simulator. A Survival Horror Simulator Experience complete freedom to tackle the world how you want. You decide what you do, where to go and how best to survive. There are no NPC's barking orders at you or giving you missions you don't want to do. You give the orders, you choose what happens next. Fight Demons Enter a world where nowhere is safe and fight against a range of mutated creatures, some who are almost human like, and others who are like nothing you have ever seen before. Armed with pistols, axes, stun batons and more, protect yourself and those you care for. Build and Craft Feel every interaction; Break sticks to make fires. Use an axe to cut out windows and floors. Build a small cabin, or a sea-side compound, the choice is yours. Changing Seasons Pluck fresh salmon directly from streams in spring and summer. Collect and store meat for the cold winter months. You're not alone on this island, so as winter rolls in and food and resources become scarce you won't be the only one looking for a meal. Co-op Gameplay Survive alone, or with friends. Share items and work together to build defenses. Bring back-up to explore above and below ground.",
             "kind": "catalog-metadata"
           },
           {
             "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Great_Circle",
-            "extract": "Indiana Jones and the Great Circle is a 2024 action-adventure video game developed by MachineGames and published by Bethesda Softworks. It is based on the Indiana Jones franchise and features an original narrative set between the events of Raiders of the Lost Ark (1981) and Indiana Jones and the Last Crusade (1989). The story follows archaeologist Indiana Jones in 1937 as he attempts to thwart various groups who are seeking to harness a power connected to the Great Circle, a group of mysterious sites around the world that form a perfect circle on a map. The game is primarily first-person, with third-person being employed for cutscenes and contextual elements such as environmental interaction. The player controls Jones as he navigates through a mix of linear, story-sensitive areas and wider, exploratory landscapes in locations such as Vatican City, the Giza pyramid complex, and Sukhothai.",
+            "url": "https://en.wikipedia.org/wiki/Sons_of_the_Forest",
+            "extract": "Sons of the Forest is a survival horror video game developed by Endnight Games and published by Newnight. Serving as the sequel to the 2018 video game The Forest, the story centers on a protagonist sent to a mysterious island to search for a missing CEO and his family, while facing cannibalistic monsters and uncovering an ancient secret buried deep underground. The game was released via early access on February 23, 2023, for Microsoft Windows on Steam, before its full release on February 22, 2024.",
             "kind": "encyclopedia"
           },
           {
-            "name": "YouTube — XBOX",
-            "url": "https://www.youtube.com/watch?v=tSHjJdlDym8",
-            "extract": "Verified public, embeddable promotional trailer: Official Launch Trailer: Indiana Jones and the Great Circle",
+            "name": "YouTube — IGN",
+            "url": "https://www.youtube.com/watch?v=8sghWJKPWno",
+            "extract": "Verified public, embeddable promotional trailer: Sons of the Forest - Exclusive Official Release Date Trailer",
             "kind": "promotional"
           }
         ],
-        "youtubeVideoId": "tSHjJdlDym8",
-        "youtubeVideoTitle": "Official Launch Trailer: Indiana Jones and the Great Circle",
+        "youtubeVideoId": "8sghWJKPWno",
+        "youtubeVideoTitle": "Sons of the Forest - Exclusive Official Release Date Trailer",
         "reviewMode": "review",
-        "score": 6.2
+        "score": 6.8
       },
       "lastError": null,
       "provider": "openai",
-      "tokens": 5984,
-      "articlePath": "src/content/reviews/game-indiana-jones-and-the-great-circle-975393.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-indiana-jones-and-the-great-circle-975393/"
+      "tokens": 6330,
+      "articlePath": "src/content/reviews/game-sons-of-the-forest-398405.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-sons-of-the-forest-398405/"
     }
   },
   "providers": {},
@@ -5920,9 +6045,9 @@
       "tokens": 34942
     },
     "2026-12-01": {
-      "articles": 3,
-      "requests": 9,
-      "tokens": 23748
+      "articles": 4,
+      "requests": 11,
+      "tokens": 30078
     }
   },
   "history": [],
