@@ -4,7 +4,7 @@ import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence } from "./sources.mjs";
+import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -51,6 +51,18 @@ const editorialEvidence = [
 assert.equal(hasIndependentReviewEvidence(editorialEvidence),true);
 assert.equal(hasIndependentReviewEvidence([editorialEvidence[0],{...editorialEvidence[1],url:"https://ign.com/another-review"}]),false);
 assert.equal(hasIndependentReviewEvidence([{...editorialEvidence[0],extract:"too short"}]),false);
+const gameFeeds = buildReviewSearchFeeds("Example Game","game");
+const movieFeeds = buildReviewSearchFeeds("Example Film","movie");
+const seriesFeeds = buildReviewSearchFeeds("Example Series","series");
+assert.equal(gameFeeds.length,5);
+assert.equal(new Set(gameFeeds.map(feed=>feed.provider)).size,2);
+assert.ok(gameFeeds.filter(feed=>feed.provider==="Google News").length===3);
+assert.ok(gameFeeds.filter(feed=>feed.provider==="Bing News").length===2);
+assert.ok(gameFeeds.every(feed=>feed.url.startsWith("https://")));
+assert.ok(gameFeeds.some(feed=>feed.query.includes("video game critic review")));
+assert.ok(movieFeeds.every(feed=>feed.query.includes("film")));
+assert.ok(seriesFeeds.every(feed=>feed.query.includes("TV series")));
+
 assert.throws(() => validateEvidence({...evidence,reviewReadiness:"review",overview:"A".repeat(100),sources:[{url:"https://rawg.io"},{url:"https://wikipedia.org"},{...editorialEvidence[0]}]}),/at least two independent critical publishers/);
 assert.equal(validateEvidence({...evidence,reviewReadiness:"review",overview:"A".repeat(100),sources:[{url:"https://rawg.io"},{url:"https://wikipedia.org"},{...editorialEvidence[0]},{...editorialEvidence[1]}]}),true);
 assert.equal(isDuplicate({type:"game",id:"42",name:"Test Game"}, new Set(["game:42"])), true);
