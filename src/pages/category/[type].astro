@@ -33,7 +33,7 @@ const copy={game:{en:'GAMES & INTERACTIVE',title:'اكتشف عالم الألع
  </a>}
  <span class="category-hero-index" aria-hidden="true">V / C</span>
 </section>
-<section class="wrap catalog-section category-edition-section">
+<section class={`wrap catalog-section category-edition-section category-edition-section--${type}`}>
  <div class="catalog-heading"><div><p class="catalog-eyebrow">LATEST REVIEWS</p><h2>مكتبة {TYPE_PLURAL[type]}</h2><p>ابحث وصفِّ النتائج ورتّبها حسب ما يهمك</p></div><span class="catalog-total" id="category-result-count" aria-live="polite">{reviews.length} مراجعة</span></div>
  {reviews.length>0&&<div class="category-filters" aria-label="تصفية المراجعات">
   <label class="category-filter-field">بحث
