@@ -4,7 +4,13 @@ import ReviewCard from '../../components/ReviewCard.astro';
 import { getCollection } from 'astro:content';
 import { TYPE_LABEL } from '../../consts';
 
+// Keep the main review library focused on completed editorial reviews and
+// clearly sourced audience-rating reviews. Previews and limited-evidence
+// readings remain accessible through their own article URLs, but are not
+// presented as completed reviews in the primary library.
+const isPublishableReview = (review) => ['review', 'audience'].includes(review.data.reviewMode ?? 'review');
 const reviews = (await getCollection('reviews'))
+  .filter(isPublishableReview)
   .sort((a, b) => (b.data.publishedAt ?? b.data.date).valueOf() - (a.data.publishedAt ?? a.data.date).valueOf());
 
 const games = reviews.filter((review) => review.data.type === 'game').length;
@@ -19,7 +25,7 @@ const series = reviews.filter((review) => review.data.type === 'series').length;
     <header class="reviews-hero">
       <p class="reviews-eyebrow">VIBECRITIC / REVIEW LIBRARY</p>
       <h1>جميع المراجعات</h1>
-      <p>كل قراءاتنا النقدية للألعاب والأفلام والمسلسلات في مكان واحد، مرتبة حسب تاريخ النشر.</p>
+      <p>المراجعات المكتملة للألعاب والأفلام والمسلسلات، مرتبة حسب تاريخ النشر. القراءات الاستباقية والمواد محدودة الأدلة لا تُخلط هنا بالمراجعات النهائية.</p>
       <div class="reviews-stats" aria-label="إحصائيات المراجعات">
         <span><strong>{reviews.length}</strong> مراجعة منشورة</span>
         <span><strong>{games}</strong> ألعاب</span>
