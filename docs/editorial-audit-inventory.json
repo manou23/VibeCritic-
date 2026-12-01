@@ -23,21 +23,21 @@
     "mergeCommit": null,
     "mergedAt": null,
     "previewVerified": false,
-    "previewUrl": null,
+    "previewUrl": "https://2cfc9cc8.vibecritic.pages.dev",
     "productionVerified": false,
     "productionUrl": "https://vibecritic.pages.dev",
-    "testsPassed": false,
-    "pullRequestChecks": "pending",
-    "qualityChecks": "pending",
-    "sitemap": "pending",
-    "cloudflarePages": "pending",
+    "testsPassed": true,
+    "pullRequestChecks": "passed",
+    "qualityChecks": "passed",
+    "sitemap": "passed",
+    "cloudflarePages": "preview-deployed",
     "workerBuild": "not-run-no-worker-files-changed",
     "canonicalAndRobots": "pending",
     "imageLinks": "pending-live-check",
     "videoPlaybackVerified": false,
     "videoNote": "تم التحقق من روابط الفيديو الرسمية عبر المصادر؛ لم يُختبر تشغيل المشغل الفعلي بعد.",
     "branch": "audit/editorial-batch-11-2026-12-01",
-    "notes": "إعادة تحقق لأربع مواد: ثبتت جودة مراجعة Hades II اليدوية دون تعديل؛ خُفضت الصفحة الآلية المكررة إلى limited بلا درجة وربطت بالمراجعة الكاملة؛ خُفضت Helldivers 2 إلى limited وحذفت درجتها غير المسندة مع إضافة مراجعات مستقلة وتصحيح المنصات؛ وصُحح عدد تقييمات مستخدمي Metacritic لفيلم The End of Oak Street من 106 إلى 88. لا تغييرات على V3 أو جدوله أو أسراره أو مفاتيح API أو حدود الاستخدام أو الإعلانات."
+    "notes": "إعادة تحقق لأربع مواد: ثبتت جودة مراجعة Hades II اليدوية دون تعديل؛ خُفضت الصفحة الآلية المكررة إلى limited بلا درجة وربطت بالمراجعة الكاملة؛ خُفضت Helldivers 2 إلى limited وحذفت درجتها غير المسندة مع إضافة مراجعات مستقلة وتصحيح المنصات؛ وصُحح عدد تقييمات مستخدمي Metacritic لفيلم The End of Oak Street من 106 إلى 88. لا تغييرات على V3 أو جدوله أو أسراره أو مفاتيح API أو حدود الاستخدام أو الإعلانات. نجحت اختبارات PR #240 بعد استعادة sourceId الإلزامي في صفحتي Hades II المكررة وHelldivers 2؛ نجح البناء وschema وSEO وsitemap ومعاينة Cloudflare. لم تُفحص الصفحات مباشرة داخل المتصفح، لذلك بقي previewVerified وproductionVerified false."
   },
   "reviewed": [
     {
@@ -613,7 +613,7 @@
       "path": "src/content/reviews/game-hades-ii-891238.md",
       "reviewedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
-      "contentSha": "6ba2f4f567a215dbfdfa4c95d547471d8e7d2318",
+      "contentSha": "efb06abcb816c6bae2c917619a711050ef3a1753",
       "status": "duplicate-demoted-to-limited-no-score",
       "note": "خُفضت الصفحة المكررة إلى limited بلا درجة أو درجات فرعية، وأعيدت صياغتها كقراءة موجزة موثقة مع إحالة واضحة إلى المراجعة اليدوية الكاملة. صُححت المنصات والمصادر والفيديو إلى مراجع Supergiant الرسمية."
     },
@@ -629,7 +629,7 @@
       "path": "src/content/reviews/game-helldivers-2-976564.md",
       "reviewedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
-      "contentSha": "e56b9a01ea59509d1330903933273f94420255c5",
+      "contentSha": "e8c5af2c89f1817a05c580eb9f365ade799a8926",
       "status": "limited-reclassified-no-score-evidence-expanded",
       "note": "أعيد تصنيف الصفحة limited وحُذفت الدرجة غير المسندة؛ أضيفت مصادر Arrowhead وXbox Wire وPC Gamer وIGN وTechRadar وThe Guardian وTom's Guide، وصُححت منصات Xbox وتاريخ إطلاقه. لا ادعاء بتجربة مباشرة أو تقييم نهائي."
     },
