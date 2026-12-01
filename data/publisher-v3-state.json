@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T22:23:38.078Z",
+  "updatedAt": "2026-12-01T23:01:47.523Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6193,195 +6193,22 @@
         "popularity": 38.471,
         "source": "TMDB"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-12-01T21:20:57.066Z",
-      "updatedAt": "2026-12-01T22:23:38.078Z",
+      "updatedAt": "2026-12-01T23:01:47.522Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "The Shadow's Edge",
-        "type": "movie",
-        "collectedAt": "2026-12-01T21:20:58.295Z",
-        "sourceId": "movie:1419406",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/1419406",
-        "overview": "Macau Police brings the tracking expert police officer out of retirement to help catch a dangerous group of professional thieves.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/1419406",
-            "extract": "Macau Police brings the tracking expert police officer out of retirement to help catch a dangerous group of professional thieves.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Shadow's_Edge",
-            "extract": "The Shadow's Edge (simplified Chinese: 捕风追影; traditional Chinese: 捕風追影) is a 2025 action thriller film directed and written by Larry Yang. A Chinese-Hong Kong co-production, the film is loosely adapted from the Hong Kong action thriller Eye in the Sky (2007) by Yau Nai-hoi. It stars Jackie Chan as a retired surveillance expert who returns to investigate a series of heists orchestrated by a long-time fugitive played by Tony Leung Ka-fai, and in turn he is joined by a rookie policewoman played by Zhang Zifeng. The cast also includes Ci Sha and Wen Junhui. The film entered pre-production in 2023 and marks the second collaboration between Larry Yang and Jackie Chan after Ride On (2023). Principal photography began in October 2024, primarily in Macau, and wrapped in January 2025. Post-production continued until mid-2025, featuring a score composed by French musician Nicolas Errèra. The film had its world premiere at Emperor Cinemas, Taikoo Li Sanlitun, Beijing on 3 August 2025, followed by theatrical releases in China on 16 August and in Hong Kong on 11 September. It received generally positive reviews from critics and earned four nominations in the 44th Hong Kong Film Awards, with Tony...",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Shout! Studios",
-            "url": "https://www.youtube.com/watch?v=HZXVnn6GnVM",
-            "extract": "Verified public, embeddable promotional trailer: The Shadow’s Edge - Official Trailer | RENT OR OWN NOV 3",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 0,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS"
-          ],
-          "feedsSearched": 5,
-          "independentReviewCount": 0,
-          "distinctReviewPublishers": [],
-          "officialSourceCollected": false,
-          "catalogSource": "TMDB",
-          "encyclopediaSource": "Wikipedia"
-        },
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 1641 votes; independent critical coverage was insufficient for an editorial review.",
-        "youtubeVideoId": "HZXVnn6GnVM",
-        "youtubeVideoTitle": "The Shadow’s Edge - Official Trailer | RENT OR OWN NOV 3",
-        "youtubeChannel": "Shout! Studios",
-        "homepage": "",
-        "releaseDate": "2025-08-16",
-        "genres": [
-          "Action",
-          "Crime",
-          "Drama",
-          "Thriller"
-        ],
-        "platforms": [],
-        "cast": [
-          "Jackie Chan",
-          "Zhang Zifeng",
-          "Tony Leung Ka-fai",
-          "Ci Sha",
-          "JUN",
-          "Zhou Zhengjie",
-          "Wang Ziyi",
-          "Lang Yueting",
-          "Lin Qiunan",
-          "Zhenwei Wang"
-        ],
-        "crew": [
-          "Larry Yang Zi",
-          "Larry Yang Zi"
-        ],
-        "productionCompanies": [
-          "iQIYI Pictures （重复 同 iQiyi Motion Pictures）",
-          "Tao Piao Piao 淘票票",
-          "Hairun Pictures Company",
-          "Dong Fang Chen Xiang"
-        ],
-        "networks": [],
-        "runtime": 142,
-        "episodeRuntime": [],
-        "seasons": null,
-        "episodes": null,
-        "status": "Released",
-        "originalLanguage": "zh",
-        "productionCountries": [
-          "China",
-          "Hong Kong SAR China"
-        ],
-        "rating": 8.4,
-        "ratingScale": 10,
-        "votes": 1641,
-        "poster": "https://image.tmdb.org/t/p/w780/cHKo3m8N1fwvEy2ZEr0xGmmMODV.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "حافة الظل: ما يقوله متوسط الجمهور، وما تتركه الأدلة مفتوحاً",
-        "summary": "تدور المعلومات المتاحة عن فيلم «The Shadow’s Edge» حول حبكة مطاردة جنائية: تستعين شرطة ماكاو بخبير تتبّع متقاعد لملاحقة مجموعة محترفة من اللصوص. ويورد ملف الفهرسة طاقماً يضم جاكي شان وتوني ليونغ كا فاي وتشانغ زيفنغ، وزمناً مدته 142 دقيقة، بينما تصف ويكيبيديا الفيلم بأنه عمل حركة وإثارة صينيّاً هونغ كونغيّاً من كتابة وإخراج لاري يانغ. متوسط الجمهور الموثق هو 8.4 من 10 على TMDB، استناداً إلى 1641 صوتاً؛ وهذه قيمة جمهور منسوبة إلى TMDB، وليست درجة تحريرية صادرة عن VibeCritic. لا تتضمن الأدلة مراجعات نقدية مستقلة كافية لتقرير نجاح التنفيذ أو فشله.",
-        "verdict": "تسمح البيانات بتقديم صورة تعريفية محدودة، لا بحسم القيمة الفنية للفيلم. يمكن تثبيت موضوعه العام، وأسماء من طاقمه، ومدة عرضه، وموعد إطلاقه المدرج، كما يمكن نقل متوسط TMDB بوصفه مؤشراً إلى تصويت مستخدمي المنصة لا حكماً نقدياً مستقلاً. وتذكر ويكيبيديا اقتباساً فضفاضاً من فيلم «Eye in the Sky» وتورد معلومات عن الإنتاج والعرض، لكن ذلك لا يثبت وحده مقدار التشابه أو أثره على التجربة. لا توجد في ملف الأدلة مراجعات نقدية مستقلة يمكن نسب مواقف إليها، ولا يتيح الإعلان الترويجي وحده تقييم الصورة أو الصوت أو السرد. لذلك يبقى أي حكم شامل على جودة الفيلم أو مواضع قوته وضعفه غير محسوم هنا.",
-        "body": "### حكاية مطاردة كما تصفها الفهرسة\n\nتبدأ القراءة الأكثر ثباتاً من الوصف المسجل في TMDB: شرطة ماكاو تستدعي ضابطاً خبيراً في التتبّع خرج من الخدمة، كي يساعدها على القبض على مجموعة خطرة من اللصوص المحترفين. هذه صياغة موجزة تضع الفيلم في سياق المطاردة والتحقيق، لكنها لا تكشف تفاصيل الأحداث أو طريقة تطورها. ولا يصح تحويلها إلى ادعاء بأن الفيلم ينجح في بناء التشويق أو يقدّم شخصيات بعينها على نحو مقنع؛ فهذه أحكام تتطلب مشاهدة أو مراجعات موثقة لا يوفرها ملف الأدلة.\n\nوتضيف ويكيبيديا أن جاكي شان يؤدي دور خبير مراقبة متقاعد يعود إلى التحقيق في سلسلة سرقات، وأن خصمه هارب قديم يؤديه توني ليونغ كا فاي، فيما تنضم إليهما شرطية مبتدئة تؤديها تشانغ زيفنغ. كما تذكر أسماء أخرى في الطاقم، بينها سي شا ووِن جون هوي. هذه التفاصيل توسّع الوصف التعريفي وتحدد أدواراً رئيسية بحسب المصدر الموسوعي، لكنها لا تسند استنتاجاً عن مقدار حضور كل ممثل أو عن طبيعة الأداء. كذلك تصف ويكيبيديا العمل بأنه فيلم حركة وإثارة، بينما تضم بيانات TMDB تصنيفات الحركة والجريمة والدراما والإثارة؛ والتصنيفات هنا أدوات فهرسة، لا تحليلاً للنبرة أو توازناً فعلياً بين الأنواع.\n\n### متوسط الجمهور ليس حكماً تحريرياً\n\nالمؤشر العددي المتاح هو 8.4 من 10، مع 1641 صوتاً، ومصدره TMDB. ينبغي قراءة الرقم بهذه الصيغة الكاملة: متوسط جمهور على مقياس المنصة من عشرة، لا درجة مستقلة أعدّها VibeCritic. كما أن هذه القيمة لا تمثل تقييماً نقدياً تحريرياً صادراً عن VibeCritic، ولا تتوافر بيانات عن توزيع الأصوات أو توقيتها أو خصائص المصوّتين تسمح بتفسير أعمق. لذا يثبت الرقم وجود متوسط جماهيري موثق في البيانات، ولا يثبت وحده أسباب رضا المصوتين، ولا أن كل من شاهد الفيلم يتبنى الانطباع نفسه.\n\nولا تسمح الأدلة بتحويل المتوسط إلى نتيجة نهائية خاصة بهذه المقالة أو إلى درجات فرعية للتمثيل والإخراج والإيقاع وغيرها. ليس في ملف البحث سوى صفر من المصادر التي جُمعت بوصفها مراجعات تحريرية مستقلة، كما يسجل غياب ناشرين نقديين محددين. وبناء على ذلك، لا توجد آراء نقدية يمكن نسبها بأمان إلى ناقد أو صحيفة؛ اختلاق إجماع نقدي أو وصف الفيلم بأنه لقي إشادة من النقاد سيتجاوز المعلومات المتاحة. متوسط الجمهور ورأي النقاد فئتان مختلفتان، وفي هذه الحالة لا يتوافر الثاني ضمن الأدلة.\n\n### الإنتاج والإصدار: معلومات تعريفية لا تجربة مشاهدة\n\nبحسب ويكيبيديا، الفيلم من كتابة وإخراج لاري يانغ، وهو إنتاج مشترك صيني وهونغ كونغي، ومقتبس على نحو فضفاض من فيلم «Eye in the Sky» الصادر عام 2007. وتذكر الصفحة بدء التصوير في أكتوبر 2024 في معظمه بماكاو، وانتهاءه في يناير 2025، ثم استمرار مرحلة ما بعد الإنتاج حتى منتصف العام. هذه رواية موسوعية عن خلفية العمل، وليست بديلاً عن مصدر إنتاج رسمي مستقل؛ إذ يشير ملف البحث إلى أن مصدراً رسمياً لم يُجمع. لذلك يمكن نقلها مع إسنادها، لا تقديم كل جزئية منها كأنها تصريح رسمي متاح في الملف.\n\nوتحدد بيانات TMDB تاريخ 16 أغسطس 2025، بينما تفصل ويكيبيديا بين العرض التجاري في الصين في ذلك اليوم والإصدار في هونغ كونغ في 11 سبتمبر. هذا التفصيل يساعد على فهم اختلاف أسواق العرض، ولا يدل بذاته على مدى الانتشار أو الاستقبال. أما زمن العرض المدرج في TMDB فهو 142 دقيقة؛ ومن دون مشاهدة أو مراجعة لا يمكن وصفه بالطويل أو القصير من حيث الإيقاع، ولا معرفة ما إذا كان يخدم الحكاية أو يثقلها.\n\n### حدود ما يمكن استنتاجه\n\nيوجد إعلان ترويجي موصوف بأنه رسمي وقابل للتضمين، منشور على قناة Shout! Studios، وعنوانه يشير إلى الإتاحة للاستئجار أو الشراء في 3 نوفمبر. وجود الإعلان يثبت توافر مادة ترويجية مسجلة في الملف، لكنه لا يبرهن على جودة التنفيذ السينمائي. ولا أستنتج منه جودة الصورة أو الصوت أو المونتاج أو السرد؛ فهذه عناصر لا تحسمها بيانات الفهرسة، كما أن مشاهدة الإعلان ليست مشاهدة للفيلم كاملاً.\n\nالخلاصة التحليلية الممكنة تظل محددة: لدينا فيلم حركة وجريمة وإثارة تدور فكرته المعلنة حول خبير متقاعد ومطاردة لصوص، مع طاقم معروف وبيانات إصدار ومدة، ومع متوسط جمهور منشور على TMDB. أما ما إذا كان العمل يوازن بين الإثارة والدراما، أو كيف يعالج الاقتباس، أو ما مستوى أداء ممثليه، فأسئلة بلا جواب موثق في هذه المجموعة. عرض تلك الحدود ليس انتقاصاً من الفيلم ولا تزكية له؛ بل فصل ضروري بين حقيقة الفهرسة، ورقم الجمهور، والتقييم النقدي الذي لا تتوافر مادته هنا.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
-        "pros": [
-          "تقدم بيانات TMDB حبكة أساسية واضحة عن استعانة شرطة ماكاو بخبير تتبّع متقاعد لملاحقة لصوص محترفين.",
-          "تذكر المصادر طاقماً يضم جاكي شان وتوني ليونغ كا فاي وتشانغ زيفنغ، مع أسماء إضافية مدرجة في ملف الفيلم.",
-          "يتوافر متوسط جمهور محدد المصدر والمقياس والعدد: 8.4 من 10 على TMDB بناءً على 1641 صوتاً.",
-          "تتضمن بيانات الفهرسة مدة عرض قدرها 142 دقيقة وتاريخ إصدار مدرجاً في 16 أغسطس 2025."
-        ],
-        "cons": [
-          "لا يحتوي ملف الأدلة على مراجعات نقدية مستقلة كافية أو ناشرين محددين يمكن إسناد أحكام نقدية إليهم.",
-          "لا يمكن حسم جودة الصورة أو الصوت أو السرد أو الأداء اعتماداً على بيانات الفهرسة والإعلان الترويجي وحدهما.",
-          "لا تتوافر معلومات عن توزيع أصوات TMDB أو خصائص المصوّتين، لذا لا يفسر المتوسط أسباب التقييم أو مدى تمثيله للجمهور."
-        ],
-        "title": "The Shadow's Edge",
-        "type": "movie",
-        "sourceId": "movie:1419406",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/1419406",
-        "sourceRating": 8.4,
-        "sourceRatingScale": 10,
-        "sourceVoteCount": 1641,
-        "sourceRatingCheckedAt": "2026-12-01T21:20:58.295Z",
-        "audienceScore": 8.4,
-        "releaseDate": "2025-08-16",
-        "poster": "https://image.tmdb.org/t/p/w780/cHKo3m8N1fwvEy2ZEr0xGmmMODV.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg",
-        "genres": [
-          "Action",
-          "Crime",
-          "Drama",
-          "Thriller"
-        ],
-        "platforms": [],
-        "cast": [
-          "Jackie Chan",
-          "Zhang Zifeng",
-          "Tony Leung Ka-fai",
-          "Ci Sha",
-          "JUN",
-          "Zhou Zhengjie",
-          "Wang Ziyi",
-          "Lang Yueting",
-          "Lin Qiunan",
-          "Zhenwei Wang"
-        ],
-        "crew": [
-          "Larry Yang Zi",
-          "Larry Yang Zi"
-        ],
-        "tags": [
-          "Action",
-          "Crime",
-          "Drama",
-          "Thriller"
-        ],
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/1419406",
-            "extract": "Macau Police brings the tracking expert police officer out of retirement to help catch a dangerous group of professional thieves.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/The_Shadow's_Edge",
-            "extract": "The Shadow's Edge (simplified Chinese: 捕风追影; traditional Chinese: 捕風追影) is a 2025 action thriller film directed and written by Larry Yang. A Chinese-Hong Kong co-production, the film is loosely adapted from the Hong Kong action thriller Eye in the Sky (2007) by Yau Nai-hoi. It stars Jackie Chan as a retired surveillance expert who returns to investigate a series of heists orchestrated by a long-time fugitive played by Tony Leung Ka-fai, and in turn he is joined by a rookie policewoman played by Zhang Zifeng. The cast also includes Ci Sha and Wen Junhui. The film entered pre-production in 2023 and marks the second collaboration between Larry Yang and Jackie Chan after Ride On (2023). Principal photography began in October 2024, primarily in Macau, and wrapped in January 2025. Post-production continued until mid-2025, featuring a score composed by French musician Nicolas Errèra. The film had its world premiere at Emperor Cinemas, Taikoo Li Sanlitun, Beijing on 3 August 2025, followed by theatrical releases in China on 16 August and in Hong Kong on 11 September. It received generally positive reviews from critics and earned four nominations in the 44th Hong Kong Film Awards, with Tony...",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — Shout! Studios",
-            "url": "https://www.youtube.com/watch?v=HZXVnn6GnVM",
-            "extract": "Verified public, embeddable promotional trailer: The Shadow’s Edge - Official Trailer | RENT OR OWN NOV 3",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "HZXVnn6GnVM",
-        "youtubeVideoTitle": "The Shadow’s Edge - Official Trailer | RENT OR OWN NOV 3",
-        "reviewMode": "audience"
-      },
+      "article": null,
       "lastError": "OpenAI per-run request limit reached (2)",
       "provider": "openai",
       "tokens": 3678,
       "resumeStatus": null,
       "articlePath": "src/content/reviews/movie-the-shadow-s-edge-1419406.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-the-shadow-s-edge-1419406/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-the-shadow-s-edge-1419406/",
+      "publishedAt": "2026-12-01T23:01:47.522Z"
     },
     "movie:1269325": {
       "key": "movie:1269325",
