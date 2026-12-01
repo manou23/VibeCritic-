@@ -7,7 +7,7 @@ const TRUSTED_REVIEW_DOMAINS = [
   "gamesradar.com","rockpapershotgun.com","theguardian.com","variety.com",
   "hollywoodreporter.com","indiewire.com","empireonline.com","rogerebert.com",
   "avclub.com","slantmagazine.com","vulture.com","bbc.com","nytimes.com",
-  "deadline.com","time.com"
+  "deadline.com","time.com","videogameschronicle.com","destructoid.com","kotaku.com","theverge.com","techradar.com","digitaltrends.com","screenrant.com","collider.com","nintendolife.com","pushsquare.com","videogamer.com","gamesindustry.biz","venturebeat.com","arstechnica.com","cbr.com","tvguide.com","slate.com","washingtonpost.com","latimes.com"
 ];
 export function isTrustedReviewUrl(value) {
   try {
@@ -217,12 +217,12 @@ async function wikiEvidence(title) {
   const page = await get("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(hit.title.replace(/ /g,"_")));
   if (normalize(page.title) !== target) throw new Error("Independent source title mismatch");
   let extract = clean(page.extract);
-  if (extract.length < 100) {
+  try {
     const full = await get("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exchars=6000&format=json&redirects=1&titles=" + encodeURIComponent(hit.title));
     const pages = Object.values(full.query?.pages || {});
-    const fallback = clean(pages[0]?.extract);
-    if (fallback.length > extract.length) extract = fallback;
-  }
+    const fullExtract = clean(pages[0]?.extract);
+    if (fullExtract.length > extract.length) extract = fullExtract;
+  } catch { /* Keep the verified summary extract when the full article endpoint is unavailable. */ }
   if (extract.length < 100) throw new Error("Independent source is too thin after full lead-section fallback");
   return { name:"Wikipedia", url:page.content_urls?.desktop?.page || "https://en.wikipedia.org/wiki/" + encodeURIComponent(hit.title.replace(/ /g,"_")), extract };
 }
