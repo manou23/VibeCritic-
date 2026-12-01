@@ -97,9 +97,18 @@ export function buildReviewSearchFeeds(title,type) {
     '"' + title + '" ' + label + ' critic review',
     '"' + title + '" ' + label + ' reviews analysis'
   ];
+  const trustedSites = type === "game"
+    ? ["ign.com","gamespot.com","eurogamer.net","pcgamer.com","polygon.com","gamesradar.com","rockpapershotgun.com","videogameschronicle.com","destructoid.com","nintendolife.com","pushsquare.com"]
+    : ["variety.com","hollywoodreporter.com","indiewire.com","empireonline.com","rogerebert.com","theguardian.com","avclub.com","slantmagazine.com","vulture.com","bbc.com","deadline.com","collider.com"];
+  const targeted = trustedSites.map(domain => ({
+    provider:"Google News — "+domain,
+    query:'"'+title+'" site:'+domain+' review',
+    url:"https://news.google.com/rss/search?q="+encodeURIComponent('"'+title+'" site:'+domain+' review')+"&hl=en-US&gl=US&ceid=US:en"
+  }));
   return [
     ...variants.map(query=>({provider:"Google News",query,url:"https://news.google.com/rss/search?q="+encodeURIComponent(query)+"&hl=en-US&gl=US&ceid=US:en"})),
-    ...variants.slice(0,2).map(query=>({provider:"Bing News",query,url:"https://www.bing.com/news/search?q="+encodeURIComponent(query)+"&format=rss&setlang=en-us"}))
+    ...variants.slice(0,2).map(query=>({provider:"Bing News",query,url:"https://www.bing.com/news/search?q="+encodeURIComponent(query)+"&format=rss&setlang=en-us"})),
+    ...targeted
   ];
 }
 async function collectIndependentReviews(title,type) {
