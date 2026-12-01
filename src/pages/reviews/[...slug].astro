@@ -23,12 +23,12 @@ const similarityFor=entry=>{
  const score=tagHits*5+genreHits*1.5+yearMatch;
  return {entry,score,tagHits,genreHits,yearMatch};
 };
-const similarReviews=allReviews.filter(entry=>entry.id!==review.id&&entry.data.type===d.type)
+const similarReviews=allReviews.filter(entry=>entry.id!==review.id&&entry.data.type===d.type&&['review','audience'].includes(entry.data.reviewMode??'review'))
  .map(similarityFor).filter(item=>item.tagHits>0||item.genreHits>=2)
  .sort((a,b)=>b.score-a.score||b.tagHits-a.tagHits||b.genreHits-a.genreHits)
  .slice(0,3);
 const latestReviewsByType=allReviews
- .filter(entry=>entry.id!==review.id&&entry.data.type===d.type)
+ .filter(entry=>entry.id!==review.id&&entry.data.type===d.type&&['review','audience'].includes(entry.data.reviewMode??'review'))
  .sort((a,b)=>new Date(b.data.publishedAt??b.data.date).getTime()-new Date(a.data.publishedAt??a.data.date).getTime())
  .slice(0,3);
 const recommendedReviews=similarReviews.length?similarReviews:latestReviewsByType.map(entry=>({entry,tagHits:0,genreHits:0}));
@@ -93,7 +93,7 @@ const reviewStructuredData = {
 };
 
 ---
-<Base title={`${d.title} — ${isPreview ? 'قراءة استباقية' : isAudience ? 'تقييم الجمهور' : isLimited ? 'قراءة محدودة الأدلة' : 'مراجعة وتقييم'}`} description={reviewDescription} keywords={reviewKeywords} structuredData={reviewStructuredData} image={optimizeImage(d.backdrop || d.poster, 'backdrop')} pageType="article" publishedAt={(d.publishedAt ?? d.date).toISOString()} articleSection={typeLabel}>
+<Base title={`${d.title} — ${isPreview ? 'قراءة استباقية' : isAudience ? 'تقييم الجمهور' : isLimited ? 'قراءة محدودة الأدلة' : 'مراجعة وتقييم'}`} description={reviewDescription} keywords={reviewKeywords} structuredData={reviewStructuredData} image={optimizeImage(d.backdrop || d.poster, 'backdrop')} pageType="article" publishedAt={(d.publishedAt ?? d.date).toISOString()} articleSection={typeLabel} noindex={isPreview || isLimited}>
 <ReadingProgress />
 <article class="wrap article-page">
   <nav class="article-breadcrumbs" aria-label="مسار الصفحة"><a href={url('')}>الرئيسية</a><span aria-hidden="true">/</span><a href={url(`category/${d.type}/`)}>{TYPE_LABEL[d.type]}</a><span aria-hidden="true">/</span><span aria-current="page">{d.title}</span></nav>
