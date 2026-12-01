@@ -33,6 +33,7 @@ function rssReviewItems(xml) {
       title:xmlValue(block,"title"),
       link:xmlValue(block,"link"),
       description:xmlValue(block,"description"),
+      publishedAt:xmlValue(block,"pubDate"),
       publisher:source ? decodeHtml(source[2].replace(/<[^>]+>/g," ").trim()) : "",
       publisherUrl:source?.[1] || ""
     };
@@ -95,12 +96,13 @@ async function collectIndependentReviews(title,type) {
     xml = await response.text();
   } catch { return []; }
   const titleTokens = [...new Set(normalizeWords(title))];
+  if (!titleTokens.length) return [];
   const candidates = rssReviewItems(xml).filter(item=>{
     const sourceUrl = item.publisherUrl || item.link;
     if (!isTrustedReviewUrl(sourceUrl) || !/review/i.test(item.title)) return false;
     const words = normalizeWords(item.title);
     const overlap = titleTokens.filter(token=>words.includes(token)).length;
-    return overlap >= Math.min(1,titleTokens.length);
+    return overlap >= Math.min(2,titleTokens.length);
   }).slice(0,8);
   const fetched = await Promise.all(candidates.map(async item=>{
     try {
@@ -114,6 +116,7 @@ async function collectIndependentReviews(title,type) {
         title:item.title,
         url:response.url,
         extract,
+        publishedAt:item.publishedAt,
         kind:"independent-review"
       };
     } catch { return null; }
