@@ -27,8 +27,8 @@ function xmlValue(block, tag) {
   return match ? decodeHtml(match[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1").replace(/<[^>]+>/g," ").trim()) : "";
 }
 function rssReviewItems(xml,provider="") {
-  return [...String(xml || "").matchAll(/<item(?:\\s[^>]*)?>([\\s\\S]*?)<\\/item>/gi)].map(([_,block]) => {
-    const source = block.match(/<source\\b[^>]*url=["']([^"']+)["'][^>]*>([\\s\\S]*?)<\\/source>/i);
+  return [...String(xml || "").matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].map(([_,block]) => {
+    const source = block.match(/<source\b[^>]*url=["']([^"']+)["'][^>]*>([\s\S]*?)<\/source>/i);
     return {
       title:xmlValue(block,"title"),
       link:xmlValue(block,"link"),
@@ -49,18 +49,17 @@ function articleStructuredText(html,{allowMeta=false} = {}) {
     if (typeof value.articleBody === "string" && value.articleBody.length > 100) values.push(value.articleBody);
     for (const child of Object.values(value)) if (child && typeof child === "object") visit(child);
   };
-  for (const match of String(html || "").matchAll(/<script[^>]+type=["']application\\/ld\\+json["'][^>]*>([\\s\\S]*?)<\\/script>/gi)) {
+  for (const match of String(html || "").matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
     try { visit(JSON.parse(match[1].trim())); } catch {}
   }
   const articleBody = values.sort((a,b)=>b.length-a.length)[0];
   if (articleBody) return clean(decodeHtml(articleBody)).slice(0,10000);
 
-  // Prefer the article/main region and exclude navigation, comments, scripts and footer boilerplate.
-  const sourceHtml = String(html || "").replace(/<(script|style|nav|footer|header|aside|form)[^>]*>[\\s\\S]*?<\\/\\1>/gi," ");
-  const scoped = sourceHtml.match(/<article\\b[^>]*>([\\s\\S]*?)<\\/article>/i)?.[1]
-    || sourceHtml.match(/<main\\b[^>]*>([\\s\\S]*?)<\\/main>/i)?.[1]
+  const sourceHtml = String(html || "").replace(/<(script|style|nav|footer|header|aside|form)[^>]*>[\s\S]*?<\/\1>/gi," ");
+  const scoped = sourceHtml.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)?.[1]
+    || sourceHtml.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]
     || sourceHtml;
-  const paragraphs = [...scoped.matchAll(/<p\\b[^>]*>([\\s\\S]*?)<\\/p>/gi)]
+  const paragraphs = [...scoped.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
     .map(match=>clean(decodeHtml(match[1].replace(/<[^>]+>/g," "))))
     .filter(value=>value.length>70 && !/cookie preferences|subscribe to our newsletter|sign up for|advertisement|all rights reserved/i.test(value));
   const uniqueParagraphs = [...new Set(paragraphs)];
@@ -119,7 +118,7 @@ async function collectIndependentReviews(title,type) {
     const words = normalizeWords(item.title+" "+item.description);
     const overlap = titleTokens.filter(token=>words.includes(token)).length;
     const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(item.title+" "+item.description);
-    let publisherTrusted = isTrustedReviewUrl(item.publisherUrl);
+    const publisherTrusted = isTrustedReviewUrl(item.publisherUrl);
     let linkHost = "";
     try { linkHost = new URL(item.link).hostname.toLowerCase(); } catch {}
     return reviewSignal && overlap >= Math.min(2,titleTokens.length) &&
@@ -135,23 +134,15 @@ async function collectIndependentReviews(title,type) {
         const html = await response.text();
         const extract = articleStructuredText(html);
         if (extract.length < 500) return null;
-        const host = new URL(response.url).hostname.toLowerCase().replace(/^www\\./,"");
-        return {
-          name:item.publisher || host,
-          title:item.title,
-          url:response.url,
-          extract,
-          publishedAt:item.publishedAt,
-          discoveryProvider:item.discoveryProvider,
-          kind:"independent-review"
-        };
+        const host = new URL(response.url).hostname.toLowerCase().replace(/^www\./,"");
+        return {name:item.publisher || host,title:item.title,url:response.url,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
       } catch { return null; }
     }));
     fetched.push(...batch.filter(Boolean));
   }
   const unique = new Map();
   for (const source of fetched) {
-    const host = new URL(source.url).hostname.toLowerCase().replace(/^www\\./,"");
+    const host = new URL(source.url).hostname.toLowerCase().replace(/^www\./,"");
     if (!unique.has(host)) unique.set(host,source);
   }
   return {sources:[...unique.values()].slice(0,8),feedsSearched:feeds.length};
@@ -393,12 +384,13 @@ export async function collectEvidence(candidate) {
     metadata = { homepage:data.homepage || "", releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:(credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).slice(0,10).map(x=>x.name), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
-  const [independent, youtubeTrailer, editorialReviews, officialSource] = await Promise.all([
+  const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
     wikiEvidence(candidate.name),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
     collectIndependentReviews(candidate.name,candidate.type),
     fetchOfficialSource(metadata.homepage)
   ]);
+  const editorialReviews = reviewResearch.sources;
   const sources = [
     { ...primary, kind:"catalog-metadata" },
     { ...independent, kind:"encyclopedia" },
@@ -427,6 +419,7 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
