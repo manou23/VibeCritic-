@@ -28,6 +28,7 @@ backdrop: "https://media.rawg.io/media/screenshots/e2e/e2e16b63691fab32fa20d99f3
 platforms:
   - "PC"
   - "PlayStation 4"
+  - "PlayStation 5"
 genres:
   - "Action"
 cast: []
