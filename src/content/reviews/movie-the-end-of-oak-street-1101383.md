@@ -15,15 +15,15 @@ date: 2026-11-30
 publishedAt: "2026-11-30T07:17:20.301Z"
 releaseDate: "2026-08-12"
 type: movie
-sourceName: "Warner Bros. Pictures / Rotten Tomatoes / Metacritic / RogerEbert.com / IndieWire / Time"
+sourceName: "Warner Bros. Pictures / Rotten Tomatoes / Metacritic / Associated Press / RogerEbert.com / IndieWire / Time"
 sourceId: "movie:1101383"
 sourceUrl: "https://www.endofoakstreet.com/"
 aiGenerated: true
 editorialWorkflow: automated
 poster: "https://image.tmdb.org/t/p/w780/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg"
-backdrop: "https://www.endofoakstreet.com/images/share.jpg"
-youtubeVideoId: "s9GKXTbChjE"
-youtubeVideoTitle: "The End of Oak Street | Official Teaser Trailer — Warner Bros. Pictures International"
+backdrop: "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg"
+youtubeVideoId: "kTM1zGMg0h4"
+youtubeVideoTitle: "The End of Oak Street | Official Trailer | Filmed For IMAX"
 genres:
   - "Science Fiction"
   - "Mystery"
@@ -111,4 +111,5 @@ sourceRatingCheckedAt: "2026-12-01"
 - [RogerEbert.com — Review](https://www.rogerebert.com/reviews/the-end-of-oak-street-anne-hathaway-ewan-mcgregor-film-review-2026): قراءة إيجابية للبناء والهوية.
 - [IndieWire — Review](https://www.indiewire.com/criticism/movies/the-end-of-oak-street-dinosaur-movie-review-1235210068/): قراءة في روح المغامرة والحنين السينمائي.
 - [Time — Review and context](https://time.com/article/2026/08/10/the-end-of-oak-street-jurassic-park-comparison/): قراءة في المقارنة مع أفلام المخلوقات السابقة.
-- [Warner Bros. Pictures International — Official Teaser](https://www.youtube.com/watch?v=s9GKXTbChjE): الإعلان التشويقي الرسمي.
+- [Associated Press — Movie Review](https://apnews.com/article/580777f9f45d34c2775cffb1316fad6b): قراءة إيجابية في المغامرة العائلية والأداء والموسيقى.
+- [Warner Bros. Pictures International — Official Teaser](https://www.youtube.com/watch?v=kTM1zGMg0h4): الإعلان التشويقي الرسمي.
