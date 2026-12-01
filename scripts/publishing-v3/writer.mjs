@@ -87,14 +87,14 @@ export function buildPrompt(evidence) {
     "اكتب معاينة استباقية عربية احترافية لعمل لم يصدر بعد لموقع VibeCritic اعتماداً حصراً على الأدلة.",
     "هذه معاينة قبل الإصدار وليست مراجعة نهائية. اذكر موعد الإصدار المستقبلي، ولا تمنح درجة أو حكماً نهائياً ولا تدّع تجربة مباشرة. افصل الحقائق عن التوقعات.",
     "اكتب 650 إلى 850 كلمة عربية مفيدة، مع عرض الفكرة والمعلومات الرسمية وما ننتظره عند الإصدار دون اختلاق تفاصيل أو جودة فنية.",
-    "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score. summary وverdict لا يقل كل منهما عن 90 كلمة.",
+    "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score. يجب أن تكون pros مصفوفة من 3 نقاط إيجابية مؤكدة على الأقل، وcons مصفوفة من نقطتين على الأقل تصفان ما لا يمكن تأكيده بعد، لا عيوباً مختلقة. لا تترك المصفوفتين فارغتين ولا تستبدلهما بنص. summary وverdict لا يقل كل منهما عن 90 كلمة.",
     "ملف الأدلة: " + JSON.stringify(evidence)
   ] : isAudience ? [
     "اكتب مقالاً عربياً تحليلياً يعتمد حصراً على المعلومات المتاحة ومتوسط تقييم الجمهور الموثق لموقع VibeCritic.",
     "هذا ليس تقييماً تحريرياً مستقلاً. اعرض متوسط المصدر كما هو مع اسم المنصة ومقياسها وعدد الأصوات، واذكر بوضوح أن الدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic. لا تنشئ أي درجة نهائية أو درجات فرعية أو أحكاماً رقمية من عندك.",
     "لا تدّع تجربة لعب أو مشاهدة مباشرة، ولا تستنتج جودة الصورة أو الصوت أو السرد من بيانات الفهرسة أو الإعلان. انسب الآراء النقدية إلى الناشر المحدد داخل الفقرة، وافصل بين متوسط الجمهور ورأي النقاد والحقائق الرسمية. اشرح ما تثبته المصادر وما لا يمكن حسمه.",
     "اكتب متن body بين 650 و850 كلمة عربية فعلية مع ثلاثة عناوين تحليلية مناسبة على الأقل، وsummary وverdict لا يقل كل منهما عن 90 كلمة.",
-    "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score.",
+    "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score. يجب أن تكون pros مصفوفة من 3 نقاط إيجابية موثقة على الأقل، وcons مصفوفة من نقطتين على الأقل تصفان حدود المعلومات أو الجوانب غير المحسومة، لا عيوباً مختلقة. لا تترك المصفوفتين فارغتين ولا تستبدلهما بنص.",
     "بيانات متوسط الجمهور ومصدره وعدد الأصوات: " + JSON.stringify({rating:evidence.rating,ratingScale:evidence.ratingScale,votes:evidence.votes,sourceName:evidence.sourceName}),
     "ملف الأدلة: " + JSON.stringify(evidence)
   ] : isLimited ? [
@@ -148,7 +148,8 @@ export async function writeArticle(evidence) {
           : isLimited
             ? "أعد كتابة النص كاملاً من البداية، لا تلخصه. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
             : "أعد كتابة المراجعة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 1100 إلى 1300 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، وأدلة واضحة لكل درجة.";
-    const retry = await generateJson(prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + String(qualityError.message).slice(0,300) + ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. " + retryGuidance + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.", { skipProviderId:first.provider, maxTokens:10000 });
+    const listRepairGuidance = "شرط إلزامي مستقل: أخرج pros كمصفوفة JSON تحتوي 3 عناصر نصية غير فارغة على الأقل، وcons كمصفوفة JSON تحتوي عنصرين نصيين غير فارغين على الأقل. استخرجها من الأدلة والمتن فقط؛ في المعاينة أو مقال الجمهور أو القراءة المعلوماتية، عبّر في cons عن حدود ما تثبته المعلومات بدلاً من اختلاق عيوب. لا تحذف هذين المفتاحين ولا تضعهما كسلسلتين نصيتين. إذا تعذر إثبات نقطة إيجابية، لا تخترعها؛ أعد صياغة النقاط كحقائق محددة مدعومة بالمصادر. ";
+    const retry = await generateJson(prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + String(qualityError.message).slice(0,300) + ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. " + listRepairGuidance + retryGuidance + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.", { skipProviderId:first.provider, maxTokens:10000 });
     try { result = assemble(retry.value,evidence); }
     catch (error) { error.requests = (Number(first.requests)||1) + (Number(retry.requests)||1); throw error; }
     generation = { provider:retry.provider, tokens:(Number(first.tokens)||0)+(Number(retry.tokens)||0), requests:(Number(first.requests)||1)+(Number(retry.requests)||1) };
