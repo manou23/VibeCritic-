@@ -91,4 +91,4 @@ gameStores:
 
 **المصادر الأساسية:** [الموقع الرسمي للعبة](https://www.rockstargames.com/VI) · [المعاينة المطولة الرسمية](https://www.rockstargames.com/newswire/article/4k138k8okkk483/grand-theft-auto-vi-an-extended-look-now-playing) · [عرض الإطلاق الرسمي](https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer) · [منصة الإصدارات والنسخ لدى دعم Rockstar](https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions).
 
-> **ملاحظة VibeCritic:** قراءة استباقية تحريرية يدوية، لا تدّعي تجربة لعب مباشرة أو اختباراً تقنياً للنسخة النهائية. الدرجة مؤقتة وقابلة للمراجعة بعد الإطلاق.
+> **ملاحظة VibeCritic:** قراءة استباقية تحريرية يدوية، لا تدّعي تجربة لعب مباشرة أو اختباراً تقنياً للنسخة النهائية. هذه المعاينة مؤقتة وقابلة للتحديث بعد الإطلاق.
