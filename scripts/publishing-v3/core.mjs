@@ -52,6 +52,14 @@ export function validateEvidence(evidence) {
   }
   if (domains.size < 2) throw new Error("At least two independent HTTPS source domains are required");
   if (!evidence.overview || String(evidence.overview).trim().length < 80) throw new Error("Evidence overview is too thin");
+  if (evidence.reviewReadiness === "review") {
+    const reviewSources = sources.filter(source => source?.kind === "independent-review" && String(source.extract || "").trim().length >= 250);
+    const reviewDomains = new Set();
+    for (const source of reviewSources) {
+      try { reviewDomains.add(new URL(source.url).hostname.toLowerCase().replace(/^www\\./,"")); } catch {}
+    }
+    if (reviewDomains.size < 2) throw new Error("A scored editorial review requires full-text evidence from at least two independent critical publishers");
+  }
   return true;
 }
 export function validateArticle(article, { minWords = 650, minCharacters = 3200 } = {}) {
