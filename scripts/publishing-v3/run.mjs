@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import { withRunLock } from "./lock.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { enqueue, transition, chooseJob, validateEvidence, redirectedToDifferentPath } from "./core.mjs";
-import { discoverCandidate, collectEvidence } from "./sources.mjs";
+import { discoverCandidate, collectEvidence, isPublishedCandidate } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import { writeArticle } from "./writer.mjs";
 import { publishArticle, articleFilePath } from "./publisher.mjs";
@@ -17,6 +17,11 @@ const result = await withRunLock(async () => {
   let job = null;
   try {
     job = chooseJob(state);
+    if (job && await isPublishedCandidate(job.item,{excludeFile:job.articlePath || ""})) {
+      transition(job,"rejected",{lastError:"Candidate already has a published review (matched by catalog ID, original title or release date); skipped without another AI attempt.",article:null,evidence:null,sections:[]});
+      await saveState(state);
+      job = null;
+    }
     if (!job && (daily.articles >= dailyLimit)) return { action:"daily-free-budget-reached", ...daily };
     if (job?.status === "waiting") {
       const resume = job.resumeStatus || "queued";
@@ -102,7 +107,7 @@ const result = await withRunLock(async () => {
           break;
         } catch (error) {
           const message = String(error?.message || error);
-          const candidateSpecific = /(Candidate release date is still in the future|Primary catalog description is too thin|Independent source is too thin|No exact independent encyclopedia match|Independent source title mismatch|At least two independent HTTPS source domains (?:are )?required|Evidence overview is too thin|No verified official YouTube trailer found|Publishing blocked: evidence supports neither|Publishing blocked: limited-evidence article is not publishable|Publishing blocked: preview requires|Publishing blocked: audience rating requires)/.test(message);
+          const candidateSpecific = /(Candidate release date is still in the future|Primary catalog description is too thin|Independent source is too thin|No exact independent encyclopedia match|Independent source title mismatch|At least two independent HTTPS source domains (?:are )?required|A scored editorial review requires full-text evidence from at least two independent critical publishers|Evidence overview is too thin|No verified official YouTube trailer found|Publishing blocked: evidence supports neither|Publishing blocked: limited-evidence article is not publishable|Publishing blocked: preview requires|Publishing blocked: audience rating requires)/.test(message);
           if (!candidateSpecific) throw error;
           transition(job,"rejected",{lastError:message});
           await saveState(state);

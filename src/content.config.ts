@@ -53,6 +53,7 @@ const reviews = defineCollection({
     creator: z.string().optional(),
     audience: z.string().optional(),
     sourceRating: z.number().optional(),
+    audienceScore: z.number().min(0).max(10).optional(),
     sourceId: z.string(),
     sourceUrl: z.string().optional(),
     aiGenerated: z.boolean().default(true),

@@ -1,6 +1,134 @@
 import fs from "node:fs/promises";
 const ROOT = "src/content/reviews";
 const env = process.env;
+
+const TRUSTED_REVIEW_DOMAINS = [
+  "ign.com","gamespot.com","eurogamer.net","pcgamer.com","polygon.com",
+  "gamesradar.com","rockpapershotgun.com","theguardian.com","variety.com",
+  "hollywoodreporter.com","indiewire.com","empireonline.com","rogerebert.com",
+  "avclub.com","slantmagazine.com","vulture.com","bbc.com","nytimes.com",
+  "deadline.com","time.com"
+];
+export function isTrustedReviewUrl(value) {
+  try {
+    const host = new URL(value).hostname.toLowerCase().replace(/^www\./,"");
+    return TRUSTED_REVIEW_DOMAINS.some(domain => host === domain || host.endsWith("." + domain));
+  } catch { return false; }
+}
+function decodeHtml(value) {
+  return String(value || "")
+    .replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
+    .replace(/&lt;/gi,"<").replace(/&gt;/gi,">")
+    .replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)));
+}
+function xmlValue(block, tag) {
+  const match = block.match(new RegExp("<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">", "i"));
+  return match ? decodeHtml(match[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1").replace(/<[^>]+>/g," ").trim()) : "";
+}
+function rssReviewItems(xml) {
+  return [...String(xml || "").matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].map(([_,block]) => {
+    const source = block.match(/<source\b[^>]*url=["']([^"']+)["'][^>]*>([\s\S]*?)<\/source>/i);
+    return {
+      title:xmlValue(block,"title"),
+      link:xmlValue(block,"link"),
+      description:xmlValue(block,"description"),
+      publishedAt:xmlValue(block,"pubDate"),
+      publisher:source ? decodeHtml(source[2].replace(/<[^>]+>/g," ").trim()) : "",
+      publisherUrl:source?.[1] || ""
+    };
+  }).filter(item=>item.title && item.link);
+}
+function articleStructuredText(html,{allowMeta=false} = {}) {
+  const values = [];
+  const visit = value => {
+    if (!value) return;
+    if (Array.isArray(value)) return value.forEach(visit);
+    if (typeof value !== "object") return;
+    for (const key of ["articleBody"]) {
+      if (typeof value[key] === "string" && value[key].length > 100) values.push(value[key]);
+    }
+    for (const child of Object.values(value)) if (child && typeof child === "object") visit(child);
+  };
+  for (const match of String(html || "").matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+    try { visit(JSON.parse(match[1].trim())); } catch {}
+  }
+  const articleBody = values.sort((a,b)=>b.length-a.length)[0];
+  if (articleBody) return clean(decodeHtml(articleBody)).slice(0,7000);
+  const paragraphs = [...String(html || "").matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
+    .map(match=>clean(decodeHtml(match[1].replace(/<[^>]+>/g," "))))
+    .filter(value=>value.length>70);
+  const meta = allowMeta ? (String(html || "").match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]+content=["']([^"']+)["']/i)?.[1] || "") : "";
+  return clean([meta,...paragraphs.slice(0,14)].join(" ")).slice(0,7000);
+}
+async function fetchOfficialSource(value) {
+  let url;
+  try { url = new URL(value); } catch { return null; }
+  if (url.protocol !== "https:") return null;
+  try {
+    const response = await fetch(url.href,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(12000)});
+    if (!response.ok || !response.url || new URL(response.url).protocol !== "https:") return null;
+    const html = await response.text();
+    const extract = articleStructuredText(html,{allowMeta:true});
+    if (extract.length < 120) return null;
+    return {name:"Official website — "+new URL(response.url).hostname,url:response.url,extract,kind:"official"};
+  } catch { return null; }
+}
+export function hasIndependentReviewEvidence(sources, minimum = 2) {
+  const domains = new Set();
+  for (const source of sources || []) {
+    if (source?.kind !== "independent-review" || String(source.extract || "").length < 500) continue;
+    try {
+      const url = new URL(source.url);
+      if (isTrustedReviewUrl(url.href)) domains.add(url.hostname.toLowerCase().replace(/^www\./,""));
+    } catch {}
+  }
+  return domains.size >= minimum;
+}
+async function collectIndependentReviews(title,type) {
+  const label = type === "game" ? "video game" : type === "series" ? "TV series" : "film";
+  const query = '"' + title + '" ' + label + ' review';
+  const feedUrl = "https://news.google.com/rss/search?q=" + encodeURIComponent(query) + "&hl=en-US&gl=US&ceid=US:en";
+  let xml = "";
+  try {
+    const response = await fetch(feedUrl,{headers:{"user-agent":"VibeCriticPublisher/3.0","accept":"application/rss+xml, application/xml, text/xml"},signal:AbortSignal.timeout(15000)});
+    if (!response.ok) return [];
+    xml = await response.text();
+  } catch { return []; }
+  const titleTokens = [...new Set(normalizeWords(title))];
+  if (!titleTokens.length) return [];
+  const candidates = rssReviewItems(xml).filter(item=>{
+    const sourceUrl = item.publisherUrl || item.link;
+    if (!isTrustedReviewUrl(sourceUrl) || !/review/i.test(item.title)) return false;
+    const words = normalizeWords(item.title);
+    const overlap = titleTokens.filter(token=>words.includes(token)).length;
+    return overlap >= Math.min(2,titleTokens.length);
+  }).slice(0,8);
+  const fetched = await Promise.all(candidates.map(async item=>{
+    try {
+      const response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+      if (!response.ok || !response.url || !isTrustedReviewUrl(response.url)) return null;
+      const html = await response.text();
+      const extract = articleStructuredText(html);
+      if (extract.length < 500) return null;
+      return {
+        name:item.publisher || new URL(response.url).hostname,
+        title:item.title,
+        url:response.url,
+        extract,
+        publishedAt:item.publishedAt,
+        kind:"independent-review"
+      };
+    } catch { return null; }
+  }));
+  const unique = new Map();
+  for (const source of fetched.filter(Boolean)) {
+    const host = new URL(source.url).hostname.toLowerCase().replace(/^www\./,"");
+    if (!unique.has(host)) unique.set(host,source);
+  }
+  return [...unique.values()].slice(0,4);
+}
+
 const clean = value => String(value ?? "").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
 async function get(url) {
   const response = await fetch(url, { headers: { "user-agent":"VibeCriticPublisher/3.0", accept:"application/json" }, signal:AbortSignal.timeout(20000) });
@@ -14,30 +142,52 @@ const tmdb = (endpoint, params={}) => {
   for (const [key,value] of Object.entries(params)) if (value != null) url.searchParams.set(key,String(value));
   return url.toString();
 };
-export function publishedIdentityKeys(type, sourceId, title) {
+const normalizeWorkTitle = value => String(value || "")
+  .toLocaleLowerCase("ar")
+  .normalize("NFKD")
+  .replace(/\p{M}/gu, "")
+  .replace(/[أإآٱ]/g, "ا")
+  .replace(/ة/g, "ه")
+  .replace(/ى/g, "ي")
+  .replace(/[^\p{L}\p{N}]+/gu, "")
+  .trim();
+export function publishedIdentityKeys(type, sourceId, title, releaseDate = "", aliases = []) {
   const keys = [];
-  const id = String(sourceId || "").trim();
-  if (id) {
+  for (const value of [sourceId, ...(Array.isArray(aliases) ? aliases : [aliases])]) {
+    const id = String(value || "").trim();
+    if (!id) continue;
     keys.push(id);
     const typed = id.match(/^(game|movie|series):(.+)$/);
     if (typed) keys.push(typed[1] + ":" + typed[2]);
     else if (/^\d+$/.test(id) && ["game","movie","series"].includes(type)) keys.push(type + ":" + id);
   }
-  const normalizedTitle = String(title || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
-  if (normalizedTitle) keys.push("title:" + normalizedTitle);
+  const normalizedTitle = normalizeWorkTitle(title);
+  if (normalizedTitle) {
+    keys.push("title:" + normalizedTitle);
+    if (type && releaseDate) keys.push("work:" + type + ":" + normalizedTitle + ":" + String(releaseDate).trim());
+  }
   return [...new Set(keys)];
 }
-async function publishedKeys() {
+async function publishedKeys(excludeFile = "") {
   const keys = new Set();
+  const excludedName = String(excludeFile || "").split("/").pop();
   for (const file of await fs.readdir(ROOT).catch(()=>[])) {
-    if (!file.endsWith(".md")) continue;
-    const text = await fs.readFile(ROOT + "/" + file,"utf8");
-    const id = text.match(/^sourceId:\s*["']?([^"'\n]+)["']?/m)?.[1];
-    const type = text.match(/^type:\s*(game|movie|series)\s*$/m)?.[1];
-    const title = text.match(/^title:\s*["']?([^"'\n]+)["']?/m)?.[1];
-    for (const key of publishedIdentityKeys(type, id, title)) keys.add(key);
+    if (!file.endsWith(".md") || (excludedName && file === excludedName)) continue;
+    const content = await fs.readFile(ROOT + "/" + file,"utf8");
+    const field = name => {
+      const match = content.match(new RegExp("^" + name + ":\\s*(?:[\"']([^\"']*)[\"']|([^\\r\\n]+))", "m"));
+      return String(match?.[1] ?? match?.[2] ?? "").trim();
+    };
+    const type = field("type").toLowerCase();
+    const title = field("originalTitle") || field("title");
+    const aliases = [field("rawgSourceId"),field("tmdbSourceId"),field("tmdbId")].filter(Boolean);
+    for (const key of publishedIdentityKeys(type,field("sourceId"),title,field("releaseDate"),aliases)) keys.add(key);
   }
   return keys;
+}
+export async function isPublishedCandidate(candidate, { excludeFile = "" } = {}) {
+  const used = await publishedKeys(excludeFile);
+  return publishedIdentityKeys(candidate?.type,candidate?.id,candidate?.name,candidate?.date).some(key=>used.has(key));
 }
 async function wikiEvidence(title) {
   const search = await get("https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srsearch=" + encodeURIComponent(title) + "&srlimit=5");
@@ -128,8 +278,7 @@ export function selectEligibleCandidate(candidates, { used = new Set(), jobs = {
   const eligible = [...unique.values()].filter(x =>
     ["game","movie","series"].includes(x.type) &&
     isEligibleReleaseDate(x.date,today,x.preview) &&
-    !used.has(x.type + ":" + x.id) &&
-    !used.has("title:" + String(x.name).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"")) &&
+    !publishedIdentityKeys(x.type,x.id,x.name,x.date).some(key=>used.has(key)) &&
     !jobs[x.type + ":" + x.id]
   );
   eligible.sort((a,b) => (counts[a.type] ?? 0) - (counts[b.type] ?? 0) || Number(b.popularity || 0) - Number(a.popularity || 0));
@@ -205,7 +354,7 @@ export async function collectEvidence(candidate) {
   if (candidate.type === "game") {
     const data = await get("https://api.rawg.io/api/games/" + encodeURIComponent(candidate.id) + "?key=" + encodeURIComponent(env.RAWG_API_KEY));
     primary = { name:"RAWG", url:data.slug ? "https://rawg.io/games/" + data.slug : "https://rawg.io", extract:clean(data.description_raw || data.description) };
-    metadata = { releaseDate:data.released || "", genres:(data.genres||[]).map(x=>x.name), platforms:(data.platforms||[]).map(x=>x.platform?.name).filter(Boolean), developers:(data.developers||[]).map(x=>x.name), rating:data.rating||null, ratingScale:5, votes:data.ratings_count||0, poster:data.background_image||"" };
+    metadata = { homepage:data.website || "", releaseDate:data.released || "", genres:(data.genres||[]).map(x=>x.name), platforms:(data.platforms||[]).map(x=>x.platform?.name).filter(Boolean), developers:(data.developers||[]).map(x=>x.name), rating:data.rating||null, ratingScale:5, votes:data.ratings_count||0, poster:data.background_image||"" };
   } else {
     const kind = candidate.type === "series" ? "tv" : "movie";
     const [data,credits] = await Promise.all([
@@ -213,18 +362,33 @@ export async function collectEvidence(candidate) {
       get(tmdb(kind + "/" + candidate.id + "/credits")).catch(()=>({cast:[],crew:[]}))
     ]);
     primary = { name:"TMDB", url:"https://www.themoviedb.org/" + kind + "/" + candidate.id, extract:clean(data.overview) };
-    metadata = { releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,8).map(x=>x.name), crew:(credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).slice(0,8).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
+    metadata = { homepage:data.homepage || "", releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,8).map(x=>x.name), crew:(credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).slice(0,8).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
-  const [independent, youtubeTrailer] = await Promise.all([
+  const [independent, youtubeTrailer, editorialReviews, officialSource] = await Promise.all([
     wikiEvidence(candidate.name),
-    findOfficialYoutubeTrailer(candidate.name,candidate.type)
+    findOfficialYoutubeTrailer(candidate.name,candidate.type),
+    collectIndependentReviews(candidate.name,candidate.type),
+    fetchOfficialSource(metadata.homepage)
   ]);
   const sources = [
     { ...primary, kind:"catalog-metadata" },
     { ...independent, kind:"encyclopedia" },
+    ...(officialSource ? [officialSource] : []),
+    ...editorialReviews,
     { name:"YouTube — "+youtubeTrailer.channel, url:"https://www.youtube.com/watch?v="+youtubeTrailer.id, extract:"Verified public, embeddable promotional trailer: "+youtubeTrailer.title, kind:"promotional" }
   ];
+  const isPreview = candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10);
+  const hasCriticalEvidence = hasIndependentReviewEvidence(editorialReviews,2);
+  const hasAudienceEvidence = Number(metadata.votes) >= 100 && Number(metadata.rating) > 0;
+  const reviewReadiness = isPreview ? "preview" : hasCriticalEvidence ? "review" : hasAudienceEvidence ? "audience" : "limited";
+  const reviewReadinessReason = isPreview
+    ? "Verified pre-release item; preview only, no final rating."
+    : hasCriticalEvidence
+      ? "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence."
+      : hasAudienceEvidence
+        ? "A source-backed audience average is available from " + primary.name + " with " + metadata.votes + " votes; independent critical coverage was insufficient for an editorial review."
+        : "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.";
   return {
     title:candidate.name,
     type:candidate.type,
@@ -234,10 +398,9 @@ export async function collectEvidence(candidate) {
     sourceUrl:primary.url,
     overview:primary.extract,
     sources,
-    // Catalog metadata, an encyclopedia entry and a promotional trailer support an informative profile,
-    // but do not establish episode-level or hands-on evidence for a scored critical review.
-    reviewReadiness: candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10) ? "preview" : Number(metadata.votes) >= 100 && Number(metadata.rating) > 0 ? "audience" : "limited",
-    reviewReadinessReason: candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10) ? "Verified pre-release item; preview only, no final rating." : Number(metadata.votes) >= 100 && Number(metadata.rating) > 0 ? "A source-backed audience average is available from " + primary.name + " with " + metadata.votes + " votes; this is not an independent VibeCritic score." : "Available evidence does not include a sufficiently supported audience rating (minimum 100 votes) or independent hands-on evidence.",
+    editorialReviewSources:editorialReviews.length,
+    reviewReadiness,
+    reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
     youtubeVideoTitle:youtubeTrailer.title,
     youtubeChannel:youtubeTrailer.channel,

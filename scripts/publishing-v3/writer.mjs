@@ -14,7 +14,7 @@ export function normalizeBodyFinalRating(text, score) {
 }
 
 export function assemble(value, evidence) {
-  const reviewMode = evidence.reviewReadiness === "preview" ? "preview" : evidence.reviewReadiness === "review" || evidence.reviewReadiness === "audience" ? "review" : "limited";
+  const reviewMode = evidence.reviewReadiness === "preview" ? "preview" : evidence.reviewReadiness === "audience" ? "audience" : evidence.reviewReadiness === "review" ? "review" : "limited";
   if (reviewMode === "limited") throw new Error("Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview");
   const article = {
     ...value,
@@ -55,9 +55,20 @@ export function assemble(value, evidence) {
     return { article, quality };
   }
 
-  // Fail closed: catalog, encyclopedia and promotional material must never become a scored review.
   delete article.score;
   delete article.scores;
+  if (reviewMode === "audience") {
+    if (!Number.isFinite(Number(article.sourceRating)) || !Number.isFinite(Number(article.sourceRatingScale)) || Number(article.sourceRatingScale) <= 0 || Number(article.sourceRating) <= 0 || Number(article.sourceRating) > Number(article.sourceRatingScale) || !Number.isInteger(Number(article.sourceVoteCount)) || Number(article.sourceVoteCount) < 100 || !article.sourceName) {
+      throw new Error("Audience rating source or vote threshold is invalid");
+    }
+    article.verdict = String(article.verdict || "يعرض هذا المقال متوسط تقييم الجمهور من المصدر المحدد، وليس تقييماً تحريرياً مستقلاً.");
+    article.body = String(article.body || "").trim() + "\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.";
+    const quality = validateArticle(article, { minWords:650, minCharacters:3200 });
+    if (String(article.verdict).trim().length < 90 || String(article.summary||"").trim().length < 90) throw new Error("Audience article conclusion and summary must each be at least 90 characters");
+    return { article, quality };
+  }
+
+  // Fail closed: catalog, encyclopedia and promotional material must never become a scored review.
   article.verdict = String(article.verdict || "هذه قراءة معلوماتية محدودة، ولا تتضمن حكماً نهائياً على جودة التنفيذ.");
   const publicText = [article.headline,article.summary,article.verdict,article.body].join("\n").replace(/https?:\/\/[^\s)\]>]+/gi,"");
   if (/(?<![0-9])\d{1,2}(?:[.,]\d+)?\s*(?:\/\s*10|من\s*10)(?![0-9])/i.test(publicText)) {
@@ -70,12 +81,21 @@ export function assemble(value, evidence) {
 }
 export function buildPrompt(evidence) {
   const isPreview = evidence.reviewReadiness === "preview";
-  const isLimited = !isPreview && evidence.reviewReadiness !== "review" && evidence.reviewReadiness !== "audience";
+  const isAudience = evidence.reviewReadiness === "audience";
+  const isLimited = !isPreview && !isAudience && evidence.reviewReadiness !== "review";
   const prompt = (isPreview ? [
     "اكتب معاينة استباقية عربية احترافية لعمل لم يصدر بعد لموقع VibeCritic اعتماداً حصراً على الأدلة.",
     "هذه معاينة قبل الإصدار وليست مراجعة نهائية. اذكر موعد الإصدار المستقبلي، ولا تمنح درجة أو حكماً نهائياً ولا تدّع تجربة مباشرة. افصل الحقائق عن التوقعات.",
     "اكتب 650 إلى 850 كلمة عربية مفيدة، مع عرض الفكرة والمعلومات الرسمية وما ننتظره عند الإصدار دون اختلاق تفاصيل أو جودة فنية.",
     "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score. summary وverdict لا يقل كل منهما عن 90 كلمة.",
+    "ملف الأدلة: " + JSON.stringify(evidence)
+  ] : isAudience ? [
+    "اكتب مقالاً عربياً تحليلياً يعتمد حصراً على المعلومات المتاحة ومتوسط تقييم الجمهور الموثق لموقع VibeCritic.",
+    "هذا ليس تقييماً تحريرياً مستقلاً. اعرض متوسط المصدر كما هو مع اسم المنصة ومقياسها وعدد الأصوات، واذكر بوضوح أن الدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic. لا تنشئ أي درجة نهائية أو درجات فرعية أو أحكاماً رقمية من عندك.",
+    "لا تدّع تجربة لعب أو مشاهدة مباشرة، ولا تستنتج جودة الصورة أو الصوت أو السرد من بيانات الفهرسة أو الإعلان. انسب الآراء النقدية إلى الناشر المحدد داخل الفقرة، وافصل بين متوسط الجمهور ورأي النقاد والحقائق الرسمية. اشرح ما تثبته المصادر وما لا يمكن حسمه.",
+    "اكتب متن body بين 650 و850 كلمة عربية فعلية مع ثلاثة عناوين تحليلية مناسبة على الأقل، وsummary وverdict لا يقل كل منهما عن 90 كلمة.",
+    "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score.",
+    "بيانات متوسط الجمهور ومصدره وعدد الأصوات: " + JSON.stringify({rating:evidence.rating,ratingScale:evidence.ratingScale,votes:evidence.votes,sourceName:evidence.sourceName}),
     "ملف الأدلة: " + JSON.stringify(evidence)
   ] : isLimited ? [
     "اكتب قراءة معلوماتية عربية محدودة الأدلة لموقع VibeCritic اعتماداً حصراً على ملف الأدلة أدناه.",
@@ -93,7 +113,7 @@ export function buildPrompt(evidence) {
     "هذه مراجعة نهائية تحريرية للعمل بعد صدوره، وليست معاينة استباقية ولا مسودة ولا قراءة محدودة. يجب إصدار حكم نقدي واضح ودرجة نهائية مبررة. لا تدّع أنك لعبت اللعبة أو شاهدت الفيلم/المسلسل بنفسك؛ قدّمها بأمانة بوصفها مراجعة تحريرية نهائية مبنية على معلومات موثقة ومواد رسمية ومصادر مستقلة كافية، وافصل بوضوح بين الحقائق والاستنتاجات.",
     "اكتب متن body بين 1000 و1200 كلمة عربية فعلية على الأقل. لا تحتسب العناوين والقوائم والملخص ضمن العدد. لا تختصر التحليل ولا تكرر الفكرة بصيغ مختلفة.",
     "استخدم الأقسام التالية بعناوين Markdown واضحة ومترابطة: ## مقدمة وسياق العمل؛ ## الفكرة والقصة أو التجربة؛ ## السرد والشخصيات أو تصميم اللعب؛ ## الإخراج والجوانب الفنية؛ ## الصورة والهوية البصرية؛ ## الصوت والموسيقى والأداء؛ ## الإيقاع والبناء وتنوع المحتوى؛ ## نقاط القوة؛ ## نقاط الضعف؛ ## لمن يناسب هذا العمل؟؛ ## الحكم النهائي. خصّص لكل جانب مساحة تناسب طبيعة العمل ونوعه، ولا تفرض تحليلاً لا تسمح أدلته بذلك.",
-    "قدّم تفاصيل محددة لا كلاماً إنشائياً عاماً. لا تخترع أحداثاً أو مشاهد أو آليات لعب أو أداءً أو مشكلات تقنية أو انطباعات تجربة مباشرة. إذا لم تتوفر أدلة كافية على عنصر بعينه، لا تملأ الفراغ بالتخمين.",
+    "قدّم تفاصيل محددة لا كلاماً إنشائياً عاماً. اربط كل معلومة أو استنتاج نقدي محدد بالمصدر المناسب بذكر اسم الناشر داخل الفقرة، وميّز بوضوح بين المعلومة الرسمية ورأي الناقد والاستنتاج التحريري. قارن بين المصادر النقدية المستقلة ولا تنسب رأي مصدر واحد إلى إجماع النقاد. لا تخترع أحداثاً أو مشاهد أو آليات لعب أو أداءً أو مشكلات تقنية أو انطباعات تجربة مباشرة. إذا لم تتوفر أدلة كافية على عنصر بعينه، لا تملأ الفراغ بالتخمين.",
     "قيّم العمل ككل بميزان نقدي متزن، واشرح سبب الدرجة النهائية ولمن توصي بالعمل. لا تضع رقماً نهائياً في verdict أو body من عندك؛ سيُحتسب الرقم آلياً من درجات المحاور.",
     "إذا تضمن ملف الأدلة متوسط تقييم جمهور أو عدد أصوات من منصة، فاذكره فقط بوصفه مؤشراً جماهيرياً ثانوياً منسوباً بوضوح إلى مصدره، ولا تستخدمه بديلاً عن حكم VibeCritic التحريري أو عن الدرجات المستقلة للمحاور.",
     "أخرج JSON كاملاً صالحاً فقط بالمفاتيح: headline, summary, verdict, body, scores, pros, cons.",
@@ -108,8 +128,9 @@ export async function writeArticle(evidence) {
   const today = new Date().toISOString().slice(0,10);
   if (evidence.releaseDate && evidence.releaseDate > today && evidence.reviewReadiness !== "preview") throw new Error("Candidate release date is still in the future");
   const isPreview = evidence.reviewReadiness === "preview";
-  const isLimited = !isPreview && evidence.reviewReadiness !== "review" && evidence.reviewReadiness !== "audience";
-  if (isLimited) throw new Error("Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview");
+  const isAudience = evidence.reviewReadiness === "audience";
+  const isLimited = !isPreview && !isAudience && evidence.reviewReadiness !== "review";
+  if (isLimited) throw new Error("Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review, a verified audience rating or a pre-release preview");
   const prompt = buildPrompt(evidence);
 
   const first = await generateJson(prompt, { maxTokens:10000 });
@@ -118,21 +139,23 @@ export async function writeArticle(evidence) {
   try {
     result = assemble(first.value,evidence);
   } catch (qualityError) {
-    const minimumWords = isLimited || isPreview ? 650 : 1000;
+    const minimumWords = isLimited || isPreview || isAudience ? 650 : 1000;
     const retryGuidance = isPreview
         ? "أعد كتابة المعاينة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
-        : isLimited
-          ? "أعد كتابة النص كاملاً من البداية، لا تلخصه. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
-          : "أعد كتابة المراجعة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 1100 إلى 1300 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، وأدلة واضحة لكل درجة.";
+        : isAudience
+          ? "أعد كتابة المقال كاملاً من البداية. يجب أن يحتوي body وحده على 700 إلى 850 كلمة عربية فعلية، وأن ينسب متوسط الجمهور إلى المصدر وعدد الأصوات، ويؤكد أن الدرجة ليست درجة تحريرية صادرة عن VibeCritic، ومن دون scores أو score."
+          : isLimited
+            ? "أعد كتابة النص كاملاً من البداية، لا تلخصه. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
+            : "أعد كتابة المراجعة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 1100 إلى 1300 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، وأدلة واضحة لكل درجة.";
     const retry = await generateJson(prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + String(qualityError.message).slice(0,300) + ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. " + retryGuidance + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.", { skipProviderId:first.provider, maxTokens:10000 });
     try { result = assemble(retry.value,evidence); }
     catch (error) { error.requests = (Number(first.requests)||1) + (Number(retry.requests)||1); throw error; }
     generation = { provider:retry.provider, tokens:(Number(first.tokens)||0)+(Number(retry.tokens)||0), requests:(Number(first.requests)||1)+(Number(retry.requests)||1) };
   }
 
-  let editorial;
+  let editorial = { skipped:true, reason:"Audience rating is source-attributed and must not receive an AI-generated editorial score." };
   try {
-    editorial = await reviewArticle(result.article,evidence);
+    if (result.article.reviewMode !== "audience") editorial = await reviewArticle(result.article,evidence);
   } catch (error) {
     error.requests = (Number(generation.requests)||1) + Math.max(1,Number(error.requests)||0);
     throw error;
