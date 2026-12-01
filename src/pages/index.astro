@@ -4,6 +4,7 @@ import ReviewCard from '../components/ReviewCard.astro';
 import { getCollection } from 'astro:content';
 import { url, TYPE_PLURAL, optimizeImage, responsiveImageSrcSet } from '../consts';
 import trending from '../data/trending.json';
+import '../styles/home-editorial.css';
 const reviews=(await getCollection('reviews')).sort((a,b)=>(b.data.publishedAt??b.data.date).valueOf()-(a.data.publishedAt??a.data.date).valueOf());
 const byType={game:reviews.filter(x=>x.data.type==='game'),series:reviews.filter(x=>x.data.type==='series'),movie:reviews.filter(x=>x.data.type==='movie')};
 // ضع المقال اليدوي الأحدث لـ GTA VI في واجهة مؤشرات الرواج بدلاً من القراءة الاستباقية القديمة.
@@ -54,7 +55,14 @@ const latestReviews=reviews
  .slice(0,8);
 ---
 <Base title="اكتشف عالم الترفيه" description="اكتشف أحدث الأفلام والمسلسلات والألعاب، تابع الترندات العالمية واقرأ مراجعات VibeCritic." image={spotlight?.backdrop || spotlight?.poster}>
-<section class="wrap discovery-hero spotlight-slider" aria-label="أبرز الترندات">
+<section class="wrap home-opening-grid" aria-label="اكتشاف VibeCritic">
+ <div class="home-edition-bar">
+  <div class="home-edition-mark"><span>VC</span><i> / </i><b>01</b></div>
+  <div class="home-edition-copy"><p>THE CULTURE SIGNAL</p><h2>نلتقط ما يستحق انتباهك.</h2></div>
+  <div class="home-edition-meta"><span>مراجعات مستقلة</span><strong>{String(reviews.length).padStart(2,'0')}</strong><span>عملاً في المكتبة</span></div>
+ </div>
+ <div class="home-opening-main">
+<section class="discovery-hero spotlight-slider" aria-label="أبرز الترندات">
  <div class="spotlight-backdrops" aria-hidden="true">
   <img class="spotlight-image is-active" src={spotlight?.backdrop||spotlight?.poster||''} srcset={responsiveImageSrcSet(spotlight?.backdrop||spotlight?.poster)||undefined} sizes="100vw" alt="" fetchpriority="high" loading="eager" decoding="async"/>
   <img class="spotlight-image" alt="" loading="lazy" decoding="async"/>
@@ -80,6 +88,24 @@ const latestReviews=reviews
  <div class="spotlight-data" hidden>
   {trendReviews.map(item=><i data-title={item.title} data-summary={item.summary||''} data-backdrop={item.backdrop||item.poster||''} data-backdrop-srcset={responsiveImageSrcSet(item.backdrop||item.poster)} data-poster={item.poster||''} data-type={item.type} data-source={item.source||''} data-href={item.href} data-external={String(item.external)} data-preview={String(item.preview||false)}></i>)}
  </div>
+</section>
+ </div>
+ <aside class="home-signal-panel" aria-label="إشارات الرواج">
+  <div class="home-signal-heading">
+   <div><p>LIVE CULTURE INDEX</p><h2>نبض المشهد</h2></div>
+   <span>03 / SIGNALS</span>
+  </div>
+  <p class="home-signal-intro">ثلاث إشارات من عالم الألعاب والسينما والتلفزيون، وفق البيانات المتاحة.</p>
+  <div class="home-signal-list">
+   {trendReviews.slice(1,4).map((item,index)=><a class="home-signal-item" href={item.href} target={item.external?'_blank':undefined} rel={item.external?'noopener noreferrer':undefined}>
+    <span class="home-signal-number">{String(index+1).padStart(2,'0')}</span>
+    <span class="home-signal-copy"><small>{item.type==='game'?'GAMES':item.type==='series'?'SERIES':'CINEMA'} <i>·</i> {item.source||'TRENDING'}</small><strong>{item.title}</strong><em>{item.external?'اكتشف العمل':'اقرأ المراجعة'} <b>↗</b></em></span>
+    <span class="home-signal-arrow">↗</span>
+   </a>)}
+   {trendReviews.length<2&&<p class="home-signal-empty">ستظهر إشارات الرواج هنا عند توفر بيانات موثوقة.</p>}
+  </div>
+  <div class="home-signal-foot"><span>VIBECRITIC</span><p>الضجيج يلفت النظر. النقد يمنحك سبباً للبقاء.</p></div>
+ </aside>
 </section>
 <section class="wrap catalog-section home-latest-section" id="latest-reviews">
  <div class="catalog-heading">
