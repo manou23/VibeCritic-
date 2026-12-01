@@ -1,6 +1,118 @@
 import fs from "node:fs/promises";
 const ROOT = "src/content/reviews";
 const env = process.env;
+
+const TRUSTED_REVIEW_DOMAINS = [
+  "ign.com","gamespot.com","eurogamer.net","pcgamer.com","polygon.com",
+  "gamesradar.com","rockpapershotgun.com","theguardian.com","variety.com",
+  "hollywoodreporter.com","indiewire.com","empireonline.com","rogerebert.com",
+  "avclub.com","slantmagazine.com","vulture.com","bbc.com","nytimes.com",
+  "deadline.com","time.com"
+];
+export function isTrustedReviewUrl(value) {
+  try {
+    const host = new URL(value).hostname.toLowerCase().replace(/^www\./,"");
+    return TRUSTED_REVIEW_DOMAINS.some(domain => host === domain || host.endsWith("." + domain));
+  } catch { return false; }
+}
+function decodeHtml(value) {
+  return String(value || "")
+    .replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
+    .replace(/&lt;/gi,"<").replace(/&gt;/gi,">")
+    .replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)));
+}
+function xmlValue(block, tag) {
+  const match = block.match(new RegExp("<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">", "i"));
+  return match ? decodeHtml(match[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1").replace(/<[^>]+>/g," ").trim()) : "";
+}
+function rssReviewItems(xml) {
+  return [...String(xml || "").matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].map(([_,block]) => {
+    const source = block.match(/<source\b[^>]*url=["']([^"']+)["'][^>]*>([\s\S]*?)<\/source>/i);
+    return {
+      title:xmlValue(block,"title"),
+      link:xmlValue(block,"link"),
+      description:xmlValue(block,"description"),
+      publisher:source ? decodeHtml(source[2].replace(/<[^>]+>/g," ").trim()) : "",
+      publisherUrl:source?.[1] || ""
+    };
+  }).filter(item=>item.title && item.link);
+}
+function articleStructuredText(html) {
+  const values = [];
+  const visit = value => {
+    if (!value) return;
+    if (Array.isArray(value)) return value.forEach(visit);
+    if (typeof value !== "object") return;
+    for (const key of ["articleBody","headline","description"]) {
+      if (typeof value[key] === "string" && value[key].length > 100) values.push(value[key]);
+    }
+    for (const child of Object.values(value)) if (child && typeof child === "object") visit(child);
+  };
+  for (const match of String(html || "").matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+    try { visit(JSON.parse(match[1].trim())); } catch {}
+  }
+  const articleBody = values.sort((a,b)=>b.length-a.length)[0];
+  if (articleBody) return clean(decodeHtml(articleBody)).slice(0,7000);
+  const paragraphs = [...String(html || "").matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
+    .map(match=>clean(decodeHtml(match[1].replace(/<[^>]+>/g," "))))
+    .filter(value=>value.length>70);
+  const meta = String(html || "").match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]+content=["']([^"']+)["']/i)?.[1] || "";
+  return clean([meta,...paragraphs.slice(0,14)].join(" ")).slice(0,7000);
+}
+export function hasIndependentReviewEvidence(sources, minimum = 2) {
+  const domains = new Set();
+  for (const source of sources || []) {
+    if (source?.kind !== "independent-review" || String(source.extract || "").length < 250) continue;
+    try {
+      const url = new URL(source.url);
+      if (isTrustedReviewUrl(url.href)) domains.add(url.hostname.toLowerCase().replace(/^www\./,""));
+    } catch {}
+  }
+  return domains.size >= minimum;
+}
+async function collectIndependentReviews(title,type) {
+  const label = type === "game" ? "video game" : type === "series" ? "TV series" : "film";
+  const query = '"' + title + '" ' + label + ' review';
+  const feedUrl = "https://news.google.com/rss/search?q=" + encodeURIComponent(query) + "&hl=en-US&gl=US&ceid=US:en";
+  let xml = "";
+  try {
+    const response = await fetch(feedUrl,{headers:{"user-agent":"VibeCriticPublisher/3.0","accept":"application/rss+xml, application/xml, text/xml"},signal:AbortSignal.timeout(15000)});
+    if (!response.ok) return [];
+    xml = await response.text();
+  } catch { return []; }
+  const titleTokens = [...new Set(normalizeWords(title))];
+  const candidates = rssReviewItems(xml).filter(item=>{
+    const sourceUrl = item.publisherUrl || item.link;
+    if (!isTrustedReviewUrl(sourceUrl) || !/review/i.test(item.title)) return false;
+    const words = normalizeWords(item.title);
+    const overlap = titleTokens.filter(token=>words.includes(token)).length;
+    return overlap >= Math.min(1,titleTokens.length);
+  }).slice(0,8);
+  const fetched = await Promise.all(candidates.map(async item=>{
+    try {
+      const response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+      if (!response.ok || !response.url || !isTrustedReviewUrl(response.url)) return null;
+      const html = await response.text();
+      const extract = articleStructuredText(html);
+      if (extract.length < 250) return null;
+      return {
+        name:item.publisher || new URL(response.url).hostname,
+        title:item.title,
+        url:response.url,
+        extract,
+        kind:"independent-review"
+      };
+    } catch { return null; }
+  }));
+  const unique = new Map();
+  for (const source of fetched.filter(Boolean)) {
+    const host = new URL(source.url).hostname.toLowerCase().replace(/^www\./,"");
+    if (!unique.has(host)) unique.set(host,source);
+  }
+  return [...unique.values()].slice(0,4);
+}
+
 const clean = value => String(value ?? "").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
 async function get(url) {
   const response = await fetch(url, { headers: { "user-agent":"VibeCriticPublisher/3.0", accept:"application/json" }, signal:AbortSignal.timeout(20000) });
@@ -237,15 +349,28 @@ export async function collectEvidence(candidate) {
     metadata = { releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,8).map(x=>x.name), crew:(credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).slice(0,8).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
-  const [independent, youtubeTrailer] = await Promise.all([
+  const [independent, youtubeTrailer, editorialReviews] = await Promise.all([
     wikiEvidence(candidate.name),
-    findOfficialYoutubeTrailer(candidate.name,candidate.type)
+    findOfficialYoutubeTrailer(candidate.name,candidate.type),
+    collectIndependentReviews(candidate.name,candidate.type)
   ]);
   const sources = [
     { ...primary, kind:"catalog-metadata" },
     { ...independent, kind:"encyclopedia" },
+    ...editorialReviews,
     { name:"YouTube — "+youtubeTrailer.channel, url:"https://www.youtube.com/watch?v="+youtubeTrailer.id, extract:"Verified public, embeddable promotional trailer: "+youtubeTrailer.title, kind:"promotional" }
   ];
+  const isPreview = candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10);
+  const hasCriticalEvidence = hasIndependentReviewEvidence(editorialReviews,2);
+  const hasAudienceEvidence = Number(metadata.votes) >= 100 && Number(metadata.rating) > 0;
+  const reviewReadiness = isPreview ? "preview" : hasCriticalEvidence ? "review" : hasAudienceEvidence ? "audience" : "limited";
+  const reviewReadinessReason = isPreview
+    ? "Verified pre-release item; preview only, no final rating."
+    : hasCriticalEvidence
+      ? "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence."
+      : hasAudienceEvidence
+        ? "A source-backed audience average is available from " + primary.name + " with " + metadata.votes + " votes; independent critical coverage was insufficient for an editorial review."
+        : "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.";
   return {
     title:candidate.name,
     type:candidate.type,
@@ -255,10 +380,9 @@ export async function collectEvidence(candidate) {
     sourceUrl:primary.url,
     overview:primary.extract,
     sources,
-    // Catalog metadata, an encyclopedia entry and a promotional trailer support an informative profile,
-    // but do not establish episode-level or hands-on evidence for a scored critical review.
-    reviewReadiness: candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10) ? "preview" : Number(metadata.votes) >= 100 && Number(metadata.rating) > 0 ? "audience" : "limited",
-    reviewReadinessReason: candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10) ? "Verified pre-release item; preview only, no final rating." : Number(metadata.votes) >= 100 && Number(metadata.rating) > 0 ? "A source-backed audience average is available from " + primary.name + " with " + metadata.votes + " votes; this is not an independent VibeCritic score." : "Available evidence does not include a sufficiently supported audience rating (minimum 100 votes) or independent hands-on evidence.",
+    editorialReviewSources:editorialReviews.length,
+    reviewReadiness,
+    reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
     youtubeVideoTitle:youtubeTrailer.title,
     youtubeChannel:youtubeTrailer.channel,
