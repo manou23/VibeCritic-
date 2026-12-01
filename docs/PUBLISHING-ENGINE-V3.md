@@ -9,10 +9,10 @@ V3 is a clean, isolated publishing engine. It does not import V2 runtime modules
 4. Deduplicate reviews by publisher domain, extract substantive article text from structured article data or article/main paragraphs, and require at least two distinct trusted publishers with 500+ characters each before a scored editorial review is eligible.
 5. Record source coverage and publisher diversity in the evidence dossier. The writer must cite named publishers in the article body, compare their points of agreement/disagreement, and keep catalog facts, official statements, critic opinions, and VibeCritic synthesis separate.
 6. Validate identity, source domains, and evidence completeness.
-7. Generate one complete Arabic critical review using OpenAI only, without changing the configured writing provider.
-5. Validate length, score fields, pros/cons, verdict, and sources.
-6. Create a new Markdown file with exclusive-create semantics; never overwrite existing content.
-7. Verify the public article URL before marking the job published.
+8. Generate one complete Arabic critical review using OpenAI only, without changing the configured writing provider.
+9. Validate length, score fields, pros/cons, verdict, and sources.
+10. Create a new Markdown file with exclusive-create semantics; never overwrite existing content.
+11. Verify the public article URL before marking the job published.
 
 ## Reliability
 - A filesystem lock prevents overlapping local runs; GitHub Actions concurrency provides the hosted lock. A separate Cloudflare Cron Worker dispatches the workflow every 15 minutes; GitHub's daily schedule is only a backup.
