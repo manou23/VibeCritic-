@@ -23,21 +23,21 @@
     "mergeCommit": null,
     "mergedAt": null,
     "previewVerified": false,
-    "previewUrl": null,
+    "previewUrl": "https://74bedff6.vibecritic.pages.dev",
     "productionVerified": false,
     "productionUrl": "https://vibecritic.pages.dev",
-    "testsPassed": false,
-    "pullRequestChecks": "pending",
-    "qualityChecks": "pending",
-    "sitemap": "pending",
-    "cloudflarePages": "pending",
+    "testsPassed": true,
+    "pullRequestChecks": "passed",
+    "qualityChecks": "passed",
+    "sitemap": "passed",
+    "cloudflarePages": "preview-deployed",
     "workerBuild": "not-run-no-worker-files-changed",
     "canonicalAndRobots": "pending",
     "imageLinks": "pending-live-check",
     "videoPlaybackVerified": false,
     "videoNote": "تم اختيار مقاطع رسمية لـPalworld وSilent Hill 2 وThe End of Oak Street. لم يُختبر التشغيل الفعلي بعد؛ سيُفحص وجود مراجع الصور والفيديو في صفحات المعاينة والإنتاج، ولن يُسجل تشغيل الفيديو كنجاح دون اختبار المشغل.",
     "branch": "audit/editorial-batch-10-2026-12-01",
-    "notes": "الدفعة العاشرة تراجع 7 ملفات غير مسجلة سابقاً. أزيلت درجة GTA VI 6.0 غير المدعومة وأعيد تصنيف الصفحة limited؛ بقيت معاينة GTA VI preview مع وسم أرشيفي، وبقي الملف البحثي manual limited بلا درجة. حُدث Palworld مع إبقاء 6.6، وأعيدت معايرة Silent Hill 2 من 7.2 إلى 8.4 وThe End of Oak Street من 5.6 إلى 7.0 استناداً إلى مراجعات مستقلة ومؤشرات استقبال. بقي Apex 2026 عند 6.6. لا حذف عشوائياً، ولا تغييرات على V3 أو الإعلانات أو الأسرار. تحقق إضافي بعد مراجعة المصادر: صُحح Metacritic لـThe End of Oak Street إلى 69/100 من 50 مراجعة وتقييم المستخدمين 6.2/10 من 106 أصوات؛ بقي تاريخ الإصدار الدولي 12 أغسطس وفق Warner Bros. كما أزيل تكرار خاتمة معاينة GTA VI وأزيلت عبارة الدرجة المؤقتة لتظل preview بلا درجة."
+    "notes": "الدفعة العاشرة تراجع 7 ملفات غير مسجلة سابقاً. أزيلت درجة GTA VI 6.0 غير المدعومة وأعيد تصنيف الصفحة limited؛ بقيت معاينة GTA VI preview مع وسم أرشيفي، وبقي الملف البحثي manual limited بلا درجة. حُدث Palworld مع إبقاء 6.6، وأعيدت معايرة Silent Hill 2 من 7.2 إلى 8.4 وThe End of Oak Street من 5.6 إلى 7.0 استناداً إلى مراجعات مستقلة ومؤشرات استقبال. بقي Apex 2026 عند 6.6. لا حذف عشوائياً، ولا تغييرات على V3 أو الإعلانات أو الأسرار. تحقق إضافي بعد مراجعة المصادر: صُحح Metacritic لـThe End of Oak Street إلى 69/100 من 50 مراجعة وتقييم المستخدمين 6.2/10 من 106 أصوات؛ بقي تاريخ الإصدار الدولي 12 أغسطس وفق Warner Bros. كما أزيل تكرار خاتمة معاينة GTA VI وأزيلت عبارة الدرجة المؤقتة لتظل preview بلا درجة. تحديث سجل التقدم: حُدثت بصمات المحتوى للملفات الثلاثة التي صُححت بعد المراجعة (Palworld، معاينة GTA VI، وThe End of Oak Street). أُعيد ترتيب الدفعة التالية لتبدأ بتكرار Hades II غير المدعوم ثم Helldivers 2 ذي الدرجة غير المسندة. فحوص PR #239 الحالية نجحت، ونُشرت معاينة Cloudflare؛ لم تُفحص الصفحات الحية داخل المتصفح بعد."
   },
   "reviewed": [
     {
@@ -717,7 +717,7 @@
       "path": "src/content/reviews/game-grand-theft-auto-vi-gta6-2026.md",
       "reviewedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
-      "contentSha": "5f8884895966f23313832fcc5b64ee8a338e0aa2",
+      "contentSha": "9c754a28c74b1e32cd43a4014474af7fdc329415",
       "status": "archived-preview-crosslinked",
       "note": "حُفظت المعاينة كما هي من حيث طبيعتها، وأضيف تنبيه أرشيفي واضح بأنها سابقة للإطلاق مع روابط منفصلة لمعلومات ما بعد الإطلاق؛ بقيت preview بلا درجة."
     },
@@ -733,7 +733,7 @@
       "path": "src/content/reviews/game-palworld-718135.md",
       "reviewedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
-      "contentSha": "26e2a6f1acf09dadf893ebf9d5dd1be8ef7fe7d0",
+      "contentSha": "f1e037ae79580668ef5b6e45db87de805c6838fb",
       "status": "corrected-release-sources-analysis-and-media",
       "note": "صُحح تاريخ الإصدار الكامل وفق Steam مع توضيح تاريخ الوصول المبكر، وأضيفت بيانات Metacritic 78/15 وتقييم المستخدمين وSteam، ومراجعات Game8 وIGN Deutschland، وفيديو 1.0 الرسمي. بقيت درجة VibeCritic 6.6 ومحاورها دون تغيير."
     },
@@ -749,7 +749,7 @@
       "path": "src/content/reviews/movie-the-end-of-oak-street-1101383.md",
       "reviewedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
-      "contentSha": "6b62e269ccd61fb03bd6723f858007b41ce598f3",
+      "contentSha": "8c698a914a0ee7944e5c2c945da7dec3d6c57ce8",
       "status": "research-review-rebuilt-score-recalibrated",
       "note": "استُبدل النص العام بقراءة متوازنة مدعومة بـRotten Tomatoes 86%/351 وMetacritic 69/52 ومؤشرات الجمهور، وأضيف إعلان Warner Bros الدولي. عُدلت الدرجة غير المسندة من 5.6 إلى 7.0 وفق المحاور 7.2/7.4/6.5/6.8؛ لا ادعاء بمشاهدة مباشرة. حُفظ رابط IMAX الرسمي الموثق للفيديو، وأُعيد backdrop إلى صورة TMDB الأصلية الموثقة بدلاً من مسار مشاركة غير متحقق، وأضيفت مراجعة Associated Press."
     },
@@ -787,6 +787,8 @@
     "summary": "Rechecked the official AdSense Program Policies (last updated August 4, 2026), Google Publisher Policies, Google Search Essentials, helpful-content guidance, and consent requirements on 2026-11-24. Confirmed restrictions on copyright infringement, misrepresentation, deceptive navigation, and ads on non-content pages. Google's Search guidance warns against scaled content made mainly for rankings, including automated or AI-produced pages that add little value; it explicitly states there is no preferred word count. A Google-certified CMP integrated with IAB TCF is required for personalized ads to users in the EEA, UK, and Switzerland. This is a compliance review, not an AdSense approval prediction."
   },
   "nextBatch": [
+    "src/content/reviews/game-hades-ii-891238.md",
+    "src/content/reviews/game-helldivers-2-976564.md",
     "src/content/reviews/series-black-doves-season-2-2026.md",
     "src/content/reviews/game-journey-vibecritic-manual.md",
     "src/content/reviews/movie-shoplifters-vibecritic-manual.md",
