@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import ReviewCard from '../../components/ReviewCard.astro';
 import { getCollection } from 'astro:content';
 import { TYPE_LABEL, TYPE_PLURAL, type ReviewType, url, optimizeImage } from '../../consts';
+import '../../styles/category-editorial.css';
 export function getStaticPaths(){return ['game','movie','series'].map(type=>({params:{type}}));}
 const type=Astro.params.type as ReviewType;
 const all=await getCollection('reviews',({data})=>data.type===type);
@@ -15,10 +16,22 @@ const platforms=[...new Set(reviews.flatMap(review=>review.data.platforms||[]))]
 const copy={game:{en:'GAMES & INTERACTIVE',title:'اكتشف عالم الألعاب',desc:'إصدارات جديدة، تجارب تستحق وقتك، ومراجعات تساعدك تختار لعبتك القادمة.'},series:{en:'SERIES & TV',title:'اكتشف عالم المسلسلات',desc:'تابع أحدث المسلسلات، الأعمال الرائجة، والمراجعات قبل أن تبدأ المشاهدة.'},movie:{en:'MOVIES & CINEMA',title:'اكتشف عالم الأفلام',desc:'أحدث الأفلام، اختيارات السهرة، ومراجعات صريحة بلا حرق.'}}[type];
 ---
 <Base title={TYPE_PLURAL[type]} description={copy.desc} image={optimizeImage(featured?.data.backdrop || featured?.data.poster, 'backdrop')} noindex={reviews.length === 0}>
-<section class="wrap category-discovery">
+<section class={`wrap category-discovery category-discovery--${type}`}>
  {featured?.data.backdrop&&<img src={optimizeImage(featured.data.backdrop, 'backdrop')} alt="" class="category-backdrop" loading="eager" fetchpriority="high" decoding="async"/>}
  <div class="category-overlay"></div>
- <div class="category-discovery-copy"><p class="catalog-eyebrow">{copy.en}</p><h1>{copy.title}</h1><p>{copy.desc}</p><div class="category-stat"><strong>{reviews.length}</strong><span>مراجعة منشورة في {TYPE_PLURAL[type]}</span></div></div>
+ <div class="category-discovery-copy">
+  <p class="catalog-eyebrow"><span class="category-edition-mark">VC / 0{type==='game'?'1':type==='movie'?'2':'3'}</span>{copy.en}</p>
+  <h1>{copy.title}</h1><p>{copy.desc}</p>
+  <div class="category-stat"><strong>{reviews.length.toLocaleString('ar')}</strong><span>مراجعة منشورة في {TYPE_PLURAL[type]}</span></div>
+  <span class="category-discovery-note">اختيارات محررة. تقييمات واضحة. بلا ضجيج.</span>
+ </div>
+ {featured&&<a class="category-featured-work" href={url(`reviews/${featured.id}/`)} aria-label={`أبرز مراجعة: ${featured.data.title}`}>
+  <span class="category-featured-kicker">اختيار VIBECRITIC <i></i></span>
+  {featured.data.poster&&<img class="category-featured-poster" src={optimizeImage(featured.data.poster)} alt={featured.data.title} loading="eager" decoding="async"/>}
+  <span class="category-featured-copy"><small>أحدث مراجعة في القسم</small><strong>{featured.data.title}</strong><span>{featured.data.headline}</span></span>
+  {featured.data.reviewMode==='review'&&<span class="category-featured-score">{featured.data.score.toFixed(1)}<small>/10</small></span>}
+ </a>}
+ <span class="category-hero-index" aria-hidden="true">V / C</span>
 </section>
 <section class="wrap catalog-section">
  <div class="catalog-heading"><div><p class="catalog-eyebrow">LATEST REVIEWS</p><h2>مكتبة {TYPE_PLURAL[type]}</h2><p>ابحث وصفِّ النتائج ورتّبها حسب ما يهمك</p></div><span class="catalog-total" id="category-result-count" aria-live="polite">{reviews.length} مراجعة</span></div>
