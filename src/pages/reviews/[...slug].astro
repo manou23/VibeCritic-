@@ -37,7 +37,7 @@ const typeLabel = TYPE_LABEL[d.type];
 const isPreview = d.reviewMode === 'preview';
 const isLimited = d.reviewMode === 'limited';
 const isAudience = d.reviewMode === 'audience';
-const isResearchBased = /^(game|movie|series):\\d+$/.test(d.sourceId || '');
+const isResearchBased = /^(game|movie|series):\d+$/.test(d.sourceId || '');
 const isGtaLaunchReading = isLimited && d.sourceId === 'manual-game-gta-vi-2026';
 const hasFinalRating = !isPreview && !isLimited && !isAudience;
 const hasExternalRatings = Number.isFinite(d.criticApproval) || Number.isFinite(d.audienceApproval);
