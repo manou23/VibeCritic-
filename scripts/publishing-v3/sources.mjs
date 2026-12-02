@@ -385,12 +385,24 @@ export async function collectEvidence(candidate) {
     metadata = { homepage:data.website || "", releaseDate:data.released || "", genres:(data.genres||[]).map(x=>x.name), platforms:(data.platforms||[]).map(x=>x.platform?.name).filter(Boolean), developers:(data.developers||[]).map(x=>x.name), publishers:(data.publishers||[]).map(x=>x.name), tags:(data.tags||[]).slice(0,12).map(x=>x.name), metacritic:data.metacritic||null, esrbRating:data.esrb_rating?.name||"", playtime:data.playtime||null, rating:data.rating||null, ratingScale:5, votes:data.ratings_count||0, poster:data.background_image||"" };
   } else {
     const kind = candidate.type === "series" ? "tv" : "movie";
-    const [data,credits] = await Promise.all([
+    const [data,credits,externalIds,keywordData,watchData] = await Promise.all([
       get(tmdb(kind + "/" + candidate.id)),
-      get(tmdb(kind + "/" + candidate.id + "/credits")).catch(()=>({cast:[],crew:[]}))
+      get(tmdb(kind + "/" + candidate.id + "/credits")).catch(()=>({cast:[],crew:[]})),
+      get(tmdb(kind + "/" + candidate.id + "/external_ids")).catch(()=>({})),
+      get(tmdb(kind + "/" + candidate.id + "/keywords")).catch(()=>({keywords:[],results:[]})),
+      get(tmdb(kind + "/" + candidate.id + "/watch/providers")).catch(()=>({results:{}}))
     ]);
+    const keywordItems = keywordData.keywords || keywordData.results || [];
+    const watchCountry = watchData.results?.DZ || watchData.results?.US || null;
+    const watchProviders = watchCountry ? {
+      country:watchData.results?.DZ ? "DZ" : "US",
+      link:watchCountry.link || "",
+      flatrate:(watchCountry.flatrate||[]).map(x=>x.provider_name),
+      rent:(watchCountry.rent||[]).map(x=>x.provider_name),
+      buy:(watchCountry.buy||[]).map(x=>x.provider_name)
+    } : null;
     primary = { name:"TMDB", url:"https://www.themoviedb.org/" + kind + "/" + candidate.id, extract:clean(data.overview) };
-    metadata = { homepage:data.homepage || "", releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:(credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).slice(0,10).map(x=>x.name), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
+    metadata = { homepage:data.homepage || "", tagline:data.tagline || "", budget:data.budget || null, revenue:data.revenue || null, keywords:keywordItems.slice(0,20).map(x=>x.name).filter(Boolean), watchProviders, externalIds, releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:(credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).slice(0,10).map(x=>x.name), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
@@ -400,10 +412,54 @@ export async function collectEvidence(candidate) {
     fetchOfficialSource(metadata.homepage)
   ]);
   const editorialReviews = reviewResearch.sources;
+  const supplementalSources = [];
+  if (candidate.type !== "game" && metadata.externalIds?.imdb_id && env.OMDB_API_KEY) {
+    try {
+      const omdbUrl = "https://www.omdbapi.com/?i=" + encodeURIComponent(metadata.externalIds.imdb_id) + "&apikey=" + encodeURIComponent(env.OMDB_API_KEY);
+      const omdb = await get(omdbUrl);
+      if (omdb.Response !== "False") {
+        metadata.externalRatings = (omdb.Ratings || []).filter(x=>["Rotten Tomatoes","Metacritic","Internet Movie Database"].includes(x.Source)).map(x=>({source:x.Source,value:x.Value}));
+        metadata.omdbAwards = omdb.Awards || "";
+        metadata.omdbBoxOffice = omdb.BoxOffice || "";
+        metadata.omdbRated = omdb.Rated || "";
+        supplementalSources.push({
+          name:"OMDb",
+          url:"https://www.omdbapi.com/",
+          extract:clean([
+            "IMDb ID: "+metadata.externalIds.imdb_id,
+            "External ratings: "+metadata.externalRatings.map(x=>x.source+" "+x.value).join("; "),
+            "Awards: "+metadata.omdbAwards,
+            "Box office: "+metadata.omdbBoxOffice,
+            "Content rating: "+metadata.omdbRated
+          ].join(". ")),
+          kind:"catalog-metadata"
+        });
+      }
+    } catch { /* OMDb is optional; never block the existing TMDB research path. */ }
+  }
+  if (candidate.type !== "game") {
+    supplementalSources.push({
+      name:"TMDB supplemental metadata",
+      url:primary.url,
+      extract:clean([
+        "Tagline: "+metadata.tagline,
+        "Budget: "+(metadata.budget ?? "not supplied"),
+        "Revenue: "+(metadata.revenue ?? "not supplied"),
+        "Keywords: "+(metadata.keywords||[]).join(", "),
+        "Watch providers ("+(metadata.watchProviders?.country||"unavailable")+"): "+[
+          ...(metadata.watchProviders?.flatrate||[]),
+          ...(metadata.watchProviders?.rent||[]),
+          ...(metadata.watchProviders?.buy||[])
+        ].join(", ")
+      ].join(". ")),
+      kind:"catalog-metadata"
+    });
+  }
   const sources = [
     { ...primary, kind:"catalog-metadata" },
     { ...independent, kind:"encyclopedia" },
     ...(officialSource ? [officialSource] : []),
+    ...supplementalSources,
     ...editorialReviews,
     { name:"YouTube — "+youtubeTrailer.channel, url:"https://www.youtube.com/watch?v="+youtubeTrailer.id, extract:"Verified public, embeddable promotional trailer: "+youtubeTrailer.title, kind:"promotional" }
   ];
