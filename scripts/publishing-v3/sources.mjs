@@ -134,7 +134,7 @@ async function resolveAggregatorDestination(html, articleUrl) {
 
   // Google News has used both /rss/articles/ and /articles/ paths. Following
   // both forms can expose a normal publisher redirect without guessing a host.
-  const articleId = parsed.pathname.match(/\\/(?:rss\\/)?articles\\/([^/]+)/)?.[1];
+  const articleId = parsed.pathname.match(/\/(?:rss\/)?articles\/([^/]+)/)?.[1];
   if (articleId) {
     for (const path of ["/articles/","/rss/articles/"]) {
       try {
