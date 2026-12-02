@@ -185,9 +185,17 @@ async function collectIndependentReviews(title,type) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
       fetchDiagnostics.attempted++;
       try {
-        let response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+        // RSS feeds often expose the original publisher URL separately from
+        // the Google/Bing aggregator link. Prefer that trusted URL directly.
+        const directPublisherUrl = isTrustedReviewUrl(item.publisherUrl) ? item.publisherUrl : "";
+        const initialUrl = directPublisherUrl || (isTrustedReviewUrl(item.link) ? item.link : item.link);
+        let response = await fetch(initialUrl,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+        if (!response.ok && directPublisherUrl && initialUrl !== item.link) {
+          fetchDiagnostics.httpErrors++;
+          response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+        }
         if (!response.ok) { fetchDiagnostics.httpErrors++; return null; }
-        let finalUrl = response.url || item.link;
+        let finalUrl = response.url || initialUrl;
         if (!isTrustedReviewUrl(finalUrl)) {
           let host = "";
           try { host = new URL(finalUrl).hostname.toLowerCase(); } catch {}
