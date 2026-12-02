@@ -11,6 +11,12 @@ const reviews = defineCollection({
     visualsScore: z.number().min(0).max(10).optional(),
     soundScore: z.number().min(0).max(10).optional(),
     pacingScore: z.number().min(0).max(10).optional(),
+    scoreEvidence: z.object({
+      story: z.array(z.object({ quote: z.string(), sourceUrl: z.url() })).default([]),
+      visuals: z.array(z.object({ quote: z.string(), sourceUrl: z.url() })).default([]),
+      sound: z.array(z.object({ quote: z.string(), sourceUrl: z.url() })).default([]),
+      pacing: z.array(z.object({ quote: z.string(), sourceUrl: z.url() })).default([]),
+    }).optional(),
     platforms: z.array(z.string()).default([]),
     gameStores: z.array(z.object({ name: z.string(), url: z.url().optional() })).default([]),
     headline: z.string(),

@@ -117,11 +117,18 @@ assert.ok(publishedIdentityKeys("series","series:279246","The Remarried Empress"
 assert.ok(publishedIdentityKeys("game","manual-assisted-game-death-stranding-2-2025-manual-assisted","Death Stranding 2: On the Beach","2025-06-26",["891532"]).includes("game:891532"));
 assert.ok(publishedIdentityKeys("game","manual-assisted-game-death-stranding-2-2025-manual-assisted","Death Stranding 2: On the Beach","2025-06-26").includes("work:game:deathstranding2onthebeach:2025-06-26"));
 const body = ["## تحليل السرد والبناء\n\nيعرض IGN وGameSpot قراءتين نقديتين مستقلتين لهذا العمل. "+("تحليل نقدي مفصل يشرح البناء الفني والسردي ويوازن بين نقاط القوة والقيود في هذا القسم. ").repeat(45),"## قراءة العناصر الفنية\n\n"+("تفصيل نقدي يربط الخيارات الفنية بالأثر الدرامي ويشرح حدود الأدلة المتاحة للقارئ. ").repeat(45),"## الإيقاع والحكم النهائي\n\n"+("تقييم متوازن يوضح عناصر النجاح ومواطن القصور دون تكرار أو ادعاء تجربة مباشرة. ").repeat(45)].join("\n\n");
+const reviewExtract = "The story and character writing are compelling, with layered motivations and a clear emotional arc. The cinematography and visual effects are impressive, creating a distinctive and coherent visual style. The soundtrack and sound design are memorable, while the audio mix remains clear throughout. The pacing becomes uneven in the final act, where several scenes linger longer than needed. " + "The independent critic also discusses how these choices shape the complete experience, comparing individual scenes and explaining the effect on the audience. ".repeat(3);
 const criticalSources = [
-  {kind:"independent-review",name:"IGN",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
-  {kind:"independent-review",name:"GameSpot",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(600)}
+  {kind:"independent-review",name:"IGN",url:"https://www.ign.com/articles/a-review",extract:reviewExtract},
+  {kind:"independent-review",name:"GameSpot",url:"https://www.gamespot.com/reviews/a-review",extract:reviewExtract}
 ];
-const article = { title:"x", sourceId:"game:42", type:"game", body, verdict:"حكم نقدي", pros:["a","b","c"], cons:["a","b"], scores:{story:7,visuals:7,sound:7,pacing:7}, score:7, sources:[...evidence.sources,...criticalSources], youtubeVideoId:"AbCdEfGhI_1", youtubeVideoTitle:"Official Test Trailer" };
+const scoreEvidence = {
+  story:[{sourceUrl:criticalSources[0].url,quote:"The story and character writing are compelling, with layered motivations and a clear emotional arc."}],
+  visuals:[{sourceUrl:criticalSources[0].url,quote:"The cinematography and visual effects are impressive, creating a distinctive and coherent visual style."}],
+  sound:[{sourceUrl:criticalSources[0].url,quote:"The soundtrack and sound design are memorable, while the audio mix remains clear throughout."}],
+  pacing:[{sourceUrl:criticalSources[0].url,quote:"The pacing becomes uneven in the final act, where several scenes linger longer than needed."}]
+};
+const article = { title:"x", sourceId:"game:42", type:"game", body, verdict:"حكم نقدي", pros:["a","b","c"], cons:["a","b"], scores:{story:7,visuals:7,sound:7,pacing:7}, scoreEvidence, score:7, sources:[...evidence.sources,...criticalSources], youtubeVideoId:"AbCdEfGhI_1", youtubeVideoTitle:"Official Test Trailer" };
 assert.ok(validateArticle(article).words >= 650);
 const targetedGameFeeds = buildReviewSearchFeeds("Dispatch","game");
 assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:ign.com")));
@@ -223,6 +230,9 @@ assert.match(renderedPreview,/^storyScore: 7.00$/m);
 assert.match(renderedPreview,/^visualsScore: 7.00$/m);
 assert.match(renderedPreview,/^soundScore: 7.00$/m);
 assert.match(renderedPreview,/^pacingScore: 7.00$/m);
+assert.match(renderedPreview,/^scoreEvidence: \{/m);
+assert.ok(renderedPreview.includes(scoreEvidence.story[0].quote));
+assert.ok(renderedPreview.includes(scoreEvidence.sound[0].sourceUrl));
 await assert.rejects(publishArticle(article,reviewRoot), error=>error.code==="EEXIST");
 const nested = await withRunLock(async () => withRunLock(async () => "should-not-run", lock), lock);
 assert.equal(nested.skipped, true);
