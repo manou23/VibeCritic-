@@ -417,11 +417,7 @@ export function sourceTitleMatchesWorkTitle(workTitle, sourceTitle, type = "movi
   const sourceWords = normalizeWords(sourceTitle);
   if (!work.length || !sourceWords.length || !work.every(word => sourceWords.includes(word))) return false;
   if (work.length === 1) {
-    const escaped = String(workTitle).replace(/[.*+?^${}()|[\\]\\\\]/g,"\\\\function normalizeWords(value) {
-  return clean(value).toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").split(/[^a-z0-9]+/).filter(word=>word.length>2);
-}");
-    const exactToken = new RegExp("(^|[^a-z0-9])" + escaped.toLowerCase() + "([^a-z0-9]|$)","i");
-    if (!exactToken.test(source)) return false;
+    // normalizeWords already enforces whole-token matching for this one-word title.
     const beforeColon = source.split(":")[0].trim();
     const prefixWords = normalizeWords(beforeColon);
     if (source.includes(":") && prefixWords.some(word => word !== work[0])) return false;
