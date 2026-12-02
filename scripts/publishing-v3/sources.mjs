@@ -34,7 +34,7 @@ function extractTrustedReviewUrl(html,baseUrl) {
     /<meta[^>]+http-equiv=["']refresh["'][^>]+content=["'][^"']*url=([^"']+)["']/gi
   ]) for (const match of source.matchAll(pattern)) add(match[1]);
   if (candidates.length) return candidates[0];
-  for (const match of source.matchAll(/href=["'](https:\\/\\/[^"'<> ]+)["']/gi)) {
+  for (const match of source.matchAll(/href=["'](https:[^"'<> ]+)["']/gi)) {
     add(match[1]);
     if (candidates.length) return candidates[0];
   }
