@@ -429,7 +429,7 @@ async function findOfficialYoutubeTrailer(title,type) {
     const channel = video.snippet?.channelTitle || candidate.snippet.channelTitle || "";
     if (/fan.?made|concept trailer|reaction|review|parody|trailer breakdown|gameplay walkthrough|compilation|edit/i.test(videoTitle)) return null;
     if (!/\b(trailer|teaser)\b/i.test(videoTitle)) return null;
-    if (!/\bofficial\b/i.test(videoTitle + " " + channel) && !trustedChannel.test(channel)) return null;
+    if (!isTrustedOfficialTrailerChannel(channel)) return null;
     const words = normalizeWords(videoTitle);
     const overlap = tokens.filter(token=>words.includes(token)).length;
     if (!overlap || overlap < Math.min(2,tokens.length)) return null;
@@ -438,7 +438,7 @@ async function findOfficialYoutubeTrailer(title,type) {
       title:videoTitle,
       channel,
       publishedAt:video.snippet?.publishedAt || "",
-      score:overlap + (trustedChannel.test(channel)?3:0) + (/\bofficial\b/i.test(videoTitle + " " + channel)?2:0) + (/\btrailer\b/i.test(videoTitle)?1:0)
+      score:overlap + 4 + (/\btrailer\b/i.test(videoTitle)?1:0)
     };
   }).filter(Boolean).sort((a,b)=>b.score-a.score || String(b.publishedAt).localeCompare(String(a.publishedAt)));
   if (!ranked.length) throw new Error("No verified official YouTube trailer found for " + title);
