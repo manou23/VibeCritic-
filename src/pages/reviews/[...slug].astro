@@ -37,6 +37,7 @@ const typeLabel = TYPE_LABEL[d.type];
 const isPreview = d.reviewMode === 'preview';
 const isLimited = d.reviewMode === 'limited';
 const isAudience = d.reviewMode === 'audience';
+const isResearchBased = /^(game|movie|series):\\d+$/.test(d.sourceId || '');
 const isGtaLaunchReading = isLimited && d.sourceId === 'manual-game-gta-vi-2026';
 const hasFinalRating = !isPreview && !isLimited && !isAudience;
 const hasExternalRatings = Number.isFinite(d.criticApproval) || Number.isFinite(d.audienceApproval);
@@ -138,6 +139,7 @@ const reviewStructuredData = {
         {youtubeVideoId && <p class="article-video-fallback"><a href={`https://www.youtube.com/watch?v=${youtubeVideoId}`} target="_blank" rel="noopener noreferrer">إذا لم يعمل المشغل، شاهد الفيديو مباشرة على YouTube ↗</a></p>}
         <p class="article-video-note">{youtubeVideoId ? 'لن يتم تحميل مشغل YouTube أو الاتصال به إلا عند النقر على التشغيل.' : 'يبدأ تحميل الفيديو عند تشغيله فقط.'}</p>
       </section>}
+      {isResearchBased && <aside class="article-research-note" role="note">هذه قراءة تحريرية بحثية تستند إلى مصادر نقدية وبيانات منشورة، وليست ادعاءً بتجربة مشاهدة أو لعب شخصية.</aside>}
       <section class="article-summary">
         <p class="eyebrow">عن العمل</p>
         <p>{d.summary}</p>
@@ -297,3 +299,4 @@ document.querySelectorAll<HTMLElement>('[data-youtube-facade]').forEach((facade)
   @media(max-width:560px){.related-reviews{margin:1.8rem 0;border-radius:16px}.related-reviews-grid{grid-template-columns:1fr;gap:.65rem}.related-review-card{grid-template-columns:76px minmax(0,1fr);padding:.6rem}.related-review-copy>p{-webkit-line-clamp:2}}
   @media(prefers-reduced-motion:reduce){.related-review-card{transition:none}.related-review-card:hover{transform:none}}
 </style>
+\n<style>\n.article-research-note{margin:1rem 0;padding:.85rem 1rem;border-inline-start:3px solid var(--accent,#7655d6);border-radius:.65rem;background:var(--surface-muted,rgba(127,127,127,.08));color:var(--text-secondary,inherit);font-size:.92rem;line-height:1.7}\n</style>\n
