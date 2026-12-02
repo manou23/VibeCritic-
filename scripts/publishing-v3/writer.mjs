@@ -4,6 +4,7 @@ import { validateArticle } from "./core.mjs";
 import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rubric.mjs";
 import { validateEditorialCopy } from "./editorial-quality.mjs";
 import { lintArticle } from "./quality-lint.mjs";
+import { buildV3EditorialDesk, formatV3EditorialDeskContext } from "./editorial-desk.mjs";
 
 export function normalizeFinalRating(text, score) {
   const canonical = Number(score).toFixed(1) + "/10";
@@ -131,7 +132,8 @@ export function buildPrompt(evidence) {
     "بيانات الفيديو الرسمية الموثقة: " + JSON.stringify({youtubeVideoId:evidence.youtubeVideoId,youtubeVideoTitle:evidence.youtubeVideoTitle,youtubeChannel:evidence.youtubeChannel}),
     "الأدلة والمصادر: " + JSON.stringify(evidence)
   ]).join("\n\n");
-  return prompt;
+  const editorialDesk = buildV3EditorialDesk(evidence);
+  return prompt + "\n\n" + formatV3EditorialDeskContext(editorialDesk);
 }
 export async function writeArticle(evidence) {
   const today = new Date().toISOString().slice(0,10);
