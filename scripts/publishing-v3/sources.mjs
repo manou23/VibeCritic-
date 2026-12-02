@@ -15,6 +15,31 @@ export function isTrustedReviewUrl(value) {
     return TRUSTED_REVIEW_DOMAINS.some(domain => host === domain || host.endsWith("." + domain));
   } catch { return false; }
 }
+function extractTrustedReviewUrl(html,baseUrl) {
+  const source = String(html || "");
+  const candidates = [];
+  const add = value => {
+    if (!value) return;
+    let decoded = decodeHtml(value).replace(/\\u0026/g,"&").trim();
+    try { decoded = decodeURIComponent(decoded); } catch {}
+    try {
+      const url = new URL(decoded,baseUrl);
+      if (url.protocol === "https:" && isTrustedReviewUrl(url.href) && url.pathname.length > 1) candidates.push(url.href);
+    } catch {}
+  };
+  for (const pattern of [
+    /data-n-au=["']([^"']+)["']/gi,
+    /<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/gi,
+    /<meta[^>]+property=["']og:url["'][^>]+content=["']([^"']+)["']/gi,
+    /<meta[^>]+http-equiv=["']refresh["'][^>]+content=["'][^"']*url=([^"']+)["']/gi
+  ]) for (const match of source.matchAll(pattern)) add(match[1]);
+  if (candidates.length) return candidates[0];
+  for (const match of source.matchAll(/href=["'](https:\\/\\/[^"'<> ]+)["']/gi)) {
+    add(match[1]);
+    if (candidates.length) return candidates[0];
+  }
+  return "";
+}
 function decodeHtml(value) {
   return String(value || "")
     .replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
@@ -135,22 +160,34 @@ async function collectIndependentReviews(title,type) {
   }).slice(0,32);
 
   const fetched = [];
-  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,fetchExceptions:0,finalHosts:[]};
+  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
   for (let index=0; index<candidates.length; index+=8) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
       fetchDiagnostics.attempted++;
       try {
-        const response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+        let response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
         if (!response.ok) { fetchDiagnostics.httpErrors++; return null; }
-        if (!response.url) { fetchDiagnostics.untrustedFinalUrl++; return null; }
-        let finalHost = "";
-        try { finalHost = new URL(response.url).hostname.toLowerCase().replace(/^www\\./,""); } catch {}
-        if (finalHost && fetchDiagnostics.finalHosts.length < 12 && !fetchDiagnostics.finalHosts.includes(finalHost)) fetchDiagnostics.finalHosts.push(finalHost);
-        if (!isTrustedReviewUrl(response.url)) { fetchDiagnostics.untrustedFinalUrl++; return null; }
+        let finalUrl = response.url || item.link;
+        if (!isTrustedReviewUrl(finalUrl)) {
+          let host = "";
+          try { host = new URL(finalUrl).hostname.toLowerCase(); } catch {}
+          if (["news.google.com","www.bing.com","bing.com"].includes(host)) {
+            const aggregatorHtml = await response.text();
+            const publisherUrl = extractTrustedReviewUrl(aggregatorHtml,finalUrl);
+            if (!publisherUrl) { fetchDiagnostics.resolutionFailed++; return null; }
+            response = await fetch(publisherUrl,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+            if (!response.ok) { fetchDiagnostics.httpErrors++; return null; }
+            finalUrl = response.url || publisherUrl;
+            fetchDiagnostics.aggregatorResolved++;
+          }
+        }
+        if (!isTrustedReviewUrl(finalUrl)) { fetchDiagnostics.untrustedFinalUrl++; return null; }
+        const finalHost = new URL(finalUrl).hostname.toLowerCase().replace(/^www\\./,"");
+        if (fetchDiagnostics.finalHosts.length < 12 && !fetchDiagnostics.finalHosts.includes(finalHost)) fetchDiagnostics.finalHosts.push(finalHost);
         const html = await response.text();
         const extract = articleStructuredText(html);
         if (extract.length < 500) { fetchDiagnostics.shortOrEmptyArticle++; return null; }
-        return {name:item.publisher || finalHost,title:item.title,url:response.url,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
+        return {name:item.publisher || finalHost,title:item.title,url:finalUrl,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
       } catch (error) {
         fetchDiagnostics.fetchExceptions++;
         return null;
