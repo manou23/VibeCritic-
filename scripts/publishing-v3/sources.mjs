@@ -1,5 +1,6 @@
 import { isRelevantReviewCandidate } from "./review-source-relevance.mjs";
-import { isReviewTextAboutWork } from "./review-source-identity.mjs";
+import { isReviewTextAboutWork, isEncyclopediaTextAboutWork } from "./review-source-identity.mjs";
+import { isTrustedOfficialTrailerChannel } from "./official-trailer-channel.mjs";
 import fs from "node:fs/promises";
 const ROOT = "src/content/reviews";
 const env = process.env;
@@ -112,6 +113,44 @@ async function resolveGoogleNewsDestination(html,articleUrl) {
     const destination = decoded?.[1];
     return typeof destination==="string" && isTrustedReviewUrl(destination) ? destination : "";
   } catch { return ""; }
+}
+async function resolveAggregatorDestination(html, articleUrl) {
+  const direct = extractTrustedReviewUrl(html,articleUrl);
+  if (direct) return {url:direct,method:"embedded-publisher-url"};
+  let google = "";
+  try { google = await resolveGoogleNewsDestination(html,articleUrl); } catch {}
+  if (google) return {url:google,method:"google-news-batchexecute"};
+  let parsed;
+  try { parsed = new URL(articleUrl); } catch { return {url:"",method:"unresolved"}; }
+
+  // Bing commonly carries the publisher destination in a URL query parameter.
+  for (const key of ["url","u","target","redirect","r"]) {
+    const value = parsed.searchParams.get(key);
+    if (!value) continue;
+    try {
+      const candidate = new URL(value,articleUrl).href;
+      if (isTrustedReviewArticleUrl(candidate)) return {url:candidate,method:"aggregator-query-parameter"};
+    } catch {}
+  }
+
+  // Google News has used both /rss/articles/ and /articles/ paths. Following
+  // both forms can expose a normal publisher redirect without guessing a host.
+  const articleId = parsed.pathname.match(/\/(?:rss\/)?articles\/([^/]+)/)?.[1];
+  if (articleId) {
+    for (const path of ["/articles/","/rss/articles/"]) {
+      try {
+        const response = await fetch("https://news.google.com"+path+articleId,{
+          redirect:"follow",
+          headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},
+          signal:AbortSignal.timeout(12000)
+        });
+        if (response.ok && response.url && isTrustedReviewArticleUrl(response.url)) {
+          return {url:response.url,method:"google-news-redirect"};
+        }
+      } catch {}
+    }
+  }
+  return {url:"",method:"unresolved"};
 }
 function decodeHtml(value) {
   return String(value || "")
@@ -250,7 +289,7 @@ async function collectIndependentReviews(title,type) {
   }).slice(0,48);
 
   const fetched = [];
-  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,titleMismatch:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
+  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,titleMismatch:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,resolutionMethods:{},finalHosts:[]};
   for (let index=0; index<candidates.length; index+=8) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
       fetchDiagnostics.attempted++;
@@ -363,7 +402,7 @@ export async function isPublishedCandidate(candidate, { excludeFile = "" } = {})
   const used = await publishedKeys(excludeFile);
   return publishedIdentityKeys(candidate?.type,candidate?.id,candidate?.name,candidate?.date).some(key=>used.has(key));
 }
-async function wikiEvidence(title) {
+async function wikiEvidence(title, type, identityHints = []) {
   const search = await get("https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srsearch=" + encodeURIComponent(title) + "&srlimit=5");
   const normalize = value => clean(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
   const target = normalize(title);
@@ -379,6 +418,9 @@ async function wikiEvidence(title) {
     if (fullExtract.length > extract.length) extract = fullExtract;
   } catch { /* Keep the verified summary extract when the full article endpoint is unavailable. */ }
   if (extract.length < 100) throw new Error("Independent source is too thin after full lead-section fallback");
+  if (!isEncyclopediaTextAboutWork(extract,title,type,identityHints)) {
+    throw new Error("Wikipedia page title matched, but its text does not identify the requested " + type + ": " + title);
+  }
   let receptionExtract = "";
   try {
     const sections = await get("https://en.wikipedia.org/w/api.php?action=parse&prop=sections&format=json&page=" + encodeURIComponent(hit.title));
@@ -418,7 +460,6 @@ async function findOfficialYoutubeTrailer(title,type) {
   const ids = candidates.map(item=>item.id.videoId).join(",");
   const details = await get("https://www.googleapis.com/youtube/v3/videos?" + new URLSearchParams({part:"snippet,status",id:ids,key}));
   const byId = new Map((details.items || []).map(item=>[item.id,item]));
-  const trustedChannel = /official|pictures|studios|films|hbo|netflix|prime video|disney|warner|paramount|sony|universal|20th century|lionsgate|bandai|capcom|nintendo|playstation|xbox|ubisoft|electronic arts|ea games|rockstar|bethesda|square enix|konami|sega|riot games|blizzard|activision|cd projekt|fromsoftware/i;
   const tokens = [...new Set(normalizeWords(title))];
   const ranked = candidates.map(candidate=>{
     const video = byId.get(candidate.id.videoId);
@@ -427,7 +468,7 @@ async function findOfficialYoutubeTrailer(title,type) {
     const channel = video.snippet?.channelTitle || candidate.snippet.channelTitle || "";
     if (/fan.?made|concept trailer|reaction|review|parody|trailer breakdown|gameplay walkthrough|compilation|edit/i.test(videoTitle)) return null;
     if (!/\b(trailer|teaser)\b/i.test(videoTitle)) return null;
-    if (!/\bofficial\b/i.test(videoTitle + " " + channel) && !trustedChannel.test(channel)) return null;
+    if (!isTrustedOfficialTrailerChannel(channel)) return null;
     const words = normalizeWords(videoTitle);
     const overlap = tokens.filter(token=>words.includes(token)).length;
     if (!overlap || overlap < Math.min(2,tokens.length)) return null;
@@ -436,7 +477,7 @@ async function findOfficialYoutubeTrailer(title,type) {
       title:videoTitle,
       channel,
       publishedAt:video.snippet?.publishedAt || "",
-      score:overlap + (trustedChannel.test(channel)?3:0) + (/\bofficial\b/i.test(videoTitle + " " + channel)?2:0) + (/\btrailer\b/i.test(videoTitle)?1:0)
+      score:overlap + 3 + (/\btrailer\b/i.test(videoTitle)?1:0)
     };
   }).filter(Boolean).sort((a,b)=>b.score-a.score || String(b.publishedAt).localeCompare(String(a.publishedAt)));
   if (!ranked.length) throw new Error("No verified official YouTube trailer found for " + title);
@@ -602,7 +643,7 @@ export async function collectEvidence(candidate) {
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
-    wikiEvidence(candidate.name),
+    wikiEvidence(candidate.name,candidate.type,[...(metadata.cast || []),...(metadata.crew || []),...(metadata.productionCompanies || []),...(metadata.networks || [])]).catch(()=>null),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
     collectIndependentReviews(candidate.name,candidate.type),
     fetchOfficialSource(metadata.homepage)
@@ -636,8 +677,8 @@ export async function collectEvidence(candidate) {
   }
   const sources = [
     { ...primary, kind:"catalog-metadata" },
-    { ...independent, kind:"encyclopedia" },
-    ...(independent.receptionExtract ? [{
+    ...(independent ? [{ ...independent, kind:"encyclopedia" }] : []),
+    ...(independent?.receptionExtract ? [{
       name:"Wikipedia — Reception section",
       url:independent.url + "#Reception",
       extract:independent.receptionExtract.slice(0,9000),
@@ -669,7 +710,7 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
-    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:independent ? "Wikipedia (identity checked)" : "omitted (unavailable or identity mismatch)"},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
