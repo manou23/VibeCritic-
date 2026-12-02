@@ -289,7 +289,15 @@ async function collectIndependentReviews(title,type) {
   }).slice(0,48);
 
   const fetched = [];
-  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,titleMismatch:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,resolutionMethods:{},finalHosts:[]};
+  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,titleMismatch:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,resolutionMethods:{},resolutionFailureDetails:[],finalHosts:[]};
+  const recordResolutionFailure = (item, reason) => {
+    fetchDiagnostics.resolutionFailed++;
+    if (fetchDiagnostics.resolutionFailureDetails.length < 12) {
+      let linkHost = "invalid-url";
+      try { linkHost = new URL(item.link).hostname; } catch {}
+      fetchDiagnostics.resolutionFailureDetails.push({title:item.title,provider:item.discoveryProvider,linkHost,reason});
+    }
+  };
   for (let index=0; index<candidates.length; index+=8) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
       fetchDiagnostics.attempted++;
@@ -310,16 +318,24 @@ async function collectIndependentReviews(title,type) {
           try { host = new URL(finalUrl).hostname.toLowerCase(); } catch {}
           if (["news.google.com","www.bing.com","bing.com"].includes(host)) {
             const aggregatorHtml = await response.text();
-            const publisherUrl = extractTrustedReviewUrl(aggregatorHtml,finalUrl)
-              || await resolveGoogleNewsDestination(aggregatorHtml,finalUrl);
-            if (!publisherUrl) { fetchDiagnostics.resolutionFailed++; return null; }
+            const resolution = await resolveAggregatorDestination(aggregatorHtml,finalUrl);
+            const publisherUrl = resolution.url;
+            if (!publisherUrl) {
+              recordResolutionFailure(item,"No trusted publisher destination; resolver=" + resolution.method);
+              return null;
+            }
             response = await fetch(publisherUrl,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
             if (!response.ok) { fetchDiagnostics.httpErrors++; return null; }
             finalUrl = response.url || publisherUrl;
             fetchDiagnostics.aggregatorResolved++;
+            fetchDiagnostics.resolutionMethods[resolution.method] = (fetchDiagnostics.resolutionMethods[resolution.method] || 0) + 1;
           }
         }
-        if (!isTrustedReviewUrl(finalUrl)) { fetchDiagnostics.untrustedFinalUrl++; return null; }
+        if (!isTrustedReviewUrl(finalUrl)) {
+          fetchDiagnostics.untrustedFinalUrl++;
+          recordResolutionFailure(item,"Final URL is not an approved publisher: " + finalUrl);
+          return null;
+        }
         const finalHost = new URL(finalUrl).hostname.toLowerCase().replace(/^www\./,"");
         if (fetchDiagnostics.finalHosts.length < 12 && !fetchDiagnostics.finalHosts.includes(finalHost)) fetchDiagnostics.finalHosts.push(finalHost);
         const html = await response.text();
@@ -329,6 +345,16 @@ async function collectIndependentReviews(title,type) {
         return {name:item.publisher || finalHost,title:item.title,url:finalUrl,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
       } catch (error) {
         fetchDiagnostics.fetchExceptions++;
+        if (fetchDiagnostics.resolutionFailureDetails.length < 12) {
+          let linkHost = "invalid-url";
+          try { linkHost = new URL(item.link).hostname; } catch {}
+          fetchDiagnostics.resolutionFailureDetails.push({
+            title:item.title,
+            provider:item.discoveryProvider,
+            linkHost,
+            reason:"Fetch exception: " + String(error?.message || error).slice(0,180)
+          });
+        }
         return null;
       }
     }));
