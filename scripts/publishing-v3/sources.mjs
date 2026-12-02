@@ -233,7 +233,16 @@ async function wikiEvidence(title) {
     if (fullExtract.length > extract.length) extract = fullExtract;
   } catch { /* Keep the verified summary extract when the full article endpoint is unavailable. */ }
   if (extract.length < 100) throw new Error("Independent source is too thin after full lead-section fallback");
-  return { name:"Wikipedia", url:page.content_urls?.desktop?.page || "https://en.wikipedia.org/wiki/" + encodeURIComponent(hit.title.replace(/ /g,"_")), extract };
+  let receptionExtract = "";
+  try {
+    const sections = await get("https://en.wikipedia.org/w/api.php?action=parse&prop=sections&format=json&page=" + encodeURIComponent(hit.title));
+    const reception = (sections.parse?.sections || []).find(section => /^(reception|critical reception|reviews)$/i.test(clean(section.line)));
+    if (reception) {
+      const sectionData = await get("https://en.wikipedia.org/w/api.php?action=parse&prop=wikitext&format=json&page=" + encodeURIComponent(hit.title) + "&section=" + encodeURIComponent(reception.index));
+      receptionExtract = clean(sectionData.parse?.wikitext?.["*"] || sectionData.parse?.wikitext || "");
+    }
+  } catch { /* Reception is supplemental; retain the verified article summary if unavailable. */ }
+  return { name:"Wikipedia", url:page.content_urls?.desktop?.page || "https://en.wikipedia.org/wiki/" + encodeURIComponent(hit.title.replace(/ /g,"_")), extract, receptionExtract };
 }
 async function publishedTypeCounts() {
   const counts = { game:0, movie:0, series:0 };
@@ -458,6 +467,12 @@ export async function collectEvidence(candidate) {
   const sources = [
     { ...primary, kind:"catalog-metadata" },
     { ...independent, kind:"encyclopedia" },
+    ...(independent.receptionExtract ? [{
+      name:"Wikipedia — Reception section",
+      url:independent.url + "#Reception",
+      extract:independent.receptionExtract.slice(0,9000),
+      kind:"encyclopedia-reception"
+    }] : []),
     ...(officialSource ? [officialSource] : []),
     ...supplementalSources,
     ...editorialReviews,
