@@ -42,7 +42,7 @@ const longBody = [
   "## ما الذي تقوله المؤشرات الجماهيرية؟",
   "## هل تستحق هذه البيانات ثقتك؟",
   Array.from({length:700}, () => "معلومة موثقة تساعد القارئ على فهم العمل ومقارنته بالمصادر المنشورة").join(" ")
-].join("\\n\\n");
+].join("\n\n");
 const evidence = {
   title:"Fixture Film", type:"movie", sourceId:"movie:1", sourceName:"TMDB",
   sourceUrl:"https://www.themoviedb.org/movie/1", rating:8.2, ratingScale:10, votes:1200,
