@@ -262,7 +262,7 @@ async function collectIndependentReviews(title,type) {
           }
         }
         if (!isTrustedReviewUrl(finalUrl)) { fetchDiagnostics.untrustedFinalUrl++; return null; }
-        const finalHost = new URL(finalUrl).hostname.toLowerCase().replace(/^www\\./,"");
+        const finalHost = new URL(finalUrl).hostname.toLowerCase().replace(/^www\./,"");
         if (fetchDiagnostics.finalHosts.length < 12 && !fetchDiagnostics.finalHosts.includes(finalHost)) fetchDiagnostics.finalHosts.push(finalHost);
         const html = await response.text();
         const extract = articleStructuredText(html);
