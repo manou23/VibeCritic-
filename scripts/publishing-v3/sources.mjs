@@ -121,7 +121,7 @@ async function collectIndependentReviews(title,type) {
     } catch { return []; }
   }));
   const titleTokens = [...new Set(normalizeWords(title))];
-  if (!titleTokens.length) return {sources:[],feedsSearched:feeds.length};
+  if (!titleTokens.length) return {sources:[],feedsSearched:feeds.length,feedItems:feedResults.reduce((sum,items)=>sum+items.length,0),candidatesFound:0,articlesFetched:0};
   const aggregatorHost = host => ["news.google.com","www.bing.com","bing.com"].includes(host);
   const candidates = [...new Map(feedResults.flat().map(item=>[item.link,item])).values()].filter(item=>{
     const words = normalizeWords(item.title+" "+item.description);
@@ -154,7 +154,7 @@ async function collectIndependentReviews(title,type) {
     const host = new URL(source.url).hostname.toLowerCase().replace(/^www\./,"");
     if (!unique.has(host)) unique.set(host,source);
   }
-  return {sources:[...unique.values()].slice(0,8),feedsSearched:feeds.length};
+  return {sources:[...unique.values()].slice(0,8),feedsSearched:feeds.length,feedItems:feedResults.reduce((sum,items)=>sum+items.length,0),candidatesFound:candidates.length,articlesFetched:fetched.length};
 }
 
 const clean = value => String(value ?? "").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
@@ -523,7 +523,7 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
-    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
