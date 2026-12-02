@@ -119,7 +119,7 @@ function decodeHtml(value) {
     .replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)));
 }
 function xmlValue(block, tag) {
-  const match = block.match(new RegExp("<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">", "i"));
+  const match = block.match(new RegExp("<" + tag + "(?:\\s[^>]*)?>([\s\S]*?)</" + tag + ">", "i"));
   return match ? decodeHtml(match[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1").replace(/<[^>]+>/g," ").trim()) : "";
 }
 function rssReviewItems(xml,provider="") {
@@ -241,6 +241,7 @@ async function collectIndependentReviews(title,type) {
     let linkHost = "";
     try { linkHost = new URL(item.link).hostname.toLowerCase(); } catch {}
     return reviewSignal && overlap >= Math.min(2,titleTokens.length) &&
+      sourceTitleMatchesWorkTitle(title,item.title,type,item.description) &&
       (publisherTrusted || isTrustedReviewUrl(item.link) || aggregatorHost(linkHost));
   }).sort((a,b)=>{
     const priority = item => (isTrustedReviewArticleUrl(item.publisherUrl) ? 4 : 0)
@@ -250,7 +251,7 @@ async function collectIndependentReviews(title,type) {
   }).slice(0,48);
 
   const fetched = [];
-  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
+  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,titleMismatch:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
   for (let index=0; index<candidates.length; index+=8) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
       fetchDiagnostics.attempted++;
@@ -284,9 +285,14 @@ async function collectIndependentReviews(title,type) {
         const finalHost = new URL(finalUrl).hostname.toLowerCase().replace(/^www\./,"");
         if (fetchDiagnostics.finalHosts.length < 12 && !fetchDiagnostics.finalHosts.includes(finalHost)) fetchDiagnostics.finalHosts.push(finalHost);
         const html = await response.text();
+        const pageTitle = extractPageTitle(html);
+        if (pageTitle && !sourceTitleMatchesWorkTitle(title,pageTitle,type,item.title+" "+item.description)) {
+          fetchDiagnostics.titleMismatch++;
+          return null;
+        }
         const extract = articleStructuredText(html);
         if (extract.length < 500) { fetchDiagnostics.shortOrEmptyArticle++; return null; }
-        return {name:item.publisher || finalHost,title:item.title,url:finalUrl,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
+        return {name:item.publisher || finalHost,title:item.title,pageTitle,url:finalUrl,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
       } catch (error) {
         fetchDiagnostics.fetchExceptions++;
         return null;
@@ -401,6 +407,32 @@ async function publishedTypeCounts() {
 }
 function normalizeWords(value) {
   return clean(value).toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").split(/[^a-z0-9]+/).filter(word=>word.length>2);
+}
+
+// Match the actual work title, not merely a shared word or franchise keyword.
+// Single-word titles need extra care: "Blade: Trinity" is not "Trinity".
+export function sourceTitleMatchesWorkTitle(workTitle, sourceTitle, type = "movie", context = "") {
+  const work = normalizeWords(workTitle);
+  const source = clean(sourceTitle).toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"");
+  const sourceWords = normalizeWords(sourceTitle);
+  if (!work.length || !sourceWords.length || !work.every(word => sourceWords.includes(word))) return false;
+  if (work.length === 1) {
+    // normalizeWords already enforces whole-token matching for this one-word title.
+    const beforeColon = source.split(":")[0].trim();
+    const prefixWords = normalizeWords(beforeColon);
+    if (source.includes(":") && prefixWords.some(word => word !== work[0])) return false;
+    const evidence = String(sourceTitle || "") + " " + String(context || "");
+    if (type === "series" && !/(tv|series|season|episode|netflix|hbo|streaming)/i.test(evidence)) return false;
+    if (type === "game" && !/(game|gaming|playstation|xbox|nintendo|steam|pc)/i.test(evidence)) return false;
+  }
+  return true;
+}
+function extractPageTitle(html) {
+  const source = String(html || "");
+  const meta = source.match(/<meta[^>]+(?:property|name)=["'](?:og:title|twitter:title)["'][^>]+content=["']([^"']+)["']/i)?.[1];
+  const title = source.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1];
+  const heading = source.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
+  return clean(decodeHtml(meta || title || heading || ""));
 }
 async function findOfficialYoutubeTrailer(title,type) {
   const key = String(env.YOUTUBE_API_KEY || "").trim();

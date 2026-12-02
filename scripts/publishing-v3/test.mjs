@@ -4,7 +4,7 @@ import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds } from "./sources.mjs";
+import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, sourceTitleMatchesWorkTitle } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -44,6 +44,11 @@ const evidence = { title:"x", type:"game", overview:"A".repeat(100), sources:[{u
 assert.equal(validateEvidence(evidence), true);
 assert.equal(isTrustedReviewUrl("https://www.ign.com/articles/example-review"),true);
 assert.equal(isTrustedReviewUrl("https://unknown-review-blog.example/review"),false);
+assert.equal(sourceTitleMatchesWorkTitle("Trinity","Trinity review: a tense political series","series","Netflix drama"),true);
+assert.equal(sourceTitleMatchesWorkTitle("Trinity","Blade: Trinity review","series","film review"),false);
+assert.equal(sourceTitleMatchesWorkTitle("Trinity","Trinity Mirror review","series","newspaper company"),false);
+assert.equal(sourceTitleMatchesWorkTitle("Final Fantasy VII Rebirth","Final Fantasy VII Rebirth review","game","video game"),true);
+assert.equal(sourceTitleMatchesWorkTitle("Final Fantasy VII Rebirth","Final Fantasy VII review","game","video game"),false);
 const editorialEvidence = [
   {kind:"independent-review",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
   {kind:"independent-review",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(600)}
