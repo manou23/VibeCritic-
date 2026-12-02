@@ -39,7 +39,7 @@ jobs:
           }
 
           const cases = [
-            { id:"grand-theft-auto-vi", name:"Grand Theft Auto VI", type:"game" },
+            { id:"the-witcher-3-wild-hunt", name:"The Witcher 3: Wild Hunt", type:"game" },
             { id:"278", name:"The Shawshank Redemption", type:"movie", imdb:"tt0111161" },
             { id:"1396", name:"Breaking Bad", type:"series", imdb:"tt0903747" }
           ];
