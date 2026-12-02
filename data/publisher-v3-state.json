@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-02T11:38:17.109Z",
+  "updatedAt": "2026-12-02T13:16:07.472Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6372,207 +6372,15 @@
         "popularity": 36.5656,
         "source": "TMDB"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 2,
       "createdAt": "2026-12-01T22:20:53.846Z",
-      "updatedAt": "2026-12-02T11:38:17.109Z",
+      "updatedAt": "2026-12-02T13:16:07.471Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Deadpool & Wolverine",
-        "type": "movie",
-        "collectedAt": "2026-12-02T11:37:53.982Z",
-        "sourceId": "movie:533535",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/533535",
-        "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/533535",
-            "extract": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
-            "extract": "Deadpool & Wolverine is a 2024 American superhero film based on Marvel Comics featuring the characters Deadpool and Wolverine. Produced by Marvel Studios, Maximum Effort, and 21 Laps Entertainment, and distributed by Walt Disney Studios Motion Pictures, it is the 34th film in the Marvel Cinematic Universe (MCU) and the sequel to Deadpool (2016) and Deadpool 2 (2018). The film was directed by Shawn Levy, who wrote the screenplay with Ryan Reynolds, Rhett Reese, Paul Wernick, and Zeb Wells. Reynolds and Hugh Jackman respectively star as Wade Wilson / Deadpool and Logan / Wolverine, alongside Emma Corrin, Morena Baccarin, Rob Delaney, Leslie Uggams, Aaron Stanford, and Matthew Macfadyen. In the film, Deadpool works with a reluctant Wolverine from another universe to stop the Time Variance Authority (TVA) from destroying his own universe. Development on a third Deadpool film began at 20th Century Fox by November 2016, but was moved to Marvel Studios when Fox was acquired by Disney in March 2019. Wendy Molyneux and Lizzie Molyneux-Logelin joined in November 2020 as writers. Levy was hired to direct in March 2022, when Reese and Wernick returned from the previous films for rewrites. The creative...",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Official website — www.marvel.com",
-            "url": "https://www.marvel.com/movies/deadpool-and-wolverine",
-            "extract": "The official Marvel movie page for Deadpool &amp; Wolverine. Learn all about the cast, characters, plot, release date, &amp; more! Clicking 'Learn More' will take you to a WEBTOON-operated landing page where their terms of use and privacy policy apply.",
-            "kind": "official"
-          },
-          {
-            "name": "YouTube — Marvel Studios Canada",
-            "url": "https://www.youtube.com/watch?v=43vAluWB14Y",
-            "extract": "Verified public, embeddable promotional trailer: Deadpool & Wolverine | Official Trailer | In Theatres July 26",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 0,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS"
-          ],
-          "feedsSearched": 17,
-          "independentReviewCount": 0,
-          "distinctReviewPublishers": [],
-          "officialSourceCollected": true,
-          "catalogSource": "TMDB",
-          "encyclopediaSource": "Wikipedia"
-        },
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 9926 votes; independent critical coverage was insufficient for an editorial review.",
-        "youtubeVideoId": "43vAluWB14Y",
-        "youtubeVideoTitle": "Deadpool & Wolverine | Official Trailer | In Theatres July 26",
-        "youtubeChannel": "Marvel Studios Canada",
-        "homepage": "https://www.marvel.com/movies/deadpool-and-wolverine",
-        "releaseDate": "2024-07-24",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Science Fiction"
-        ],
-        "platforms": [],
-        "cast": [
-          "Ryan Reynolds",
-          "Hugh Jackman",
-          "Emma Corrin",
-          "Matthew Macfadyen",
-          "Dafne Keen",
-          "Jon Favreau",
-          "Morena Baccarin",
-          "Rob Delaney",
-          "Leslie Uggams",
-          "Jennifer Garner"
-        ],
-        "crew": [
-          "Shawn Levy",
-          "Rhett Reese",
-          "Paul Wernick",
-          "Ryan Reynolds",
-          "Shawn Levy",
-          "Zeb Wells"
-        ],
-        "productionCompanies": [
-          "Marvel Studios",
-          "Maximum Effort",
-          "21 Laps Entertainment",
-          "20th Century Studios",
-          "Kevin Feige Productions",
-          "TSG Entertainment"
-        ],
-        "networks": [],
-        "runtime": 128,
-        "episodeRuntime": [],
-        "seasons": null,
-        "episodes": null,
-        "status": "Released",
-        "originalLanguage": "en",
-        "productionCountries": [
-          "United States"
-        ],
-        "rating": 7.6,
-        "ratingScale": 10,
-        "votes": 9926,
-        "poster": "https://image.tmdb.org/t/p/w780/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Deadpool & Wolverine: ما الذي يقوله متوسط الجمهور، وما الذي لا تثبته البيانات؟",
-        "summary": "تجمع المعلومات المتاحة عن Deadpool & Wolverine بين متوسط جمهور مسجل لدى TMDB، وبيانات فهرسة عن الفيلم، وملخص للحبكة، وصفحة رسمية ومادة ترويجية. يسجل TMDB متوسطاً قدره 7.6 من 10 استناداً إلى 9926 صوتاً؛ وهذا متوسط الجمهور كما يورده المصدر، وليس درجة تحريرية صادرة عن VibeCritic. الفيلم عمل أمريكي من 2024، مصنف ضمن الحركة والكوميديا والخيال العلمي، ومدته المدرجة 128 دقيقة. وتتمحور الحبكة الموصوفة حول عودة وايد ويلسون إلى دور ديدبول لمواجهة تهديد يطال عالمه، مع تعاون متردد مع وولفرين. هذه الوقائع لا تقدم بحد ذاتها حكماً موثوقاً على جودة التنفيذ أو الصورة أو الصوت أو السرد.",
-        "verdict": "النتيجة الأكثر انضباطاً هنا ليست حكماً فنياً، بل تحديد ما تسمح به الأدلة: ثمة متوسط جمهور واضح المصدر والعدد، ومعلومات رسمية وفهرسية عن الفيلم وفريقه وفرضية قصته، لكن لا توجد في الملف مراجعات نقدية مستقلة يمكن نسبتها إلى ناشر بعينه. لذلك ينبغي قراءة 7.6/10 بوصفه تجميعاً لأصوات الجمهور على TMDB، لا تقييماً تحريرياً من VibeCritic ولا مقياساً شاملاً لقيمة الفيلم. كما لا تكفي بيانات الفهرسة والإعلان لتقرير نجاح أداء الممثلين أو جودة الإخراج أو الإيقاع أو المؤثرات. يمكن وصف العمل وسياق بياناته، أما الحكم على التجربة الفنية فيظل غير محسوم بهذه المصادر وحدها.",
-        "body": "## متوسط الجمهور: رقم محدد ومصدر محدد\n\nيسجل ملف TMDB لفيلم Deadpool & Wolverine متوسط جمهور يبلغ 7.6 من 10، اعتماداً على 9926 صوتاً. هذا هو الرقم كما يورده المصدر، مع مقياسه وعدد المشاركين المسجلين، ولا ينبغي تحويله إلى ادعاء بأن جميع المصوتين اتفقوا أو أن العينة تمثل كل مشاهدي الفيلم. كما لا تكشف البيانات المقدمة توزيع الأصوات أو توقيتها أو خصائص من أدلوا بها؛ لذلك لا يمكن تفسير المتوسط تفصيلياً أو استخلاص أسباب الرضا أو عدمه. وفي سياق هذه المادة، الدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic. إنها متوسط منسوب إلى TMDB، ولا توجد هنا مراجعة تحريرية مستقلة أو درجات فرعية تسمح بإضافة حكم رقمي آخر.\n\nيفيد هذا الفصل بين المصدرين في منع الخلط بين القياس الجماهيري والتقويم النقدي. الرقم يوثق استجابة مجمعة على منصة محددة، لكنه لا يصف وحده عناصر الفيلم، ولا يثبت أن قوته تكمن في الكوميديا أو الحركة أو أي جانب بعينه. كذلك لا تتيح المواد المتاحة مقارنة هذا المتوسط بنتائج عناوين أخرى على أساس منهجي؛ فلا توجد بيانات مقارنة أو توضيحات عن طريقة احتساب التصويت. أقصى ما يمكن تقريره بدقة هو قيمة المتوسط، المقياس، وعدد الأصوات المنسوب إلى TMDB.\n\n## فرضية الحكاية وسياق الفيلم\n\nوفق ملخص TMDB، يعمل وايد ويلسون في حياة مدنية فاترة بعد ابتعاده عن حياته السابقة كمرتزق ديدبول، ثم يواجه تهديداً وجودياً لعالمه، فيضطر إلى ارتداء بدلته مجدداً، بينما يتعاون مع وولفرين متردد. هذا وصف موجز للفرضية، لا عرض تفصيلي للأحداث ولا دليل على طريقة تنفيذها درامياً. وتضيف مادة ويكيبيديا أن الفيلم يتناول تعاون ديدبول مع نسخة من وولفرين من عالم آخر لمواجهة هيئة تباين الزمن، وأنه فيلم أبطال خارقين أمريكي من 2024، وهو الجزء الثالث من سلسلة ديدبول وتكملة لفيلمي 2016 و2018.\n\nهذه المعلومات تضع العمل عند تقاطع شخصيتين معروفتين ضمن عالم مارفل، وتشرح أساس الصراع كما تصوغه المصادر. لكنها لا تحسم ما إذا كان الفيلم يوازن بين الشخصيتين بنجاح، أو كيف يبني التحول من الحياة المدنية إلى المواجهة، أو مقدار ما يعتمد عليه من معرفة سابقة بالسلسلة. مثل هذه الأسئلة تحتاج إلى مشاهدة أو مراجعات نقدية موثقة، وهي غير موجودة في ملف الأدلة. لذا ينبغي إبقاء الملخص في حدوده: إنه يثبت نقطة الانطلاق المعلنة، لا أثرها على المشاهد.\n\n## أسماء الإنتاج والبيانات الرسمية\n\nتعرض صفحة مارفل الرسمية الفيلم بوصفه عملاً لها، وتتيح معلومات عن الطاقم والشخصيات والحبكة وموعد الإصدار، بحسب وصف الصفحة في الملف. كما يورد الملف أسماء رايان رينولدز وهيو جاكمان وإيما كورين وماثيو ماكفادين ضمن طاقم التمثيل، وشون ليفي ضمن فريق العمل، إلى جانب رايت ريس وبول ويرنيك وريان رينولدز وزيب ويلز في الكتابة. وتظهر شركات Marvel Studios وMaximum Effort و21 Laps Entertainment ضمن شركات الإنتاج. هذه بيانات تعريفية نافعة لتحديد المشاركين والجهات، لكنها لا تثبت وحدها طبيعة مساهمة كل فرد أو مستوى أدائه.\n\nيصنف TMDB الفيلم ضمن الحركة والكوميديا والخيال العلمي، ويورد مدة قدرها 128 دقيقة وحالة «صدر». أما تاريخ الإصدار في الملف فهو 24 يوليو 2024، بينما يعلن عنوان المقطع الترويجي الموثق على قناة Marvel Studios Canada عن العرض في دور السينما في 26 يوليو. لا تشرح البيانات سبب اختلاف التاريخين، لذلك لا يصح اختراع تفسير له، كاختلاف الأسواق أو طريقة تسجيل الإصدار. وجود إعلان رسمي يثبت توفر مادة ترويجية، ولا يثبت جودة الفيلم أو يتيح تقويم مشاهده. وبالمثل، لا تُستنتج جودة الصورة أو الصوت من صفحة الفهرسة أو من المقطع الدعائي وحده.\n\n## حدود الحكم النقدي\n\nتوضح خلاصة البحث المرفقة أن عدد المراجعات النقدية المستقلة الموثقة هو صفر، وأن عدد ناشري المراجعات المستقلة المحددين هو صفر. لذلك لا تتوفر آراء نقاد يمكن نسبتها بأمان إلى صحيفة أو مجلة أو ناقد محدد، ولا يصح ملء الفراغ بعبارات عامة مثل «أشاد النقاد» أو «انقسم النقاد». المتاح هو متوسط الجمهور من TMDB، ومواد فهرسة وموسوعية ورسمية وترويجية. لكل نوع وظيفة مختلفة: المتوسط يوثق تصويتاً جماهيرياً مجمعاً، والملخص يصف فرضية القصة، والصفحات الرسمية تعرّف بالعمل ومواده، والمصدر الموسوعي يقدم سياقاً تعريفياً.\n\nوعليه، لا تقدم هذه المعلومات أساساً كافياً لحسم جودة السرد أو الإيقاع أو الحوار أو الأداء أو المؤثرات، ولا لإثبات عيوب في أي منها. كما أن غياب المراجعات في ملف البحث لا يعني أن مراجعات غير موجودة في العالم؛ بل يعني فقط أنها لم تُوثق ضمن المواد المقدمة. القراءة المنضبطة تكتفي بما ثبت: هوية الفيلم، بعض بياناته ومشاركيه، فرضيته المعلنة، ومتوسط TMDB وعدد أصواته. وما عدا ذلك يظل بحاجة إلى مصادر نقدية محددة أو مشاهدة مباشرة، ولا يجوز عرضه كأنه نتيجة موثقة.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
-        "pros": [
-          "يعرض ملف TMDB متوسط الجمهور بوضوح، مع المقياس وعدد الأصوات: 7.6 من 10 استناداً إلى 9926 صوتاً.",
-          "تتوفر فرضية قصة موجزة ومحددة من TMDB، تتناول عودة وايد ويلسون لمواجهة تهديد لعالمه وتعاونه المتردد مع وولفرين.",
-          "تتضمن البيانات أسماء الممثلين وفريق العمل وشركات الإنتاج، كما تشير إلى صفحة رسمية من مارفل ومقطع ترويجي موثق."
-        ],
-        "cons": [
-          "لا تتضمن الأدلة مراجعات نقدية مستقلة موثقة أو ناشرين يمكن نسبة آراء نقدية إليهم.",
-          "لا تكشف البيانات توزيع أصوات TMDB أو خصائص المصوتين، ولذلك لا تفسر أسباب المتوسط ولا مدى تمثيله لجميع المشاهدين.",
-          "لا يمكن حسم جودة الصورة أو الصوت أو السرد أو الأداء من بيانات الفهرسة والملخص والإعلان وحدها.",
-          "يرد تاريخ 24 يوليو 2024 في بيانات الفيلم، بينما يذكر عنوان الإعلان الترويجي 26 يوليو موعداً للعرض؛ ولا تشرح المصادر المقدمة سبب الفرق."
-        ],
-        "title": "Deadpool & Wolverine",
-        "type": "movie",
-        "sourceId": "movie:533535",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/533535",
-        "sourceRating": 7.6,
-        "sourceRatingScale": 10,
-        "sourceVoteCount": 9926,
-        "sourceRatingCheckedAt": "2026-12-02T11:37:53.982Z",
-        "audienceScore": 7.6,
-        "releaseDate": "2024-07-24",
-        "poster": "https://image.tmdb.org/t/p/w780/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Science Fiction"
-        ],
-        "platforms": [],
-        "cast": [
-          "Ryan Reynolds",
-          "Hugh Jackman",
-          "Emma Corrin",
-          "Matthew Macfadyen",
-          "Dafne Keen",
-          "Jon Favreau",
-          "Morena Baccarin",
-          "Rob Delaney",
-          "Leslie Uggams",
-          "Jennifer Garner"
-        ],
-        "crew": [
-          "Shawn Levy",
-          "Rhett Reese",
-          "Paul Wernick",
-          "Ryan Reynolds",
-          "Shawn Levy",
-          "Zeb Wells"
-        ],
-        "tags": [
-          "Action",
-          "Comedy",
-          "Science Fiction"
-        ],
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/533535",
-            "extract": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
-            "extract": "Deadpool & Wolverine is a 2024 American superhero film based on Marvel Comics featuring the characters Deadpool and Wolverine. Produced by Marvel Studios, Maximum Effort, and 21 Laps Entertainment, and distributed by Walt Disney Studios Motion Pictures, it is the 34th film in the Marvel Cinematic Universe (MCU) and the sequel to Deadpool (2016) and Deadpool 2 (2018). The film was directed by Shawn Levy, who wrote the screenplay with Ryan Reynolds, Rhett Reese, Paul Wernick, and Zeb Wells. Reynolds and Hugh Jackman respectively star as Wade Wilson / Deadpool and Logan / Wolverine, alongside Emma Corrin, Morena Baccarin, Rob Delaney, Leslie Uggams, Aaron Stanford, and Matthew Macfadyen. In the film, Deadpool works with a reluctant Wolverine from another universe to stop the Time Variance Authority (TVA) from destroying his own universe. Development on a third Deadpool film began at 20th Century Fox by November 2016, but was moved to Marvel Studios when Fox was acquired by Disney in March 2019. Wendy Molyneux and Lizzie Molyneux-Logelin joined in November 2020 as writers. Levy was hired to direct in March 2022, when Reese and Wernick returned from the previous films for rewrites. The creative...",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Official website — www.marvel.com",
-            "url": "https://www.marvel.com/movies/deadpool-and-wolverine",
-            "extract": "The official Marvel movie page for Deadpool &amp; Wolverine. Learn all about the cast, characters, plot, release date, &amp; more! Clicking 'Learn More' will take you to a WEBTOON-operated landing page where their terms of use and privacy policy apply.",
-            "kind": "official"
-          },
-          {
-            "name": "YouTube — Marvel Studios Canada",
-            "url": "https://www.youtube.com/watch?v=43vAluWB14Y",
-            "extract": "Verified public, embeddable promotional trailer: Deadpool & Wolverine | Official Trailer | In Theatres July 26",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "43vAluWB14Y",
-        "youtubeVideoTitle": "Deadpool & Wolverine | Official Trailer | In Theatres July 26",
-        "reviewMode": "audience"
-      },
+      "article": null,
       "lastError": "Audience article must state its rating source and verified vote count",
       "resumeStatus": null,
       "provider": "openai",
@@ -6582,7 +6390,8 @@
         "reason": "Gemini editorial review skipped: service temporarily unavailable (HTTP 503); local article validation remains required"
       },
       "articlePath": "src/content/reviews/movie-deadpool-wolverine-533535.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-deadpool-wolverine-533535/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-deadpool-wolverine-533535/",
+      "publishedAt": "2026-12-02T13:16:07.471Z"
     },
     "game:1004511": {
       "key": "game:1004511",
