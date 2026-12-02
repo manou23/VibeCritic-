@@ -38,6 +38,7 @@ assert.equal(success.source.kind, "catalog-metadata");
 
 // Verify OMDb fields survive assembly into the article data without replacing its primary score.
 const longBody = [
+  "يعرض هذا المقال تقييم الجمهور من TMDB استناداً إلى 1200 صوت موثق.",
   "## ما الذي نعرفه عن العمل؟",
   "## ما الذي تقوله المؤشرات الجماهيرية؟",
   "## هل تستحق هذه البيانات ثقتك؟",
