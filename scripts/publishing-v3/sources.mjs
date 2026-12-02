@@ -135,17 +135,26 @@ async function collectIndependentReviews(title,type) {
   }).slice(0,32);
 
   const fetched = [];
+  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,fetchExceptions:0,finalHosts:[]};
   for (let index=0; index<candidates.length; index+=8) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
+      fetchDiagnostics.attempted++;
       try {
         const response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
-        if (!response.ok || !response.url || !isTrustedReviewUrl(response.url)) return null;
+        if (!response.ok) { fetchDiagnostics.httpErrors++; return null; }
+        if (!response.url) { fetchDiagnostics.untrustedFinalUrl++; return null; }
+        let finalHost = "";
+        try { finalHost = new URL(response.url).hostname.toLowerCase().replace(/^www\\./,""); } catch {}
+        if (finalHost && fetchDiagnostics.finalHosts.length < 12 && !fetchDiagnostics.finalHosts.includes(finalHost)) fetchDiagnostics.finalHosts.push(finalHost);
+        if (!isTrustedReviewUrl(response.url)) { fetchDiagnostics.untrustedFinalUrl++; return null; }
         const html = await response.text();
         const extract = articleStructuredText(html);
-        if (extract.length < 500) return null;
-        const host = new URL(response.url).hostname.toLowerCase().replace(/^www\./,"");
-        return {name:item.publisher || host,title:item.title,url:response.url,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
-      } catch { return null; }
+        if (extract.length < 500) { fetchDiagnostics.shortOrEmptyArticle++; return null; }
+        return {name:item.publisher || finalHost,title:item.title,url:response.url,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
+      } catch (error) {
+        fetchDiagnostics.fetchExceptions++;
+        return null;
+      }
     }));
     fetched.push(...batch.filter(Boolean));
   }
@@ -154,7 +163,7 @@ async function collectIndependentReviews(title,type) {
     const host = new URL(source.url).hostname.toLowerCase().replace(/^www\./,"");
     if (!unique.has(host)) unique.set(host,source);
   }
-  return {sources:[...unique.values()].slice(0,8),feedsSearched:feeds.length,feedItems:feedResults.reduce((sum,items)=>sum+items.length,0),candidatesFound:candidates.length,articlesFetched:fetched.length};
+  return {sources:[...unique.values()].slice(0,8),feedsSearched:feeds.length,feedItems:feedResults.reduce((sum,items)=>sum+items.length,0),candidatesFound:candidates.length,articlesFetched:fetched.length,fetchDiagnostics};
 }
 
 const clean = value => String(value ?? "").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
