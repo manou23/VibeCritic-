@@ -6,7 +6,7 @@ const INTERNAL_LEAKS = [
   /سياق\\s+النموذج/iu,
   /وفق\\s+ملف\\s+البحث/iu
 ];
-const UNCERTAINTY = /لا\\s+(?:يمكن|تثبت|يثبت|تسمح|يتوفر|تتوفر|توجد)\\b/giu;
+const UNCERTAINTY = /لا\\s+(?:يمكن|تثبت|يثبت|تسمح|يتوفر|تتوفر|توجد)/giu;
 
 function normalizeParagraph(value) {
   return String(value || "").toLocaleLowerCase("ar")
