@@ -49,7 +49,7 @@ const evidence = {
   sourceUrl:"https://www.themoviedb.org/movie/1", rating:8.2, ratingScale:10, votes:1200,
   collectedAt:"2026-12-02T00:00:00.000Z", releaseDate:"2020-01-01",
   poster:"", backdrop:"", genres:[], platforms:[], cast:[], crew:[],
-  sources:[success.source], youtubeVideoId:"abcdefghijk", youtubeVideoTitle:"Official trailer",
+  sources:[success.source,{kind:"audience-rating",name:"TMDB",url:"https://www.themoviedb.org/movie/1"}], youtubeVideoId:"abcdefghijk", youtubeVideoTitle:"Official trailer",
   reviewReadiness:"audience", externalRatings:success.metadata.externalRatings,
   omdbAwards:success.metadata.omdbAwards, omdbBoxOffice:success.metadata.omdbBoxOffice,
   omdbRated:success.metadata.omdbRated
