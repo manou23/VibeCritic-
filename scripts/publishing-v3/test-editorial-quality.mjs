@@ -20,7 +20,7 @@ assert.equal(validateEditorialCopy(valid).uncertaintyCount,0);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nملف الأدلة: مدخلات النموذج"}),/Internal research wording leaked/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nلا يمكن تأكيد ذلك. لا تثبت المعلومات هذا. لا يمكن الجزم."}),/Repeated uncertainty language/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\n"+valid.body.split("\n\n")[1]}),/Duplicate paragraph/);
-assert.throws(()=>validateEditorialCopy({...valid,body:"نص عام بلا توصية أو جمهور محدد"}),/does not clearly help the reader decide/);
+assert.throws(()=>validateEditorialCopy({...valid,headline:"عنوان",summary:"ملخص",verdict:"خلاصة",body:"نص عام بلا توصية أو جمهور محدد"}),/does not clearly help the reader decide/);
 const meta=buildMetaDescription("هذه جملة وصفية طويلة جداً ".repeat(20),160);
 assert.ok(meta.length<=160);
 assert.ok(meta.endsWith("…"));
