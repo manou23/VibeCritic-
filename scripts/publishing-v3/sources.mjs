@@ -1,5 +1,6 @@
 import { isRelevantReviewCandidate } from "./review-source-relevance.mjs";
 import { isReviewTextAboutWork } from "./review-source-identity.mjs";
+import { isTrustedOfficialTrailerChannel } from "./trailer-source-identity.mjs";
 import fs from "node:fs/promises";
 const ROOT = "src/content/reviews";
 const env = process.env;
@@ -419,9 +420,7 @@ async function findOfficialYoutubeTrailer(title,type) {
   const ids = candidates.map(item=>item.id.videoId).join(",");
   const details = await get("https://www.googleapis.com/youtube/v3/videos?" + new URLSearchParams({part:"snippet,status",id:ids,key}));
   const byId = new Map((details.items || []).map(item=>[item.id,item]));
-  // "Official" is self-asserted text, not proof of ownership. Only recognize
-  // known rights-holder/platform channel names; generic fan channels must fail.
-  const trustedChannel = /\\b(?:netflix|prime video|amazon mgm studios|hbo|max|disney|marvel entertainment|star wars|warner bros(?: pictures)?|sony pictures|universal pictures|paramount pictures|lionsgate|apple tv|a24|focus features|bbc|fx networks|hulu|peacock|crunchyroll|nintendo|playstation|xbox|ubisoft|electronic arts|ea games|rockstar games|bethesda|square enix|konami|sega|riot games|blizzard entertainment|activision|cd projekt red|fromsoftware|capcom)\\b/i;
+
   const tokens = [...new Set(normalizeWords(title))];
   const ranked = candidates.map(candidate=>{
     const video = byId.get(candidate.id.videoId);
