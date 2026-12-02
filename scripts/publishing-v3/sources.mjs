@@ -29,12 +29,35 @@ function extractTrustedReviewUrl(html,baseUrl) {
   };
   for (const pattern of [
     /data-n-au=["']([^"']+)["']/gi,
-    /<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/gi,
-    /<meta[^>]+property=["']og:url["'][^>]+content=["']([^"']+)["']/gi,
+    /data-url=["']([^"']+)["']/gi,
+    /data-href=["']([^"']+)["']/gi,
     /<meta[^>]+http-equiv=["']refresh["'][^>]+content=["'][^"']*url=([^"']+)["']/gi
   ]) for (const match of source.matchAll(pattern)) add(match[1]);
+
+  // Google News markup varies: canonical/OG attributes are not guaranteed
+  // to appear in a fixed order, so inspect complete tags and read attributes
+  // independently rather than relying on one attribute ordering.
+  for (const match of source.matchAll(/<(?:link|meta)\\b[^>]*>/gi)) {
+    const tag = match[0];
+    const rel = tag.match(/\\brel=["']([^"']+)["']/i)?.[1] || "";
+    const property = tag.match(/\\bproperty=["']([^"']+)["']/i)?.[1] || "";
+    const name = tag.match(/\\bname=["']([^"']+)["']/i)?.[1] || "";
+    const contentValue = tag.match(/\\bcontent=["']([^"']+)["']/i)?.[1];
+    const href = tag.match(/\\bhref=["']([^"']+)["']/i)?.[1];
+    if (/canonical/i.test(rel) && href) add(href);
+    if (/^og:url$/i.test(property) && contentValue) add(contentValue);
+    if (/^(?:url|og:url)$/i.test(name) && contentValue) add(contentValue);
+  }
   if (candidates.length) return candidates[0];
-  for (const match of source.matchAll(/href=["'](https:[^"'<> ]+)["']/gi)) {
+
+  // Some aggregator responses embed the destination in JSON or script data
+  // with escaped slashes instead of a conventional href attribute.
+  const normalized = source.replace(/\\\\\\//g,"/").replace(/\\u0026/gi,"&").replace(/&amp;/gi,"&");
+  for (const match of normalized.matchAll(/https:\\/\\/[^\\s"'<>\\\\]+/gi)) {
+    add(match[0]);
+    if (candidates.length) return candidates[0];
+  }
+  for (const match of normalized.matchAll(/href=["']([^"']+)["']/gi)) {
     add(match[1]);
     if (candidates.length) return candidates[0];
   }
