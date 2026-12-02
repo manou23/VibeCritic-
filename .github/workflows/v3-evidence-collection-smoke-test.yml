@@ -1,0 +1,63 @@
+name: V3 evidence collection smoke test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  collect-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Checkout PR #260 branch (no publishing)
+        uses: actions/checkout@v7
+        with:
+          ref: adsense/editorial-decision-first-v3
+          fetch-depth: 1
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Collect one real film evidence record
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from "node:assert/strict";
+          import { collectEvidence } from "./scripts/publishing-v3/sources.mjs";
+
+          for (const name of ["TMDB_API_KEY", "OMDB_API_KEY", "YOUTUBE_API_KEY"]) {
+            if (!process.env[name]) {
+              console.error(name + ": MISSING");
+              process.exit(1);
+            }
+          }
+
+          const evidence = await collectEvidence({
+            id: "278",
+            name: "The Shawshank Redemption",
+            type: "movie"
+          });
+
+          const omdbSource = evidence.sources.find(source => source.name === "OMDb");
+          assert.ok(omdbSource, "OMDb must be included in the collected evidence");
+          assert.match(omdbSource.extract, /IMDb ID: tt0111161/, "OMDb must match the expected IMDb identity");
+          assert.ok(Array.isArray(evidence.externalRatings), "External ratings must be attached to evidence metadata");
+          assert.ok(evidence.externalRatings.length > 0, "OMDb must return at least one external rating");
+          assert.ok(Number(evidence.rating) > 0, "The primary TMDB audience rating must remain present");
+          assert.equal(Number(evidence.ratingScale), 10, "The primary TMDB rating scale must remain unchanged");
+
+          console.log("Evidence collection: PASSED");
+          console.log("Work:", evidence.title, "(" + evidence.type + ")");
+          console.log("IMDb identity matched: YES");
+          console.log("OMDb external ratings:", evidence.externalRatings.map(item => item.source + " " + item.value).join(" | "));
+          console.log("Primary TMDB audience rating:", evidence.rating + "/" + evidence.ratingScale, "from", evidence.sourceName);
+          console.log("OMDb source attached: YES");
+          console.log("Independent review sources collected:", evidence.editorialReviewSources);
+          console.log("Review readiness:", evidence.reviewReadiness);
+          console.log("Publishing: NOT RUN");
+          NODE
