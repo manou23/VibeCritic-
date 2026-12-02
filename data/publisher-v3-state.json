@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T23:25:40.243Z",
+  "updatedAt": "2026-12-02T07:16:04.143Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6867,172 +6867,15 @@
         "popularity": 622,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-01T23:04:47.717Z",
-      "updatedAt": "2026-12-01T23:05:30.323Z",
+      "updatedAt": "2026-12-02T07:16:04.142Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Dispatch",
-        "type": "game",
-        "collectedAt": "2026-12-01T23:04:48.964Z",
-        "sourceId": "game:337273",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/dispatch-2",
-        "overview": "Dispatch is a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero.",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/dispatch-2",
-            "extract": "Dispatch is a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Dispatch",
-            "extract": "Dispatch or dispatches may refer to: == Arts and entertainment == Dispatch (band), an American jam band Dispatch (EP), their 2011 extended-play release Dispatches (book), a 1977 book by Michael Herr about the Vietnam War Dispatch (video game), a 2025 video game developed by AdHoc Studio == Media == === Newspapers === ==== United States ==== Desert Dispatch, Barstow, California Cordele Dispatch, Georgia The Dispatch / The Rock Island Argus, daily newspaper of East Moline, Illinois Dispatch, which merged to form The Commercial Dispatch, Mississippi St. Louis Dispatch, which merged to form the St. Louis Post-Dispatch, daily newspaper of St. Louis, Missouri Hudson Dispatch, New Jersey New York Dispatch, New York, New York The Dispatch (Lexington), Lexington, North Carolina The Daily Dispatch, Henderson, North Carolina The Columbus Dispatch, daily newspaper of Columbus, Ohio Pittsburgh Dispatch, Pittsburgh, Pennsylvania The York Dispatch, York, Pennsylvania Dallas Dispatch, Texas Richmond Dispatch, which merged to form the Richmond Times-Dispatch, daily newspaper of Richmond, Virginia Dispatch, which merged to form The Herald-Dispatch, West Virginia ==== Elsewhere ==== The Dispatch (Jammu and Kashmir...",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — XBOX",
-            "url": "https://www.youtube.com/watch?v=6Oxrq__9JHc",
-            "extract": "Verified public, embeddable promotional trailer: Dispatch Launch Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 0,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS"
-          ],
-          "feedsSearched": 5,
-          "independentReviewCount": 0,
-          "distinctReviewPublishers": [],
-          "officialSourceCollected": false,
-          "catalogSource": "RAWG",
-          "encyclopediaSource": "Wikipedia"
-        },
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 252 votes; independent critical coverage was insufficient for an editorial review.",
-        "youtubeVideoId": "6Oxrq__9JHc",
-        "youtubeVideoTitle": "Dispatch Launch Trailer",
-        "youtubeChannel": "XBOX",
-        "homepage": "",
-        "releaseDate": "2025-10-22",
-        "genres": [
-          "Action",
-          "Adventure",
-          "Strategy",
-          "Casual",
-          "Indie"
-        ],
-        "platforms": [
-          "Nintendo Switch",
-          "PlayStation 5",
-          "PC"
-        ],
-        "developers": [
-          "AdHoc Studio"
-        ],
-        "publishers": [
-          "AdHoc Studio"
-        ],
-        "tags": [
-          "Atmospheric",
-          "Horror",
-          "Pixel Graphics",
-          "Dark",
-          "creepy",
-          "8-Bit",
-          "ascii",
-          "glitch"
-        ],
-        "metacritic": null,
-        "esrbRating": "Adults Only",
-        "playtime": null,
-        "rating": 4.4,
-        "ratingScale": 5,
-        "votes": 252,
-        "poster": "https://media.rawg.io/media/games/2f6/2f6c45362818859574ac0e37edf3d3c4.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Dispatch: متوسط جمهور موثق وفجوة نقدية تمنع الحكم التحريري",
-        "summary": "تقدّم البيانات المتاحة عن Dispatch وصفاً للعبة بوصفها كوميديا عن بيئة عمل الأبطال الخارقين، تتمحور حول إدارة فريق من الأبطال وإرسالهم إلى حالات طوارئ، مع تداخل سياسات المكتب والعلاقات الشخصية ومسعى البطل إلى أن يصبح بطلاً. ويسجل RAWG متوسط جمهور قدره 4.4 من 5، مستنداً إلى 252 صوتاً؛ وهذه قراءة جماهيرية منسوبة إلى المنصة وليست درجة تحريرية صادرة عن VibeCritic. في المقابل، لا تتضمن المادة المتاحة مراجعات نقدية مستقلة، ولا مصدراً رسمياً جُمعت مادته البحثية. لذلك يمكن عرض الفرضية والبيانات الوصفية والمتوسط، لكن لا يمكن حسم مستوى التنفيذ أو جودة التجربة.",
-        "verdict": "الحكم الأكثر انضباطاً هنا هو أن Dispatch تملك فرضية معلنة تجمع إدارة فريق أبطال خارقين مع قرارات إرسالهم إلى الطوارئ وشؤون العمل والعلاقات، وأن جمهور RAWG منحها متوسطاً موثقاً قدره 4.4 من 5 عبر 252 صوتاً. هذا مؤشر على تقييم المستخدمين المسجلين في تلك المنصة، لا على إجماع نقدي ولا على تقييم مستقل من VibeCritic. كما أن غياب المراجعات المستقلة في ملف البحث، وغياب مصدر رسمي مجمّع، يتركان أسئلة مهمة بلا جواب: كيف تنفذ اللعبة أنظمتها؟ وهل تتوازن عناصرها؟ لا تكفي المعلومات المتاحة للإجابة، ومن ثم ينبغي قراءة هذا النص كعرض تحليلي محدود بالأدلة لا كتوصية مبنية على تجربة مباشرة.",
-        "body": "### فرضية العمل: أبطال داخل مكتب\n\nتضع البيانات الوصفية المنشورة في RAWG لعبة Dispatch ضمن تصور يجمع الكوميديا المرتبطة بمكان العمل وعالم الأبطال الخارقين. ووفق وصف المنصة، تتمثل المهمة في إدارة فريق مختل وظيفياً من أبطال غير اعتياديين، ثم اختيار من يُرسل إلى حالات الطوارئ المنتشرة في المدينة. ويضيف الوصف عناصر أخرى إلى هذه الفرضية: موازنة سياسات المكتب والعلاقات الشخصية، إلى جانب سعي الشخصية نفسها إلى أن تصبح بطلاً. هذه معلومات عن الإطار المعلن، وليست دليلاً على طريقة كتابة كل موقف أو على نتيجة الخيارات أثناء اللعب.\n\nتبدو أهمية الوصف في أنه يقدم أكثر من فعل واحد: إدارة أفراد، واتخاذ قرار بشأن الاستجابة، والتعامل مع محيط مهني وشخصي. لكن لفظ «الخيارات مهمة» الوارد في تعريف RAWG يظل تعبيراً عن تصور اللعبة كما تعرضه بطاقة الفهرسة؛ لا تكشف البيانات مقدار أثر كل خيار، ولا إن كان يغيّر مسار الأحداث أو يقتصر على إدارة المهمة. لذلك يصح الحديث عن عناصر الفرضية التي يسميها المصدر، ولا يصح تحويلها إلى حكم بأن القرارات عميقة أو أن العلاقات مؤثرة فعلاً.\n\n### ما تقوله بطاقة الفهرسة وما لا تقوله\n\nيسجل RAWG النوع بوصفه أكشن ومغامرة واستراتيجية وعادية ومستقلة، كما يدرج AdHoc Studio مطوراً وناشراً. ويورد الملف تاريخ إصدار هو 22 أكتوبر 2025، ومنصات Nintendo Switch وPlayStation 5 والحاسوب الشخصي. هذه بيانات تعريفية محددة، تساعد على توضيح موضع اللعبة في الفهرس ونطاق المنصات المسجل، لكنها لا تثبت وحدها توافر كل نسخة حالياً أو اختلاف محتواها بين المنصات. كما أن تصنيفات الأنواع لا تكشف مقدار حضور كل عنصر أو كيفية تفاعله مع غيره.\n\nوتتضمن بطاقة RAWG وسوماً منها: أجواء، ورعب، ورسوم بكسلية، وداكن، ومخيف، و8-Bit، وASCII، وخلل رقمي. ينبغي التعامل معها باعتبارها وسوماً فهرسية لا مراجعة فنية. وجود وسم «رسوم بكسلية» لا يبرهن على جودة الصورة أو أسلوبها في الحركة، كما أن وسوم الرعب والظلام لا تكفي لوصف النبرة الفعلية أو مدى حضورها. كذلك لا تتيح البيانات أحكاماً عن الصوت أو الأداء أو الإيقاع؛ ولا يصح استنتاج أي من ذلك من صورة الغلاف أو بيانات الإعلان.\n\n### متوسط الجمهور: رقم منسوب لا حكم تحريري\n\nالمتوسط المتاح هو 4.4 من 5، ومصدره RAWG، وعدد الأصوات المسجل 252. هذه هي قراءة الجمهور كما تعرضها المنصة، ويجب إبقاؤها مرتبطة بمصدرها ومقياسها وحجم المشاركة المذكور، لا تقديمها كأنها نتيجة قياس مستقل أجرته VibeCritic. والدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic. كما لا تتضمن الأدلة توزيع الأصوات أو تاريخ احتسابها أو تفاصيل هوية المشاركين، لذا لا يمكن معرفة مدى تباين الآراء أو تفسير أسباب التقييم من المتوسط وحده.\n\nوجود 252 صوتاً يجعل الرقم أكثر تحديداً من انطباع فردي، لكنه لا يزيل حدود بيانات المنصة ولا يحوله إلى إجماع شامل. المتوسط يختصر الاستجابات في قيمة واحدة؛ ولا يخبرنا إن كان أصحاب الأصوات يفضلون إدارة الفريق أو الكوميديا أو الخيارات، ولا ما إذا كانت آراؤهم متفقة على جانب بعينه. لذلك يفيد الرقم في نقل مؤشر جمهور RAWG بدقة، لا في إثبات جودة عناصر اللعبة أو توقع تجربة كل لاعب.\n\n### غياب التغطية النقدية وحدود الاستنتاج\n\nيذكر ملف البحث أن عدد المراجعات المستقلة التي عُثر عليها صفر، وأن عدد ناشري المراجعات المستقلين صفر أيضاً، كما يحدد جاهزية المادة بأنها مناسبة لقراءة الجمهور بسبب توافر متوسط RAWG. ويقول الملف إن البحث شمل خمسة خلاصات إخبارية، لكنه لا يقدم مراجعات نقدية منها. كذلك يشير إلى أن جمع المصادر الرسمية لم ينجح. هذه حدود مؤثرة: لا توجد هنا قراءات منشورة يمكن نسب تحليل تفصيلي إليها، ولا مادة رسمية مجمعة تسمح بمقارنة الوصف الترويجي بما تحقق في المنتج.\n\nيوجد مقطع ترويجي بعنوان «Dispatch Launch Trailer» على قناة XBOX، موصوف في الملف بأنه إعلان ترويجي عام قابل للتضمين. وجوده يثبت توفر مادة دعائية بهذا العنوان والقناة وفق سجل الأدلة، لكنه لا يجعلها مراجعة ولا يغني عن مصادر موثقة عن الأنظمة أو المحتوى. كما أن ورود اقتباس من ويكيبيديا يذكر اللعبة وسنة 2025 لا يعوض غياب مصدر نقدي أو رسمي؛ أما وصف الفكرة التفصيلي في الملف فمصدره RAWG.\n\nوعليه، يستطيع القارئ أن يتعرف إلى الإطار المعلن، وأسماء المطور والناشر، والمنصات والتصنيفات المسجلة، وأن يضع متوسط الجمهور في سياقه الصحيح. لكنه لا يستطيع من هذه الأدلة وحدها حسم جودة التنفيذ أو توازن الإدارة أو أثر القرارات، ولا تقييم الصورة والصوت والسرد. الفصل بين ما تسجله الفهارس وما يثبته النقد ضروري هنا: الأول يرسم ملامح تعريفية، والثاني غائب عن المادة المتاحة، فلا ينبغي ملء الفراغ بتخمينات.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
-        "pros": [
-          "يصف RAWG فرضية محددة تجمع إدارة فريق من الأبطال وإرسالهم إلى حالات طوارئ.",
-          "يتضمن الوصف عناصر سياقية معلنة هي سياسات المكتب والعلاقات الشخصية ومسعى الشخصية إلى أن تصبح بطلاً.",
-          "يعرض RAWG متوسطاً جماهيرياً موثقاً قدره 4.4 من 5 مع ذكر عدد الأصوات: 252.",
-          "تسجل بطاقة الفهرسة المطور والناشر والمنصات وتاريخ الإصدار، ما يوفر معلومات تعريفية محددة."
-        ],
-        "cons": [
-          "لا يتضمن ملف البحث أي مراجعات مستقلة أو ناشرين نقديين يمكن الاستناد إلى آرائهم.",
-          "لا يقدم ملف الأدلة مصدراً رسمياً مجمّعاً يتيح التحقق من تفاصيل التنفيذ أو مقارنة المنتج بالوصف.",
-          "لا يوضح متوسط RAWG توزيع الأصوات أو أسباب التقييم، لذلك لا يحسم تباين آراء المشاركين.",
-          "الوسوم والبيانات الوصفية لا تكفي لإثبات جودة الصورة أو الصوت أو السرد أو توازن الأنظمة."
-        ],
-        "title": "Dispatch",
-        "type": "game",
-        "sourceId": "game:337273",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/dispatch-2",
-        "sourceRating": 4.4,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 252,
-        "sourceRatingCheckedAt": "2026-12-01T23:04:48.964Z",
-        "audienceScore": 8.8,
-        "releaseDate": "2025-10-22",
-        "poster": "https://media.rawg.io/media/games/2f6/2f6c45362818859574ac0e37edf3d3c4.jpg",
-        "backdrop": "https://media.rawg.io/media/games/2f6/2f6c45362818859574ac0e37edf3d3c4.jpg",
-        "genres": [
-          "Action",
-          "Adventure",
-          "Strategy",
-          "Casual",
-          "Indie"
-        ],
-        "platforms": [
-          "Nintendo Switch",
-          "PlayStation 5",
-          "PC"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action",
-          "Adventure",
-          "Strategy",
-          "Casual",
-          "Indie"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/dispatch-2",
-            "extract": "Dispatch is a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Dispatch",
-            "extract": "Dispatch or dispatches may refer to: == Arts and entertainment == Dispatch (band), an American jam band Dispatch (EP), their 2011 extended-play release Dispatches (book), a 1977 book by Michael Herr about the Vietnam War Dispatch (video game), a 2025 video game developed by AdHoc Studio == Media == === Newspapers === ==== United States ==== Desert Dispatch, Barstow, California Cordele Dispatch, Georgia The Dispatch / The Rock Island Argus, daily newspaper of East Moline, Illinois Dispatch, which merged to form The Commercial Dispatch, Mississippi St. Louis Dispatch, which merged to form the St. Louis Post-Dispatch, daily newspaper of St. Louis, Missouri Hudson Dispatch, New Jersey New York Dispatch, New York, New York The Dispatch (Lexington), Lexington, North Carolina The Daily Dispatch, Henderson, North Carolina The Columbus Dispatch, daily newspaper of Columbus, Ohio Pittsburgh Dispatch, Pittsburgh, Pennsylvania The York Dispatch, York, Pennsylvania Dallas Dispatch, Texas Richmond Dispatch, which merged to form the Richmond Times-Dispatch, daily newspaper of Richmond, Virginia Dispatch, which merged to form The Herald-Dispatch, West Virginia ==== Elsewhere ==== The Dispatch (Jammu and Kashmir...",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "YouTube — XBOX",
-            "url": "https://www.youtube.com/watch?v=6Oxrq__9JHc",
-            "extract": "Verified public, embeddable promotional trailer: Dispatch Launch Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "6Oxrq__9JHc",
-        "youtubeVideoTitle": "Dispatch Launch Trailer",
-        "reviewMode": "audience"
-      },
+      "article": null,
       "lastError": null,
       "provider": "openai",
       "tokens": 7345,
@@ -7041,7 +6884,8 @@
         "reason": "Gemini editorial review skipped: service temporarily unavailable (HTTP 503); local article validation remains required"
       },
       "articlePath": "src/content/reviews/game-dispatch-337273.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-dispatch-337273/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-dispatch-337273/",
+      "publishedAt": "2026-12-02T07:16:04.142Z"
     }
   },
   "providers": {},
@@ -7110,6 +6954,11 @@
       "articles": 9,
       "requests": 30,
       "tokens": 68988
+    },
+    "2026-12-02": {
+      "articles": 0,
+      "requests": 0,
+      "tokens": 0
     }
   },
   "history": [],
