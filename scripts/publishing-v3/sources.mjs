@@ -363,7 +363,7 @@ export async function isPublishedCandidate(candidate, { excludeFile = "" } = {})
   const used = await publishedKeys(excludeFile);
   return publishedIdentityKeys(candidate?.type,candidate?.id,candidate?.name,candidate?.date).some(key=>used.has(key));
 }
-async function wikiEvidence(title) {
+async function wikiEvidence(title, type) {
   const search = await get("https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srsearch=" + encodeURIComponent(title) + "&srlimit=5");
   const normalize = value => clean(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
   const target = normalize(title);
@@ -379,6 +379,7 @@ async function wikiEvidence(title) {
     if (fullExtract.length > extract.length) extract = fullExtract;
   } catch { /* Keep the verified summary extract when the full article endpoint is unavailable. */ }
   if (extract.length < 100) throw new Error("Independent source is too thin after full lead-section fallback");
+  if (!isReviewTextAboutWork(extract, title, type)) throw new Error("Wikipedia title collision: page content does not identify the requested " + type + " work");
   let receptionExtract = "";
   try {
     const sections = await get("https://en.wikipedia.org/w/api.php?action=parse&prop=sections&format=json&page=" + encodeURIComponent(hit.title));
@@ -418,7 +419,9 @@ async function findOfficialYoutubeTrailer(title,type) {
   const ids = candidates.map(item=>item.id.videoId).join(",");
   const details = await get("https://www.googleapis.com/youtube/v3/videos?" + new URLSearchParams({part:"snippet,status",id:ids,key}));
   const byId = new Map((details.items || []).map(item=>[item.id,item]));
-  const trustedChannel = /official|pictures|studios|films|hbo|netflix|prime video|disney|warner|paramount|sony|universal|20th century|lionsgate|bandai|capcom|nintendo|playstation|xbox|ubisoft|electronic arts|ea games|rockstar|bethesda|square enix|konami|sega|riot games|blizzard|activision|cd projekt|fromsoftware/i;
+  // "Official" is self-asserted text, not proof of ownership. Only recognize
+  // known rights-holder/platform channel names; generic fan channels must fail.
+  const trustedChannel = /\\b(?:netflix|prime video|amazon mgm studios|hbo|max|disney|marvel entertainment|star wars|warner bros(?: pictures)?|sony pictures|universal pictures|paramount pictures|lionsgate|apple tv|a24|focus features|bbc|fx networks|hulu|peacock|crunchyroll|nintendo|playstation|xbox|ubisoft|electronic arts|ea games|rockstar games|bethesda|square enix|konami|sega|riot games|blizzard entertainment|activision|cd projekt red|fromsoftware|capcom)\\b/i;
   const tokens = [...new Set(normalizeWords(title))];
   const ranked = candidates.map(candidate=>{
     const video = byId.get(candidate.id.videoId);
@@ -602,7 +605,7 @@ export async function collectEvidence(candidate) {
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
-    wikiEvidence(candidate.name),
+    wikiEvidence(candidate.name,candidate.type),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
     collectIndependentReviews(candidate.name,candidate.type),
     fetchOfficialSource(metadata.homepage)
