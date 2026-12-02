@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
   "lastUpdated": "2026-12-01",
-  "sourceMainSha": "497bf2186acbf08b1e13a39d614298b15ba423e0",
-  "previousAuditMainSha": "0d5e5f72f9de639e3a9bb3af418560b025e24d2e",
+  "sourceMainSha": "40d7f648425f8b7b18c7e54c6b6eab2d4320cc38",
+  "previousAuditMainSha": "497bf2186acbf08b1e13a39d614298b15ba423e0",
   "articleCount": 302,
   "previousArticleCount": 302,
   "growthSincePreviousAudit": 0,
-  "reviewedUniqueCount": 92,
-  "pendingCount": 210,
+  "reviewedUniqueCount": 96,
+  "pendingCount": 206,
   "currentRun": {
     "date": "2026-12-01",
-    "batch": "11",
+    "batch": "12",
     "articlesChecked": 4,
-    "newlyReviewed": 0,
-    "revalidated": 4,
-    "articleCorrections": 3,
+    "newlyReviewed": 4,
+    "revalidated": 0,
+    "articleCorrections": 4,
     "sitePolicyPageUpdated": false,
-    "sourceMainSha": "497bf2186acbf08b1e13a39d614298b15ba423e0",
+    "sourceMainSha": "40d7f648425f8b7b18c7e54c6b6eab2d4320cc38",
     "livePagesChecked": 0,
     "homepageChecked": false,
-    "prNumber": 240,
+    "prNumber": 244,
     "mergeCommit": null,
     "mergedAt": null,
     "previewVerified": false,
-    "previewUrl": "https://2cfc9cc8.vibecritic.pages.dev",
+    "previewUrl": null,
     "productionVerified": false,
     "productionUrl": "https://vibecritic.pages.dev",
-    "testsPassed": true,
-    "pullRequestChecks": "passed",
-    "qualityChecks": "passed",
-    "sitemap": "passed",
-    "cloudflarePages": "preview-deployed",
+    "testsPassed": false,
+    "pullRequestChecks": "pending",
+    "qualityChecks": "pending",
+    "sitemap": "pending",
+    "cloudflarePages": "pending",
     "workerBuild": "not-run-no-worker-files-changed",
     "canonicalAndRobots": "pending",
     "imageLinks": "pending-live-check",
     "videoPlaybackVerified": false,
-    "videoNote": "تم التحقق من روابط الفيديو الرسمية عبر المصادر؛ لم يُختبر تشغيل المشغل الفعلي بعد.",
-    "branch": "audit/editorial-batch-11-2026-12-01",
-    "notes": "إعادة تحقق لأربع مواد: ثبتت جودة مراجعة Hades II اليدوية دون تعديل؛ خُفضت الصفحة الآلية المكررة إلى limited بلا درجة وربطت بالمراجعة الكاملة؛ خُفضت Helldivers 2 إلى limited وحذفت درجتها غير المسندة مع إضافة مراجعات مستقلة وتصحيح المنصات؛ وصُحح عدد تقييمات مستخدمي Metacritic لفيلم The End of Oak Street من 106 إلى 88. لا تغييرات على V3 أو جدوله أو أسراره أو مفاتيح API أو حدود الاستخدام أو الإعلانات. نجحت اختبارات PR #240 بعد استعادة sourceId الإلزامي في صفحتي Hades II المكررة وHelldivers 2؛ نجح البناء وschema وSEO وsitemap ومعاينة Cloudflare. لم تُفحص الصفحات مباشرة داخل المتصفح، لذلك بقي previewVerified وproductionVerified false."
+    "videoNote": "تم التحقق من عناوين الفيديو المرجعية لـJourney وShoplifters وAlice in Borderland؛ بقي رابط City of God كما هو دون وصفه بأنه رسمي. لم يُختبر تشغيل المشغلات أو تنزيل الصور مباشرة. بقيت روابط poster/backdrop الحالية كما هي لعدم توثيق بدائل مباشرة صالحة.",
+    "branch": "audit/editorial-batch-12-2026-12-01",
+    "notes": "الدفعة 12 حسنت أربع مراجعات قصيرة: Journey وShoplifters وAlice in Borderland وCity of God. زيد التحليل المحدد وأضيفت مصادر نقدية/رسمية وروابط فيديو موثقة حيث أمكن. صُحح اسم Kirin Kiki، وفُصل تاريخ بداية Alice in Borderland عن موعد الموسم الثالث، وثُبت تاريخ الإصدار البرازيلي لـCity of God. لم تتغير أي درجة تحريرية أو محاورها، ولم يُستبدل تقييم VibeCritic بتقييم الجمهور. لم تُحذف مقالات ولم تُرقَّ معاينة إلى مراجعة نهائية. لم تتغير ملفات V3 أو الجداول أو الأسرار أو المفاتيح أو حدود الاستخدام أو إعدادات الإعلانات."
   },
   "reviewed": [
     {
@@ -760,6 +760,38 @@
       "contentSha": "f504f71920afeb2096b642699af93d3406530061",
       "status": "direct-critical-sources-and-snapshot-refreshed",
       "note": "استُبدل رابط IGN العام بروابط مباشرة إلى The Guardian وTime Out وRogerEbert.com وTheWrap، وحُدثت لقطة RT 67%/110 وMetacritic 58/23 والجمهور 46%. بقيت درجة VibeCritic 6.6."
+    },
+    {
+      "path": "src/content/reviews/game-journey-vibecritic-manual.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "3dd8e9924c3381f579d8eb7d1a3871b704de967a",
+      "status": "corrected",
+      "note": "وُسع التحليل من مادة موجزة إلى مراجعة تناقش اقتصاد الأنظمة والسرد الرمزي والموسيقى والتعاون العابر وحدود إعادة اللعب؛ أضيفت مراجعتا GameSpot وThe Guardian، وصُحح عنوان الفيديو إلى مادة موثقة من قناة thatgamecompany. بقيت درجة 8.0 ومحاورها دون تغيير."
+    },
+    {
+      "path": "src/content/reviews/movie-shoplifters-vibecritic-manual.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "71b29a08fd3b03acd4800e287b743c01bc996f2a",
+      "status": "corrected",
+      "note": "وُسع التحليل حول الرعاية والتناقض الأخلاقي والأداء والصورة والإيقاع؛ صُحح اسم Kirin Kiki في الطاقم والنص، وأضيفت مصادر GAGA وAOI Pro وBFI وRogerEbert.com، واستُبدل الفيديو بإعلان GAGA الرسمي. بقيت درجة 8.7 ومحاورها دون تغيير."
+    },
+    {
+      "path": "src/content/reviews/series-alice-in-borderland-vibecritic-manual.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "2ad2883f4735689267c221edd47756c58fa2a906",
+      "status": "corrected",
+      "note": "وُضحت تغطية المراجعة للمواسم الثلاثة، مع تمييز تاريخ بداية السلسلة عن موعد الموسم الثالث في 25 سبتمبر 2025؛ أضيف تحليل اختلاف المواسم ومصادر Netflix وRotten Tomatoes وMetacritic، واستُبدل المقطع بإعلان Netflix الرسمي للموسم الثالث. بقيت درجة VibeCritic 7.8 ومحاورها دون تغيير."
+    },
+    {
+      "path": "src/content/reviews/movie-city-of-god-vibecritic-manual.md",
+      "reviewedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "contentSha": "2044c202619c0a61d76a718291047f4c098c2e91",
+      "status": "corrected",
+      "note": "وُسع التحليل حول منظور Rocket والمكان والمونتاج والأداء وأخلاقيات تصوير العنف؛ ثُبت تاريخ الإصدار البرازيلي 30 أغسطس 2002 من Globo Filmes، وأضيفت مراجعات BFI وRogerEbert.com. لم تتغير الدرجة أو المحاور، ولم يوصف رابط الفيديو بأنه رسمي لعدم توثيق ناشره."
     }
   ],
   "siteChecks": {
@@ -787,11 +819,6 @@
     "summary": "Rechecked the official AdSense Program Policies (last updated August 4, 2026), Google Publisher Policies, Google Search Essentials, helpful-content guidance, and consent requirements on 2026-11-24. Confirmed restrictions on copyright infringement, misrepresentation, deceptive navigation, and ads on non-content pages. Google's Search guidance warns against scaled content made mainly for rankings, including automated or AI-produced pages that add little value; it explicitly states there is no preferred word count. A Google-certified CMP integrated with IAB TCF is required for personalized ads to users in the EEA, UK, and Switzerland. This is a compliance review, not an AdSense approval prediction."
   },
   "nextBatch": [
-    "src/content/reviews/series-black-doves-season-2-2026.md",
-    "src/content/reviews/game-journey-vibecritic-manual.md",
-    "src/content/reviews/movie-shoplifters-vibecritic-manual.md",
-    "src/content/reviews/series-alice-in-borderland-vibecritic-manual.md",
-    "src/content/reviews/movie-city-of-god-vibecritic-manual.md",
     "src/content/reviews/game-ori-and-the-will-of-the-wisps-vibecritic-manual.md",
     "src/content/reviews/game-outer-wilds-vibecritic-manual.md",
     "src/content/reviews/game-prince-of-persia-the-lost-crown-vibecritic-manual.md"
@@ -1009,6 +1036,30 @@
       "productionUrl": "https://vibecritic.pages.dev",
       "livePagesChecked": 0,
       "workerBuild": "publishing-heartbeat-success; ai-review-limiter-failed-unrelated-no-worker-files-changed"
+    },
+    {
+      "date": "2026-12-01",
+      "batch": "11",
+      "sourceMainSha": "497bf2186acbf08b1e13a39d614298b15ba423e0",
+      "branch": "audit/editorial-batch-11-2026-12-01",
+      "branchCommit": "55e246b7a9be2b30d1f3a5636782a8f17d4f8b46",
+      "articlesChecked": 4,
+      "newlyReviewed": 0,
+      "revalidated": 4,
+      "articleCorrections": 3,
+      "pullRequest": 240,
+      "mergedAt": "2026-12-01T13:42:43Z",
+      "mergeCommit": "40d7f648425f8b7b18c7e54c6b6eab2d4320cc38",
+      "previewVerified": false,
+      "productionVerified": false,
+      "productionUrl": "https://vibecritic.pages.dev",
+      "qualityChecks": "PR checks passed; main validation pending",
+      "pullRequestChecks": "passed",
+      "sitemap": "passed",
+      "cloudflarePages": "preview deployment recorded; direct page verification pending",
+      "workerBuild": "not-run-no-worker-files-changed",
+      "livePagesChecked": 0,
+      "notes": "أعيد التحقق من أربع مواد: بقيت مراجعة Hades II اليدوية دون تعديل؛ أُعيد تصنيف النسخة المكررة من Hades II وHelldivers 2 إلى limited وأزيلت الدرجة غير المسندة من كل منهما؛ صُحح عدد تقييمات مستخدمي Metacritic لفيلم The End of Oak Street إلى 88. دُمج PR #240. لم تُفحص صفحات الإنتاج أو تشغيل الفيديو يدوياً."
     }
   ],
   "staleQueueEntries": [
@@ -1027,6 +1078,12 @@
         "src/content/reviews/series-the-pitt-season-2-2026.md"
       ],
       "note": "المسار القديم غير موجود؛ الملفان الحاليان أُدرجا في الدفعة التالية للمراجعة بدلاً من افتراض تطابقهما."
+    },
+    {
+      "path": "src/content/reviews/series-black-doves-season-2-2026.md",
+      "status": "absent-from-current-main",
+      "checkedAt": "2026-12-01",
+      "note": "المسار الموجود في nextBatch لا يظهر في main (404). لم يُنشأ أو يُستبدل بملف مشابه؛ أزيل من الدفعة القادمة كي لا يتكرر الفشل."
     }
   ]
 }
