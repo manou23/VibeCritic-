@@ -119,7 +119,7 @@ function decodeHtml(value) {
     .replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)));
 }
 function xmlValue(block, tag) {
-  const match = block.match(new RegExp("<" + tag + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + tag + ">", "i"));
+  const match = block.match(new RegExp("<" + tag + "(?:\\s[^>]*)?>([\s\S]*?)</" + tag + ">", "i"));
   return match ? decodeHtml(match[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1").replace(/<[^>]+>/g," ").trim()) : "";
 }
 function rssReviewItems(xml,provider="") {
@@ -413,7 +413,7 @@ function normalizeWords(value) {
 // Single-word titles need extra care: "Blade: Trinity" is not "Trinity".
 export function sourceTitleMatchesWorkTitle(workTitle, sourceTitle, type = "movie", context = "") {
   const work = normalizeWords(workTitle);
-  const source = clean(sourceTitle).toLowerCase().normalize("NFKD").replace(/\\p{M}/gu,"");
+  const source = clean(sourceTitle).toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"");
   const sourceWords = normalizeWords(sourceTitle);
   if (!work.length || !sourceWords.length || !work.every(word => sourceWords.includes(word))) return false;
   if (work.length === 1) {
@@ -430,8 +430,8 @@ export function sourceTitleMatchesWorkTitle(workTitle, sourceTitle, type = "movi
 function extractPageTitle(html) {
   const source = String(html || "");
   const meta = source.match(/<meta[^>]+(?:property|name)=["'](?:og:title|twitter:title)["'][^>]+content=["']([^"']+)["']/i)?.[1];
-  const title = source.match(/<title[^>]*>([\\s\\S]*?)<\\/title>/i)?.[1];
-  const heading = source.match(/<h1[^>]*>([\\s\\S]*?)<\\/h1>/i)?.[1];
+  const title = source.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1];
+  const heading = source.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
   return clean(decodeHtml(meta || title || heading || ""));
 }
 async function findOfficialYoutubeTrailer(title,type) {
