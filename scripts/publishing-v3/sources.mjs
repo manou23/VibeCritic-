@@ -15,6 +15,13 @@ export function isTrustedReviewUrl(value) {
     return TRUSTED_REVIEW_DOMAINS.some(domain => host === domain || host.endsWith("." + domain));
   } catch { return false; }
 }
+function isTrustedReviewArticleUrl(value) {
+  try {
+    const url = new URL(value);
+    return isTrustedReviewUrl(url.href) && url.protocol === "https:" &&
+      url.pathname.split("/").filter(Boolean).length >= 1;
+  } catch { return false; }
+}
 function extractTrustedReviewUrl(html,baseUrl) {
   const source = String(html || "");
   const candidates = [];
@@ -187,7 +194,7 @@ async function collectIndependentReviews(title,type) {
       try {
         // RSS feeds often expose the original publisher URL separately from
         // the Google/Bing aggregator link. Prefer that trusted URL directly.
-        const directPublisherUrl = isTrustedReviewUrl(item.publisherUrl) ? item.publisherUrl : "";
+        const directPublisherUrl = isTrustedReviewArticleUrl(item.publisherUrl) ? item.publisherUrl : "";
         const initialUrl = directPublisherUrl || (isTrustedReviewUrl(item.link) ? item.link : item.link);
         let response = await fetch(initialUrl,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
         if (!response.ok && directPublisherUrl && initialUrl !== item.link) {
