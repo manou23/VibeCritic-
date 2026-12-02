@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-02T16:16:42.622Z",
+  "updatedAt": "2026-12-02T16:44:46.125Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6853,178 +6853,15 @@
         "popularity": 586,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "published",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-02T16:16:18.945Z",
-      "updatedAt": "2026-12-02T16:16:42.622Z",
+      "updatedAt": "2026-12-02T16:44:46.124Z",
       "nextAttemptAt": null,
-      "evidence": {
-        "title": "Final Fantasy VII Rebirth",
-        "type": "game",
-        "collectedAt": "2026-12-02T16:16:21.616Z",
-        "sourceId": "game:802435",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/final-fantasy-vii-rebirth",
-        "overview": "The Unknown Journey Continues... After escaping from the dystopian city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a vibrant and vast world – sprint across grassy plains on a Chocobo and explore expansive environments. An Expansive World As the party searches for Sephiroth, you will explore the beautiful, expansive regions of the world and open up new areas to discover. Dig deeper into the world of FINAL FANTASY VII with rewarding side content and mini-games, plus various unique forms of transportation to navigate the world. An Evolved Battle System Combine strategic thinking with thrilling action combat alongside your comrades, including newly added characters. Deepen their relationships to unleash powerful team-based combos . Beyond the Walls of Fate In this standalone adventure for fans and newcomers, Cloud and his comrades venture across the planet, their fates unwritten, making each step outside the dystopian city of Midgar fresh and mysterious.",
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/final-fantasy-vii-rebirth",
-            "extract": "The Unknown Journey Continues... After escaping from the dystopian city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a vibrant and vast world – sprint across grassy plains on a Chocobo and explore expansive environments. An Expansive World As the party searches for Sephiroth, you will explore the beautiful, expansive regions of the world and open up new areas to discover. Dig deeper into the world of FINAL FANTASY VII with rewarding side content and mini-games, plus various unique forms of transportation to navigate the world. An Evolved Battle System Combine strategic thinking with thrilling action combat alongside your comrades, including newly added characters. Deepen their relationships to unleash powerful team-based combos . Beyond the Walls of Fate In this standalone adventure for fans and newcomers, Cloud and his comrades venture across the planet, their fates unwritten, making each step outside the dystopian city of Midgar fresh and mysterious.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth",
-            "extract": "Final Fantasy VII Rebirth is a 2024 action role-playing game developed and published by Square Enix. It is the sequel to Final Fantasy VII Remake (2020) and the second in a trilogy of games remaking the 1997 PlayStation game Final Fantasy VII. Like its predecessor, the gameplay of Rebirth combines real-time action with strategic and role-playing elements. Set immediately after Remake's events, players control mercenary Cloud Strife and a party of characters principally comprising the eco-terrorist group AVALANCHE, who embark on a journey across the Planet to prevent the megacorporation Shinra from exploiting its life essence, Mako, as an energy source, and defeat former elite SOLDIER Sephiroth, who seeks to unite with the Planet to achieve greater power. Rebirth entered production in November 2019 prior to Remake's release, and was announced in June 2022. All of the previous game's lead staff return in the same positions, but with Tetsuya Nomura as creative director instead of director, and Naoki Hamaguchi as director instead of co-director. Rebirth was released for the PlayStation 5 on February 29, 2024, and for Windows on January 23, 2025. Versions for Nintendo Switch 2 and Xbox Series...",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Official website — www.square-enix.com",
-            "url": "https://www.square-enix.com/ffvii/en-us/games/rebirth/",
-            "extract": "FINAL FANTASY VII REBIRTH is the highly anticipated new story in the FINAL FANTASY VII remake project, a reimagining of the iconic original game into three standalone titles by its original creators. In this game, players will enjoy various new elements as the story unfolds, culminating in the party’s journey to “The Forgotten Capital” from the original FINAL FANTASY VII. Cloud and his comrades escape the city of Midgar in pursuit of the fallen hero, Sephiroth. As they travel across the world, they find themselves on a journey that will decide the fate of the planet. In this standalone adventure for fans and newcomers, Cloud and his comrades venture across the planet, their fates unwritten, making each step outside the dystopian city of Midgar fresh and mysterious. The battles feature a unique blend of action and strategy, with the new addition of synergy skills and abilities that increases the excitement of combat as you fight on! The world is comprised of multiple regions, each boasting unique environments for players to explore and experience on their adventure. We made several enhancements for the PC release of FINAL FANTASY VII REBIRTH: Lighting has been adjusted, and the game's overall rendering of light is significantly improved. The updated areas and cutscenes present with even greater beauty and clarity than before. NVIDIA DLSS support enables higher frame rates and upscaled resolution, allowing FINAL FANTASY VII REBIRTH to run smoothly with up to 120 FPS on high-spec PC environments. All while the variable refresh rate (VRR) support can improve the gameplay feel further. The LoD for background models and MIP maps for background textures can both be freely configured in the options settings. With this background polygon density and texture density can be set higher than previously, allowing for gameplay with higher-quality graphics. The PC version of FINAL FANTASY VII REBIRTH features three default graphics presets and the ability to customize the settings. These presets have been optimized to allow PC players to experience the game in the best quality possible across different set-ups. While frame rates of up to 120 FPS are supported on high-spec PC environments, we are working on optimizations to make sure that FINAL FANTASY VII REBIRTH plays well on Steam Deck. The minimum hardware specifications required to play FINAL FANTASY VII REBIRTH on PC. Graphics card supporting ShaderModel 6.6 or a later version & OS supporting DirectX 12 Ultimate required. Hardware specifications suited to experiencing the unique features and feel of FINAL FANTASY VII REBIRTH on PC. Hardware specifications that allow you to play FINAL FANTASY VII REBIRTH on PC at the highest level of quality. Enjoy the unique immersion only possible on PC. Connecting a DualSense® controller with a PC allows players to use the same controls as the PS5 version. Keyboard and mouse support has also been added, alongside the option to freely customize the controls between world exploration and combat or mini-games. The digital art book and digital mini-soundtrack (henceforth referred to as “this content”) included in the FINAL FANTASY VII REBIRTH Digital Deluxe Edition, the FINAL FANTASY VII REMAKE & REBIRTH Digital Deluxe Twin Pack and the FINAL FANTASY VII REBIRTH Digital Deluxe Edition Upgrade can be viewed using the Square Enix Digital Content Viewer. *The Square Enix Digital Content Viewer is a digital content viewing service provided by Square Enix. It can be used to view digital content from Square Enix products, such as digital art books and digital soundtracks. The Square Enix Digital Content Viewer can be used on a PC web browser. It can be accessed from the URL below: https://d-viewer.square-enix.com/ It is also possible to access the viewer using the following steps. 1. Right click on FINAL FANTASY VII REBIRTH in your Steam library and select “Properties”. 2. In the “Properties” window, open “Installed files” tab and click on “Browse”. 3. Run the “SQEXDigitalContentViewer.bat” file found in the “OSTAndArtBook” folder. *Logging on to the platform account that the content was purchased on is required in order to view it. *Data transmission costs incurred when using this service are to be borne by the customer. Interface: Japanese, English, French, German, Italian, Spanish, Traditional Chinese, Simplified Chinese and Korean Languages supported by the digital art book and digital mini-soundtrack FINAL FANTASY VII REBIRTH is available on PlayStation 5, Nintendo Switch 2, Xbox Series X|S and PC. Yes, with version update 1.050 FINAL FANTASY VII REBIRTH has released enhancements for the PlayStation®5 Pro, offering an even more immersive experience for PS players: ・A new “Versatility Mode”, which combines the characteristics of the existing \"Performance Mode\" and \"Graphics Mode“, has been added thanks to PS5 Pro's PSSR resolution technology. ・Rendering processing has been optimised exclusively for PS5 Pro in line with PSSR compatibility. ・The gaming experience has been made more stable by using the High CPU Frequency Mode. For more information read the Version 1.050 patch-notes here . Players will be eligible to receive a special Summon Materia, if the corresponding save data is found on the PS5 or PC: ・Leviathan Summoning Materia will be granted for ownership & save data of FINAL FANTASY VII REMAKE. ・Ramuh Summoning Materia will be granted for ownership & save data of FINAL FANTASY VII REMAKE EPISODE INTERmission.",
-            "kind": "official"
-          },
-          {
-            "name": "YouTube — Nintendo of America",
-            "url": "https://www.youtube.com/watch?v=vKbIQTq2EUU",
-            "extract": "Verified public, embeddable promotional trailer: FINAL FANTASY VII REBIRTH – Launch Trailer – Nintendo Switch 2",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 0,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS"
-          ],
-          "feedsSearched": 16,
-          "independentReviewCount": 0,
-          "distinctReviewPublishers": [],
-          "officialSourceCollected": true,
-          "catalogSource": "RAWG",
-          "encyclopediaSource": "Wikipedia"
-        },
-        "reviewReadiness": "audience",
-        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 104 votes; independent critical coverage was insufficient for an editorial review.",
-        "youtubeVideoId": "vKbIQTq2EUU",
-        "youtubeVideoTitle": "FINAL FANTASY VII REBIRTH – Launch Trailer – Nintendo Switch 2",
-        "youtubeChannel": "Nintendo of America",
-        "homepage": "https://ffvii.square-enix-games.com/games/rebirth",
-        "releaseDate": "2024-02-29",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "platforms": [
-          "PC",
-          "PlayStation 5"
-        ],
-        "developers": [
-          "Square Enix"
-        ],
-        "publishers": [
-          "Square Enix"
-        ],
-        "tags": [
-          "Singleplayer",
-          "Steam Achievements",
-          "Full controller support",
-          "Steam Cloud",
-          "Atmospheric",
-          "RPG",
-          "Story Rich",
-          "Open World",
-          "Third Person",
-          "Fantasy",
-          "Action-Adventure",
-          "Action RPG"
-        ],
-        "metacritic": null,
-        "esrbRating": "",
-        "playtime": 71,
-        "rating": 4.3,
-        "ratingScale": 5,
-        "votes": 104,
-        "poster": "https://media.rawg.io/media/games/511/511995d5dfcf18965dbb354d2ba9e176.jpg"
-      },
+      "evidence": null,
       "sections": [],
-      "article": {
-        "headline": "Final Fantasy VII Rebirth: ما الذي يثبته متوسط الجمهور، وما الذي تتركه المصادر مفتوحاً؟",
-        "summary": "تعرض بيانات RAWG متوسط جمهور قدره 4.3 من 5، مستنداً إلى 104 أصوات. هذا الرقم مؤشر محدود على تقييم المستخدمين المسجلين في المنصة، وليس حكماً نقدياً مستقلاً، ولا درجة تحريرية صادرة عن VibeCritic. وتقدم المصادر الرسمية وصفاً لمغامرة تتابع رحلة كلاود ورفاقه بعد مغادرة ميدغار، وتذكر مناطق للاستكشاف ومحتوى جانبيّاً ونظام قتال يمزج الحركة بالتخطيط. لكن ملف الأدلة لا يضم مراجعات نقدية مستقلة، ولا يكفي لإثبات جودة التنفيذ أو حسم تفاصيل التجربة. لذلك ينبغي قراءة المتوسط إلى جانب طبيعة المصادر وحدودها، لا بوصفه خلاصة شاملة للعبة.",
-        "verdict": "المتاح يسمح بتوصيف Final Fantasy VII Rebirth بوصفها لعبة تقمص أدوار وحركة من Square Enix، تواصل أحداث مشروع إعادة صنع Final Fantasy VII وتوسّع الرحلة إلى ما وراء ميدغار، وفق المعلومات الرسمية والمرجعية. كما يتيح متوسط RAWG، 4.3 من 5 من 104 أصوات، معرفة اتجاه تقييم جمهور المنصة وحده. لكنه لا يثبت أسباب هذا التقييم ولا يمثل آراء النقاد، إذ لا تتوافر هنا مراجعات تحريرية مستقلة يمكن تحليلها أو نسب أحكام إليها. ولا يمكن من الوصف التسويقي أو بيانات الفهرسة تقرير جودة الرسوم أو الصوت أو السرد، أو إصدار حكم نهائي على اللعبة. الخلاصة المنضبطة هي أن لدينا مؤشرات تعريفية ومتوسطاً جماهيرياً موثقاً، لا تقييماً تحريرياً مكتمل الأدلة.",
-        "body": "## متوسط جمهور RAWG ليس حكماً تحريرياً\n\nيسجل ملف اللعبة في RAWG متوسطاً مقداره 4.3 من 5، بناءً على 104 أصوات. هذه هي نتيجة الجمهور المتاحة هنا، وينبغي نقلها كما هي مع نسبتها إلى المنصة وعدد المشاركين، لا تحويلها إلى حكم عام على جودة اللعبة أو إلى انطباع نقدي منسوب إلى محرر. الدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic؛ إنها متوسط RAWG كما ورد في البيانات. ولا تتضمن الأدلة توزيع الأصوات أو تاريخ كل تقييم أو تفسير أصحابه، لذلك لا يمكن معرفة مدى تباين الآراء، أو دوافع التقييم، أو ما إذا كانت الأصوات تعكس منصات مختلفة.\n\nكذلك لا يجوز خلط هذا الرقم برأي النقاد. ملف البحث يذكر عدم العثور على مصادر مراجعات تحريرية مستقلة، وأن عدد الناشرين النقديين المتميزين المتاحين هو صفر. وهذا لا يعني أن اللعبة لم تُراجع في أي مكان، بل يعني أن مواد مراجعة نقدية مستقلة غير متوفرة ضمن مجموعة الأدلة الحالية. لذلك لا ننسب إلى النقاد موقفاً إيجابياً أو سلبياً، ولا نستخرج من المتوسط الجماهيري نتيجة نقدية بديلة.\n\n## رحلة تتسع خارج ميدغار: الوصف الرسمي وما يثبته\n\nتصف Square Enix اللعبة بأنها جزء جديد من مشروع إعادة تقديم Final Fantasy VII في ثلاثة أعمال مستقلة، وتقول إن كلاود ورفاقه يغادرون ميدغار سعياً وراء سيفروث. كما تحدد الرحلة إلى Forgotten Capital بوصفها نقطة تتجه إليها الأحداث. هذه معلومات عن إطار القصة كما تقدمه الجهة الناشرة، لكنها لا تكشف وحدها كيف يتطور السرد أو كيف يتصل بكل تفاصيل الجزء السابق. ووصف اللعبة بأنها مغامرة مستقلة موجهة إلى محبي السلسلة والوافدين الجدد هو تصريح رسمي عن تقديمها المقصود، لا برهان على أن كل عناصر القصة مفهومة بلا معرفة سابقة.\n\nوتشير صفحة RAWG إلى مناطق واسعة للاستكشاف، وركوب تشوكوبو، ومحتوى جانبي وألعاب مصغرة ووسائل تنقل متنوعة. وتعرض الصفحة الرسمية عالماً موزعاً على مناطق ذات بيئات مختلفة. يثبت ذلك أن الاتساع والاستكشاف جزءان معلنان من تصميم اللعبة، لكنه لا يقيس تنوع تلك المناطق فعلياً، أو مقدار التكرار، أو قيمة الأنشطة الجانبية. لا تتضمن المواد المجمعة ملاحظات لعب مباشرة أو مراجعة تختبر هذه العناصر، ومن ثم يجب إبقاء الفرق واضحاً بين ما تعد به صفحات المنتج وما يمكن إثباته بتجربة موثقة.\n\n## القتال والمنصات: حقائق معلنة لا أحكام جودة\n\nبحسب RAWG والموقع الرسمي، يجمع القتال بين الحركة والاستراتيجية، ويتيح العمل مع الرفاق، مع إضافة مهارات وقدرات تآزرية. ويذكر وصف RAWG أن تعميق العلاقات بين الشخصيات يتيح تنفيذ مجموعات قتالية مشتركة. يمكن استخلاص أن التعاون بين أعضاء الفريق عنصر مقصود في النظام، لكن لا يمكن الجزم بمدى توازنه أو سهولة تعلمه أو تنوعه من هذا الوصف وحده. لا توجد ضمن الأدلة مراجعة تنقل نتائج اختبار القتال، ولذلك لا يصح وصفه بأنه ممتع أو متقن، كما لا يصح افتراض عكس ذلك.\n\nأما المنصات، فتذكر البيانات المرجعية PC وPlayStation 5، بينما تسرد الصفحة الرسمية أيضاً Nintendo Switch 2 وXbox Series X|S إلى جانب PS5 وPC. وتفصل الصفحة الرسمية بعض خصائص نسخة الحاسوب، ومنها دعم DLSS وخيارات ضبط الرسوم ومساندة لوحة المفاتيح والفأرة، كما تذكر تحسينات خاصة بـPlayStation 5 Pro. هذه تصريحات عن الإصدارات والخصائص المعلنة، وليست نتائج اختبار أداء مستقل. ولا تكفي وحدها للحكم على ثبات الأداء على أجهزة بعينها أو على جودة الصورة والصوت؛ فذلك يحتاج إلى قياس أو مشاهدة مباشرة غير متاحين في ملف الأدلة.\n\n## حدود القراءة وما يمكن قوله بثقة\n\nتؤكد الموسوعة أن اللعبة صدرت أولاً على PlayStation 5 في 29 فبراير 2024، ثم على Windows في 23 يناير 2025، وتصفها بأنها لعبة تقمص أدوار وحركة طورتها ونشرتها Square Enix. وتنسجم هذه الوقائع مع تعريف المنتج، لكنها لا تضيف تقييماً فنياً. كما أن المقطع المفهرس هو إعلان إطلاق ترويجي من Nintendo of America، لا مراجعة نقدية؛ فلا ينبغي التعامل معه بوصفه دليلاً على جودة اللعب أو مظهراً محايداً للتجربة.\n\nوعليه، تدعم المصادر ثلاث نقاط محدودة: هوية اللعبة وموقعها ضمن مشروع إعادة الصنع، العناصر التي تعلنها الشركة في العالم والقتال، ومتوسط جمهور RAWG المحدد. أما جودة السرد أو التمثيل أو الرسوم والصوت، ومدى نجاح المحتوى الجانبي، وأسباب رضا المصوتين أو اعتراضهم، فتبقى مسائل غير محسومة هنا. هذه الحدود ليست عيوباً مثبتة في اللعبة؛ إنها حدود ما تسمح به المواد المتاحة. والقراءة الأمينة تحفظ الفاصل بين بيانات الفهرسة، والتصريحات الرسمية، ومتوسط الجمهور، من دون اختراع تقييم نقدي لا تسنده الأدلة.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
-        "pros": [
-          "توضح المصادر الرسمية موقع اللعبة ضمن مشروع إعادة صنع Final Fantasy VII وتعرض إطار رحلة كلاود ورفاقه بعد مغادرة ميدغار.",
-          "تذكر RAWG والصفحة الرسمية عناصر استكشاف ومناطق متعددة ومحتوى جانبياً، بما في ذلك الألعاب المصغرة ووسائل التنقل.",
-          "تسجل RAWG متوسط جمهور موثقاً مقداره 4.3 من 5 مع بيان عدد الأصوات: 104."
-        ],
-        "cons": [
-          "لا تتوافر في ملف الأدلة مراجعات نقدية مستقلة؛ لذلك لا يمكن عرض رأي نقدي موثق أو مقارنة مواقف الناشرين.",
-          "لا يشرح المتوسط توزيع الأصوات أو أسبابها، فلا يمكن حسم مدى اتفاق المصوتين أو تفسير تقييمهم.",
-          "لا تثبت أوصاف المنتج وبيانات الفهرسة جودة الصورة أو الصوت أو السرد أو الأداء الفعلي على المنصات المختلفة."
-        ],
-        "title": "Final Fantasy VII Rebirth",
-        "type": "game",
-        "sourceId": "game:802435",
-        "sourceName": "RAWG",
-        "sourceUrl": "https://rawg.io/games/final-fantasy-vii-rebirth",
-        "sourceRating": 4.3,
-        "sourceRatingScale": 5,
-        "sourceVoteCount": 104,
-        "sourceRatingCheckedAt": "2026-12-02T16:16:21.616Z",
-        "audienceScore": 8.6,
-        "releaseDate": "2024-02-29",
-        "poster": "https://media.rawg.io/media/games/511/511995d5dfcf18965dbb354d2ba9e176.jpg",
-        "backdrop": "https://media.rawg.io/media/games/511/511995d5dfcf18965dbb354d2ba9e176.jpg",
-        "genres": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "platforms": [
-          "PC",
-          "PlayStation 5"
-        ],
-        "cast": [],
-        "crew": [],
-        "tags": [
-          "Action",
-          "Adventure",
-          "RPG"
-        ],
-        "sources": [
-          {
-            "name": "RAWG",
-            "url": "https://rawg.io/games/final-fantasy-vii-rebirth",
-            "extract": "The Unknown Journey Continues... After escaping from the dystopian city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a vibrant and vast world – sprint across grassy plains on a Chocobo and explore expansive environments. An Expansive World As the party searches for Sephiroth, you will explore the beautiful, expansive regions of the world and open up new areas to discover. Dig deeper into the world of FINAL FANTASY VII with rewarding side content and mini-games, plus various unique forms of transportation to navigate the world. An Evolved Battle System Combine strategic thinking with thrilling action combat alongside your comrades, including newly added characters. Deepen their relationships to unleash powerful team-based combos . Beyond the Walls of Fate In this standalone adventure for fans and newcomers, Cloud and his comrades venture across the planet, their fates unwritten, making each step outside the dystopian city of Midgar fresh and mysterious.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth",
-            "extract": "Final Fantasy VII Rebirth is a 2024 action role-playing game developed and published by Square Enix. It is the sequel to Final Fantasy VII Remake (2020) and the second in a trilogy of games remaking the 1997 PlayStation game Final Fantasy VII. Like its predecessor, the gameplay of Rebirth combines real-time action with strategic and role-playing elements. Set immediately after Remake's events, players control mercenary Cloud Strife and a party of characters principally comprising the eco-terrorist group AVALANCHE, who embark on a journey across the Planet to prevent the megacorporation Shinra from exploiting its life essence, Mako, as an energy source, and defeat former elite SOLDIER Sephiroth, who seeks to unite with the Planet to achieve greater power. Rebirth entered production in November 2019 prior to Remake's release, and was announced in June 2022. All of the previous game's lead staff return in the same positions, but with Tetsuya Nomura as creative director instead of director, and Naoki Hamaguchi as director instead of co-director. Rebirth was released for the PlayStation 5 on February 29, 2024, and for Windows on January 23, 2025. Versions for Nintendo Switch 2 and Xbox Series...",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Official website — www.square-enix.com",
-            "url": "https://www.square-enix.com/ffvii/en-us/games/rebirth/",
-            "extract": "FINAL FANTASY VII REBIRTH is the highly anticipated new story in the FINAL FANTASY VII remake project, a reimagining of the iconic original game into three standalone titles by its original creators. In this game, players will enjoy various new elements as the story unfolds, culminating in the party’s journey to “The Forgotten Capital” from the original FINAL FANTASY VII. Cloud and his comrades escape the city of Midgar in pursuit of the fallen hero, Sephiroth. As they travel across the world, they find themselves on a journey that will decide the fate of the planet. In this standalone adventure for fans and newcomers, Cloud and his comrades venture across the planet, their fates unwritten, making each step outside the dystopian city of Midgar fresh and mysterious. The battles feature a unique blend of action and strategy, with the new addition of synergy skills and abilities that increases the excitement of combat as you fight on! The world is comprised of multiple regions, each boasting unique environments for players to explore and experience on their adventure. We made several enhancements for the PC release of FINAL FANTASY VII REBIRTH: Lighting has been adjusted, and the game's overall rendering of light is significantly improved. The updated areas and cutscenes present with even greater beauty and clarity than before. NVIDIA DLSS support enables higher frame rates and upscaled resolution, allowing FINAL FANTASY VII REBIRTH to run smoothly with up to 120 FPS on high-spec PC environments. All while the variable refresh rate (VRR) support can improve the gameplay feel further. The LoD for background models and MIP maps for background textures can both be freely configured in the options settings. With this background polygon density and texture density can be set higher than previously, allowing for gameplay with higher-quality graphics. The PC version of FINAL FANTASY VII REBIRTH features three default graphics presets and the ability to customize the settings. These presets have been optimized to allow PC players to experience the game in the best quality possible across different set-ups. While frame rates of up to 120 FPS are supported on high-spec PC environments, we are working on optimizations to make sure that FINAL FANTASY VII REBIRTH plays well on Steam Deck. The minimum hardware specifications required to play FINAL FANTASY VII REBIRTH on PC. Graphics card supporting ShaderModel 6.6 or a later version & OS supporting DirectX 12 Ultimate required. Hardware specifications suited to experiencing the unique features and feel of FINAL FANTASY VII REBIRTH on PC. Hardware specifications that allow you to play FINAL FANTASY VII REBIRTH on PC at the highest level of quality. Enjoy the unique immersion only possible on PC. Connecting a DualSense® controller with a PC allows players to use the same controls as the PS5 version. Keyboard and mouse support has also been added, alongside the option to freely customize the controls between world exploration and combat or mini-games. The digital art book and digital mini-soundtrack (henceforth referred to as “this content”) included in the FINAL FANTASY VII REBIRTH Digital Deluxe Edition, the FINAL FANTASY VII REMAKE & REBIRTH Digital Deluxe Twin Pack and the FINAL FANTASY VII REBIRTH Digital Deluxe Edition Upgrade can be viewed using the Square Enix Digital Content Viewer. *The Square Enix Digital Content Viewer is a digital content viewing service provided by Square Enix. It can be used to view digital content from Square Enix products, such as digital art books and digital soundtracks. The Square Enix Digital Content Viewer can be used on a PC web browser. It can be accessed from the URL below: https://d-viewer.square-enix.com/ It is also possible to access the viewer using the following steps. 1. Right click on FINAL FANTASY VII REBIRTH in your Steam library and select “Properties”. 2. In the “Properties” window, open “Installed files” tab and click on “Browse”. 3. Run the “SQEXDigitalContentViewer.bat” file found in the “OSTAndArtBook” folder. *Logging on to the platform account that the content was purchased on is required in order to view it. *Data transmission costs incurred when using this service are to be borne by the customer. Interface: Japanese, English, French, German, Italian, Spanish, Traditional Chinese, Simplified Chinese and Korean Languages supported by the digital art book and digital mini-soundtrack FINAL FANTASY VII REBIRTH is available on PlayStation 5, Nintendo Switch 2, Xbox Series X|S and PC. Yes, with version update 1.050 FINAL FANTASY VII REBIRTH has released enhancements for the PlayStation®5 Pro, offering an even more immersive experience for PS players: ・A new “Versatility Mode”, which combines the characteristics of the existing \"Performance Mode\" and \"Graphics Mode“, has been added thanks to PS5 Pro's PSSR resolution technology. ・Rendering processing has been optimised exclusively for PS5 Pro in line with PSSR compatibility. ・The gaming experience has been made more stable by using the High CPU Frequency Mode. For more information read the Version 1.050 patch-notes here . Players will be eligible to receive a special Summon Materia, if the corresponding save data is found on the PS5 or PC: ・Leviathan Summoning Materia will be granted for ownership & save data of FINAL FANTASY VII REMAKE. ・Ramuh Summoning Materia will be granted for ownership & save data of FINAL FANTASY VII REMAKE EPISODE INTERmission.",
-            "kind": "official"
-          },
-          {
-            "name": "YouTube — Nintendo of America",
-            "url": "https://www.youtube.com/watch?v=vKbIQTq2EUU",
-            "extract": "Verified public, embeddable promotional trailer: FINAL FANTASY VII REBIRTH – Launch Trailer – Nintendo Switch 2",
-            "kind": "promotional"
-          }
-        ],
-        "youtubeVideoId": "vKbIQTq2EUU",
-        "youtubeVideoTitle": "FINAL FANTASY VII REBIRTH – Launch Trailer – Nintendo Switch 2",
-        "reviewMode": "audience"
-      },
+      "article": null,
       "lastError": null,
       "provider": "openai",
       "tokens": 5098,
@@ -7033,7 +6870,8 @@
         "reason": "Gemini editorial review skipped: service temporarily unavailable (HTTP 503); local article validation remains required"
       },
       "articlePath": "src/content/reviews/game-final-fantasy-vii-rebirth-802435.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-final-fantasy-vii-rebirth-802435/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-final-fantasy-vii-rebirth-802435/",
+      "publishedAt": "2026-12-02T16:44:46.124Z"
     }
   },
   "providers": {},
