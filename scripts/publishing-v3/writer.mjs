@@ -128,6 +128,7 @@ export function buildPrompt(evidence) {
     "إذا تضمن ملف الأدلة متوسط تقييم جمهور أو عدد أصوات من منصة، فاذكره فقط بوصفه مؤشراً جماهيرياً ثانوياً منسوباً بوضوح إلى مصدره، ولا تستخدمه بديلاً عن حكم VibeCritic التحريري أو عن الدرجات المستقلة للمحاور.",
     "أخرج JSON كاملاً صالحاً فقط بالمفاتيح: headline, summary, verdict, body, scores, pros, cons.",
     "scores كائن يحوي story وvisuals وsound وpacing بأرقام من 0 إلى 10. معيار المعايرة: " + SCORE_SCALE_PROMPT + ". يجب أن تكون كل درجة مدعومة بأدلة فعلية عن العنصر الذي تقيسه.",
+    "scoreEvidence كائن إلزامي بالمفاتيح story وvisuals وsound وpacing. لكل محور أرفق مصفوفة فيها اقتباس حرفي قصير (12 إلى 35 كلمة) من نص مراجعة نقدية مستقلة، مع sourceUrl المطابق تماماً لرابط المصدر. يجب أن يتناول الاقتباس المحور نفسه. لا تعِد صياغة الاقتباس ولا تختلقه. إذا لم يوجد اقتباس مباشر لمحور ما، فلا تخمّن درجته؛ أخرج المحور كغير مدعوم وسيمنع النظام نشر مراجعة ذات درجة غير موثقة.",
     "pros أربع نقاط محددة على الأقل، وcons ثلاث نقاط محددة على الأقل. verdict حكم نهائي معلل لا يقل عن 90 كلمة. summary لا يقل عن 90 كلمة.",
     "بيانات الفيديو الرسمية الموثقة: " + JSON.stringify({youtubeVideoId:evidence.youtubeVideoId,youtubeVideoTitle:evidence.youtubeVideoTitle,youtubeChannel:evidence.youtubeChannel}),
     "الأدلة والمصادر: " + JSON.stringify(evidence)
