@@ -532,7 +532,7 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
-    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
