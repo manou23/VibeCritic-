@@ -15,6 +15,102 @@ export function isTrustedReviewUrl(value) {
     return TRUSTED_REVIEW_DOMAINS.some(domain => host === domain || host.endsWith("." + domain));
   } catch { return false; }
 }
+function isTrustedReviewArticleUrl(value) {
+  try {
+    const url = new URL(value);
+    return isTrustedReviewUrl(url.href) && url.protocol === "https:" &&
+      url.pathname.split("/").filter(Boolean).length >= 1;
+  } catch { return false; }
+}
+function extractTrustedReviewUrl(html,baseUrl) {
+  const source = String(html || "");
+  const candidates = [];
+  const add = value => {
+    if (!value) return;
+    let decoded = decodeHtml(value).replace(/\\u0026/g,"&").trim();
+    try { decoded = decodeURIComponent(decoded); } catch {}
+    try {
+      const url = new URL(decoded,baseUrl);
+      if (url.protocol === "https:" && isTrustedReviewUrl(url.href) && url.pathname.length > 1) candidates.push(url.href);
+    } catch {}
+  };
+  for (const pattern of [
+    /data-n-au=["']([^"']+)["']/gi,
+    /data-url=["']([^"']+)["']/gi,
+    /data-href=["']([^"']+)["']/gi,
+    /<meta[^>]+http-equiv=["']refresh["'][^>]+content=["'][^"']*url=([^"']+)["']/gi
+  ]) for (const match of source.matchAll(pattern)) add(match[1]);
+
+  // Attribute order varies between Google News response templates.
+  for (const match of source.matchAll(/<(?:link|meta)[^>]*>/gi)) {
+    const tag = match[0];
+    const rel = tag.match(/rel=["']([^"']+)["']/i)?.[1] || "";
+    const property = tag.match(/property=["']([^"']+)["']/i)?.[1] || "";
+    const name = tag.match(/name=["']([^"']+)["']/i)?.[1] || "";
+    const contentValue = tag.match(/content=["']([^"']+)["']/i)?.[1];
+    const href = tag.match(/href=["']([^"']+)["']/i)?.[1];
+    if (/canonical/i.test(rel) && href) add(href);
+    if (/^og:url$/i.test(property) && contentValue) add(contentValue);
+    if (/^(?:url|og:url)$/i.test(name) && contentValue) add(contentValue);
+  }
+  if (candidates.length) return candidates[0];
+
+  // Some aggregator responses embed publisher destinations in escaped JSON.
+  const normalized = source.replaceAll("\\/","/").replace(/\\u0026/gi,"&").replace(/&amp;/gi,"&");
+  for (const match of normalized.matchAll(/https:\/\/[^"'<> ]+/gi)) {
+    add(match[0]);
+    if (candidates.length) return candidates[0];
+  }
+  for (const match of normalized.matchAll(/href=["']([^"']+)["']/gi)) {
+    add(match[1]);
+    if (candidates.length) return candidates[0];
+  }
+  return "";
+}
+async function resolveGoogleNewsDestination(html,articleUrl) {
+  let articleId = "";
+  try {
+    const url = new URL(articleUrl);
+    const match = url.pathname.match(/\/(?:rss\/)?articles\/([^/]+)/);
+    articleId = match?.[1] || "";
+  } catch {}
+  if (!articleId) return "";
+  const source = String(html || "");
+  const signature = source.match(/data-n-a-sg=["']([^"']+)["']/i)?.[1];
+  const timestamp = Number(source.match(/data-n-a-ts=["'](\d+)["']/i)?.[1]);
+  if (!signature || !Number.isFinite(timestamp) || timestamp <= 0) return "";
+  const inner = JSON.stringify([
+    "garturlreq",
+    [["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],"X","X",1,[1,1,1],1,1,null,0,0,null,0],
+    articleId,timestamp,signature
+  ]);
+  const outer = JSON.stringify([[["Fbv4je",inner]]]);
+  const body = "f.req="+encodeURIComponent(outer);
+  const response = await fetch("https://news.google.com/_/DotsSplashUi/data/batchexecute",{
+    method:"POST",
+    headers:{
+      "content-type":"application/x-www-form-urlencoded;charset=UTF-8",
+      "origin":"https://news.google.com",
+      "referer":"https://news.google.com/",
+      "x-same-domain":"1",
+      "user-agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    },
+    body,
+    signal:AbortSignal.timeout(12000)
+  });
+  if (!response.ok) return "";
+  const raw = await response.text();
+  const payloadText = raw.split(/\r?\n\r?\n/).slice(1).join("\n").trim();
+  if (!payloadText) return "";
+  try {
+    const frames = JSON.parse(payloadText);
+    const frame = frames.find(item=>Array.isArray(item)&&item[0]==="wrb.fr"&&item[1]==="Fbv4je");
+    if (!frame?.[2]) return "";
+    const decoded = JSON.parse(frame[2]);
+    const destination = decoded?.[1];
+    return typeof destination==="string" && isTrustedReviewUrl(destination) ? destination : "";
+  } catch { return ""; }
+}
 function decodeHtml(value) {
   return String(value || "")
     .replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
@@ -121,9 +217,23 @@ async function collectIndependentReviews(title,type) {
     } catch { return []; }
   }));
   const titleTokens = [...new Set(normalizeWords(title))];
-  if (!titleTokens.length) return {sources:[],feedsSearched:feeds.length};
+  if (!titleTokens.length) return {sources:[],feedsSearched:feeds.length,feedItems:feedResults.reduce((sum,items)=>sum+items.length,0),candidatesFound:0,articlesFetched:0};
   const aggregatorHost = host => ["news.google.com","www.bing.com","bing.com"].includes(host);
-  const candidates = [...new Map(feedResults.flat().map(item=>[item.link,item])).values()].filter(item=>{
+  // Merge duplicate RSS links without losing a trusted publisher URL discovered
+  // by a targeted site feed. General feeds often list the same story first but
+  // omit the publisher URL, which can otherwise starve targeted results.
+  const mergedItems = new Map();
+  for (const item of feedResults.flat()) {
+    const existing = mergedItems.get(item.link);
+    if (!existing) {
+      mergedItems.set(item.link,item);
+      continue;
+    }
+    if (!isTrustedReviewArticleUrl(existing.publisherUrl) && isTrustedReviewArticleUrl(item.publisherUrl)) {
+      mergedItems.set(item.link,{...existing,...item});
+    }
+  }
+  const candidates = [...mergedItems.values()].filter(item=>{
     const words = normalizeWords(item.title+" "+item.description);
     const overlap = titleTokens.filter(token=>words.includes(token)).length;
     const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(item.title+" "+item.description);
@@ -132,20 +242,55 @@ async function collectIndependentReviews(title,type) {
     try { linkHost = new URL(item.link).hostname.toLowerCase(); } catch {}
     return reviewSignal && overlap >= Math.min(2,titleTokens.length) &&
       (publisherTrusted || isTrustedReviewUrl(item.link) || aggregatorHost(linkHost));
-  }).slice(0,32);
+  }).sort((a,b)=>{
+    const priority = item => (isTrustedReviewArticleUrl(item.publisherUrl) ? 4 : 0)
+      + (String(item.discoveryProvider || "").startsWith("Google News — ") ? 2 : 0)
+      + (isTrustedReviewUrl(item.link) ? 1 : 0);
+    return priority(b)-priority(a);
+  }).slice(0,48);
 
   const fetched = [];
+  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
   for (let index=0; index<candidates.length; index+=8) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
+      fetchDiagnostics.attempted++;
       try {
-        const response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
-        if (!response.ok || !response.url || !isTrustedReviewUrl(response.url)) return null;
+        // RSS feeds often expose the original publisher URL separately from
+        // the Google/Bing aggregator link. Prefer that trusted URL directly.
+        const directPublisherUrl = isTrustedReviewArticleUrl(item.publisherUrl) ? item.publisherUrl : "";
+        const initialUrl = directPublisherUrl || (isTrustedReviewUrl(item.link) ? item.link : item.link);
+        let response = await fetch(initialUrl,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+        if (!response.ok && directPublisherUrl && initialUrl !== item.link) {
+          fetchDiagnostics.httpErrors++;
+          response = await fetch(item.link,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+        }
+        if (!response.ok) { fetchDiagnostics.httpErrors++; return null; }
+        let finalUrl = response.url || initialUrl;
+        if (!isTrustedReviewUrl(finalUrl)) {
+          let host = "";
+          try { host = new URL(finalUrl).hostname.toLowerCase(); } catch {}
+          if (["news.google.com","www.bing.com","bing.com"].includes(host)) {
+            const aggregatorHtml = await response.text();
+            const publisherUrl = extractTrustedReviewUrl(aggregatorHtml,finalUrl)
+              || await resolveGoogleNewsDestination(aggregatorHtml,finalUrl);
+            if (!publisherUrl) { fetchDiagnostics.resolutionFailed++; return null; }
+            response = await fetch(publisherUrl,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
+            if (!response.ok) { fetchDiagnostics.httpErrors++; return null; }
+            finalUrl = response.url || publisherUrl;
+            fetchDiagnostics.aggregatorResolved++;
+          }
+        }
+        if (!isTrustedReviewUrl(finalUrl)) { fetchDiagnostics.untrustedFinalUrl++; return null; }
+        const finalHost = new URL(finalUrl).hostname.toLowerCase().replace(/^www\./,"");
+        if (fetchDiagnostics.finalHosts.length < 12 && !fetchDiagnostics.finalHosts.includes(finalHost)) fetchDiagnostics.finalHosts.push(finalHost);
         const html = await response.text();
         const extract = articleStructuredText(html);
-        if (extract.length < 500) return null;
-        const host = new URL(response.url).hostname.toLowerCase().replace(/^www\./,"");
-        return {name:item.publisher || host,title:item.title,url:response.url,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
-      } catch { return null; }
+        if (extract.length < 500) { fetchDiagnostics.shortOrEmptyArticle++; return null; }
+        return {name:item.publisher || finalHost,title:item.title,url:finalUrl,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
+      } catch (error) {
+        fetchDiagnostics.fetchExceptions++;
+        return null;
+      }
     }));
     fetched.push(...batch.filter(Boolean));
   }
@@ -154,7 +299,7 @@ async function collectIndependentReviews(title,type) {
     const host = new URL(source.url).hostname.toLowerCase().replace(/^www\./,"");
     if (!unique.has(host)) unique.set(host,source);
   }
-  return {sources:[...unique.values()].slice(0,8),feedsSearched:feeds.length};
+  return {sources:[...unique.values()].slice(0,8),feedsSearched:feeds.length,feedItems:feedResults.reduce((sum,items)=>sum+items.length,0),candidatesFound:candidates.length,articlesFetched:fetched.length,fetchDiagnostics};
 }
 
 const clean = value => String(value ?? "").replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim();
@@ -233,7 +378,16 @@ async function wikiEvidence(title) {
     if (fullExtract.length > extract.length) extract = fullExtract;
   } catch { /* Keep the verified summary extract when the full article endpoint is unavailable. */ }
   if (extract.length < 100) throw new Error("Independent source is too thin after full lead-section fallback");
-  return { name:"Wikipedia", url:page.content_urls?.desktop?.page || "https://en.wikipedia.org/wiki/" + encodeURIComponent(hit.title.replace(/ /g,"_")), extract };
+  let receptionExtract = "";
+  try {
+    const sections = await get("https://en.wikipedia.org/w/api.php?action=parse&prop=sections&format=json&page=" + encodeURIComponent(hit.title));
+    const reception = (sections.parse?.sections || []).find(section => /^(reception|critical reception|reviews)$/i.test(clean(section.line)));
+    if (reception) {
+      const sectionData = await get("https://en.wikipedia.org/w/api.php?action=parse&prop=wikitext&format=json&page=" + encodeURIComponent(hit.title) + "&section=" + encodeURIComponent(reception.index));
+      receptionExtract = clean(sectionData.parse?.wikitext?.["*"] || sectionData.parse?.wikitext || "");
+    }
+  } catch { /* Reception is supplemental; retain the verified article summary if unavailable. */ }
+  return { name:"Wikipedia", url:page.content_urls?.desktop?.page || "https://en.wikipedia.org/wiki/" + encodeURIComponent(hit.title.replace(/ /g,"_")), extract, receptionExtract };
 }
 async function publishedTypeCounts() {
   const counts = { game:0, movie:0, series:0 };
@@ -376,6 +530,47 @@ export async function discoverCandidate(state) {
   }
   return selectEligibleCandidate(candidates,{used,jobs:state.jobs||{},counts,today:now});
 }
+export async function fetchOmdbSupplement(imdbId, apiKey, fetcher = fetch) {
+  if (!String(imdbId || "").trim() || !String(apiKey || "").trim()) return null;
+  try {
+    const url = "https://www.omdbapi.com/?i=" + encodeURIComponent(imdbId) + "&apikey=" + encodeURIComponent(apiKey);
+    const response = await fetcher(url, {
+      headers: { "user-agent":"VibeCriticPublisher/3.0", accept:"application/json" },
+      signal: AbortSignal.timeout(12000)
+    });
+    if (!response.ok) return null;
+    const omdb = await response.json();
+    if (omdb?.Response === "False") return null;
+    const externalRatings = (omdb.Ratings || [])
+      .filter(item => ["Rotten Tomatoes","Metacritic","Internet Movie Database"].includes(item.Source))
+      .map(item => ({ source:item.Source, value:item.Value }));
+    const metadata = {
+      externalRatings,
+      omdbAwards: omdb.Awards || "",
+      omdbBoxOffice: omdb.BoxOffice || "",
+      omdbRated: omdb.Rated || ""
+    };
+    return {
+      metadata,
+      source: {
+        name:"OMDb",
+        url:"https://www.omdbapi.com/",
+        extract:clean([
+          "IMDb ID: "+imdbId,
+          "External ratings: "+externalRatings.map(item=>item.source+" "+item.value).join("; "),
+          "Awards: "+metadata.omdbAwards,
+          "Box office: "+metadata.omdbBoxOffice,
+          "Content rating: "+metadata.omdbRated
+        ].join(". ")),
+        kind:"catalog-metadata"
+      }
+    };
+  } catch {
+    // OMDb is optional; never block the existing TMDB research path.
+    return null;
+  }
+}
+
 export async function collectEvidence(candidate) {
   let primary;
   let metadata = {};
@@ -385,12 +580,24 @@ export async function collectEvidence(candidate) {
     metadata = { homepage:data.website || "", releaseDate:data.released || "", genres:(data.genres||[]).map(x=>x.name), platforms:(data.platforms||[]).map(x=>x.platform?.name).filter(Boolean), developers:(data.developers||[]).map(x=>x.name), publishers:(data.publishers||[]).map(x=>x.name), tags:(data.tags||[]).slice(0,12).map(x=>x.name), metacritic:data.metacritic||null, esrbRating:data.esrb_rating?.name||"", playtime:data.playtime||null, rating:data.rating||null, ratingScale:5, votes:data.ratings_count||0, poster:data.background_image||"" };
   } else {
     const kind = candidate.type === "series" ? "tv" : "movie";
-    const [data,credits] = await Promise.all([
+    const [data,credits,externalIds,keywordData,watchData] = await Promise.all([
       get(tmdb(kind + "/" + candidate.id)),
-      get(tmdb(kind + "/" + candidate.id + "/credits")).catch(()=>({cast:[],crew:[]}))
+      get(tmdb(kind + "/" + candidate.id + "/credits")).catch(()=>({cast:[],crew:[]})),
+      get(tmdb(kind + "/" + candidate.id + "/external_ids")).catch(()=>({})),
+      get(tmdb(kind + "/" + candidate.id + "/keywords")).catch(()=>({keywords:[],results:[]})),
+      get(tmdb(kind + "/" + candidate.id + "/watch/providers")).catch(()=>({results:{}}))
     ]);
+    const keywordItems = keywordData.keywords || keywordData.results || [];
+    const watchCountry = watchData.results?.DZ || watchData.results?.US || null;
+    const watchProviders = watchCountry ? {
+      country:watchData.results?.DZ ? "DZ" : "US",
+      link:watchCountry.link || "",
+      flatrate:(watchCountry.flatrate||[]).map(x=>x.provider_name),
+      rent:(watchCountry.rent||[]).map(x=>x.provider_name),
+      buy:(watchCountry.buy||[]).map(x=>x.provider_name)
+    } : null;
     primary = { name:"TMDB", url:"https://www.themoviedb.org/" + kind + "/" + candidate.id, extract:clean(data.overview) };
-    metadata = { homepage:data.homepage || "", releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:(credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).slice(0,10).map(x=>x.name), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
+    metadata = { homepage:data.homepage || "", tagline:data.tagline || "", budget:data.budget || null, revenue:data.revenue || null, keywords:keywordItems.slice(0,20).map(x=>x.name).filter(Boolean), watchProviders, externalIds, releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:[...new Set((credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).map(x=>String(x.name||"").trim()).filter(Boolean))].slice(0,10), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
@@ -400,10 +607,43 @@ export async function collectEvidence(candidate) {
     fetchOfficialSource(metadata.homepage)
   ]);
   const editorialReviews = reviewResearch.sources;
+  const supplementalSources = [];
+  if (candidate.type !== "game" && metadata.externalIds?.imdb_id && env.OMDB_API_KEY) {
+    const omdbSupplement = await fetchOmdbSupplement(metadata.externalIds.imdb_id, env.OMDB_API_KEY);
+    if (omdbSupplement) {
+      Object.assign(metadata, omdbSupplement.metadata);
+      supplementalSources.push(omdbSupplement.source);
+    }
+  }
+  if (candidate.type !== "game") {
+    supplementalSources.push({
+      name:"TMDB supplemental metadata",
+      url:primary.url,
+      extract:clean([
+        "Tagline: "+metadata.tagline,
+        "Budget: "+(metadata.budget ?? "not supplied"),
+        "Revenue: "+(metadata.revenue ?? "not supplied"),
+        "Keywords: "+(metadata.keywords||[]).join(", "),
+        "Watch providers ("+(metadata.watchProviders?.country||"unavailable")+"): "+[
+          ...(metadata.watchProviders?.flatrate||[]),
+          ...(metadata.watchProviders?.rent||[]),
+          ...(metadata.watchProviders?.buy||[])
+        ].join(", ")
+      ].join(". ")),
+      kind:"catalog-metadata"
+    });
+  }
   const sources = [
     { ...primary, kind:"catalog-metadata" },
     { ...independent, kind:"encyclopedia" },
+    ...(independent.receptionExtract ? [{
+      name:"Wikipedia — Reception section",
+      url:independent.url + "#Reception",
+      extract:independent.receptionExtract.slice(0,9000),
+      kind:"encyclopedia-reception"
+    }] : []),
     ...(officialSource ? [officialSource] : []),
+    ...supplementalSources,
     ...editorialReviews,
     { name:"YouTube — "+youtubeTrailer.channel, url:"https://www.youtube.com/watch?v="+youtubeTrailer.id, extract:"Verified public, embeddable promotional trailer: "+youtubeTrailer.title, kind:"promotional" }
   ];
@@ -428,7 +668,7 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
-    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,

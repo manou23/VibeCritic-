@@ -37,6 +37,7 @@ const typeLabel = TYPE_LABEL[d.type];
 const isPreview = d.reviewMode === 'preview';
 const isLimited = d.reviewMode === 'limited';
 const isAudience = d.reviewMode === 'audience';
+const isResearchBased = /^(game|movie|series):\d+$/.test(d.sourceId || '');
 const isGtaLaunchReading = isLimited && d.sourceId === 'manual-game-gta-vi-2026';
 const hasFinalRating = !isPreview && !isLimited && !isAudience;
 const hasExternalRatings = Number.isFinite(d.criticApproval) || Number.isFinite(d.audienceApproval);
@@ -61,7 +62,7 @@ const reviewKeywords = [...new Set([
   ...(d.genres || []),
   ...(d.tags || []),
 ].map(cleanKeyword).filter(Boolean))].slice(0, 20);
-const reviewDescription = d.title + ' — ' + (isPreview ? 'قراءة استباقية لـ' : isAudience ? 'تقييم الجمهور لـ' : isGtaLaunchReading ? 'قراءة إطلاق أولية لـ' : isLimited ? 'قراءة محدودة الأدلة لـ' : 'مراجعة ') + typeKeyword + ' وتحليل نقدي للقصة والعناصر الفنية. ' + d.summary + (isPreview ? ' هذه قراءة قبل الإصدار ولا تتضمن تقييماً نهائياً.' : isAudience ? ' تقييم الجمهور في ' + d.sourceName + ': ' + Number(d.sourceRating).toFixed(1) + '/' + d.sourceRatingScale + (Number(d.sourceVoteCount) > 0 ? ' استناداً إلى نحو ' + Number(d.sourceVoteCount).toLocaleString('ar') + ' صوت.' : '.') : isGtaLaunchReading ? ' بدأ الإصدار، لكن الصفحة لا تمنح درجة نهائية قبل اختبار مستقل كافٍ.' : isLimited ? ' لا تمنح هذه الصفحة تقييماً نهائياً لأن الأدلة المنشورة غير كافية.' : ' تقييم VibeCritic: ' + d.score + '/10.');
+const reviewDescription = d.title + ' — ' + (isPreview ? 'قراءة استباقية لـ' : isAudience ? 'تقييم الجمهور لـ' : isGtaLaunchReading ? 'قراءة إطلاق أولية لـ' : isLimited ? 'قراءة معلوماتية محدودة لـ' : 'مراجعة نقدية لـ') + typeKeyword + (isPreview || isAudience || isLimited ? '. ' : ' وتحليل القصة والعناصر الفنية. ') + d.summary + (isPreview ? ' هذه قراءة قبل الإصدار ولا تتضمن تقييماً نهائياً.' : isAudience ? ' تقييم الجمهور في ' + d.sourceName + ': ' + Number(d.sourceRating).toFixed(1) + '/' + d.sourceRatingScale + (Number(d.sourceVoteCount) > 0 ? ' استناداً إلى نحو ' + Number(d.sourceVoteCount).toLocaleString('ar') + ' صوت.' : '.') : isGtaLaunchReading ? ' بدأ الإصدار، لكن الصفحة لا تمنح درجة نهائية قبل اختبار مستقل كافٍ.' : isLimited ? ' لا تمنح هذه الصفحة تقييماً نهائياً لأن الأدلة المنشورة غير كافية.' : ' تقييم VibeCritic: ' + d.score + '/10.');
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
 const schemaType = d.type === 'game' ? 'Game' : d.type === 'series' ? 'CreativeWorkSeries' : 'Movie';
 const reviewedItem = {
@@ -93,7 +94,7 @@ const reviewStructuredData = {
 };
 
 ---
-<Base title={`${d.title} — ${isPreview ? 'قراءة استباقية' : isAudience ? 'تقييم الجمهور' : isLimited ? 'قراءة محدودة الأدلة' : 'مراجعة وتقييم'}`} description={reviewDescription} keywords={reviewKeywords} structuredData={reviewStructuredData} image={optimizeImage(d.backdrop || d.poster, 'backdrop')} pageType="article" publishedAt={(d.publishedAt ?? d.date).toISOString()} articleSection={typeLabel}>
+<Base title={`${d.title} — ${isPreview ? 'قراءة استباقية' : isAudience ? 'تقييم الجمهور' : isLimited ? 'قراءة محدودة الأدلة' : 'مراجعة وتقييم'}`} description={reviewDescription} keywords={reviewKeywords} structuredData={reviewStructuredData} image={optimizeImage(d.backdrop || d.poster, 'backdrop')} pageType="article" publishedAt={(d.publishedAt ?? d.date).toISOString()} articleSection={typeLabel} noindex={isLimited}>
 <ReadingProgress />
 <article class="wrap article-page">
   <nav class="article-breadcrumbs" aria-label="مسار الصفحة"><a href={url('')}>الرئيسية</a><span aria-hidden="true">/</span><a href={url(`category/${d.type}/`)}>{TYPE_LABEL[d.type]}</a><span aria-hidden="true">/</span><span aria-current="page">{d.title}</span></nav>
@@ -138,6 +139,7 @@ const reviewStructuredData = {
         {youtubeVideoId && <p class="article-video-fallback"><a href={`https://www.youtube.com/watch?v=${youtubeVideoId}`} target="_blank" rel="noopener noreferrer">إذا لم يعمل المشغل، شاهد الفيديو مباشرة على YouTube ↗</a></p>}
         <p class="article-video-note">{youtubeVideoId ? 'لن يتم تحميل مشغل YouTube أو الاتصال به إلا عند النقر على التشغيل.' : 'يبدأ تحميل الفيديو عند تشغيله فقط.'}</p>
       </section>}
+      {isResearchBased && <aside class="article-research-note" role="note">هذه قراءة تحريرية بحثية تستند إلى مصادر نقدية وبيانات منشورة، وليست ادعاءً بتجربة مشاهدة أو لعب شخصية.</aside>}
       <section class="article-summary">
         <p class="eyebrow">عن العمل</p>
         <p>{d.summary}</p>
@@ -196,7 +198,7 @@ const reviewStructuredData = {
           </a>)}
         </div>
       </section>}
-      <p class="review-method-note">{isPreview ? 'منهجية VibeCritic: هذه قراءة استباقية تفصل المعلومات الرسمية عن التوقعات، ولا تمنح العمل تقييماً نهائياً قبل صدوره.' : isAudience ? 'منهجية VibeCritic: الرقم المعروض متوسط تقييم المستخدمين في IMDb بتاريخ 26 نوفمبر 2026، وليس درجة تحريرية صادرة عن VibeCritic. لا تدعي الصفحة مشاهدة مباشرة أو حكماً نقدياً مستقلاً.' : isLimited ? 'منهجية VibeCritic: لا نعرض درجة عندما تكون الأدلة المتاحة غير كافية. هذه الصفحة مادة تعريفية محدودة وليست حكماً نقدياً نهائياً.' : 'منهجية VibeCritic: هذا تحليل نقدي مبني على المعلومات المنشورة والبيانات المتاحة، وليس ادعاءً باختبار مباشر للعمل. التقييم تقدير تحريري مستقل وليس تقييماً رسمياً.'}</p>
+      <p class="review-method-note">{isPreview ? 'منهجية VibeCritic: هذه قراءة استباقية تفصل المعلومات الرسمية عن التوقعات، ولا تمنح العمل تقييماً نهائياً قبل صدوره.' : isAudience ? 'منهجية VibeCritic: الرقم المعروض متوسط تقييم المستخدمين في ' + (d.sourceName || 'المصدر المذكور') + (d.sourceRatingCheckedAt ? ' بتاريخ ' + fmtDate(new Date(d.sourceRatingCheckedAt)) : '') + '، وليس درجة تحريرية صادرة عن VibeCritic. لا تدعي الصفحة مشاهدة مباشرة أو حكماً نقدياً مستقلاً.' : isLimited ? 'منهجية VibeCritic: لا نعرض درجة عندما تكون الأدلة المتاحة غير كافية. هذه الصفحة مادة تعريفية محدودة وليست حكماً نقدياً نهائياً.' : 'منهجية VibeCritic: هذا تحليل نقدي مبني على المعلومات المنشورة والبيانات المتاحة، وليس ادعاءً باختبار مباشر للعمل. التقييم تقدير تحريري مستقل وليس تقييماً رسمياً.'}</p>
       <section class="article-facts article-feedback" aria-labelledby="review-feedback-title">
         <h2 id="review-feedback-title">هل أفادتك هذه المراجعة؟</h2>
         <p>شاركنا رأيك السريع؛ اختيارك يُحفظ على هذا الجهاز فقط.</p>
@@ -296,4 +298,8 @@ document.querySelectorAll<HTMLElement>('[data-youtube-facade]').forEach((facade)
   @media(max-width:900px){.related-reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:560px){.related-reviews{margin:1.8rem 0;border-radius:16px}.related-reviews-grid{grid-template-columns:1fr;gap:.65rem}.related-review-card{grid-template-columns:76px minmax(0,1fr);padding:.6rem}.related-review-copy>p{-webkit-line-clamp:2}}
   @media(prefers-reduced-motion:reduce){.related-review-card{transition:none}.related-review-card:hover{transform:none}}
+</style>
+
+<style>
+.article-research-note{margin:1rem 0;padding:.85rem 1rem;border-inline-start:3px solid var(--accent,#7655d6);border-radius:.65rem;background:var(--surface-muted,rgba(127,127,127,.08));color:var(--text-secondary,inherit);font-size:.92rem;line-height:1.7}
 </style>
