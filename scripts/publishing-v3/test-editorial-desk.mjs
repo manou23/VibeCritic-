@@ -23,6 +23,7 @@ assert.equal(game.criticalQuestions.workType, "game");
 assert.ok(game.criticalQuestions.questions.some(question => question.id === "technical-performance"));
 assert.equal(game.sourceDiscipline.independentReviewCount, 2);
 assert.equal(game.sourceDiscipline.distinctReviewPublishers.length, 2);
+assert.equal(game.sourceDiscipline.criticalClaimsArePrevalidated, false);
 
 const film = buildV3EditorialDesk({
   title: "Test Film",
