@@ -67,6 +67,50 @@ function extractTrustedReviewUrl(html,baseUrl) {
   }
   return "";
 }
+async function resolveGoogleNewsDestination(html,articleUrl) {
+  let articleId = "";
+  try {
+    const url = new URL(articleUrl);
+    const match = url.pathname.match(/\/(?:rss\/)?articles\/([^/]+)/);
+    articleId = match?.[1] || "";
+  } catch {}
+  if (!articleId) return "";
+  const source = String(html || "");
+  const signature = source.match(/data-n-a-sg=["']([^"']+)["']/i)?.[1];
+  const timestamp = Number(source.match(/data-n-a-ts=["'](\d+)["']/i)?.[1]);
+  if (!signature || !Number.isFinite(timestamp) || timestamp <= 0) return "";
+  const inner = JSON.stringify([
+    "garturlreq",
+    [["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],"X","X",1,[1,1,1],1,1,null,0,0,null,0],
+    articleId,timestamp,signature
+  ]);
+  const outer = JSON.stringify([[["Fbv4je",inner]]]);
+  const body = "f.req="+encodeURIComponent(outer);
+  const response = await fetch("https://news.google.com/_/DotsSplashUi/data/batchexecute",{
+    method:"POST",
+    headers:{
+      "content-type":"application/x-www-form-urlencoded;charset=UTF-8",
+      "origin":"https://news.google.com",
+      "referer":"https://news.google.com/",
+      "x-same-domain":"1",
+      "user-agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    },
+    body,
+    signal:AbortSignal.timeout(12000)
+  });
+  if (!response.ok) return "";
+  const raw = await response.text();
+  const payloadText = raw.split("\\n\\n").slice(1).join("\\n\\n").trim();
+  if (!payloadText) return "";
+  try {
+    const frames = JSON.parse(payloadText);
+    const frame = frames.find(item=>Array.isArray(item)&&item[0]==="wrb.fr"&&item[1]==="Fbv4je");
+    if (!frame?.[2]) return "";
+    const decoded = JSON.parse(frame[2]);
+    const destination = decoded?.[1];
+    return typeof destination==="string" && isTrustedReviewUrl(destination) ? destination : "";
+  } catch { return ""; }
+}
 function decodeHtml(value) {
   return String(value || "")
     .replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
@@ -208,7 +252,8 @@ async function collectIndependentReviews(title,type) {
           try { host = new URL(finalUrl).hostname.toLowerCase(); } catch {}
           if (["news.google.com","www.bing.com","bing.com"].includes(host)) {
             const aggregatorHtml = await response.text();
-            const publisherUrl = extractTrustedReviewUrl(aggregatorHtml,finalUrl);
+            const publisherUrl = extractTrustedReviewUrl(aggregatorHtml,finalUrl)
+              || await resolveGoogleNewsDestination(aggregatorHtml,finalUrl);
             if (!publisherUrl) { fetchDiagnostics.resolutionFailed++; return null; }
             response = await fetch(publisherUrl,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
             if (!response.ok) { fetchDiagnostics.httpErrors++; return null; }
