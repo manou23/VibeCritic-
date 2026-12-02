@@ -62,7 +62,7 @@ export function buildV3EditorialDesk(evidence = {}) {
     sourceDiscipline: {
       independentReviewCount: Number(evidence.editorialReviewSources) || 0,
       distinctReviewPublishers: list(evidence.researchSummary?.distinctReviewPublishers),
-      criticalClaimsArePrevalidated: Object.values(item.criticalEvidence).some(list).length > 0
+      criticalClaimsArePrevalidated: Object.values(item.criticalEvidence).some(entries => list(entries).length > 0)
     }
   };
 }
