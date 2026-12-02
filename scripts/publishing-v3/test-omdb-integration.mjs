@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { fetchOmdbSupplement } from "./sources.mjs";
+import { assemble } from "./writer.mjs";
 
 const fixture = {
   Response:"True",
@@ -34,6 +35,34 @@ assert.equal(success.metadata.omdbBoxOffice, fixture.BoxOffice);
 assert.equal(success.metadata.omdbRated, fixture.Rated);
 assert.equal(Object.hasOwn(success.metadata,"rating"), false, "OMDb ratings must not overwrite the VibeCritic score");
 assert.equal(success.source.kind, "catalog-metadata");
+
+// Verify OMDb fields survive assembly into the article data without replacing its primary score.
+const longBody = Array.from({length:700}, (_,i)=>"معلومة موثقة تساعد القارئ على فهم العمل ومقارنته بالمصادر المنشورة").join(" ");
+const evidence = {
+  title:"Fixture Film", type:"movie", sourceId:"movie:1", sourceName:"TMDB",
+  sourceUrl:"https://www.themoviedb.org/movie/1", rating:8.2, ratingScale:10, votes:1200,
+  collectedAt:"2026-12-02T00:00:00.000Z", releaseDate:"2020-01-01",
+  poster:"", backdrop:"", genres:[], platforms:[], cast:[], crew:[],
+  sources:[success.source], youtubeVideoId:"abcdefghijk", youtubeVideoTitle:"Official trailer",
+  reviewReadiness:"audience", externalRatings:success.metadata.externalRatings,
+  omdbAwards:success.metadata.omdbAwards, omdbBoxOffice:success.metadata.omdbBoxOffice,
+  omdbRated:success.metadata.omdbRated
+};
+const assembled = assemble({
+  headline:"تحليل العمل",
+  summary:"هذا ملخص تحليلي طويل يوضح للقارئ طبيعة العمل وسياقه والمعلومات المتاحة عنه مع الفصل بين البيانات الموثقة والاستنتاجات التحريرية وعدم الادعاء بتجربة شخصية مباشرة.",
+  verdict:"يعرض هذا المقال متوسط تقييم الجمهور من المصدر المحدد، ويساعد القارئ على فهم المؤشرات المتاحة وحدودها قبل اتخاذ قرار المشاهدة، دون تقديمها باعتبارها حكماً نقدياً مستقلاً من VibeCritic.",
+  body:longBody,
+  pros:["معلومة مؤكدة","مصدر موثق","بيانات إنتاجية"],
+  cons:["حدود البيانات","غياب تجربة مباشرة"]
+}, evidence).article;
+assert.deepEqual(assembled.externalRatings, success.metadata.externalRatings);
+assert.equal(assembled.externalAwards, fixture.Awards);
+assert.equal(assembled.externalBoxOffice, fixture.BoxOffice);
+assert.equal(assembled.externalContentRating, fixture.Rated);
+assert.equal(assembled.externalRatingsSource, "OMDb");
+assert.equal(assembled.sourceRating, 8.2, "Primary TMDB audience score must remain unchanged");
+assert.equal(assembled.score, undefined, "External ratings must not create a VibeCritic editorial score");
 
 const apiRejected = await fetchOmdbSupplement("tt1234567", "test-key", async()=>({
   ok:true, json:async()=>({Response:"False",Error:"Invalid API key!"})
