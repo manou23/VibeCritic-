@@ -58,7 +58,9 @@ jobs:
             console.log("OMDb external ratings:", evidence.externalRatings.map(item => item.source + " " + item.value).join(" | "));
             console.log("Primary TMDB audience rating:", evidence.rating + "/" + evidence.ratingScale);
             console.log("Independent review sources collected:", evidence.editorialReviewSources);
+            console.log("Research diagnostics:", JSON.stringify(evidence.researchSummary));
             console.log("Review readiness:", evidence.reviewReadiness);
+            console.log("Readiness reason:", evidence.reviewReadinessReason);
           }
           console.log("Publishing: NOT RUN");
           NODE
