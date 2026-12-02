@@ -1,0 +1,90 @@
+name: V3 Isolated Generation (No Publishing)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Code branch to test (the runner currently lives on feat/v3-editorial-desk-integration)"
+        required: true
+        type: string
+        default: "feat/v3-editorial-desk-integration"
+      candidate_type:
+        description: "Work type"
+        required: true
+        type: choice
+        options: [game, movie, series]
+      candidate_id:
+        description: "Exact RAWG/TMDB catalog ID"
+        required: true
+        type: string
+      candidate_title:
+        description: "Exact work title"
+        required: true
+        type: string
+      mode:
+        description: "Research only is free of model generation; generate uses the configured OpenAI API key"
+        required: true
+        type: choice
+        options: [research, generate]
+        default: research
+      confirm_openai_cost:
+        description: "Explicitly authorize a potentially billable OpenAI generation request (up to two requests)"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vibecritic-v3-isolated-${{ github.workflow }}-${{ inputs.candidate_id }}
+  cancel-in-progress: false
+
+jobs:
+  isolated:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Require explicit cost confirmation for generation
+        if: inputs.mode == 'generate' && inputs.confirm_openai_cost != true
+        run: |
+          echo "Generation was not authorized. Set confirm_openai_cost=true to proceed."
+          exit 1
+
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Run isolated V3 evidence collection and generation
+        env:
+          V3_ISOLATED_MODE: ${{ inputs.mode }}
+          V3_ISOLATED_CONFIRM_OPENAI: ${{ inputs.confirm_openai_cost && 'YES' || 'NO' }}
+          V3_ISOLATED_CANDIDATE_TYPE: ${{ inputs.candidate_type }}
+          V3_ISOLATED_CANDIDATE_ID: ${{ inputs.candidate_id }}
+          V3_ISOLATED_CANDIDATE_TITLE: ${{ inputs.candidate_title }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          OPENAI_API_KEY: ${{ inputs.mode == 'generate' && secrets.OPENAI_API_KEY || '' }}
+          PUBLISHER_V3_OPENAI_ENABLED: ${{ inputs.mode == 'generate' && 'true' || 'false' }}
+          PUBLISHER_V3_OPENAI_MODEL: gpt-6-luna
+        run: node scripts/publishing-v3/isolated-generation.mjs
+
+      - name: Upload isolated evidence and review artifacts
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: vibecritic-v3-isolated-${{ inputs.candidate_type }}-${{ inputs.candidate_id }}
+          path: artifacts/v3-isolated/
+          if-no-files-found: ignore
+          retention-days: 7
