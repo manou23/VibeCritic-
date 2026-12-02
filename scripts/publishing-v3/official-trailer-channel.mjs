@@ -10,7 +10,7 @@ const TRUSTED_OFFICIAL_CHANNELS = new Set([
 ]);
 
 const normalize = value => String(value || "").toLowerCase().normalize("NFKD")
-  .replace(/\\p{M}/gu, "").replace(/[^a-z0-9]+/g, " ").trim().replace(/\\s+/g, " ");
+  .replace(/\p{M}/gu, "").replace(/[^a-z0-9]+/g, " ").trim().replace(/\s+/g, " ");
 
 export function isTrustedOfficialTrailerChannel(channelTitle) {
   return TRUSTED_OFFICIAL_CHANNELS.has(normalize(channelTitle));
