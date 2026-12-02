@@ -28,7 +28,7 @@ export function isRelevantReviewCandidate(item, workTitle, workType) {
     const suffix = headline.slice(phraseIndex+1);
     if (prefix.some(word => !["review","reviews","critique","critic"].includes(word))) return false;
     const allowedSuffix = new Set(["review","reviews","critique","critic","tv","series","film","movie","game","video","season","premiere","2024","2025","2026","2027"]);
-    if (suffix.length && !allowedSuffix.has(suffix[0])) return false;
+    if (suffix.length && !allowedSuffix.has(suffix[0]) && !["review","reviews","critique","critic"].includes(suffix[0])) return false;
   }
 
   const typeWords = {
