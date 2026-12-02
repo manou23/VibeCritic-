@@ -385,6 +385,47 @@ export async function discoverCandidate(state) {
   }
   return selectEligibleCandidate(candidates,{used,jobs:state.jobs||{},counts,today:now});
 }
+export async function fetchOmdbSupplement(imdbId, apiKey, fetcher = fetch) {
+  if (!String(imdbId || "").trim() || !String(apiKey || "").trim()) return null;
+  try {
+    const url = "https://www.omdbapi.com/?i=" + encodeURIComponent(imdbId) + "&apikey=" + encodeURIComponent(apiKey);
+    const response = await fetcher(url, {
+      headers: { "user-agent":"VibeCriticPublisher/3.0", accept:"application/json" },
+      signal: AbortSignal.timeout(12000)
+    });
+    if (!response.ok) return null;
+    const omdb = await response.json();
+    if (omdb?.Response === "False") return null;
+    const externalRatings = (omdb.Ratings || [])
+      .filter(item => ["Rotten Tomatoes","Metacritic","Internet Movie Database"].includes(item.Source))
+      .map(item => ({ source:item.Source, value:item.Value }));
+    const metadata = {
+      externalRatings,
+      omdbAwards: omdb.Awards || "",
+      omdbBoxOffice: omdb.BoxOffice || "",
+      omdbRated: omdb.Rated || ""
+    };
+    return {
+      metadata,
+      source: {
+        name:"OMDb",
+        url:"https://www.omdbapi.com/",
+        extract:clean([
+          "IMDb ID: "+imdbId,
+          "External ratings: "+externalRatings.map(item=>item.source+" "+item.value).join("; "),
+          "Awards: "+metadata.omdbAwards,
+          "Box office: "+metadata.omdbBoxOffice,
+          "Content rating: "+metadata.omdbRated
+        ].join(". ")),
+        kind:"catalog-metadata"
+      }
+    };
+  } catch {
+    // OMDb is optional; never block the existing TMDB research path.
+    return null;
+  }
+}
+
 export async function collectEvidence(candidate) {
   let primary;
   let metadata = {};
@@ -423,28 +464,11 @@ export async function collectEvidence(candidate) {
   const editorialReviews = reviewResearch.sources;
   const supplementalSources = [];
   if (candidate.type !== "game" && metadata.externalIds?.imdb_id && env.OMDB_API_KEY) {
-    try {
-      const omdbUrl = "https://www.omdbapi.com/?i=" + encodeURIComponent(metadata.externalIds.imdb_id) + "&apikey=" + encodeURIComponent(env.OMDB_API_KEY);
-      const omdb = await get(omdbUrl);
-      if (omdb.Response !== "False") {
-        metadata.externalRatings = (omdb.Ratings || []).filter(x=>["Rotten Tomatoes","Metacritic","Internet Movie Database"].includes(x.Source)).map(x=>({source:x.Source,value:x.Value}));
-        metadata.omdbAwards = omdb.Awards || "";
-        metadata.omdbBoxOffice = omdb.BoxOffice || "";
-        metadata.omdbRated = omdb.Rated || "";
-        supplementalSources.push({
-          name:"OMDb",
-          url:"https://www.omdbapi.com/",
-          extract:clean([
-            "IMDb ID: "+metadata.externalIds.imdb_id,
-            "External ratings: "+metadata.externalRatings.map(x=>x.source+" "+x.value).join("; "),
-            "Awards: "+metadata.omdbAwards,
-            "Box office: "+metadata.omdbBoxOffice,
-            "Content rating: "+metadata.omdbRated
-          ].join(". ")),
-          kind:"catalog-metadata"
-        });
-      }
-    } catch { /* OMDb is optional; never block the existing TMDB research path. */ }
+    const omdbSupplement = await fetchOmdbSupplement(metadata.externalIds.imdb_id, env.OMDB_API_KEY);
+    if (omdbSupplement) {
+      Object.assign(metadata, omdbSupplement.metadata);
+      supplementalSources.push(omdbSupplement.source);
+    }
   }
   if (candidate.type !== "game") {
     supplementalSources.push({
