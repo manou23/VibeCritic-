@@ -219,7 +219,21 @@ async function collectIndependentReviews(title,type) {
   const titleTokens = [...new Set(normalizeWords(title))];
   if (!titleTokens.length) return {sources:[],feedsSearched:feeds.length,feedItems:feedResults.reduce((sum,items)=>sum+items.length,0),candidatesFound:0,articlesFetched:0};
   const aggregatorHost = host => ["news.google.com","www.bing.com","bing.com"].includes(host);
-  const candidates = [...new Map(feedResults.flat().map(item=>[item.link,item])).values()].filter(item=>{
+  // Merge duplicate RSS links without losing a trusted publisher URL discovered
+  // by a targeted site feed. General feeds often list the same story first but
+  // omit the publisher URL, which can otherwise starve targeted results.
+  const mergedItems = new Map();
+  for (const item of feedResults.flat()) {
+    const existing = mergedItems.get(item.link);
+    if (!existing) {
+      mergedItems.set(item.link,item);
+      continue;
+    }
+    if (!isTrustedReviewArticleUrl(existing.publisherUrl) && isTrustedReviewArticleUrl(item.publisherUrl)) {
+      mergedItems.set(item.link,{...existing,...item});
+    }
+  }
+  const candidates = [...mergedItems.values()].filter(item=>{
     const words = normalizeWords(item.title+" "+item.description);
     const overlap = titleTokens.filter(token=>words.includes(token)).length;
     const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(item.title+" "+item.description);
@@ -228,7 +242,12 @@ async function collectIndependentReviews(title,type) {
     try { linkHost = new URL(item.link).hostname.toLowerCase(); } catch {}
     return reviewSignal && overlap >= Math.min(2,titleTokens.length) &&
       (publisherTrusted || isTrustedReviewUrl(item.link) || aggregatorHost(linkHost));
-  }).slice(0,32);
+  }).sort((a,b)=>{
+    const priority = item => (isTrustedReviewArticleUrl(item.publisherUrl) ? 4 : 0)
+      + (String(item.discoveryProvider || "").startsWith("Google News — ") ? 2 : 0)
+      + (isTrustedReviewUrl(item.link) ? 1 : 0);
+    return priority(b)-priority(a);
+  }).slice(0,48);
 
   const fetched = [];
   const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
