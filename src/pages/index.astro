@@ -70,142 +70,43 @@ const latestReviews=reviews
  })
  .slice(0,8);
 ---
-<Base title="اكتشف عالم الترفيه" description="اكتشف أحدث الأفلام والمسلسلات والألعاب، تابع الترندات العالمية واقرأ مراجعات VibeCritic." image={spotlight?.backdrop || spotlight?.poster}>
-<section class="wrap discovery-hero spotlight-slider" aria-label="أبرز الترندات">
- <div class="spotlight-backdrops" aria-hidden="true">
-  <img class="spotlight-image is-active" src={spotlight?.backdrop||spotlight?.poster||''} srcset={responsiveImageSrcSet(spotlight?.backdrop||spotlight?.poster)||undefined} sizes="100vw" alt="" fetchpriority="high" loading="eager" decoding="async"/>
-  <img class="spotlight-image" alt="" loading="lazy" decoding="async"/>
- </div>
- <div class="discovery-shade"></div>
- <div class="discovery-content spotlight-copy" aria-live="polite">
-  <p class="discovery-kicker"><span></span> VIBECRITIC / مؤشرات الرواج</p>
-  <p class="spotlight-category">{spotlight?.type==='game'?'ترند الألعاب':spotlight?.type==='series'?'ترند المسلسلات':'ترند الأفلام'} · {spotlight?.source||'TRENDING'}</p>
-  <h1 class="spotlight-title">{spotlight?.title||'أبرز مؤشرات الرواج'}</h1>
-  <p class="discovery-description spotlight-description">{spotlight?.summary||'اكتشف الأعمال التي تسجل مؤشرات شعبية موثوقة لدى مصادر البيانات.'}</p>
-  <div class="discovery-actions">
-   {spotlight&&<a class="discovery-primary spotlight-link" href={spotlight.href} target={spotlight.external?"_blank":undefined} rel={spotlight.external?"noopener noreferrer":undefined}>اقرأ المقال <span>↗</span></a>}
-   <a class="discovery-secondary" href="#trending">كل الترندات</a>
-  </div>
- </div>
- <div class="spotlight-controls">
-  <button type="button" class="spotlight-prev" aria-label="الترند السابق" disabled={trendReviews.length < 2}>‹</button>
-  <span class="discovery-index"><strong class="spotlight-count">01</strong><span>من <b class="spotlight-total">{String(Math.max(1,trendReviews.length)).padStart(2,'0')}</b> ترندات</span></span>
-  <button type="button" class="spotlight-next" aria-label="الترند التالي" disabled={trendReviews.length < 2}>›</button>
-  <button type="button" class="spotlight-pause" aria-label="إيقاف التبديل التلقائي" aria-pressed="false" disabled={trendReviews.length < 2}>Ⅱ</button>
- </div>
- <div class="spotlight-progress" aria-hidden="true"><span></span></div>
- <div class="spotlight-data" hidden>
-  {trendReviews.map(item=><i data-title={item.title} data-summary={item.summary||''} data-backdrop={item.backdrop||item.poster||''} data-backdrop-srcset={responsiveImageSrcSet(item.backdrop||item.poster)} data-poster={item.poster||''} data-type={item.type} data-source={item.source||''} data-href={item.href} data-external={String(item.external)} data-review={String(Boolean(item.review))} data-preview={String(item.preview||false)}></i>)}
- </div>
+
+<Base title="اكتشف عالم الترفيه" description="منصة VibeCritic لمراجعات الألعاب والأفلام والمسلسلات، برؤية نقدية عربية وتجربة سينمائية غامرة." image={spotlight?.backdrop || spotlight?.poster}>
+<section class="vc-cinema" data-vc-cinema aria-label="اختيار VibeCritic">
+ <div class="vc-cinema-media" aria-hidden="true"><img class="is-active" src={spotlight?.backdrop || spotlight?.poster || ''} alt="" fetchpriority="high" loading="eager" decoding="async"/><img src="" alt="" loading="lazy" decoding="async"/></div><div class="vc-cinema-shade"></div>
+ <div class="vc-cinema-inner"><div class="vc-cinema-copy">
+  <p class="vc-overline">VIBECRITIC · BEYOND THE HYPE</p><p class="vc-cinema-type" data-vc-type>{spotlight?.type==='game'?'ترند الألعاب':spotlight?.type==='series'?'ترند المسلسلات':'ترند الأفلام'} · {spotlight?.source||'اختيار المحررين'}</p>
+  <h1 class="vc-cinema-title" data-vc-title>{spotlight?.title||'اكتشف الترفيه من زاوية مختلفة'}</h1><p class="vc-cinema-summary" data-vc-summary>{spotlight?.summary||'مراجعات وتحليلات تمنحك رؤية أوضح قبل أن تختار ما ستلعبه أو تشاهده.'}</p>
+  <div class="vc-cinema-actions">{spotlight&&<a class="vc-action-primary" data-vc-link href={spotlight.href}>اكتشف المراجعة <span aria-hidden="true">↗</span></a>}<a class="vc-action-secondary" href={url('catalog/')}>استكشف المكتبة <span aria-hidden="true">←</span></a></div>
+  <div class="vc-cinema-controls"><button type="button" data-vc-prev aria-label="العنصر السابق">‹</button><button type="button" data-vc-next aria-label="العنصر التالي">›</button><span class="vc-cinema-count"><strong data-vc-count>01</strong> / <span data-vc-total>{String(Math.max(1,trendReviews.length)).padStart(2,'0')}</span></span><span class="vc-cinema-progress" aria-hidden="true"><span data-vc-progress></span></span></div>
+ </div><aside class="vc-cinema-aside"><span class="vc-aside-label">THE VIBECRITIC POINT OF VIEW</span><strong class="vc-aside-number">01<span style="color:#c4b5fd">/</span>03</strong><span class="vc-aside-copy">ألعاب. أفلام. مسلسلات.<br/>اختيارات تستحق وقتك، ونقد يتجاوز الضجيج.</span></aside></div>
+ <div class="vc-cinema-thumbs" aria-label="اختيارات أخرى">{trendReviews.slice(0,5).map((item,index)=><button type="button" class:list={['vc-cinema-thumb',{'is-active':index===0}]} data-vc-thumb={index} aria-label={`عرض ${item.title}`}><img src={item.poster||item.backdrop||''} alt="" loading="lazy" decoding="async"/></button>)}</div>
+ <div hidden data-vc-items>{trendReviews.map((item,index)=><i data-vc-item data-index={index} data-title={item.title} data-summary={item.summary||''} data-backdrop={item.backdrop||item.poster||''} data-type={item.type} data-source={item.source||'اختيار المحررين'} data-href={item.href}></i>)}</div>
 </section>
-<section class="wrap catalog-section home-latest-section" id="latest-reviews">
- <div class="catalog-heading">
-  <div><p class="catalog-eyebrow">FRESH FROM VIBECRITIC</p><h2>وصل حديثاً</h2><p>أحدث الألعاب والأفلام والمسلسلات حسب تاريخ صدورها، وليس تاريخ نشر مراجعاتها.</p></div>
-  <a href={url('catalog/')} class="catalog-more">تصفّح المكتبة <span>←</span></a>
- </div>
- {latestReviews.length>0?<div class="catalog-rail">{latestReviews.map(review=><ReviewCard review={review}/>)}</div>:<div class="catalog-empty">ستظهر هنا أحدث المراجعات فور نشرها.</div>}
+<section class="vc-home-section" aria-labelledby="vc-discover-title"><div class="vc-section-head" data-vc-reveal><div><p class="vc-section-kicker">CURATED WORLDS</p><h2 class="vc-section-title" id="vc-discover-title">ادخل عوالمك المفضلة</h2><p class="vc-section-desc">ثلاث وجهات، ومكتبة واحدة لاكتشاف ما يستحق وقتك.</p></div></div>
+ <div class="vc-category-grid">{(['game','movie','series'] as const).map((type,index)=>{const item=byType[type][0];const label=type==='game'?'الألعاب':type==='movie'?'الأفلام':'المسلسلات';const english=type==='game'?'GAMES':type==='movie'?'MOVIES':'SERIES';return <a class="vc-category-card" href={url(`category/${type}/`)} data-vc-reveal data-vc-delay={index+1}>{item?.data.poster&&<img src={optimizeImage(item.data.backdrop||item.data.poster,'backdrop')} alt="" loading="lazy" decoding="async"/>}<span class="vc-category-arrow" aria-hidden="true">↗</span><div class="vc-category-copy"><small>{english}</small><h3>{label}</h3><span>{byType[type].length} مراجعة واكتشافات جديدة</span></div></a>;})}</div>
 </section>
-<section class="wrap catalog-section" id="top-rated">
- <div class="catalog-heading"><div><p class="catalog-eyebrow">EDITOR'S HIGHEST SCORES</p><h2>الأعلى تقييماً</h2><p>الأعمال التي حصلت على أعلى درجات VibeCritic التحريرية</p></div><a href="#all-reviews" class="catalog-more">كل المراجعات <span>←</span></a></div>
- {topRated.length>0?<div class="catalog-rail">{topRated.map(review=><ReviewCard review={review}/>)}</div>:<div class="catalog-empty">ستظهر هنا الأعمال بعد اكتمال مراجعاتها وتقييمها.</div>}
+<section class="vc-home-section" aria-labelledby="vc-latest-title"><div class="vc-section-head" data-vc-reveal><div><p class="vc-section-kicker">NEW & NOTEWORTHY</p><h2 class="vc-section-title" id="vc-latest-title">وصل حديثاً</h2><p class="vc-section-desc">الأعمال الأحدث حسب تاريخ صدورها، لا تاريخ نشر مراجعتها.</p></div><a class="vc-section-link" href={url('catalog/')}>كل المراجعات <span aria-hidden="true">←</span></a></div>
+ {latestReviews.length>0?<div class="vc-review-rail" data-vc-reveal>{latestReviews.map(review=><ReviewCard review={review}/>)}</div>:<div class="vc-empty">ستظهر هنا أحدث المراجعات فور نشرها.</div>}
 </section>
-<section class="wrap catalog-section" id="coming-soon">
- <div class="catalog-heading"><div><p class="catalog-eyebrow">ADVANCE READINGS</p><h2>قراءات استباقية</h2><p>مواد تمهيدية للأعمال التي لم تصدر بعد، وليست مراجعات نهائية</p></div></div>
- {upcoming.length>0?<div class="catalog-rail">{upcoming.map(review=><ReviewCard review={review}/>)}</div>:<div class="catalog-empty">لا توجد قراءات استباقية منشورة حالياً. لن نضيف عملاً قادماً دون بيانات كافية.</div>}
+<section class="vc-home-section" aria-labelledby="vc-editor-title"><div class="vc-section-head" data-vc-reveal><div><p class="vc-section-kicker">THE EDITOR'S CUT</p><h2 class="vc-section-title" id="vc-editor-title">اختيارات تستحق التوقف</h2><p class="vc-section-desc">أعلى الأعمال تقييماً وفق الأبعاد التحريرية لـ VibeCritic.</p></div><a class="vc-section-link" href="#all-reviews">اكتشف المكتبة <span aria-hidden="true">←</span></a></div>
+ {topRated.length>0?<div class="vc-feature-grid">{topRated.slice(0,3).map((review,index)=><a class="vc-feature-tile" href={url(`reviews/${review.id}/`)} data-vc-reveal data-vc-delay={index}>{review.data.backdrop||review.data.poster?<img src={optimizeImage(review.data.backdrop||review.data.poster,'backdrop')} alt="" loading="lazy" decoding="async"/>:null}<div class="vc-feature-content"><span class="vc-feature-tag">{review.data.type==='game'?'لعبة':review.data.type==='movie'?'فيلم':'مسلسل'} · {review.data.score.toFixed(1)}/10</span><h3>{review.data.title}</h3><p>{review.data.headline||review.data.summary||'اقرأ المراجعة الكاملة واكتشف وجهة نظرنا.'}</p></div></a>)}</div>:<div class="vc-empty">ستظهر الاختيارات بعد اكتمال المراجعات والتقييمات التحريرية.</div>}
 </section>
-{(['game','series','movie'] as const).map(type=><section class="wrap catalog-section type-section">
- <div class="catalog-heading"><div><p class="catalog-eyebrow">{type==='game'?'PLAY YOUR NEXT':type==='series'?'BINGE YOUR NEXT':'YOUR NEXT MOVIE'}</p><h2>{type==='game'?'أحدث الألعاب':type==='series'?'أحدث المسلسلات':'أحدث الأفلام'}</h2><p>اكتشف جديد قسم {TYPE_PLURAL[type]} ومراجعاته</p></div><a href={url(`category/${type}/`)} class="catalog-more">عرض الكل <span>←</span></a></div>
- {byType[type].length>0?<div class="catalog-rail">{byType[type].slice(0,8).map(review=><ReviewCard review={review}/>)}</div>:<div class="catalog-empty">نعمل على إثراء قسم {TYPE_PLURAL[type]} بمحتوى جديد ومتوازن.</div>}
-</section>)}
-<section class="wrap catalog-section" id="all-reviews">
- <div class="catalog-heading"><div><p class="catalog-eyebrow">THE WHOLE LIBRARY</p><h2>استكشف المكتبة</h2><p>بحث نصي سريع في جميع مراجعات الألعاب والأفلام والمسلسلات</p></div><span class="catalog-total">{reviews.length} مراجعة</span></div>
- <pagefind-searchbox placeholder="ابحث عن لعبة أو فيلم أو مسلسل..." max-results="15" hide-shortcut></pagefind-searchbox>
-</section>
+<section class="vc-home-section" aria-labelledby="vc-upcoming-title"><div class="vc-upcoming-panel" data-vc-reveal><div class="vc-section-head"><div><p class="vc-section-kicker">ON THE RADAR</p><h2 class="vc-section-title" id="vc-upcoming-title">على رادارنا</h2><p class="vc-section-desc">قراءات استباقية للأعمال القادمة، دون تقديمها كمراجعات نهائية.</p></div><a class="vc-section-link" href={url('catalog/')}>تصفّح المزيد <span aria-hidden="true">←</span></a></div>
+ {upcoming.length>0?<div class="vc-review-rail">{upcoming.map(review=><ReviewCard review={review}/>)}</div>:<div class="vc-empty">لا توجد قراءات استباقية منشورة حالياً.</div>}</div></section>
+<section class="vc-home-section" id="all-reviews" aria-labelledby="vc-library-title"><div class="vc-section-head" data-vc-reveal><div><p class="vc-section-kicker">THE WHOLE UNIVERSE</p><h2 class="vc-section-title" id="vc-library-title">مكتبة VibeCritic</h2><p class="vc-section-desc">ابحث عن لعبتك أو فيلمك أو مسلسلك القادم.</p></div><span class="vc-section-link">{reviews.length} مراجعة</span></div><pagefind-searchbox placeholder="ابحث عن لعبة أو فيلم أو مسلسل..." max-results="15" hide-shortcut></pagefind-searchbox></section>
 </Base>
-
 <script>
-const hero=document.querySelector<HTMLElement>('.spotlight-slider');
-if(hero){
- const data=[...hero.querySelectorAll<HTMLElement>('.spotlight-data i')].map(el=>({...el.dataset}));
- const images=[...hero.querySelectorAll<HTMLImageElement>('.spotlight-image')];
- const title=hero.querySelector<HTMLElement>('.spotlight-title');
- const summary=hero.querySelector<HTMLElement>('.spotlight-description');
- const category=hero.querySelector<HTMLElement>('.spotlight-category');
- const link=hero.querySelector<HTMLAnchorElement>('.spotlight-link');
- const count=hero.querySelector<HTMLElement>('.spotlight-count');
- const progress=hero.querySelector<HTMLElement>('.spotlight-progress span');
- const prev=hero.querySelector<HTMLButtonElement>('.spotlight-prev');
- const next=hero.querySelector<HTMLButtonElement>('.spotlight-next');
- const pause=hero.querySelector<HTMLButtonElement>('.spotlight-pause');
- let current=0,activeImage=0,timer:number|undefined,textTimer:number|undefined,paused=false,temporarilyStopped=false;
- const duration=7000;
- const labels:Record<string,string>={game:'ترند الألعاب',series:'ترند المسلسلات',movie:'ترند الأفلام'};
- const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- function show(index:number){
-  if(!data.length)return;
-  current=(index+data.length)%data.length;
-  const target=current;
-  const item=data[target];
-  const nextImage=1-activeImage;
-  const src=item.backdrop||item.poster||'';
-  if(src){
-   images[nextImage].onload=null;
-   images[nextImage].removeAttribute('src');
-   if(item.backdropSrcset){images[nextImage].srcset=item.backdropSrcset;images[nextImage].sizes='100vw';}
-   else{images[nextImage].removeAttribute('srcset');images[nextImage].removeAttribute('sizes');}
-   let activated=false;
-   const activateImage=()=>{
-    if(activated||current!==target||!images[nextImage].naturalWidth)return;
-    activated=true;
-    images[nextImage].onload=null;
-    images[nextImage].classList.add('is-active');
-    images[activeImage].classList.remove('is-active');
-    activeImage=nextImage;
-   };
-   images[nextImage].onload=activateImage;
-   images[nextImage].src=src;
-   if(images[nextImage].complete)activateImage();
-  }
-  hero.querySelector('.spotlight-copy')?.classList.add('is-changing');
-  if(textTimer)window.clearTimeout(textTimer);
-  textTimer=window.setTimeout(()=>{
-   if(current!==target)return;
-   if(title)title.textContent=item.title||'ترند عالمي';
-   if(summary)summary.textContent=item.summary||'هذا العمل ضمن أبرز الأعمال وفق مؤشرات الشعبية المتاحة.';
-   if(category)category.textContent=(labels[item.type]||'ترند عالمي')+' · '+(item.source||'TRENDING');
-   if(link){link.href=item.href;link.removeAttribute('target');link.removeAttribute('rel');link.textContent='اقرأ المقال ↗';}
-   if(count)count.textContent=String(current+1).padStart(2,'0');
-   hero.querySelector('.spotlight-copy')?.classList.remove('is-changing');
-  },reduced?0:220);
-  if(progress)progress.style.width=((current+1)/data.length*100)+'%';
- }
- function stop(){if(timer){window.clearInterval(timer);timer=undefined;}}
- function start(){stop();if(data.length<2||reduced||paused||temporarilyStopped)return;timer=window.setInterval(()=>show(current+1),duration);}
- function syncPauseButton(){if(!pause)return;pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'استئناف التبديل التلقائي':'إيقاف التبديل التلقائي');pause.setAttribute('aria-pressed',String(paused));}
- prev?.addEventListener('click',()=>{show(current-1);start();});
- next?.addEventListener('click',()=>{show(current+1);start();});
- pause?.addEventListener('click',()=>{paused=!paused;syncPauseButton();paused?stop():start();});
- hero.addEventListener('mouseenter',()=>{temporarilyStopped=true;stop();});
- hero.addEventListener('mouseleave',()=>{temporarilyStopped=false;start();});
- hero.addEventListener('focusin',()=>{temporarilyStopped=true;stop();});
- hero.addEventListener('focusout',(event)=>{if(!(event.relatedTarget instanceof Node)||!hero.contains(event.relatedTarget)){temporarilyStopped=false;start();}});
- document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
- syncPauseButton();
- if(data.length>1)start();
+const cinema=document.querySelector<HTMLElement>('[data-vc-cinema]');
+if(cinema){
+ const items=[...cinema.querySelectorAll<HTMLElement>('[data-vc-item]')],images=[...cinema.querySelectorAll<HTMLImageElement>('.vc-cinema-media img')],thumbs=[...cinema.querySelectorAll<HTMLButtonElement>('[data-vc-thumb]')];
+ const title=cinema.querySelector<HTMLElement>('[data-vc-title]'),summary=cinema.querySelector<HTMLElement>('[data-vc-summary]'),type=cinema.querySelector<HTMLElement>('[data-vc-type]'),link=cinema.querySelector<HTMLAnchorElement>('[data-vc-link]'),count=cinema.querySelector<HTMLElement>('[data-vc-count]'),progress=cinema.querySelector<HTMLElement>('[data-vc-progress]');
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;let current=0,activeImage=0,timer:number|undefined,paused=false;
+ const labels:Record<string,string>={game:'ترند الألعاب',movie:'ترند الأفلام',series:'ترند المسلسلات'};
+ const paint=(index:number)=>{if(!items.length)return;current=(index+items.length)%items.length;const item=items[current],imageIndex=1-activeImage,nextImage=images[imageIndex];const finish=()=>{nextImage.classList.add('is-active');images[activeImage].classList.remove('is-active');activeImage=imageIndex;};if(item.dataset.backdrop){nextImage.onload=finish;nextImage.src=item.dataset.backdrop;if(nextImage.complete)finish();}if(title)title.textContent=item.dataset.title||'';if(summary)summary.textContent=item.dataset.summary||'';if(type)type.textContent=(labels[item.dataset.type||'']||'اختيار المحررين')+' · '+(item.dataset.source||'');if(link&&item.dataset.href)link.href=item.dataset.href;if(count)count.textContent=String(current+1).padStart(2,'0');thumbs.forEach((thumb,i)=>thumb.classList.toggle('is-active',i===current));if(progress){progress.style.transition='none';progress.style.transform='scaleX(0)';requestAnimationFrame(()=>{progress.style.transition='transform 7.5s linear';progress.style.transform='scaleX(1)';});}};
+ const stop=()=>{if(timer)window.clearInterval(timer);timer=undefined;};const start=()=>{stop();if(!reduced&&!paused&&items.length>1)timer=window.setInterval(()=>paint(current+1),7500);};
+ cinema.querySelector('[data-vc-prev]')?.addEventListener('click',()=>{paint(current-1);start();});cinema.querySelector('[data-vc-next]')?.addEventListener('click',()=>{paint(current+1);start();});thumbs.forEach(thumb=>thumb.addEventListener('click',()=>{paint(Number(thumb.dataset.vcThumb));start();}));cinema.addEventListener('mouseenter',()=>{paused=true;stop();});cinema.addEventListener('mouseleave',()=>{paused=false;start();});cinema.addEventListener('focusin',stop);cinema.addEventListener('focusout',start);start();
 }
-
+const revealNodes=[...document.querySelectorAll<HTMLElement>('[data-vc-reveal]')];
+if('IntersectionObserver'in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -45px 0px'});revealNodes.forEach(node=>observer.observe(node));}else revealNodes.forEach(node=>node.classList.add('is-visible'));
 </script>
-
-
-<style>
-.home-latest-section{position:relative}
-.home-latest-section .catalog-heading{align-items:end}
-.home-latest-section .catalog-eyebrow{color:var(--vc-accent-deep)}
-.home-latest-section .catalog-more{white-space:nowrap}
-@media(max-width:480px){.home-latest-section .catalog-heading{gap:10px}.home-latest-section .catalog-heading>div>p:last-child{max-width:260px;line-height:1.8}.home-latest-section .catalog-more{font-size:10px}}
-</style>
-
-
-
-
-
