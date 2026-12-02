@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import {lintArticle,similarity} from "./quality-lint.mjs";
+import {makeHook} from "./publisher.mjs";
+const a={headline:"عنوان",summary:"ملخص وصفي يوضح فكرة العمل وسياقه.",verdict:"يناسب محبي هذا النوع الباحثين عن تجربة مختلفة.",body:"يقدم العمل حكاية عن شخصيات تواجه تحدياً كبيراً في عالم متغير. يركز السرد على العلاقات والقرارات التي تقود الأحداث، ويمنح الجمهور مدخلاً واضحاً إلى فكرته الرئيسية.",pros:["ميزة موثقة","عنصر آخر","تفصيل ثالث"],cons:["تحفظ موثق","حد آخر"],crew:["A","B"],sourceName:"TMDB"};
+assert.equal(lintArticle(a,{maxCaveatsPer1000:8}).ok,true);
+assert.equal(lintArticle({...a,crew:["A","A"]}).ok,false);
+assert.equal(lintArticle({...a,body:a.body+" ملف الأدلة لا يقدم هذه المعلومة."}).ok,false);
+assert.equal(lintArticle({...a,body:a.body+" متوسط IMDb مختلف."}).ok,false);
+assert.ok(similarity("أ ب ج د هـ و ز ح ط ي","أ ب ج د هـ و ز ح ط ي")>.9);
+const hook=makeHook({summary:"ملخص",body:"## الفكرة\n\nيقدم العمل حكاية عن مجموعة من الشخصيات التي تواجه تحولات كبيرة وتدخل في صراع يغير مسار حياتها. وتكشف التفاصيل طبيعة العالم الذي تتحرك فيه."});
+assert.ok(hook.length>0&&hook.length<=262);assert.notEqual(hook,"ملخص");
+console.log("Quality lint tests passed.");

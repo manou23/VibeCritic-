@@ -3,6 +3,7 @@ import { reviewArticle } from "./editorial-reviewer.mjs";
 import { validateArticle } from "./core.mjs";
 import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rubric.mjs";
 import { validateEditorialCopy } from "./editorial-quality.mjs";
+import { lintArticle } from "./quality-lint.mjs";
 
 export function normalizeFinalRating(text, score) {
   const canonical = Number(score).toFixed(1) + "/10";
@@ -146,7 +147,7 @@ export async function writeArticle(evidence) {
   let generation = first;
   try {
     result = assemble(first.value,evidence);
-    if (!isPreview) validateEditorialCopy(result.article);
+    if (!isPreview) validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; "));
   } catch (qualityError) {
     const minimumWords = isLimited || isPreview || isAudience ? 650 : 1000;
     const retryGuidance = isPreview
@@ -158,7 +159,7 @@ export async function writeArticle(evidence) {
             : "أعد كتابة المراجعة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 1100 إلى 1300 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، وأدلة واضحة لكل درجة.";
     const listRepairGuidance = "شرط إلزامي مستقل: أخرج pros كمصفوفة JSON تحتوي 3 عناصر نصية غير فارغة على الأقل، وcons كمصفوفة JSON تحتوي عنصرين نصيين غير فارغين على الأقل. استخرجها من الأدلة والمتن فقط؛ في المعاينة أو مقال الجمهور أو القراءة المعلوماتية، عبّر في cons عن حدود ما تثبته المعلومات بدلاً من اختلاق عيوب. لا تحذف هذين المفتاحين ولا تضعهما كسلسلتين نصيتين. إذا تعذر إثبات نقطة إيجابية، لا تخترعها؛ أعد صياغة النقاط كحقائق محددة مدعومة بالمصادر. ";
     const retry = await generateJson(prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + String(qualityError.message).slice(0,300) + ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. " + listRepairGuidance + retryGuidance + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.", { skipProviderId:first.provider, maxTokens:10000 });
-    try { result = assemble(retry.value,evidence); if (!isPreview) validateEditorialCopy(result.article); }
+    try { result = assemble(retry.value,evidence); if (!isPreview) validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; ")); }
     catch (error) { error.requests = (Number(first.requests)||1) + (Number(retry.requests)||1); throw error; }
     generation = { provider:retry.provider, tokens:(Number(first.tokens)||0)+(Number(retry.tokens)||0), requests:(Number(first.requests)||1)+(Number(retry.requests)||1) };
   }

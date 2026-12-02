@@ -4,6 +4,10 @@ import { randomUUID } from "node:crypto";
 import { validateArticle } from "./core.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating } from "./writer.mjs";
 const quote = value => JSON.stringify(String(value ?? ""));
+export function makeHook(article) {
+  const first = String(article?.body || "").split(/\n\s*\n/).map(part => part.replace(/^#+\s*/,"").replace(/[*_`>#]/g,"").trim()).find(part => part.length > 35) || "";
+  return first.slice(0,260).trim();
+}
 const slug = value => String(value||"").normalize("NFKD").toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"-").replace(/^-|-$/g,"").slice(0,55) || "review";
 export function articleFilePath(article, root="src/content/reviews") {
   const file = article.type+"-"+slug(article.title)+"-"+String(article.sourceId.split(":").pop()).replace(/[^\w-]/g,"")+".md";
@@ -40,7 +44,7 @@ export function renderMarkdown(article) {
     "---",
     "title: "+quote(article.title),
     "headline: "+quote(article.headline||article.title),
-    "hook: "+quote(article.summary||finalVerdict),
+    "hook: "+quote(makeHook(article)||article.summary||finalVerdict),
     "summary: "+quote(article.summary||finalVerdict),
     "verdict: "+quote(finalVerdict),
     "reviewVersion: 7",
