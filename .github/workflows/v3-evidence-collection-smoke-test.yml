@@ -9,7 +9,7 @@ permissions:
 jobs:
   collect-evidence:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
       - name: Checkout PR #260 branch (no publishing)
         uses: actions/checkout@v7
@@ -20,17 +20,18 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 22
-      - name: Collect one real film evidence record
+      - name: Collect real game, film and series evidence
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+          RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           node --input-type=module <<'NODE'
           import assert from "node:assert/strict";
           import { collectEvidence } from "./scripts/publishing-v3/sources.mjs";
 
-          for (const name of ["TMDB_API_KEY", "OMDB_API_KEY", "YOUTUBE_API_KEY"]) {
+          for (const name of ["TMDB_API_KEY", "RAWG_API_KEY", "YOUTUBE_API_KEY"]) {
             if (!process.env[name]) {
               console.error(name + ": MISSING");
               process.exit(1);
@@ -38,25 +39,30 @@ jobs:
           }
 
           const cases = [
+            { id:"grand-theft-auto-vi", name:"Grand Theft Auto VI", type:"game" },
             { id:"278", name:"The Shawshank Redemption", type:"movie", imdb:"tt0111161" },
             { id:"1396", name:"Breaking Bad", type:"series", imdb:"tt0903747" }
           ];
 
           for (const candidate of cases) {
             const evidence = await collectEvidence(candidate);
-            const omdbSource = evidence.sources.find(source => source.name === "OMDb");
-            assert.ok(omdbSource, candidate.type + ": OMDb must be included in collected evidence");
-            assert.ok(omdbSource.extract.includes("IMDb ID: " + candidate.imdb), candidate.type + ": IMDb identity must match");
-            assert.ok(Array.isArray(evidence.externalRatings), candidate.type + ": external ratings metadata missing");
-            assert.ok(evidence.externalRatings.length > 0, candidate.type + ": OMDb returned no external ratings");
-            assert.ok(Number(evidence.rating) > 0, candidate.type + ": primary TMDB audience rating missing");
-            assert.equal(Number(evidence.ratingScale), 10, candidate.type + ": primary TMDB rating scale changed");
+            assert.ok(evidence.sources.some(source => source.name === (candidate.type === "game" ? "RAWG" : "TMDB")), candidate.type + ": primary catalog source missing");
+            assert.ok(evidence.overview?.length >= 80, candidate.type + ": primary description too thin");
+            assert.ok(Number(evidence.rating) > 0, candidate.type + ": primary audience rating missing");
+            assert.ok(Number(evidence.ratingScale) > 0, candidate.type + ": rating scale missing");
+
+            if (candidate.type !== "game") {
+              if (!process.env.OMDB_API_KEY) throw new Error("OMDB_API_KEY: MISSING");
+              const omdbSource = evidence.sources.find(source => source.name === "OMDb");
+              assert.ok(omdbSource, candidate.type + ": OMDb must be included in collected evidence");
+              assert.ok(omdbSource.extract.includes("IMDb ID: " + candidate.imdb), candidate.type + ": IMDb identity must match");
+              assert.ok(Array.isArray(evidence.externalRatings) && evidence.externalRatings.length > 0, candidate.type + ": OMDb returned no external ratings");
+            }
 
             console.log(candidate.type.toUpperCase() + " evidence: PASSED");
             console.log("Work:", evidence.title);
-            console.log("IMDb identity matched:", candidate.imdb);
-            console.log("OMDb external ratings:", evidence.externalRatings.map(item => item.source + " " + item.value).join(" | "));
-            console.log("Primary TMDB audience rating:", evidence.rating + "/" + evidence.ratingScale);
+            console.log("Primary source:", evidence.sourceName);
+            console.log("Primary audience rating:", evidence.rating + "/" + evidence.ratingScale);
             console.log("Independent review sources collected:", evidence.editorialReviewSources);
             console.log("Research diagnostics:", JSON.stringify(evidence.researchSummary));
             console.log("Review readiness:", evidence.reviewReadiness);
