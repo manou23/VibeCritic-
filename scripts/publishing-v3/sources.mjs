@@ -100,7 +100,7 @@ async function resolveGoogleNewsDestination(html,articleUrl) {
   });
   if (!response.ok) return "";
   const raw = await response.text();
-  const payloadText = raw.split(/\\r?\\n\\r?\\n/).slice(1).join("\\n").trim();
+  const payloadText = raw.split(/\r?\n\r?\n/).slice(1).join("\n").trim();
   if (!payloadText) return "";
   try {
     const frames = JSON.parse(payloadText);
