@@ -1,5 +1,6 @@
 import { isRelevantReviewCandidate } from "./review-source-relevance.mjs";
 import { isReviewTextAboutWork, isEncyclopediaTextAboutWork } from "./review-source-identity.mjs";
+import { isTrustedOfficialTrailerChannel } from "./official-trailer-channel.mjs";
 import fs from "node:fs/promises";
 const ROOT = "src/content/reviews";
 const env = process.env;
@@ -458,10 +459,6 @@ async function findOfficialYoutubeTrailer(title,type) {
   const ids = candidates.map(item=>item.id.videoId).join(",");
   const details = await get("https://www.googleapis.com/youtube/v3/videos?" + new URLSearchParams({part:"snippet,status",id:ids,key}));
   const byId = new Map((details.items || []).map(item=>[item.id,item]));
-  const trustedChannelNames = new Set([
-    "netflix","netflix india","netflix anime","netflix uk ireland","prime video","prime video india","apple tv","hbo","max","disney","marvel entertainment","warner bros pictures","universal pictures","sony pictures entertainment","paramount pictures","lionsgate movies","a24","playstation","xbox","nintendo","nintendo of america","rockstar games","ubisoft","electronic arts","ea","bethesda softworks","bandai namco entertainment","capcom","sega","cd projekt red","riot games","blizzard entertainment","fromsoftware","square enix"
-  ]);
-  const normalizeChannel = value => String(value || "").toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ");
   const tokens = [...new Set(normalizeWords(title))];
   const ranked = candidates.map(candidate=>{
     const video = byId.get(candidate.id.videoId);
@@ -470,8 +467,7 @@ async function findOfficialYoutubeTrailer(title,type) {
     const channel = video.snippet?.channelTitle || candidate.snippet.channelTitle || "";
     if (/fan.?made|concept trailer|reaction|review|parody|trailer breakdown|gameplay walkthrough|compilation|edit/i.test(videoTitle)) return null;
     if (!/\b(trailer|teaser)\b/i.test(videoTitle)) return null;
-    const channelIsVerifiedByAllowlist = trustedChannelNames.has(normalizeChannel(channel));
-    if (!channelIsVerifiedByAllowlist) return null;
+    if (!isTrustedOfficialTrailerChannel(channel)) return null;
     const words = normalizeWords(videoTitle);
     const overlap = tokens.filter(token=>words.includes(token)).length;
     if (!overlap || overlap < Math.min(2,tokens.length)) return null;
