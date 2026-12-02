@@ -1,3 +1,4 @@
+import { isRelevantReviewCandidate } from "./review-source-relevance.mjs";
 import fs from "node:fs/promises";
 const ROOT = "src/content/reviews";
 const env = process.env;
@@ -234,13 +235,11 @@ async function collectIndependentReviews(title,type) {
     }
   }
   const candidates = [...mergedItems.values()].filter(item=>{
-    const words = normalizeWords(item.title+" "+item.description);
-    const overlap = titleTokens.filter(token=>words.includes(token)).length;
     const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(item.title+" "+item.description);
     const publisherTrusted = isTrustedReviewUrl(item.publisherUrl);
     let linkHost = "";
     try { linkHost = new URL(item.link).hostname.toLowerCase(); } catch {}
-    return reviewSignal && overlap >= Math.min(2,titleTokens.length) &&
+    return reviewSignal && isRelevantReviewCandidate(item,title,type) &&
       (publisherTrusted || isTrustedReviewUrl(item.link) || aggregatorHost(linkHost));
   }).sort((a,b)=>{
     const priority = item => (isTrustedReviewArticleUrl(item.publisherUrl) ? 4 : 0)
