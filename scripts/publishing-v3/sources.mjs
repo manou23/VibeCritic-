@@ -117,7 +117,8 @@ async function resolveGoogleNewsDestination(html,articleUrl) {
 async function resolveAggregatorDestination(html, articleUrl) {
   const direct = extractTrustedReviewUrl(html,articleUrl);
   if (direct) return {url:direct,method:"embedded-publisher-url"};
-  const google = await resolveGoogleNewsDestination(html,articleUrl);
+  let google = "";
+  try { google = await resolveGoogleNewsDestination(html,articleUrl); } catch {}
   if (google) return {url:google,method:"google-news-batchexecute"};
   let parsed;
   try { parsed = new URL(articleUrl); } catch { return {url:"",method:"unresolved"}; }
@@ -642,7 +643,7 @@ export async function collectEvidence(candidate) {
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
-    wikiEvidence(candidate.name,candidate.type,[...(metadata.cast || []),...(metadata.crew || []),...(metadata.productionCompanies || []),...(metadata.networks || [])]),
+    wikiEvidence(candidate.name,candidate.type,[...(metadata.cast || []),...(metadata.crew || []),...(metadata.productionCompanies || []),...(metadata.networks || [])]).catch(()=>null),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
     collectIndependentReviews(candidate.name,candidate.type),
     fetchOfficialSource(metadata.homepage)
@@ -676,8 +677,8 @@ export async function collectEvidence(candidate) {
   }
   const sources = [
     { ...primary, kind:"catalog-metadata" },
-    { ...independent, kind:"encyclopedia" },
-    ...(independent.receptionExtract ? [{
+    ...(independent ? [{ ...independent, kind:"encyclopedia" }] : []),
+    ...(independent?.receptionExtract ? [{
       name:"Wikipedia — Reception section",
       url:independent.url + "#Reception",
       extract:independent.receptionExtract.slice(0,9000),
@@ -709,7 +710,7 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
-    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:independent ? "Wikipedia (identity checked)" : "omitted (unavailable or identity mismatch)"},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
