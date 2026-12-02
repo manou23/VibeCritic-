@@ -1,5 +1,6 @@
 import { isRelevantReviewCandidate } from "./review-source-relevance.mjs";
 import { isReviewTextAboutWork } from "./review-source-identity.mjs";
+import { isTrustedOfficialTrailerChannel } from "./trailer-source-identity.mjs";
 import fs from "node:fs/promises";
 const ROOT = "src/content/reviews";
 const env = process.env;
@@ -250,7 +251,11 @@ async function collectIndependentReviews(title,type) {
   }).slice(0,48);
 
   const fetched = [];
-  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,titleMismatch:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
+  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,titleMismatch:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,resolutionFailureDetails:[],finalHosts:[]};
+  const recordResolutionFailure = (item, reason) => {
+    fetchDiagnostics.resolutionFailed++;
+    if (fetchDiagnostics.resolutionFailureDetails.length < 12) fetchDiagnostics.resolutionFailureDetails.push({title:item.title,provider:item.discoveryProvider,linkHost:(()=>{try{return new URL(item.link).hostname}catch{return "invalid-url"}})(),reason});
+  };
   for (let index=0; index<candidates.length; index+=8) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
       fetchDiagnostics.attempted++;
@@ -273,14 +278,14 @@ async function collectIndependentReviews(title,type) {
             const aggregatorHtml = await response.text();
             const publisherUrl = extractTrustedReviewUrl(aggregatorHtml,finalUrl)
               || await resolveGoogleNewsDestination(aggregatorHtml,finalUrl);
-            if (!publisherUrl) { fetchDiagnostics.resolutionFailed++; return null; }
+            if (!publisherUrl) { recordResolutionFailure(item,"Aggregator HTML contained no trusted publisher destination"); return null; }
             response = await fetch(publisherUrl,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(15000)});
             if (!response.ok) { fetchDiagnostics.httpErrors++; return null; }
             finalUrl = response.url || publisherUrl;
             fetchDiagnostics.aggregatorResolved++;
           }
         }
-        if (!isTrustedReviewUrl(finalUrl)) { fetchDiagnostics.untrustedFinalUrl++; return null; }
+        if (!isTrustedReviewUrl(finalUrl)) { fetchDiagnostics.untrustedFinalUrl++; recordResolutionFailure(item,"Redirect ended on an untrusted host: " + finalUrl); return null; }
         const finalHost = new URL(finalUrl).hostname.toLowerCase().replace(/^www\./,"");
         if (fetchDiagnostics.finalHosts.length < 12 && !fetchDiagnostics.finalHosts.includes(finalHost)) fetchDiagnostics.finalHosts.push(finalHost);
         const html = await response.text();
@@ -290,6 +295,7 @@ async function collectIndependentReviews(title,type) {
         return {name:item.publisher || finalHost,title:item.title,url:finalUrl,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
       } catch (error) {
         fetchDiagnostics.fetchExceptions++;
+        if (fetchDiagnostics.resolutionFailureDetails.length < 12) fetchDiagnostics.resolutionFailureDetails.push({title:item.title,provider:item.discoveryProvider,reason:"Fetch exception: " + String(error?.message || error).slice(0,180)});
         return null;
       }
     }));
@@ -363,7 +369,7 @@ export async function isPublishedCandidate(candidate, { excludeFile = "" } = {})
   const used = await publishedKeys(excludeFile);
   return publishedIdentityKeys(candidate?.type,candidate?.id,candidate?.name,candidate?.date).some(key=>used.has(key));
 }
-async function wikiEvidence(title) {
+async function wikiEvidence(title, type) {
   const search = await get("https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srsearch=" + encodeURIComponent(title) + "&srlimit=5");
   const normalize = value => clean(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
   const target = normalize(title);
@@ -379,6 +385,7 @@ async function wikiEvidence(title) {
     if (fullExtract.length > extract.length) extract = fullExtract;
   } catch { /* Keep the verified summary extract when the full article endpoint is unavailable. */ }
   if (extract.length < 100) throw new Error("Independent source is too thin after full lead-section fallback");
+  if (!isReviewTextAboutWork(extract, title, type)) throw new Error("Wikipedia title collision: page content does not identify the requested " + type + " work");
   let receptionExtract = "";
   try {
     const sections = await get("https://en.wikipedia.org/w/api.php?action=parse&prop=sections&format=json&page=" + encodeURIComponent(hit.title));
@@ -418,7 +425,7 @@ async function findOfficialYoutubeTrailer(title,type) {
   const ids = candidates.map(item=>item.id.videoId).join(",");
   const details = await get("https://www.googleapis.com/youtube/v3/videos?" + new URLSearchParams({part:"snippet,status",id:ids,key}));
   const byId = new Map((details.items || []).map(item=>[item.id,item]));
-  const trustedChannel = /official|pictures|studios|films|hbo|netflix|prime video|disney|warner|paramount|sony|universal|20th century|lionsgate|bandai|capcom|nintendo|playstation|xbox|ubisoft|electronic arts|ea games|rockstar|bethesda|square enix|konami|sega|riot games|blizzard|activision|cd projekt|fromsoftware/i;
+
   const tokens = [...new Set(normalizeWords(title))];
   const ranked = candidates.map(candidate=>{
     const video = byId.get(candidate.id.videoId);
@@ -427,7 +434,7 @@ async function findOfficialYoutubeTrailer(title,type) {
     const channel = video.snippet?.channelTitle || candidate.snippet.channelTitle || "";
     if (/fan.?made|concept trailer|reaction|review|parody|trailer breakdown|gameplay walkthrough|compilation|edit/i.test(videoTitle)) return null;
     if (!/\b(trailer|teaser)\b/i.test(videoTitle)) return null;
-    if (!/\bofficial\b/i.test(videoTitle + " " + channel) && !trustedChannel.test(channel)) return null;
+    if (!isTrustedOfficialTrailerChannel(channel)) return null;
     const words = normalizeWords(videoTitle);
     const overlap = tokens.filter(token=>words.includes(token)).length;
     if (!overlap || overlap < Math.min(2,tokens.length)) return null;
@@ -436,7 +443,7 @@ async function findOfficialYoutubeTrailer(title,type) {
       title:videoTitle,
       channel,
       publishedAt:video.snippet?.publishedAt || "",
-      score:overlap + (trustedChannel.test(channel)?3:0) + (/\bofficial\b/i.test(videoTitle + " " + channel)?2:0) + (/\btrailer\b/i.test(videoTitle)?1:0)
+      score:overlap + 4 + (/\btrailer\b/i.test(videoTitle)?1:0)
     };
   }).filter(Boolean).sort((a,b)=>b.score-a.score || String(b.publishedAt).localeCompare(String(a.publishedAt)));
   if (!ranked.length) throw new Error("No verified official YouTube trailer found for " + title);
@@ -602,7 +609,7 @@ export async function collectEvidence(candidate) {
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
-    wikiEvidence(candidate.name),
+    wikiEvidence(candidate.name,candidate.type),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
     collectIndependentReviews(candidate.name,candidate.type),
     fetchOfficialSource(metadata.homepage)
