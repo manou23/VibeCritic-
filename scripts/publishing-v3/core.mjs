@@ -1,3 +1,4 @@
+import { validateScoreEvidence } from "./score-evidence.mjs";
 export const ENGINE_VERSION = 3;
 export const JOB_STATES = Object.freeze(["queued","researching","writing","reviewing","ready","publishing","verifying","published","waiting","rejected"]);
 const ACTIVE = new Set(["queued","researching","writing","reviewing","ready","publishing","verifying","waiting"]);
@@ -88,6 +89,8 @@ export function validateArticle(article, { minWords = 650, minCharacters = 3200 
       } catch {}
     }
     if (sourceDomains.size < 2) throw new Error("Scored review must retain two full-text independent critical sources");
+    const scoreEvidence = validateScoreEvidence(article.scoreEvidence, article.sources);
+    if (!scoreEvidence.ok) throw new Error("Scored review has unsupported axis scores: " + scoreEvidence.issues.join("; "));
     const normalizedBody = String(article.body || "").toLowerCase().replace(/[^a-z0-9]+/g,"");
     const mentionedPublishers = new Set(sourceLabels.filter(label => label.length >= 3 && normalizedBody.includes(label)));
     if (mentionedPublishers.size < 2) throw new Error("Scored review must identify at least two independent critical publishers in its analysis");

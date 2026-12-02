@@ -50,6 +50,7 @@ export function renderMarkdown(article) {
     "reviewVersion: 7",
     "reviewMode: "+reviewMode,
     ...scoreFields,
+    ...(hasScore ? ["scoreEvidence: "+JSON.stringify(article.scoreEvidence)] : []),
     ...(isAudience ? ["audienceScore: "+Number(article.audienceScore).toFixed(2),"sourceRating: "+Number(article.sourceRating).toFixed(2),"sourceRatingScale: "+Number(article.sourceRatingScale).toFixed(2),"sourceVoteCount: "+Number(article.sourceVoteCount),"sourceRatingCheckedAt: "+quote(article.sourceRatingCheckedAt)] : []),
     "date: "+new Date().toISOString().slice(0,10),
     "publishedAt: "+quote(new Date().toISOString()),

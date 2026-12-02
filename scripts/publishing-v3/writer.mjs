@@ -4,6 +4,7 @@ import { validateArticle } from "./core.mjs";
 import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rubric.mjs";
 import { validateEditorialCopy } from "./editorial-quality.mjs";
 import { lintArticle } from "./quality-lint.mjs";
+import { buildV3EditorialDesk, formatV3EditorialDeskContext } from "./editorial-desk.mjs";
 
 export function normalizeFinalRating(text, score) {
   const canonical = Number(score).toFixed(1) + "/10";
@@ -125,13 +126,15 @@ export function buildPrompt(evidence) {
     "استخدم المصادر النقدية المستقلة المتاحة واذكر أسماء ناشريها بوضوح. لخّص نقاط الاتفاق والاختلاف دون ادعاء إجماع غير موجود. يمكن الاستفادة من قسم Reception في ويكيبيديا كملخص ثانوي لاستقبال النقاد، مع نسبته صراحة إلى ويكيبيديا وعدم تقديمه كمصدر أولي. استخدم TMDB والبيانات الرسمية للحقائق التعريفية والإنتاجية، وOMDb لمؤشرات Rotten Tomatoes وMetacritic عند توفرها مع تاريخ الفحص. لا تخلط تقييمات المنصات بدرجة VibeCritic. لا تمنح أي محور درجة إلا إذا دعمه نقد منشور واضح.",
     "اختم بتوصية تحريرية صريحة ومعللة: هل يستحق المشاهدة/اللعب، ولأي جمهور، وما أهم سبب قد يجعل شخصاً يتجاوزه. لا تدّع تجربة مباشرة. لا تضع رقماً نهائياً في verdict أو body من عندك؛ سيُحتسب الرقم آلياً من درجات المحاور.",
     "إذا تضمن ملف الأدلة متوسط تقييم جمهور أو عدد أصوات من منصة، فاذكره فقط بوصفه مؤشراً جماهيرياً ثانوياً منسوباً بوضوح إلى مصدره، ولا تستخدمه بديلاً عن حكم VibeCritic التحريري أو عن الدرجات المستقلة للمحاور.",
-    "أخرج JSON كاملاً صالحاً فقط بالمفاتيح: headline, summary, verdict, body, scores, pros, cons.",
+    "أخرج JSON كاملاً صالحاً فقط بالمفاتيح: headline, summary, verdict, body, scores, scoreEvidence, pros, cons.",
     "scores كائن يحوي story وvisuals وsound وpacing بأرقام من 0 إلى 10. معيار المعايرة: " + SCORE_SCALE_PROMPT + ". يجب أن تكون كل درجة مدعومة بأدلة فعلية عن العنصر الذي تقيسه.",
+    "scoreEvidence كائن إلزامي بالمفاتيح story وvisuals وsound وpacing. لكل محور أرفق مصفوفة فيها اقتباس حرفي من 60 إلى 350 حرفاً من نص مراجعة نقدية مستقلة، مع sourceUrl المطابق تماماً لرابط المصدر. يجب أن يتناول الاقتباس المحور نفسه، وأن يكون موجوداً حرفياً في نص المصدر. لا تعِد صياغته ولا تختلقه. إذا لم يوجد دليل مباشر لمحور ما، فلا تخمّن درجته؛ لا تقدّم مراجعة ذات درجة نهائية غير موثقة.",
     "pros أربع نقاط محددة على الأقل، وcons ثلاث نقاط محددة على الأقل. verdict حكم نهائي معلل لا يقل عن 90 كلمة. summary لا يقل عن 90 كلمة.",
     "بيانات الفيديو الرسمية الموثقة: " + JSON.stringify({youtubeVideoId:evidence.youtubeVideoId,youtubeVideoTitle:evidence.youtubeVideoTitle,youtubeChannel:evidence.youtubeChannel}),
     "الأدلة والمصادر: " + JSON.stringify(evidence)
   ]).join("\n\n");
-  return prompt;
+  const editorialDesk = buildV3EditorialDesk(evidence);
+  return prompt + "\n\n" + formatV3EditorialDeskContext(editorialDesk);
 }
 export async function writeArticle(evidence) {
   const today = new Date().toISOString().slice(0,10);
