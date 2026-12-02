@@ -1,4 +1,5 @@
 import { isRelevantReviewCandidate } from "./review-source-relevance.mjs";
+import { isReviewTextAboutWork } from "./review-source-identity.mjs";
 import fs from "node:fs/promises";
 const ROOT = "src/content/reviews";
 const env = process.env;
@@ -249,7 +250,7 @@ async function collectIndependentReviews(title,type) {
   }).slice(0,48);
 
   const fetched = [];
-  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
+  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,titleMismatch:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
   for (let index=0; index<candidates.length; index+=8) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
       fetchDiagnostics.attempted++;
@@ -285,6 +286,7 @@ async function collectIndependentReviews(title,type) {
         const html = await response.text();
         const extract = articleStructuredText(html);
         if (extract.length < 500) { fetchDiagnostics.shortOrEmptyArticle++; return null; }
+        if (!isReviewTextAboutWork(extract,title,type)) { fetchDiagnostics.titleMismatch++; return null; }
         return {name:item.publisher || finalHost,title:item.title,url:finalUrl,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
       } catch (error) {
         fetchDiagnostics.fetchExceptions++;
