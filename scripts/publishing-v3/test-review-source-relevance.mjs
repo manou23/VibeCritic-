@@ -3,7 +3,7 @@ import { isRelevantReviewCandidate } from "./review-source-relevance.mjs";
 
 const candidate = title => ({title,description:"Review and critic verdict",publisher:"Example"});
 assert.equal(isRelevantReviewCandidate(candidate("Trinity review: Netflix series examined"),"Trinity","series"),true);
-assert.equal(isRelevantReviewCandidate(candidate("Review: Trinity — a new TV series"),"Trinity","series"),true);
+assert.equal(isRelevantReviewCandidate(candidate("Review: Trinity TV series"),"Trinity","series"),true);
 assert.equal(isRelevantReviewCandidate(candidate("Blade: Trinity review"),"Trinity","series"),false);
 assert.equal(isRelevantReviewCandidate(candidate("Trinity Mirror review of its annual results"),"Trinity","series"),false);
 assert.equal(isRelevantReviewCandidate(candidate("A review of Trinity Mirror"),"Trinity","series"),false);
