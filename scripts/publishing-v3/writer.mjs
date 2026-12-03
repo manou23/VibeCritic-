@@ -5,6 +5,7 @@ import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rub
 import { validateEditorialCopy } from "./editorial-quality.mjs";
 import { lintArticle } from "./quality-lint.mjs";
 import { buildSpecialistEditorialContext } from "./editorial-specialists.mjs";
+import { buildSteamCommunityContext } from "./steam-community.mjs";
 
 export function normalizeFinalRating(text, score) {
   const canonical = Number(score).toFixed(1) + "/10";
@@ -133,7 +134,8 @@ export function buildPrompt(evidence) {
     "الأدلة والمصادر: " + JSON.stringify(evidence)
   ]).join("\n\n");
   const specialistContext = buildSpecialistEditorialContext(evidence);
-  return specialistContext ? prompt + "\n\n" + specialistContext : prompt;
+  const steamContext = buildSteamCommunityContext(evidence.steamCommunity);
+  return [prompt, specialistContext, steamContext].filter(Boolean).join("\n\n");
 }
 export async function writeArticle(evidence) {
   const today = new Date().toISOString().slice(0,10);
