@@ -50,8 +50,9 @@ export async function reviewArticle(article, evidence) {
     "المقال: " + JSON.stringify({title:article.title,summary:article.summary,verdict:article.verdict,body:article.body,pros:article.pros,cons:article.cons,sources:article.sources,youtubeVideoId:article.youtubeVideoId,youtubeVideoTitle:article.youtubeVideoTitle})
   ].join("\n\n");
 
+  let generated = null;
   try {
-    const generated = await generateJson(prompt,{maxTokens:2400});
+    generated = await generateJson(prompt,{maxTokens:2400});
     const review = generated.value;
     validateReview(review);
     const rejected = !review.approved || Number(review.score) < 7 ||
@@ -63,6 +64,7 @@ export async function reviewArticle(article, evidence) {
     return {skipped:false,provider:generated.provider,model:generated.model,review,tokens:generated.tokens||0,requests:generated.requests||1};
   } catch (error) {
     if (String(error?.message||error).startsWith("Editorial review rejected article")) throw error;
-    return {skipped:true,reason:"Editorial AI review unavailable; local article validation remains required: "+String(error?.message||error).slice(0,280),provider:null,tokens:Number(error?.tokens)||0,requests:Number(error?.requests)||0};
+    const timedOut = error?.name === "TimeoutError" || /timeout|timed out|aborted/i.test(String(error?.message||error));
+    return {skipped:true,reason:"Editorial AI review "+(timedOut?"timed out":"unavailable")+"; local article validation remains required: "+String(error?.message||error).slice(0,280),provider:null,tokens:Number(error?.tokens ?? generated?.tokens)||0,requests:Number(error?.requests ?? generated?.requests)||0};
   }
 }
