@@ -460,10 +460,11 @@ globalThis.fetch = async (url) => {
   if (String(url).includes("generativelanguage.googleapis.com")) {
     transientGeminiCalls++;
     if (transientGeminiCalls === 1) return {ok:false,status:503,text:async()=>"temporarily unavailable"};
-    return {ok:true,json:async()=>({
+    if (transientGeminiCalls === 2) return {ok:true,json:async()=>({
       candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-recovered"}'}]}}],
       usageMetadata:{promptTokenCount:9,candidatesTokenCount:6}
     })};
+    throw new Error("Unexpected extra Gemini request");
   }
   throw new Error("OpenAI should not be called after Gemini recovers");
 };
@@ -654,6 +655,7 @@ assert.equal(unavailableReview.skipped,true);
 assert.match(unavailableReview.reason,/HTTP 503/);
 
 assert.equal(unavailableReview.requests,1);
+globalThis.__vibecriticGeminiCalls = 0;
 for (const status of [404,429]) {
   globalThis.fetch = async () => ({ ok:false, status, text:async()=>status === 404 ? "model not found" : "quota exceeded" });
   const skippedReview = await geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]});
