@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T13:43:03.931Z",
+  "updatedAt": "2026-12-03T13:52:51.798Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -9909,6 +9909,208 @@
       "article": null,
       "lastError": "All configured writing providers failed: gemini: Gemini fallback chain failed. Model results: gemini-3.8-flash: gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage. || gemini-3.6-flash: gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n || gemini-3.5-flash-lite: gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This mode",
       "resumeStatus": "queued"
+    },
+    "movie:1137888": {
+      "key": "movie:1137888",
+      "type": "movie",
+      "id": "1137888",
+      "title": "The Man with the Bag",
+      "item": {
+        "type": "movie",
+        "id": "1137888",
+        "name": "The Man with the Bag",
+        "date": "2026-12-02",
+        "preview": false,
+        "popularity": 111.6445,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-03T13:50:44.240Z",
+      "updatedAt": "2026-12-03T13:52:51.797Z",
+      "nextAttemptAt": "2026-12-03T14:52:51.797Z",
+      "evidence": {
+        "title": "The Man with the Bag",
+        "type": "movie",
+        "collectedAt": "2026-12-03T13:50:48.119Z",
+        "sourceId": "movie:1137888",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1137888",
+        "overview": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1137888",
+            "extract": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag",
+            "extract": "\"The Man with the Bag\" may refer to: The Sack Man, a mythical figure Santa Claus, in reference to the bag full of gifts he is said to carry \"(Everybody's Waitin' for) The Man with the Bag\", a Christmas song \"The Man with the Bag\", an episode of Ally McBeal The Man with the Bag (film), an upcoming Christmas film",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt16995302. External ratings: . Awards: N/A. Box office: N/A. Content rating: PG",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1137888",
+            "extract": "Tagline: Naughty, meet nice.. Budget: not supplied. Revenue: not supplied. Keywords: winter, holiday, santa claus, saving christmas, heist, theft, christmas. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "IGN",
+            "title": "The Man With the Bag Review - IGN",
+            "url": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
+            "extract": "Outside of the plot, that's the selling point, or what's considered the selling point, for Prime Video's The Man With the Bag. A close second, gimmick wise, is the idea of two generations of muscle men colliding, as Reacher 's Alan Ritchson (who I saw astutely referred to online as \"ethically sourced Chris Pratt\") joins Arnold Schwarzenegger for this flick, which is a sadly undercooked holiday adventure. It's fun to see Ritchson color outside the lines of a gruff, stoic clobberer like Reacher, and Schwarzenegger gives us his darnedest remix on Elf's overly cheerful/naive/optimistic goofball, Buddy, but The Man With the Bag is comedically flat. Arnold's had successful comedies in the past, but it was despite himself. They were projects that knew how to use someone with his build and accent, and who's also not a natural comedic performer. The Man With the Bag mostly highlights how weak Arnold's comedy chops are. He's got charisma, and always has, but he was never a revelation like fellow swoll dudes John Cena or Dave Bautista when it comes to wit and timing. Ritchson is the \"reactor\" in The Man With the Bag, and he does that fairly well, though the whole script needed one or two more joke passes so that he wasn't saddled with generic NPC responses. Do streaming movies even get punch-ups? Does anyone care that much about improving the zingers of online \"content?\" Who knows? It's a shame because outside of Ritchson and Schwarzenegger, you have actual funny people in this – like Awkwafina, Kyle Mooney, Michael Cyril Creighton, Liza Koshy, and Jane Krakowski (as herself) – and they're given scraps to say. Even the ad libs land with a thud. There's a montage where Arnold's Santa has kids on his lap, all telling him what they want for Christmas, and not one moment of it is funny. And we've seen him have funny moments with kids in Kindergarten Cop, so we know it can work. The centerpiece here is Ritchson, who plays Vance, a well-meaning dad who's just out of prison and is somehow getting custody of his estranged young daughter, Emma (Berkeley James), for a week leading up to Christmas (best to not logic police this one). Having just beefed a big jewel heist, Vance, who also apparently wasn't reformed at all by four years in prison, desperately needs a new naughty gig in order to afford the holidays. Enter Arnold's Santa, who convinces Vance to help him retrieve his stolen magic bag of Christmas gifts. The New York-set caper that ensues teaches Vance how to be a better man, bonds him with his daughter, and ticks off all the usual boxes one expects from a Christmas movie. But that's the bulk of the movie: checking off good cheer items on a list. Most holiday movies are designed to be harmless and benign and it's the reason why we haven't had an agreed-upon Christmas classic since, what? Elf? Which was over 20 years ago? It's hard to be genuinely clever and funny in a way that actually appeals to both kids and grown-ups, and it's even more challenging to slap a Christmas sheen on top of it. Elf was lightning in a bottle, truly. Most of the time, Christmas rotation movies are decided on by a generation growing up and and looking back on what they saw as kids, good or bad, with nostalgia goggles. Christmas Vacation was that way and we're currently seeing this happen with the Jim Carrey Grinch movie. And speaking of 2000's How the Grinch Stole Christmas, it helps if your Christmas movie has a bit of cool, subversive messaging. Like how all the Whos in Whoville were greedy, materialistic bullies. The Man With the Bag actually has a decent message outside of the expected, which is basically that the naughty list is bullshit. The film doesn't fully rail against the evils of prosperity theology, but it comes closer than you'd think. For that, I applaud it. That's right: YOU learn a lesson, Santa. Part of me feels bad for even reviewing The Man with the Bag because 80% (or more?) of streaming movies don't really require reviews, right? There are exceptions, sure, but the overall cost/entry point for people at home just popping on some streaming movie to watch is near zero. I know the hope here is that families gather around the hearth of TV's warming glow to watch this one, but that's just one slice of the pie chart of how these types of movies are consumed. As a movie that either has to hold a someone's actual attention for two hours or as a movie that can just be put on in the background at any point, it's sort of obliged to deliver nothing. Let's call it \"drab leisure.\" Alan Ritchson is winning as the bad dad in need of rad dad redemption, and Arnold Schwarzenegger's Santa is an earnest swing-and-a-miss, but mostly The Man With the Bag is a bunch of funny people with comedic muzzles on. We see it all the time. Talented people square-pegged into innocuous projects that don't move any true creative needles. If you're looking for a movie that has an equal chance of slightly boring both kids and their parents, then search no further.",
+            "publishedAt": "Wed, 02 Dec 2026 08:01:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "The Man With The Bag Review: Arnold Schwarzenegger's Santa Movie Is Forgettable Fun - ScreenRant",
+            "url": "https://screenrant.com/the-man-with-the-bag-movie-review/",
+            "extract": "Arnold Schwarzenegger starred in countless hit films throughout the 1980s and '90s, though his foray into the Christmas genre wasn't one of them. Jingle All the Way wasn’t particularly well received upon its release in 1996 – critic Neil Jeffries described Schwarzenegger as “ wooden ” throughout the 90-minute runtime. It has gained a cult following in the years since, however, making it somewhat surprising that he hadn't revisited the holiday genre since Jingle All the Way 's release. That is, until now: the Governator makes his grand Christmas movie return in Prime Video's The Man with the Bag . Schwarzenegger, who leads the film alongside Alan Ritchson, plays Santa Claus, who recruits a thief from the Naughty List to help him get his magical gift bag back after it was stolen. The film also stars Awkwafina, Liza Koshey, Kyle Mooney, and Ken Jeong. There’s something incredibly interesting about seeing Arnold Schwarzenegger playing Santa Claus. He was once the king of action movies , often taking down entire armies single-handedly. Now in the twilight of his career, he has evolved to play a classic “old man” character, and shows off more range as an actor than what was asked of him at his Hollywood peak. There are countless portrayals of Santa throughout the history of film and television, but they all essentially boil down to the same thing: a seemingly all-powerful (or almost all-powerful) magical being with a kind heart. The Man with the Bag treads down that traditional route, but also mixes things up by having Santa be far more ignorant of the human world than what is typical in Christmas stories. In the new film, New York City is entirely new to Santa, who has seemingly never spent much, if any, time among humans. He has never eaten food that isn’t sweet; has never heard of coffee; and, more broadly, is generally unsure of most human customs. If that sounds similar to another classic Christmas movie, that’s because it is. The Man with the Bag follows the formula of Elf in that regard, having this version of Father Christmas resemble Will Ferrell’s Buddy the Elf. A lot of the humor of Amazon’s latest holiday film comes from Schwarzenegger’s Santa simply not understanding what’s going on around him, or acting bizarrely as confused bystanders watch on. It may be a familiar trope, but it mostly works; Schwarzenegger is surprisingly good at playing dumb, with the recurring joke of Santa discovering salty foods for the first time a highlight of this. Schwarzenegger co-leads this film with Alan Ritchson, who is no stranger to Amazon's streaming service, having starred in four seasons (and counting) of Reacher . That series showcases his strengths as a performer, as he convincingly plays a hardened former soldier with a strong moral compass. Unfortunately, The Man with the Bag highlights a different side of him as a performer. Ritchson often looks uncomfortable playing the more wholesome side of his character, Vance, which makes him stand out in certain scenes – especially when he’s acting alongside Schwarzenegger, who feels much more at home in this tone. Awkwafina stars as the rogue elf who steals Santa’s bag, a role she finds more success in. The comedian has become something of a divisive figure in recent years, as her style of comedy has proven to not be for everyone, but The Man with the Bag proves to be a perfect showcase for her talents. Awkwafina is allowed to go over the top with her performance of an eccentrically evil elf, but is careful not to take things too far. As a result, she serves as a more interesting antagonist than your average holiday movie villain, which helps to offset some of the broader story’s lack of uniqueness. It likely won’t go down as a Christmas classic, but The Man with the Bag is still worth a watch this holiday season. Christmas films such as this don’t often have the wiggle room to expand the story beyond what is typical for the genre; they almost always come down to the main heroes needing to save Christmas before it’s too late. As expected with the aforementioned lack of originality in its premise, The Man with the Bag does just that. Even so, the film’s story is interesting enough to keep the audience’s attention. The usage of Santa’s bag as a MacGuffin helps in this regard, giving the film an additional layer of focus that just as easily could have been lost among the holiday mayhem. Ultimately, this film is something of a mixed bag (pun intended). The story is familiar, as are many of the characters, yet it has enough charm (coming primarily from Schwarzenegger) to remain enjoyable throughout. It likely won’t go down as a Christmas classic , but The Man with the Bag is still worth a watch this holiday season.",
+            "publishedAt": "Wed, 02 Dec 2026 08:01:19 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "The Guardian",
+            "title": "The Man With the Bag review – Amazon’s Arnie Santa movie comes up empty",
+            "url": "https://www.theguardian.com/film/2026/dec/02/amazon-the-man-with-the-bag-arnold-schwarzenegger-review",
+            "extract": "Arnold Schwarzenegger returns to the festive genre for a mostly rather limp action comedy that can’t quite get us into the Christmas spirit A s the saying goes, you either stop making holiday movies after playing a man trying to get his son the most in-demand toy for Christmas or you live long enough to see yourself become Santa. So goes the career trajectory of Arnold Schwarzenegger , who led 1996’s Razzie-nominated Jingle All the Way and is now white-haired and bearded enough to don a fur-lined hat for Amazon’s The Man With the Bag. The streamer has tried a little harder than Netflix in the festive arena, loosely focusing more on quality over quantity, recruiting bigger names and budgets for films that more closely resemble something you might have once seen at the cinema rather than on the Hallmark channel. Red One was a $250m-budget adventure with Dwayne Johnson; Candy Cane Lane was led by Eddie Murphy; Oh. What. Fun. boasted a cast including three Oscar nominees and this year’s Clashing Through the Snow was headed up by an of-the-moment heartthrob, an on-paper lineup that puts its rival to shame. But surefire wins have been thin on the ground and simply burning through Jeff Bezos’s money just hasn’t done the trick, each film mostly serving to push us back towards the standard holiday staples instead. The bar for a streaming Christmas film has been lowered enough that “watchable” will now do (I’d argue Red One is the only Amazon offering to have just about met that) and it’s one that The Man With the Bag sadly fails to clear. Like so many other recent examples, it’s a bit of this and a bit of that, here a bit of Elf and a bit of The Santa Clause and a bit of Home Alone 2, but not enough of anything all that new. The inclusion of Arnie is also an obvious nod towards his last festive outing, but as ridiculed as that film might have been on release, it’s slick and serviceable in a way that so many inert mockbusters like this just lamely struggle to be, even with a reportedly sizable budget. Points should be awarded for the unusually plentiful New York City locations (Veselka! Rockefeller Center!), yet despite what should feel like the luxury of on-the-ground shooting in the world’s most iconically Christmassy city, it still feels like we’re stuck playing make-believe in Vancouver. Maybe that’s down to the now mostly unavoidable digital flatness of how it all looks or maybe it’s just the overwhelming listlessness that runs through the thing, further making it all feel more like a lazy corporate exercise rather than a real movie. Keeping things in-house, Amazon’s oversized Reacher star Alan Ritchson is also the lead, making for a miscast petty thief who has just left prison (where he seems to have spent four years doing nothing but weights) and is trying to repair his relationship with his predictably precocious daughter (Berkeley James). But he’s desperate (while living in a spacious high-ceilinged apartment naturally) and when an offer comes in, he bites. The job is to help someone claiming to be Santa (Schwarzenegger) whose magical toy-making bag has been stolen by an evil elf (Awkwafina) and it must be retrieved in order for Christmas to be saved. Shot two years ago and feeling like it maybe should have been kept on the shelf for even longer (arguably for ever!), The Man With the Bag is stuffed with everything from overacted pratfalls, corny life lessons, CG magic, randomly picked-out-of-a-bag cameos, harebrained heists, Mariah Carey jokes, seasonal musical numbers and inelegantly introduced last-act witches, yet once again, in spite of throwing so much snow at the wall, there’s a dearth of Christmas spirit. Nothing really clicks into gear with forced, over-scored manic energy and a script that, despite coming from sitcom pro Allan Rice, is almost entirely free of laughs. Those that do come arrive thanks to Jane Krakowski and former SNL cast member Kyle Mooney, who do enough heavy lifting that I started to worry about back pain. Perhaps like Elf, which might be the modern gold standard for what a PG Christmas film should achieve, the makers should have considered centering those who actually know how to be funny rather than sticking them in one-note outskirts roles. Ritchson and Schwarzenegger just can’t do that much more than remember their lines and anything that might have been amusing (I appreciated Santa’s sudden obsession with salt after his sugar-only diet) falls flat. Even harder to watch is Awkwafina, whose exaggerated and dated shtick is never as funny as the film sorely needs it to be (as bad as 2023’s Genie might have been, it at least benefited from an all-in Melissa McCarthy). There’s something vaguely interesting here about Santa’s punitive strategy of either naughty or nice ignoring the nuance of real life, but it’s spelled out so very obviously and by the rushed antics of the finale, it’s unclear as to what relevance it really has to how things end up. It’s another low-energy swing and a miss for Amazon, although as it lives on a streaming platform, The Man With the Bag does at least sit comfortably next to better, older options (Elf is literally right there on Prime right now!) and, this season, I would once again suggest the easy warmth of nostalgia over the cold underwhelm of the new.",
+            "publishedAt": "Wed, 02 Dec 2026 11:04:00 GMT",
+            "discoveryProvider": "Bing News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Amazon Prime Video UK & IE",
+            "url": "https://www.youtube.com/watch?v=xigL6w9YMTU",
+            "extract": "Verified public, embeddable promotional trailer: The Man with the Bag - Official Trailer | Prime Video",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 3,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 716,
+          "candidatesFound": 48,
+          "articlesFetched": 3,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 9,
+            "untrustedFinalUrl": 2,
+            "shortOrEmptyArticle": 2,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 4,
+            "resolutionFailed": 32,
+            "finalHosts": [
+              "variety.com",
+              "ign.com",
+              "screenrant.com",
+              "theguardian.com"
+            ]
+          },
+          "independentReviewCount": 3,
+          "distinctReviewPublishers": [
+            "ign.com",
+            "screenrant.com",
+            "theguardian.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "xigL6w9YMTU",
+        "youtubeVideoTitle": "The Man with the Bag - Official Trailer | Prime Video",
+        "youtubeChannel": "Amazon Prime Video UK & IE",
+        "homepage": "",
+        "tagline": "Naughty, meet nice.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "winter",
+          "holiday",
+          "santa claus",
+          "saving christmas",
+          "heist",
+          "theft",
+          "christmas"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1137888,
+          "imdb_id": "tt16995302",
+          "wikidata_id": "Q129998561",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-02",
+        "genres": [
+          "Family",
+          "Comedy",
+          "Action",
+          "Fantasy"
+        ],
+        "platforms": [],
+        "cast": [
+          "Alan Ritchson",
+          "Arnold Schwarzenegger",
+          "Awkwafina",
+          "Michael Cyril Creighton",
+          "Liza Koshy",
+          "Kyle Mooney",
+          "Berkeley James",
+          "Jesmille Darbouze",
+          "Jane Krakowski",
+          "Ken Jeong"
+        ],
+        "crew": [
+          "Adam Shankman"
+        ],
+        "productionCompanies": [
+          "Grey Matter Productions",
+          "Amazon MGM Studios"
+        ],
+        "networks": [],
+        "runtime": 111,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 5.9,
+        "ratingScale": 10,
+        "votes": 50,
+        "poster": "https://image.tmdb.org/t/p/w780/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/gMqRqfm4ajCIbzSvwoy4IiDg2Ch.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "PG"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Article is too short: 680 words",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -9985,7 +10187,7 @@
     },
     "2026-12-03": {
       "articles": 1,
-      "requests": 3,
+      "requests": 8,
       "tokens": 37035
     }
   },
