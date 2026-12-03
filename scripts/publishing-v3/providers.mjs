@@ -136,8 +136,6 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
   for (const provider of candidates) {
     let providerRequests = 0;
     try {
-      reserveCall(provider);
-      providerRequests += 1;
       let result;
       if (provider.id === "gemini") {
         const isCapacityError = error => /gemini HTTP 503\\b/.test(String(error?.message||error));
@@ -185,6 +183,8 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
           throw lastModelError || new Error("All configured Gemini models are unavailable for this run: " + unavailable);
         }
       } else {
+        reserveCall(provider);
+        providerRequests += 1;
         result = await generateWithOpenAI(prompt,provider,maxTokens);
       }
       return { ...result, requests:requests + providerRequests, tokens:tokens + result.tokens };
