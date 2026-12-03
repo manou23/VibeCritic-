@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T03:32:22.317Z",
+  "updatedAt": "2026-12-03T07:16:09.626Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -7149,14 +7149,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 2,
+      "attempts": 3,
       "createdAt": "2026-12-02T23:26:34.482Z",
-      "updatedAt": "2026-12-03T01:24:18.046Z",
-      "nextAttemptAt": "2026-12-03T03:24:18.046Z",
+      "updatedAt": "2026-12-03T07:16:09.625Z",
+      "nextAttemptAt": "2026-12-03T11:16:09.625Z",
       "evidence": {
         "title": "Persona 3 Reload",
         "type": "game",
-        "collectedAt": "2026-12-03T01:22:41.856Z",
+        "collectedAt": "2026-12-03T07:16:08.268Z",
         "sourceId": "game:962676",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/persona-3-reload",
@@ -7251,57 +7251,45 @@
             "kind": "independent-review"
           },
           {
-            "name": "ScreenRant",
-            "title": "Persona 3 Reload Hands-On Preview: \"A World That's Endlessly Intriguing\" - ScreenRant",
-            "url": "https://screenrant.com/persona-3-reload-hands-on-preview/",
-            "extract": "Persona 3 Reload releases next month, bringing with it what looks to be an engaging, aesthetically pleasing experience. Developed by Atlus and published by SEGA, the upcoming game differs from last year's Persona 3 Portable remake, blending fresh mechanics with the original title's core elements. Screen Rant recently attended a special hands-on preview for the game that showed off its updated combat systems, graphics, and other key changes. Reload presents a delicate balance between old and new, updating things like its visuals and overall usability while maintaining the key facets that made the initial release so beloved. The world of Tatsumi Port Island feels more alive than ever thanks to the game's new Unreal Engine graphics, a feeling further emphasized by the near-constant undercurrent of the re-recorded soundtrack accompanying players on their journey. Combat feels much more fluid than in the original, giving players more control over their party and introducing mechanics that add both strategic depth and character development . Unlike Screen Rant 's last look at Persona 3 Reload , which centered on the title's first boss fight, this hands-on time with the game was largely unstructured, with exploration of its world highly encouraged. The monorail hub can easily connects six stations: Iwatodai Station Mall, Naganaki Shrine, Paulownia Mall, Gekkoukan High School, Port Island Station, and the dorms. Most of the businesses and activities at these locations remain the same - for example, the protagonist can go to Game Panic at Paulownia and raise their stats through a game, work part-time at the Chagall Café, or visit Iwatodai's Wild Duck Burger for some Courage. There wasn't time to visit every location, but some updated locales and new businesses stood out during the preview. The Escapade Club fortune teller can now be used to aid in Tartarus exploration , similar to Persona 5 , with different fortunes offering specific boons - Rarity Readings increase rare enemies, Gamble Readings grant stronger enemies, and Soul Readings raise the gain rate of the game's new Theurgy meter. The new Mangastar Net Café lets players purchase software for the dorm computer that raises skills, like one centered around etiquette for Charm. A cutscene of a special meeting called by Shuji Ikutsuki not long into the preview introduced one of its biggest new concepts: Theurgy, special cartridges that correspond to the user's emotions and allow for powerful attacks . Inside Tartarus, the party first has trouble harnessing the power until the group is separated and Takeba and the protagonist are attacked; after healing the player, she's able to activate her Theurgy power and unleash a devastating attack called Cyclone Arrow. The conditions that will raise each character's Theurgy meter all tie into their personality; in this instance, Takeba is motivated by healing others, which \" strengthens her desire to prevent death .\" Theurgy adds a fun new layer to combat that contributes both strategically and narratively, but it's certainly not the only improvement. Arguably one of the biggest requests for Persona 3 Reload , the ability to control all party members, works incredibly smoothly. Its action menu mechanics are very similar to Persona 5 , presenting four options: Persona, Attack, Guard, and Item. Players can still try to chain together One Mores and utilize All Out Attacks by downing enemies. Ikutsuki also gifts the party special SEES weapons and uniforms not present in the original game during the preview, and it's possible those aren't the only new additions. It's obvious at first glance that Persona 3 Reload has received major visual improvements from the original , with changes coming in two distinct forms: its 3D cutscenes and new anime-style segments. The aforementioned meeting with Ikutsuki was a delightful example of the former, while the latter was showcased right afterward as the group prepared to enter Tartarus with their new uniforms in a beautifully animated scene of the students looking ready for a fight, complete with some of Persona 3 's iconic high-energy music. These segments are both great inclusions narratively and simply beautiful to look at, and the prospect of them scattered throughout the title is exciting. The new graphics and music create a world that's endlessly intriguing to journey through, and it's very likely the title has more changes not revealed during this preview. Players won't have to wait much longer to explore what Tatsumi Port Island and Tartarus have to offer, with Persona 3 Reload arriving early next month on February 2. Screen Rant attended a special hands-on preview event for the purpose of this preview.",
-            "publishedAt": "Tue, 16 Jan 2024 08:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
             "name": "YouTube — Official ATLUS West",
             "url": "https://www.youtube.com/watch?v=Vgpmt-54Rjg",
             "extract": "Verified public, embeddable promotional trailer: Persona 3 Reload — Announce Trailer | Nintendo Switch 2",
             "kind": "promotional"
           }
         ],
-        "editorialReviewSources": 8,
+        "editorialReviewSources": 7,
         "researchSummary": {
           "discoveryProviders": [
             "Google News RSS",
             "Bing News RSS"
           ],
           "feedsSearched": 16,
-          "feedItems": 922,
+          "feedItems": 952,
           "candidatesFound": 48,
-          "articlesFetched": 14,
+          "articlesFetched": 12,
           "fetchDiagnostics": {
             "attempted": 48,
-            "httpErrors": 6,
+            "httpErrors": 9,
             "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 9,
+            "shortOrEmptyArticle": 8,
             "fetchExceptions": 0,
-            "aggregatorResolved": 23,
+            "aggregatorResolved": 20,
             "resolutionFailed": 19,
             "finalHosts": [
-              "jp.ign.com",
               "nordic.ign.com",
               "de.ign.com",
+              "jp.ign.com",
               "ign.com",
               "gamesradar.com",
+              "rockpapershotgun.com",
               "eurogamer.net",
               "pcgamer.com",
-              "rockpapershotgun.com",
               "nintendolife.com",
               "pushsquare.com",
-              "sea.ign.com",
               "me.ign.com"
             ]
           },
-          "independentReviewCount": 8,
-          "steamCommunityCollected": false,
-          "steamCommunitySampleSize": 0,
+          "independentReviewCount": 7,
           "distinctReviewPublishers": [
             "eurogamer.net",
             "pcgamer.com",
@@ -7309,8 +7297,7 @@
             "rockpapershotgun.com",
             "nintendolife.com",
             "pushsquare.com",
-            "ign.com",
-            "screenrant.com"
+            "ign.com"
           ],
           "officialSourceCollected": true,
           "catalogSource": "RAWG",
@@ -7366,7 +7353,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 81443, Requested 25087. Please try again in 47h0m57.6s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": "queued"
     },
     "game:904375": {
