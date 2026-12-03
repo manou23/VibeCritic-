@@ -83,6 +83,12 @@ const latestReviews=reviews
  <div class="vc-cinema-thumbs" aria-label="اختيارات أخرى">{trendReviews.slice(0,5).map((item,index)=><button type="button" class:list={['vc-cinema-thumb',{'is-active':index===0}]} data-vc-thumb={index} aria-label={`عرض ${item.title}`}><img src={item.poster||item.backdrop||''} alt="" loading="lazy" decoding="async"/></button>)}</div>
  <div hidden data-vc-items>{trendReviews.map((item,index)=><i data-vc-item data-index={index} data-title={item.title} data-summary={item.summary||''} data-backdrop={item.backdrop||item.poster||''} data-type={item.type} data-source={item.source||'اختيار المحررين'} data-href={item.href}></i>)}</div>
 </section>
+<section class="vc-signal-band" aria-label="فلسفة VibeCritic">
+ <div class="vc-signal-mark" aria-hidden="true">V<span>/</span>C</div>
+ <div class="vc-signal-copy"><span class="vc-signal-eyebrow">THE VIBECRITIC SIGNAL</span><p>ليس كل ما يلمع يستحق وقتك<span>،</span> <em>وليس كل ما يستحق وقتك يصنع ضجيجاً.</em></p></div>
+ <div class="vc-signal-orbit" aria-hidden="true"><i></i><i></i><i></i><b>V</b></div>
+ <div class="vc-signal-ticker" aria-hidden="true"><div class="vc-signal-track"><span>BEYOND THE HYPE</span><b>✳</b><span>LOOK CLOSER</span><b>✳</b><span>FEEL THE STORY</span><b>✳</b><span>BEYOND THE HYPE</span><b>✳</b><span>LOOK CLOSER</span><b>✳</b><span>FEEL THE STORY</span><b>✳</b></div></div>
+</section>
 <section class="vc-home-section" aria-labelledby="vc-discover-title"><div class="vc-section-head" data-vc-reveal><div><p class="vc-section-kicker">CURATED WORLDS</p><h2 class="vc-section-title" id="vc-discover-title">ادخل عوالمك المفضلة</h2><p class="vc-section-desc">ثلاث وجهات، ومكتبة واحدة لاكتشاف ما يستحق وقتك.</p></div></div>
  <div class="vc-category-grid">{(['game','movie','series'] as const).map((type,index)=>{const item=byType[type][0];const label=type==='game'?'الألعاب':type==='movie'?'الأفلام':'المسلسلات';const english=type==='game'?'GAMES':type==='movie'?'MOVIES':'SERIES';return <a class="vc-category-card" href={url(`category/${type}/`)} data-vc-reveal data-vc-delay={index+1}>{item?.data.poster&&<img src={optimizeImage(item.data.backdrop||item.data.poster,'backdrop')} alt="" loading="lazy" decoding="async"/>}<span class="vc-category-arrow" aria-hidden="true">↗</span><div class="vc-category-copy"><small>{english}</small><h3>{label}</h3><span>{byType[type].length} مراجعة واكتشافات جديدة</span></div></a>;})}</div>
 </section>
