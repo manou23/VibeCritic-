@@ -68,7 +68,7 @@ export async function fetchSteamCommunityEvidence(title, fetcher = fetch) {
 
 export function buildSteamCommunityContext(community) {
   if (!community || !Number.isFinite(community.totalReviews) || community.totalReviews < 1) return "";
-  const terms = (community.commonTerms || []).map(item => item.term + " (" + item.mentions + "/100 sampled reviews)").join(", ") || "no repeated terms in the sample";
+  const terms = (community.commonTerms || []).map(item => item.term + " (" + item.mentions + "/" + community.sampleSize + " sampled reviews)").join(", ") || "no repeated terms in the sample";
   return [
     "مؤشرات مجتمع Steam (ليست مراجعات نقاد ولا دليلاً على جودة فنية موضوعية):",
     "العمل المطابق: " + community.appName + "؛ عدد المراجعات الإجمالي في Steam: " + community.totalReviews + "؛ الإيجابي: " + community.percentPositive + "% (" + community.totalPositive + ")؛ السلبي: " + community.totalNegative + "؛ الوصف: " + (community.scoreLabel || "not supplied") + ".",
