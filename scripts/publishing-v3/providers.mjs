@@ -133,8 +133,8 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
       providerRequests += 1;
       let result;
       if (provider.id === "gemini") {
-        const isCapacityError = error => /gemini HTTP 503\\b/.test(String(error?.message||error));
-        const isQuotaError = error => /gemini HTTP 429\\b/.test(String(error?.message||error));
+        const isCapacityError = error => /gemini HTTP 503\b/.test(String(error?.message||error));
+        const isQuotaError = error => /gemini HTTP 429\b/.test(String(error?.message||error));
         const canUseFallbackModel = error => isCapacityError(error) || isQuotaError(error);
         const retryDelay = Math.max(0,Number(env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS ?? 5000)||0);
         const fallbackModels = String(
