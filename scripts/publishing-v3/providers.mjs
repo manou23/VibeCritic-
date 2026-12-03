@@ -38,10 +38,10 @@ let openRouterQuotaChecked = false;
 function budgetConfig(provider) {
   const prefix="PUBLISHER_V3_"+provider.id.toUpperCase().replace(/-/g,"_");
   const positive=(key,fallback)=>{const n=Number(env[key]);return Number.isFinite(n)&&n>0?n:fallback;};
-  return {runTokens:positive(prefix+"_RUN_TOKEN_BUDGET",26000),runRequests:positive(prefix+"_RUN_REQUEST_BUDGET",2),dailyTokens:positive(prefix+"_DAILY_TOKEN_BUDGET",null),dailyRequests:positive(prefix+"_DAILY_REQUEST_BUDGET",null)};
+  return {runTokens:positive(prefix+"_RUN_TOKEN_BUDGET",36000),runRequests:positive(prefix+"_RUN_REQUEST_BUDGET",2),dailyTokens:positive(prefix+"_DAILY_TOKEN_BUDGET",null),dailyRequests:positive(prefix+"_DAILY_REQUEST_BUDGET",null)};
 }
 function providerUsage(provider) {
-  if(!providerBudgetState.has(provider.id))providerBudgetState.set(provider.id,{reservedTokens:0,usedTokens:0,requests:0,dailyRequests:0,blocked:false,remainingTokens:null,remainingRequests:null});
+  if(!providerBudgetState.has(provider.id))providerBudgetState.set(provider.id,{reservedTokens:0,usedTokens:0,dailyUsedTokens:0,requests:0,dailyRequests:0,blocked:false,remainingTokens:null,remainingRequests:null});
   return providerBudgetState.get(provider.id);
 }
 async function loadBudgetState() {
@@ -53,7 +53,7 @@ async function loadBudgetState() {
       const saved=JSON.parse(await fs.readFile(file,"utf8"));
       if(saved.date===today&&saved.providers&&typeof saved.providers==="object") {
         for(const [id,value] of Object.entries(saved.providers)) {
-          providerBudgetState.set(id,{reservedTokens:0,usedTokens:(Number(value.usedTokens)||0)+(Number(value.reservedTokens)||0),requests:0,dailyRequests:Number(value.dailyRequests)||0,blocked:false,remainingTokens:null,remainingRequests:null});
+          providerBudgetState.set(id,{reservedTokens:0,usedTokens:0,dailyUsedTokens:(Number(value.usedTokens)||0)+(Number(value.reservedTokens)||0),requests:0,dailyRequests:Number(value.dailyRequests)||0,blocked:false,remainingTokens:null,remainingRequests:null});
         }
       }
     } catch {}
@@ -64,7 +64,7 @@ async function persistBudgetState() {
   const today=new Date().toISOString().slice(0,10);
   const file=String(env.PUBLISHER_V3_BUDGET_STATE_PATH||"data/publisher-v3-provider-budget.json");
   const providers={};
-  for(const [id,value] of providerBudgetState.entries())providers[id]={usedTokens:value.usedTokens,reservedTokens:value.reservedTokens,dailyRequests:value.dailyRequests};
+  for(const [id,value] of providerBudgetState.entries())providers[id]={usedTokens:Number(value.dailyUsedTokens??value.usedTokens)||0,reservedTokens:value.reservedTokens,dailyRequests:value.dailyRequests};
   await fs.mkdir(path.dirname(file),{recursive:true});
   await fs.writeFile(file,JSON.stringify({version:1,date:today,updatedAt:new Date().toISOString(),providers},null,2)+"\n","utf8");
 }
@@ -96,9 +96,9 @@ async function reserveCall(provider,prompt,maxTokens) {
   if(usage.blocked)throw new Error(provider.id+" blocked for this run after a quota/rate-limit response");
   if(usage.requests>=config.runRequests)throw new Error(provider.id+" run request budget exhausted");
   if(totalRunRequests>=Number(env.PUBLISHER_V3_TOTAL_RUN_REQUEST_BUDGET||8))throw new Error("total run request budget exhausted before API call");
-  if(usage.usedTokens+usage.reservedTokens+estimate>config.runTokens)throw new Error(provider.id+" run token budget insufficient; request skipped before API call");
+  if(usage.usedTokens+usage.reservedTokens+estimate>config.runTokens)throw new Error(provider.id+" run token budget insufficient (estimated "+estimate+" tokens; per-run limit "+config.runTokens+"); request skipped before API call");
   if(config.dailyRequests!==null&&usage.dailyRequests>=config.dailyRequests)throw new Error(provider.id+" configured daily request budget exhausted");
-  if(config.dailyTokens!==null&&usage.usedTokens+usage.reservedTokens+estimate>config.dailyTokens)throw new Error(provider.id+" configured daily token budget insufficient");
+  if(config.dailyTokens!==null&&(Number(usage.dailyUsedTokens)||0)+usage.reservedTokens+estimate>config.dailyTokens)throw new Error(provider.id+" configured daily token budget insufficient");
   if(usage.remainingTokens!==null&&usage.remainingTokens<estimate)throw new Error(provider.id+" provider-reported token capacity insufficient");
   if(usage.remainingRequests!==null&&usage.remainingRequests<1)throw new Error(provider.id+" provider-reported request capacity exhausted");
   usage.requests++;usage.dailyRequests++;usage.reservedTokens+=estimate;totalRunRequests++;
@@ -108,7 +108,7 @@ async function reserveCall(provider,prompt,maxTokens) {
 }
 async function settleCall(provider,reservation,result,response) {
   const usage=providerUsage(provider);
-  if(reservation!==null){usage.reservedTokens=Math.max(0,usage.reservedTokens-reservation);usage.usedTokens+=Number(result?.tokens)||reservation;}
+  if(reservation!==null){const measured=Number(result?.tokens)||reservation;usage.reservedTokens=Math.max(0,usage.reservedTokens-reservation);usage.usedTokens+=measured;usage.dailyUsedTokens=(Number(usage.dailyUsedTokens)||0)+measured;}
   const headers=response?.headers;
   if(headers?.get){
     const rawTokens=headers.get("x-ratelimit-remaining-tokens");
