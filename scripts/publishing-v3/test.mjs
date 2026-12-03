@@ -235,45 +235,76 @@ const stateFile = path.join(dir,"state.json");
 await saveState(createState(),stateFile);
 assert.equal((await loadState(stateFile)).version,3);
 
-// OpenAI is the only configured provider; exercise its Responses API and bounded quality retry.
+// Gemini is the primary writer; OpenAI is a fallback and retries stay with the original writer.
+process.env.GEMINI_API_KEY = "test-gemini-writer-key";
+process.env.PUBLISHER_V3_GEMINI_ENABLED = "true";
+delete process.env.PUBLISHER_V3_GEMINI_MODEL;
 process.env.OPENAI_API_KEY = "test-openai-key";
 process.env.PUBLISHER_V3_OPENAI_ENABLED = "true";
 delete process.env.PUBLISHER_V3_OPENAI_MODEL;
-const openaiProvider = await import("./providers.mjs?openai-exclusive-test");
-assert.deepEqual(openaiProvider.availableProviders().map(x=>x.id),["openai"]);
-assert.equal(openaiProvider.availableProviders()[0].model,"gpt-6-luna");
+const writerProviders = await import("./providers.mjs?gemini-primary-writer-test");
+assert.deepEqual(writerProviders.availableProviders().map(x=>x.id),["gemini","openai"]);
+assert.equal(writerProviders.availableProviders()[0].model,"gemini-3.8-flash");
+assert.equal(writerProviders.availableProviders()[1].model,"gpt-6-luna");
 const originalFetch = globalThis.fetch;
-let openAIFetchCalls = 0;
+let geminiWriterCalls = 0;
 globalThis.fetch = async (url, options) => {
-  openAIFetchCalls++;
+  geminiWriterCalls++;
+  assert.match(url,/generativelanguage.googleapis.com\/v1beta\/models\/gemini-3\.8-flash:generateContent$/);
+  assert.equal(options.headers["x-goog-api-key"],"test-gemini-writer-key");
+  const requestBody = JSON.parse(options.body);
+  assert.equal(requestBody.generationConfig.responseMimeType,"application/json");
+  assert.equal(requestBody.generationConfig.maxOutputTokens,10000);
+  assert.equal(typeof requestBody.contents[0].parts[0].text,"string");
+  return {ok:true,json:async()=>({
+    candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini"}'}]}}],
+    usageMetadata:{promptTokenCount:12,candidatesTokenCount:8}
+  })};
+};
+const geminiDraft = await writerProviders.generateJson("write a review",{maxTokens:10000});
+assert.deepEqual(geminiDraft.value,{writer:"gemini"});
+assert.equal(geminiDraft.provider,"gemini");
+assert.equal(geminiDraft.tokens,20);
+assert.equal(geminiDraft.requests,1);
+assert.equal(geminiWriterCalls,1);
+
+// A quality retry is pinned to Gemini and does not silently switch authors.
+const geminiRetry = await writerProviders.generateJson("rewrite the review",{skipProviderId:"gemini"});
+assert.equal(geminiRetry.provider,"gemini");
+assert.equal(geminiWriterCalls,2);
+await assert.rejects(writerProviders.generateJson("third Gemini draft",{skipProviderId:"gemini"}),/per-run request limit reached/);
+
+// When Gemini fails, OpenAI is the fallback writer.
+let fallbackOpenAICalls = 0;
+globalThis.fetch = async (url, options) => {
+  if (String(url).includes("generativelanguage.googleapis.com")) {
+    return {ok:false,status:429,text:async()=>"Gemini quota exceeded"};
+  }
+  fallbackOpenAICalls++;
   assert.equal(url,"https://api.openai.com/v1/responses");
   assert.equal(options.headers.authorization,"Bearer test-openai-key");
   const requestBody = JSON.parse(options.body);
   assert.equal(requestBody.model,"gpt-6-luna");
-  assert.equal(requestBody.max_output_tokens,10000);
-  assert.equal(typeof requestBody.input[0].content[0].text,"string");
-  assert.equal(typeof requestBody.input[1].content[0].text,"string");
-  assert.equal(requestBody.input[1].content[0].text,openAIFetchCalls === 1 ? "test" : "retry");
-  assert.deepEqual(requestBody.text,{format:{type:"json_object"}});
-  return {
-    ok:true,
-    json:async()=>({
-      status:"completed",
-      output:[{type:"message",content:[{type:"output_text",text:'{"ok":true}'}]}],
-      usage:{input_tokens:12,output_tokens:8,total_tokens:20}
-    })
-  };
+  return {ok:true,json:async()=>({
+    status:"completed",
+    output:[{type:"message",content:[{type:"output_text",text:'{"writer":"openai-fallback"}'}]}],
+    usage:{input_tokens:10,output_tokens:7,total_tokens:17}
+  })};
 };
-assert.deepEqual((await openaiProvider.generateJson("test",{maxTokens:10000})).value,{ok:true});
-assert.deepEqual((await openaiProvider.generateJson("retry",{skipProviderId:"openai"})).value,{ok:true});
-await assert.rejects(openaiProvider.generateJson("third"),/per-run request limit reached/);
-assert.equal(openAIFetchCalls,2);
-globalThis.fetch = originalFetch;
+const fallbackDraft = await writerProviders.generateJson("fallback draft");
+assert.deepEqual(fallbackDraft.value,{writer:"openai-fallback"});
+assert.equal(fallbackDraft.provider,"openai");
+assert.equal(fallbackDraft.tokens,17);
+assert.equal(fallbackDraft.requests,2);
+assert.equal(fallbackOpenAICalls,1);
 
+// If neither provider is configured, generation fails explicitly rather than pretending success.
+process.env.GEMINI_API_KEY = "";
 process.env.OPENAI_API_KEY = "";
-const missingKey = await import("./providers.mjs?openai-missing-key-test");
-assert.equal(missingKey.availableProviders().length,0);
-await assert.rejects(missingKey.generateJson("test"),/OpenAI is not configured/);
+const noWriter = await import("./providers.mjs?no-writing-provider-test");
+assert.equal(noWriter.availableProviders().length,0);
+await assert.rejects(noWriter.generateJson("test"),/No writing provider is configured/);
+globalThis.fetch = originalFetch;
 
 // Gemini editorial reviewer contract: strict approval schema, rejection threshold, and optional-key behavior.
 process.env.GEMINI_API_KEY = "test-gemini-key";
