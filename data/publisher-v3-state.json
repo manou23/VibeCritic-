@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T00:02:50.773Z",
+  "updatedAt": "2026-12-03T01:18:06.065Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6922,14 +6922,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-02T23:24:34.376Z",
-      "updatedAt": "2026-12-02T23:24:41.681Z",
-      "nextAttemptAt": "2026-12-03T00:24:41.681Z",
+      "updatedAt": "2026-12-03T01:18:06.065Z",
+      "nextAttemptAt": "2026-12-03T03:18:06.065Z",
       "evidence": {
         "title": "Avowed",
         "type": "game",
-        "collectedAt": "2026-12-02T23:24:40.533Z",
+        "collectedAt": "2026-12-03T01:17:54.228Z",
         "sourceId": "game:471025",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/avowed",
@@ -7034,8 +7034,8 @@
           },
           {
             "name": "YouTube — XBOX",
-            "url": "https://www.youtube.com/watch?v=lhjwcgyoV_k",
-            "extract": "Verified public, embeddable promotional trailer: Avowed - Official Accolades Trailer",
+            "url": "https://www.youtube.com/watch?v=4YEKb4i3Pbw",
+            "extract": "Verified public, embeddable promotional trailer: Avowed - Official Launch Trailer",
             "kind": "promotional"
           }
         ],
@@ -7046,33 +7046,35 @@
             "Bing News RSS"
           ],
           "feedsSearched": 16,
-          "feedItems": 932,
+          "feedItems": 852,
           "candidatesFound": 48,
-          "articlesFetched": 16,
+          "articlesFetched": 18,
           "fetchDiagnostics": {
             "attempted": 48,
-            "httpErrors": 3,
+            "httpErrors": 5,
             "untrustedFinalUrl": 0,
             "shortOrEmptyArticle": 4,
             "fetchExceptions": 0,
-            "aggregatorResolved": 20,
-            "resolutionFailed": 25,
+            "aggregatorResolved": 22,
+            "resolutionFailed": 21,
             "finalHosts": [
-              "nordic.ign.com",
-              "nl.ign.com",
-              "za.ign.com",
               "pk.ign.com",
+              "za.ign.com",
               "me.ign.com",
-              "eurogamer.net",
+              "nl.ign.com",
+              "nordic.ign.com",
               "ign.com",
+              "eurogamer.net",
+              "pcgamer.com",
+              "rockpapershotgun.com",
               "polygon.com",
               "videogameschronicle.com",
-              "pushsquare.com",
-              "gamesradar.com",
-              "pcgamer.com"
+              "gamesradar.com"
             ]
           },
           "independentReviewCount": 8,
+          "steamCommunityCollected": false,
+          "steamCommunitySampleSize": 0,
           "distinctReviewPublishers": [
             "nl.ign.com",
             "ign.com",
@@ -7089,8 +7091,8 @@
         },
         "reviewReadiness": "review",
         "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
-        "youtubeVideoId": "lhjwcgyoV_k",
-        "youtubeVideoTitle": "Avowed - Official Accolades Trailer",
+        "youtubeVideoId": "4YEKb4i3Pbw",
+        "youtubeVideoTitle": "Avowed - Official Launch Trailer",
         "youtubeChannel": "XBOX",
         "homepage": "https://avowed.obsidian.net/",
         "releaseDate": "2025-02-18",
@@ -7131,7 +7133,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 82535, Requested 21127. Please try again in 26h21m59.04s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "lastError": "gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
       "resumeStatus": "queued"
     },
     "game:962676": {
