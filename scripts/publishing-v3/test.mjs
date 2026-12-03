@@ -300,6 +300,29 @@ assert.equal(fallbackDraft.tokens,17);
 assert.equal(fallbackDraft.requests,2);
 assert.equal(fallbackOpenAICalls,1);
 
+// A temporary Gemini 503 is retried once before any provider fallback.
+globalThis.__vibecriticGeminiCalls = 0;
+globalThis.__vibecriticOpenaiCalls = 0;
+process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS = "0";
+let transientGeminiCalls = 0;
+globalThis.fetch = async (url) => {
+  if (String(url).includes("generativelanguage.googleapis.com")) {
+    transientGeminiCalls++;
+    if (transientGeminiCalls === 1) return {ok:false,status:503,text:async()=>"temporarily unavailable"};
+    return {ok:true,json:async()=>({
+      candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-recovered"}'}]}}],
+      usageMetadata:{promptTokenCount:9,candidatesTokenCount:6}
+    })};
+  }
+  throw new Error("OpenAI should not be called after Gemini recovers");
+};
+const recoveredDraft = await writerProviders.generateJson("retry transient Gemini failure");
+assert.equal(recoveredDraft.provider,"gemini");
+assert.deepEqual(recoveredDraft.value,{writer:"gemini-recovered"});
+assert.equal(recoveredDraft.requests,2);
+assert.equal(transientGeminiCalls,2);
+delete process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS;
+
 // If neither provider is configured, generation fails explicitly rather than pretending success.
 process.env.GEMINI_API_KEY = "";
 process.env.OPENAI_API_KEY = "";
