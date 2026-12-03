@@ -250,7 +250,7 @@ const originalFetch = globalThis.fetch;
 let geminiWriterCalls = 0;
 globalThis.fetch = async (url, options) => {
   geminiWriterCalls++;
-  assert.match(url,/generativelanguage.googleapis.com\/v1beta\/models\/gemini-3\.8-flash:generateContent$/);
+  assert.match(url,/generativelanguage.googleapis.com\/v1beta\/models\/gemini-transient-primary-test:generateContent$/);
   assert.equal(options.headers["x-goog-api-key"],"test-gemini-writer-key");
   const requestBody = JSON.parse(options.body);
   assert.equal(requestBody.generationConfig.responseMimeType,"application/json");
@@ -269,16 +269,16 @@ assert.equal(geminiDraft.requests,1);
 assert.equal(geminiWriterCalls,1);
 
 // A quality retry is pinned to Gemini and does not silently switch authors.
-const geminiRetry = await writerProviders.generateJson("rewrite the review",{skipProviderId:"gemini"});
+const geminiRetry = await writerProviders.generateJson("rewrite the review",{providerId:"gemini"});
 assert.equal(geminiRetry.provider,"gemini");
 assert.equal(geminiWriterCalls,2);
-const thirdGeminiDraft = await writerProviders.generateJson("third Gemini draft",{skipProviderId:"gemini"});
+const thirdGeminiDraft = await writerProviders.generateJson("third Gemini draft",{providerId:"gemini"});
 assert.equal(thirdGeminiDraft.provider,"gemini");
 assert.equal(geminiWriterCalls,3);
-const fourthGeminiDraft = await writerProviders.generateJson("fourth Gemini draft",{skipProviderId:"gemini"});
+const fourthGeminiDraft = await writerProviders.generateJson("fourth Gemini draft",{providerId:"gemini"});
 assert.equal(fourthGeminiDraft.provider,"gemini");
 assert.equal(geminiWriterCalls,4);
-const fifthGeminiDraft = await writerProviders.generateJson("fifth Gemini draft",{skipProviderId:"gemini"});
+const fifthGeminiDraft = await writerProviders.generateJson("fifth Gemini draft",{providerId:"gemini"});
 assert.equal(fifthGeminiDraft.provider,"gemini");
 assert.equal(geminiWriterCalls,5);
 // When Gemini's per-run budget is exhausted, keep it first but use OpenAI rather than failing the cycle.
@@ -328,6 +328,8 @@ assert.equal(fallbackDraft.requests,4);
 assert.equal(fallbackOpenAICalls,1);
 
 // A temporary Gemini 503 is retried once before any provider fallback.
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-transient-primary-test";
+process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-transient-fallback-test";
 globalThis.__vibecriticGeminiCalls = 0;
 globalThis.__vibecriticOpenaiCalls = 0;
 process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS = "0";
@@ -348,19 +350,21 @@ assert.equal(recoveredDraft.provider,"gemini");
 assert.deepEqual(recoveredDraft.value,{writer:"gemini-recovered"});
 assert.equal(recoveredDraft.requests,2);
 assert.equal(transientGeminiCalls,2);
+delete process.env.PUBLISHER_V3_GEMINI_MODEL;
+delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
 
-// If Gemini 3.8 is overloaded, use the documented Gemini 3.6 Flash fallback,
-// then Gemini 3.5 Flash-Lite if the first fallback is also unavailable.
+// If the primary Gemini model is overloaded, try each configured fallback once.
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-capacity-primary-test";
 globalThis.__vibecriticGeminiCalls = 0;
 globalThis.__vibecriticOpenaiCalls = 0;
 process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS = "0";
-process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-3.6-flash,gemini-3.5-flash-lite";
+process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-capacity-fallback-one-test,gemini-capacity-fallback-two-test";
 const geminiModelsCalled = [];
 globalThis.fetch = async (url) => {
   const model = String(url).split("/models/")[1]?.split(":")[0] || "";
   geminiModelsCalled.push(model);
-  if (model === "gemini-3.8-flash" || model === "gemini-3.6-flash") return {ok:false,status:503,text:async()=>"temporarily unavailable"};
-  if (model === "gemini-3.5-flash-lite") return {ok:true,json:async()=>({
+  if (model === "gemini-capacity-primary-test" || model === "gemini-capacity-fallback-one-test") return {ok:false,status:503,text:async()=>"temporarily unavailable"};
+  if (model === "gemini-capacity-fallback-two-test") return {ok:true,json:async()=>({
     candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-fallback-model"}'}]}}],
     usageMetadata:{promptTokenCount:8,candidatesTokenCount:5}
   })};
@@ -368,12 +372,13 @@ globalThis.fetch = async (url) => {
 };
 const fallbackModelDraft = await writerProviders.generateJson("use Gemini model fallback");
 assert.equal(fallbackModelDraft.provider,"gemini");
-assert.equal(fallbackModelDraft.model,"gemini-3.5-flash-lite");
+assert.equal(fallbackModelDraft.model,"gemini-capacity-fallback-two-test");
 assert.deepEqual(fallbackModelDraft.value,{writer:"gemini-fallback-model"});
-assert.deepEqual(geminiModelsCalled,["gemini-3.8-flash","gemini-3.8-flash","gemini-3.6-flash","gemini-3.5-flash-lite"]);
+assert.deepEqual(geminiModelsCalled,["gemini-capacity-primary-test","gemini-capacity-primary-test","gemini-capacity-fallback-one-test","gemini-capacity-fallback-two-test"]);
 
 // A per-model daily quota (HTTP 429) must skip the exhausted model and try
 // the configured Gemini fallbacks before OpenAI.
+delete process.env.PUBLISHER_V3_GEMINI_MODEL;
 process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-quota-primary-test";
 process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-quota-fallback-one-test,gemini-quota-fallback-two-test";
 globalThis.__vibecriticGeminiCalls = 0;
