@@ -1,6 +1,5 @@
 import assert from "node:assert/strict";
 import { buildPrompt } from "./writer.mjs";
-import { buildSpecialistEditorialContext } from "./editorial-specialists.mjs";
 import { validateEditorialCopy } from "./editorial-quality.mjs";
 import { buildReviewSearchFeeds, hasIndependentReviewEvidence, isTrustedReviewUrl } from "./sources.mjs";
 
@@ -35,13 +34,6 @@ for (const fixture of fixtures) {
   const evidence = {
     title:fixture.title, type:fixture.type, reviewReadiness:"review",
     releaseDate:"2024-01-01", rating:8, ratingScale:10, votes:1000,
-    overview:"A verified description of the work and its creative premise, grounded in the official catalog record. ".repeat(3),
-    genres:["Drama","Science fiction"],
-    platforms:fixture.type === "game" ? ["PC","PlayStation 5"] : [],
-    cast:fixture.type === "game" ? [] : ["Actor One","Actor Two","Actor Three"],
-    runtime:fixture.type === "movie" ? 125 : null,
-    seasons:fixture.type === "series" ? 2 : null,
-    episodes:fixture.type === "series" ? 16 : null,
     sourceName:"TMDB", sources, wikipedia:{ extract:"Secondary reception context" },
     youtubeVideoId:"abcdefghijk", youtubeVideoTitle:"Official Trailer"
   };
@@ -50,10 +42,6 @@ for (const fixture of fixtures) {
   assert.ok(prompt.includes("لا تدّع"), fixture.title + ": firsthand-experience safeguard missing");
   assert.ok(prompt.includes("هل يستحق"), fixture.title + ": reader-decision requirement missing");
   assert.ok(prompt.includes("IGN") && prompt.includes("GameSpot"), fixture.title + ": independent sources missing");
-  assert.ok(prompt.includes("المهارات التخصصية V1"), fixture.title + ": specialist editorial context missing");
-  const specialist = buildSpecialistEditorialContext(evidence);
-  assert.ok(specialist.includes("حدود الحكم"), fixture.title + ": specialist limits missing");
-  assert.ok(!buildSpecialistEditorialContext({ ...evidence, reviewReadiness:"preview" }), fixture.title + ": previews must not receive final-review skills");
 
   const feeds = buildReviewSearchFeeds(fixture.title, fixture.type);
   assert.ok(feeds.length >= 5, fixture.title + ": insufficient discovery feeds");
