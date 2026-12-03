@@ -112,7 +112,7 @@ npm run preview
 
 ### إعداد التوليد
 
-يتطلب التوليد `TMDB_API_KEY`، ومصدر ألعاب واحداً على الأقل (`RAWG_API_KEY` أو `IGDB_CLIENT_ID` مع `IGDB_CLIENT_SECRET`)، ومفتاح مزود ذكاء اصطناعي واحداً على الأقل. تُحفظ المفاتيح في **Settings → Secrets and variables → Actions**، بينما تضبط خيارات المزود والنموذج وحدود الاستخدام عبر Repository Variables. تختلف المتطلبات الإضافية حسب الميزة وWorkflow؛ راجع الملفات الحالية قبل التهيئة.
+تتطلب دورة النشر V3 `TMDB_API_KEY`، ومصدر ألعاب واحداً على الأقل (`RAWG_API_KEY` أو `IGDB_CLIENT_ID` مع `IGDB_CLIENT_SECRET`)، ومفتاح `GEMINI_API_KEY` ليكون Gemini الكاتب الأساسي. يستخدم `PUBLISHER_V3_GEMINI_MODEL` لاختيار النموذج (الافتراضي `gemini-3.8-flash`). عند تعذر Gemini، يمكن استخدام OpenAI ككاتب احتياطي إذا توفّر `OPENAI_API_KEY` وفُعّل `PUBLISHER_V3_OPENAI_ENABLED=true`. يحافظ النظام على الكاتب نفسه عند إعادة محاولة إصلاح جودة المسودة، ولا ينتقل إلى OpenAI إلا عند فشل Gemini في إنشاء المسودة. تُحفظ المفاتيح في **Settings → Secrets and variables → Actions**، بينما تضبط خيارات المزود والنموذج وحدود الاستخدام عبر Repository Variables. تختلف المتطلبات الإضافية حسب الميزة وWorkflow؛ راجع الملفات الحالية قبل التهيئة.
 
 **لا تضع مفاتيح API أو رموز الوصول أو ملفات الاعتماد في المستودع أو README أو Issues أو سجلات Actions.**
 
