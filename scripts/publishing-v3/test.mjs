@@ -274,7 +274,14 @@ assert.equal(geminiRetry.provider,"gemini");
 assert.equal(geminiWriterCalls,2);
 const thirdGeminiDraft = await writerProviders.generateJson("third Gemini draft",{skipProviderId:"gemini"});
 assert.equal(thirdGeminiDraft.provider,"gemini");
-await assert.rejects(writerProviders.generateJson("fourth Gemini draft",{skipProviderId:"gemini"}),/per-run request limit reached/);
+assert.equal(geminiWriterCalls,3);
+const fourthGeminiDraft = await writerProviders.generateJson("fourth Gemini draft",{skipProviderId:"gemini"});
+assert.equal(fourthGeminiDraft.provider,"gemini");
+assert.equal(geminiWriterCalls,4);
+const fifthGeminiDraft = await writerProviders.generateJson("fifth Gemini draft",{skipProviderId:"gemini"});
+assert.equal(fifthGeminiDraft.provider,"gemini");
+assert.equal(geminiWriterCalls,5);
+await assert.rejects(writerProviders.generateJson("sixth Gemini draft",{skipProviderId:"gemini"}),/per-run request limit reached/);
 
 // When Gemini fails, OpenAI is the fallback writer.
 globalThis.__vibecriticGeminiCalls = 0;
