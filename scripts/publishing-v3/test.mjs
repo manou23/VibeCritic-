@@ -650,6 +650,7 @@ const timeoutReview = await geminiReviewer.reviewArticle({title:"Test",body:"م�
 assert.equal(timeoutReview.skipped,true);
 assert.match(timeoutReview.reason,/timed out|TimeoutError|aborted/i);
 assert.equal(timeoutReview.requests,1);
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-review-unavailable-test";
 globalThis.fetch = async () => ({ ok:false, status:503, text:async()=>"temporarily unavailable" });
 const unavailableReview = await geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]});
 assert.equal(unavailableReview.skipped,true);
@@ -657,6 +658,7 @@ assert.match(unavailableReview.reason,/HTTP 503/);
 
 assert.equal(unavailableReview.requests,1);
 globalThis.__vibecriticGeminiCalls = 0;
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-review-status-test";
 for (const status of [404,429]) {
   globalThis.fetch = async () => ({ ok:false, status, text:async()=>status === 404 ? "model not found" : "quota exceeded" });
   const skippedReview = await geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]});
@@ -664,6 +666,8 @@ for (const status of [404,429]) {
   assert.equal(skippedReview.requests,1);
   assert.match(skippedReview.reason,new RegExp("HTTP " + status));
 }
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-review-rejection-test";
+globalThis.__vibecriticGeminiCalls = 0;
 globalThis.fetch = async () => ({
   ok:true,
   json:async()=>({candidates:[{content:{parts:[{text:JSON.stringify({approved:false,score:5,factualRisk:"high",repetition:"low",exaggeration:"medium",issues:["ادعاء غير مدعوم"],notes:"مرفوض"})}]}}]})
@@ -672,6 +676,8 @@ await assert.rejects(geminiReviewer.reviewArticle({title:"Test",body:"مقال"}
 
 // A malformed/truncated Gemini response gets exactly one fresh review attempt; it never bypasses approval.
 let repairCalls = 0;
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-review-truncated-test";
+globalThis.__vibecriticGeminiCalls = 0;
 globalThis.fetch = async () => {
   repairCalls++;
   return { ok:true, json:async()=>({candidates:[{finishReason: repairCalls === 1 ? "MAX_TOKENS" : "STOP",content:{parts:[{text:repairCalls === 1 ? '{"approved":true,"notes":"truncated' : JSON.stringify({approved:true,score:8.1,factualRisk:"low",repetition:"low",exaggeration:"low",issues:[],notes:"مقبول بعد إعادة المحاولة"})}]}}],usageMetadata:{promptTokenCount:10,candidatesTokenCount:5}}) };
@@ -683,6 +689,8 @@ assert.equal(repairCalls,1);
 
 // If both responses are malformed, the quality gate fails closed.
 let malformedCalls = 0;
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-review-malformed-test";
+globalThis.__vibecriticGeminiCalls = 0;
 globalThis.fetch = async () => {
   malformedCalls++;
   return { ok:true, json:async()=>({candidates:[{finishReason:"STOP",content:{parts:[{text:'{"approved":true,"notes":"unfinished'}]}}]}) };
@@ -694,6 +702,8 @@ assert.equal(malformedCalls,1);
 
 // A syntactically valid but structurally invalid response is retried, not approved.
 let schemaCalls = 0;
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-review-schema-test";
+globalThis.__vibecriticGeminiCalls = 0;
 globalThis.fetch = async () => {
   schemaCalls++;
   const review = schemaCalls === 1
@@ -707,6 +717,7 @@ assert.equal(schemaRetry.requests,1);
 assert.equal(schemaCalls,1);
 
 process.env.GEMINI_API_KEY = "";
+delete process.env.PUBLISHER_V3_GEMINI_MODEL;
 delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
 const optionalReviewer = await geminiReviewer.reviewArticle({title:"Test"}, {});
 assert.equal(optionalReviewer.skipped,true);
