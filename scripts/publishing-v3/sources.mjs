@@ -586,23 +586,33 @@ export async function fetchOmdbSupplement(imdbId, apiKey, fetcher = fetch) {
   }
 }
 
-// Keep provider prompts within practical context budgets without weakening the
-// evidence gate: retain up to five distinct independent reviews and trim only
-// oversized source extracts. The full evidence object remains unchanged for publishing.
+// Prompt-only evidence packing. The original evidence object is never modified and
+// remains attached to the published article. Keep enough independent criticism to
+// support the editorial gate while avoiding provider TPM ceilings on fallback models.
 export function compactEvidenceForPrompt(evidence) {
   const sources = Array.isArray(evidence?.sources) ? evidence.sources : [];
-  const independent = sources.filter(source => source?.kind === "independent-review");
+  const byKind = kind => sources.filter(source => source?.kind === kind);
+  const independent = byKind("independent-review").slice(0, 3);
   const retained = [
-    ...sources.filter(source => source?.kind !== "independent-review"),
-    ...independent.slice(0, 5)
+    ...byKind("catalog-metadata").slice(0, 2),
+    ...byKind("encyclopedia").slice(0, 1),
+    ...byKind("encyclopedia-reception").slice(0, 1),
+    ...byKind("official").slice(0, 1),
+    ...byKind("promotional").slice(0, 1),
+    ...independent,
+    ...sources.filter(source => ![
+      "catalog-metadata","encyclopedia","encyclopedia-reception","official",
+      "promotional","independent-review"
+    ].includes(source?.kind)).slice(0, 1)
   ];
   const sourceLimit = source => {
-    if (source?.kind === "independent-review") return 3600;
-    if (source?.kind === "encyclopedia-reception") return 3000;
-    if (source?.kind === "encyclopedia") return 3000;
-    if (source?.kind === "official") return 2200;
-    if (source?.kind === "catalog-metadata") return 2200;
-    return 700;
+    if (source?.kind === "independent-review") return 2200;
+    if (source?.kind === "encyclopedia-reception") return 1800;
+    if (source?.kind === "encyclopedia") return 1500;
+    if (source?.kind === "official") return 1200;
+    if (source?.kind === "catalog-metadata") return 1000;
+    if (source?.kind === "promotional") return 350;
+    return 400;
   };
   const researchSummary = evidence?.researchSummary ? {
     feedsSearched: evidence.researchSummary.feedsSearched,
@@ -610,20 +620,41 @@ export function compactEvidenceForPrompt(evidence) {
     candidatesFound: evidence.researchSummary.candidatesFound,
     articlesFetched: evidence.researchSummary.articlesFetched,
     independentReviewCount: evidence.researchSummary.independentReviewCount,
-    distinctReviewPublishers: (evidence.researchSummary.distinctReviewPublishers || []).slice(0, 5),
+    distinctReviewPublishers: (evidence.researchSummary.distinctReviewPublishers || []).slice(0, 3),
     officialSourceCollected: evidence.researchSummary.officialSourceCollected,
     catalogSource: evidence.researchSummary.catalogSource,
     encyclopediaSource: evidence.researchSummary.encyclopediaSource
   } : undefined;
-  return {
-    ...evidence,
-    overview: String(evidence?.overview || "").slice(0, 2400),
+  // Explicit allowlist prevents large diagnostics, raw API payloads, and unrelated
+  // catalog fields from silently inflating the writer/editorial prompts.
+  const compact = {
+    title:evidence?.title, type:evidence?.type, collectedAt:evidence?.collectedAt,
+    sourceId:evidence?.sourceId, sourceName:evidence?.sourceName, sourceUrl:evidence?.sourceUrl,
+    overview:String(evidence?.overview || "").slice(0, 1500),
+    sources:retained.map(source => ({
+      name:source?.name, url:source?.url, kind:source?.kind,
+      extract:String(source?.extract || "").slice(0, sourceLimit(source))
+    })),
+    editorialReviewSources:evidence?.editorialReviewSources,
     researchSummary,
-    sources: retained.map(source => ({
-      ...source,
-      extract: String(source?.extract || "").slice(0, sourceLimit(source))
-    }))
+    reviewReadiness:evidence?.reviewReadiness,
+    reviewReadinessReason:String(evidence?.reviewReadinessReason || "").slice(0, 500),
+    youtubeVideoId:evidence?.youtubeVideoId,
+    youtubeVideoTitle:evidence?.youtubeVideoTitle,
+    youtubeChannel:evidence?.youtubeChannel,
+    homepage:evidence?.homepage, tagline:evidence?.tagline,
+    releaseDate:evidence?.releaseDate, genres:(evidence?.genres || []).slice(0, 8),
+    platforms:(evidence?.platforms || []).slice(0, 8),
+    cast:(evidence?.cast || []).slice(0, 8), crew:(evidence?.crew || []).slice(0, 8),
+    runtime:evidence?.runtime, episodeRuntime:(evidence?.episodeRuntime || []).slice(0, 3),
+    seasons:evidence?.seasons, episodes:evidence?.episodes,
+    status:evidence?.status, originalLanguage:evidence?.originalLanguage,
+    rating:evidence?.rating, ratingScale:evidence?.ratingScale, votes:evidence?.votes,
+    externalRatings:(evidence?.externalRatings || []).slice(0, 3),
+    omdbAwards:String(evidence?.omdbAwards || "").slice(0, 300),
+    omdbBoxOffice:evidence?.omdbBoxOffice, omdbRated:evidence?.omdbRated
   };
+  return compact;
 }
 
 export async function collectEvidence(candidate) {
