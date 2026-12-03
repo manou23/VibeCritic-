@@ -250,7 +250,7 @@ const originalFetch = globalThis.fetch;
 let geminiWriterCalls = 0;
 globalThis.fetch = async (url, options) => {
   geminiWriterCalls++;
-  assert.match(url,/generativelanguage.googleapis.com\/v1beta\/models\/gemini-transient-primary-test:generateContent$/);
+  assert.match(url,/generativelanguage.googleapis.com\/v1beta\/models\/gemini-3\.8-flash:generateContent$/);
   assert.equal(options.headers["x-goog-api-key"],"test-gemini-writer-key");
   const requestBody = JSON.parse(options.body);
   assert.equal(requestBody.generationConfig.responseMimeType,"application/json");
