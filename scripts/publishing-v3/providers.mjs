@@ -136,7 +136,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
         } catch (error) {
           // Gemini 503 is a temporary capacity response, not a bad key or model.
           // Retry once before falling back; the per-run provider cap remains enforced.
-          if (!/gemini HTTP 503\\b/.test(String(error?.message||error))) throw error;
+          if (!/gemini HTTP 503\b/.test(String(error?.message||error))) throw error;
           const retryDelay = Math.max(0,Number(env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS ?? 5000)||0);
           if (retryDelay) await new Promise(resolve=>setTimeout(resolve,retryDelay));
           reserveCall(provider);
