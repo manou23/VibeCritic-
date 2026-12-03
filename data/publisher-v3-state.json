@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T01:50:49.110Z",
+  "updatedAt": "2026-12-03T03:32:22.317Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6922,14 +6922,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 2,
+      "attempts": 3,
       "createdAt": "2026-12-02T23:24:34.376Z",
-      "updatedAt": "2026-12-03T01:18:06.065Z",
-      "nextAttemptAt": "2026-12-03T03:18:06.065Z",
+      "updatedAt": "2026-12-03T03:32:22.317Z",
+      "nextAttemptAt": "2026-12-03T07:32:22.317Z",
       "evidence": {
         "title": "Avowed",
         "type": "game",
-        "collectedAt": "2026-12-03T01:17:54.228Z",
+        "collectedAt": "2026-12-03T03:32:21.374Z",
         "sourceId": "game:471025",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/avowed",
@@ -7046,35 +7046,33 @@
             "Bing News RSS"
           ],
           "feedsSearched": 16,
-          "feedItems": 852,
+          "feedItems": 963,
           "candidatesFound": 48,
-          "articlesFetched": 18,
+          "articlesFetched": 17,
           "fetchDiagnostics": {
             "attempted": 48,
-            "httpErrors": 5,
+            "httpErrors": 2,
             "untrustedFinalUrl": 0,
             "shortOrEmptyArticle": 4,
             "fetchExceptions": 0,
-            "aggregatorResolved": 22,
-            "resolutionFailed": 21,
+            "aggregatorResolved": 21,
+            "resolutionFailed": 25,
             "finalHosts": [
-              "pk.ign.com",
-              "za.ign.com",
-              "me.ign.com",
               "nl.ign.com",
               "nordic.ign.com",
-              "ign.com",
               "eurogamer.net",
+              "za.ign.com",
+              "me.ign.com",
+              "pk.ign.com",
+              "ign.com",
+              "gamesradar.com",
+              "pushsquare.com",
               "pcgamer.com",
-              "rockpapershotgun.com",
-              "polygon.com",
               "videogameschronicle.com",
-              "gamesradar.com"
+              "polygon.com"
             ]
           },
           "independentReviewCount": 8,
-          "steamCommunityCollected": false,
-          "steamCommunitySampleSize": 0,
           "distinctReviewPublishers": [
             "nl.ign.com",
             "ign.com",
@@ -7133,7 +7131,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 81961, Requested 21127. Please try again in 22h14m0.96s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": "queued"
     },
     "game:962676": {
