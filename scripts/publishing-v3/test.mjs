@@ -575,6 +575,7 @@ assert.ok(groqProviders.estimateRequestTokens("نص عربي للاختبار",1
 
 // A request larger than the configured run budget is rejected before network access.
 process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "true";
+process.env.PUBLISHER_V3_BUDGET_STATE_PATH = path.join(dir,"provider-budget.json");
 process.env.PUBLISHER_V3_GROQ_RUN_TOKEN_BUDGET = "100";
 process.env.PUBLISHER_V3_GROQ_RUN_REQUEST_BUDGET = "1";
 let preventedBudgetCall = false;
@@ -582,7 +583,20 @@ globalThis.fetch = async () => { preventedBudgetCall = true; throw new Error("bu
 const budgetProviders = await import("./providers.mjs?groq-budget-test");
 await assert.rejects(budgetProviders.generateJson("prompt that cannot fit the token reservation",{maxTokens:1000}),/token budget insufficient/);
 assert.equal(preventedBudgetCall,false);
+
+// Successful calls persist measured usage for the current UTC day.
+process.env.PUBLISHER_V3_GROQ_RUN_TOKEN_BUDGET = "3000";
+process.env.PUBLISHER_V3_GROQ_RUN_REQUEST_BUDGET = "2";
+globalThis.fetch = async () => ({ok:true,headers:{get:()=>null},json:async()=>({choices:[{message:{content:'{"writer":"groq-budgeted"}'}}],usage:{total_tokens:31}})});
+const persistentBudgetProviders = await import("./providers.mjs?groq-budget-persist-test");
+const persistentDraft = await persistentBudgetProviders.generateJson("short",{maxTokens:1000});
+assert.equal(persistentDraft.provider,"groq");
+const persistedBudget = JSON.parse(await fs.readFile(process.env.PUBLISHER_V3_BUDGET_STATE_PATH,"utf8"));
+assert.equal(persistedBudget.providers.groq.dailyRequests,1);
+assert.equal(persistedBudget.providers.groq.usedTokens,31);
+
 process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "false";
+delete process.env.PUBLISHER_V3_BUDGET_STATE_PATH;
 delete process.env.PUBLISHER_V3_GROQ_RUN_TOKEN_BUDGET;
 delete process.env.PUBLISHER_V3_GROQ_RUN_REQUEST_BUDGET;
 process.env.GROQ_API_KEY = "";
