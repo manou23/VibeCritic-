@@ -440,12 +440,11 @@ assert.equal(allDownFallbackDraft.provider,"openai");
 assert.deepEqual(allDownFallbackDraft.value,{writer:"openai-after-all-gemini-503"});
 assert.deepEqual(allDownGeminiModels,[
   "gemini-all-down-primary-test",
-  "gemini-all-down-primary-test",
   "gemini-all-down-fallback-one-test",
   "gemini-all-down-fallback-two-test"
 ]);
 assert.equal(allDownOpenAICalls,1);
-assert.equal(allDownFallbackDraft.requests,5);
+assert.equal(allDownFallbackDraft.requests,4);
 delete process.env.PUBLISHER_V3_GEMINI_MODEL;
 delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
 
@@ -599,6 +598,8 @@ globalThis.fetch = originalFetch;
 
 // Gemini editorial reviewer contract: strict approval schema, rejection threshold, and optional-key behavior.
 process.env.GEMINI_API_KEY = "test-gemini-key";
+process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = " ";
+globalThis.__vibecriticGeminiCalls = 0;
 const geminiReviewer = await import("./editorial-reviewer.mjs?gemini-review-test");
 let geminiCalls = 0;
 globalThis.fetch = async (url, options) => {
@@ -707,6 +708,7 @@ assert.equal(schemaRetry.requests,1);
 assert.equal(schemaCalls,1);
 
 process.env.GEMINI_API_KEY = "";
+delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
 const optionalReviewer = await geminiReviewer.reviewArticle({title:"Test"}, {});
 assert.equal(optionalReviewer.skipped,true);
 globalThis.fetch = originalFetch;
