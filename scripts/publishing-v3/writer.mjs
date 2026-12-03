@@ -133,6 +133,26 @@ export function buildPrompt(evidence) {
   ]).join("\n\n");
   return prompt;
 }
+export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWords, repairGuidance, retryGuidance) {
+  const message = String(qualityError?.message || qualityError || "quality validation failed");
+  const shortMatch = message.match(/Article is too short: (\\d+) words/);
+  if (shortMatch && draft && typeof draft === "object") {
+    const actualWords = Number(shortMatch[1]);
+    const deficit = Math.max(150, minimumWords - actualWords + 250);
+    return prompt
+      + "\\n\\nالمسودة الأولى التي فشلت في شرط الطول (احتفظ بمعلوماتها الصحيحة ولا تبدأ من الصفر): "
+      + JSON.stringify(draft)
+      + "\\n\\nفشل فحص الطول: المتن يحتوي " + actualWords + " كلمة فقط، والحد الأدنى " + minimumWords
+      + " كلمة. وسّع المتن بإضافة ما لا يقل عن " + deficit
+      + " كلمة عربية فعلية جديدة، ليصل إلى 1250–1400 كلمة. أضف تحليلاً مستقلاً لكل قسم، وقارن بوضوح بين آراء الناشرين المذكورين في ملف الأدلة، واشرح نقاط الاتفاق والاختلاف وحدود الاستنتاج. لا تكرر الفقرات ولا تحشو النص ولا تخترع وقائع أو تجربة شخصية أو مصادر. أعد JSON كاملاً مع المحافظة على headline وsummary وverdict وscores وpros وcons الصحيحة وتحديثها عند الحاجة."
+      + "\\n\\n" + repairGuidance;
+  }
+  return prompt + "\\n\\nفشلت المسودة السابقة في فحص الجودة: " + message.slice(0,300)
+    + ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. "
+    + repairGuidance + retryGuidance
+    + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.";
+}
+
 export async function writeArticle(evidence) {
   const today = new Date().toISOString().slice(0,10);
   if (evidence.releaseDate && evidence.releaseDate > today && evidence.reviewReadiness !== "preview") throw new Error("Candidate release date is still in the future");
@@ -158,7 +178,8 @@ export async function writeArticle(evidence) {
             ? "أعد كتابة النص كاملاً من البداية، لا تلخصه. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
             : "أعد كتابة المراجعة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 1250 إلى 1450 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، وأدلة واضحة لكل درجة.";
     const listRepairGuidance = "شرط إلزامي مستقل: أخرج pros كمصفوفة JSON تحتوي 3 عناصر نصية غير فارغة على الأقل، وcons كمصفوفة JSON تحتوي عنصرين نصيين غير فارغين على الأقل. استخرجها من الأدلة والمتن فقط؛ في المعاينة أو مقال الجمهور أو القراءة المعلوماتية، عبّر في cons عن حدود ما تثبته المعلومات بدلاً من اختلاق عيوب. لا تحذف هذين المفتاحين ولا تضعهما كسلسلتين نصيتين. إذا تعذر إثبات نقطة إيجابية، لا تخترعها؛ أعد صياغة النقاط كحقائق محددة مدعومة بالمصادر. ";
-    const retry = await generateJson(prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + String(qualityError.message).slice(0,300) + ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. " + listRepairGuidance + retryGuidance + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.", { providerId:first.provider, maxTokens:14000 });
+    const retryPrompt = buildQualityRetryPrompt(prompt, first.value, qualityError, minimumWords, listRepairGuidance, retryGuidance);
+    const retry = await generateJson(retryPrompt, { providerId:first.provider, maxTokens:14000 });
     try { result = assemble(retry.value,evidence); if (!isPreview) validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; ")); }
     catch (error) { error.requests = (Number(first.requests)||1) + (Number(retry.requests)||1); throw error; }
     generation = { provider:retry.provider, tokens:(Number(first.tokens)||0)+(Number(retry.tokens)||0), requests:(Number(first.requests)||1)+(Number(retry.requests)||1) };
