@@ -275,6 +275,8 @@ assert.equal(geminiWriterCalls,2);
 await assert.rejects(writerProviders.generateJson("third Gemini draft",{skipProviderId:"gemini"}),/per-run request limit reached/);
 
 // When Gemini fails, OpenAI is the fallback writer.
+globalThis.__vibecriticGeminiCalls = 0;
+globalThis.__vibecriticOpenaiCalls = 0;
 let fallbackOpenAICalls = 0;
 globalThis.fetch = async (url, options) => {
   if (String(url).includes("generativelanguage.googleapis.com")) {
