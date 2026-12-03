@@ -1,4 +1,5 @@
-import { generateJson } from "./providers.mjs";
+import { generateJson, availableProviders } from "./providers.mjs";
+import { selectEditorialReviewers, assessEditorialTeam, buildTeamRevisionPrompt, teamRejectionMessage } from "./editorial-team.mjs";
 import { reviewArticle } from "./editorial-reviewer.mjs";
 import { validateArticle } from "./core.mjs";
 import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rubric.mjs";
@@ -137,6 +138,40 @@ export function buildPrompt(evidence) {
   const steamContext = buildSteamCommunityContext(evidence.steamCommunity);
   return [prompt, specialistContext, steamContext].filter(Boolean).join("\n\n");
 }
+async function validateGeneratedDraft(value, evidence, { isPreview, isAudience } = {}) {
+  const result = assemble(value,evidence);
+  if (!isPreview) validateEditorialCopy(result.article);
+  const lint = lintArticle(result.article,{maxCaveatsPer1000:isAudience ? 8 : 6});
+  if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; "));
+  return result;
+}
+
+async function runEditorialTeamRound(article, evidence, authorProviderId) {
+  const reviewers = selectEditorialReviewers(availableProviders(),authorProviderId);
+  if (!reviewers.length) {
+    throw new Error("Publishing blocked: V3 requires at least one independent AI reviewer different from the article writer");
+  }
+  const settled = await Promise.allSettled(
+    reviewers.map(provider => reviewArticle(article,evidence,{providerId:provider.id}))
+  );
+  const requests = settled.reduce((sum,item) =>
+    sum + (item.status === "fulfilled" ? Number(item.value.requests)||0 : Number(item.reason?.requests)||0),0);
+  const tokens = settled.reduce((sum,item) =>
+    sum + (item.status === "fulfilled" ? Number(item.value.tokens)||0 : 0),0);
+  const failed = settled.find(item => item.status === "rejected");
+  if (failed) {
+    const error = failed.reason instanceof Error ? failed.reason : new Error(String(failed.reason));
+    error.requests = requests;
+    throw error;
+  }
+  const reviews = settled.map(item => ({
+    provider:item.value.provider,
+    model:item.value.model,
+    review:item.value.review
+  }));
+  return { ...assessEditorialTeam(reviews), reviews, requests, tokens };
+}
+
 export async function writeArticle(evidence) {
   const today = new Date().toISOString().slice(0,10);
   if (evidence.releaseDate && evidence.releaseDate > today && evidence.reviewReadiness !== "preview") throw new Error("Candidate release date is still in the future");
@@ -144,44 +179,96 @@ export async function writeArticle(evidence) {
   const isAudience = evidence.reviewReadiness === "audience";
   const isLimited = !isPreview && !isAudience && evidence.reviewReadiness !== "review";
   if (isLimited) throw new Error("Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review, a verified audience rating or a pre-release preview");
-  const prompt = buildPrompt(evidence);
+  if (availableProviders().length < 2) {
+    throw new Error("Publishing blocked: collaborative V3 requires at least two configured AI providers (one writer and one independent reviewer)");
+  }
 
-  const first = await generateJson(prompt, { maxTokens:10000 });
+  const prompt = buildPrompt(evidence);
+  let totalRequests = 0;
+  let totalTokens = 0;
+  let generation;
   let result;
-  let generation = first;
+  let qualityRepairUsed = false;
+
   try {
-    result = assemble(first.value,evidence);
-    if (!isPreview) validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; "));
-  } catch (qualityError) {
-    const minimumWords = isLimited || isPreview || isAudience ? 650 : 1000;
-    const retryGuidance = isPreview
+    const first = await generateJson(prompt,{maxTokens:10000});
+    generation = {provider:first.provider};
+    totalRequests += Number(first.requests)||1;
+    totalTokens += Number(first.tokens)||0;
+
+    try {
+      result = await validateGeneratedDraft(first.value,evidence,{isPreview,isAudience});
+    } catch (qualityError) {
+      const minimumWords = isPreview || isAudience ? 650 : 1000;
+      const retryGuidance = isPreview
         ? "أعد كتابة المعاينة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
         : isAudience
           ? "أعد كتابة المقال كاملاً من البداية. يجب أن يحتوي body وحده على 700 إلى 850 كلمة عربية فعلية، وأن ينسب متوسط الجمهور إلى المصدر وعدد الأصوات، ويؤكد أن الدرجة ليست درجة تحريرية صادرة عن VibeCritic، ومن دون scores أو score."
-          : isLimited
-            ? "أعد كتابة النص كاملاً من البداية، لا تلخصه. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
-            : "أعد كتابة المراجعة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 1100 إلى 1300 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، وأدلة واضحة لكل درجة.";
-    const listRepairGuidance = "شرط إلزامي مستقل: أخرج pros كمصفوفة JSON تحتوي 3 عناصر نصية غير فارغة على الأقل، وcons كمصفوفة JSON تحتوي عنصرين نصيين غير فارغين على الأقل. استخرجها من الأدلة والمتن فقط؛ في المعاينة أو مقال الجمهور أو القراءة المعلوماتية، عبّر في cons عن حدود ما تثبته المعلومات بدلاً من اختلاق عيوب. لا تحذف هذين المفتاحين ولا تضعهما كسلسلتين نصيتين. إذا تعذر إثبات نقطة إيجابية، لا تخترعها؛ أعد صياغة النقاط كحقائق محددة مدعومة بالمصادر. ";
-    const retry = await generateJson(prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + String(qualityError.message).slice(0,300) + ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. " + listRepairGuidance + retryGuidance + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.", { maxTokens:10000 });
-    try { result = assemble(retry.value,evidence); if (!isPreview) validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; ")); }
-    catch (error) { error.requests = (Number(first.requests)||1) + (Number(retry.requests)||1); throw error; }
-    generation = { provider:retry.provider, tokens:(Number(first.tokens)||0)+(Number(retry.tokens)||0), requests:(Number(first.requests)||1)+(Number(retry.requests)||1) };
-  }
+          : "أعد كتابة المراجعة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 1100 إلى 1300 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، وأدلة واضحة لكل درجة.";
+      const listRepairGuidance = "شرط إلزامي: أخرج pros كمصفوفة JSON تحتوي 3 عناصر نصية غير فارغة على الأقل، وcons كمصفوفة JSON تحتوي عنصرين نصيين غير فارغين على الأقل. استخرجها من الأدلة والمتن فقط؛ لا تختلق عيوباً أو مزايا. لا تحذف المفتاحين ولا تضعهما كسلسلتين نصيتين.";
+      const retry = await generateJson(
+        prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + String(qualityError.message).slice(0,300) +
+        ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. " + listRepairGuidance + retryGuidance +
+        " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.",
+        {providerId:first.provider,maxTokens:10000}
+      );
+      totalRequests += Number(retry.requests)||1;
+      totalTokens += Number(retry.tokens)||0;
+      result = await validateGeneratedDraft(retry.value,evidence,{isPreview,isAudience});
+      qualityRepairUsed = true;
+    }
 
-  let editorial;
-  try {
-    // Every publishable format receives the same factuality, usefulness and repetition audit.
-    // Audience mode is checked for attribution and evidence quality, never for an editorial score.
-    editorial = await reviewArticle(result.article,evidence);
+    // Each configured provider other than the author independently audits the same evidence and draft.
+    const firstRound = await runEditorialTeamRound(result.article,evidence,generation.provider);
+    totalRequests += firstRound.requests;
+    totalTokens += firstRound.tokens;
+
+    let finalRound = firstRound;
+    let rounds = 1;
+    if (firstRound.needsRevision) {
+      // The writer has a strict two-call budget: first draft + one evidence-bound revision.
+      // If the first call was already spent repairing local quality, fail closed instead of exceeding it.
+      if (qualityRepairUsed) {
+        throw new Error(teamRejectionMessage(firstRound.reviews) + " (writer revision budget was used by the structural repair)");
+      }
+      const revision = await generateJson(
+        buildTeamRevisionPrompt(prompt,result.article,firstRound.reviews),
+        {providerId:generation.provider,maxTokens:10000}
+      );
+      totalRequests += Number(revision.requests)||1;
+      totalTokens += Number(revision.tokens)||0;
+      result = await validateGeneratedDraft(revision.value,evidence,{isPreview,isAudience});
+
+      const finalReview = await runEditorialTeamRound(result.article,evidence,generation.provider);
+      totalRequests += finalReview.requests;
+      totalTokens += finalReview.tokens;
+      finalRound = finalReview;
+      rounds = 2;
+    }
+
+    if (!finalRound.approved) {
+      throw new Error(teamRejectionMessage(finalRound.reviews));
+    }
+
+    return {
+      ...result,
+      provider:generation.provider,
+      tokens:totalTokens,
+      requests:totalRequests,
+      editorialReview:{
+        collaborative:true,
+        writerProvider:generation.provider,
+        rounds,
+        approved:true,
+        team:finalRound.reviews.map(item=>({
+          provider:item.provider,
+          model:item.model,
+          review:item.review
+        }))
+      }
+    };
   } catch (error) {
-    error.requests = (Number(generation.requests)||1) + Math.max(1,Number(error.requests)||0);
+    error.requests = (Number(error.requests)||0) + totalRequests;
     throw error;
   }
-  return {
-    ...result,
-    provider:generation.provider,
-    tokens:(Number(generation.tokens)||0)+(Number(editorial.tokens)||0),
-    requests:(Number(generation.requests)||1)+(Number(editorial.requests)||0),
-    editorialReview:editorial.skipped ? { skipped:true, reason:editorial.reason } : editorial.review
-  };
 }
