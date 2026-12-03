@@ -586,6 +586,46 @@ export async function fetchOmdbSupplement(imdbId, apiKey, fetcher = fetch) {
   }
 }
 
+// Keep provider prompts within practical context budgets without weakening the
+// evidence gate: retain up to five distinct independent reviews and trim only
+// oversized source extracts. The full evidence object remains unchanged for publishing.
+export function compactEvidenceForPrompt(evidence) {
+  const sources = Array.isArray(evidence?.sources) ? evidence.sources : [];
+  const independent = sources.filter(source => source?.kind === "independent-review");
+  const retained = [
+    ...sources.filter(source => source?.kind !== "independent-review"),
+    ...independent.slice(0, 5)
+  ];
+  const sourceLimit = source => {
+    if (source?.kind === "independent-review") return 3600;
+    if (source?.kind === "encyclopedia-reception") return 3000;
+    if (source?.kind === "encyclopedia") return 3000;
+    if (source?.kind === "official") return 2200;
+    if (source?.kind === "catalog-metadata") return 2200;
+    return 700;
+  };
+  const researchSummary = evidence?.researchSummary ? {
+    feedsSearched: evidence.researchSummary.feedsSearched,
+    feedItems: evidence.researchSummary.feedItems,
+    candidatesFound: evidence.researchSummary.candidatesFound,
+    articlesFetched: evidence.researchSummary.articlesFetched,
+    independentReviewCount: evidence.researchSummary.independentReviewCount,
+    distinctReviewPublishers: (evidence.researchSummary.distinctReviewPublishers || []).slice(0, 5),
+    officialSourceCollected: evidence.researchSummary.officialSourceCollected,
+    catalogSource: evidence.researchSummary.catalogSource,
+    encyclopediaSource: evidence.researchSummary.encyclopediaSource
+  } : undefined;
+  return {
+    ...evidence,
+    overview: String(evidence?.overview || "").slice(0, 2400),
+    researchSummary,
+    sources: retained.map(source => ({
+      ...source,
+      extract: String(source?.extract || "").slice(0, sourceLimit(source))
+    }))
+  };
+}
+
 export async function collectEvidence(candidate) {
   let primary;
   let metadata = {};
