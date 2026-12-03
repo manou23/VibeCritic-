@@ -1,0 +1,28 @@
+name: OpenAI Capacity Check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vibecritic-openai-capacity-check
+  cancel-in-progress: false
+
+jobs:
+  check-openai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Run isolated low-token OpenAI probe
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PUBLISHER_V3_OPENAI_MODEL: gpt-6-luna
+        run: node scripts/publishing-v3/check-openai-capacity.mjs
