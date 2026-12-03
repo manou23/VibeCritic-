@@ -148,13 +148,20 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
           "gemini-3.6-flash,gemini-3.5-flash-lite"
         ).split(",").map(model=>model.trim()).filter((model,index,all)=>model && model !== provider.model && all.indexOf(model)===index);
         const modelQueue = [provider.model,...fallbackModels].filter(model=>!unavailableGeminiModels.has(model));
+        const modelFailures = [];
         let lastModelError = null;
+        let requestLimitReached = false;
         for (const model of modelQueue) {
           const modelProvider = {...provider,model};
           const isPrimary = model === provider.model;
           const maxAttempts = isPrimary ? 2 : 1;
           let modelSucceeded = false;
           for (let attempt=1;attempt<=maxAttempts;attempt++) {
+            const callsUsed = Number(globalThis.__vibecriticGeminiCalls || 0);
+            if (callsUsed >= MAX_CALLS_PER_PROVIDER_PER_RUN) {
+              requestLimitReached = true;
+              break;
+            }
             reserveCall(provider);
             providerRequests += 1;
             try {
@@ -163,12 +170,13 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
               break;
             } catch (error) {
               lastModelError = error;
+              const message = String(error?.message||error);
+              modelFailures.push(model + ": " + message.slice(0,350));
               if (!canFailOver(error)) throw error;
-              // A quota response is model-specific and should not be retried.
-              // A primary 503 gets one retry; repeated 503s are skipped for the
-              // remainder of this workflow run just like an exhausted model.
+              // Quota failures are not retried. Capacity failures get one retry
+              // only on the primary model; every failed model is remembered.
               if (isQuotaError(error) || (isCapacityError(error) && (!isPrimary || attempt === maxAttempts))) {
-                unavailableGeminiModels.set(model,String(error?.message||error));
+                unavailableGeminiModels.set(model,message);
                 break;
               }
               if (isCapacityError(error) && attempt < maxAttempts && retryDelay) {
@@ -177,10 +185,13 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
             }
           }
           if (modelSucceeded) break;
+          if (requestLimitReached) break;
         }
         if (!result) {
           const unavailable = [...unavailableGeminiModels.keys()].join(", ");
-          throw lastModelError || new Error("All configured Gemini models are unavailable for this run: " + unavailable);
+          const diagnostics = modelFailures.length ? modelFailures.join(" || ") : "No model request completed";
+          const limitNote = requestLimitReached ? " Gemini per-run request limit reached (" + MAX_CALLS_PER_PROVIDER_PER_RUN + ")." : "";
+          throw new Error("Gemini fallback chain failed." + limitNote + " Model results: " + diagnostics + (unavailable ? " | unavailable models: " + unavailable : ""), { cause:lastModelError || undefined });
         }
       } else {
         reserveCall(provider);
