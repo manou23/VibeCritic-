@@ -111,9 +111,16 @@ async function settleCall(provider,reservation,result,response) {
   if(reservation!==null){usage.reservedTokens=Math.max(0,usage.reservedTokens-reservation);usage.usedTokens+=Number(result?.tokens)||reservation;}
   const headers=response?.headers;
   if(headers?.get){
-    const t=Number(headers.get("x-ratelimit-remaining-tokens")),r=Number(headers.get("x-ratelimit-remaining-requests"));
-    if(Number.isFinite(t))usage.remainingTokens=t;
-    if(Number.isFinite(r))usage.remainingRequests=r;
+    const rawTokens=headers.get("x-ratelimit-remaining-tokens");
+    const rawRequests=headers.get("x-ratelimit-remaining-requests");
+    if(rawTokens!==null&&rawTokens!==undefined&&rawTokens!==""){
+      const remainingTokens=Number(rawTokens);
+      if(Number.isFinite(remainingTokens))usage.remainingTokens=remainingTokens;
+    }
+    if(rawRequests!==null&&rawRequests!==undefined&&rawRequests!==""){
+      const remainingRequests=Number(rawRequests);
+      if(Number.isFinite(remainingRequests))usage.remainingRequests=remainingRequests;
+    }
   }
   if(reservation!==null) {
     await persistBudgetState();
