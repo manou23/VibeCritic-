@@ -1,7 +1,7 @@
 import { parseJsonResponse } from "../review-json.mjs";
 
 const env = process.env;
-const MAX_CALLS_PER_PROVIDER_PER_RUN = 3;
+const MAX_CALLS_PER_PROVIDER_PER_RUN = 5;
 const GEMINI_MAX_OUTPUT_TOKENS = 10000;
 const OPENAI_MAX_OUTPUT_TOKENS = 10000;
 
