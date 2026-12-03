@@ -379,7 +379,11 @@ assert.deepEqual(qualityRetryFallback.value,{writer:"openai-quality-retry-fallba
 assert.equal(qualityRetryFallbackCalls,1);
 delete process.env.PUBLISHER_V3_GEMINI_MODEL;
 
-// When Gemini fails, OpenAI is the fallback writer.
+// When Gemini fails, OpenAI is the fallback writer. Use isolated model names so
+// earlier quota-cache tests cannot change the expected request count.
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-openai-fallback-primary-test";
+process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-openai-fallback-one-test,gemini-openai-fallback-two-test";
+process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS = "0";
 globalThis.__vibecriticGeminiCalls = 0;
 globalThis.__vibecriticOpenaiCalls = 0;
 let fallbackOpenAICalls = 0;
@@ -404,6 +408,9 @@ assert.equal(fallbackDraft.provider,"openai");
 assert.equal(fallbackDraft.tokens,17);
 assert.equal(fallbackDraft.requests,4);
 assert.equal(fallbackOpenAICalls,1);
+delete process.env.PUBLISHER_V3_GEMINI_MODEL;
+delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
+delete process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS;
 
 // When every Gemini model is temporarily unavailable, the configured OpenAI writer
 // must be attempted after the complete Gemini model chain is exhausted.
