@@ -80,9 +80,8 @@ const result = await withRunLock(async () => {
         const completedProvider = job.provider;
         transition(job,"published",{publishedAt:new Date().toISOString(),article:null,evidence:null});
         await saveState(state);
-        // A run may also have restored an older audience-only draft using OpenAI.
-        // End after verification so the same process cannot spend its remaining
-        // OpenAI request allowance on a second candidate and fail mid-cycle.
+        // End after verification so one publishing cycle cannot spend its remaining
+        // provider request allowance on a second candidate and fail mid-cycle.
         return { action:"published", key:completedKey, articlePath:completedPath, url:completedUrl, provider:completedProvider };
       }
     }
