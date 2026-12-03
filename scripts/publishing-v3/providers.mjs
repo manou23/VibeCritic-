@@ -344,7 +344,8 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
           const quota = await refreshOpenRouterQuota();
           if (!quota?.available) throw new Error("openrouter free quota unavailable; " + (quota?.reason || ("remaining requests " + (quota?.remaining ?? "unknown"))));
         }
-        const providerOutputLimit = provider.id === "groq" ? 2200 : provider.id === "openrouter" ? 3000 : provider.id === "cloudflare-workers-ai" ? 3000 : OPENAI_MAX_OUTPUT_TOKENS;\n        const reservation = await reserveCall(provider,prompt,Math.min(maxTokens,providerOutputLimit));
+        const providerOutputLimit = provider.id === "groq" ? 2200 : provider.id === "openrouter" ? 3000 : provider.id === "cloudflare-workers-ai" ? 3000 : OPENAI_MAX_OUTPUT_TOKENS;
+        const reservation = await reserveCall(provider,prompt,Math.min(maxTokens,providerOutputLimit));
         providerRequests += 1;
         try {
           if (provider.id === "groq") result = await generateWithGroq(prompt,provider,maxTokens);
