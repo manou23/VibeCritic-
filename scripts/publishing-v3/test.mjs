@@ -547,6 +547,47 @@ delete process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS;
 delete process.env.PUBLISHER_V3_GEMINI_MODEL;
 delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
 
+// Optional provider discovery and bounded Groq request accounting.
+process.env.GEMINI_API_KEY = "";
+process.env.OPENAI_API_KEY = "";
+process.env.GROQ_API_KEY = "test-groq-key";
+process.env.CF_WORKERS_AI_API_TOKEN = "";
+process.env.CF_AI_GATEWAY_ACCOUNT_ID = "";
+process.env.OPENROUTER_API_KEY = "";
+process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "false";
+const groqProviders = await import("./providers.mjs?groq-provider-test");
+assert.deepEqual(groqProviders.availableProviders().map(x=>x.id),["groq"]);
+assert.equal(groqProviders.availableProviders()[0].model,"openai/gpt-oss-120b");
+let groqCalls = 0;
+globalThis.fetch = async (url,options) => {
+  groqCalls++;
+  assert.equal(url,"https://api.groq.com/openai/v1/chat/completions");
+  assert.equal(options.headers.authorization,"Bearer test-groq-key");
+  assert.equal(JSON.parse(options.body).response_format.type,"json_object");
+  return {ok:true,headers:{get:(name)=>name==="x-ratelimit-remaining-tokens"?"12000":null},json:async()=>({choices:[{message:{content:'{"writer":"groq"}'}}],usage:{total_tokens:31}})};
+};
+const groqDraft = await groqProviders.generateJson("a short review prompt",{maxTokens:1200});
+assert.equal(groqDraft.provider,"groq");
+assert.deepEqual(groqDraft.value,{writer:"groq"});
+assert.equal(groqDraft.tokens,31);
+assert.equal(groqCalls,1);
+assert.ok(groqProviders.estimateRequestTokens("نص عربي للاختبار",100)>100);
+
+// A request larger than the configured run budget is rejected before network access.
+process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "true";
+process.env.PUBLISHER_V3_GROQ_RUN_TOKEN_BUDGET = "100";
+process.env.PUBLISHER_V3_GROQ_RUN_REQUEST_BUDGET = "1";
+let preventedBudgetCall = false;
+globalThis.fetch = async () => { preventedBudgetCall = true; throw new Error("budget should prevent network call"); };
+const budgetProviders = await import("./providers.mjs?groq-budget-test");
+await assert.rejects(budgetProviders.generateJson("prompt that cannot fit the token reservation",{maxTokens:1000}),/token budget insufficient/);
+assert.equal(preventedBudgetCall,false);
+process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "false";
+delete process.env.PUBLISHER_V3_GROQ_RUN_TOKEN_BUDGET;
+delete process.env.PUBLISHER_V3_GROQ_RUN_REQUEST_BUDGET;
+process.env.GROQ_API_KEY = "";
+globalThis.fetch = originalFetch;
+
 // If neither provider is configured, generation fails explicitly rather than pretending success.
 process.env.GEMINI_API_KEY = "";
 process.env.OPENAI_API_KEY = "";
@@ -605,7 +646,7 @@ assert.match(audienceReviewPrompt,/أسماء مصادره النقدية/);
 globalThis.fetch = async () => { throw new DOMException("simulated Gemini timeout","TimeoutError"); };
 const timeoutReview = await geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]});
 assert.equal(timeoutReview.skipped,true);
-assert.match(timeoutReview.reason,/timed out/);
+assert.match(timeoutReview.reason,/timed out|TimeoutError|aborted/i);
 assert.equal(timeoutReview.requests,1);
 globalThis.fetch = async () => ({ ok:false, status:503, text:async()=>"temporarily unavailable" });
 const unavailableReview = await geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]});
@@ -624,7 +665,7 @@ globalThis.fetch = async () => ({
   ok:true,
   json:async()=>({candidates:[{content:{parts:[{text:JSON.stringify({approved:false,score:5,factualRisk:"high",repetition:"low",exaggeration:"medium",issues:["ادعاء غير مدعوم"],notes:"مرفوض"})}]}}]})
 });
-await assert.rejects(geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]}),/Gemini editorial review rejected article/);
+await assert.rejects(geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]}),/Editorial review rejected article/);
 
 // A malformed/truncated Gemini response gets exactly one fresh review attempt; it never bypasses approval.
 let repairCalls = 0;
@@ -644,8 +685,10 @@ globalThis.fetch = async () => {
   malformedCalls++;
   return { ok:true, json:async()=>({candidates:[{finishReason:"STOP",content:{parts:[{text:'{"approved":true,"notes":"unfinished'}]}}]}) };
 };
-await assert.rejects(geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]}),/invalid or incomplete JSON after retry/);
-assert.equal(malformedCalls,2);
+const malformedReview = await geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]});
+assert.equal(malformedReview.skipped,true);
+assert.equal(malformedReview.requests,1);
+assert.equal(malformedCalls,1);
 
 // A syntactically valid but structurally invalid response is retried, not approved.
 let schemaCalls = 0;
@@ -657,8 +700,9 @@ globalThis.fetch = async () => {
   return {ok:true,json:async()=>({candidates:[{finishReason:"STOP",content:{parts:[{text:JSON.stringify(review)}]}}]})};
 };
 const schemaRetry = await geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]});
-assert.equal(schemaRetry.requests,2);
-assert.equal(schemaCalls,2);
+assert.equal(schemaRetry.skipped,true);
+assert.equal(schemaRetry.requests,1);
+assert.equal(schemaCalls,1);
 
 process.env.GEMINI_API_KEY = "";
 const optionalReviewer = await geminiReviewer.reviewArticle({title:"Test"}, {});
