@@ -326,7 +326,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
         else if (provider.id === "cloudflare-workers-ai") result = await generateWithCloudflareWorkersAI(prompt,provider,maxTokens);
         else if (provider.id === "openrouter") result = await generateWithOpenRouter(prompt,provider,maxTokens);
         else result = await generateWithOpenAI(prompt,provider,maxTokens);
-        settleCall(provider,reservation,result,result.response);
+        await settleCall(provider,reservation,result,result.response);
       }
       const {response: providerResponse,...publicResult} = result;
       return { ...publicResult, requests:requests + providerRequests, tokens:tokens + result.tokens };
