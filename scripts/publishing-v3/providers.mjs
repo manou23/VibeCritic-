@@ -127,6 +127,20 @@ async function settleCall(provider,reservation,result,response) {
     console.log("[V3 resource budget] "+provider.id+": measured "+(Number(result?.tokens)||reservation)+" tokens; daily total "+usage.usedTokens+" tokens across "+usage.dailyRequests+" requests.");
   }
 }
+async function releaseCall(provider,reservation,error) {
+  if(reservation===null||reservation===undefined)return;
+  const usage=providerUsage(provider);
+  usage.reservedTokens=Math.max(0,usage.reservedTokens-reservation);
+  const message=String(error?.message||error);
+  // A timeout/network interruption may have reached the model; conservatively
+  // charge the reservation. Explicit HTTP rejections (including 413/429) did not.
+  if(/timeout|timed out|aborted|fetch failed|network error/i.test(message)) {
+    usage.usedTokens+=reservation;
+    usage.dailyUsedTokens=(Number(usage.dailyUsedTokens)||0)+reservation;
+  }
+  await persistBudgetState();
+  console.log("[V3 resource budget] "+provider.id+": released failed-call reservation; "+(/timeout|timed out|aborted|fetch failed|network error/i.test(message)?"charged conservatively":"no tokens charged")+".");
+}
 function blockProvider(provider) {
   if(/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim()))providerUsage(provider).blocked=true;
 }
@@ -295,6 +309,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
               modelSucceeded = true;
               break;
             } catch (error) {
+              await releaseCall(provider,reservation,error);
               lastModelError = error;
               const message = String(error?.message||error);
               modelFailures.push(model + ": " + message.slice(0,350));
@@ -331,11 +346,16 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
         }
         const providerOutputLimit = provider.id === "groq" ? 2200 : provider.id === "openrouter" ? 3000 : provider.id === "cloudflare-workers-ai" ? 3000 : OPENAI_MAX_OUTPUT_TOKENS;\n        const reservation = await reserveCall(provider,prompt,Math.min(maxTokens,providerOutputLimit));
         providerRequests += 1;
-        if (provider.id === "groq") result = await generateWithGroq(prompt,provider,maxTokens);
-        else if (provider.id === "cloudflare-workers-ai") result = await generateWithCloudflareWorkersAI(prompt,provider,maxTokens);
-        else if (provider.id === "openrouter") result = await generateWithOpenRouter(prompt,provider,maxTokens);
-        else result = await generateWithOpenAI(prompt,provider,maxTokens);
-        await settleCall(provider,reservation,result,result.response);
+        try {
+          if (provider.id === "groq") result = await generateWithGroq(prompt,provider,maxTokens);
+          else if (provider.id === "cloudflare-workers-ai") result = await generateWithCloudflareWorkersAI(prompt,provider,maxTokens);
+          else if (provider.id === "openrouter") result = await generateWithOpenRouter(prompt,provider,maxTokens);
+          else result = await generateWithOpenAI(prompt,provider,maxTokens);
+          await settleCall(provider,reservation,result,result.response);
+        } catch (error) {
+          await releaseCall(provider,reservation,error);
+          throw error;
+        }
       }
       const {response: providerResponse,...publicResult} = result;
       return { ...publicResult, requests:requests + providerRequests, tokens:tokens + result.tokens };
