@@ -5,6 +5,7 @@ process.env.PUBLISHER_V3_OPENAI_ENABLED = "true";
 process.env.PUBLISHER_V3_OPENAI_MODEL = "test-openai-model";
 process.env.GEMINI_API_KEY = "test-gemini-key";
 process.env.PUBLISHER_V3_GEMINI_MODEL = "test-gemini-model";
+for (const key of ["GROQ_API_KEY","GROQ_MODEL","OPENROUTER_API_KEY","OPENROUTER_MODEL","CF_WORKERS_AI_API_TOKEN","CF_AI_GATEWAY_ACCOUNT_ID","CF_AI_GATEWAY_ID","CF_WORKERS_AI_MODEL"]) delete process.env[key];
 
 const { generateJson, availableProviders } = await import("./providers.mjs");
 const originalFetch = globalThis.fetch;
@@ -32,6 +33,7 @@ try {
   assert.equal(fallback.provider,"gemini");
   assert.equal(fallback.fallbackUsed,true);
   assert.equal(fallback.value.headline,"اختبار");
+  assert.equal(fallback.requests,3,"request accounting must include OpenAI, Gemini 503, and Gemini retry");
   assert.equal(calls.length,3,"Gemini should retry one transient 503 within its two-call budget");
   assert.match(calls[0],/api.openai.com/);
   assert.match(calls[1],/generativelanguage.googleapis.com/);
