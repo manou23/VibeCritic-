@@ -165,6 +165,7 @@ const conciseReviewBody = [
 ].join("\n\n");
 const conciseReviewEvidence = {
   ...evidence,
+  sourceId:"game:42",
   reviewReadiness:"review",
   sources:[...evidence.sources,...criticalSources],
   youtubeVideoId:"AbCdEfGhI_1",
