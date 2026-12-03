@@ -3,7 +3,7 @@ name: VibeCritic Publishing V3
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 4 * * *'
+    - cron: '15 7,10,13,16,19 * * *'
 
 permissions:
   contents: write
