@@ -498,50 +498,32 @@ assert.equal(fallbackModelDraft.model,"gemini-capacity-fallback-two-test");
 assert.deepEqual(fallbackModelDraft.value,{writer:"gemini-fallback-model"});
 assert.deepEqual(geminiModelsCalled,["gemini-capacity-primary-test","gemini-capacity-fallback-one-test","gemini-capacity-fallback-two-test"]);
 
-// A per-model daily quota (HTTP 429) must skip the exhausted model and try
-// the configured Gemini fallbacks before OpenAI.
-delete process.env.PUBLISHER_V3_GEMINI_MODEL;
+// Gemini HTTP 429 is treated as a shared project quota failure: do not burn
+// requests on sibling models; continue to the next configured free provider.
 process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-quota-primary-test";
 process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-quota-fallback-one-test,gemini-quota-fallback-two-test";
+process.env.GROQ_API_KEY = "test-groq-key";
 globalThis.__vibecriticGeminiCalls = 0;
-globalThis.__vibecriticOpenaiCalls = 0;
 const geminiQuotaModelsCalled = [];
 globalThis.fetch = async (url) => {
-  const model = String(url).split("/models/")[1]?.split(":")[0] || "";
-  geminiQuotaModelsCalled.push(model);
-  if (model === "gemini-quota-primary-test" || model === "gemini-quota-fallback-one-test") {
-    return {ok:false,status:429,text:async()=>"daily free-tier quota exceeded"};
+  if (String(url).includes("generativelanguage.googleapis.com")) {
+    const model = String(url).split("/models/")[1]?.split(":")[0] || "";
+    geminiQuotaModelsCalled.push(model);
+    return {ok:false,status:429,text:async()=>"daily project quota exceeded"};
   }
-  if (model === "gemini-quota-fallback-two-test") return {ok:true,json:async()=>({
-    candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-quota-fallback"}'}]}}],
-    usageMetadata:{promptTokenCount:8,candidatesTokenCount:5}
-  })};
-  throw new Error("Unexpected Gemini model during quota fallback: "+model);
+  if (String(url).includes("api.groq.com")) return {
+    ok:true,
+    headers:{get:()=>null},
+    json:async()=>({choices:[{message:{content:'{"writer":"groq-after-gemini-quota"}'}}],usage:{total_tokens:19}})
+  };
+  throw new Error("Unexpected provider URL after Gemini quota: "+url);
 };
-const quotaFallbackDraft = await writerProviders.generateJson("recover from exhausted Gemini model quota");
-assert.equal(quotaFallbackDraft.provider,"gemini");
-assert.equal(quotaFallbackDraft.model,"gemini-quota-fallback-two-test");
-assert.deepEqual(quotaFallbackDraft.value,{writer:"gemini-quota-fallback"});
-assert.equal(quotaFallbackDraft.requests,3);
-assert.deepEqual(geminiQuotaModelsCalled,["gemini-quota-primary-test","gemini-quota-fallback-one-test","gemini-quota-fallback-two-test"]);
-
-// Quota-exhausted Gemini models must stay skipped for the rest of this run,
-// rather than consuming the per-run request budget on repeated attempts.
-const geminiRepeatModelsCalled = [];
-globalThis.fetch = async (url) => {
-  const model = String(url).split("/models/")[1]?.split(":")[0] || "";
-  geminiRepeatModelsCalled.push(model);
-  if (model !== "gemini-quota-fallback-two-test") return {ok:false,status:429,text:async()=>"unexpected repeat of exhausted Gemini model"};
-  return {ok:true,json:async()=>({
-    candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-cached-quota-fallback"}'}]}}],
-    usageMetadata:{promptTokenCount:8,candidatesTokenCount:5}
-  })};
-};
-const cachedQuotaDraft = await writerProviders.generateJson("reuse only a Gemini model that still has quota");
-assert.equal(cachedQuotaDraft.provider,"gemini");
-assert.equal(cachedQuotaDraft.model,"gemini-quota-fallback-two-test");
-assert.deepEqual(cachedQuotaDraft.value,{writer:"gemini-cached-quota-fallback"});
-assert.deepEqual(geminiRepeatModelsCalled,["gemini-quota-fallback-two-test"]);
+const quotaFallbackDraft = await writerProviders.generateJson("fall back after shared Gemini project quota is exhausted");
+assert.equal(quotaFallbackDraft.provider,"groq");
+assert.deepEqual(quotaFallbackDraft.value,{writer:"groq-after-gemini-quota"});
+assert.equal(quotaFallbackDraft.requests,2);
+assert.deepEqual(geminiQuotaModelsCalled,["gemini-quota-primary-test"]);
+delete process.env.GROQ_API_KEY;
 
 delete process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS;
 delete process.env.PUBLISHER_V3_GEMINI_MODEL;
