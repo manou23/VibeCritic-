@@ -272,7 +272,9 @@ assert.equal(geminiWriterCalls,1);
 const geminiRetry = await writerProviders.generateJson("rewrite the review",{skipProviderId:"gemini"});
 assert.equal(geminiRetry.provider,"gemini");
 assert.equal(geminiWriterCalls,2);
-await assert.rejects(writerProviders.generateJson("third Gemini draft",{skipProviderId:"gemini"}),/per-run request limit reached/);
+const thirdGeminiDraft = await writerProviders.generateJson("third Gemini draft",{skipProviderId:"gemini"});
+assert.equal(thirdGeminiDraft.provider,"gemini");
+await assert.rejects(writerProviders.generateJson("fourth Gemini draft",{skipProviderId:"gemini"}),/per-run request limit reached/);
 
 // When Gemini fails, OpenAI is the fallback writer.
 globalThis.__vibecriticGeminiCalls = 0;
@@ -321,7 +323,31 @@ assert.equal(recoveredDraft.provider,"gemini");
 assert.deepEqual(recoveredDraft.value,{writer:"gemini-recovered"});
 assert.equal(recoveredDraft.requests,2);
 assert.equal(transientGeminiCalls,2);
+
+// If Gemini 3.8 remains unavailable, switch to the configured Gemini Flash-Lite fallback.
+globalThis.__vibecriticGeminiCalls = 0;
+globalThis.__vibecriticOpenaiCalls = 0;
+process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS = "0";
+process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL = "gemini-3.5-flash-lite";
+const geminiModelsCalled = [];
+globalThis.fetch = async (url) => {
+  const match = String(url).match(/models\\/([^:]+):generateContent/);
+  const model = match?.[1] || "";
+  geminiModelsCalled.push(model);
+  if (model === "gemini-3.8-flash") return {ok:false,status:503,text:async()=>"temporarily unavailable"};
+  if (model === "gemini-3.5-flash-lite") return {ok:true,json:async()=>({
+    candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-fallback-model"}'}]}}],
+    usageMetadata:{promptTokenCount:8,candidatesTokenCount:5}
+  })};
+  throw new Error("Unexpected Gemini model: "+model);
+};
+const fallbackModelDraft = await writerProviders.generateJson("use Gemini model fallback");
+assert.equal(fallbackModelDraft.provider,"gemini");
+assert.equal(fallbackModelDraft.model,"gemini-3.5-flash-lite");
+assert.deepEqual(fallbackModelDraft.value,{writer:"gemini-fallback-model"});
+assert.deepEqual(geminiModelsCalled,["gemini-3.8-flash","gemini-3.8-flash","gemini-3.5-flash-lite"]);
 delete process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS;
+delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL;
 
 // If neither provider is configured, generation fails explicitly rather than pretending success.
 process.env.GEMINI_API_KEY = "";
