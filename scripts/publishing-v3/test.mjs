@@ -72,10 +72,10 @@ const oversizedEvidence = {
   ]
 };
 const compactedEvidence = compactEvidenceForPrompt(oversizedEvidence);
-assert.ok(JSON.stringify(compactedEvidence).length < 22000);
+assert.ok(JSON.stringify(compactedEvidence).length < 14000);
 assert.equal(compactedEvidence.sources.filter(source=>source.kind==="independent-review").length,3);
-assert.ok(compactedEvidence.sources.filter(source=>source.kind==="independent-review").every(source=>source.extract.length===2200));
-assert.equal(compactedEvidence.overview.length,1500);
+assert.ok(compactedEvidence.sources.filter(source=>source.kind==="independent-review").every(source=>source.extract.length===1100));
+assert.equal(compactedEvidence.overview.length,800);
 assert.equal(compactedEvidence.researchSummary.fetchDiagnostics,undefined);
 assert.equal(compactedEvidence.sources.length,6);
 assert.equal(compactedEvidence.fetchDiagnostics,undefined);
