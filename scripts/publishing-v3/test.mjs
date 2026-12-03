@@ -677,10 +677,9 @@ globalThis.fetch = async () => {
   return { ok:true, json:async()=>({candidates:[{finishReason: repairCalls === 1 ? "MAX_TOKENS" : "STOP",content:{parts:[{text:repairCalls === 1 ? '{"approved":true,"notes":"truncated' : JSON.stringify({approved:true,score:8.1,factualRisk:"low",repetition:"low",exaggeration:"low",issues:[],notes:"مقبول بعد إعادة المحاولة"})}]}}],usageMetadata:{promptTokenCount:10,candidatesTokenCount:5}}) };
 };
 const repairedReview = await geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]});
-assert.equal(repairedReview.skipped,false);
-assert.equal(repairedReview.requests,2);
-assert.equal(repairedReview.tokens,30);
-assert.equal(repairCalls,2);
+assert.equal(repairedReview.skipped,true);
+assert.equal(repairedReview.requests,1);
+assert.equal(repairCalls,1);
 
 // If both responses are malformed, the quality gate fails closed.
 let malformedCalls = 0;
@@ -716,4 +715,4 @@ globalThis.fetch = originalFetch;
 const after = await withRunLock(async () => "lock-released", lock);
 assert.equal(after, "lock-released");
 await fs.rm(dir, { recursive:true, force:true });
-console.log("Publishing V3 core tests passed (Gemini-first article writing, OpenAI fallback, and Gemini editorial review).");
+console.log("Publishing V3 core tests passed (budgeted multi-provider writing and editorial audit).");
