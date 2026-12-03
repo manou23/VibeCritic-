@@ -448,7 +448,7 @@ assert.equal(allDownFallbackDraft.requests,4);
 delete process.env.PUBLISHER_V3_GEMINI_MODEL;
 delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
 
-// A temporary Gemini 503 is retried once before any provider fallback.
+// A temporary Gemini 503 gets one bounded fallback-model attempt, without retrying the same model.
 process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-transient-primary-test";
 process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-transient-fallback-test";
 globalThis.__vibecriticGeminiCalls = 0;
@@ -496,7 +496,7 @@ const fallbackModelDraft = await writerProviders.generateJson("use Gemini model 
 assert.equal(fallbackModelDraft.provider,"gemini");
 assert.equal(fallbackModelDraft.model,"gemini-capacity-fallback-two-test");
 assert.deepEqual(fallbackModelDraft.value,{writer:"gemini-fallback-model"});
-assert.deepEqual(geminiModelsCalled,["gemini-capacity-primary-test","gemini-capacity-primary-test","gemini-capacity-fallback-one-test","gemini-capacity-fallback-two-test"]);
+assert.deepEqual(geminiModelsCalled,["gemini-capacity-primary-test","gemini-capacity-fallback-one-test","gemini-capacity-fallback-two-test"]);
 
 // A per-model daily quota (HTTP 429) must skip the exhausted model and try
 // the configured Gemini fallbacks before OpenAI.
