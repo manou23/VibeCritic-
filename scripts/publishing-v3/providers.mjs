@@ -225,7 +225,6 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
         const isCapacityError = error => /gemini HTTP 503\b/.test(String(error?.message||error));
         const isQuotaError = error => /gemini HTTP 429\b/.test(String(error?.message||error));
         const canFailOver = error => isCapacityError(error) || isQuotaError(error);
-        const retryDelay = Math.max(0,Number(env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS ?? 5000)||0);
         const fallbackModels = String(
           env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS ||
           env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL ||
@@ -238,7 +237,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
         for (const model of modelQueue) {
           const modelProvider = {...provider,model};
           const isPrimary = model === provider.model;
-          const maxAttempts = isPrimary ? 2 : 1;
+          const maxAttempts = 1;
           let modelSucceeded = false;
           for (let attempt=1;attempt<=maxAttempts;attempt++) {
             const callsUsed = Number(globalThis.__vibecriticGeminiCalls || 0);
@@ -263,9 +262,6 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
               if (isQuotaError(error) || (isCapacityError(error) && (!isPrimary || attempt === maxAttempts))) {
                 unavailableGeminiModels.set(model,message);
                 break;
-              }
-              if (isCapacityError(error) && attempt < maxAttempts && retryDelay) {
-                await new Promise(resolve=>setTimeout(resolve,retryDelay));
               }
             }
           }
@@ -294,7 +290,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
       const {response: providerResponse,...publicResult} = result;
       return { ...publicResult, requests:requests + providerRequests, tokens:tokens + result.tokens };
     } catch (error) {
-      requests += Math.max(1,providerRequests);
+      requests += providerRequests;
       tokens += Number(error?.tokens)||0;
       const message = String(error?.message||error);
       if (/HTTP (?:401|402|403|404|408|413|429|5\d\d)|quota|rate limit|budget exhausted|temporarily unavailable/i.test(message)) blockProvider(provider);
@@ -302,5 +298,8 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
       if (providerId && !fallbackOnProviderFailure) break;
     }
   }
-  throw new Error("All configured writing providers failed (available: " + providers.map(provider=>provider.id).join(", ") + "): " + failures.join(" | "));
+  const failure = new Error("All configured writing providers failed (available: " + providers.map(provider=>provider.id).join(", ") + "): " + failures.join(" | "));
+  failure.requests = requests;
+  failure.tokens = tokens;
+  throw failure;
 }
