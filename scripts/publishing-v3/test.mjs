@@ -348,16 +348,17 @@ assert.deepEqual(recoveredDraft.value,{writer:"gemini-recovered"});
 assert.equal(recoveredDraft.requests,2);
 assert.equal(transientGeminiCalls,2);
 
-// If Gemini 3.8 remains unavailable, switch to the configured Gemini Flash-Lite fallback.
+// If Gemini 3.8 is overloaded, use the documented Gemini 3.6 Flash fallback,
+// then Gemini 3.5 Flash-Lite if the first fallback is also unavailable.
 globalThis.__vibecriticGeminiCalls = 0;
 globalThis.__vibecriticOpenaiCalls = 0;
 process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS = "0";
-process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL = "gemini-3.5-flash-lite";
+process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-3.6-flash,gemini-3.5-flash-lite";
 const geminiModelsCalled = [];
 globalThis.fetch = async (url) => {
   const model = String(url).split("/models/")[1]?.split(":")[0] || "";
   geminiModelsCalled.push(model);
-  if (model === "gemini-3.8-flash") return {ok:false,status:503,text:async()=>"temporarily unavailable"};
+  if (model === "gemini-3.8-flash" || model === "gemini-3.6-flash") return {ok:false,status:503,text:async()=>"temporarily unavailable"};
   if (model === "gemini-3.5-flash-lite") return {ok:true,json:async()=>({
     candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-fallback-model"}'}]}}],
     usageMetadata:{promptTokenCount:8,candidatesTokenCount:5}
@@ -368,9 +369,9 @@ const fallbackModelDraft = await writerProviders.generateJson("use Gemini model 
 assert.equal(fallbackModelDraft.provider,"gemini");
 assert.equal(fallbackModelDraft.model,"gemini-3.5-flash-lite");
 assert.deepEqual(fallbackModelDraft.value,{writer:"gemini-fallback-model"});
-assert.deepEqual(geminiModelsCalled,["gemini-3.8-flash","gemini-3.8-flash","gemini-3.5-flash-lite"]);
+assert.deepEqual(geminiModelsCalled,["gemini-3.8-flash","gemini-3.8-flash","gemini-3.6-flash","gemini-3.5-flash-lite"]);
 delete process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS;
-delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL;
+delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
 
 // If neither provider is configured, generation fails explicitly rather than pretending success.
 process.env.GEMINI_API_KEY = "";
