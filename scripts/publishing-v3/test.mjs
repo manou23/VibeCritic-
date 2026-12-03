@@ -388,6 +388,43 @@ assert.equal(fallbackDraft.tokens,17);
 assert.equal(fallbackDraft.requests,4);
 assert.equal(fallbackOpenAICalls,1);
 
+// When every Gemini model is temporarily unavailable, the configured OpenAI writer
+// must be attempted after the complete Gemini model chain is exhausted.
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-all-down-primary-test";
+process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-all-down-fallback-one-test,gemini-all-down-fallback-two-test";
+process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS = "0";
+globalThis.__vibecriticGeminiCalls = 0;
+globalThis.__vibecriticOpenaiCalls = 0;
+const allDownGeminiModels = [];
+let allDownOpenAICalls = 0;
+globalThis.fetch = async (url) => {
+  if (String(url).includes("generativelanguage.googleapis.com")) {
+    const model = String(url).split("/models/")[1]?.split(":")[0] || "";
+    allDownGeminiModels.push(model);
+    return {ok:false,status:503,text:async()=>"temporarily unavailable"};
+  }
+  assert.equal(url,"https://api.openai.com/v1/responses");
+  allDownOpenAICalls++;
+  return {ok:true,json:async()=>({
+    status:"completed",
+    output:[{type:"message",content:[{type:"output_text",text:'{"writer":"openai-after-all-gemini-503"}'}]}],
+    usage:{input_tokens:11,output_tokens:9,total_tokens:20}
+  })};
+};
+const allDownFallbackDraft = await writerProviders.generateJson("fallback after all Gemini models return 503");
+assert.equal(allDownFallbackDraft.provider,"openai");
+assert.deepEqual(allDownFallbackDraft.value,{writer:"openai-after-all-gemini-503"});
+assert.deepEqual(allDownGeminiModels,[
+  "gemini-all-down-primary-test",
+  "gemini-all-down-primary-test",
+  "gemini-all-down-fallback-one-test",
+  "gemini-all-down-fallback-two-test"
+]);
+assert.equal(allDownOpenAICalls,1);
+assert.equal(allDownFallbackDraft.requests,5);
+delete process.env.PUBLISHER_V3_GEMINI_MODEL;
+delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
+
 // A temporary Gemini 503 is retried once before any provider fallback.
 process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-transient-primary-test";
 process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "gemini-transient-fallback-test";
