@@ -169,6 +169,7 @@ async function runEditorialTeamRound(article, evidence, authorProviderId) {
     .map(item => ({
       provider:item.value.provider,
       model:item.value.model,
+      role:item.value.role || "",
       review:item.value.review
     }));
   if (!reviews.length) {
@@ -270,6 +271,7 @@ export async function writeArticle(evidence) {
         team:finalRound.reviews.map(item=>({
           provider:item.provider,
           model:item.model,
+          role:item.role,
           review:item.review
         })),
         unavailableProviders:finalRound.unavailable
