@@ -18,20 +18,24 @@ try {
   assert.deepEqual(availableProviders().map(p=>p.id),["openai","gemini"]);
 
   let calls=[];
+  let geminiAttempts=0;
   globalThis.__vibecriticOpenAICalls=0;
   globalThis.__vibecriticGeminiCalls=0;
   globalThis.fetch=async (url,options) => {
     calls.push(String(url));
     if (String(url).includes("api.openai.com")) return new Response('{"error":{"code":"rate_limit_exceeded"}}',{status:429});
+    geminiAttempts++;
+    if (geminiAttempts===1) return new Response('{"error":{"message":"temporary overload"}}',{status:503});
     return geminiSuccess.clone();
   };
   const fallback=await generateJson("اختبار");
   assert.equal(fallback.provider,"gemini");
   assert.equal(fallback.fallbackUsed,true);
   assert.equal(fallback.value.headline,"اختبار");
-  assert.equal(calls.length,2);
+  assert.equal(calls.length,3,"Gemini should retry one transient 503 within its two-call budget");
   assert.match(calls[0],/api.openai.com/);
   assert.match(calls[1],/generativelanguage.googleapis.com/);
+  assert.match(calls[2],/generativelanguage.googleapis.com/);
 
   globalThis.__vibecriticOpenAICalls=0;
   globalThis.__vibecriticGeminiCalls=0;
@@ -43,7 +47,7 @@ try {
   await assert.rejects(()=>generateJson("اختبار"),/openai HTTP 401/);
   assert.equal(calls.length,1,"authentication errors must not silently switch providers");
 
-  console.log("V3 OpenAI 429 -> Gemini fallback tests passed.");
+  console.log("V3 OpenAI 429 -> Gemini fallback and transient 503 retry tests passed.");
 } finally {
   globalThis.fetch=originalFetch;
 }
