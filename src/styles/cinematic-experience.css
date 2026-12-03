@@ -390,3 +390,50 @@ html.vc-motion-ready [data-vc-reveal][data-vc-delay="3"]{transition-delay:.36s}
  .vc-cinema-media img{transform:none!important;transition:none!important}
  .vc-overline,.vc-cinema-type,.vc-cinema-title,.vc-cinema-summary,.vc-cinema-actions,.vc-cinema-controls,.vc-cinema-aside{animation:none!important}
 }
+
+
+/* V3 SIGNATURE LANGUAGE — a recognizable editorial device, not decorative noise. */
+.vc-signal-band{
+ position:relative;isolation:isolate;overflow:hidden;display:grid;
+ grid-template-columns:minmax(90px,.28fr) minmax(0,1fr) minmax(120px,.3fr);
+ align-items:center;gap:clamp(18px,4vw,64px);
+ width:min(1440px,calc(100% - 80px));min-height:238px;margin:42px auto 0;
+ padding:34px clamp(20px,4vw,58px) 58px;
+ border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22);
+ background:linear-gradient(105deg,rgba(183,154,255,.09),transparent 42%,rgba(237,183,255,.055));
+}
+.vc-signal-band:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 16% 50%,rgba(183,154,255,.16),transparent 34%),linear-gradient(90deg,transparent,rgba(255,255,255,.025),transparent)}
+.vc-signal-mark{font-size:clamp(58px,8vw,112px);font-weight:1000;line-height:.8;letter-spacing:-.12em;color:transparent;-webkit-text-stroke:1px rgba(210,190,255,.65);transform:rotate(-8deg);text-shadow:0 0 45px rgba(183,154,255,.12)}
+.vc-signal-mark span{color:#d5bdff;-webkit-text-stroke:0;font-size:.55em;vertical-align:top;margin-inline:4px}
+.vc-signal-copy{max-width:760px}
+.vc-signal-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:9px;letter-spacing:3px;color:#cbb5ff}
+.vc-signal-eyebrow:before{content:"";width:24px;height:1px;background:#cbb5ff}
+.vc-signal-copy p{margin:15px 0 0;font-size:clamp(20px,2.65vw,36px);font-weight:850;line-height:1.65;letter-spacing:-.8px;color:#f5f0fc}
+.vc-signal-copy p em{font-style:normal;color:#bda2ff}
+.vc-signal-orbit{position:relative;justify-self:end;width:116px;aspect-ratio:1;border:1px solid rgba(204,181,255,.38);border-radius:50%;display:grid;place-items:center;transform:rotate(-22deg)}
+.vc-signal-orbit:before,.vc-signal-orbit:after{content:"";position:absolute;inset:12px;border:1px dashed rgba(204,181,255,.32);border-radius:50%}
+.vc-signal-orbit:after{inset:27px;border-style:solid;opacity:.7}
+.vc-signal-orbit i{position:absolute;width:7px;height:7px;border-radius:50%;background:#d7c1ff;box-shadow:0 0 16px #c4a8ff}
+.vc-signal-orbit i:nth-child(1){top:-3px;left:50%}
+.vc-signal-orbit i:nth-child(2){right:8px;bottom:18px;width:5px;height:5px}
+.vc-signal-orbit i:nth-child(3){left:13px;bottom:22px;width:4px;height:4px}
+.vc-signal-orbit b{font-size:28px;font-weight:900;color:#e5d7ff;transform:rotate(22deg)}
+.vc-signal-ticker{position:absolute;left:0;right:0;bottom:0;height:31px;overflow:hidden;border-top:1px solid rgba(255,255,255,.09);background:rgba(5,5,9,.38)}
+.vc-signal-track{display:flex;align-items:center;justify-content:space-around;gap:32px;width:max-content;min-width:200%;height:100%;animation:vc-signal-marquee 34s linear infinite}
+.vc-signal-track span{font-size:8px;letter-spacing:3px;color:#aaa0bb;white-space:nowrap}
+.vc-signal-track b{font-size:10px;color:#bda2ff;font-weight:400}
+@keyframes vc-signal-marquee{to{transform:translateX(50%)}}
+.vc-signal-band:hover .vc-signal-track{animation-play-state:paused}
+.vc-signal-band:hover .vc-signal-orbit{animation:vc-signal-turn 12s linear infinite}
+@keyframes vc-signal-turn{to{transform:rotate(338deg)}}
+@media(max-width:760px){
+ .vc-signal-band{width:calc(100% - 36px);min-height:210px;margin-top:30px;padding:25px 17px 54px;grid-template-columns:58px minmax(0,1fr);gap:15px}
+ .vc-signal-mark{font-size:56px}
+ .vc-signal-copy p{font-size:clamp(17px,4.7vw,23px);line-height:1.75;letter-spacing:-.4px}
+ .vc-signal-eyebrow{font-size:7px;letter-spacing:1.8px}
+ .vc-signal-orbit{position:absolute;right:14px;top:12px;width:38px;opacity:.55}
+ .vc-signal-orbit:before,.vc-signal-orbit:after,.vc-signal-orbit i{display:none}
+ .vc-signal-orbit b{font-size:14px}
+ .vc-signal-track{gap:24px;min-width:300%}
+}
+@media(prefers-reduced-motion:reduce){.vc-signal-track{animation:none}.vc-signal-band:hover .vc-signal-orbit{animation:none}}
