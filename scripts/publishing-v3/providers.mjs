@@ -154,7 +154,7 @@ async function generateWithGroq(prompt,provider,maxTokens) {
 }
 async function generateWithCloudflareWorkersAI(prompt,provider,maxTokens) {
   const account=String(env.CF_AI_GATEWAY_ACCOUNT_ID||"").trim();
-  const response=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(account)+"/ai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.CF_WORKERS_AI_API_TOKEN},body:JSON.stringify({model:provider.model,temperature:.35,max_tokens:Math.min(maxTokens,10000),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(120000)});
+  const response=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(account)+"/ai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.CF_WORKERS_AI_API_TOKEN},body:JSON.stringify({model:provider.model,temperature:.35,max_tokens:Math.min(maxTokens,3000),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(120000)});
   if(!response.ok)throw new Error("cloudflare-workers-ai HTTP "+response.status+": "+(await response.text()).slice(0,500));
   const data=await response.json();let raw=data.choices?.[0]?.message?.content;
   if(Array.isArray(raw))raw=raw.map(part=>part.text||"").join("");
@@ -164,7 +164,7 @@ async function generateWithCloudflareWorkersAI(prompt,provider,maxTokens) {
 async function generateWithOpenRouter(prompt,provider,maxTokens) {
   const quota=await refreshOpenRouterQuota();
   if(!quota?.available)throw new Error("openrouter free quota unavailable; "+(quota?.reason||("remaining requests "+(quota?.remaining??"unknown"))));
-  const response=await fetch("https://openrouter.ai/api/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.OPENROUTER_API_KEY,"HTTP-Referer":"https://vibecritic.pages.dev/","X-Title":"VibeCritic"},body:JSON.stringify({model:provider.model,temperature:.3,max_tokens:Math.min(maxTokens,10000),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(45000)});
+  const response=await fetch("https://openrouter.ai/api/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.OPENROUTER_API_KEY,"HTTP-Referer":"https://vibecritic.pages.dev/","X-Title":"VibeCritic"},body:JSON.stringify({model:provider.model,temperature:.3,max_tokens:Math.min(maxTokens,3000),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(45000)});
   if(!response.ok)throw new Error("openrouter HTTP "+response.status+": "+(await response.text()).slice(0,500));
   const data=await response.json();let raw=data.choices?.[0]?.message?.content;
   if(Array.isArray(raw))raw=raw.map(part=>part.text||"").join("");
