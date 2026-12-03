@@ -125,14 +125,30 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
   let requests = 0;
   let tokens = 0;
   for (const provider of candidates) {
+    let providerRequests = 0;
     try {
       reserveCall(provider);
-      const result = provider.id === "gemini"
-        ? await generateWithGemini(prompt,provider,maxTokens)
-        : await generateWithOpenAI(prompt,provider,maxTokens);
-      return { ...result, requests:requests + result.requests, tokens:tokens + result.tokens };
+      providerRequests += 1;
+      let result;
+      if (provider.id === "gemini") {
+        try {
+          result = await generateWithGemini(prompt,provider,maxTokens);
+        } catch (error) {
+          // Gemini 503 is a temporary capacity response, not a bad key or model.
+          // Retry once before falling back; the per-run provider cap remains enforced.
+          if (!/gemini HTTP 503\\b/.test(String(error?.message||error))) throw error;
+          const retryDelay = Math.max(0,Number(env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS ?? 5000)||0);
+          if (retryDelay) await new Promise(resolve=>setTimeout(resolve,retryDelay));
+          reserveCall(provider);
+          providerRequests += 1;
+          result = await generateWithGemini(prompt,provider,maxTokens);
+        }
+      } else {
+        result = await generateWithOpenAI(prompt,provider,maxTokens);
+      }
+      return { ...result, requests:requests + providerRequests, tokens:tokens + result.tokens };
     } catch (error) {
-      requests += 1;
+      requests += Math.max(1,providerRequests);
       tokens += Number(error?.tokens)||0;
       failures.push(provider.id + ": " + String(error?.message||error));
       if (requestedId) break;
