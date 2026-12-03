@@ -64,7 +64,7 @@ export async function reviewArticle(article, evidence, { providerId } = {}) {
   // Team mode uses the requested provider explicitly so a model never reviews its own draft.
   // The legacy no-option path below remains available for queued historical articles.
   if (providerId) {
-    const generated = await generateJson(prompt, { providerId, maxTokens:2400 });
+    const generated = await generateJson(prompt, { providerId, maxTokens:2400, retryGeminiTransient:false });
     const review = generated.value;
     try {
       validateReview(review);
