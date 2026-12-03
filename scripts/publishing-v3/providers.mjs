@@ -105,7 +105,7 @@ async function callProvider(prompt, provider, maxOutputTokens) {
   return requestGemini(prompt, provider, maxOutputTokens);
 }
 
-export async function generateJson(prompt, { providerId, skipProviderId, maxTokens = 10000 } = {}) {
+export async function generateJson(prompt, { providerId, skipProviderId, maxTokens = 10000, retryGeminiTransient = true } = {}) {
   // Keep the historical retry contract: skipProviderId is advisory metadata,
   // not a hard exclusion. Provider order remains OpenAI first, Gemini second.
   const candidates = availableProviders().filter(provider => !providerId || provider.id === providerId);
@@ -133,7 +133,8 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
         lastError = error;
         // Gemini can itself return temporary 503/429 overload responses. Retry
         // it once within the existing per-run Gemini request budget.
-        const canRetryGemini = provider.id === "gemini" &&
+        const canRetryGemini = retryGeminiTransient &&
+          provider.id === "gemini" &&
           geminiRetries < 1 &&
           transientError(error) &&
           Number(globalThis.__vibecriticGeminiCalls || 0) < GEMINI_MAX_CALLS_PER_RUN;
