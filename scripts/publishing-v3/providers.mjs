@@ -2,6 +2,9 @@ import { parseJsonResponse } from "../review-json.mjs";
 
 const env = process.env;
 const MAX_CALLS_PER_PROVIDER_PER_RUN = 5;
+// Remember quota/capacity failures for this workflow process so later quality
+// retries never waste the same exhausted Gemini model quota again.
+const unavailableGeminiModels = new Map();
 const GEMINI_MAX_OUTPUT_TOKENS = 10000;
 const OPENAI_MAX_OUTPUT_TOKENS = 10000;
 
@@ -137,50 +140,49 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
       providerRequests += 1;
       let result;
       if (provider.id === "gemini") {
-        const isCapacityError = error => /gemini HTTP 503\b/.test(String(error?.message||error));
-        const isQuotaError = error => /gemini HTTP 429\b/.test(String(error?.message||error));
-        const canUseFallbackModel = error => isCapacityError(error) || isQuotaError(error);
+        const isCapacityError = error => /gemini HTTP 503\\b/.test(String(error?.message||error));
+        const isQuotaError = error => /gemini HTTP 429\\b/.test(String(error?.message||error));
+        const canFailOver = error => isCapacityError(error) || isQuotaError(error);
         const retryDelay = Math.max(0,Number(env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS ?? 5000)||0);
         const fallbackModels = String(
           env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS ||
           env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL ||
           "gemini-3.6-flash,gemini-3.5-flash-lite"
-        ).split(",").map(model=>model.trim()).filter(model=>model && model !== provider.model);
-        let fallbackError = null;
-        try {
-          result = await generateWithGemini(prompt,provider,maxTokens);
-        } catch (firstError) {
-          if (isCapacityError(firstError)) {
-            if (retryDelay) await new Promise(resolve=>setTimeout(resolve,retryDelay));
+        ).split(",").map(model=>model.trim()).filter((model,index,all)=>model && model !== provider.model && all.indexOf(model)===index);
+        const modelQueue = [provider.model,...fallbackModels].filter(model=>!unavailableGeminiModels.has(model));
+        let lastModelError = null;
+        for (const model of modelQueue) {
+          const modelProvider = {...provider,model};
+          const isPrimary = model === provider.model;
+          const maxAttempts = isPrimary ? 2 : 1;
+          let modelSucceeded = false;
+          for (let attempt=1;attempt<=maxAttempts;attempt++) {
             reserveCall(provider);
             providerRequests += 1;
             try {
-              result = await generateWithGemini(prompt,provider,maxTokens);
-            } catch (secondError) {
-              if (!canUseFallbackModel(secondError)) throw secondError;
-              fallbackError = secondError;
-            }
-          } else if (isQuotaError(firstError)) {
-            // Daily/per-model quota is exhausted: skip retrying this model and move
-            // directly through the configured Gemini fallback models.
-            fallbackError = firstError;
-          } else {
-            throw firstError;
-          }
-          if (!result) {
-            for (const fallbackModel of fallbackModels) {
-              try {
-                reserveCall(provider);
-                providerRequests += 1;
-                result = await generateWithGemini(prompt,{...provider,model:fallbackModel},maxTokens);
+              result = await generateWithGemini(prompt,modelProvider,maxTokens);
+              modelSucceeded = true;
+              break;
+            } catch (error) {
+              lastModelError = error;
+              if (!canFailOver(error)) throw error;
+              // A quota response is model-specific and should not be retried.
+              // A primary 503 gets one retry; repeated 503s are skipped for the
+              // remainder of this workflow run just like an exhausted model.
+              if (isQuotaError(error) || (isCapacityError(error) && (!isPrimary || attempt === maxAttempts))) {
+                unavailableGeminiModels.set(model,String(error?.message||error));
                 break;
-              } catch (error) {
-                fallbackError = error;
-                if (!canUseFallbackModel(error)) throw error;
+              }
+              if (isCapacityError(error) && attempt < maxAttempts && retryDelay) {
+                await new Promise(resolve=>setTimeout(resolve,retryDelay));
               }
             }
           }
-          if (!result) throw fallbackError || firstError;
+          if (modelSucceeded) break;
+        }
+        if (!result) {
+          const unavailable = [...unavailableGeminiModels.keys()].join(", ");
+          throw lastModelError || new Error("All configured Gemini models are unavailable for this run: " + unavailable);
         }
       } else {
         result = await generateWithOpenAI(prompt,provider,maxTokens);
