@@ -275,6 +275,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
         const modelFailures = [];
         let lastModelError = null;
         let requestLimitReached = false;
+        let quotaExhausted = false;
         for (const model of modelQueue) {
           const modelProvider = {...provider,model};
           const isPrimary = model === provider.model;
@@ -300,14 +301,22 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
               if (!canFailOver(error)) throw error;
               // Quota failures are not retried. Capacity failures get one retry
               // only on the primary model; every failed model is remembered.
-              if (isQuotaError(error) || (isCapacityError(error) && (!isPrimary || attempt === maxAttempts))) {
+              if (isQuotaError(error)) {
+                unavailableGeminiModels.set(model,message);
+                // Gemini models under one API key commonly share project quota.
+                // A 429 is therefore a provider-level stop, not a reason to burn
+                // more requests against sibling models in the same project.
+                quotaExhausted = true;
+                break;
+              }
+              if (isCapacityError(error) && (!isPrimary || attempt === maxAttempts)) {
                 unavailableGeminiModels.set(model,message);
                 break;
               }
             }
           }
           if (modelSucceeded) break;
-          if (requestLimitReached) break;
+          if (requestLimitReached || quotaExhausted) break;
         }
         if (!result) {
           const unavailable = [...unavailableGeminiModels.keys()].join(", ");
