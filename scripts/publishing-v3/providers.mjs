@@ -116,8 +116,10 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
   // Quality retries stay with the provider that wrote the first draft. Initial attempts
   // use Gemini first and fall back to OpenAI only when Gemini is unavailable or fails.
   const requestedId = providerId || skipProviderId;
+  // Keep the original writer first for quality retries, but never block the
+  // configured fallback when that provider is unavailable or its run budget is spent.
   const candidates = requestedId
-    ? providers.filter(provider=>provider.id === requestedId)
+    ? [...providers.filter(provider=>provider.id === requestedId), ...providers.filter(provider=>provider.id !== requestedId)]
     : providers;
   if (!candidates.length) throw new Error("Requested writing provider is not available: " + requestedId);
 
