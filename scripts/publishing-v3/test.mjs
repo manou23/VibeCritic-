@@ -149,6 +149,33 @@ const criticalSources = [
 ];
 const article = { title:"x", sourceId:"game:42", type:"game", body, verdict:"حكم نقدي", pros:["a","b","c"], cons:["a","b"], scores:{story:7,visuals:7,sound:7,pacing:7}, score:7, sources:[...evidence.sources,...criticalSources], youtubeVideoId:"AbCdEfGhI_1", youtubeVideoTitle:"Official Test Trailer" };
 assert.ok(validateArticle(article).words >= 650);
+
+// A scored review can pass below 650 words when it is structurally complete;
+// editorial depth and evidence review, not a word-count threshold, decide acceptance.
+const conciseReviewBody = [
+  "## قراءة نقدية للسرد والبناء\n\nيقدم IGN وGameSpot قراءتين مستقلتين تساعدان على فهم اختيارات العمل. " +
+    Array.from({length:18},(_,i)=>`يشرح هذا التحليل النقطة النقدية رقم ${i+1} وأثرها في البناء العام دون تكرار.`).join(" "),
+  "## العناصر الفنية وأثرها\n\n" +
+    Array.from({length:18},(_,i)=>`يربط التحليل الفني رقم ${i+1} بين القرار الإبداعي وأثره الملموس في التجربة.`).join(" "),
+  "## لمن يناسب العمل؟\n\n" +
+    Array.from({length:18},(_,i)=>`توضح التوصية رقم ${i+1} الجمهور الأنسب وحدود الاختيار وأسبابه بصورة مباشرة.`).join(" ")
+].join("\n\n");
+const conciseReviewEvidence = {
+  ...evidence,
+  reviewReadiness:"review",
+  sources:[...evidence.sources,...criticalSources],
+  youtubeVideoId:"AbCdEfGhI_1",
+  youtubeVideoTitle:"Official Test Trailer"
+};
+const conciseReview = assemble({
+  ...article,
+  body:conciseReviewBody,
+  summary:"تقدم هذه المراجعة قراءة نقدية مستقلة تشرح أبرز اختيارات العمل الفنية والسردية، وتقارن بين آراء مصادر نقدية موثوقة، وتوضح الجمهور الذي قد يجد فيه قيمة فعلية.",
+  verdict:"يستحق العمل اهتمام الجمهور الذي يبحث عن تجربة تحمل اختيارات فنية واضحة، لكن القرار يعتمد على مدى تقبل القارئ لهذه الاختيارات. تستند هذه الخلاصة إلى تحليل المصادر النقدية ولا تدعي تجربة شخصية مباشرة."
+},conciseReviewEvidence);
+assert.ok(conciseReview.quality.words < 650);
+assert.equal(conciseReview.article.reviewMode,"review");
+assert.match(buildPrompt(conciseReviewEvidence),/لا يوجد عدد كلمات مستهدف/);
 const targetedGameFeeds = buildReviewSearchFeeds("Dispatch","game");
 assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:ign.com")));
 assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:gamespot.com")));
