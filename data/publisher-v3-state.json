@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T10:36:46.713Z",
+  "updatedAt": "2026-12-03T10:40:44.748Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -8386,6 +8386,292 @@
       "sections": [],
       "article": null,
       "lastError": "All configured writing providers failed: gemini: gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | openai: openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 95827, Requested 21345. Please try again in 123h38m18.24s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "resumeStatus": "queued"
+    },
+    "game:667649": {
+      "key": "game:667649",
+      "type": "game",
+      "id": "667649",
+      "title": "Indika",
+      "item": {
+        "type": "game",
+        "id": "667649",
+        "name": "Indika",
+        "date": "2024-05-02",
+        "popularity": 474,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-03T10:40:33.296Z",
+      "updatedAt": "2026-12-03T10:40:37.110Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Indika",
+        "type": "game",
+        "collectedAt": "2026-12-03T10:40:37.109Z",
+        "sourceId": "game:667649",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/indika",
+        "overview": "- The game is set in alternative Russia of the 19th century. Gloomy and sinister, at the same time enchanting world. - Gameplay focuses on the story unusual for the genre. The tedious and confusing \"Russian-style\" tale, presented in an unexpected arthouse style. - Controlling two characters, you go on a difficult journey, solving either puzzles or psychological problems of the heroes. STORY A young nun, full of doubts and seditious thoughts, is expelled from the monastery, accused of obsession. She goes to the city, watching as a terrible shaggy creature walks on her heels. On the way, she meets a surprisingly devout fugitive convict, who convinces her to go with him to the holy elder, who is hiding a miraculous artifact, which should solve all her problems.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/indika",
+            "extract": "- The game is set in alternative Russia of the 19th century. Gloomy and sinister, at the same time enchanting world. - Gameplay focuses on the story unusual for the genre. The tedious and confusing \"Russian-style\" tale, presented in an unexpected arthouse style. - Controlling two characters, you go on a difficult journey, solving either puzzles or psychological problems of the heroes. STORY A young nun, full of doubts and seditious thoughts, is expelled from the monastery, accused of obsession. She goes to the city, watching as a terrible shaggy creature walks on her heels. On the way, she meets a surprisingly devout fugitive convict, who convinces her to go with him to the holy elder, who is hiding a miraculous artifact, which should solve all her problems.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Indika",
+            "extract": "Indika may refer to: Several ancient Greek works on ancient India, most notably Indica by Megasthenes. Indika (video game), an adventure video game developed by Odd-Meter == People == Indika Anuruddha, Sri Lankan politician Indika Bandaranayake (b. 1972), Sri Lankan politician Indika Basnayake (b. 1979), Sri Lankan cricketer Indika Batuwitarachchi (b. 1974), Sri Lankan cricketer Indika de Saram (b. 1972), Sri Lankan cricketer Indika Dissanayake (b. 1989), Sri Lankan weightlifter Indika Gallage (b. 1975), Sri Lankan cricketer Indika Gunawardena (1943–2015), Sri Lankan politician Indika Kankanange (b. 1974), Sri Lankan cricketer Indika Ruwanpura (b. 1980), Sri Lankan cricketer Damith Indika (b. 1984), Sri Lankan cricketer Iran Indika (b. 1989), Sri Lankan cricketer Nuwan Indika (b. 1985), Sri Lankan cricketer Wehella Kankanamge Indika, Sri Lankan politician == See also == Indica (disambiguation)",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Eurogamer",
+            "title": "Indika review - a dark, surreal, and devilishly playful drama",
+            "url": "https://www.eurogamer.net/indika-review",
+            "extract": "Indika, unhelpfully for a desperately devout Orthodox nun in early 19th Century Russia, is in communion with the Devil. Or maybe she just isn't as piously pure of thought as she'd like to believe. In the slippery, shifting world of Indika (I'm talking about developer Odd Meter's wonderfully confounding platform adventure now, not the character - brace yourself for some back-and-forth there), disorientating, uneasy ambiguity reigns over all. Which isn't to say Indika the game is afraid to commit; this is an astonishingly confident experience, so full of swagger and style, so fearless in its presentation and thematic reach, it's hard not to be immediately taken in. Indika opens very much as it means to go on, beginning not with a dreary pan across the snow-battered Russian landscape, but with a dreamy, expectation confounding interactive free-fall through an inverted world, brazenly presented in the style of a 16-bit arcade game and accompanied by a muffled, insistent cacophony of song. Then, as the miserable reality of Indika's convent snaps back into focus with a crash of metal on parquet and the first of many striking directorial decisions - here, the cutscene camera remains firmly fixed on Indika's wretched face as the world around her tilts and swirls - Odd Meter deals its next hand. Indika the character, as becomes immediately apparent when the game relinquishes control moments in and her idle animation takes over, is an extraordinary creation. Not only is she brought to life through a wonderfully nuanced vocal performance by Isabella Inchbald (the game's English translation is consistently strong and its voice cast superb), her complex, conflicting inner life is evident just from the way she moves. She's a twitching, restless ball of nervous energy; awkwardly shifting her weight from one foot to the other, eyes darting back and forth, occasionally chewing on her fingernails or wringing her hands. Right from the off, Indika feels like a contradiction, her earnest enthusiasm and ecclesiastical eagerness inexplicably at odds with her sisters' unwavering disdain. There's the whole 'in communion with the Devil' thing, of course - and he's a wonderful, amusingly sardonic presence throughout, sometimes narrating events, other times challenging Indika's virtue, and, increasingly, taking on the role of philosophical instigator as her world view expands. But even in the game's early moments, as it wryly funnels players through the interminable drudgery and tedium of Indika's life, the repetitive tasks, the glacial traipses through thick winter snow, something else feels off, and it's clear there's more to her character than mere demonic control. So it's a relief for all concerned when Indika is finally turfed out into the bleak Russian winter beyond the convent's gates, tasked with delivering a letter to a distant monastery and given firm instructions not to open it as she goes. And so begins an oddball journey across a world of ceaseless fog and endless snow that's one part grim realism, one part absurdist fairytale. And if Indika herself is an impressive creation, the world developer Odd Meter has crafted for her travels is perhaps even more so. It's a ceaselessly bleak landscape of shifting, swirling white where rural squalor and belching industrial nightmares - vast iron bridges, looming factories, even entire cities - are painted in varying shades of fading grey, swelling and subsiding through the interminable mist like a haunted dream. And appropriately, Indika never quite fits into this world around her - the fluttering, shapeless mass of her dark habit strikingly silhouetted against the harsh white landscape only speaking further of her peculiar isolation. But Indika the game is nothing if not wilfully unpredictable, deftly exploiting its audio-visual toolkit - those convincingly solid yet increasingly ephemeral environments, subtly defying the laws of physics, space, time, and scale; absurd camera angles gleefully underpinning the artifice of it all; a skittish soundscape churning between grinding industrial oppression and cratering abyssal silence - to create a deeply unnerving sense of dreamlike unreality. Yet for all the weirdness around her, Indika remains a grounding force, the eerily calm epicentre in a swelling circle of violence and degradation. And the game's coldly detached yet somehow still deeply human emotional authenticity only expands once the nun crosses paths with the handsome but damaged Ilya - an escaped convict who, serving an obvious thematic mirror to Indika, believes himself to be the embodiment of a miracle from god. That's where the game's real concerns begin to crystallise, its probingly philosophical conversations soon turning to questions of love, lust, oppression and revolution, faith, free will, guilt, sin, trauma, forgiveness, and even the nature of the soul. Indika's writer and director Dmitry Svetlow has called Russia's invasion of the Ukraine an \"insane crime\" perpetrated by an \"elderly, weak-minded dwarf\", and it's hard not to see at least some modern-day parallels as the now-Kazakhstan-based Moscow developer Odd Meter's tale of youth fleeing oppressive control unfolds. All of which probably sounds rather dour, but Indika's miraculous knife-edge balance also extends to its tone. Perhaps mercifully, Odd Meter's adventure turns out to be far more refined, far subtler than its self-consciously wacky pre-release trailers might have had you believe, but its clash of grim historical realism and flagrant absurdity is still frequently, surprisingly funny. Its parade of oddball characters, its parping, squeaking synthesiser flourishes, a wickedly sharp script, and the occasional fart joke simultaneously undercutting and accentuating the violence and horror prowling around its periphery. Where Indika's strengths and successes are less cut-and-dry are on a more fundamental level. Indika is a fiercely linear third-person platform puzzler and not, in purely mechanical terms at least, an obviously ambitious one. For most of its runtime, its mode of choice is one of enjoyable if unremarkable crate nudging and ledge clambering, and its puzzle design, while largely satisfying, never quite matches the confident invention seen elsewhere. It's hard not to suspect this is at least partly intentional, however; Odd Meter is clearly, acutely aware of video game conventions and knows precisely how to exploit them for its thematic and philosophical ends. It confidently deploys sudden swerves into 16-bit arcade territory, all chip-tune melodies and chunky pixels, when it reaches for warm-hearted nostalgia in a series of flashback sequences; there's a power-up tree (utterly pointless, as a loading screen message reminds us on more than one occasion) littered with words like \"grief\" and \"guilt\", nudging Indika ever onward in her path for benediction, while \"duties\" are fired out like video game objectives tallying points on a scoreboard perpetually overlaid in the corner of Indika's world. But as intentional as its unabashedly video game-y action may be (and, yes, it's hard to dismiss the endlessly amusing incongruity of a nun shimmying and shoving her way across the bleak Russian winter like Lara Croft in a wimple), it can be tough to reconcile its more obnoxious moments when you're, say, trapped in a slightly wearying trial-and-error pursuit sequence. Or stuck on an excessively elaborate lift-moving puzzle at a critical narrative juncture, or close to boiling point as you're knocked off a perch by a whirling carousel of fish for the umpteenth time. Which isn't to say there aren't flashes of genuine creative brilliance amid Indika's more familiar gameplay designs. Occasionally, for instance, as the cracks in Indika's pious shell begin to show, the world around her literally, viscerally rends in two, the fires of hell and the incessant babble of her demonic companion only abating when players follow a prompt to squeeze the controller and 'pray' - at which point normality is restored. And it's only by embracing both sides of her nature and switching between the world's two states that Indika's journey toward enlightenment, or whatever it might ultimately be, can continue. And the game's final stretch is an equally striking blend of form and function, its escalating narrative tensions leading to puzzles that stretch the boundaries of reality and possibility in strikingly inventive ways. And, honestly, I'm not sure Indika's curiously erratic gameplay pacing - its lurches from the sublime to the rather more mundane - doesn't ultimately work in its favour as it continues to weave its disquieting spell. It is, in the end, a mood piece, a shapeshifting oddball odyssey - part grim nightmare, part Grimm fairytale - where its countless incongruities and ambiguities, its self-conscious extremities and often remarkable nuances, smash together into a preposterous, deeply affecting whole. It's at times a cold, aloof experience, but Indika's stylish abstraction and intellectual detachment unquestionably envelop a shimmeringly human heart. Don't expect answers to the big questions Indika poses, as it strides confidently, absurdly to its unforgettable denouement - as devastating in its hollowing abruptness as it is infuriating - but don't be surprised if you find yourself returning to those questions either, retracing those same feverish steps, reliving Indika's bizarre adventure, long after it's all over.",
+            "publishedAt": "Mon, 13 May 2024 04:00:00 GMT",
+            "discoveryProvider": "Bing News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — ID@XBOX",
+            "url": "https://www.youtube.com/watch?v=ftfVLCo5scg",
+            "extract": "Verified public, embeddable promotional trailer: INDIKA – \"Fair/Unfair\" | Official Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 1,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 382,
+          "candidatesFound": 44,
+          "articlesFetched": 2,
+          "fetchDiagnostics": {
+            "attempted": 44,
+            "httpErrors": 4,
+            "untrustedFinalUrl": 9,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 29,
+            "finalHosts": [
+              "eurogamer.net"
+            ]
+          },
+          "independentReviewCount": 1,
+          "distinctReviewPublishers": [
+            "eurogamer.net"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 143 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "ftfVLCo5scg",
+        "youtubeVideoTitle": "INDIKA – \"Fair/Unfair\" | Official Trailer",
+        "youtubeChannel": "ID@XBOX",
+        "homepage": "http://odd-meter.com/portfolio-item/indika/",
+        "releaseDate": "2024-05-02",
+        "genres": [
+          "Adventure"
+        ],
+        "platforms": [
+          "PC",
+          "PlayStation 5",
+          "Xbox Series S/X"
+        ],
+        "developers": [
+          "Odd Meter"
+        ],
+        "publishers": [
+          "11 bit studios"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Full controller support",
+          "Atmospheric",
+          "Story Rich",
+          "Third Person",
+          "Horror",
+          "Exploration",
+          "Female Protagonist",
+          "Dark",
+          "Mystery",
+          "Mature",
+          "Cinematic"
+        ],
+        "metacritic": null,
+        "esrbRating": "Adults Only",
+        "playtime": 5,
+        "rating": 3.96,
+        "ratingScale": 5,
+        "votes": 143,
+        "poster": "https://media.rawg.io/media/games/adf/adf16f490ed67a7b01586b8ef37e827e.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:801122": {
+      "key": "game:801122",
+      "type": "game",
+      "id": "801122",
+      "title": "The Alters",
+      "item": {
+        "type": "game",
+        "id": "801122",
+        "name": "The Alters",
+        "date": "2025-06-13",
+        "popularity": 466,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-03T10:40:38.823Z",
+      "updatedAt": "2026-12-03T10:40:42.738Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "The Alters",
+        "type": "game",
+        "collectedAt": "2026-12-03T10:40:42.738Z",
+        "sourceId": "game:801122",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/the-alters",
+        "overview": "Man cannot remake himself without suffering, for he is both the marble and the sculptor - Alexis Carrel This is the story of Jan Dolski, a simple worker facing circumstances that lead him to a life-changing crossroads. Crash landing on a distant planet, stranded and alone, Jan finds himself in a daunting life and death situation. His only hope for survival is to bring helping hands on board. Not yet understanding the weight of his choice, Jan must create alternate versions of himself if he is to forge ahead: the alters. The Alters is a game about life-changing moments. Those binary decisions that happen in nanoseconds, but have influence over your entire life. It is about looking into yourself, into your past, and discovering that you are who you are as a sum of those numerous choices. And when you do that a fundamental question arises: WHAT IF…? What If I altered my life? What if I took a different path? Who would I be? What would I say to a different me? What could I learn if I talked to my altered selves? What if I talk to my many selves at once?! What if…? Forged in the spirit of meaningful entertainment: a unique philosophy of creation by the award-winning team, the makers of This War of Mine and Frostpunk.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/the-alters",
+            "extract": "Man cannot remake himself without suffering, for he is both the marble and the sculptor - Alexis Carrel This is the story of Jan Dolski, a simple worker facing circumstances that lead him to a life-changing crossroads. Crash landing on a distant planet, stranded and alone, Jan finds himself in a daunting life and death situation. His only hope for survival is to bring helping hands on board. Not yet understanding the weight of his choice, Jan must create alternate versions of himself if he is to forge ahead: the alters. The Alters is a game about life-changing moments. Those binary decisions that happen in nanoseconds, but have influence over your entire life. It is about looking into yourself, into your past, and discovering that you are who you are as a sum of those numerous choices. And when you do that a fundamental question arises: WHAT IF…? What If I altered my life? What if I took a different path? Who would I be? What would I say to a different me? What could I learn if I talked to my altered selves? What if I talk to my many selves at once?! What if…? Forged in the spirit of meaningful entertainment: a unique philosophy of creation by the award-winning team, the makers of This War of Mine and Frostpunk.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Alters",
+            "extract": "The Alters is a 2025 survival game developed and published by 11 Bit Studios. In the game, the player assumes control of Jan Dolski, a space miner who must create alternative versions of himself in order to survive on an inhospitable planet. It was released for PlayStation 5, Windows, and Xbox Series X/S on 13 June 2025, to generally positive reviews from critics. The game won Strategy/Simulation Game of the Year at the 29th Annual D.I.C.E. Awards. == Gameplay == In The Alters, the player assumes control of Jan Dolski, a builder working on the Project Dolly space expedition. Jan needs to pilot a massive, wheel-shaped base along the planet surface to stay out of the range of the sun, which can kill him due to lethal radiation. It is a survival game in which players need to explore the planet and mine for resources and materials, which is essential for maintaining and expanding the base. Infrastructure, such as electricity pylons, must be built to provide power for mining equipment. Base expansion is similar to games such as Fallout Shelter and XCOM, with players being tasked to attach new rooms and modules to the base, advancing its capabilities and keeping its crew content. Each segment...",
+            "receptionExtract": "== Reception == === Critical response === {{Video game reviews | MC = (PC) 85/100 {{cite web |title=The Alters — PC Critic Reviews |url=https://www.metacritic.com/game/the-alters/critic-reviews/?platform=pc |website=[[Metacritic]] |access-date=June 17, 2025 |archive-date=June 17, 2025 |archive-url=https://web.archive.org/web/20250617180039/https://www.metacritic.com/game/the-alters/critic-reviews/?platform=pc |url-status=live }} (PS5) 83/100 {{Cite web |title=The Alters — PlayStation 5 Critic Reviews |url= https://www.metacritic.com/game/the-alters/critic-reviews/?platform=playstation-5 |website=[[Metacritic]] |access-date=June 17, 2025 |archive-date=June 17, 2025 |archive-url=https://web.archive.org/web/20250617181006/https://www.metacritic.com/game/the-alters/critic-reviews/?platform=playstation-5 |url-status=live }} (XSXS) 86/100 | OC = 95% recommend {{Cite web |title=The Alters Reviews |url=https://opencritic.com/game/18397/the-alters |website=[[OpenCritic]] |date=12 June 2025 |access-date=February 15, 2026 |archive-date=June 17, 2025 |archive-url=https://web.archive.org/web/20250617181307/https://opencritic.com/game/18397/the-alters |url-status=live }} | DT = 4/5 {{Cite web |last=Lennox |first=Jesse |date=June 12, 2025 |title=The Alters review: philosophical sci-fi carries this fascinating survival game |url=https://www.digitaltrends.com/gaming/the-alters-review-ps5/ |access-date=June 27, 2025 |website=[[Digital Trends]] |language=en-us}} | EuroG = 4/5 | GSpot = 8/10 | GRadar = 4.5/5 {{Cite web |last=Watts |first=Rachel |date=June 12, 2025 |title=The Alters review: 'More tactile and story-heavy than the Frostpunk dev's earlier games, but the fight for survival is just as fierce' |url=https://www.gamesradar.com/games/survival/the-alters-review/ |access-date=June 27, 2025 |website=[[GamesRadar+]] |language=en}} | IGN = 8/10 | PCGUS = 90/100 {{Cite web |last=Brunskill |first=Kerry |date=June 12, 2025 |title=The Alters is tough, relentless, unforgettable, and everything I say or do matters |url=https://www.pcgamer.com/games/adventure/the-alters-review/ |access-date=June 27, 2025 |website=[[PC Gamer]] |language=en}} | PCGN = 5/10 {{Cite web |last=Kelly |first=Paul |date=June 12, 2025 |title=Frostpunk dev's new sci-fi survival game is only for those who love deadlines and suffering |url=https://www.pcgamesn.com/the-alters/review |access-date=June 27, 2025 |website=[[PCGamesN]] |language=en-US}} | PSQ = 8/10 {{Cite web |last=van der Velde |first=Issy |date=June 12, 2025 |title=Review: The Alters (PS5) - Thought-Provoking Sci-Fi Caper Is 11 Bit Studios' Best Game Yet |url=https://www.pushsquare.com/reviews/ps5/the-alters |access-date=June 27, 2025 |website=[[Push Square]] |language=en-GB}} }} ''The Alters'' received \"generally favorable\" reviews from critics, according to [[review aggregator]] [[Metacritic]]. {{Cite web |date=3 October 2025 |title=The Alters for Xbox Series X Reviews |url=https://www.metacritic.com/game/the-alters/critic-reviews/?platform=xbox-series-x |url-status=live |archive-url=https://web.archive.org/web/20251003095203/https://www.metacritic.com/game/the-alters/critic-reviews/?platform=xbox-series-x |archive-date=3 October 2025 |access-date=3 October 2025 |website=[[Metacritic]]}} [[OpenCritic]] determined that 95% of critics recommended the game. ''[[Eurogamer]]'' noted in their review that ''The Alters'' requires \"perseverance\", but sticking with it pays off. They praised the game's merging of ideas as original. ''[[IGN]]'' praised the simple resource and management mechanics. {{Cite web |last=Stapleton |first=Dan |date=June 13, 2025 |title=The Alters Review |url=https://www.ign.com/articles/the-alters-review |access-date=16 June 2025 |website=[[IGN]]}} ===Sales=== As of July 8, 2025, 11 Bit Studios reported that ''The Alters'' had sold over 280,000 copies across all platforms since its launch on June 13, 2025. {{Cite web |last=Carcasole |first=David |date=2025-07-08 |title=The Alters Pushes Past 280K Copies Sold Since Launch |url=https://wccftech.com/the-alters-pushes-past-280k-copies-sold/ |access-date=2025-07-09 |website=Wccftech |language=en-US}} === Accolades === {| class=\"wikitable sortable plainrowheaders\" |- ! scope=\"col\" | Year ! scope=\"col\" | Award ! scope=\"col\" | Category ! scope=\"col\" | Result ! scope=\"col\" class=\"unsortable\" | {{Refh}} |- | rowspan=\"3\" align=\"center\" | 2024 | scope=\"row\" rowspan=\"3\" | [[Gamescom|Gamescom Awards]] | Gameplay | {{nom}} | rowspan=\"3\" align=\"center\" | {{Cite web |last=Lyles |first=Taylor |date=23 August 2024 |title=gamescom 2024 Award Winners Revealed: Monster Hunter Wilds Wins Big |url=https://www.ign.com/articles/gamescom-2024-award-winners-revealed |access-date=12 June 2025 |website=[[IGN]]}} |- | Best Xbox Game | {{nom}} |- | Best PC Game | {{nom}} |- | rowspan=\"3\" align=\"center\" | 2025 | rowspan=\"2\" | 43rd [[Golden Joystick Awards]] | Best Lead Performer ([[Alex Jordan]]) | {{nom}} | align=\"center\" rowspan=\"2\" | {{Cite web |last=Loveridge |first=Sam |date=20 November 2025 |title=All the Golden Joystick Awards 2025 winners revealed |url=https://www.gamesradar.com/games/events-conferences/golden-joystick-awards-2025-all-winners/ |url-status=live |archive-url=https://web.archive.org/web/20251220224830/https://www.gamesradar.com/games/events-conferences/golden-joystick-awards-2025-all-winners/ |archive-date=20 December 2025 |access-date=22 December 2025 |website=[[GamesRadar+]]}} |- | PC Game of the Year | {{nom}} |- | [[The Game Awards 2025]] | Best Sim/Strategy Game |{{Nominated}} | align=\"center\" | {{cite magazine|title= The Game Awards 2025 Winners List |first= Jennifer |last= Maas |date= Dec 11, 2025 |magazine= [[Variety (magazine)|Variety]] |issn= 0042-2738 |language= en |url= https://variety.com/2025/gaming/news/game-awards-winners-2025-list-1236606885/ |access-date= February 4, 2026 |archive-url= https://web.archive.org/web/20260204023321/https://variety.com/2025/gaming/news/game-awards-winners-2025-list-1236606885/ |archive-date= February 4, 2026 |url-status=live}} |- | rowspan=\"12\" align=\"center\" | 2026 |[[New York Game Awards#15th (2026)|15th New York Game Awards]] | Great White Way Award for Best Acting in a Game (Alex Jordan) | {{nom}} | align=\"center\" | {{Cite web |last=McWhertor |first=Michael |date=2025-12-15 |title=After setting records at The Game Awards, Clair Obscur is up for another GOTY |url=https://www.polygon.com/new-york-game-awards-goty-nominations-clair-obscur/ |access-date=2025-12-16 |website=Polygon |language=en}} |- | [[29th Annual D.I.C.E. Awards]] |[[D.I.C.E. Award for Strategy/Simulation Game of the Year|Strategy/Simulation Game of the Year]] |{{won}} | align=\"center\" | {{Cite web |last=Robinson |first=Andy |date=2026-01-08 |title=Clair Obscur, Ghost of Yōtei, Arc Raiders, and Dispatch top DICE Awards nominees |url=https://www.videogameschronicle.com/news/clair-obscur-ghost-of-yotei-arc-raiders-and-dispatch-top-dice-awards-nominees/ |access-date=2026-01-08 |website=VGC |language=en-US}} {{cite web|url=https://www.interactive.org/contact/29th_annual_dice_awards_winners_revealed.asp|title=29th Annual D.I.C.E. Awards Winners Revealed|website=[[Academy of Interactive Arts and Sciences|AIAS]]|date=February 12, 2026|accessdate=February 12, 2026}} |- | rowspan=\"2\"|24th [[Game Audio Network Guild Awards]] | Best Audio for an Indie Game | {{nom}} | rowspan=\"2\" align=\"center\" | {{cite web|url=https://variety.com/2025/gaming/news/game-audio-network-guild-2026-nominees-1236609132/|title=‘Indiana Jones and the Great Circle’ and ‘Call of Duty: Black Ops 6’ Among Game Audio Network Guild Nominees|first=Giana|last=Levy|work=[[Variety (magazine)|Variety]]|date=December 17, 2025|accessdate=January 12, 2026}} {{cite web |url=https://variety.com/2026/gaming/awards/2026-gang-awards-1236684796/ |title=2026 G.A.N.G. Awards: ''Death Stranding 2: On the Beach'', ''Hades II'' and ''Clair Obscur: Expedition 33'' Lead Winners |last=Turkeltaub |first=Payton |work=[[Variety (magazine)|Variety]] |publisher=[[Penske Media Corporation]] |date=March 12, 2026 |accessdate=March 13, 2026 |archiveurl=https://web.archive.org/web/20260312220858/https://variety.com/2026/gaming/awards/2026-gang-awards-1236684796/ |archivedate=March 12, 2026 |url-status=live }} |- | Best Sound Design for an Indie Game | {{nom}} |- | rowspan=\"5\" | [[22nd British Academy Games Awards]] | [[British Academy Games Award for Game Beyond Entertainment|Game Beyond Entertainment]] | {{nom}} | rowspan=\"5\" align=\"center\" | {{cite web|url=https://variety.com/2025/gaming/news/bafta-game-longlist-indiana-jones-ghost-yotei-split-fiction-1236604921/|title=‘Indiana Jones and the Great Circle,’ ‘Ghost of Yōtei’ and ‘Split Fiction’ Among Best Game Contenders in 2026 BAFTA Games Awards Longlist|first=Andrew|last=McGowen|work=[[Variety (magazine)|Variety]]|date=December 9, 2025|accessdate=December 10, 2025}} {{cite news|title= BAFTA Games Awards 2026 nominations: Clair Obscur leads with 12, Death Stranding 2 misses out on Best Game nom |first= Chris |last= Scullion |date= 12 March 2026 |work= [[Video Games Chronicle]] |language= en |url= https://www.videogameschronicle.com/news/bafta-games-awards-2026-nominations-clair-obscur-leads-with-12-death-stranding-2-misses-out-on-best-game-nom/ |access-date= July 24, 2026 |archive-url= https://web.archive.org/web/20260724215503/https://www.videogameschronicle.com/news/bafta-games-awards-2026-nominations-clair-obscur-leads-with-12-death-stranding-2-misses-out-on-best-game-nom/ |archive-date= July 24, 2026 |url-status=dead}} {{cite web |last=Yin-Poole |first=Wesley |date=April 17, 2026 |title=Clair Obscur: Expedition 33 Wins Best Game at the BAFTA Games Awards 2026 |url=https://www.ign.com/articles/bafta-game-awards-2026-winners |website=[[IGN]] |language=en}} |- | [[British Academy Games Award for Game Design|Game Design]] | {{longlisted}} |- | [[British Academy Games Award for Narrative|Narrative]] | {{nom}} |- | [[British Academy Games Award for New Intellectual Property|New Intellectual Property]] | {{nom}} |- | [[British Academy Games Award for Performer in a Leading Role|Performer in a Leading Role]] (Alex Jordan) | {{longlisted}} |- | rowspan=\"2\"| [[Develop (UK magazine)|Develop:Star Awards 2026]] | Best Narrative | {{nom}} | rowspan=\"2\" align=\"center\" | {{cite web|url=https://mcvuk.com/business-news/event-news-developstar-awards-2026-clair-obscur-expedition-33-and-ghost-of-yotei-lead-nominations-ahead-of-industry-voting/|title=[Event news] Develop:Star Awards 2026: Clair Obscur: Expedition 33 and Ghost of Yōtei Lead Nominations Ahead of Industry Voting|first=Matt|last=Broughton|date=May 20, 2026|accessdate=November 20, 2026|work=[[Develop (UK magazine)|Develop]]}} {{cite web|url=https://www.gamesindustry.biz/clair-obscur-expedition-33-wins-best-game-at-developstar-awards-2026|title=Clair Obscur: Expedition 33 wins Best Game at Develop:Star Awards 2026|first=Sophie|last=McEvoy|work=[[Gameindustry.biz]]|date=July 16, 2026|accessdate=November 20, 2026}} |- | Best Original IP | {{nom}} |- | 44th [[Golden Joystick Awards]] | Best Game Expansion (''Last Variable'') | {{nom}} | align=\"center\" | {{cite web |url=https://www.polygon.com/golden-joystick-awards-2026-all-winners-game-of-the-year/ |title=Here Are All the Golden Joystick Awards 2006 Winners |last=Rowe |first=Willa |publisher=[[Polygon (website)|Polygon]] |date= November 11, 2026 |access-date=November 11, 2026}} |}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/The_Alters#Reception",
+            "extract": "== Reception == === Critical response === {{Video game reviews | MC = (PC) 85/100 {{cite web |title=The Alters — PC Critic Reviews |url=https://www.metacritic.com/game/the-alters/critic-reviews/?platform=pc |website=[[Metacritic]] |access-date=June 17, 2025 |archive-date=June 17, 2025 |archive-url=https://web.archive.org/web/20250617180039/https://www.metacritic.com/game/the-alters/critic-reviews/?platform=pc |url-status=live }} (PS5) 83/100 {{Cite web |title=The Alters — PlayStation 5 Critic Reviews |url= https://www.metacritic.com/game/the-alters/critic-reviews/?platform=playstation-5 |website=[[Metacritic]] |access-date=June 17, 2025 |archive-date=June 17, 2025 |archive-url=https://web.archive.org/web/20250617181006/https://www.metacritic.com/game/the-alters/critic-reviews/?platform=playstation-5 |url-status=live }} (XSXS) 86/100 | OC = 95% recommend {{Cite web |title=The Alters Reviews |url=https://opencritic.com/game/18397/the-alters |website=[[OpenCritic]] |date=12 June 2025 |access-date=February 15, 2026 |archive-date=June 17, 2025 |archive-url=https://web.archive.org/web/20250617181307/https://opencritic.com/game/18397/the-alters |url-status=live }} | DT = 4/5 {{Cite web |last=Lennox |first=Jesse |date=June 12, 2025 |title=The Alters review: philosophical sci-fi carries this fascinating survival game |url=https://www.digitaltrends.com/gaming/the-alters-review-ps5/ |access-date=June 27, 2025 |website=[[Digital Trends]] |language=en-us}} | EuroG = 4/5 | GSpot = 8/10 | GRadar = 4.5/5 {{Cite web |last=Watts |first=Rachel |date=June 12, 2025 |title=The Alters review: 'More tactile and story-heavy than the Frostpunk dev's earlier games, but the fight for survival is just as fierce' |url=https://www.gamesradar.com/games/survival/the-alters-review/ |access-date=June 27, 2025 |website=[[GamesRadar+]] |language=en}} | IGN = 8/10 | PCGUS = 90/100 {{Cite web |last=Brunskill |first=Kerry |date=June 12, 2025 |title=The Alters is tough, relentless, unforgettable, and everything I say or do matters |url=https://www.pcgamer.com/games/adventure/the-alters-review/ |access-date=June 27, 2025 |website=[[PC Gamer]] |language=en}} | PCGN = 5/10 {{Cite web |last=Kelly |first=Paul |date=June 12, 2025 |title=Frostpunk dev's new sci-fi survival game is only for those who love deadlines and suffering |url=https://www.pcgamesn.com/the-alters/review |access-date=June 27, 2025 |website=[[PCGamesN]] |language=en-US}} | PSQ = 8/10 {{Cite web |last=van der Velde |first=Issy |date=June 12, 2025 |title=Review: The Alters (PS5) - Thought-Provoking Sci-Fi Caper Is 11 Bit Studios' Best Game Yet |url=https://www.pushsquare.com/reviews/ps5/the-alters |access-date=June 27, 2025 |website=[[Push Square]] |language=en-GB}} }} ''The Alters'' received \"generally favorable\" reviews from critics, according to [[review aggregator]] [[Metacritic]]. {{Cite web |date=3 October 2025 |title=The Alters for Xbox Series X Reviews |url=https://www.metacritic.com/game/the-alters/critic-reviews/?platform=xbox-series-x |url-status=live |archive-url=https://web.archive.org/web/20251003095203/https://www.metacritic.com/game/the-alters/critic-reviews/?platform=xbox-series-x |archive-date=3 October 2025 |access-date=3 October 2025 |website=[[Metacritic]]}} [[OpenCritic]] determined that 95% of critics recommended the game. ''[[Eurogamer]]'' noted in their review that ''The Alters'' requires \"perseverance\", but sticking with it pays off. They praised the game's merging of ideas as original. ''[[IGN]]'' praised the simple resource and management mechanics. {{Cite web |last=Stapleton |first=Dan |date=June 13, 2025 |title=The Alters Review |url=https://www.ign.com/articles/the-alters-review |access-date=16 June 2025 |website=[[IGN]]}} ===Sales=== As of July 8, 2025, 11 Bit Studios reported that ''The Alters'' had sold over 280,000 copies across all platforms since its launch on June 13, 2025. {{Cite web |last=Carcasole |first=David |date=2025-07-08 |title=The Alters Pushes Past 280K Copies Sold Since Launch |url=https://wccftech.com/the-alters-pushes-past-280k-copies-sold/ |access-date=2025-07-09 |website=Wccftech |language=en-US}} === Accolades === {| class=\"wikitable sortable plainrowheaders\" |- ! scope=\"col\" | Year ! scope=\"col\" | Award ! scope=\"col\" | Category ! scope=\"col\" | Result ! scope=\"col\" class=\"unsortable\" | {{Refh}} |- | rowspan=\"3\" align=\"center\" | 2024 | scope=\"row\" rowspan=\"3\" | [[Gamescom|Gamescom Awards]] | Gameplay | {{nom}} | rowspan=\"3\" align=\"center\" | {{Cite web |last=Lyles |first=Taylor |date=23 August 2024 |title=gamescom 2024 Award Winners Revealed: Monster Hunter Wilds Wins Big |url=https://www.ign.com/articles/gamescom-2024-award-winners-revealed |access-date=12 June 2025 |website=[[IGN]]}} |- | Best Xbox Game | {{nom}} |- | Best PC Game | {{nom}} |- | rowspan=\"3\" align=\"center\" | 2025 | rowspan=\"2\" | 43rd [[Golden Joystick Awards]] | Best Lead Performer ([[Alex Jordan]]) | {{nom}} | align=\"center\" rowspan=\"2\" | {{Cite web |last=Loveridge |first=Sam |date=20 November 2025 |title=All the Golden Joystick Awards 2025 winners revealed |url=https://www.gamesradar.com/games/events-conferences/golden-joystick-awards-2025-all-winners/ |url-status=live |archive-url=https://web.archive.org/web/20251220224830/https://www.gamesradar.com/games/events-conferences/golden-joystick-awards-2025-all-winners/ |archive-date=20 December 2025 |access-date=22 December 2025 |website=[[GamesRadar+]]}} |- | PC Game of the Year | {{nom}} |- | [[The Game Awards 2025]] | Best Sim/Strategy Game |{{Nominated}} | align=\"center\" | {{cite magazine|title= The Game Awards 2025 Winners List |first= Jennifer |last= Maas |date= Dec 11, 2025 |magazine= [[Variety (magazine)|Variety]] |issn= 0042-2738 |language= en |url= https://variety.com/2025/gaming/news/game-awards-winners-2025-list-1236606885/ |access-date= February 4, 2026 |archive-url= https://web.archive.org/web/20260204023321/https://variety.com/2025/gaming/news/game-awards-winners-2025-list-1236606885/ |archive-date= February 4, 2026 |url-status=live}} |- | rowspan=\"12\" align=\"center\" | 2026 |[[New York Game Awards#15th (2026)|15th New York Game Awards]] | Great White Way Award for Best Acting in a Game (Alex Jordan) | {{nom}} | align=\"center\" | {{Cite web |last=McWhertor |first=Michael |date=2025-12-15 |title=After setting records at The Game Awards, Clair Obscur is up for another GOTY |url=https://www.polygon.com/new-york-game-awards-goty-nominations-clair-obscur/ |access-date=2025-12-16 |website=Polygon |language=en}} |- | [[29th Annual D.I.C.E. Awards]] |[[D.I.C.E. Award for Strategy/Simulation Game of the Year|Strategy/Simulation Game of the Year]] |{{won}} | align=\"center\" | {{Cite web |last=Robinson |first=Andy |date=2026-01-08 |title=Clair Obscur, Ghost of Yōtei, Arc Raiders, and Dispatch top DICE Awards nominees |url=https://www.videogameschronicle.com/news/clair-obscur-ghost-of-yotei-arc-raiders-and-dispatch-top-dice-awards-nominees/ |access-date=2026-01-08 |website=VGC |language=en-US}} {{cite web|url=https://www.interactive.org/contact/29th_annual_dice_awards_winners_revealed.asp|title=29th Annual D.I.C.E. Awards Winners Revealed|website=[[Academy of Interactive Arts and Sciences|AIAS]]|date=February 12, 2026|accessdate=February 12, 2026}} |- | rowspan=\"2\"|24th [[Game Audio Network Guild Awards]] | Best Audio for an Indie Game | {{nom}} | rowspan=\"2\" align=\"center\" | {{cite web|url=https://variety.com/2025/gaming/news/game-audio-network-guild-2026-nominees-1236609132/|title=‘Indiana Jones and the Great Circle’ and ‘Call of Duty: Black Ops 6’ Among Game Audio Network Guild Nominees|first=Giana|last=Levy|work=[[Variety (magazine)|Variety]]|date=December 17, 2025|accessdate=January 12, 2026}} {{cite web |url=https://variety.com/2026/gaming/awards/2026-gang-awards-1236684796/ |title=2026 G.A.N.G. Awards: ''Death Stranding 2: On the Beach'', ''Hades II'' and ''Clair Obscur: Expedition 33'' Lead Winners |last=Turkeltaub |first=Payton |work=[[Variety (magazine)|Variety]] |publisher=[[Penske Media Corporation]] |date=March 12, 2026 |accessdate=March 13, 2026 |archiveurl=https://web.archive.org/web/20260312220858/https://variety.com/2026/gaming/awards/2026-gang-awards-1236684796/ |archivedate=March 12, 2026 |url-status=live }} |- | Best Sound Design for an Indie Game | {{nom}} |- | rowspan=\"5\" | [[22nd British Academy Games Awards]] | [[British Academy Games Award for Game Beyond Entertainment|Game Beyond Entertainment]] | {{nom}} | rowspan=\"5\" align=\"center\" | {{cite web|url=https://variety.com/2025/gaming/news/bafta-game-longlist-indiana-jones-ghost-yotei-split-fiction-1236604921/|title=‘Indiana Jones and the Great Circle,’ ‘Ghost of Yōtei’ and ‘Split Fiction’ Among Best Game Contenders in 2026 BAFTA Games Awards Longlist|first=Andrew|last=McGowen|work=[[Variety (magazine)|Variety]]|date=December 9, 2025|accessdate=December 10, 2025}} {{cite news|title= BAFTA Games Awards 2026 nominations: Clair Obscur leads with 12, Death Stranding 2 mis",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "YouTube — PlayStation",
+            "url": "https://www.youtube.com/watch?v=tIIvuldQkS8",
+            "extract": "Verified public, embeddable promotional trailer: What if The Alters Could Play The Alters? - Official Trailer | PS5 Games",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 481,
+          "candidatesFound": 42,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 42,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 2,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 40,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "tIIvuldQkS8",
+        "youtubeVideoTitle": "What if The Alters Could Play The Alters? - Official Trailer | PS5 Games",
+        "youtubeChannel": "PlayStation",
+        "homepage": "https://altersthegame.com/",
+        "releaseDate": "2025-06-13",
+        "genres": [
+          "Adventure"
+        ],
+        "platforms": [
+          "PC",
+          "Xbox Series S/X",
+          "PlayStation 5"
+        ],
+        "developers": [
+          "11 Bit Studios"
+        ],
+        "publishers": [
+          "11 bit studios"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "Third Person",
+          "Sci-fi",
+          "Exploration",
+          "Survival",
+          "Action-Adventure",
+          "Space",
+          "War",
+          "3D"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": 7,
+        "rating": 4.29,
+        "ratingScale": 5,
+        "votes": 95,
+        "poster": "https://media.rawg.io/media/games/18f/18fba094d4ba0dda019131ea9b585446.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:325032": {
+      "key": "game:325032",
+      "type": "game",
+      "id": "325032",
+      "title": "Shadows of Doubt",
+      "item": {
+        "type": "game",
+        "id": "325032",
+        "name": "Shadows of Doubt",
+        "date": "2024-09-26",
+        "popularity": 465,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-03T10:40:44.123Z",
+      "updatedAt": "2026-12-03T10:40:44.748Z",
+      "nextAttemptAt": "2026-12-03T11:40:44.748Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Source HTTP 429 (en.wikipedia.org)",
       "resumeStatus": "queued"
     }
   },
