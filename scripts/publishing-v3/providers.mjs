@@ -117,15 +117,30 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
   let lastError;
   for (let index = 0; index < candidates.length; index++) {
     const provider = candidates[index];
-    try {
-      const result = await callProvider(prompt, provider, maxOutputTokens);
-      return { ...result, fallbackUsed:provider.id !== candidates[0].id };
-    } catch (error) {
-      lastError = error;
-      const hasFallback = index < candidates.length - 1;
-      if (!hasFallback || !transientError(error)) throw error;
-      // Only transient OpenAI failures (including HTTP 429) trigger Gemini fallback.
-      // Authentication, invalid requests and content/JSON errors remain visible failures.
+    let geminiRetries = 0;
+    while (true) {
+      try {
+        const result = await callProvider(prompt, provider, maxOutputTokens);
+        return { ...result, fallbackUsed:provider.id !== candidates[0].id };
+      } catch (error) {
+        lastError = error;
+        // Gemini can itself return temporary 503/429 overload responses. Retry
+        // it once within the existing per-run Gemini request budget.
+        const canRetryGemini = provider.id === "gemini" &&
+          geminiRetries < 1 &&
+          transientError(error) &&
+          Number(globalThis.__vibecriticGeminiCalls || 0) < GEMINI_MAX_CALLS_PER_RUN;
+        if (canRetryGemini) {
+          geminiRetries++;
+          await new Promise(resolve => setTimeout(resolve, 1000));
+          continue;
+        }
+        const hasFallback = index < candidates.length - 1;
+        if (!hasFallback || !transientError(error)) throw error;
+        // Only transient provider failures trigger a provider switch.
+        // Authentication, invalid requests and content/JSON errors remain visible failures.
+        break;
+      }
     }
   }
   throw lastError || new Error("V3 generation failed without a provider response");
