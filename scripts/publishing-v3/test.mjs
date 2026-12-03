@@ -281,7 +281,24 @@ assert.equal(geminiWriterCalls,4);
 const fifthGeminiDraft = await writerProviders.generateJson("fifth Gemini draft",{skipProviderId:"gemini"});
 assert.equal(fifthGeminiDraft.provider,"gemini");
 assert.equal(geminiWriterCalls,5);
-await assert.rejects(writerProviders.generateJson("sixth Gemini draft",{skipProviderId:"gemini"}),/per-run request limit reached/);
+// When Gemini's per-run budget is exhausted, keep it first but use OpenAI rather than failing the cycle.
+let cappedFallbackCalls = 0;
+globalThis.fetch = async (url, options) => {
+  assert.equal(url,"https://api.openai.com/v1/responses");
+  cappedFallbackCalls++;
+  assert.equal(options.headers.authorization,"Bearer test-openai-key");
+  return {ok:true,json:async()=>({
+    status:"completed",
+    output:[{type:"message",content:[{type:"output_text",text:'{"writer":"openai-after-gemini-cap"}'}]}],
+    usage:{input_tokens:8,output_tokens:5,total_tokens:13}
+  })};
+};
+const afterGeminiCap = await writerProviders.generateJson("sixth draft",{skipProviderId:"gemini"});
+assert.equal(afterGeminiCap.provider,"openai");
+assert.deepEqual(afterGeminiCap.value,{writer:"openai-after-gemini-cap"});
+assert.equal(afterGeminiCap.requests,2);
+assert.equal(cappedFallbackCalls,1);
+assert.equal(geminiWriterCalls,5);
 
 // When Gemini fails, OpenAI is the fallback writer.
 globalThis.__vibecriticGeminiCalls = 0;
