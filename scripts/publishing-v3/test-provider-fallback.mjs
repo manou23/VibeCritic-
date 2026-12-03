@@ -32,6 +32,7 @@ try {
   assert.equal(fallback.provider,"gemini");
   assert.equal(fallback.fallbackUsed,true);
   assert.equal(fallback.value.headline,"اختبار");
+  assert.equal(fallback.requests,3,"request accounting must include OpenAI, Gemini 503, and Gemini retry");
   assert.equal(calls.length,3,"Gemini should retry one transient 503 within its two-call budget");
   assert.match(calls[0],/api.openai.com/);
   assert.match(calls[1],/generativelanguage.googleapis.com/);
