@@ -154,11 +154,11 @@ assert.ok(validateArticle(article).words >= 650);
 // editorial depth and evidence review, not a word-count threshold, decide acceptance.
 const conciseReviewBody = [
   "## قراءة نقدية للسرد والبناء\n\nيقدم IGN وGameSpot قراءتين مستقلتين تساعدان على فهم اختيارات العمل. " +
-    Array.from({length:18},(_,i)=>`يشرح هذا التحليل النقطة النقدية رقم ${i+1} وأثرها في البناء العام دون تكرار.`).join(" "),
+    Array.from({length:10},(_,i)=>`يشرح هذا التحليل النقطة النقدية رقم ${i+1} وأثرها في البناء العام دون تكرار.`).join(" "),
   "## العناصر الفنية وأثرها\n\n" +
-    Array.from({length:18},(_,i)=>`يربط التحليل الفني رقم ${i+1} بين القرار الإبداعي وأثره الملموس في التجربة.`).join(" "),
+    Array.from({length:10},(_,i)=>`يربط التحليل الفني رقم ${i+1} بين القرار الإبداعي وأثره الملموس في التجربة.`).join(" "),
   "## لمن يناسب العمل؟\n\n" +
-    Array.from({length:18},(_,i)=>`توضح التوصية رقم ${i+1} الجمهور الأنسب وحدود الاختيار وأسبابه بصورة مباشرة.`).join(" ")
+    Array.from({length:10},(_,i)=>`توضح التوصية رقم ${i+1} الجمهور الأنسب وحدود الاختيار وأسبابه بصورة مباشرة.`).join(" ")
 ].join("\n\n");
 const conciseReviewEvidence = {
   ...evidence,
