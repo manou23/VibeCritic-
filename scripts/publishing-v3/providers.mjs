@@ -12,20 +12,109 @@ export function availableProviders() {
   const providers = [];
   const openAiEnabled = /^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_OPENAI_ENABLED || "").trim());
   if (String(env.GEMINI_API_KEY || "").trim() && String(env.PUBLISHER_V3_GEMINI_ENABLED || "").trim().toLowerCase() !== "false") {
-    providers.push({
-      id:"gemini",
-      key:"GEMINI_API_KEY",
-      model:env.PUBLISHER_V3_GEMINI_MODEL || "gemini-3.8-flash"
-    });
+    providers.push({id:"gemini",key:"GEMINI_API_KEY",model:env.PUBLISHER_V3_GEMINI_MODEL||"gemini-3.8-flash"});
   }
-  if (String(env.OPENAI_API_KEY || "").trim() && openAiEnabled) {
-    providers.push({
-      id:"openai",
-      key:"OPENAI_API_KEY",
-      model:env.PUBLISHER_V3_OPENAI_MODEL || "gpt-6-luna"
-    });
+  if (String(env.GROQ_API_KEY || "").trim()) providers.push({id:"groq",key:"GROQ_API_KEY",model:env.PUBLISHER_V3_GROQ_MODEL||"openai/gpt-oss-120b"});
+  if (String(env.CF_WORKERS_AI_API_TOKEN || "").trim() && String(env.CF_AI_GATEWAY_ACCOUNT_ID || "").trim()) {
+    providers.push({id:"cloudflare-workers-ai",key:"CF_WORKERS_AI_API_TOKEN",model:env.PUBLISHER_V3_CF_WORKERS_AI_MODEL||"@cf/openai/gpt-oss-20b"});
   }
+  if (String(env.OPENAI_API_KEY || "").trim() && openAiEnabled) providers.push({id:"openai",key:"OPENAI_API_KEY",model:env.PUBLISHER_V3_OPENAI_MODEL||"gpt-6-luna"});
+  if (String(env.OPENROUTER_API_KEY || "").trim()) providers.push({id:"openrouter",key:"OPENROUTER_API_KEY",model:env.PUBLISHER_V3_OPENROUTER_MODEL||"openrouter/free"});
   return providers;
+}
+
+export function estimateRequestTokens(prompt,maxTokens=10000) {
+  return Math.ceil(String(prompt||"").length/2)+Math.max(1,Number(maxTokens)||1);
+}
+
+const providerBudgetState = new Map();
+let totalRunRequests = 0;
+let openRouterQuotaSnapshot = null;
+let openRouterQuotaChecked = false;
+
+function budgetConfig(provider) {
+  const prefix="PUBLISHER_V3_"+provider.id.toUpperCase().replace(/-/g,"_");
+  const positive=(key,fallback)=>{const n=Number(env[key]);return Number.isFinite(n)&&n>0?n:fallback;};
+  return {runTokens:positive(prefix+"_RUN_TOKEN_BUDGET",26000),runRequests:positive(prefix+"_RUN_REQUEST_BUDGET",2),dailyTokens:positive(prefix+"_DAILY_TOKEN_BUDGET",null),dailyRequests:positive(prefix+"_DAILY_REQUEST_BUDGET",null)};
+}
+function providerUsage(provider) {
+  if(!providerBudgetState.has(provider.id))providerBudgetState.set(provider.id,{reservedTokens:0,usedTokens:0,requests:0,blocked:false,remainingTokens:null,remainingRequests:null});
+  return providerBudgetState.get(provider.id);
+}
+async function refreshOpenRouterQuota() {
+  if(openRouterQuotaChecked)return openRouterQuotaSnapshot;
+  openRouterQuotaChecked=true;
+  if(!String(env.OPENROUTER_API_KEY||"").trim())return null;
+  try {
+    const response=await fetch("https://openrouter.ai/api/v1/key",{headers:{authorization:"Bearer "+env.OPENROUTER_API_KEY},signal:AbortSignal.timeout(12000)});
+    if(!response.ok){openRouterQuotaSnapshot={available:false,reason:"quota endpoint HTTP "+response.status};return openRouterQuotaSnapshot;}
+    const data=await response.json(),quota=data?.data?.free_model_daily_requests;
+    if(!quota||!Number.isFinite(Number(quota.remaining))){openRouterQuotaSnapshot={available:false,reason:"OpenRouter remaining quota not reported"};return openRouterQuotaSnapshot;}
+    const remaining=Number(quota.remaining);
+    openRouterQuotaSnapshot={available:remaining>=Number(env.PUBLISHER_V3_OPENROUTER_MIN_DAILY_REQUESTS||3),remaining,limit:Number(quota.limit)||null};
+  } catch(error) {openRouterQuotaSnapshot={available:false,reason:"quota check failed: "+String(error?.message||error).slice(0,160)};}
+  return openRouterQuotaSnapshot;
+}
+function reserveCall(provider,prompt,maxTokens) {
+  const enabled=/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim());
+  if(!enabled) {
+    const key="__vibecritic"+provider.id[0].toUpperCase()+provider.id.slice(1).replace(/-([a-z])/g,(_,x)=>x.toUpperCase())+"Calls";
+    const calls=Number(globalThis[key]||0);
+    if(calls>=MAX_CALLS_PER_PROVIDER_PER_RUN)throw new Error(provider.id+" per-run request limit reached ("+MAX_CALLS_PER_PROVIDER_PER_RUN+")");
+    globalThis[key]=calls+1;
+    return null;
+  }
+  const usage=providerUsage(provider),config=budgetConfig(provider),estimate=estimateRequestTokens(prompt,Math.min(maxTokens,10000));
+  if(usage.blocked)throw new Error(provider.id+" blocked for this run after a quota/rate-limit response");
+  if(usage.requests>=config.runRequests)throw new Error(provider.id+" run request budget exhausted");
+  if(totalRunRequests>=Number(env.PUBLISHER_V3_TOTAL_RUN_REQUEST_BUDGET||8))throw new Error("total run request budget exhausted before API call");
+  if(usage.usedTokens+usage.reservedTokens+estimate>config.runTokens)throw new Error(provider.id+" run token budget insufficient; request skipped before API call");
+  if(config.dailyRequests!==null&&usage.requests>=config.dailyRequests)throw new Error(provider.id+" configured daily request budget exhausted");
+  if(config.dailyTokens!==null&&usage.usedTokens+usage.reservedTokens+estimate>config.dailyTokens)throw new Error(provider.id+" configured daily token budget insufficient");
+  if(usage.remainingTokens!==null&&usage.remainingTokens<estimate)throw new Error(provider.id+" provider-reported token capacity insufficient");
+  if(usage.remainingRequests!==null&&usage.remainingRequests<1)throw new Error(provider.id+" provider-reported request capacity exhausted");
+  usage.requests++;usage.reservedTokens+=estimate;totalRunRequests++;
+  return estimate;
+}
+function settleCall(provider,reservation,result,response) {
+  const usage=providerUsage(provider);
+  if(reservation!==null){usage.reservedTokens=Math.max(0,usage.reservedTokens-reservation);usage.usedTokens+=Number(result?.tokens)||reservation;}
+  const headers=response?.headers;
+  if(headers?.get){
+    const t=Number(headers.get("x-ratelimit-remaining-tokens")),r=Number(headers.get("x-ratelimit-remaining-requests"));
+    if(Number.isFinite(t))usage.remainingTokens=t;
+    if(Number.isFinite(r))usage.remainingRequests=r;
+  }
+}
+function blockProvider(provider) {
+  if(/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim()))providerUsage(provider).blocked=true;
+}
+
+async function generateWithGroq(prompt,provider,maxTokens) {
+  const response=await fetch("https://api.groq.com/openai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.GROQ_API_KEY},body:JSON.stringify({model:provider.model,temperature:.35,max_tokens:Math.min(maxTokens,10000),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(120000)});
+  if(!response.ok)throw new Error("groq HTTP "+response.status+": "+(await response.text()).slice(0,500));
+  const data=await response.json(),raw=data.choices?.[0]?.message?.content;
+  if(!raw)throw new Error("groq returned an empty response");
+  return {value:parseJsonResponse(raw),provider:"groq",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
+}
+async function generateWithCloudflareWorkersAI(prompt,provider,maxTokens) {
+  const account=String(env.CF_AI_GATEWAY_ACCOUNT_ID||"").trim();
+  const response=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(account)+"/ai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.CF_WORKERS_AI_API_TOKEN},body:JSON.stringify({model:provider.model,temperature:.35,max_tokens:Math.min(maxTokens,10000),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(120000)});
+  if(!response.ok)throw new Error("cloudflare-workers-ai HTTP "+response.status+": "+(await response.text()).slice(0,500));
+  const data=await response.json();let raw=data.choices?.[0]?.message?.content;
+  if(Array.isArray(raw))raw=raw.map(part=>part.text||"").join("");
+  if(typeof raw!=="string"||!raw.trim())throw new Error("cloudflare-workers-ai returned an empty response");
+  return {value:parseJsonResponse(raw),provider:"cloudflare-workers-ai",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
+}
+async function generateWithOpenRouter(prompt,provider,maxTokens) {
+  const quota=await refreshOpenRouterQuota();
+  if(!quota?.available)throw new Error("openrouter free quota unavailable; "+(quota?.reason||("remaining requests "+(quota?.remaining??"unknown"))));
+  const response=await fetch("https://openrouter.ai/api/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.OPENROUTER_API_KEY,"HTTP-Referer":"https://vibecritic.pages.dev/","X-Title":"VibeCritic"},body:JSON.stringify({model:provider.model,temperature:.3,max_tokens:Math.min(maxTokens,10000),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(120000)});
+  if(!response.ok)throw new Error("openrouter HTTP "+response.status+": "+(await response.text()).slice(0,500));
+  const data=await response.json();let raw=data.choices?.[0]?.message?.content;
+  if(Array.isArray(raw))raw=raw.map(part=>part.text||"").join("");
+  if(typeof raw!=="string"||!raw.trim())throw new Error("openrouter returned an empty response");
+  return {value:parseJsonResponse(raw),provider:"openrouter",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
 }
 
 async function generateWithGemini(prompt, provider, maxTokens) {
