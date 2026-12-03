@@ -114,6 +114,13 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
   }
 
   const maxOutputTokens = Math.min(maxTokens, OPENAI_MAX_OUTPUT_TOKENS);
+  const callsBefore = {
+    openai:Number(globalThis.__vibecriticOpenAICalls || 0),
+    gemini:Number(globalThis.__vibecriticGeminiCalls || 0)
+  };
+  const requestsUsed = () =>
+    Math.max(0,Number(globalThis.__vibecriticOpenAICalls || 0)-callsBefore.openai) +
+    Math.max(0,Number(globalThis.__vibecriticGeminiCalls || 0)-callsBefore.gemini);
   let lastError;
   for (let index = 0; index < candidates.length; index++) {
     const provider = candidates[index];
@@ -121,7 +128,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
     while (true) {
       try {
         const result = await callProvider(prompt, provider, maxOutputTokens);
-        return { ...result, fallbackUsed:provider.id !== candidates[0].id };
+        return { ...result, requests:requestsUsed(), fallbackUsed:provider.id !== candidates[0].id };
       } catch (error) {
         lastError = error;
         // Gemini can itself return temporary 503/429 overload responses. Retry
@@ -136,12 +143,16 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
           continue;
         }
         const hasFallback = index < candidates.length - 1;
-        if (!hasFallback || !transientError(error)) throw error;
+        if (!hasFallback || !transientError(error)) {
+          error.requests = requestsUsed();
+          throw error;
+        }
         // Only transient provider failures trigger a provider switch.
         // Authentication, invalid requests and content/JSON errors remain visible failures.
         break;
       }
     }
   }
+  if (lastError) lastError.requests = requestsUsed();
   throw lastError || new Error("V3 generation failed without a provider response");
 }
