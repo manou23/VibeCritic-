@@ -1,7 +1,7 @@
 import { parseJsonResponse } from "../review-json.mjs";
 
 const env = process.env;
-const MAX_CALLS_PER_PROVIDER_PER_RUN = 2;
+const MAX_CALLS_PER_PROVIDER_PER_RUN = 3;
 const GEMINI_MAX_OUTPUT_TOKENS = 10000;
 const OPENAI_MAX_OUTPUT_TOKENS = 10000;
 
@@ -131,17 +131,25 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
       providerRequests += 1;
       let result;
       if (provider.id === "gemini") {
+        const isCapacityError = error => /gemini HTTP 503\b/.test(String(error?.message||error));
+        const retryDelay = Math.max(0,Number(env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS ?? 5000)||0);
         try {
           result = await generateWithGemini(prompt,provider,maxTokens);
-        } catch (error) {
-          // Gemini 503 is a temporary capacity response, not a bad key or model.
-          // Retry once before falling back; the per-run provider cap remains enforced.
-          if (!/gemini HTTP 503\b/.test(String(error?.message||error))) throw error;
-          const retryDelay = Math.max(0,Number(env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS ?? 5000)||0);
+        } catch (firstError) {
+          if (!isCapacityError(firstError)) throw firstError;
           if (retryDelay) await new Promise(resolve=>setTimeout(resolve,retryDelay));
           reserveCall(provider);
           providerRequests += 1;
-          result = await generateWithGemini(prompt,provider,maxTokens);
+          try {
+            result = await generateWithGemini(prompt,provider,maxTokens);
+          } catch (secondError) {
+            if (!isCapacityError(secondError)) throw secondError;
+            const fallbackModel = env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL || "gemini-3.5-flash-lite";
+            if (fallbackModel === provider.model) throw secondError;
+            reserveCall(provider);
+            providerRequests += 1;
+            result = await generateWithGemini(prompt,{...provider,model:fallbackModel},maxTokens);
+          }
         }
       } else {
         result = await generateWithOpenAI(prompt,provider,maxTokens);
