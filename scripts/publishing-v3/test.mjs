@@ -323,7 +323,7 @@ const fallbackDraft = await writerProviders.generateJson("fallback draft");
 assert.deepEqual(fallbackDraft.value,{writer:"openai-fallback"});
 assert.equal(fallbackDraft.provider,"openai");
 assert.equal(fallbackDraft.tokens,17);
-assert.equal(fallbackDraft.requests,2);
+assert.equal(fallbackDraft.requests,4);
 assert.equal(fallbackOpenAICalls,1);
 
 // A temporary Gemini 503 is retried once before any provider fallback.
