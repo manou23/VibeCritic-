@@ -1,4 +1,5 @@
 import { generateJson, availableProviders } from "./providers.mjs";
+import { compactEvidenceForPrompt } from "./sources.mjs";
 
 function parseReview(raw) {
   const cleaned = String(raw || "").trim().replace(/^\x60{3}(?:json)?\s*/i, "").replace(/\s*\x60{3}$/i, "");
@@ -46,7 +47,7 @@ export async function reviewArticle(article, evidence) {
         : isLimited
           ? "ارفض عند وجود اختلاق واقعي جوهري، أو ادعاء تجربة مباشرة، أو درجة/حكم نهائي غير مسند، أو تقديم معلومات غير مؤكدة كحقائق. لا ترفض لمجرد أن الأدلة لا تسمح بتحليل الجودة الفنية؛ المطلوب تقييم أمانة القراءة المعلوماتية وجودتها."
           : "ارفض عند وجود خطر واقعي جوهري أو اختلاق واضح أو نقص شديد في اكتمال المراجعة أو حشو/تكرار شديد أو تضليل القارئ. لا تكن متساهلاً ولا متشدداً بلا سبب.",
-    "ملف الأدلة: " + JSON.stringify(evidence),
+    "ملف الأدلة: " + JSON.stringify(compactEvidenceForPrompt(evidence)),
     "المقال: " + JSON.stringify({title:article.title,summary:article.summary,verdict:article.verdict,body:article.body,pros:article.pros,cons:article.cons,sources:article.sources,youtubeVideoId:article.youtubeVideoId,youtubeVideoTitle:article.youtubeVideoTitle})
   ].join("\n\n");
 
