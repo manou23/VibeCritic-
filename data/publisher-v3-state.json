@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T14:02:01.356Z",
+  "updatedAt": "2026-12-03T14:02:36.183Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10622,6 +10622,415 @@
       "sections": [],
       "article": null,
       "lastError": "Article is too short: 902 words",
+      "resumeStatus": "queued"
+    },
+    "movie:1078446": {
+      "key": "movie:1078446",
+      "type": "movie",
+      "id": "1078446",
+      "title": "Violent Night 2",
+      "item": {
+        "type": "movie",
+        "id": "1078446",
+        "name": "Violent Night 2",
+        "date": "2026-12-02",
+        "preview": false,
+        "popularity": 39.8371,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-03T14:02:26.837Z",
+      "updatedAt": "2026-12-03T14:02:29.978Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Violent Night 2",
+        "type": "movie",
+        "collectedAt": "2026-12-03T14:02:29.977Z",
+        "sourceId": "movie:1078446",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1078446",
+        "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1078446",
+            "extract": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Violent_Night_2",
+            "extract": "Violent Night 2 is a 2026 American Christmas action comedy film directed by Tommy Wirkola and written by Pat Casey and Josh Miller. It is a sequel to Violent Night (2022). David Harbour reprises his role as Santa Claus, with Kristen Bell, Jared Harris, Joe Pantoliano, Maxwell Friedman, Daniela Melchior, Maggie Robertson and Andrew Bachelor joining the cast. Violent Night 2 premiered at AMC The Grove 14 in Los Angeles, California, on November 30, 2026, and will be theatrically released in the United States by Universal Pictures on December 4, 2026. The film received mixed reviews from critics. == Premise == After being put on the naughty list and sapped of his magic, Santa Claus must rediscover the true meaning of Christmas while taking on a ruthless gangster who terrorizes a small community. == Cast == David Harbour as Santa Claus, a former Viking warrior-turned Christmas icon known to deliver toys to nice children. Kristen Bell as Mrs. Claus, Santa's wife Jared Harris as Mason, a ruthless gangster Joe Pantoliano as Hartman, a toy store owner and war veteran Maxwell Friedman as Denny, Mason’s primary henchman Daniela Melchior as Erica, a mall elf and hater of Christmas Andrew Bachelor...",
+            "receptionExtract": "==Reception== ===Box office=== In the United States and Canada, ''Violent Night 2'' will be released alongside ''[[Behemoth!]]'', and is projected to gross $10-12{{nbsp}}million in its opening weekend. ===Critical response=== {{RT prose|50|5.8|20|ref=y|access-date=December 3, 2026}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the film a score of 43 out of 100, based on 8 critics, indicating \"mixed or average\" reviews. {{cite web |title=''Violent Night 2'' |url=https://www.metacritic.com/movie/violent-night-2/ |website=[[Metacritic]] |publisher=[[Fandom (website)#Fandom, Inc.|Fandom, Inc.]] |access-date=December 2, 2026 |archive-url= |archive-date= |url-status=}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Violent_Night_2#Reception",
+            "extract": "==Reception== ===Box office=== In the United States and Canada, ''Violent Night 2'' will be released alongside ''[[Behemoth!]]'', and is projected to gross $10-12{{nbsp}}million in its opening weekend. ===Critical response=== {{RT prose|50|5.8|20|ref=y|access-date=December 3, 2026}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the film a score of 43 out of 100, based on 8 critics, indicating \"mixed or average\" reviews. {{cite web |title=''Violent Night 2'' |url=https://www.metacritic.com/movie/violent-night-2/ |website=[[Metacritic]] |publisher=[[Fandom (website)#Fandom, Inc.|Fandom, Inc.]] |access-date=December 2, 2026 |archive-url= |archive-date= |url-status=}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — www.violentnightmovie.com",
+            "url": "https://www.violentnightmovie.com/",
+            "extract": "Watch the trailer, find showtimes, and get tickets for Violent Night 2 on the official movie site. Only In Theaters December 4, 2026",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt32432428. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1078446",
+            "extract": "Tagline: ...and to all a good fight.. Budget: not supplied. Revenue: not supplied. Keywords: holiday, santa claus, dark comedy, mythology, sequel, christmas, action. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Empire",
+            "title": "Violent Night Review - Empire",
+            "url": "https://www.empireonline.com/movies/reviews/violent-night/",
+            "extract": "Here comes Santa Claus. He’s got a sleigh full of presents, a big red coat, and a war hammer covered in the blood of his victims. Ho ho ho! A combination of candy-cane sweet festivities and lashings of fatalities, Violent Night follows in the tracks of Bullet Train , as the latest stunt-spectacular from David Leitch ’s 87North Productions, with Tommy Wirkola ( Dead Snow , Hansel & Gretel: Witch Hunters ) guiding the sleigh this time. Stepping into the boots and beard, as a Nordic warrior turned immortal gift giver, is a charmingly grizzly David Harbour . His Claus has beer on his breath, vomit in his bristles and a hatred for cash presents, Amazon deliveries and apostatising children. This Santa is cynical, but when one of his drop-offs lands him in the middle of a home invasion at a wealthy matriarch’s estate, it might just bring him back to his jolly old self. There’s a thrill in watching Harbour’s Santa tear through the invaders. Held hostage, the volatile Lightstone family are sitting on a vault full of cash: cash that a scenery-chewing, indigestibly-trite John Leguizamo villain wants to get his hands on. When granddaughter Trudy (a charming Leah Brady) escapes their clutches, she partners with Santa to stop the baddies and perhaps spark some Christmas joy that could unite her family. There’s a thrill in watching Harbour’s Santa tear through the invaders, utilising pool balls, darts and a star ornament to illuminatingly gruesome effect, so it’s frustrating when the story pivots to the Hallmark family reunion, which unnecessarily bulks things out. Harbour is excellent, authentically wheezing around like a man who’s had centuries of global celebration on his shoulders. He’s a gift compared to the villains: an annoying, quippy bunch who desperately want to be Hans Gruber, and think escalating edgy expletives will make up for their coal-lump charisma. It’s a pleasure to see them despatched, but for every abominable use of an ice skate blade, there’s some dull family drama to sludge through and the joyfully macabre fun melts away into unfortunate mundanity.",
+            "publishedAt": "Wed, 30 Nov 2022 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Universal Pictures Trinidad and Tobago",
+            "url": "https://www.youtube.com/watch?v=nsimBOyqQac",
+            "extract": "Verified public, embeddable promotional trailer: Violent Night 2 – Official Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 1,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 736,
+          "candidatesFound": 48,
+          "articlesFetched": 1,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 8,
+            "untrustedFinalUrl": 1,
+            "shortOrEmptyArticle": 3,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 4,
+            "resolutionFailed": 35,
+            "finalHosts": [
+              "hollywoodreporter.com",
+              "variety.com",
+              "empireonline.com"
+            ]
+          },
+          "independentReviewCount": 1,
+          "distinctReviewPublishers": [
+            "empireonline.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "nsimBOyqQac",
+        "youtubeVideoTitle": "Violent Night 2 – Official Trailer",
+        "youtubeChannel": "Universal Pictures Trinidad and Tobago",
+        "homepage": "https://www.violentnightmovie.com",
+        "tagline": "...and to all a good fight.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "holiday",
+          "santa claus",
+          "dark comedy",
+          "mythology",
+          "sequel",
+          "christmas",
+          "action"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1078446,
+          "imdb_id": "tt32432428",
+          "wikidata_id": "Q136108814",
+          "facebook_id": "violentnight",
+          "instagram_id": "violentnight",
+          "twitter_id": "ViolentNight"
+        },
+        "releaseDate": "2026-12-02",
+        "genres": [
+          "Action",
+          "Comedy"
+        ],
+        "platforms": [],
+        "cast": [
+          "David Harbour",
+          "Kristen Bell",
+          "Daniela Melchior",
+          "Jared Harris",
+          "Joe Pantoliano",
+          "Maxwell Jacob Friedman",
+          "Andrew Bachelor",
+          "Maggie Robertson",
+          "David Lawrence Brown",
+          "Sarah Luby"
+        ],
+        "crew": [
+          "Tommy Wirkola",
+          "Pat Casey",
+          "Josh Miller"
+        ],
+        "productionCompanies": [
+          "87North Productions",
+          "Universal Pictures"
+        ],
+        "networks": [],
+        "runtime": 110,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 6.8,
+        "ratingScale": 10,
+        "votes": 10,
+        "poster": "https://image.tmdb.org/t/p/w780/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "movie:1588626": {
+      "key": "movie:1588626",
+      "type": "movie",
+      "id": "1588626",
+      "title": "In a Holidaze",
+      "item": {
+        "type": "movie",
+        "id": "1588626",
+        "name": "In a Holidaze",
+        "date": "2026-12-02",
+        "preview": false,
+        "popularity": 36.2944,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-03T14:02:31.250Z",
+      "updatedAt": "2026-12-03T14:02:33.079Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "In a Holidaze",
+        "type": "movie",
+        "collectedAt": "2026-12-03T14:02:33.079Z",
+        "sourceId": "movie:1588626",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1588626",
+        "overview": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1588626",
+            "extract": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/In_a_Holidaze",
+            "extract": "In a Holidaze is a 2026 Netflix time loop comedy film set at Christmas. It is written and directed by Tiffany Paulsen and stars Maddie Ziegler and Rob Lowe. The film is based on the 2020 novel by Christina Lauren. The story centers on Mae Jones who has long loved Andrew Hollis but has always been afraid to tell him. When the Joneses and Hollises spend their traditional Christmas holiday together, May becomes trapped in a repeating series of events until she finally gathers the courage to confess her love and tell everyone the truth. == Plot == Two American families annually spend the Christmas holiday together in a mountain cabin. Rita and Ricky Hollis's sons Andrew and Theo attend with their uncle Simon and his husband Julien and daughter Zuzu. Divorced Elyse and Dan Jones's kids Maelyn (\"Mae\") and Myles attend, as does their cousin Benny, all arriving on December 21st. Mae is unhappy at her job in San Francisco, and her just-engaged roommate has asked her to leave their apartment. She has long loved Andrew; only Benny knows, while the rest of the adults have encouraged a romance between her and Theo. After a couple of drinks on Christmas, Mae kisses flirtatious Theo; Andrew sees them...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.netflix.com",
+            "url": "https://www.netflix.com/title/81901411",
+            "extract": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt34691287. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1588626",
+            "extract": "Tagline: It's the most wonderful time loop of the year.. Budget: not supplied. Revenue: not supplied. Keywords: romcom, time loop, christmas, christmas romance. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — Netflix",
+            "url": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
+            "extract": "Verified public, embeddable promotional trailer: In a Holidaze | Official Trailer | Netflix",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 344,
+          "candidatesFound": 18,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 18,
+            "httpErrors": 5,
+            "untrustedFinalUrl": 6,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 7,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "5f1H5Rk9l4o",
+        "youtubeVideoTitle": "In a Holidaze | Official Trailer | Netflix",
+        "youtubeChannel": "Netflix",
+        "homepage": "https://www.netflix.com/title/81901411",
+        "tagline": "It's the most wonderful time loop of the year.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "romcom",
+          "time loop",
+          "christmas",
+          "christmas romance"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1588626,
+          "imdb_id": "tt34691287",
+          "wikidata_id": "Q141967110",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-02",
+        "genres": [
+          "Romance",
+          "Comedy",
+          "Fantasy"
+        ],
+        "platforms": [],
+        "cast": [
+          "Maddie Ziegler",
+          "Graham Phillips",
+          "Rob Lowe",
+          "Elias Kacavas",
+          "Patton Oswalt",
+          "Jackie Sandler",
+          "Gil Bellows",
+          "Andrea Anders",
+          "Christopher Shyer",
+          "Samer Salem"
+        ],
+        "crew": [
+          "Tiffany Paulsen"
+        ],
+        "productionCompanies": [
+          "Alloy Entertainment"
+        ],
+        "networks": [],
+        "runtime": 107,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 7.5,
+        "ratingScale": 10,
+        "votes": 15,
+        "poster": "https://image.tmdb.org/t/p/w780/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "series:310209": {
+      "key": "series:310209",
+      "type": "series",
+      "id": "310209",
+      "title": "Nine to Six",
+      "item": {
+        "type": "series",
+        "id": "310209",
+        "name": "Nine to Six",
+        "date": "2026-11-25",
+        "preview": false,
+        "popularity": 22.4273,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-03T14:02:34.236Z",
+      "updatedAt": "2026-12-03T14:02:34.829Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No verified official YouTube trailer found for Nine to Six"
+    },
+    "movie:980431": {
+      "key": "movie:980431",
+      "type": "movie",
+      "id": "980431",
+      "title": "Avatar Aang: The Last Airbender",
+      "item": {
+        "type": "movie",
+        "id": "980431",
+        "name": "Avatar Aang: The Last Airbender",
+        "date": "2026-07-24",
+        "preview": false,
+        "popularity": 33.6968,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-03T14:02:36.130Z",
+      "updatedAt": "2026-12-03T14:02:36.183Z",
+      "nextAttemptAt": "2026-12-03T15:02:36.183Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Source HTTP 429 (en.wikipedia.org)",
       "resumeStatus": "queued"
     }
   },
