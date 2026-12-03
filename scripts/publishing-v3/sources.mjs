@@ -606,13 +606,13 @@ export function compactEvidenceForPrompt(evidence) {
     ].includes(source?.kind)).slice(0, 1)
   ];
   const sourceLimit = source => {
-    if (source?.kind === "independent-review") return 2200;
-    if (source?.kind === "encyclopedia-reception") return 1800;
-    if (source?.kind === "encyclopedia") return 1500;
-    if (source?.kind === "official") return 1200;
-    if (source?.kind === "catalog-metadata") return 1000;
-    if (source?.kind === "promotional") return 350;
-    return 400;
+    if (source?.kind === "independent-review") return 1100;
+    if (source?.kind === "encyclopedia-reception") return 850;
+    if (source?.kind === "encyclopedia") return 700;
+    if (source?.kind === "official") return 550;
+    if (source?.kind === "catalog-metadata") return 500;
+    if (source?.kind === "promotional") return 220;
+    return 250;
   };
   const researchSummary = evidence?.researchSummary ? {
     feedsSearched: evidence.researchSummary.feedsSearched,
@@ -630,7 +630,7 @@ export function compactEvidenceForPrompt(evidence) {
   const compact = {
     title:evidence?.title, type:evidence?.type, collectedAt:evidence?.collectedAt,
     sourceId:evidence?.sourceId, sourceName:evidence?.sourceName, sourceUrl:evidence?.sourceUrl,
-    overview:String(evidence?.overview || "").slice(0, 1500),
+    overview:String(evidence?.overview || "").slice(0, 800),
     sources:retained.map(source => ({
       name:source?.name, url:source?.url, kind:source?.kind,
       extract:String(source?.extract || "").slice(0, sourceLimit(source))
