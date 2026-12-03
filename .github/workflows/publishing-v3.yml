@@ -36,7 +36,7 @@ jobs:
         run: npm ci
       - name: Run V3 reliability tests
         run: npm run test:publishing-v3
-      - name: Run one bounded V3 publishing cycle with OpenAI
+      - name: Run one bounded V3 publishing cycle with the configured AI team
         id: publisher
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
