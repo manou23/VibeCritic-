@@ -147,8 +147,11 @@ export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWord
       + " كلمة عربية فعلية جديدة، ليصل إلى 1250–1400 كلمة. أضف تحليلاً مستقلاً لكل قسم، وقارن بوضوح بين آراء الناشرين المذكورين في ملف الأدلة، واشرح نقاط الاتفاق والاختلاف وحدود الاستنتاج. لا تكرر الفقرات ولا تحشو النص ولا تخترع وقائع أو تجربة شخصية أو مصادر. أعد JSON كاملاً مع المحافظة على headline وsummary وverdict وscores وpros وcons الصحيحة وتحديثها عند الحاجة."
       + "\n\n" + repairGuidance;
   }
+  const lengthGuidance = minimumWords > 0
+    ? "الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. "
+    : "لا يوجد حد أدنى للكلمات في المراجعة النقدية؛ عالج الخلل التحريري المحدد دون توسيع النص لمجرد زيادة الطول. ";
   return prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + message.slice(0,300)
-    + ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. "
+    + ". " + lengthGuidance
     + repairGuidance + retryGuidance
     + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.";
 }
