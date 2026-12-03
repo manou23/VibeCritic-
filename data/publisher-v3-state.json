@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T14:53:22.576Z",
+  "updatedAt": "2026-12-03T14:55:49.906Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -9959,14 +9959,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-03T13:50:44.240Z",
-      "updatedAt": "2026-12-03T13:52:51.797Z",
-      "nextAttemptAt": "2026-12-03T14:52:51.797Z",
+      "updatedAt": "2026-12-03T14:55:49.905Z",
+      "nextAttemptAt": "2026-12-03T16:55:49.905Z",
       "evidence": {
         "title": "The Man with the Bag",
         "type": "movie",
-        "collectedAt": "2026-12-03T13:50:48.119Z",
+        "collectedAt": "2026-12-03T14:55:45.116Z",
         "sourceId": "movie:1137888",
         "sourceName": "TMDB",
         "sourceUrl": "https://www.themoviedb.org/movie/1137888",
@@ -9998,6 +9998,15 @@
             "kind": "catalog-metadata"
           },
           {
+            "name": "The Guardian",
+            "title": "Slava: Shooting With Music review – Ukraine’s philanthropist-physicist rock star gives it both barrels - The Guardian",
+            "url": "https://www.theguardian.com/film/2026/dec/01/slava-shooting-with-music-review-okean-elzy-svyatoslav-vakarchuk",
+            "extract": "When he’s not fronting rock band Okean Elzy, Svyatoslav Vakarchuk hangs out with Chris Martin and tours the frontline of the Russia-Ukraine war cheering up the troops, according to this watchable tribute P art concert film, part band-backstory and part history lesson – and all those parts seasoned with a generous dollop of hagiography – this documentary pays tribute to Ukrainian rock band Okean Elzy and, above all, to the group’s lead singer, Svyatoslav “Slava” Vakarchuk. And there are lots of reasons to celebrate Slava and his bandmates’ heroism, given they’ve contributed profits from their concerts to various war-related charities. Slava also serves his country by touring the frontline and training camps with an acoustic guitar to cheer up the troops, who look genuinely chuffed to see him. But are Okean Elzy any good? Well, that’s probably a question better answered by our colleagues in the music press, but to these ears they sound pretty decent, in the mould of big 1990s/2000s stadium guitar bands. So it’s no surprise to see them hanging out and/or performing with Chris Martin of Coldplay and Robert Del Naja of Massive Attack, the latter interviewed extensively here. The clips of eminent American public intellectual Timothy Snyder are a little more surprising, although it certainly makes sense given both Snyder and Slava’s commitment to boosting the soft power of culture-makers in promoting oppressed nations’ identities. For years, Russia tried to diminish Ukrainian culture in order to justify its imperialist, assimilationist ambitions – so in that sense, Okean Elzy and their contemporaries are the (soft) tip of the spear in resisting the aggression, fighting back with power chords as well as Slava’s powerful, vibrato-inflected voice. He certainly comes across as a sincere, likable guy … and how can one not be impressed with a pop star who also has a PhD in theoretical physics? Nevertheless, some might feel the film would be a little more persuasive if it didn’t strain quite so hard to sanctify its subject, about whom we actually learn surprisingly little given how much he’s on screen. The film only mentions in passing his unsuccessful attempt to become a politician like his father, physicist Ivan Vakarchuk, in the late 2010s, and the coverage of Ukrainian politics is exceedingly cursory, limited to the usual platitudes about freedom and democracy. But perhaps the directors, David Morris and Jacqui Morris, felt that didn’t fit the brief. At least they’ve filmed the concert footage well, and the whole package is cut together nicely.",
+            "publishedAt": "Tue, 01 Dec 2026 13:02:00 GMT",
+            "discoveryProvider": "Google News — theguardian.com",
+            "kind": "independent-review"
+          },
+          {
             "name": "IGN",
             "title": "The Man With the Bag Review - IGN",
             "url": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
@@ -10016,15 +10025,6 @@
             "kind": "independent-review"
           },
           {
-            "name": "The Guardian",
-            "title": "The Man With the Bag review – Amazon’s Arnie Santa movie comes up empty",
-            "url": "https://www.theguardian.com/film/2026/dec/02/amazon-the-man-with-the-bag-arnold-schwarzenegger-review",
-            "extract": "Arnold Schwarzenegger returns to the festive genre for a mostly rather limp action comedy that can’t quite get us into the Christmas spirit A s the saying goes, you either stop making holiday movies after playing a man trying to get his son the most in-demand toy for Christmas or you live long enough to see yourself become Santa. So goes the career trajectory of Arnold Schwarzenegger , who led 1996’s Razzie-nominated Jingle All the Way and is now white-haired and bearded enough to don a fur-lined hat for Amazon’s The Man With the Bag. The streamer has tried a little harder than Netflix in the festive arena, loosely focusing more on quality over quantity, recruiting bigger names and budgets for films that more closely resemble something you might have once seen at the cinema rather than on the Hallmark channel. Red One was a $250m-budget adventure with Dwayne Johnson; Candy Cane Lane was led by Eddie Murphy; Oh. What. Fun. boasted a cast including three Oscar nominees and this year’s Clashing Through the Snow was headed up by an of-the-moment heartthrob, an on-paper lineup that puts its rival to shame. But surefire wins have been thin on the ground and simply burning through Jeff Bezos’s money just hasn’t done the trick, each film mostly serving to push us back towards the standard holiday staples instead. The bar for a streaming Christmas film has been lowered enough that “watchable” will now do (I’d argue Red One is the only Amazon offering to have just about met that) and it’s one that The Man With the Bag sadly fails to clear. Like so many other recent examples, it’s a bit of this and a bit of that, here a bit of Elf and a bit of The Santa Clause and a bit of Home Alone 2, but not enough of anything all that new. The inclusion of Arnie is also an obvious nod towards his last festive outing, but as ridiculed as that film might have been on release, it’s slick and serviceable in a way that so many inert mockbusters like this just lamely struggle to be, even with a reportedly sizable budget. Points should be awarded for the unusually plentiful New York City locations (Veselka! Rockefeller Center!), yet despite what should feel like the luxury of on-the-ground shooting in the world’s most iconically Christmassy city, it still feels like we’re stuck playing make-believe in Vancouver. Maybe that’s down to the now mostly unavoidable digital flatness of how it all looks or maybe it’s just the overwhelming listlessness that runs through the thing, further making it all feel more like a lazy corporate exercise rather than a real movie. Keeping things in-house, Amazon’s oversized Reacher star Alan Ritchson is also the lead, making for a miscast petty thief who has just left prison (where he seems to have spent four years doing nothing but weights) and is trying to repair his relationship with his predictably precocious daughter (Berkeley James). But he’s desperate (while living in a spacious high-ceilinged apartment naturally) and when an offer comes in, he bites. The job is to help someone claiming to be Santa (Schwarzenegger) whose magical toy-making bag has been stolen by an evil elf (Awkwafina) and it must be retrieved in order for Christmas to be saved. Shot two years ago and feeling like it maybe should have been kept on the shelf for even longer (arguably for ever!), The Man With the Bag is stuffed with everything from overacted pratfalls, corny life lessons, CG magic, randomly picked-out-of-a-bag cameos, harebrained heists, Mariah Carey jokes, seasonal musical numbers and inelegantly introduced last-act witches, yet once again, in spite of throwing so much snow at the wall, there’s a dearth of Christmas spirit. Nothing really clicks into gear with forced, over-scored manic energy and a script that, despite coming from sitcom pro Allan Rice, is almost entirely free of laughs. Those that do come arrive thanks to Jane Krakowski and former SNL cast member Kyle Mooney, who do enough heavy lifting that I started to worry about back pain. Perhaps like Elf, which might be the modern gold standard for what a PG Christmas film should achieve, the makers should have considered centering those who actually know how to be funny rather than sticking them in one-note outskirts roles. Ritchson and Schwarzenegger just can’t do that much more than remember their lines and anything that might have been amusing (I appreciated Santa’s sudden obsession with salt after his sugar-only diet) falls flat. Even harder to watch is Awkwafina, whose exaggerated and dated shtick is never as funny as the film sorely needs it to be (as bad as 2023’s Genie might have been, it at least benefited from an all-in Melissa McCarthy). There’s something vaguely interesting here about Santa’s punitive strategy of either naughty or nice ignoring the nuance of real life, but it’s spelled out so very obviously and by the rushed antics of the finale, it’s unclear as to what relevance it really has to how things end up. It’s another low-energy swing and a miss for Amazon, although as it lives on a streaming platform, The Man With the Bag does at least sit comfortably next to better, older options (Elf is literally right there on Prime right now!) and, this season, I would once again suggest the easy warmth of nostalgia over the cold underwhelm of the new.",
-            "publishedAt": "Wed, 02 Dec 2026 11:04:00 GMT",
-            "discoveryProvider": "Bing News",
-            "kind": "independent-review"
-          },
-          {
             "name": "YouTube — Amazon Prime Video UK & IE",
             "url": "https://www.youtube.com/watch?v=xigL6w9YMTU",
             "extract": "Verified public, embeddable promotional trailer: The Man with the Bag - Official Trailer | Prime Video",
@@ -10038,29 +10038,29 @@
             "Bing News RSS"
           ],
           "feedsSearched": 17,
-          "feedItems": 716,
+          "feedItems": 855,
           "candidatesFound": 48,
-          "articlesFetched": 3,
+          "articlesFetched": 4,
           "fetchDiagnostics": {
             "attempted": 48,
-            "httpErrors": 9,
-            "untrustedFinalUrl": 2,
+            "httpErrors": 8,
+            "untrustedFinalUrl": 0,
             "shortOrEmptyArticle": 2,
             "fetchExceptions": 0,
-            "aggregatorResolved": 4,
-            "resolutionFailed": 32,
+            "aggregatorResolved": 6,
+            "resolutionFailed": 34,
             "finalHosts": [
+              "theguardian.com",
               "variety.com",
               "ign.com",
-              "screenrant.com",
-              "theguardian.com"
+              "screenrant.com"
             ]
           },
           "independentReviewCount": 3,
           "distinctReviewPublishers": [
+            "theguardian.com",
             "ign.com",
-            "screenrant.com",
-            "theguardian.com"
+            "screenrant.com"
           ],
           "officialSourceCollected": false,
           "catalogSource": "TMDB",
@@ -10142,7 +10142,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "Article is too short: 680 words",
+      "lastError": "All configured writing providers failed: gemini: Gemini fallback chain failed. Model results: gemini-3.8-flash: gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage. || gemini-3.6-flash: gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n || gemini-3.5-flash-lite: gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This mode",
       "resumeStatus": "queued"
     },
     "series:130853": {
