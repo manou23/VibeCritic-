@@ -10,14 +10,15 @@ const OPENAI_MAX_OUTPUT_TOKENS = 10000;
 
 export function availableProviders() {
   const providers = [];
-  if (env.GEMINI_API_KEY && env.PUBLISHER_V3_GEMINI_ENABLED !== "false") {
+  const openAiEnabled = /^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_OPENAI_ENABLED || "").trim());
+  if (String(env.GEMINI_API_KEY || "").trim() && String(env.PUBLISHER_V3_GEMINI_ENABLED || "").trim().toLowerCase() !== "false") {
     providers.push({
       id:"gemini",
       key:"GEMINI_API_KEY",
       model:env.PUBLISHER_V3_GEMINI_MODEL || "gemini-3.8-flash"
     });
   }
-  if (env.OPENAI_API_KEY && env.PUBLISHER_V3_OPENAI_ENABLED === "true") {
+  if (String(env.OPENAI_API_KEY || "").trim() && openAiEnabled) {
     providers.push({
       id:"openai",
       key:"OPENAI_API_KEY",
@@ -206,5 +207,5 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
       if (providerId) break;
     }
   }
-  throw new Error("All configured writing providers failed: " + failures.join(" | "));
+  throw new Error("All configured writing providers failed (available: " + providers.map(provider=>provider.id).join(", ") + "; OpenAI enabled: " + openAiEnabled + "; OpenAI key present: " + Boolean(String(env.OPENAI_API_KEY || "").trim()) + "): " + failures.join(" | "));
 }
