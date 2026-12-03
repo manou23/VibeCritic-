@@ -463,7 +463,22 @@ export function selectEligibleCandidate(candidates, { used = new Set(), jobs = {
     !publishedIdentityKeys(x.type,x.id,x.name,x.date).some(key=>used.has(key)) &&
     !jobs[x.type + ":" + x.id]
   );
-  eligible.sort((a,b) => (counts[a.type] ?? 0) - (counts[b.type] ?? 0) || Number(b.popularity || 0) - Number(a.popularity || 0));
+  // Prefer recently released works (2026, then 2025, then 2024). Upcoming
+  // previews remain eligible but do not displace released works. Within each
+  // release-year tier, preserve category balance before popularity.
+  const releaseTier = candidate => {
+    if (candidate.preview || String(candidate.date || "") > today) return 0;
+    const year = Number(String(candidate.date || "").slice(0,4));
+    if (year >= 2026) return 3;
+    if (year >= 2025) return 2;
+    return 1; // 2024 remains a supported fallback year.
+  };
+  eligible.sort((a,b) =>
+    releaseTier(b) - releaseTier(a) ||
+    (counts[a.type] ?? 0) - (counts[b.type] ?? 0) ||
+    String(b.date || "").localeCompare(String(a.date || "")) ||
+    Number(b.popularity || 0) - Number(a.popularity || 0)
+  );
   return eligible[0] || null;
 }
 export async function discoverCandidate(state) {
