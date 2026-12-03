@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T10:16:41.635Z",
+  "updatedAt": "2026-12-03T10:18:50.842Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -7590,14 +7590,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-03T01:50:40.885Z",
-      "updatedAt": "2026-12-03T01:50:49.109Z",
-      "nextAttemptAt": "2026-12-03T02:50:49.109Z",
+      "updatedAt": "2026-12-03T10:18:50.842Z",
+      "nextAttemptAt": "2026-12-03T12:18:50.842Z",
       "evidence": {
         "title": "Assassin's Creed Shadows",
         "type": "game",
-        "collectedAt": "2026-12-03T01:50:48.233Z",
+        "collectedAt": "2026-12-03T10:18:49.641Z",
         "sourceId": "game:981791",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/assassins-creed-shadows",
@@ -7627,15 +7627,6 @@
             "url": "https://www.ubisoft.com/en-gb/game/assassins-creed/shadows",
             "extract": "Official site. Dive into an epic action-adventure in Feudal Japan! Play on PS5, Xbox Series X|S, Nintendo Switch 2 and PC (Ubisoft Store, Steam &amp; more). Available now on PlayStation®5, Xbox Series X|S, Nintendo Switch™ 2, Ubisoft+, Amazon Luna, Macs with Apple silicon via the Mac App Store as well as Windows PC through the Ubisoft Store, Steam and the Epic Games Store. Also coming to iPad. Travel to a new distinctive region - the island of Awaji - a place of mysterious beauty. Available now. Get more with the Premium Edition, featuring the “Claws of Awaji” expansion — over 10 hours of adventure, a new region, storyline, and foes. You’ll also unlock legendary gear and weapon sets for both Naoe and Yasuke, legendary mount, and trinket. Plus, customize your hideout with 4 unique ornaments. Get the most premium offer for Assassin’s Creed Shadows with the Collector’s Edition, available for pre-order in limited quantities. Enhance your game experience with additional digital content, including two cosmetics packs. Enjoy a unique dual character statue, along with other exclusive physical items. Now that Assassin’s Creed Shadows is available, discover the creations of the community with the photo mode and/or submit your own creations from the game! Get ready to explore every corner of Assassin’s Creed Shadows with the Complete Official Guide by Piggyback – an all-encompassing tome that will accompany you along your journey. Coming March 20th in two massive editions. Pre-order now at your retailer of choice! Check out unique In-Game items available for purchase, from cosmetics bundles for Naoe & Yasuke, weapons, mounts, hideouts items and way more! Live the intertwined stories of Naoe, an adept shinobi Assassin from Iga Province, and Yasuke, the powerful African samurai of historical legend. Against the backdrop of the turbulent late Sengoku period, this remarkable duo will discover their common destiny as they usher in a new era for Japan. Discover the captivating open world of feudal Japan, from spectacular castle towns and bustling ports to peaceful shrines and pastoral landscapes. Adventure through unpredictable weather, changing seasons, and reactive environments. As the quick-witted and agile Naoe, use noise, light, and shadows to evade detection as enemies respond to their changing surroundings. Distract guards using kunai, shuriken, and smoke bombs, infiltrate enemy bases with your grappling hook and parkour skills, and assassinate your targets with the hidden blade. As the charismatic samurai Yasuke, strike your foes with brutal precision and power. Use his combat-oriented skills to attack, block, parry, and defeat your enemies. Master the vast arsenal of weapons at your disposal – featuring katana, kanabo, bows, naginata, and more – to free Japan from its oppressors. Travel the world, explore, and scout your surroundings to gather vital intel. Build your network of spies to be your eyes and ears across locations to unveil new areas and hunt down your next target. Along the way, recruit several allies with highly specialized skills and abilities to help accomplish your missions. You decide whether to play as a shinobi or samurai. Master complementary playstyles of two fully realized protagonists, approach quests with whichever character you prefer, as each possesses their own respective progression, stats, skills, and gear. Trained as a shinobi assassin from Iga Province, Naoe sets out to travel through Japan on a quest for revenge to fulfil an impossible promise. After completing his training to become a skilled samurai, Yasuke finds a new purpose confronting the demons of his past.",
             "kind": "official"
-          },
-          {
-            "name": "IGN",
-            "title": "Assassin's Creed Shadows Video Review - IGN",
-            "url": "https://www.ign.com/videos/assassins-creed-shadows-video-review",
-            "extract": "Assassin’s Creed Shadows reviewed by Jarrett Green on PC and PlayStation 5. Also available on Xbox Series X/S. Assassin’s Creed Shadows takes a flashing blade to the series’ established norms, trimming them to a more precise form in lieu of chopping them down outright. Combat is aggressive and requires more intentional parrying and skill management than in the past, and exploring the gorgeous provinces of Sengoku-period Japan is encouraged thanks to the revamped map that deemphasizes collecting icons and checking off lists. Naoe and Yasuke are well-realized and memorable protagonists, even though most of the story they drive follows pretty predictable paths. Both have unique playstyles that bolster each other’s weaknesses, but they are ultimately imbalanced by the fact that you can make use of the stealth and exploration skills of the master shinobi far more than the superhuman strength of the samurai. This isn’t the Assassin’s Creed that will change the minds of folks that never connected with the series before, but for those of us with lots of hours logged in the Animus, the sum of Shadows’ parts provide a refreshing realignment of the series that you should not skip.",
-            "publishedAt": "Tue, 18 Mar 2025 07:00:00 GMT",
-            "discoveryProvider": "Google News — ign.com",
-            "kind": "independent-review"
           },
           {
             "name": "IGN Africa",
@@ -7701,6 +7692,15 @@
             "kind": "independent-review"
           },
           {
+            "name": "Nintendo Life",
+            "title": "Review: Assassin's Creed Shadows (Switch 2) - An Ambitious Port Of A Captivating Series Refresh - Nintendo Life",
+            "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/assassins-creed-shadows",
+            "extract": "Assassin's Creed , Ubisoft’s flagship series, has delivered two decades of time-hopping adventure. Over the years, it has spawned a glut of expansions and spin-offs, building a franchise with a legion of faithful fans. Moving away from the Hitman -like structure of working through a target list, the series reinvented itself and shifted into gigantic open-world sandboxes filled with light RPG elements and enough quests to keep you busy until the next instalment arrived. Shadows , which launched on other platforms in March, landed at a moment of truth for the franchise. Mirage received a lukewarm reception, and confidence in Ubisoft’s output has been fading. Finally unsheathing the long-requested feudal Japanese setting felt like a Hail Mary, and for the most part, it works. This is one of the most engrossing worlds the series has created, supported by two engaging and wildly different protagonists who are a joy to play as. This instalment also marks the first time the new(est) mainline title has been released on a Nintendo console since Black Flag on Wii U back in the bygone age of 2013. It’s a huge game, a technical powerhouse, competing with Cyberpunk for the opportunity to make your Switch 2 really sweat. It’s worth noting early on that performance and general visual presentation are solid, with some caveats, but more on that later. Taking place at the tail end of the Sengoku period, Shadows tracks two parallel journeys across the Kansai region of Japan. Though shaped by the machinations of Oda Nobunaga, a pivotal figure in Japanese history, the story is a familiar revenge tale. Driven to recover a mysterious family heirloom and avenge her father, Naoe hunts down the Onryo, a masked clan of villains. Meanwhile, the Mozambican slave turned samurai Yasuke serves under Nobunaga and struggles through a life of self-discovery and moral conflict. Their paths eventually cross, and the two become allies, hunting down the corrupting forces spreading across the land and taking down the Onryo one mask at a time. The Animus element has been pushed far into the background of the series of late, although there is still an overarching mystery involving an omniscient voice, who occasionally reminded me that I was controlling someone who was, in turn, controlling Naoe and Yasuke. The hook that separates Shadows from other titles in the series is the stark mechanical differences between its dual heroes. Naoe is your traditional assassin type, athletic, sneaky, and equipped with the traditional hidden blade. Sneaking through shadows (light sources can be snuffed out for better stealth), clambering across rooftops and utilising tools to escape combat, this is Naoe’s bread and butter. Yasuke, on the other hand, is essentially a walking brick wall. He’s an armour-clad brute who smashes through gates, dominates groups of enemies in a fight and has the loudest methods of offence. Unlike Syndicate , the series' last stab at swappable protagonists, these characters never have parity. They remain two distinct playstyles and expansive upgrade trees only broaden the gulf between them. Given his size, Yasuke is incapable of most stealth and traversal options, comically falling through tightropes and crashing to the ground during leaps of faith. Conversely, Naoe doesn't last long in fights with multiple enemies, favouring hidden blade kills and misdirection. Some quests are meant for either Yasuke or Naoe, and long stretches of the story lock you into one specific character. For the most part, though, you are free to cycle between them. This contrast adds a sense of variety and choice that the series hasn't really had before. It’s engaging to look at an enemy outpost and decide on the sneaky approach or the one-man army raid. Combat is also pleasingly versatile, with both protagonists having several main weapon and projectile choices. Highlights include Naoe’s Kusarigama moveset and Yasuke’s Teppo build (long guns and explosives). Outside of weaponry, there’s a mountain of gear to be collected, upgraded and cosmetic-swapped. There is, of course, a microtransaction store for ever more elaborate gear, but this can be ignored. Establishing a rhythm with both characters is easy because you’re going to spend a lot of time with them. Modern Assassin's Creed games are overflowing with activities scattered across their expansive maps. You get a titanic main quest that can easily take 80 to 100 hours to finish, along with hundreds of side quests, including Animus quests that refresh endlessly. There are many more organisations to dismantle outside the Onryo, new ones popping up on your objective board almost constantly. If you want to dive deep into a single game for a couple of hundred hours, Shadows is built for that kind of time sink. Still, it all feels a bit stretched. Many quests boil down to long treks across the map to speak with an NPC, followed by another trek back to the quest giver so you can start the next errand. There are plenty of activities that try to break up the repetition, including a painting minigame with cute animals and a fun but shallow base-building mechanic, also with cute animals. Even so, I still find myself longing for the simplicity of Altair and Ezio’s adventures. But what of performance? How does this, a uniquely tailored current-gen experience, play on Switch 2? The short answer is mostly good. Ubisoft has been uncharacteristically transparent about how Shadows has been tuned to run on Nintendo’s hardware. Much like the exemplary port of Cyberpunk 2077, Shadows uses DLSS for upscaling and VRR to maintain stable frames in undocked mode. Visual sacrifices have been made to the game's detailing to preserve stability. Players familiar with other versions will notice the difference, yet it remains an impressive-looking game. Some of the character models can look a bit waxen in dialogue scenes and occasionally texture issues blight the environment, but these issues aren't too frequent. Busy population centres like Osaka can cause the frame rate to dip below its 30fps target, and that becomes far more noticeable when undocked. You spend a lot of time moving through areas packed with NPCs, so this lack of stability stands out. Combat with multiple enemies, which is a staple of playing as Yasuke, holds up better even when smoke and explosions fill the screen. Sneaking around as Naoe relies on the spatial awareness that a smooth camera provides, and that is never an issue here. For the most part, Shadows is an admirable port of a graphical powerhouse. I cast my mind back to 2017, when I played DOOM on Switch and was astonished at how well it had been optimised for the underpowered console. Shadows on Switch 2 feels like a colossal achievement, only slightly reduced by moments when it strains under the pressure of the handheld console's capabilities. This technical ambition is most evident when taking in the rich design of the open world. Racing through the Kansai countryside while the wind kicks up leaves and ground clutter around your horse feels richly atmospheric. The amount of colour and detail on display is staggering at times. Seasonal changes add to the natural splendour even more, creating ever-shifting biomes. Touch controls are included, but only for menus and the base builder, and mouse controls are sadly missing. There is a useful Ubisoft Connect feature that lets you carry your progression across consoles. The Switch 2 version comes with all patched-in content that is already available on other systems. The Claws of Awaji expansion is not bundled, although it will be available to purchase separately in February. Outside of the technical ups and downs of its transition to Switch 2, Assassin's Creed Shadows remains a thoroughly enjoyable refresh for the series. Taking its most captivating open world to date and offering two distinct playstyles, it goes a long way toward appeasing current franchise fans while nurturing a new generation of assassins, presenting a huge, intricately crafted depiction of feudal Japan and giving you enjoyable dual protagonists to usher you through it.",
+            "publishedAt": "Tue, 02 Dec 2025 08:00:00 GMT",
+            "discoveryProvider": "Google News — nintendolife.com",
+            "kind": "independent-review"
+          },
+          {
             "name": "YouTube — XBOX",
             "url": "https://www.youtube.com/watch?v=evC13w8URDc",
             "extract": "Verified public, embeddable promotional trailer: Assassin's Creed Shadows: Official World Premiere Trailer",
@@ -7714,42 +7714,42 @@
             "Bing News RSS"
           ],
           "feedsSearched": 16,
-          "feedItems": 949,
+          "feedItems": 1034,
           "candidatesFound": 48,
-          "articlesFetched": 23,
+          "articlesFetched": 21,
           "fetchDiagnostics": {
             "attempted": 48,
             "httpErrors": 4,
             "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 5,
+            "shortOrEmptyArticle": 6,
             "fetchExceptions": 0,
-            "aggregatorResolved": 28,
-            "resolutionFailed": 16,
+            "aggregatorResolved": 27,
+            "resolutionFailed": 17,
             "finalHosts": [
-              "me.ign.com",
-              "nl.ign.com",
               "nordic.ign.com",
+              "me.ign.com",
               "za.ign.com",
               "ign.com",
-              "eurogamer.net",
+              "nl.ign.com",
               "gamesradar.com",
               "pcgamer.com",
-              "nintendolife.com",
+              "eurogamer.net",
               "rockpapershotgun.com",
+              "pushsquare.com",
               "videogameschronicle.com",
-              "pushsquare.com"
+              "nintendolife.com"
             ]
           },
           "independentReviewCount": 8,
           "distinctReviewPublishers": [
-            "ign.com",
             "za.ign.com",
             "me.ign.com",
             "eurogamer.net",
             "pcgamer.com",
             "gamesradar.com",
             "rockpapershotgun.com",
-            "videogameschronicle.com"
+            "videogameschronicle.com",
+            "nintendolife.com"
           ],
           "officialSourceCollected": true,
           "catalogSource": "RAWG",
@@ -7789,7 +7789,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 82196, Requested 26765. Please try again in 64h31m9.12s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 95868, Requested 28214. Please try again in 173h23m25.44s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": "queued"
     }
   },
