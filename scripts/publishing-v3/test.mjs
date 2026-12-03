@@ -4,7 +4,7 @@ import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds } from "./sources.mjs";
+import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, compactEvidenceForPrompt } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -60,6 +60,24 @@ const editorialEvidence = [
 assert.equal(hasIndependentReviewEvidence(editorialEvidence),true);
 assert.equal(hasIndependentReviewEvidence([editorialEvidence[0],{...editorialEvidence[1],url:"https://ign.com/another-review"}]),false);
 assert.equal(hasIndependentReviewEvidence([{...editorialEvidence[0],extract:"too short"}]),false);
+const oversizedEvidence = {
+  ...evidence,
+  overview:"O".repeat(12000),
+  researchSummary:{feedsSearched:20,feedItems:50,candidatesFound:20,articlesFetched:8,independentReviewCount:8,distinctReviewPublishers:["ign.com","gamespot.com","eurogamer.net","pcgamer.com","polygon.com","extra.com"],fetchDiagnostics:{raw:"x".repeat(5000)}},
+  sources:[
+    {kind:"catalog-metadata",name:"Catalog",url:"https://example.com/catalog",extract:"C".repeat(10000)},
+    {kind:"encyclopedia",name:"Wikipedia",url:"https://en.wikipedia.org/wiki/Test",extract:"W".repeat(10000)},
+    {kind:"encyclopedia-reception",name:"Wikipedia reception",url:"https://en.wikipedia.org/wiki/Test#Reception",extract:"R".repeat(10000)},
+    ...Array.from({length:8},(_,index)=>({kind:"independent-review",name:"Review "+index,url:"https://review"+index+".example/review",extract:"I".repeat(10000)}))
+  ]
+};
+const compactedEvidence = compactEvidenceForPrompt(oversizedEvidence);
+assert.ok(JSON.stringify(compactedEvidence).length < 40000);
+assert.equal(compactedEvidence.sources.filter(source=>source.kind==="independent-review").length,5);
+assert.ok(compactedEvidence.sources.filter(source=>source.kind==="independent-review").every(source=>source.extract.length===3600));
+assert.equal(compactedEvidence.overview.length,2400);
+assert.equal(compactedEvidence.researchSummary.fetchDiagnostics,undefined);
+
 const gameFeeds = buildReviewSearchFeeds("Example Game","game");
 const movieFeeds = buildReviewSearchFeeds("Example Film","movie");
 const seriesFeeds = buildReviewSearchFeeds("Example Series","series");
