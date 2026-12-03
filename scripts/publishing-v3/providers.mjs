@@ -1,30 +1,73 @@
 import { parseJsonResponse } from "../review-json.mjs";
 
 const env = process.env;
-const OPENAI_MAX_CALLS_PER_RUN = 2;
+const MAX_CALLS_PER_PROVIDER_PER_RUN = 2;
+const GEMINI_MAX_OUTPUT_TOKENS = 10000;
 const OPENAI_MAX_OUTPUT_TOKENS = 10000;
 
 export function availableProviders() {
-  return env.OPENAI_API_KEY && env.PUBLISHER_V3_OPENAI_ENABLED === "true"
-    ? [{ id:"openai", key:"OPENAI_API_KEY", model:env.PUBLISHER_V3_OPENAI_MODEL || "gpt-6-luna" }]
-    : [];
+  const providers = [];
+  if (env.GEMINI_API_KEY && env.PUBLISHER_V3_GEMINI_ENABLED !== "false") {
+    providers.push({
+      id:"gemini",
+      key:"GEMINI_API_KEY",
+      model:env.PUBLISHER_V3_GEMINI_MODEL || "gemini-3.8-flash"
+    });
+  }
+  if (env.OPENAI_API_KEY && env.PUBLISHER_V3_OPENAI_ENABLED === "true") {
+    providers.push({
+      id:"openai",
+      key:"OPENAI_API_KEY",
+      model:env.PUBLISHER_V3_OPENAI_MODEL || "gpt-6-luna"
+    });
+  }
+  return providers;
 }
 
-export async function generateJson(prompt, { providerId, skipProviderId, maxTokens = 10000 } = {}) {
-  const provider = availableProviders()[0];
-  if (!provider || (providerId && provider.id !== providerId)) {
-    throw new Error("OpenAI is not configured: add OPENAI_API_KEY and enable PUBLISHER_V3_OPENAI_ENABLED");
+function reserveCall(provider) {
+  const key = "__vibecritic" + provider.id[0].toUpperCase() + provider.id.slice(1) + "Calls";
+  const calls = Number(globalThis[key] || 0);
+  if (calls >= MAX_CALLS_PER_PROVIDER_PER_RUN) {
+    throw new Error(provider.id + " per-run request limit reached (" + MAX_CALLS_PER_PROVIDER_PER_RUN + ")");
   }
-  // A quality retry may use OpenAI again; it never falls back to another provider.
-  if (skipProviderId && skipProviderId !== "openai") {
-    throw new Error("Requested provider is not available: " + skipProviderId);
+  globalThis[key] = calls + 1;
+}
+
+async function generateWithGemini(prompt, provider, maxTokens) {
+  const response = await fetch(
+    "https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(provider.model) + ":generateContent",
+    {
+      method:"POST",
+      headers:{ "content-type":"application/json", "x-goog-api-key":env.GEMINI_API_KEY },
+      body:JSON.stringify({
+        systemInstruction:{parts:[{text:"أنت كاتب صحفي وناقد ترفيهي محترف لموقع VibeCritic. اكتب بالعربية الفصحى السلسة، وكن دقيقاً ولا تختلق معلومات. أعد JSON صالحاً فقط."}]},
+        contents:[{role:"user",parts:[{text:prompt}]}],
+        generationConfig:{temperature:0.55,responseMimeType:"application/json",maxOutputTokens:Math.min(maxTokens,GEMINI_MAX_OUTPUT_TOKENS)}
+      }),
+      signal:AbortSignal.timeout(120000)
+    }
+  );
+  if (!response.ok) throw new Error("gemini HTTP " + response.status + ": " + (await response.text()).slice(0,500));
+  const data = await response.json();
+  const candidate = data.candidates?.[0];
+  const raw = (candidate?.content?.parts || []).map(part=>part.text || "").join("");
+  if (!raw || candidate?.finishReason === "MAX_TOKENS") {
+    throw new Error("gemini returned an empty/incomplete response (reason=" + (candidate?.finishReason || "unknown") + ")");
   }
-  const calls = Number(globalThis.__vibecriticOpenAICalls || 0);
-  if (calls >= OPENAI_MAX_CALLS_PER_RUN) {
-    throw new Error("OpenAI per-run request limit reached (" + OPENAI_MAX_CALLS_PER_RUN + ")");
-  }
-  globalThis.__vibecriticOpenAICalls = calls + 1;
-  const maxOutputTokens = Math.min(maxTokens, OPENAI_MAX_OUTPUT_TOKENS);
+  let value;
+  try { value = parseJsonResponse(raw); }
+  catch (error) { throw new Error("gemini returned invalid/incomplete JSON: " + error.message); }
+  const usage = data.usageMetadata || {};
+  return {
+    value,
+    provider:"gemini",
+    model:provider.model,
+    tokens:(Number(usage.promptTokenCount)||0)+(Number(usage.candidatesTokenCount)||0)+(Number(usage.thoughtsTokenCount)||0),
+    requests:1
+  };
+}
+
+async function generateWithOpenAI(prompt, provider, maxTokens) {
   const response = await fetch("https://api.openai.com/v1/responses", {
     method:"POST",
     headers:{ "content-type":"application/json", authorization:"Bearer " + env.OPENAI_API_KEY },
@@ -34,7 +77,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
         { role:"system", content:[{type:"input_text",text:"أنت محرر نقدي عربي دقيق. أعد JSON صالحاً فقط ولا تختلق معلومات."}] },
         { role:"user", content:[{type:"input_text",text:prompt}] }
       ],
-      max_output_tokens:maxOutputTokens,
+      max_output_tokens:Math.min(maxTokens,OPENAI_MAX_OUTPUT_TOKENS),
       text:{format:{type:"json_object"}}
     }),
     signal:AbortSignal.timeout(120000)
@@ -53,14 +96,47 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
   }
   let value;
   try { value = parseJsonResponse(raw); }
-  catch (error) {
-    throw new Error("openai returned invalid/incomplete JSON: " + error.message);
-  }
+  catch (error) { throw new Error("openai returned invalid/incomplete JSON: " + error.message); }
   const usage = data.usage || {};
   return {
     value,
     provider:"openai",
+    model:provider.model,
     tokens:Number(usage.total_tokens) || (Number(usage.input_tokens||0)+Number(usage.output_tokens||0)),
     requests:1
   };
+}
+
+export async function generateJson(prompt, { providerId, skipProviderId, maxTokens = 10000 } = {}) {
+  const providers = availableProviders();
+  if (!providers.length) {
+    throw new Error("No writing provider is configured: add GEMINI_API_KEY (primary) or enable OpenAI with OPENAI_API_KEY and PUBLISHER_V3_OPENAI_ENABLED=true");
+  }
+
+  // Quality retries stay with the provider that wrote the first draft. Initial attempts
+  // use Gemini first and fall back to OpenAI only when Gemini is unavailable or fails.
+  const requestedId = providerId || skipProviderId;
+  const candidates = requestedId
+    ? providers.filter(provider=>provider.id === requestedId)
+    : providers;
+  if (!candidates.length) throw new Error("Requested writing provider is not available: " + requestedId);
+
+  const failures = [];
+  let requests = 0;
+  let tokens = 0;
+  for (const provider of candidates) {
+    try {
+      reserveCall(provider);
+      const result = provider.id === "gemini"
+        ? await generateWithGemini(prompt,provider,maxTokens)
+        : await generateWithOpenAI(prompt,provider,maxTokens);
+      return { ...result, requests:requests + result.requests, tokens:tokens + result.tokens };
+    } catch (error) {
+      requests += 1;
+      tokens += Number(error?.tokens)||0;
+      failures.push(provider.id + ": " + String(error?.message||error));
+      if (requestedId) break;
+    }
+  }
+  throw new Error("All configured writing providers failed: " + failures.join(" | "));
 }
