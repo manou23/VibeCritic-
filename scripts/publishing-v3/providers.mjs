@@ -146,11 +146,24 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
             result = await generateWithGemini(prompt,provider,maxTokens);
           } catch (secondError) {
             if (!isCapacityError(secondError)) throw secondError;
-            const fallbackModel = env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL || "gemini-3.5-flash-lite";
-            if (fallbackModel === provider.model) throw secondError;
-            reserveCall(provider);
-            providerRequests += 1;
-            result = await generateWithGemini(prompt,{...provider,model:fallbackModel},maxTokens);
+            const fallbackModels = String(
+              env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS ||
+              env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL ||
+              "gemini-3.6-flash,gemini-3.5-flash-lite"
+            ).split(",").map(model=>model.trim()).filter(model=>model && model !== provider.model);
+            let fallbackError = secondError;
+            for (const fallbackModel of fallbackModels) {
+              try {
+                reserveCall(provider);
+                providerRequests += 1;
+                result = await generateWithGemini(prompt,{...provider,model:fallbackModel},maxTokens);
+                break;
+              } catch (error) {
+                fallbackError = error;
+                if (!isCapacityError(error)) throw error;
+              }
+            }
+            if (!result) throw fallbackError;
           }
         }
       } else {
