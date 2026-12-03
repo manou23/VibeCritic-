@@ -1,4 +1,6 @@
 import { parseJsonResponse } from "../review-json.mjs";
+import fs from "node:fs/promises";
+import path from "node:path";
 
 const env = process.env;
 const MAX_CALLS_PER_PROVIDER_PER_RUN = 5;
@@ -18,8 +20,8 @@ export function availableProviders() {
   if (String(env.CF_WORKERS_AI_API_TOKEN || "").trim() && String(env.CF_AI_GATEWAY_ACCOUNT_ID || "").trim()) {
     providers.push({id:"cloudflare-workers-ai",key:"CF_WORKERS_AI_API_TOKEN",model:env.PUBLISHER_V3_CF_WORKERS_AI_MODEL||"@cf/openai/gpt-oss-20b"});
   }
-  if (String(env.OPENAI_API_KEY || "").trim() && openAiEnabled) providers.push({id:"openai",key:"OPENAI_API_KEY",model:env.PUBLISHER_V3_OPENAI_MODEL||"gpt-6-luna"});
   if (String(env.OPENROUTER_API_KEY || "").trim()) providers.push({id:"openrouter",key:"OPENROUTER_API_KEY",model:env.PUBLISHER_V3_OPENROUTER_MODEL||"openrouter/free"});
+  if (String(env.OPENAI_API_KEY || "").trim() && openAiEnabled) providers.push({id:"openai",key:"OPENAI_API_KEY",model:env.PUBLISHER_V3_OPENAI_MODEL||"gpt-6-luna"});
   return providers;
 }
 
@@ -29,6 +31,7 @@ export function estimateRequestTokens(prompt,maxTokens=10000) {
 
 const providerBudgetState = new Map();
 let totalRunRequests = 0;
+let budgetLoadPromise = null;
 let openRouterQuotaSnapshot = null;
 let openRouterQuotaChecked = false;
 
@@ -40,6 +43,30 @@ function budgetConfig(provider) {
 function providerUsage(provider) {
   if(!providerBudgetState.has(provider.id))providerBudgetState.set(provider.id,{reservedTokens:0,usedTokens:0,requests:0,blocked:false,remainingTokens:null,remainingRequests:null});
   return providerBudgetState.get(provider.id);
+}
+async function loadBudgetState() {
+  if(budgetLoadPromise)return budgetLoadPromise;
+  budgetLoadPromise=(async()=>{
+    const today=new Date().toISOString().slice(0,10);
+    const file=String(env.PUBLISHER_V3_BUDGET_STATE_PATH||"data/publisher-v3-provider-budget.json");
+    try {
+      const saved=JSON.parse(await fs.readFile(file,"utf8"));
+      if(saved.date===today&&saved.providers&&typeof saved.providers==="object") {
+        for(const [id,value] of Object.entries(saved.providers)) {
+          providerBudgetState.set(id,{reservedTokens:0,usedTokens:(Number(value.usedTokens)||0)+(Number(value.reservedTokens)||0),requests:0,dailyRequests:Number(value.dailyRequests)||0,blocked:false,remainingTokens:null,remainingRequests:null});
+        }
+      }
+    } catch {}
+  })();
+  return budgetLoadPromise;
+}
+async function persistBudgetState() {
+  const today=new Date().toISOString().slice(0,10);
+  const file=String(env.PUBLISHER_V3_BUDGET_STATE_PATH||"data/publisher-v3-provider-budget.json");
+  const providers={};
+  for(const [id,value] of providerBudgetState.entries())providers[id]={usedTokens:value.usedTokens,reservedTokens:value.reservedTokens,dailyRequests:value.dailyRequests};
+  await fs.mkdir(path.dirname(file),{recursive:true});
+  await fs.writeFile(file,JSON.stringify({version:1,date:today,updatedAt:new Date().toISOString(),providers},null,2)+"\n","utf8");
 }
 async function refreshOpenRouterQuota() {
   if(openRouterQuotaChecked)return openRouterQuotaSnapshot;
@@ -55,7 +82,7 @@ async function refreshOpenRouterQuota() {
   } catch(error) {openRouterQuotaSnapshot={available:false,reason:"quota check failed: "+String(error?.message||error).slice(0,160)};}
   return openRouterQuotaSnapshot;
 }
-function reserveCall(provider,prompt,maxTokens) {
+async function reserveCall(provider,prompt,maxTokens) {
   const enabled=/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim());
   if(!enabled) {
     const key="__vibecritic"+provider.id[0].toUpperCase()+provider.id.slice(1).replace(/-([a-z])/g,(_,x)=>x.toUpperCase())+"Calls";
@@ -64,19 +91,22 @@ function reserveCall(provider,prompt,maxTokens) {
     globalThis[key]=calls+1;
     return null;
   }
+  await loadBudgetState();
   const usage=providerUsage(provider),config=budgetConfig(provider),estimate=estimateRequestTokens(prompt,Math.min(maxTokens,10000));
   if(usage.blocked)throw new Error(provider.id+" blocked for this run after a quota/rate-limit response");
   if(usage.requests>=config.runRequests)throw new Error(provider.id+" run request budget exhausted");
   if(totalRunRequests>=Number(env.PUBLISHER_V3_TOTAL_RUN_REQUEST_BUDGET||8))throw new Error("total run request budget exhausted before API call");
   if(usage.usedTokens+usage.reservedTokens+estimate>config.runTokens)throw new Error(provider.id+" run token budget insufficient; request skipped before API call");
-  if(config.dailyRequests!==null&&usage.requests>=config.dailyRequests)throw new Error(provider.id+" configured daily request budget exhausted");
+  if(config.dailyRequests!==null&&usage.dailyRequests>=config.dailyRequests)throw new Error(provider.id+" configured daily request budget exhausted");
   if(config.dailyTokens!==null&&usage.usedTokens+usage.reservedTokens+estimate>config.dailyTokens)throw new Error(provider.id+" configured daily token budget insufficient");
   if(usage.remainingTokens!==null&&usage.remainingTokens<estimate)throw new Error(provider.id+" provider-reported token capacity insufficient");
   if(usage.remainingRequests!==null&&usage.remainingRequests<1)throw new Error(provider.id+" provider-reported request capacity exhausted");
-  usage.requests++;usage.reservedTokens+=estimate;totalRunRequests++;
+  usage.requests++;usage.dailyRequests++;usage.reservedTokens+=estimate;totalRunRequests++;
+  await persistBudgetState();
+  console.log("[V3 resource budget] "+provider.id+": reserved "+estimate+" estimated tokens; daily requests "+usage.dailyRequests+", estimated tokens used/reserved "+(usage.usedTokens+usage.reservedTokens)+".");
   return estimate;
 }
-function settleCall(provider,reservation,result,response) {
+async function settleCall(provider,reservation,result,response) {
   const usage=providerUsage(provider);
   if(reservation!==null){usage.reservedTokens=Math.max(0,usage.reservedTokens-reservation);usage.usedTokens+=Number(result?.tokens)||reservation;}
   const headers=response?.headers;
@@ -84,6 +114,10 @@ function settleCall(provider,reservation,result,response) {
     const t=Number(headers.get("x-ratelimit-remaining-tokens")),r=Number(headers.get("x-ratelimit-remaining-requests"));
     if(Number.isFinite(t))usage.remainingTokens=t;
     if(Number.isFinite(r))usage.remainingRequests=r;
+  }
+  if(reservation!==null) {
+    await persistBudgetState();
+    console.log("[V3 resource budget] "+provider.id+": measured "+(Number(result?.tokens)||reservation)+" tokens; daily total "+usage.usedTokens+" tokens across "+usage.dailyRequests+" requests.");
   }
 }
 function blockProvider(provider) {
@@ -245,11 +279,11 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
               requestLimitReached = true;
               break;
             }
-            const reservation = reserveCall(provider,prompt,Math.min(maxTokens,GEMINI_MAX_OUTPUT_TOKENS));
+            const reservation = await reserveCall(provider,prompt,Math.min(maxTokens,GEMINI_MAX_OUTPUT_TOKENS));
             providerRequests += 1;
             try {
               result = await generateWithGemini(prompt,modelProvider,maxTokens);
-              settleCall(provider,reservation,result,result.response);
+              await settleCall(provider,reservation,result,result.response);
               modelSucceeded = true;
               break;
             } catch (error) {
@@ -279,7 +313,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
           const quota = await refreshOpenRouterQuota();
           if (!quota?.available) throw new Error("openrouter free quota unavailable; " + (quota?.reason || ("remaining requests " + (quota?.remaining ?? "unknown"))));
         }
-        const reservation = reserveCall(provider,prompt,Math.min(maxTokens,provider.id==="openai"?OPENAI_MAX_OUTPUT_TOKENS:10000));
+        const reservation = await reserveCall(provider,prompt,Math.min(maxTokens,provider.id==="openai"?OPENAI_MAX_OUTPUT_TOKENS:10000));
         providerRequests += 1;
         if (provider.id === "groq") result = await generateWithGroq(prompt,provider,maxTokens);
         else if (provider.id === "cloudflare-workers-ai") result = await generateWithCloudflareWorkersAI(prompt,provider,maxTokens);
