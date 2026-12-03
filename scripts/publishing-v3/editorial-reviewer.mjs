@@ -25,7 +25,7 @@ function validateReview(review) {
 
 export async function reviewArticle(article, evidence, { providerId } = {}) {
   const apiKey = env.GEMINI_API_KEY;
-  if (!apiKey) return { skipped:true, reason:"GEMINI_API_KEY is not configured", provider:null, tokens:0, requests:0 };
+  if (!providerId && !apiKey) return { skipped:true, reason:"GEMINI_API_KEY is not configured", provider:null, tokens:0, requests:0 };
 
   const model = env.PUBLISHER_V3_GEMINI_REVIEW_MODEL || "gemini-3.8-flash";
   const isPreview = article.reviewMode === "preview";
