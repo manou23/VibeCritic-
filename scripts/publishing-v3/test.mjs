@@ -577,6 +577,25 @@ const persistedBudget = JSON.parse(await fs.readFile(process.env.PUBLISHER_V3_BU
 assert.equal(persistedBudget.providers.groq.dailyRequests,1);
 assert.equal(persistedBudget.providers.groq.usedTokens,31);
 
+// Daily historical usage must not consume the next run's independent token budget.
+// A 34k-character prompt estimates to 27k tokens; it should fit the 36k per-run
+// reservation even when the same provider already used 35k tokens earlier today.
+process.env.PUBLISHER_V3_GROQ_RUN_TOKEN_BUDGET = "";
+process.env.PUBLISHER_V3_BUDGET_STATE_PATH = path.join(dir,"provider-budget-default.json");
+await fs.writeFile(process.env.PUBLISHER_V3_BUDGET_STATE_PATH,JSON.stringify({
+  version:1,
+  date:new Date().toISOString().slice(0,10),
+  providers:{groq:{usedTokens:35000,reservedTokens:0,dailyRequests:10}}
+}));
+globalThis.fetch = async () => ({ok:true,headers:{get:()=>null},json:async()=>({choices:[{message:{content:'{"writer":"groq-default-budget"}'}}],usage:{total_tokens:31}})});
+const defaultBudgetProviders = await import("./providers.mjs?groq-default-budget-test");
+const defaultBudgetDraft = await defaultBudgetProviders.generateJson("x".repeat(34000),{maxTokens:10000});
+assert.equal(defaultBudgetDraft.provider,"groq");
+assert.deepEqual(defaultBudgetDraft.value,{writer:"groq-default-budget"});
+const defaultBudgetState = JSON.parse(await fs.readFile(process.env.PUBLISHER_V3_BUDGET_STATE_PATH,"utf8"));
+assert.equal(defaultBudgetState.providers.groq.usedTokens,35031);
+assert.equal(defaultBudgetState.providers.groq.dailyRequests,11);
+
 process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "false";
 delete process.env.PUBLISHER_V3_BUDGET_STATE_PATH;
 delete process.env.PUBLISHER_V3_GROQ_RUN_TOKEN_BUDGET;
