@@ -365,7 +365,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
       tokens += Number(error?.tokens)||0;
       const message = String(error?.message||error);
       if (/HTTP (?:401|402|403|404|408|413|429|5\d\d)|quota|rate limit|budget exhausted|temporarily unavailable/i.test(message)) blockProvider(provider);
-      failures.push(provider.id + ": " + message);
+      const safeDiagnostic = message.replace(/(api[_-]?key|authorization|bearer)\s*[:=]?\s*[^\s,;]+/gi, "$1=[redacted]").slice(0,500);\n      console.warn("[V3 provider fallback] " + provider.id + " failed: " + safeDiagnostic);\n      failures.push(provider.id + ": " + message);
       if (providerId && !fallbackOnProviderFailure) break;
     }
   }
