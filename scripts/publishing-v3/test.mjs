@@ -597,6 +597,18 @@ const persistedBudget = JSON.parse(await fs.readFile(process.env.PUBLISHER_V3_BU
 assert.equal(persistedBudget.providers.groq.dailyRequests,1);
 assert.equal(persistedBudget.providers.groq.usedTokens,31);
 
+// Rejected provider calls must release reservations instead of poisoning future daily budgets.
+process.env.PUBLISHER_V3_BUDGET_STATE_PATH = path.join(dir,"provider-budget-failed-call.json");
+process.env.PUBLISHER_V3_GROQ_RUN_TOKEN_BUDGET = "5000";
+process.env.PUBLISHER_V3_GROQ_RUN_REQUEST_BUDGET = "2";
+globalThis.fetch = async () => ({ok:false,status:413,text:async()=>"Request too large"});
+const failedReservationProviders = await import("./providers.mjs?groq-failed-reservation-test");
+await assert.rejects(failedReservationProviders.generateJson("short",{maxTokens:1000}),/groq HTTP 413/);
+const failedReservationState = JSON.parse(await fs.readFile(process.env.PUBLISHER_V3_BUDGET_STATE_PATH,"utf8"));
+assert.equal(failedReservationState.providers.groq.reservedTokens,0);
+assert.equal(failedReservationState.providers.groq.usedTokens,0);
+assert.equal(failedReservationState.providers.groq.dailyRequests,1);
+
 // Daily historical usage must not consume the next run's independent token budget.
 // A 34k-character prompt estimates to 27k tokens; it should fit the 36k per-run
 // reservation even when the same provider already used 35k tokens earlier today.
