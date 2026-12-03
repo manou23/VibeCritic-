@@ -133,25 +133,37 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
       providerRequests += 1;
       let result;
       if (provider.id === "gemini") {
-        const isCapacityError = error => /gemini HTTP 503\b/.test(String(error?.message||error));
+        const isCapacityError = error => /gemini HTTP 503\\b/.test(String(error?.message||error));
+        const isQuotaError = error => /gemini HTTP 429\\b/.test(String(error?.message||error));
+        const canUseFallbackModel = error => isCapacityError(error) || isQuotaError(error);
         const retryDelay = Math.max(0,Number(env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS ?? 5000)||0);
+        const fallbackModels = String(
+          env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS ||
+          env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL ||
+          "gemini-3.6-flash,gemini-3.5-flash-lite"
+        ).split(",").map(model=>model.trim()).filter(model=>model && model !== provider.model);
+        let fallbackError = null;
         try {
           result = await generateWithGemini(prompt,provider,maxTokens);
         } catch (firstError) {
-          if (!isCapacityError(firstError)) throw firstError;
-          if (retryDelay) await new Promise(resolve=>setTimeout(resolve,retryDelay));
-          reserveCall(provider);
-          providerRequests += 1;
-          try {
-            result = await generateWithGemini(prompt,provider,maxTokens);
-          } catch (secondError) {
-            if (!isCapacityError(secondError)) throw secondError;
-            const fallbackModels = String(
-              env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS ||
-              env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL ||
-              "gemini-3.6-flash,gemini-3.5-flash-lite"
-            ).split(",").map(model=>model.trim()).filter(model=>model && model !== provider.model);
-            let fallbackError = secondError;
+          if (isCapacityError(firstError)) {
+            if (retryDelay) await new Promise(resolve=>setTimeout(resolve,retryDelay));
+            reserveCall(provider);
+            providerRequests += 1;
+            try {
+              result = await generateWithGemini(prompt,provider,maxTokens);
+            } catch (secondError) {
+              if (!canUseFallbackModel(secondError)) throw secondError;
+              fallbackError = secondError;
+            }
+          } else if (isQuotaError(firstError)) {
+            // Daily/per-model quota is exhausted: skip retrying this model and move
+            // directly through the configured Gemini fallback models.
+            fallbackError = firstError;
+          } else {
+            throw firstError;
+          }
+          if (!result) {
             for (const fallbackModel of fallbackModels) {
               try {
                 reserveCall(provider);
@@ -160,11 +172,11 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
                 break;
               } catch (error) {
                 fallbackError = error;
-                if (!isCapacityError(error)) throw error;
+                if (!canUseFallbackModel(error)) throw error;
               }
             }
-            if (!result) throw fallbackError;
           }
+          if (!result) throw fallbackError || firstError;
         }
       } else {
         result = await generateWithOpenAI(prompt,provider,maxTokens);
