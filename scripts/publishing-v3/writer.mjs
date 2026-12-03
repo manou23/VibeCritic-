@@ -182,7 +182,7 @@ export async function writeArticle(evidence) {
              : "أصلح أوجه القصور النقدية المحددة فقط. اجعل المراجعة مكتملة ومتماسكة، وأضف تحليلاً أو أدلة عند الحاجة لا لمجرد زيادة الطول. لا تحذف عناصر مهمة، ولا تكرر الأفكار، ولا تستهدف عدد كلمات معيناً. يجب أن تكون كل درجة مدعومة بأدلة واضحة.";
     const listRepairGuidance = "شرط إلزامي مستقل: أخرج pros كمصفوفة JSON تحتوي 3 عناصر نصية غير فارغة على الأقل، وcons كمصفوفة JSON تحتوي عنصرين نصيين غير فارغين على الأقل. استخرجها من الأدلة والمتن فقط؛ في المعاينة أو مقال الجمهور أو القراءة المعلوماتية، عبّر في cons عن حدود ما تثبته المعلومات بدلاً من اختلاق عيوب. لا تحذف هذين المفتاحين ولا تضعهما كسلسلتين نصيتين. إذا تعذر إثبات نقطة إيجابية، لا تخترعها؛ أعد صياغة النقاط كحقائق محددة مدعومة بالمصادر. ";
     const retryPrompt = buildQualityRetryPrompt(prompt, first.value, qualityError, minimumWords, listRepairGuidance, retryGuidance);
-    const retry = await generateJson(retryPrompt, { providerId:first.provider, maxTokens:14000 });
+    const retry = await generateJson(retryPrompt, { providerId:first.provider, fallbackOnProviderFailure:true, maxTokens:14000 });
     try { result = assemble(retry.value,evidence); if (!isPreview) validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; ")); }
     catch (error) { error.requests = (Number(first.requests)||1) + (Number(retry.requests)||1); throw error; }
     generation = { provider:retry.provider, tokens:(Number(first.tokens)||0)+(Number(retry.tokens)||0), requests:(Number(first.requests)||1)+(Number(retry.requests)||1) };
