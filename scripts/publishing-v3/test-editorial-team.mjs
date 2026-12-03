@@ -81,6 +81,7 @@ try {
   );
   assert.equal(independent.provider,"gemini");
   assert.equal(independent.review.approved,true);
+  assert.match(independent.role,/الناقد المستقل/);
   assert.equal(independent.tokens,50);
   assert.equal(independent.requests,1);
   assert.equal(urls.length,1);
@@ -102,6 +103,7 @@ try {
   );
   assert.equal(openaiReview.provider,"openai");
   assert.equal(openaiReview.review.approved,true);
+  assert.match(openaiReview.role,/محرر نقدي أول/);
   assert.equal(urls.length,1);
   assert.match(urls[0],/api.openai.com/);
 
