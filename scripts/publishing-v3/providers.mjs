@@ -111,7 +111,7 @@ async function generateWithOpenAI(prompt, provider, maxTokens) {
   };
 }
 
-export async function generateJson(prompt, { providerId, skipProviderId, maxTokens = 10000 } = {}) {
+export async function generateJson(prompt, { providerId, skipProviderId, fallbackOnProviderFailure = false, maxTokens = 10000 } = {}) {
   const providers = availableProviders();
   if (!providers.length) {
     throw new Error("No writing provider is configured: add GEMINI_API_KEY (primary) or enable OpenAI with OPENAI_API_KEY and PUBLISHER_V3_OPENAI_ENABLED=true");
@@ -124,8 +124,9 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
   // move directly to the remaining configured provider(s).
   let candidates = providers;
   if (providerId) {
-    candidates = providers.filter(provider=>provider.id === providerId);
-    if (!candidates.length) throw new Error("Requested writing provider is not available: " + providerId);
+    const pinned = providers.filter(provider=>provider.id === providerId);
+    if (!pinned.length) throw new Error("Requested writing provider is not available: " + providerId);
+    candidates = fallbackOnProviderFailure ? [...pinned,...providers.filter(provider=>provider.id !== providerId)] : pinned;
   } else if (skipProviderId) {
     candidates = providers.filter(provider=>provider.id !== skipProviderId);
     if (!candidates.length) throw new Error("No writing provider remains after skipping: " + skipProviderId);
@@ -204,7 +205,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
       requests += Math.max(1,providerRequests);
       tokens += Number(error?.tokens)||0;
       failures.push(provider.id + ": " + String(error?.message||error));
-      if (providerId) break;
+      if (providerId && !fallbackOnProviderFailure) break;
     }
   }
   const openAiEnabled = /^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_OPENAI_ENABLED || "").trim());
