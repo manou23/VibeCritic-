@@ -11,6 +11,17 @@ function parseReview(raw) {
   return value;
 }
 
+function providerEditorialRole(providerId) {
+  const roles = {
+    openai:"دورك: محرر نقدي أول. افحص منطق الحكم النهائي واتساق الدرجة مع المحاور، ووازن بين الأدلة ونبرة المقال.",
+    groq:"دورك: مدقق وقائع وأدلة. تتبع الأسماء والتواريخ والأرقام ونسب الآراء إلى ناشريها، وحدد أي ادعاء لا يسنده ملف الأدلة.",
+    gemini:"دورك: الناقد المستقل. اختبر عمق التحليل، التناقضات، التحيز، التعميم، وهل يقدم المقال حكماً نقدياً حقيقياً لا تلخيصاً للمصادر.",
+    "cloudflare-workers-ai":"دورك: محرر بنية ولغة. افحص تماسك الفقرات، جودة العربية، التكرار والحشو، وضوح العناوين وتدرج الحجة.",
+    openrouter:"دورك: ممثل القارئ. افحص فائدة المقال ووضوح التوصية، الجمهور المناسب، التحفظات، وهل يستطيع القارئ اتخاذ قرار بعد قراءته."
+  };
+  return roles[providerId] || "دورك: مراجع تحريري مستقل. افحص الوقائع والقيمة النقدية والوضوح.";
+}
+
 function validateReview(review) {
   const allowed = ["low","medium","high"];
   if (typeof review.approved !== "boolean" || !Number.isFinite(Number(review.score)) ||
@@ -33,8 +44,10 @@ export async function reviewArticle(article, evidence, { providerId } = {}) {
   const isLimited = article.reviewMode === "limited";
   const specialistContext = buildSpecialistEditorialContext(evidence);
   const steamContext = buildSteamCommunityContext(evidence.steamCommunity);
+  const teamRole = providerId ? providerEditorialRole(providerId) : "";
   const prompt = [
     "أنت محرر تدقيق مستقل لموقع VibeCritic. راجع المقال العربي قبل النشر، ولا تعِد كتابته.",
+    teamRole,
     "نوع المقال: " + (isPreview ? "معاينة استباقية قبل الإصدار بلا درجة نهائية" : isAudience ? "تحليل مبني على تقييم الجمهور من مصدر موثق، وليس درجة تحريرية" : isLimited ? "قراءة معلوماتية محدودة الأدلة بلا درجة أو حكم نهائي" : "مراجعة نقدية كاملة ذات درجة نهائية"),
     "قارن كل ادعاء واقعي في المقال بملف الأدلة المرفق. لا تعتبر وجود رابط مصدر دليلاً على أن كل ما في المقال صحيح.",
     "افحص اختلاق التفاصيل، والخلط بين الحقائق والاستنتاجات، والادعاء الكاذب بتجربة مباشرة، والتكرار والحشو، وحدود الأدلة ودقة وصف المصادر. ارفض تسريب عبارات الكواليس مثل ملف الأدلة والمواد المقدمة وخلاصة البحث المرفقة إلى النص المنشور.",
@@ -77,6 +90,7 @@ export async function reviewArticle(article, evidence, { providerId } = {}) {
       skipped:false,
       provider:generated.provider,
       model:provider?.model || null,
+      role:teamRole,
       review,
       tokens:Number(generated.tokens) || 0,
       requests:Number(generated.requests) || 1
