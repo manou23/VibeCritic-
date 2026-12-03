@@ -362,6 +362,23 @@ assert.equal(geminiWriterCalls,5,"skipProviderId must not spend another Gemini r
 assert.equal(cappedFallbackCalls,1);
 assert.equal(geminiWriterCalls,5);
 
+// A quality retry prefers the original writer, but must fail over if that writer becomes unavailable.
+process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-quality-retry-fallback-test";
+process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS = "";
+globalThis.__vibecriticGeminiCalls = 0;
+globalThis.__vibecriticOpenaiCalls = 0;
+let qualityRetryFallbackCalls = 0;
+globalThis.fetch = async (url) => {
+  if (String(url).includes("generativelanguage.googleapis.com")) return {ok:false,status:429,text:async()=> "Gemini quota exceeded"};
+  qualityRetryFallbackCalls++;
+  return {ok:true,json:async()=>({status:"completed",output:[{type:"message",content:[{type:"output_text",text:'{"writer":"openai-quality-retry-fallback"}'}]}],usage:{input_tokens:6,output_tokens:4,total_tokens:10}})};
+};
+const qualityRetryFallback = await writerProviders.generateJson("repair review after Gemini became unavailable",{providerId:"gemini",fallbackOnProviderFailure:true});
+assert.equal(qualityRetryFallback.provider,"openai");
+assert.deepEqual(qualityRetryFallback.value,{writer:"openai-quality-retry-fallback"});
+assert.equal(qualityRetryFallbackCalls,1);
+delete process.env.PUBLISHER_V3_GEMINI_MODEL;
+
 // When Gemini fails, OpenAI is the fallback writer.
 globalThis.__vibecriticGeminiCalls = 0;
 globalThis.__vibecriticOpenaiCalls = 0;
