@@ -28,15 +28,6 @@ export function availableProviders() {
   return providers;
 }
 
-function reserveCall(provider) {
-  const key = "__vibecritic" + provider.id[0].toUpperCase() + provider.id.slice(1) + "Calls";
-  const calls = Number(globalThis[key] || 0);
-  if (calls >= MAX_CALLS_PER_PROVIDER_PER_RUN) {
-    throw new Error(provider.id + " per-run request limit reached (" + MAX_CALLS_PER_PROVIDER_PER_RUN + ")");
-  }
-  globalThis[key] = calls + 1;
-}
-
 async function generateWithGemini(prompt, provider, maxTokens) {
   const response = await fetch(
     "https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(provider.model) + ":generateContent",
@@ -67,7 +58,8 @@ async function generateWithGemini(prompt, provider, maxTokens) {
     provider:"gemini",
     model:provider.model,
     tokens:(Number(usage.promptTokenCount)||0)+(Number(usage.candidatesTokenCount)||0)+(Number(usage.thoughtsTokenCount)||0),
-    requests:1
+    requests:1,
+    response
   };
 }
 
@@ -107,7 +99,8 @@ async function generateWithOpenAI(prompt, provider, maxTokens) {
     provider:"openai",
     model:provider.model,
     tokens:Number(usage.total_tokens) || (Number(usage.input_tokens||0)+Number(usage.output_tokens||0)),
-    requests:1
+    requests:1,
+    response
   };
 }
 
@@ -164,10 +157,11 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
               requestLimitReached = true;
               break;
             }
-            reserveCall(provider);
+            const reservation = reserveCall(provider,prompt,Math.min(maxTokens,GEMINI_MAX_OUTPUT_TOKENS));
             providerRequests += 1;
             try {
               result = await generateWithGemini(prompt,modelProvider,maxTokens);
+              settleCall(provider,reservation,result,result.response);
               modelSucceeded = true;
               break;
             } catch (error) {
@@ -196,18 +190,28 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
           throw new Error("Gemini fallback chain failed." + limitNote + " Model results: " + diagnostics + (unavailable ? " | unavailable models: " + unavailable : ""), { cause:lastModelError || undefined });
         }
       } else {
-        reserveCall(provider);
+        if (provider.id === "openrouter") {
+          const quota = await refreshOpenRouterQuota();
+          if (!quota?.available) throw new Error("openrouter free quota unavailable; " + (quota?.reason || ("remaining requests " + (quota?.remaining ?? "unknown"))));
+        }
+        const reservation = reserveCall(provider,prompt,Math.min(maxTokens,provider.id==="openai"?OPENAI_MAX_OUTPUT_TOKENS:10000));
         providerRequests += 1;
-        result = await generateWithOpenAI(prompt,provider,maxTokens);
+        if (provider.id === "groq") result = await generateWithGroq(prompt,provider,maxTokens);
+        else if (provider.id === "cloudflare-workers-ai") result = await generateWithCloudflareWorkersAI(prompt,provider,maxTokens);
+        else if (provider.id === "openrouter") result = await generateWithOpenRouter(prompt,provider,maxTokens);
+        else result = await generateWithOpenAI(prompt,provider,maxTokens);
+        settleCall(provider,reservation,result,result.response);
       }
-      return { ...result, requests:requests + providerRequests, tokens:tokens + result.tokens };
+      const {response: providerResponse,...publicResult} = result;
+      return { ...publicResult, requests:requests + providerRequests, tokens:tokens + result.tokens };
     } catch (error) {
       requests += Math.max(1,providerRequests);
       tokens += Number(error?.tokens)||0;
-      failures.push(provider.id + ": " + String(error?.message||error));
+      const message = String(error?.message||error);
+      if (/HTTP (?:401|402|403|404|408|413|429|5\d\d)|quota|rate limit|budget exhausted|temporarily unavailable/i.test(message)) blockProvider(provider);
+      failures.push(provider.id + ": " + message);
       if (providerId && !fallbackOnProviderFailure) break;
     }
   }
-  const openAiEnabled = /^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_OPENAI_ENABLED || "").trim());
-  throw new Error("All configured writing providers failed (available: " + providers.map(provider=>provider.id).join(", ") + "; OpenAI enabled: " + openAiEnabled + "; OpenAI key present: " + Boolean(String(env.OPENAI_API_KEY || "").trim()) + "): " + failures.join(" | "));
+  throw new Error("All configured writing providers failed (available: " + providers.map(provider=>provider.id).join(", ") + "): " + failures.join(" | "));
 }
