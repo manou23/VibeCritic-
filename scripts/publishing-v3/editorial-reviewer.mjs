@@ -1,4 +1,5 @@
 import { buildSpecialistEditorialContext } from "./editorial-specialists.mjs";
+import { generateJson, availableProviders } from "./providers.mjs";
 import { buildSteamCommunityContext } from "./steam-community.mjs";
 
 const env = process.env;
@@ -22,7 +23,7 @@ function validateReview(review) {
   }
 }
 
-export async function reviewArticle(article, evidence) {
+export async function reviewArticle(article, evidence, { providerId } = {}) {
   const apiKey = env.GEMINI_API_KEY;
   if (!apiKey) return { skipped:true, reason:"GEMINI_API_KEY is not configured", provider:null, tokens:0, requests:0 };
 
@@ -59,6 +60,28 @@ export async function reviewArticle(article, evidence) {
     "ملف الأدلة: " + JSON.stringify(evidence),
     "المقال: " + JSON.stringify({title:article.title,summary:article.summary,verdict:article.verdict,body:article.body,pros:article.pros,cons:article.cons,sources:article.sources,youtubeVideoId:article.youtubeVideoId,youtubeVideoTitle:article.youtubeVideoTitle})
   ].join("\n\n");
+
+  // Team mode uses the requested provider explicitly so a model never reviews its own draft.
+  // The legacy no-option path below remains available for queued historical articles.
+  if (providerId) {
+    const generated = await generateJson(prompt, { providerId, maxTokens:2400 });
+    const review = generated.value;
+    try {
+      validateReview(review);
+    } catch (error) {
+      error.requests = Number(generated.requests) || 1;
+      throw error;
+    }
+    const provider = availableProviders().find(item => item.id === providerId);
+    return {
+      skipped:false,
+      provider:generated.provider,
+      model:provider?.model || null,
+      review,
+      tokens:Number(generated.tokens) || 0,
+      requests:Number(generated.requests) || 1
+    };
+  }
 
   let totalTokens = 0;
   let lastFormatError;
