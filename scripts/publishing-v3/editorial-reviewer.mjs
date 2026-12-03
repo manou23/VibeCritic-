@@ -1,4 +1,4 @@
-const env = process.env;
+import { generateJson, availableProviders } from "./providers.mjs";
 
 function parseReview(raw) {
   const cleaned = String(raw || "").trim().replace(/^\x60{3}(?:json)?\s*/i, "").replace(/\s*\x60{3}$/i, "");
@@ -20,10 +20,7 @@ function validateReview(review) {
 }
 
 export async function reviewArticle(article, evidence) {
-  const apiKey = env.GEMINI_API_KEY;
-  if (!apiKey) return { skipped:true, reason:"GEMINI_API_KEY is not configured", provider:null, tokens:0, requests:0 };
-
-  const model = env.PUBLISHER_V3_GEMINI_REVIEW_MODEL || "gemini-3.8-flash";
+  if (!availableProviders().length) return { skipped:true, reason:"No editorial AI provider is configured", provider:null, tokens:0, requests:0 };
   const isPreview = article.reviewMode === "preview";
   const isAudience = article.reviewMode === "audience";
   const isLimited = article.reviewMode === "limited";
@@ -53,57 +50,19 @@ export async function reviewArticle(article, evidence) {
     "المقال: " + JSON.stringify({title:article.title,summary:article.summary,verdict:article.verdict,body:article.body,pros:article.pros,cons:article.cons,sources:article.sources,youtubeVideoId:article.youtubeVideoId,youtubeVideoTitle:article.youtubeVideoTitle})
   ].join("\n\n");
 
-  let totalTokens = 0;
-  let lastFormatError;
-  for (let attempt = 1; attempt <= 2; attempt++) {
-    const retryInstruction = attempt === 2
-      ? "\n\nهذه إعادة محاولة لأن الرد السابق لم يكن JSON كاملاً وصالحاً. أعد إجراء التدقيق نفسه من البداية، وأخرج كائن JSON واحداً مكتملاً مطابقاً للمفاتيح والأنواع المطلوبة. اختصر issues وnotes عند الحاجة، ولا تحذف أي مفتاح."
-      : "";
-    let response;
-    try {
-      response = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model) + ":generateContent", {
-        method:"POST",
-        headers:{ "content-type":"application/json", "x-goog-api-key":apiKey },
-        body:JSON.stringify({
-          contents:[{role:"user",parts:[{text:prompt + retryInstruction}]}],
-          generationConfig:{temperature:0.1,responseMimeType:"application/json",maxOutputTokens:2400}
-        }),
-        signal:AbortSignal.timeout(25000)
-      });
-    } catch (error) {
-      if (error?.name === "TimeoutError" || error?.name === "AbortError") {
-        if (attempt === 1) return { skipped:true, reason:"Gemini editorial review timed out; local article validation remains required", provider:"gemini", model, tokens:totalTokens, requests:attempt };
-      }
-      throw error;
+  try {
+    const generated = await generateJson(prompt,{maxTokens:2400});
+    const review = generated.value;
+    validateReview(review);
+    const rejected = !review.approved || Number(review.score) < 7 ||
+      review.factualRisk === "high" || review.repetition === "high" || review.exaggeration === "high";
+    if (rejected) {
+      const reasons = (review.issues || []).slice(0,5).join("; ") || review.notes || "Editorial quality gate rejected the article";
+      throw new Error("Editorial review rejected article (score " + review.score + "/10): " + reasons);
     }
-    if ([404,429,500,502,503,504].includes(response.status)) {
-      const category = response.status === 404 ? "configured model is unavailable" : response.status === 429 ? "quota or rate limit reached" : "service temporarily unavailable";
-      if (attempt === 1) return { skipped:true, reason:"Gemini editorial review skipped: " + category + " (HTTP " + response.status + "); local article validation remains required", provider:"gemini", model, tokens:totalTokens, requests:attempt };
-      throw new Error("Gemini editorial review unavailable after retry (HTTP " + response.status + ")");
-    }
-    if (!response.ok) throw new Error("Gemini editorial review HTTP " + response.status + ": " + (await response.text()).slice(0,400));
-
-    const data = await response.json();
-    const usage = data.usageMetadata || {};
-    totalTokens += (Number(usage.promptTokenCount)||0)+(Number(usage.candidatesTokenCount)||0);
-    const candidate = data.candidates?.[0];
-    const raw = (candidate?.content?.parts || []).map(part=>part.text || "").join("");
-    try {
-      if (!raw || candidate?.finishReason === "MAX_TOKENS") throw new Error(candidate?.finishReason === "MAX_TOKENS" ? "Gemini response was truncated (MAX_TOKENS)" : "Gemini editorial review returned no JSON");
-      const review = parseReview(raw);
-      validateReview(review);
-      const rejected = !review.approved || Number(review.score) < 7 ||
-        review.factualRisk === "high" || review.repetition === "high" || review.exaggeration === "high";
-      if (rejected) {
-        const reasons = (review.issues || []).slice(0,5).join("; ") || review.notes || "Editorial quality gate rejected the article";
-        throw new Error("Gemini editorial review rejected article (score " + review.score + "/10): " + reasons);
-      }
-      return { skipped:false, provider:"gemini", model, review, tokens:totalTokens, requests:attempt };
-    } catch (error) {
-      if (String(error.message).startsWith("Gemini editorial review rejected article")) throw error;
-      lastFormatError = error;
-      if (attempt === 2) throw new Error("Gemini editorial review returned invalid or incomplete JSON after retry: " + error.message);
-    }
+    return {skipped:false,provider:generated.provider,model:generated.model,review,tokens:generated.tokens||0,requests:generated.requests||1};
+  } catch (error) {
+    if (String(error?.message||error).startsWith("Editorial review rejected article")) throw error;
+    return {skipped:true,reason:"Editorial AI review unavailable; local article validation remains required: "+String(error?.message||error).slice(0,280),provider:null,tokens:Number(error?.tokens)||0,requests:Number(error?.requests)||0};
   }
-  throw new Error("Gemini editorial review failed: " + (lastFormatError?.message || "unknown error"));
 }
