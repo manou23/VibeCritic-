@@ -161,7 +161,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
       requests += Math.max(1,providerRequests);
       tokens += Number(error?.tokens)||0;
       failures.push(provider.id + ": " + String(error?.message||error));
-      if (requestedId) break;
+      if (providerId) break;
     }
   }
   throw new Error("All configured writing providers failed: " + failures.join(" | "));
