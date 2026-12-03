@@ -72,11 +72,13 @@ const oversizedEvidence = {
   ]
 };
 const compactedEvidence = compactEvidenceForPrompt(oversizedEvidence);
-assert.ok(JSON.stringify(compactedEvidence).length < 40000);
-assert.equal(compactedEvidence.sources.filter(source=>source.kind==="independent-review").length,5);
-assert.ok(compactedEvidence.sources.filter(source=>source.kind==="independent-review").every(source=>source.extract.length===3600));
-assert.equal(compactedEvidence.overview.length,2400);
+assert.ok(JSON.stringify(compactedEvidence).length < 22000);
+assert.equal(compactedEvidence.sources.filter(source=>source.kind==="independent-review").length,3);
+assert.ok(compactedEvidence.sources.filter(source=>source.kind==="independent-review").every(source=>source.extract.length===2200));
+assert.equal(compactedEvidence.overview.length,1500);
 assert.equal(compactedEvidence.researchSummary.fetchDiagnostics,undefined);
+assert.equal(compactedEvidence.sources.length,6);
+assert.equal(compactedEvidence.fetchDiagnostics,undefined);
 
 const gameFeeds = buildReviewSearchFeeds("Example Game","game");
 const movieFeeds = buildReviewSearchFeeds("Example Film","movie");
