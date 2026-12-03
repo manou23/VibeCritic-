@@ -1,3 +1,6 @@
+import { buildSpecialistEditorialContext } from "./editorial-specialists.mjs";
+import { buildSteamCommunityContext } from "./steam-community.mjs";
+
 const env = process.env;
 
 function parseReview(raw) {
@@ -27,6 +30,8 @@ export async function reviewArticle(article, evidence) {
   const isPreview = article.reviewMode === "preview";
   const isAudience = article.reviewMode === "audience";
   const isLimited = article.reviewMode === "limited";
+  const specialistContext = buildSpecialistEditorialContext(evidence);
+  const steamContext = buildSteamCommunityContext(evidence.steamCommunity);
   const prompt = [
     "أنت محرر تدقيق مستقل لموقع VibeCritic. راجع المقال العربي قبل النشر، ولا تعِد كتابته.",
     "نوع المقال: " + (isPreview ? "معاينة استباقية قبل الإصدار بلا درجة نهائية" : isAudience ? "تحليل مبني على تقييم الجمهور من مصدر موثق، وليس درجة تحريرية" : isLimited ? "قراءة معلوماتية محدودة الأدلة بلا درجة أو حكم نهائي" : "مراجعة نقدية كاملة ذات درجة نهائية"),
@@ -49,6 +54,8 @@ export async function reviewArticle(article, evidence) {
         : isLimited
           ? "ارفض عند وجود اختلاق واقعي جوهري، أو ادعاء تجربة مباشرة، أو درجة/حكم نهائي غير مسند، أو تقديم معلومات غير مؤكدة كحقائق. لا ترفض لمجرد أن الأدلة لا تسمح بتحليل الجودة الفنية؛ المطلوب تقييم أمانة القراءة المعلوماتية وجودتها."
           : "ارفض عند وجود خطر واقعي جوهري أو اختلاق واضح أو نقص شديد في اكتمال المراجعة أو حشو/تكرار شديد أو تضليل القارئ. لا تكن متساهلاً ولا متشدداً بلا سبب.",
+    specialistContext,
+    steamContext,
     "ملف الأدلة: " + JSON.stringify(evidence),
     "المقال: " + JSON.stringify({title:article.title,summary:article.summary,verdict:article.verdict,body:article.body,pros:article.pros,cons:article.cons,sources:article.sources,youtubeVideoId:article.youtubeVideoId,youtubeVideoTitle:article.youtubeVideoTitle})
   ].join("\n\n");

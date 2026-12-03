@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import { fetchSteamCommunityEvidence } from "./steam-community.mjs";
 const ROOT = "src/content/reviews";
 const env = process.env;
 
@@ -600,14 +601,21 @@ export async function collectEvidence(candidate) {
     metadata = { homepage:data.homepage || "", tagline:data.tagline || "", budget:data.budget || null, revenue:data.revenue || null, keywords:keywordItems.slice(0,20).map(x=>x.name).filter(Boolean), watchProviders, externalIds, releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:[...new Set((credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).map(x=>String(x.name||"").trim()).filter(Boolean))].slice(0,10), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
-  const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
+  const [independent, youtubeTrailer, reviewResearch, officialSource, steamCommunity] = await Promise.all([
     wikiEvidence(candidate.name),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
     collectIndependentReviews(candidate.name,candidate.type),
-    fetchOfficialSource(metadata.homepage)
+    fetchOfficialSource(metadata.homepage),
+    candidate.type === "game" ? fetchSteamCommunityEvidence(candidate.name) : Promise.resolve(null)
   ]);
   const editorialReviews = reviewResearch.sources;
   const supplementalSources = [];
+  if (steamCommunity) supplementalSources.push({
+    name:"Steam Community Reviews",
+    url:steamCommunity.url,
+    extract:"Steam user-review aggregate: " + steamCommunity.percentPositive + "% positive from " + steamCommunity.totalReviews + " total reviews; bounded sample " + steamCommunity.sampleSize + " reviews; repeated sample terms: " + (steamCommunity.commonTerms || []).map(item => item.term).join(", "),
+    kind:"audience-community"
+  });
   if (candidate.type !== "game" && metadata.externalIds?.imdb_id && env.OMDB_API_KEY) {
     const omdbSupplement = await fetchOmdbSupplement(metadata.externalIds.imdb_id, env.OMDB_API_KEY);
     if (omdbSupplement) {
@@ -668,12 +676,13 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
-    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,steamCommunityCollected:Boolean(steamCommunity),steamCommunitySampleSize:steamCommunity?.sampleSize || 0,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
     youtubeVideoTitle:youtubeTrailer.title,
     youtubeChannel:youtubeTrailer.channel,
-    ...metadata
+    ...metadata,
+    ...(steamCommunity ? { steamCommunity } : {})
   };
 }
