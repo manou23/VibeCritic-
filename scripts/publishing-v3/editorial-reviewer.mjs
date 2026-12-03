@@ -1,5 +1,6 @@
-const env = process.env;
 import { buildSpecialistEditorialContext } from "./editorial-specialists.mjs";
+
+const env = process.env;
 
 function parseReview(raw) {
   const cleaned = String(raw || "").trim().replace(/^\x60{3}(?:json)?\s*/i, "").replace(/\s*\x60{3}$/i, "");
