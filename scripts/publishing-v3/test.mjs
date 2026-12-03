@@ -3,13 +3,19 @@ import { createState, enqueue, transition, chooseJob, validateEvidence, validate
 import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
-import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, writeArticle } from "./writer.mjs";
+import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
 import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 
+const expandedRetry = buildQualityRetryPrompt("base evidence prompt", {body:"first draft"}, new Error("Article is too short: 902 words"), 1000, "list repair", "generic retry");
+assert.ok(expandedRetry.includes('"body":"first draft"'));
+assert.ok(expandedRetry.includes("902 كلمة"));
+assert.ok(expandedRetry.includes("لا تكرر الفقرات"));
+const genericRetry = buildQualityRetryPrompt("base", {body:"draft"}, new Error("Quality lint failed"), 1000, "lists", "rewrite");
+assert.ok(genericRetry.includes("rewrite"));
 const state = createState();
 const a = enqueue(state, { type: "game", id: "42", name: "Test Game" }, 1000);
 assert.equal(a.created, true);
