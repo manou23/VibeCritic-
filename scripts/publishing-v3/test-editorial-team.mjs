@@ -77,6 +77,7 @@ try {
   assert.match(urls[0],/generativelanguage.googleapis.com/);
 
   urls=[];
+  process.env.GEMINI_API_KEY = "";
   globalThis.fetch=async url=>{
     urls.push(String(url));
     return new Response(JSON.stringify({
