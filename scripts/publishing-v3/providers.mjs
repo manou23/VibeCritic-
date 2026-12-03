@@ -197,11 +197,11 @@ async function callProvider(prompt, provider, maxOutputTokens) {
 }
 
 export async function generateJson(prompt, { providerId, skipProviderId, maxTokens = 10000, retryGeminiTransient = true } = {}) {
-  // Keep the historical retry contract: skipProviderId is advisory metadata,
-  // not a hard exclusion. Provider order remains OpenAI first, Gemini second.
+  // skipProviderId remains advisory metadata. Provider order is OpenAI, Groq, Gemini,
+  // Cloudflare Workers AI, then OpenRouter; unavailable credentials are omitted.
   const candidates = availableProviders().filter(provider => !providerId || provider.id === providerId);
   if (!candidates.length) {
-    throw new Error("OpenAI is not configured: add OPENAI_API_KEY and enable PUBLISHER_V3_OPENAI_ENABLED; Gemini fallback also requires GEMINI_API_KEY.");
+    throw new Error("No V3 AI provider is configured. Add at least one supported provider key and its required settings.");
   }
 
   const maxOutputTokens = Math.min(maxTokens, OPENAI_MAX_OUTPUT_TOKENS);
