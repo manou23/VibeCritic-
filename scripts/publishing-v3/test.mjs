@@ -331,8 +331,7 @@ process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS = "0";
 process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL = "gemini-3.5-flash-lite";
 const geminiModelsCalled = [];
 globalThis.fetch = async (url) => {
-  const match = String(url).match(/models\\/([^:]+):generateContent/);
-  const model = match?.[1] || "";
+  const model = String(url).split("/models/")[1]?.split(":")[0] || "";
   geminiModelsCalled.push(model);
   if (model === "gemini-3.8-flash") return {ok:false,status:503,text:async()=>"temporarily unavailable"};
   if (model === "gemini-3.5-flash-lite") return {ok:true,json:async()=>({
