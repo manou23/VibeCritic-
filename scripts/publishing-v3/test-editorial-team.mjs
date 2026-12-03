@@ -5,6 +5,14 @@ process.env.PUBLISHER_V3_OPENAI_ENABLED = "true";
 process.env.PUBLISHER_V3_OPENAI_MODEL = "test-openai-model";
 process.env.GEMINI_API_KEY = "test-gemini-key";
 process.env.PUBLISHER_V3_GEMINI_MODEL = "test-gemini-model";
+process.env.GROQ_API_KEY = "test-groq-key";
+process.env.GROQ_MODEL = "test-groq-model";
+process.env.OPENROUTER_API_KEY = "test-openrouter-key";
+process.env.OPENROUTER_MODEL = "test-openrouter-model";
+process.env.CF_WORKERS_AI_API_TOKEN = "test-cf-ai-token";
+process.env.CF_AI_GATEWAY_ACCOUNT_ID = "test-cf-account";
+process.env.CF_AI_GATEWAY_ID = "test-cf-gateway";
+process.env.CF_WORKERS_AI_MODEL = "@cf/test-model";
 
 const {
   selectEditorialReviewers,
@@ -14,7 +22,9 @@ const {
 } = await import("./editorial-team.mjs");
 const { reviewArticle } = await import("./editorial-reviewer.mjs?team-mode-test");
 
-const providers = [{id:"openai",model:"test-openai-model"},{id:"gemini",model:"test-gemini-model"}];
+const { availableProviders } = await import("./providers.mjs");
+const providers = availableProviders();
+assert.deepEqual(providers.map(x=>x.id),["openai","groq","gemini","cloudflare-workers-ai","openrouter"]);
 assert.deepEqual(selectEditorialReviewers(providers,"openai").map(x=>x.id),["gemini"]);
 assert.deepEqual(selectEditorialReviewers(providers,"gemini").map(x=>x.id),["openai"]);
 assert.deepEqual(selectEditorialReviewers([{id:"openai"}],"openai"),[]);
@@ -94,6 +104,36 @@ try {
   assert.equal(openaiReview.review.approved,true);
   assert.equal(urls.length,1);
   assert.match(urls[0],/api.openai.com/);
+
+  // The three OpenAI-compatible providers all participate through their own configured adapters.
+  process.env.GEMINI_API_KEY = "test-gemini-key";
+  const adapters = [
+    {id:"groq",pattern:/api.groq.com\/openai\/v1\/chat\/completions/},
+    {id:"cloudflare-workers-ai",pattern:/api.cloudflare.com\/client\/v4\/accounts\/test-cf-account\/ai\/v1\/chat\/completions/},
+    {id:"openrouter",pattern:/openrouter.ai\/api\/v1\/chat\/completions/}
+  ];
+  for (const adapter of adapters) {
+    urls=[];
+    globalThis.__vibecriticProviderCalls={};
+    globalThis.fetch=async url=>{
+      urls.push(String(url));
+      return new Response(JSON.stringify({
+        choices:[{message:{content:JSON.stringify(cleanReview)}}],
+        usage:{prompt_tokens:30,completion_tokens:20,total_tokens:50}
+      }),{status:200,headers:{"content-type":"application/json"}});
+    };
+    const result=await reviewArticle(
+      {title:"Test",reviewMode:"review",body:"مقال"},
+      {title:"Test",sources:[]},
+      {providerId:adapter.id}
+    );
+    assert.equal(result.provider,adapter.id);
+    assert.equal(result.review.approved,true);
+    assert.equal(result.tokens,50);
+    assert.equal(result.requests,1);
+    assert.equal(urls.length,1);
+    assert.match(urls[0],adapter.pattern);
+  }
 } finally {
   globalThis.fetch=originalFetch;
 }
