@@ -41,7 +41,7 @@ function budgetConfig(provider) {
   return {runTokens:positive(prefix+"_RUN_TOKEN_BUDGET",26000),runRequests:positive(prefix+"_RUN_REQUEST_BUDGET",2),dailyTokens:positive(prefix+"_DAILY_TOKEN_BUDGET",null),dailyRequests:positive(prefix+"_DAILY_REQUEST_BUDGET",null)};
 }
 function providerUsage(provider) {
-  if(!providerBudgetState.has(provider.id))providerBudgetState.set(provider.id,{reservedTokens:0,usedTokens:0,requests:0,blocked:false,remainingTokens:null,remainingRequests:null});
+  if(!providerBudgetState.has(provider.id))providerBudgetState.set(provider.id,{reservedTokens:0,usedTokens:0,requests:0,dailyRequests:0,blocked:false,remainingTokens:null,remainingRequests:null});
   return providerBudgetState.get(provider.id);
 }
 async function loadBudgetState() {
