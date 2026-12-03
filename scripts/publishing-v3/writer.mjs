@@ -158,18 +158,25 @@ async function runEditorialTeamRound(article, evidence, authorProviderId) {
     sum + (item.status === "fulfilled" ? Number(item.value.requests)||0 : Number(item.reason?.requests)||0),0);
   const tokens = settled.reduce((sum,item) =>
     sum + (item.status === "fulfilled" ? Number(item.value.tokens)||0 : 0),0);
-  const failed = settled.find(item => item.status === "rejected");
-  if (failed) {
-    const error = failed.reason instanceof Error ? failed.reason : new Error(String(failed.reason));
+  const failedProviders = settled
+    .map((item,index)=>item.status === "rejected" ? {
+      provider:reviewers[index].id,
+      reason:String(item.reason?.message || item.reason || "provider unavailable").slice(0,300)
+    } : null)
+    .filter(Boolean);
+  const reviews = settled
+    .filter(item=>item.status === "fulfilled")
+    .map(item => ({
+      provider:item.value.provider,
+      model:item.value.model,
+      review:item.value.review
+    }));
+  if (!reviews.length) {
+    const error = new Error("All independent V3 AI reviewers failed: " + failedProviders.map(x=>x.provider+": "+x.reason).join(" | "));
     error.requests = requests;
     throw error;
   }
-  const reviews = settled.map(item => ({
-    provider:item.value.provider,
-    model:item.value.model,
-    review:item.value.review
-  }));
-  return { ...assessEditorialTeam(reviews), reviews, requests, tokens };
+  return { ...assessEditorialTeam(reviews), reviews, unavailable:failedProviders, requests, tokens };
 }
 
 export async function writeArticle(evidence) {
@@ -264,7 +271,8 @@ export async function writeArticle(evidence) {
           provider:item.provider,
           model:item.model,
           review:item.review
-        }))
+        })),
+        unavailableProviders:finalRound.unavailable
       }
     };
   } catch (error) {
