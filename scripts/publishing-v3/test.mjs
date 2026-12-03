@@ -370,6 +370,31 @@ assert.equal(fallbackModelDraft.provider,"gemini");
 assert.equal(fallbackModelDraft.model,"gemini-3.5-flash-lite");
 assert.deepEqual(fallbackModelDraft.value,{writer:"gemini-fallback-model"});
 assert.deepEqual(geminiModelsCalled,["gemini-3.8-flash","gemini-3.8-flash","gemini-3.6-flash","gemini-3.5-flash-lite"]);
+
+// A per-model daily quota (HTTP 429) must skip the exhausted model and try
+// the configured Gemini fallbacks before OpenAI.
+globalThis.__vibecriticGeminiCalls = 0;
+globalThis.__vibecriticOpenaiCalls = 0;
+const geminiQuotaModelsCalled = [];
+globalThis.fetch = async (url) => {
+  const model = String(url).split("/models/")[1]?.split(":")[0] || "";
+  geminiQuotaModelsCalled.push(model);
+  if (model === "gemini-3.8-flash" || model === "gemini-3.6-flash") {
+    return {ok:false,status:429,text:async()=>"daily free-tier quota exceeded"};
+  }
+  if (model === "gemini-3.5-flash-lite") return {ok:true,json:async()=>({
+    candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-quota-fallback"}'}]}}],
+    usageMetadata:{promptTokenCount:8,candidatesTokenCount:5}
+  })};
+  throw new Error("Unexpected Gemini model during quota fallback: "+model);
+};
+const quotaFallbackDraft = await writerProviders.generateJson("recover from exhausted Gemini model quota");
+assert.equal(quotaFallbackDraft.provider,"gemini");
+assert.equal(quotaFallbackDraft.model,"gemini-3.5-flash-lite");
+assert.deepEqual(quotaFallbackDraft.value,{writer:"gemini-quota-fallback"});
+assert.equal(quotaFallbackDraft.requests,3);
+assert.deepEqual(geminiQuotaModelsCalled,["gemini-3.8-flash","gemini-3.6-flash","gemini-3.5-flash-lite"]);
+
 delete process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS;
 delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
 
