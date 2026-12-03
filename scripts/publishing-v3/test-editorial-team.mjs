@@ -25,8 +25,8 @@ const { reviewArticle } = await import("./editorial-reviewer.mjs?team-mode-test"
 const { availableProviders } = await import("./providers.mjs");
 const providers = availableProviders();
 assert.deepEqual(providers.map(x=>x.id),["openai","groq","gemini","cloudflare-workers-ai","openrouter"]);
-assert.deepEqual(selectEditorialReviewers(providers,"openai").map(x=>x.id),["gemini"]);
-assert.deepEqual(selectEditorialReviewers(providers,"gemini").map(x=>x.id),["openai"]);
+assert.deepEqual(selectEditorialReviewers(providers,"openai").map(x=>x.id),["groq","gemini","cloudflare-workers-ai","openrouter"]);
+assert.deepEqual(selectEditorialReviewers(providers,"gemini").map(x=>x.id),["openai","groq","cloudflare-workers-ai","openrouter"]);
 assert.deepEqual(selectEditorialReviewers([{id:"openai"}],"openai"),[]);
 
 const cleanReview = {
