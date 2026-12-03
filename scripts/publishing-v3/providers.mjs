@@ -207,5 +207,6 @@ export async function generateJson(prompt, { providerId, skipProviderId, maxToke
       if (providerId) break;
     }
   }
+  const openAiEnabled = /^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_OPENAI_ENABLED || "").trim());
   throw new Error("All configured writing providers failed (available: " + providers.map(provider=>provider.id).join(", ") + "; OpenAI enabled: " + openAiEnabled + "; OpenAI key present: " + Boolean(String(env.OPENAI_API_KEY || "").trim()) + "): " + failures.join(" | "));
 }
