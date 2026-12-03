@@ -1,4 +1,5 @@
 import { generateJson } from "./providers.mjs";
+import { compactEvidenceForPrompt } from "./sources.mjs";
 import { reviewArticle } from "./editorial-reviewer.mjs";
 import { validateArticle } from "./core.mjs";
 import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rubric.mjs";
@@ -96,7 +97,7 @@ export function buildPrompt(evidence) {
     "هذه معاينة قبل الإصدار وليست مراجعة نهائية. اذكر موعد الإصدار المستقبلي، ولا تمنح درجة أو حكماً نهائياً ولا تدّع تجربة مباشرة. افصل الحقائق عن التوقعات.",
     "اكتب 650 إلى 850 كلمة عربية مفيدة، مع عرض الفكرة والمعلومات الرسمية وما ننتظره عند الإصدار دون اختلاق تفاصيل أو جودة فنية.",
     "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score. يجب أن تكون pros مصفوفة من 3 نقاط إيجابية مؤكدة على الأقل، وcons مصفوفة من نقطتين على الأقل تصفان ما لا يمكن تأكيده بعد، لا عيوباً مختلقة. لا تترك المصفوفتين فارغتين ولا تستبدلهما بنص. summary وverdict لا يقل كل منهما عن 90 كلمة.",
-    "ملف الأدلة: " + JSON.stringify(evidence)
+    "ملف الأدلة: " + JSON.stringify(compactEvidenceForPrompt(evidence))
   ] : isAudience ? [
     "اكتب مقالاً عربياً تحليلياً يساعد القارئ على اتخاذ قرار واضح بشأن العمل، اعتماداً على المعلومات المتاحة ومتوسط تقييم الجمهور الموثق لموقع VibeCritic.",
     "هذا ليس تقييماً تحريرياً مستقلاً. اعرض متوسط المصدر كما هو مع اسم المنصة ومقياسها وعدد الأصوات، واذكر بوضوح أن الدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic. لا تنشئ أي درجة نهائية أو درجات فرعية أو أحكاماً رقمية من عندك.",
@@ -104,7 +105,7 @@ export function buildPrompt(evidence) {
     "اكتب متن body بين 650 و850 كلمة عربية فعلية مع ثلاثة عناوين تحليلية مناسبة على الأقل، وsummary وverdict لا يقل كل منهما عن 90 كلمة.",
     "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score. يجب أن تكون pros مصفوفة من 3 نقاط إيجابية موثقة على الأقل، وcons مصفوفة من نقطتين على الأقل تصفان حدود المعلومات أو الجوانب غير المحسومة، لا عيوباً مختلقة. لا تترك المصفوفتين فارغتين ولا تستبدلهما بنص.",
     "بيانات متوسط الجمهور ومصدره وعدد الأصوات: " + JSON.stringify({rating:evidence.rating,ratingScale:evidence.ratingScale,votes:evidence.votes,sourceName:evidence.sourceName}),
-    "ملف الأدلة: " + JSON.stringify(evidence)
+    "ملف الأدلة: " + JSON.stringify(compactEvidenceForPrompt(evidence))
   ] : isLimited ? [
     "اكتب قراءة معلوماتية عربية محدودة الأدلة لموقع VibeCritic اعتماداً حصراً على ملف الأدلة أدناه.",
     "المصادر المتاحة وصف قاعدة بيانات، ومادة موسوعية، وإعلان ترويجي. هذه المصادر تثبت بعض المعلومات الأساسية فقط، ولا تثبت جودة التنفيذ أو تجربة مشاهدة/لعب. لا تقدّم النص بوصفه مراجعة مشاهدة أو مراجعة نهائية، ولا تدّع تجربة شخصية.",
@@ -115,7 +116,7 @@ export function buildPrompt(evidence) {
     "verdict خلاصة صريحة من 90 كلمة على الأقل تقول إن هذه قراءة محدودة ولا تمنح حكماً نهائياً. summary لا يقل عن 90 كلمة ويصف العمل مع بيان حدود المعلومات.",
     "أخرج JSON صالحاً فقط بالمفاتيح: headline, summary, verdict, body, pros, cons. لا تضف scores أو score.",
     "سبب تصنيف الأدلة: " + String(evidence.reviewReadinessReason || "لم تتوفر أدلة مستقلة كافية لتقييم التنفيذ."),
-    "ملف الأدلة والمصادر: " + JSON.stringify(evidence)
+    "ملف الأدلة والمصادر: " + JSON.stringify(compactEvidenceForPrompt(evidence))
   ] : [
     "اكتب مراجعة نقدية عربية نهائية كاملة واحترافية لموقع VibeCritic تساعد القارئ على اتخاذ قرار المشاهدة أو اللعب، اعتماداً حصراً على المعلومات الموثقة أدناه.",
     "هذه مراجعة نهائية تحريرية للعمل بعد صدوره، وليست معاينة استباقية ولا مسودة ولا قراءة محدودة. يجب إصدار حكم نقدي واضح ودرجة نهائية مبررة. لا تدّع أنك لعبت اللعبة أو شاهدت الفيلم/المسلسل بنفسك؛ قدّمها بأمانة بوصفها مراجعة تحريرية نهائية مبنية على معلومات موثقة ومواد رسمية ومصادر مستقلة كافية، وافصل بوضوح بين الحقائق والاستنتاجات.",
@@ -129,7 +130,7 @@ export function buildPrompt(evidence) {
     "scores كائن يحوي story وvisuals وsound وpacing بأرقام من 0 إلى 10. معيار المعايرة: " + SCORE_SCALE_PROMPT + ". يجب أن تكون كل درجة مدعومة بأدلة فعلية عن العنصر الذي تقيسه.",
     "pros أربع نقاط محددة على الأقل، وcons ثلاث نقاط محددة على الأقل. verdict حكم نهائي معلل لا يقل عن 90 كلمة. summary لا يقل عن 90 كلمة.",
     "بيانات الفيديو الرسمية الموثقة: " + JSON.stringify({youtubeVideoId:evidence.youtubeVideoId,youtubeVideoTitle:evidence.youtubeVideoTitle,youtubeChannel:evidence.youtubeChannel}),
-    "الأدلة والمصادر: " + JSON.stringify(evidence)
+    "الأدلة والمصادر: " + JSON.stringify(compactEvidenceForPrompt(evidence))
   ]).join("\n\n");
   return prompt;
 }
