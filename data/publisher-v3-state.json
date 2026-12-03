@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T01:24:18.046Z",
+  "updatedAt": "2026-12-03T01:40:38.348Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -7410,14 +7410,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-03T00:02:42.595Z",
-      "updatedAt": "2026-12-03T00:02:50.772Z",
-      "nextAttemptAt": "2026-12-03T01:02:50.772Z",
+      "updatedAt": "2026-12-03T01:40:38.348Z",
+      "nextAttemptAt": "2026-12-03T03:40:38.348Z",
       "evidence": {
         "title": "Banishers: Ghosts of New Eden",
         "type": "game",
-        "collectedAt": "2026-12-03T00:02:49.692Z",
+        "collectedAt": "2026-12-03T01:40:37.394Z",
         "sourceId": "game:898351",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/banishers-ghosts-of-new-eden",
@@ -7534,7 +7534,7 @@
             "Bing News RSS"
           ],
           "feedsSearched": 16,
-          "feedItems": 416,
+          "feedItems": 397,
           "candidatesFound": 48,
           "articlesFetched": 11,
           "fetchDiagnostics": {
@@ -7547,14 +7547,14 @@
             "resolutionFailed": 32,
             "finalHosts": [
               "rockpapershotgun.com",
-              "pk.ign.com",
-              "pushsquare.com",
               "me.ign.com",
               "nordic.ign.com",
+              "pk.ign.com",
+              "pushsquare.com",
               "ign.com",
               "screenrant.com",
-              "pcgamer.com",
               "techradar.com",
+              "pcgamer.com",
               "eurogamer.net"
             ]
           },
@@ -7620,7 +7620,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 82446, Requested 20828. Please try again in 23h34m22.08s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 82220, Requested 20828. Please try again in 21h56m44.16s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
       "resumeStatus": "queued"
     }
   },
