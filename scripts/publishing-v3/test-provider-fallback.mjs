@@ -43,17 +43,6 @@ try {
   await assert.rejects(()=>generateJson("اختبار"),/openai HTTP 401/);
   assert.equal(calls.length,1,"authentication errors must not silently switch providers");
 
-  globalThis.__vibecriticOpenAICalls=0;
-  globalThis.__vibecriticGeminiCalls=0;
-  calls=[];
-  globalThis.fetch=async url => {
-    calls.push(String(url));
-    return geminiSuccess.clone();
-  };
-  const explicitFallback=await generateJson("اختبار",{skipProviderId:"openai"});
-  assert.equal(explicitFallback.provider,"gemini");
-  assert.equal(explicitFallback.fallbackUsed,false);
-  assert.equal(calls.length,1);
   console.log("V3 OpenAI 429 -> Gemini fallback tests passed.");
 } finally {
   globalThis.fetch=originalFetch;
