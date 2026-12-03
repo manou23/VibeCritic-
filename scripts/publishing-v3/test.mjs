@@ -296,7 +296,8 @@ globalThis.fetch = async (url, options) => {
 const afterGeminiCap = await writerProviders.generateJson("sixth draft",{skipProviderId:"gemini"});
 assert.equal(afterGeminiCap.provider,"openai");
 assert.deepEqual(afterGeminiCap.value,{writer:"openai-after-gemini-cap"});
-assert.equal(afterGeminiCap.requests,2);
+assert.equal(afterGeminiCap.requests,1);
+assert.equal(geminiWriterCalls,5,"skipProviderId must not spend another Gemini request");
 assert.equal(cappedFallbackCalls,1);
 assert.equal(geminiWriterCalls,5);
 
