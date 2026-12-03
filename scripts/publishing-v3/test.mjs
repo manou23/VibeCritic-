@@ -360,7 +360,7 @@ globalThis.fetch = async (url) => {
   const model = String(url).split("/models/")[1]?.split(":")[0] || "";
   geminiModelsCalled.push(model);
   if (model === "gemini-3.8-flash" || model === "gemini-3.6-flash") return {ok:false,status:503,text:async()=>"temporarily unavailable"};
-  if (model === "gemini-quota-fallback-two-test") return {ok:true,json:async()=>({
+  if (model === "gemini-3.5-flash-lite") return {ok:true,json:async()=>({
     candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-fallback-model"}'}]}}],
     usageMetadata:{promptTokenCount:8,candidatesTokenCount:5}
   })};
@@ -385,7 +385,7 @@ globalThis.fetch = async (url) => {
   if (model === "gemini-quota-primary-test" || model === "gemini-quota-fallback-one-test") {
     return {ok:false,status:429,text:async()=>"daily free-tier quota exceeded"};
   }
-  if (model === "gemini-3.5-flash-lite") return {ok:true,json:async()=>({
+  if (model === "gemini-quota-fallback-two-test") return {ok:true,json:async()=>({
     candidates:[{finishReason:"STOP",content:{parts:[{text:'{"writer":"gemini-quota-fallback"}'}]}}],
     usageMetadata:{promptTokenCount:8,candidatesTokenCount:5}
   })};
@@ -414,7 +414,7 @@ const cachedQuotaDraft = await writerProviders.generateJson("reuse only a Gemini
 assert.equal(cachedQuotaDraft.provider,"gemini");
 assert.equal(cachedQuotaDraft.model,"gemini-quota-fallback-two-test");
 assert.deepEqual(cachedQuotaDraft.value,{writer:"gemini-cached-quota-fallback"});
-assert.deepEqual(geminiRepeatModelsCalled,["gemini-3.5-flash-lite"]);
+assert.deepEqual(geminiRepeatModelsCalled,["gemini-quota-fallback-two-test"]);
 
 delete process.env.PUBLISHER_V3_GEMINI_RETRY_DELAY_MS;
 delete process.env.PUBLISHER_V3_GEMINI_MODEL;
