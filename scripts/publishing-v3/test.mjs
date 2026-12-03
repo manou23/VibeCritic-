@@ -105,6 +105,26 @@ const paginatedCandidate = selectEligibleCandidate([
 ],{today:"2026-11-24"});
 assert.equal(paginatedCandidate.id,"5050");
 assert.equal(paginatedCandidate.popularity,42);
+
+// Fresh-release policy: 2026 takes priority over 2025 and 2024,
+// while category balancing remains active inside the same release-year tier.
+const freshPriority = selectEligibleCandidate([
+  {type:"movie",id:"7001",name:"2026 lower popularity",date:"2026-02-01",popularity:2},
+  {type:"game",id:"7002",name:"2025 higher popularity",date:"2025-11-01",popularity:999},
+  {type:"series",id:"7003",name:"2024 higher popularity",date:"2024-12-01",popularity:9999}
+],{today:"2026-11-24"});
+assert.equal(freshPriority.id,"7001");
+const balancedFresh = selectEligibleCandidate([
+  {type:"movie",id:"7101",name:"Movie 2026",date:"2026-10-01",popularity:100},
+  {type:"game",id:"7102",name:"Game 2026",date:"2026-09-01",popularity:10},
+  {type:"series",id:"7103",name:"Series 2025",date:"2025-12-01",popularity:1000}
+],{counts:{movie:4,game:0,series:0},today:"2026-11-24"});
+assert.equal(balancedFresh.id,"7102");
+const previewDoesNotDisplaceRelease = selectEligibleCandidate([
+  {type:"movie",id:"7201",name:"Upcoming preview",date:"2027-01-15",preview:true,popularity:1000},
+  {type:"movie",id:"7202",name:"Released 2026",date:"2026-11-01",popularity:1}
+],{today:"2026-11-24"});
+assert.equal(previewDoesNotDisplaceRelease.id,"7202");
 assert.equal(selectEligibleCandidate(discoveryCandidates,{
   used:new Set(["movie:2024","movie:3030","series:4040"]),
   jobs:{"movie:791523":{status:"rejected"}},
