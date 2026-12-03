@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T10:43:36.914Z",
+  "updatedAt": "2026-12-03T10:45:36.353Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -9119,6 +9119,400 @@
       "sections": [],
       "article": null,
       "lastError": "All configured writing providers failed: gemini: gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | openai: openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 95811, Requested 19318. Please try again in 108h55m43.68s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
+      "resumeStatus": "queued"
+    },
+    "game:849517": {
+      "key": "game:849517",
+      "type": "game",
+      "id": "849517",
+      "title": "Alone in the Dark",
+      "item": {
+        "type": "game",
+        "id": "849517",
+        "name": "Alone in the Dark",
+        "date": "2024-03-20",
+        "popularity": 422,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-03T10:45:03.185Z",
+      "updatedAt": "2026-12-03T10:45:13.312Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Alone in the Dark",
+        "type": "game",
+        "collectedAt": "2026-12-03T10:45:13.311Z",
+        "sourceId": "game:849517",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/alone-in-the-dark-2022",
+        "overview": "Psychological Horror meets Southern Gothic in this reimagination of the classic survival horror game, Alone in the Dark This love letter to the ground-breaking original lets you experience a haunting story through the eyes of one of two protagonists. Play as either Edward Carnby or Emily Hartwood and explore your environments, fight monsters, solve puzzles and uncover the uneasy truth of Derceto Manor… Deep in the 1920’s south, Emily Hartwood’s uncle has gone missing. Together with private investigator Edward Carnby, she embarks on a journey to Derceto Manor, a home for the mentally ill where something is lurking. You’ll encounter strange residents, nightmarish realms, dangerous monsters and ultimately uncover a plot of rising evil. At the intersection of reality, mystery, and insanity, an adventure waits that will challenge your core beliefs. Who can you trust, what will you believe, and what will you do next?",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/alone-in-the-dark-2022",
+            "extract": "Psychological Horror meets Southern Gothic in this reimagination of the classic survival horror game, Alone in the Dark This love letter to the ground-breaking original lets you experience a haunting story through the eyes of one of two protagonists. Play as either Edward Carnby or Emily Hartwood and explore your environments, fight monsters, solve puzzles and uncover the uneasy truth of Derceto Manor… Deep in the 1920’s south, Emily Hartwood’s uncle has gone missing. Together with private investigator Edward Carnby, she embarks on a journey to Derceto Manor, a home for the mentally ill where something is lurking. You’ll encounter strange residents, nightmarish realms, dangerous monsters and ultimately uncover a plot of rising evil. At the intersection of reality, mystery, and insanity, an adventure waits that will challenge your core beliefs. Who can you trust, what will you believe, and what will you do next?",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Alone_in_the_Dark",
+            "extract": "Alone in the Dark is a survival horror video game series originally developed by Infogrames. In most of the games, the player controls private investigator Edward Carnby, who goes to investigate a haunted house or town that is full of undead creatures. The series, particularly for its debut game, is widely acknowledged as an early instance of survival horror video games and (along with Sweet Home) is often credited with the creation of the genre. The original story was based on the writings of H. P. Lovecraft; later games in the series drew inspiration from other sources including voodoo, the Wild West, and the works of H. R. Giger. Seven installments of the series have been created, with various themes and locations. Two comic books and two films were created based upon the games. In September 2018, Atari SA sold the Alone in the Dark franchise to THQ Nordic. As of 2007, over 6 million units have been sold. == Games == === Main series === === Alone in the Dark (1992) === The first game in the series was developed by Infogrames and released for PC in 1992. It was one of the first two games to use polygonal characters over pre-rendered backgrounds. Guinness World Records awarded it the...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — aloneinthedark.thqnordic.com",
+            "url": "https://aloneinthedark.thqnordic.com/",
+            "extract": "Experience this nightmare from either Emily Hartwood&#x27;s (Jodie Comer) or Edward Carnby&#x27;s (David Harbour) perspective and unearth the dark secrets of a gothic mansion. In this love letter to the ground-breaking original, THQ Nordic and Pieces Interactive present you a re-imagination of the classic survival horror game, Alone in the Dark. Set in the gothic American south, you control one of our two protagonists: Play as Edward Carnby or Emily Hartwood to explore your environments, fight monsters, solve puzzles and uncover the true secret of Derceto Manor…. See Emily and Edward brought to live by the Hollywood talent of Jodie Comer (Killing Eve, Free Guy) and David Harbour (Stranger Things, Black Widow), who lend their voices, their appearance, and their formidable acting skills to the protagonists. While presenting a completely original story, we incorporate characters, places and themes from the 90's original trilogy. No prior knowledge is required to enjoy the game, yet those feeling nostalgic for the original games will recognize quite a few things ... Discovering that her uncle has gone missing, Emily Hartwood goes looking for him with the help of private investigator Edward Carnby. Arriving at Derceto Manor, a home for the mentally fatigued, they encounter strange residents, portals to nightmarish worlds, dangerous monsters – and ultimately a plot of rising evil and its followers. Experience a deep psychological story that goes beyond the realms of the imaginable, by Mikael Hedberg, cult horror writer of SOMA and Amnesia. The team at Pieces interactive is supported by monster designer and legendary Guillermo del Toro collaborator, Guy Davis as well as Doom Jazz legend Jason Köhnen, who provides his eerie and haunting melodies for the right atmosphere. A classic horror experience, featuring Combat, Puzzle, Exploration and Story. Play as Edward or Emily and uncover Derceto’s mysteries from two perspectives, including completely different cutscenes and levels. Set in the gothic American south in the 1920s, the game features a noir-setting with classic Lovecraftian horror-elements, where the familiar meets the surreal. Dive into a moody atmosphere of darkness and shadows, carried by terrifying visuals and a haunting, original Doom Jazz Soundtrack.",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — PlayStation",
+            "url": "https://www.youtube.com/watch?v=fD0Z9bbNcrk",
+            "extract": "Verified public, embeddable promotional trailer: Alone in the Dark - Release Trailer | PS5 Games",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 0,
+          "candidatesFound": 0,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 0,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 0,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "fD0Z9bbNcrk",
+        "youtubeVideoTitle": "Alone in the Dark - Release Trailer | PS5 Games",
+        "youtubeChannel": "PlayStation",
+        "homepage": "https://aloneinthedark.thqnordic.com/",
+        "releaseDate": "2024-03-20",
+        "genres": [
+          "Action",
+          "Adventure"
+        ],
+        "platforms": [
+          "PlayStation 5",
+          "PC",
+          "Xbox Series S/X"
+        ],
+        "developers": [
+          "Pieces Interactive"
+        ],
+        "publishers": [
+          "THQ Nordic"
+        ],
+        "tags": [
+          "Horror",
+          "Cinematic",
+          "Noir",
+          "explore",
+          "psychological-horror",
+          "lovecraft"
+        ],
+        "metacritic": null,
+        "esrbRating": "Mature",
+        "playtime": null,
+        "rating": 3.59,
+        "ratingScale": 5,
+        "votes": 94,
+        "poster": "https://media.rawg.io/media/screenshots/719/7197c4abfd5cfac909548dce23b74daa.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:977470": {
+      "key": "game:977470",
+      "type": "game",
+      "id": "977470",
+      "title": "Elden Ring: Shadow of the Erdtree",
+      "item": {
+        "type": "game",
+        "id": "977470",
+        "name": "Elden Ring: Shadow of the Erdtree",
+        "date": "2024-06-21",
+        "popularity": 418,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-03T10:45:14.336Z",
+      "updatedAt": "2026-12-03T10:45:24.065Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Elden Ring: Shadow of the Erdtree",
+        "type": "game",
+        "collectedAt": "2026-12-03T10:45:24.064Z",
+        "sourceId": "game:977470",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/elden-ring-shadow-of-the-erdtree",
+        "overview": "The Land of Shadow. A place obscured by the Erdtree. Where the goddess Marika first set foot. A land purged in an unsung battle. Set ablaze by Messmer’s flame. It was to this land that Miquella departed. Divesting himself of his flesh, his strength, his lineage. Of all things Golden. And now Miquella awaits the return of his promised Lord.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/elden-ring-shadow-of-the-erdtree",
+            "extract": "The Land of Shadow. A place obscured by the Erdtree. Where the goddess Marika first set foot. A land purged in an unsung battle. Set ablaze by Messmer’s flame. It was to this land that Miquella departed. Divesting himself of his flesh, his strength, his lineage. Of all things Golden. And now Miquella awaits the return of his promised Lord.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Elden_Ring_Shadow_of_the_Erdtree",
+            "extract": "Elden Ring Shadow of the Erdtree is a 2024 expansion pack for the 2022 action role-playing game Elden Ring. It was developed by FromSoftware and published by Bandai Namco Entertainment for PlayStation 4, PlayStation 5, Windows, Xbox One, and Xbox Series X/S. The expansion introduces a new setting, new gameplay mechanics, and focuses on undeveloped narrative elements in the base game. In Shadow of the Erdtree, the player character follows the trail of the demigod Miquella in the Land of Shadow, and must uncover the truth behind his disappearance. Shadow of the Erdtree retains the open-world structure and combat systems of Elden Ring, while adding new varieties in the items, equipment, and magic systems. Director Hidetaka Miyazaki described it as the largest expansion FromSoftware had produced, and said it was intended to recapture the base game's sense of discovery. The expansion received critical acclaim and sold ten million units by July 2025. It's been praised for its level design, combat additions, new enemies, and sense of exploration, which was compared favorably to the base game. However, reactions to its heavy difficulty were mixed. Its eligibility as a Game of the Year nomination...",
+            "receptionExtract": "== Reception == {{Video game reviews | title = ''Elden Ring Shadow of the Erdtree'' | MC = PS5: 94/100 Windows: 92/100 XSXS: 95/100 | GI = 9.75/10 | GSpot = 10/10 | IGN = 10/10 {{cite web |last=Saltzman |first=Mitchell |date=18 June 2024 |title=Elden Ring: Shadow of the Erdtree DLC Review |url=https://www.ign.com/articles/elden-ring-shadow-of-the-erdtree-dlc-review |website=[[IGN]] |access-date=10 June 2026}} | PCGUS = 95/100 {{cite web |last=Colp |first=Tyler |date=18 June 2024 |title=Elden Ring: Shadow of the Erdtree review |url=https://www.pcgamer.com/games/rpg/elden-ring-shadow-of-the-erdtree-review/ |website=[[PC Gamer]] |access-date=10 June 2026}} }} ''Shadow of the Erdtree'' received \"universal acclaim\" from critics, according to [[review aggregator]] website [[Metacritic]]. The PlayStation 5 version received a weighted average score of 94 out of 100 based on 64 critic reviews, while the Windows and Xbox Series X versions received scores of 92 and 95, respectively. Critics praised the expansion's scale, world design, [[level design]], combat additions, enemy variety, and sense of exploration. Tamoor Hussain of ''[[GameSpot]]'' awarded it 10 out of 10, describing it as an expansion with enough content to resemble a full game and praising its setting, combat options, and additions to the lore of ''Elden Ring''. Marcus Stewart of ''[[Game Informer]]'' awarded it 9.75 out of 10, praising the Realm of Shadow, the new dungeons, bosses, weapons, and Scadutree progression system. Mitchell Saltzman of ''[[IGN]]'' awarded it 10 out of 10 and considered it a strong final expansion for ''Elden Ring''. Tyler Colp of ''[[PC Gamer]]'' gave it 95 out of 100, praising its world, battles, set pieces, and storytelling. Several reviewers emphasised that the expansion restored the uncertainty and danger of first playing the base game. ''[[The Verge]]'' focused on how the Realm of Shadow forced experienced players to reassess their habits and approach the game with caution. ''[[Kotaku]]'' described the expansion as large and dense enough to function as a standalone title, while also noting that its map could be difficult to read because of the vertical structure of the new region. {{cite web |last=Mercante |first=Alyssa |date=18 June 2024 |title=Elden Ring: Shadow of the Erdtree Review: Massive, Menacing, And Magnificent |url=https://kotaku.com/elden-ring-shadow-of-the-erdtree-dlc-expansion-review-1851545505 |website=[[Kotaku]] |access-date=10 June 2026}} Reviewers also discussed the expansion's demanding boss encounters and progression system, generally treating its difficulty as a central part of its design rather than only a barrier to completion. At release, the game temporarily received mixed player reviews on steam, with the difficulty being a point of debate. Criticism included the Scadutree Fragment system and the Promised Consort Radahn boss fight; both were later addressed in a later update. Automaton West similarly connected the update to early player criticism of the expansion's difficulty and the initial mixed user response on Steam. Miyazaki addressed difficulty in interviews around the expansion's release. He told ''The Verge'' that the studio had tuned ''Shadow of the Erdtree'' in response to lessons learned from the base game, while maintaining FromSoftware's emphasis on challenge. In ''The Guardian'', he said that lowering difficulty would undermine the experience the studio was trying to create. === Sales === Bandai Namco announced that ''Shadow of the Erdtree'' sold five million units worldwide within three days of release. By July 2025, the company announced that the expansion had surpassed ten million units worldwide. Following the ten million milestone, ''[[GamesRadar+]]'' described the expansion as having one of the highest attach rates in downloadable content history, comparing its commercial performance with major expansions for ''[[The Witcher 3: Wild Hunt]]'' and ''[[Cyberpunk 2077]]''. {{cite web |last=Donaldson |first=Alex |date=24 July 2025 |title=At 10 million copies sold, Elden Ring: Shadow of the Erdtree has one of the highest attach rates in DLC history, rivalling CD Projekt Red's sterling run with The Witcher 3 and Cyberpunk 2077 |url=https://www.gamesradar.com/games/action-rpg/at-10-million-copies-sold-elden-ring-shadow-of-the-erdtree-has-one-of-the-highest-attach-rates-in-dlc-history-rivalling-cd-projekt-reds-sterling-run-with-the-witcher-3-and-cyberpunk-2077/ |website=[[GamesRadar+]] |access-date=10 June 2026}} === Accolades === ''Shadow of the Erdtree'' won Best Game Expansion at the 2024 [[Golden Joystick Awards]]. {{cite web |last=Mahardy |first=Mike |date=22 November 2024 |title=Black Myth: Wukong grabs surprise Game of the Year win at the Golden Joysticks |url=https://www.polygon.com/awards/483519/black-myth-wukong-golden-joysticks-goty |website=[[Polygon (website)|Polygon]] |access-date=10 June 2026}} It was also nominated for Game of the Year at [[The Game Awards 2024]], after the awards organisers clarified that expansions, downloadable content, remakes, remasters, and seasonal content were eligible for all categories. {{cite news |last=MacDonald |first=Keza |date=20 November 2024 |title=From Astro Bot to Balatro, the 2024 'game of the year' race is too close to call |url=https://www.theguardian.com/games/2024/nov/20/pushing-buttons-game-of-the-year |work=[[The Guardian]] |access-date=10 June 2026}} The nomination drew attention because ''Shadow of the Erdtree'' was an expansion to an existing game rather than a standalone release. {| class=\"wikitable plainrowheaders sortable\" style=\"font-size: 95%; width: 100%;\" |- ! scope=\"col\" width=\"25%\" | Award ! scope=\"col\" | Date ! scope=\"col\" width=\"25%\" | Category ! scope=\"col\" | Recipient(s) ! scope=\"col\" | Result ! scope=\"col\" class=\"unsortable\" | {{Ref heading|multi=no}} |- ! scope=\"row\" | [[Golden Joystick Awards]] | 21 November 2024 | Best Game Expansion | rowspan=\"8\" | ''Elden Ring Shadow of the Erdtree'' | {{won}} | style=\"text-align:center;\" | |- ! scope=\"row\" rowspan=\"5\" | [[The Game Awards]] | rowspan=\"5\" | [[The Game Awards 2024|12 December 2024]] | [[The Game Award for Game of the Year|Game of the Year]] | {{nom}} | style=\"text-align:center;\" rowspan=\"5\" | {{cite web |last=Spangler |first=Todd |date=18 November 2024 |title=The Game Awards Nominations 2024: 'Astro Bot,' 'Final Fantasy VII Rebirth' Lead With 7 Nods Each |url=https://variety.com/2024/gaming/news/game-awards-nominations-list-2024-1236213137/ |website=[[Variety (magazine)|Variety]] |access-date=10 June 2026}} {{cite web |date=13 December 2024 |title=Here are all The Game Awards 2024 winners |url=https://www.polygon.com/awards/495868/2024-award-winners-game-year/ |website=[[Polygon (website)|Polygon]] |access-date=10 June 2026}} |- | [[The Game Award for Best Game Direction|Best Game Direction]] | {{nom}} |- | Best Art Direction | {{nom}} |- | [[The Game Award for Best Role Playing Game|Best Role Playing Game]] | {{nom}} |- | Players' Voice | {{nom}} |- ! scope=\"row\" rowspan=\"2\" | [[New York Game Awards]] | rowspan=\"2\" | 21 January 2025 | Statue of Liberty Award for Best World | {{won}} | style=\"text-align:center;\" rowspan=\"2\" | {{cite web |date=23 January 2025 |title=Awards: All The Awesome Winners From Our 14th Annual New York Game Awards! |url=https://nygamecritics.com/2025/01/23/awards-all-the-awesome-winners-from-our-14th-annual-new-york-game-awards/ |website=New York Videogame Critics Circle |access-date=10 June 2026}} |- | NYC GWB Award for Best DLC | {{won}} |- ! scope=\"row\" | [[D.I.C.E. Awards]] | [[28th Annual D.I.C.E. Awards|13 February 2025]] | [[D.I.C.E. Award for Role-Playing Game of the Year|Role-Playing Game of the Year]] | [[Hidetaka Miyazaki]], Yui Tanimura, Eiichi Nakajima | {{nom}} | style=\"text-align:center;\" | {{cite web |date=10 January 2025 |title=28th Annual D.I.C.E. Awards Finalists Revealed |url=https://www.interactive.org/awards/84Kd_28th_annual_dice_awards_finalists_revealed_8ufL.asp |website=[[Academy of Interactive Arts & Sciences]] |access-date=10 June 2026}} |- ! scope=\"row\" | [[Nebula Awards]] | 2025 | [[Nebula Award for Best Game Writing|Best Game Writing]] | [[Hidetaka Miyazaki]] | {{nom}} | style=\"text-align:center;\" | {{cite web |date=12 March 2025 |title=SFWA Announces the 60th Annual Nebula Awards Finalists! |url=https://nebulas.sfwa.org/8528-2/ |website=[[Science Fiction and Fantasy Writers Association]] |access-date=10 June 2026}} |}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Elden_Ring_Shadow_of_the_Erdtree#Reception",
+            "extract": "== Reception == {{Video game reviews | title = ''Elden Ring Shadow of the Erdtree'' | MC = PS5: 94/100 Windows: 92/100 XSXS: 95/100 | GI = 9.75/10 | GSpot = 10/10 | IGN = 10/10 {{cite web |last=Saltzman |first=Mitchell |date=18 June 2024 |title=Elden Ring: Shadow of the Erdtree DLC Review |url=https://www.ign.com/articles/elden-ring-shadow-of-the-erdtree-dlc-review |website=[[IGN]] |access-date=10 June 2026}} | PCGUS = 95/100 {{cite web |last=Colp |first=Tyler |date=18 June 2024 |title=Elden Ring: Shadow of the Erdtree review |url=https://www.pcgamer.com/games/rpg/elden-ring-shadow-of-the-erdtree-review/ |website=[[PC Gamer]] |access-date=10 June 2026}} }} ''Shadow of the Erdtree'' received \"universal acclaim\" from critics, according to [[review aggregator]] website [[Metacritic]]. The PlayStation 5 version received a weighted average score of 94 out of 100 based on 64 critic reviews, while the Windows and Xbox Series X versions received scores of 92 and 95, respectively. Critics praised the expansion's scale, world design, [[level design]], combat additions, enemy variety, and sense of exploration. Tamoor Hussain of ''[[GameSpot]]'' awarded it 10 out of 10, describing it as an expansion with enough content to resemble a full game and praising its setting, combat options, and additions to the lore of ''Elden Ring''. Marcus Stewart of ''[[Game Informer]]'' awarded it 9.75 out of 10, praising the Realm of Shadow, the new dungeons, bosses, weapons, and Scadutree progression system. Mitchell Saltzman of ''[[IGN]]'' awarded it 10 out of 10 and considered it a strong final expansion for ''Elden Ring''. Tyler Colp of ''[[PC Gamer]]'' gave it 95 out of 100, praising its world, battles, set pieces, and storytelling. Several reviewers emphasised that the expansion restored the uncertainty and danger of first playing the base game. ''[[The Verge]]'' focused on how the Realm of Shadow forced experienced players to reassess their habits and approach the game with caution. ''[[Kotaku]]'' described the expansion as large and dense enough to function as a standalone title, while also noting that its map could be difficult to read because of the vertical structure of the new region. {{cite web |last=Mercante |first=Alyssa |date=18 June 2024 |title=Elden Ring: Shadow of the Erdtree Review: Massive, Menacing, And Magnificent |url=https://kotaku.com/elden-ring-shadow-of-the-erdtree-dlc-expansion-review-1851545505 |website=[[Kotaku]] |access-date=10 June 2026}} Reviewers also discussed the expansion's demanding boss encounters and progression system, generally treating its difficulty as a central part of its design rather than only a barrier to completion. At release, the game temporarily received mixed player reviews on steam, with the difficulty being a point of debate. Criticism included the Scadutree Fragment system and the Promised Consort Radahn boss fight; both were later addressed in a later update. Automaton West similarly connected the update to early player criticism of the expansion's difficulty and the initial mixed user response on Steam. Miyazaki addressed difficulty in interviews around the expansion's release. He told ''The Verge'' that the studio had tuned ''Shadow of the Erdtree'' in response to lessons learned from the base game, while maintaining FromSoftware's emphasis on challenge. In ''The Guardian'', he said that lowering difficulty would undermine the experience the studio was trying to create. === Sales === Bandai Namco announced that ''Shadow of the Erdtree'' sold five million units worldwide within three days of release. By July 2025, the company announced that the expansion had surpassed ten million units worldwide. Following the ten million milestone, ''[[GamesRadar+]]'' described the expansion as having one of the highest attach rates in downloadable content history, comparing its commercial performance with major expansions for ''[[The Witcher 3: Wild Hunt]]'' and ''[[Cyberpunk 2077]]''. {{cite web |last=Donaldson |first=Alex |date=24 July 2025 |title=At 10 million copies sold, Elden Ring: Shadow of the Erdtree has one of the highest attach rates in DLC history, rivalling CD Projekt Red's sterling run with The Witcher 3 and Cyberpunk 2077 |url=https://www.gamesradar.com/games/action-rpg/at-10-million-copies-sold-elden-ring-shadow-of-the-erdtree-has-one-of-the-highest-attach-rates-in-dlc-history-rivalling-cd-projekt-reds-sterling-run-with-the-witcher-3-and-cyberpunk-2077/ |website=[[GamesRadar+]] |access-date=10 June 2026}} === Accolades === ''Shadow of the Erdtree'' won Best Game Expansion at the 2024 [[Golden Joystick Awards]]. {{cite web |last=Mahardy |first=Mike |date=22 November 2024 |title=Black Myth: Wukong grabs surprise Game of the Year win at the Golden Joysticks |url=https://www.polygon.com/awards/483519/black-myth-wukong-golden-joysticks-goty |website=[[Polygon (website)|Polygon]] |access-date=10 June 2026}} It was also nominated for Game of the Year at [[The Game Awards 2024]], after the awards organisers clarified that expansions, downloadable content, remakes, remasters, and seasonal content were eligible for all categories. {{cite news |last=MacDonald |first=Keza |date=20 November 2024 |title=From Astro Bot to Balatro, the 2024 'game of the year' race is too close to call |url=https://www.theguardian.com/games/2024/nov/20/pushing-buttons-game-of-the-year |work=[[The Guardian]] |access-date=10 June 2026}} The nomination drew attention because ''Shadow of the Erdtree'' was an expansion to an existing game rather than a standalone release. {| class=\"wikitable plainrowheaders sortable\" style=\"font-size: 95%; width: 100%;\" |- ! scope=\"col\" width=\"25%\" | Award ! scope=\"col\" | Date ! scope=\"col\" width=\"25%\" | Category ! scope=\"col\" | Recipient(s) ! scope=\"col\" | Result ! scope=\"col\" class=\"unsortable\" | {{Ref heading|multi=no}} |- ! scope=\"row\" | [[Golden Joystick Awards]] | 21 November 2024 | Best Game Expansion | rowspan=\"8\" | ''Elden Ring Shadow of the Erdtree'' | {{won}} | style=\"text-align:center;\" | |- ! scope=\"row\" rowspan=\"5\" | [[The Game Awards]] | rowspan=\"5\" | [[The Game Awards 2024|12 December 2024]] | [[The Game Award for Game of the Year|Game of the Year]] | {{nom}} | style=\"text-align:center;\" rowspan=\"5\" | {{cite web |last=Spangler |first=Todd |date=18 November 2024 |title=The Game Awards Nominations 2024: 'Astro Bot,' 'Final Fantasy VII Rebirth' Lead With 7 Nods Each |url=https://variety.com/2024/gaming/news/game-awards-nominations-list-2024-1236213137/ |website=[[Variety (magazine)|Variety]] |access-date=10 June 2026}} {{cite web |date=13 December 2024 |title=Here are all The Game Awards 2024 winners |url=https://www.polygon.com/awards/495868/2024-award-winners-game-year/ |website=[[Polygon (website)|Polygon]] |access-date=10 June 2026}} |- | [[The Game Award for Best Game Direction|Best Game Direction]] | {{nom}} |- | Best Art Direction | {{nom}} |- | [[The Game Award for Best Role Playing Game|Best Role Playing Game]] | {{nom}} |- | Players' Voice | {{nom}} |- ! scope=\"row\" rowspan=\"2\" | [[New York Game Awards]] | rowspan=\"2\" | 21 January 2025 | Statue of Liberty Award for Best World | {{won}} | style=\"text-align:center;\" rowspan=\"2\" | {{cite web |date=23 January 2025 |title=Awards: All The Awesome Winners From Our 14th Annual New York Game Awards! |url=https://nygamecritics.com/2025/01/23/awards-all-the-awesome-winners-from-our-14th-annual-new-york-game-awards/ |website=New York Videogame Critics Circle |access-date=10 June 2026}} |- | NYC GWB Award for Best DLC | {{won}} |- ! scope=\"row\" | [[D.I.C.E. Awards]] | [[28th Annual D.I.C.E. Awards|13 February 2025]] | [[D.I.C.E. Award for Role-Playing Game of the Year|Role-Playing Game of the Year]] | [[Hidetaka Miyazaki]], Yui Tanimura, Eiichi Nakajima | {{nom}} | style=\"text-align:center;\" | {{cite web |date=10 January 2025 |title=28th Annual D.I.C.E. Awards Finalists Revealed |url=https://www.interactive.org/awards/84Kd_28th_annual_dice_awards_finalists_revealed_8ufL.asp |website=[[Academy of Interactive Arts & Sciences]] |access-date=10 June 2026}} |- ! scope=\"row\" | [[Nebula Awards]] | 2025 | [[Nebula Award for Best Game Writing|Best Game Writing]] | [[Hidetaka Miyazaki]] | {{nom}} | style=\"text-align:center;\" | {{cite web |date=12 March 2025 |title=SFWA Announces the 60th Annual Nebula Awards Finalists! |url=https://nebulas.sfwa.org/8528-2/ |website=[[Science Fiction and Fantasy Writers Association]] |access-date=10 June 2026}} |}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — en.bandainamcoent.eu",
+            "url": "https://en.bandainamcoent.eu/elden-ring/elden-ring/shadow-of-the-erdtree",
+            "extract": "Discover Shadow of the Erdtree, the largest Elden Ring expansion. Explore the Land of Shadow, uncover dark secrets, and face new enemies and bosses. The Land of Shadow . A place obscured by the Erdtree .&nbsp; Where the goddess Marika first set foot. A land purged in an unsung battle.&nbsp; Set ablaze by Messmer ’s flame. It was to this land that Miquella departed.&nbsp; Divesting himself of his flesh, his strength, his lineage.&nbsp; Of all things Golden . ELDEN RING , winner of hundreds of accolades including The Game Awards’ “Game of the Year” and Golden Joystick Awards’ “Ultimate Game of the Year,” is bringing a new adventure to the Tarnished in the Lands Between.&nbsp; ELDEN RING Shadow of the Erdtree DLC is FromSoftware’s largest expansion to date, where players must unravel the hidden mystery of the world from the acclaimed fantasy action RPG.&nbsp; Guided by Empyrean Miquella , players are beckoned to the Land of Shadow, a place obscured by the Erdtree where the goddess Marika first set foot. In these strange new lands, players discover the dark secrets of the world as they meet others who follow in Miquella ’s footsteps with ulterior motives. &nbsp; ELDEN RING Shadow of the Erdtree takes players beyond the Lands Between to explore the Land of Shadow , a completely new world from ELDEN RING .&nbsp; Players can seamlessly travel back and forth between its vast maps interspersed with diverse situations and meticulous dungeons where menacing enemies roam. Shadow of the Erdtree adds new weapons , equipment , weapon skills and magic not found in the base game ELDEN RING , along with new enemies , boss encounters and plotlines to further increase players' RPG freedom. A single download code for Shadow of the Erdtree can be used on both PlayStation®4 and PlayStation®5, or Xbox One and Xbox Series X|S.&nbsp; *Physical retail versions only available for PlayStation®5 and Xbox Series X|S. There are two premium product versions with an original artbook & soundtrack app. &nbsp; ELDEN RING Shadow of The Erdtree Premium Bundle includes the Shadow of The Erdtree expansion, the expansion's art book and soundtrack. ELDEN RING base game is required to play this product.&nbsp; &nbsp; ELDEN RING Shadow of The Erdtree Deluxe Edition includes ELDEN RING base game, Shadow of the Erdtree expansion, an art book and soundtrack app for both ELDEN RING base game and Shadow of the Erdtree expansion.&nbsp; For the true Tarnished, there is a Collector’s Edition available in limited quantities.&nbsp; ELDEN RING Shadow of The Erdtree Collector’s Edition includes the ELDEN RING Shadow of the Erdtree expansion code , a 46cm statue of \"Messmer the Impaler\" , one of the key boss characters in Shadow of the Erdtree , an art book , and a download voucher for the original soundtrack.&nbsp; A single download code for Shadow of the Erdtree can be used on both PlayStation®4 and PlayStation®5, or Xbox One and Xbox Series X|S. &nbsp; All of the above items will include a bonus Gesture “Ring of Miquella” &nbsp;when pre-ordered. *Bonus Gesture will be available in-game when the expansion Shadow of the Erdtree releases. There are multiple editions/bundles of this content, so please be careful when making your purchase.",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — PlayStation",
+            "url": "https://www.youtube.com/watch?v=uzRnQFwdnPc",
+            "extract": "Verified public, embeddable promotional trailer: Elden Ring Shadow of the Erdtree - Official Launch Trailer | PS5 & PS4 Games",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 0,
+          "candidatesFound": 0,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 0,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 0,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 124 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "uzRnQFwdnPc",
+        "youtubeVideoTitle": "Elden Ring Shadow of the Erdtree - Official Launch Trailer | PS5 & PS4 Games",
+        "youtubeChannel": "PlayStation",
+        "homepage": "https://en.bandainamcoent.eu/elden-ring/elden-ring/shadow-of-the-erdtree",
+        "releaseDate": "2024-06-21",
+        "genres": [
+          "Action",
+          "RPG"
+        ],
+        "platforms": [
+          "PlayStation 5",
+          "PlayStation 4",
+          "PC",
+          "Xbox One",
+          "Xbox Series S/X"
+        ],
+        "developers": [
+          "FromSoftware"
+        ],
+        "publishers": [
+          "Bandai Namco Entertainment"
+        ],
+        "tags": [],
+        "metacritic": null,
+        "esrbRating": "Mature",
+        "playtime": null,
+        "rating": 4.46,
+        "ratingScale": 5,
+        "votes": 124,
+        "poster": "https://media.rawg.io/media/screenshots/0ba/0bae7160eedc1f7d85a8d2db70cf1ec9.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:618709": {
+      "key": "game:618709",
+      "type": "game",
+      "id": "618709",
+      "title": "Slime Rancher 2",
+      "item": {
+        "type": "game",
+        "id": "618709",
+        "name": "Slime Rancher 2",
+        "date": "2025-09-23",
+        "popularity": 404,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-03T10:45:25.511Z",
+      "updatedAt": "2026-12-03T10:45:35.048Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Slime Rancher 2",
+        "type": "game",
+        "collectedAt": "2026-12-03T10:45:35.048Z",
+        "sourceId": "game:618709",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/slime-rancher-2",
+        "overview": "Slime Rancher 2 is a sequel to the award-winning, smash-hit original that has been enjoyed by over 10 million fans worldwide. Continue the adventures of Beatrix LeBeau as she journeys to Rainbow Island, a mysterious land brimming with ancient technology, unknown natural resources, and an avalanche of wiggling, jiggling, new slimes to discover. As Beatrix attempts to unravel the island’s secrets and uncover its true purpose, she’ll build, ranch, and farm within a beautiful conservatory, whose sparkling glass walls give her full view of the prismatic paradise she now calls home. Features: Explore a Vibrant New World Continue the slime ranching adventures of Beatrix LeBeau as she journeys to a mysterious rainbow-hued island. Discover Wiggly New Slimes Collect slimes never seen before on the Far, Far Range, like the bouncy cotton slime or the aquatic angler slime. Build a Conservatory on Rainbow Island Earn newbucks from slime plorts and collect resources on Rainbow Island to upgrade your vacpack, build new gadgets, and expand your conservatory.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/slime-rancher-2",
+            "extract": "Slime Rancher 2 is a sequel to the award-winning, smash-hit original that has been enjoyed by over 10 million fans worldwide. Continue the adventures of Beatrix LeBeau as she journeys to Rainbow Island, a mysterious land brimming with ancient technology, unknown natural resources, and an avalanche of wiggling, jiggling, new slimes to discover. As Beatrix attempts to unravel the island’s secrets and uncover its true purpose, she’ll build, ranch, and farm within a beautiful conservatory, whose sparkling glass walls give her full view of the prismatic paradise she now calls home. Features: Explore a Vibrant New World Continue the slime ranching adventures of Beatrix LeBeau as she journeys to a mysterious rainbow-hued island. Discover Wiggly New Slimes Collect slimes never seen before on the Far, Far Range, like the bouncy cotton slime or the aquatic angler slime. Build a Conservatory on Rainbow Island Earn newbucks from slime plorts and collect resources on Rainbow Island to upgrade your vacpack, build new gadgets, and expand your conservatory.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Slime_Rancher_2",
+            "extract": "Slime Rancher 2 is a 2025 farm life sim video game developed and published by American indie studio Monomi Park. Slime Rancher 2 is the direct sequel to its predecessor Slime Rancher (2017). It features the playable character and main protagonist of Slime Rancher, Beatrix LeBeau, exploring a new location called Rainbow Island. The game released in early access on September 22, 2022, with a version 1.0 full release for Xbox Series X/S and Windows via the Microsoft Store, and PlayStation 5 released on September 23, 2025. A version for the Nintendo Switch 2 is scheduled for release in January 2027. == Gameplay == In an open world the player controls the character Beatrix LeBeau, a rancher who moved from planet Earth to a far away planet to live the life of a slime rancher, centered around ranch construction and the exploration of the environment in order to collect, raise, feed, and breed slimes, gelatinous living organisms of various sizes and characteristics. The game revolves around feeding slimes food so that they can produce \"plorts\", which can be sold in exchange for Newbucks, a currency required to purchase upgrades for the ranch and its equipment. There are different kinds of...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "YouTube — Nintendo of America",
+            "url": "https://www.youtube.com/watch?v=fjrksrEn7-Y",
+            "extract": "Verified public, embeddable promotional trailer: Slime Rancher 2 – Announcement Trailer – Nintendo Switch 2",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 1,
+          "candidatesFound": 0,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 0,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 0,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "fjrksrEn7-Y",
+        "youtubeVideoTitle": "Slime Rancher 2 – Announcement Trailer – Nintendo Switch 2",
+        "youtubeChannel": "Nintendo of America",
+        "homepage": "http://slimerancher.com/",
+        "releaseDate": "2025-09-23",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Simulation",
+          "Casual",
+          "Indie"
+        ],
+        "platforms": [
+          "PC",
+          "Xbox Series S/X"
+        ],
+        "developers": [
+          "Monomi Park"
+        ],
+        "publishers": [
+          "Monomi Park"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Multiplayer",
+          "Full controller support",
+          "Open World",
+          "First-Person",
+          "FPS",
+          "Fantasy",
+          "Female Protagonist",
+          "Action-Adventure",
+          "Early Access",
+          "Family Friendly",
+          "Cute"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": 4,
+        "rating": 3.95,
+        "ratingScale": 5,
+        "votes": 33,
+        "poster": "https://media.rawg.io/media/games/d37/d3764044c9ecac93d4bafeb616186604.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:783856": {
+      "key": "game:783856",
+      "type": "game",
+      "id": "783856",
+      "title": "Animal Well",
+      "item": {
+        "type": "game",
+        "id": "783856",
+        "name": "Animal Well",
+        "date": "2024-05-09",
+        "popularity": 398,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-03T10:45:36.001Z",
+      "updatedAt": "2026-12-03T10:45:36.352Z",
+      "nextAttemptAt": "2026-12-03T11:45:36.352Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Source HTTP 429 (en.wikipedia.org)",
       "resumeStatus": "queued"
     }
   },
