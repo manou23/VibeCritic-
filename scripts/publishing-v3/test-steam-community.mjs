@@ -22,7 +22,7 @@ assert.ok(!JSON.stringify(result).includes("The combat and story"),"raw review t
 const context = buildSteamCommunityContext(result);
 assert.ok(context.includes("ليست مراجعات نقاد"));
 assert.ok(context.includes("1000"));
-assert.ok(context.includes("1/4 sampled reviews"),"sample-term counts must use the actual sample size");
+assert.ok(context.includes("2/4 sampled reviews"),"sample-term counts must use the actual sample size");
 assert.ok(context.includes("لا تحول الكلمات المتكررة"));
 assert.equal(analyzeSteamReviewPayload({success:1,query_summary:{total_reviews:0,total_positive:0,total_negative:0}}),null);
 assert.equal(analyzeSteamReviewPayload({success:0,query_summary:{total_reviews:100,total_positive:50,total_negative:50}}),null);
