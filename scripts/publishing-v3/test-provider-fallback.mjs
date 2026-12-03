@@ -5,6 +5,7 @@ process.env.PUBLISHER_V3_OPENAI_ENABLED = "true";
 process.env.PUBLISHER_V3_OPENAI_MODEL = "test-openai-model";
 process.env.GEMINI_API_KEY = "test-gemini-key";
 process.env.PUBLISHER_V3_GEMINI_MODEL = "test-gemini-model";
+for (const key of ["GROQ_API_KEY","GROQ_MODEL","OPENROUTER_API_KEY","OPENROUTER_MODEL","CF_WORKERS_AI_API_TOKEN","CF_AI_GATEWAY_ACCOUNT_ID","CF_AI_GATEWAY_ID","CF_WORKERS_AI_MODEL"]) delete process.env[key];
 
 const { generateJson, availableProviders } = await import("./providers.mjs");
 const originalFetch = globalThis.fetch;
