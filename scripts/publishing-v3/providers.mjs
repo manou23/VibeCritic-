@@ -1,8 +1,6 @@
 import { parseJsonResponse } from "../review-json.mjs";
 
 const env = process.env;
-const OPENAI_MAX_CALLS_PER_RUN = 2;
-const GEMINI_MAX_CALLS_PER_RUN = 2;
 const OPENAI_MAX_OUTPUT_TOKENS = 10000;
 const TRANSIENT_HTTP_STATUSES = new Set([408, 409, 425, 429, 500, 502, 503, 504]);
 
