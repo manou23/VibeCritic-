@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-03T11:25:35.917Z",
+  "updatedAt": "2026-12-03T11:26:05.956Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -7147,12 +7147,12 @@
         "popularity": 574,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 3,
+      "attempts": 4,
       "createdAt": "2026-12-02T23:26:34.482Z",
-      "updatedAt": "2026-12-03T11:25:35.917Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-03T11:26:05.956Z",
+      "nextAttemptAt": "2026-12-03T11:27:05.956Z",
       "evidence": {
         "title": "Persona 3 Reload",
         "type": "game",
@@ -7535,8 +7535,8 @@
         "reviewMode": "review",
         "score": 8.7
       },
-      "lastError": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 81443, Requested 25087. Please try again in 47h0m57.6s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.\",\n    \"param\": null,\n    \"type\": \"tokens\"\n  }\n}",
-      "resumeStatus": null,
+      "lastError": "Article file exists, but the live site still returns HTTP 404; deployment verification will retry.",
+      "resumeStatus": "verifying",
       "provider": "gemini",
       "tokens": 37035,
       "editorialReview": {
