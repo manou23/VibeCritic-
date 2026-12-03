@@ -135,19 +135,19 @@ export function buildPrompt(evidence) {
 }
 export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWords, repairGuidance, retryGuidance) {
   const message = String(qualityError?.message || qualityError || "quality validation failed");
-  const shortMatch = message.match(/Article is too short: (\\d+) words/);
+  const shortMatch = message.match(/Article is too short: (\d+) words/);
   if (shortMatch && draft && typeof draft === "object") {
     const actualWords = Number(shortMatch[1]);
     const deficit = Math.max(150, minimumWords - actualWords + 250);
     return prompt
-      + "\\n\\nالمسودة الأولى التي فشلت في شرط الطول (احتفظ بمعلوماتها الصحيحة ولا تبدأ من الصفر): "
+      + "\n\nالمسودة الأولى التي فشلت في شرط الطول (احتفظ بمعلوماتها الصحيحة ولا تبدأ من الصفر): "
       + JSON.stringify(draft)
-      + "\\n\\nفشل فحص الطول: المتن يحتوي " + actualWords + " كلمة فقط، والحد الأدنى " + minimumWords
+      + "\n\nفشل فحص الطول: المتن يحتوي " + actualWords + " كلمة فقط، والحد الأدنى " + minimumWords
       + " كلمة. وسّع المتن بإضافة ما لا يقل عن " + deficit
       + " كلمة عربية فعلية جديدة، ليصل إلى 1250–1400 كلمة. أضف تحليلاً مستقلاً لكل قسم، وقارن بوضوح بين آراء الناشرين المذكورين في ملف الأدلة، واشرح نقاط الاتفاق والاختلاف وحدود الاستنتاج. لا تكرر الفقرات ولا تحشو النص ولا تخترع وقائع أو تجربة شخصية أو مصادر. أعد JSON كاملاً مع المحافظة على headline وsummary وverdict وscores وpros وcons الصحيحة وتحديثها عند الحاجة."
-      + "\\n\\n" + repairGuidance;
+      + "\n\n" + repairGuidance;
   }
-  return prompt + "\\n\\nفشلت المسودة السابقة في فحص الجودة: " + message.slice(0,300)
+  return prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + message.slice(0,300)
     + ". الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. "
     + repairGuidance + retryGuidance
     + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.";
