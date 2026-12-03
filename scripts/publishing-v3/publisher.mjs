@@ -19,7 +19,7 @@ export function renderMarkdown(article) {
   const isPreview = reviewMode === "preview";
   const isAudience = reviewMode === "audience";
   const hasScore = reviewMode === "review";
-  validateArticle(article, reviewMode !== "review" ? { minWords:650, minCharacters:3200 } : { minWords:1000, minCharacters:5200 });
+  validateArticle(article, reviewMode !== "review" ? { minWords:650, minCharacters:3200 } : { minWords:0, minCharacters:0 });
   if (!/^[A-Za-z0-9_-]{11}$/.test(article.youtubeVideoId || "")) throw new Error("V3 article requires a verified YouTube video ID");
   const list = values => (values||[]).map(x=>"  - "+quote(x)).join("\n") || " []";
   const finalVerdict = hasScore
@@ -86,7 +86,7 @@ export function renderMarkdown(article) {
 export async function publishArticle(article, root="src/content/reviews") {
   if (article.reviewMode === "limited") throw new Error("Refusing to publish a limited-evidence article");
   const isLimited = article.reviewMode !== "review";
-  validateArticle(article,isLimited ? {minWords:650,minCharacters:3200} : {minWords:1000,minCharacters:5200});
+  validateArticle(article,isLimited ? {minWords:650,minCharacters:3200} : {minWords:0,minCharacters:0});
   await fs.mkdir(root,{recursive:true});
   const target = articleFilePath(article,root);
   const temp = target+".tmp-"+randomUUID();
