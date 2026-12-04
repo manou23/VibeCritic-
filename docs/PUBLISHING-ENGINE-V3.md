@@ -9,13 +9,13 @@ V3 is a clean, isolated publishing engine. It does not import V2 runtime modules
 4. Deduplicate reviews by publisher domain, extract substantive article text from structured article data or article/main paragraphs, and require at least two distinct trusted publishers with 500+ characters each before a scored editorial review is eligible.
 5. Record source coverage and publisher diversity in the evidence dossier. The writer must cite named publishers in the article body, compare their points of agreement/disagreement, and keep catalog facts, official statements, critic opinions, and VibeCritic synthesis separate.
 6. Validate identity, source domains, and evidence completeness.
-8. Generate one complete Arabic critical review using OpenAI only, without changing the configured writing provider.
+8. Generate one complete Arabic critical review through the configured provider fallback chain. The provider router checks configured providers in this order: Gemini, Groq, Cloudflare Workers AI, OpenRouter, then OpenAI. A provider is included only when its required credentials are present; OpenAI additionally requires `PUBLISHER_V3_OPENAI_ENABLED=true`. In the current `publishing-v3.yml` workflow, OpenAI is explicitly disabled and Cloudflare Workers AI credentials are not passed, so the active workflow chain is Gemini → Groq → OpenRouter when those secrets are configured.
 9. Validate length, score fields, pros/cons, verdict, and sources.
 10. Create a new Markdown file with exclusive-create semantics; never overwrite existing content.
 11. Verify the public article URL before marking the job published.
 
 ## Reliability
-- A filesystem lock prevents overlapping local runs; GitHub Actions concurrency provides the hosted lock. A separate Cloudflare Cron Worker dispatches the workflow every 15 minutes; GitHub's daily schedule is only a backup.
+- A filesystem lock prevents overlapping local runs; GitHub Actions concurrency provides the hosted lock. The GitHub workflow and the Cloudflare heartbeat Worker currently declare the same five UTC schedule times: 07:15, 10:15, 13:15, 16:15, and 19:15. If both triggers are active in production, they can dispatch duplicate cycles; the Actions concurrency group serializes runs but does not deduplicate queued triggers. Verify the deployed Worker state before treating either trigger as the sole scheduler.
 - State is versioned and atomically replaced.
 - Jobs are resumed from durable state and retried with bounded exponential backoff.
 - A failed generation is never published.
@@ -27,4 +27,4 @@ V3 is a clean, isolated publishing engine. It does not import V2 runtime modules
 - Existing manual reviews are not modified.
 - The publisher creates files with exclusive-create semantics and refuses to overwrite.
 - A successful build is not considered a successful publication; the live article URL must be checked.
-- V3 is not activated until the migration PR passes CI and deployment configuration is verified.
+- The V3 workflow is present on `main` and supports both manual and scheduled dispatch. A successful workflow run is not proof of publication; verify the committed article and its live URL.
