@@ -341,6 +341,23 @@ export function publishedIdentityKeys(type, sourceId, title, releaseDate = "", a
   }
   return [...new Set(keys)];
 }
+
+// Exact catalog IDs and exact normalized titles are authoritative. For long
+// titles only, allow a title-prefix match to catch manually titled pages that
+// append an editorial hook (e.g. "Blade Runner 2099: ...") without conflating
+// short franchise names or separately named seasons/sequels.
+export function hasPublishedIdentity(candidate, published) {
+  const candidateKeys = publishedIdentityKeys(candidate?.type,candidate?.id,candidate?.name,candidate?.date,candidate?.aliases || []);
+  if (candidateKeys.some(key=>published.has(key))) return true;
+  const title = normalizeWorkTitle(candidate?.name);
+  if (title.length < 14) return false;
+  for (const key of published) {
+    if (!key.startsWith("title:")) continue;
+    const existing = key.slice(6);
+    if (existing.length >= 14 && (existing.startsWith(title) || title.startsWith(existing))) return true;
+  }
+  return false;
+}
 async function publishedKeys(excludeFile = "") {
   const keys = new Set();
   const excludedName = String(excludeFile || "").split("/").pop();
@@ -360,7 +377,7 @@ async function publishedKeys(excludeFile = "") {
 }
 export async function isPublishedCandidate(candidate, { excludeFile = "" } = {}) {
   const used = await publishedKeys(excludeFile);
-  return publishedIdentityKeys(candidate?.type,candidate?.id,candidate?.name,candidate?.date).some(key=>used.has(key));
+  return hasPublishedIdentity(candidate,used);
 }
 async function wikiEvidence(title) {
   const search = await get("https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srsearch=" + encodeURIComponent(title) + "&srlimit=5");
@@ -460,7 +477,7 @@ export function selectEligibleCandidate(candidates, { used = new Set(), jobs = {
   const eligible = [...unique.values()].filter(x =>
     ["game","movie","series"].includes(x.type) &&
     isEligibleReleaseDate(x.date,today,x.preview) &&
-    !publishedIdentityKeys(x.type,x.id,x.name,x.date).some(key=>used.has(key)) &&
+    !hasPublishedIdentity(x,used) &&
     !jobs[x.type + ":" + x.id]
   );
   // Prefer recently released works (2026, then 2025, then 2024). Upcoming
