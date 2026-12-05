@@ -1,12 +1,12 @@
 {
   "version": 1,
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T10:16:52.425Z",
+  "updatedAt": "2026-12-05T12:19:24.067Z",
   "providers": {
     "gemini": {
-      "usedTokens": 22507,
+      "usedTokens": 30145,
       "reservedTokens": 0,
-      "dailyRequests": 4
+      "dailyRequests": 5
     },
     "groq": {
       "usedTokens": 0,
