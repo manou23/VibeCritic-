@@ -18,7 +18,7 @@ export function normalizeBodyFinalRating(text, score) {
   // the built-site integrity check. Preserve legitimate third-party ratings
   // already expressed on the ten-point scale.
   return body
-    .replace(/(\*{0,2}(?:التقييم النهائي|التقييم العام|الدرجة النهائية|Final score|Overall score)\s*[:：]?\s*)(\d+(?:[.,]\d+)?\s*(?:\/\s*10|من\s*10))(\*{0,2})/gi, (_, label, rating, emphasis) => label + canonical + emphasis)
+    .replace(/(\*{0,2}(?:التقييم النهائي|التقييم العام|الدرجة النهائية|Final score|Overall score)\s*[:：]?\s*)(\d+(?:[.,]\d+)?\s*(?:\/\s*10|من\s*10))(?!\d)(\*{0,2})/gi, (_, label, rating, emphasis) => label + canonical + emphasis)
     .replace(/(?<!\d)(\d{1,3}(?:[.,]\d+)?)\s*\/\s*10\b/g, (match, raw) => {
       const value = Number(raw.replace(",", "."));
       return Number.isFinite(value) && value > 10 ? canonical : match;
