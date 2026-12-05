@@ -4,7 +4,7 @@ import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, compactEvidenceForPrompt } from "./sources.mjs";
+import { publishedIdentityKeys, hasPublishedIdentity, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, compactEvidenceForPrompt } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -165,6 +165,10 @@ assert.ok(publishedIdentityKeys("series","279246","الإمبراطورة الم
 assert.ok(publishedIdentityKeys("series","series:279246","The Remarried Empress").includes("series:279246"));
 assert.ok(publishedIdentityKeys("game","manual-assisted-game-death-stranding-2-2025-manual-assisted","Death Stranding 2: On the Beach","2025-06-26",["891532"]).includes("game:891532"));
 assert.ok(publishedIdentityKeys("game","manual-assisted-game-death-stranding-2-2025-manual-assisted","Death Stranding 2: On the Beach","2025-06-26").includes("work:game:deathstranding2onthebeach:2025-06-26"));
+const publishedTitleKeys = new Set(["title:bladerunner2099هلتستطيعالسلسلهإحياءمستقبل"]);
+assert.equal(hasPublishedIdentity({type:"series",id:"171802",name:"Blade Runner 2099"},publishedTitleKeys),true);
+assert.equal(hasPublishedIdentity({type:"series",id:"171803",name:"Dune"},new Set(["title:duneparttwo"])),false);
+assert.equal(hasPublishedIdentity({type:"series",id:"171803",name:"Blade Runner 2099: New Chapter"},new Set(["title:bladerunner2099"])),true);
 const body = ["## تحليل السرد والبناء\n\nيعرض IGN وGameSpot قراءتين نقديتين مستقلتين لهذا العمل. "+("تحليل نقدي مفصل يشرح البناء الفني والسردي ويوازن بين نقاط القوة والقيود في هذا القسم. ").repeat(45),"## قراءة العناصر الفنية\n\n"+("تفصيل نقدي يربط الخيارات الفنية بالأثر الدرامي ويشرح حدود الأدلة المتاحة للقارئ. ").repeat(45),"## الإيقاع والحكم النهائي\n\n"+("تقييم متوازن يوضح عناصر النجاح ومواطن القصور دون تكرار أو ادعاء تجربة مباشرة. ").repeat(45)].join("\n\n");
 const criticalSources = [
   {kind:"independent-review",name:"IGN",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
