@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-05T19:16:05.605Z",
+  "updatedAt": "2026-12-05T19:53:10.041Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10757,14 +10757,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 3,
+      "attempts": 4,
       "createdAt": "2026-12-03T13:50:44.240Z",
-      "updatedAt": "2026-12-04T12:17:39.741Z",
-      "nextAttemptAt": "2026-12-04T16:17:39.741Z",
+      "updatedAt": "2026-12-05T19:53:10.041Z",
+      "nextAttemptAt": "2026-12-06T03:53:10.041Z",
       "evidence": {
         "title": "The Man with the Bag",
         "type": "movie",
-        "collectedAt": "2026-12-04T12:16:26.397Z",
+        "collectedAt": "2026-12-05T19:50:33.522Z",
         "sourceId": "movie:1137888",
         "sourceName": "TMDB",
         "sourceUrl": "https://www.themoviedb.org/movie/1137888",
@@ -10779,7 +10779,7 @@
           {
             "name": "Wikipedia",
             "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag",
-            "extract": "\"The Man with the Bag\" may refer to: The Sack Man, a mythical figure Santa Claus, in reference to the bag full of gifts he is said to carry \"(Everybody's Waitin' for) The Man with the Bag\", a Christmas song \"The Man with the Bag\", an episode of Ally McBeal The Man with the Bag (film), an upcoming Christmas film",
+            "extract": "\"The Man with the Bag\" may refer to: The Sack Man, a mythical figure Santa Claus, in reference to the bag full of gifts he is said to carry \"(Everybody's Waitin' for) The Man with the Bag\", a Christmas song \"The Man with the Bag\", an episode of Ally McBeal The Man with the Bag (film), a Christmas film",
             "receptionExtract": "",
             "kind": "encyclopedia"
           },
@@ -10792,30 +10792,30 @@
           {
             "name": "OMDb",
             "url": "https://www.omdbapi.com/",
-            "extract": "IMDb ID: tt16995302. External ratings: . Awards: N/A. Box office: N/A. Content rating: PG",
+            "extract": "IMDb ID: tt16995302. External ratings: Internet Movie Database 5.8/10; Metacritic 44/100. Awards: 1 nomination total. Box office: N/A. Content rating: PG",
             "kind": "catalog-metadata"
           },
           {
             "name": "TMDB supplemental metadata",
             "url": "https://www.themoviedb.org/movie/1137888",
-            "extract": "Tagline: Naughty, meet nice.. Budget: not supplied. Revenue: not supplied. Keywords: winter, holiday, santa claus, saving christmas, heist, theft, christmas, whimsical, amused, frustrated. Watch providers (DZ): Amazon Prime Video",
+            "extract": "Tagline: Naughty, meet nice.. Budget: not supplied. Revenue: not supplied. Keywords: winter, holiday, santa claus, saving christmas, heist, theft, christmas, frustrated, elf. Watch providers (DZ): Amazon Prime Video",
             "kind": "catalog-metadata"
           },
           {
             "name": "The Guardian",
-            "title": "The Man with the Jazz Guitar – review - The Guardian",
-            "url": "https://www.theguardian.com/film/2012/may/20/man-with-jazz-guitar-review",
-            "extract": "Ken Sykora (1923-2006), the son of a Czech cavalry officer and a Swiss woman with aristocratic connections, was one of Britain's finest jazz guitarists and a prolific and accomplished broadcaster on almost any subject you care to mention on all four BBC channels. At the height of his popularity he left London and took his family to a remote corner of Scotland where he remained for the rest of his life, becoming a major figure north of the border. He accumulated an enormous archive and this along with interviews with friends and family and some witty animated footage has provided the basis for Marc Mason's affectionate, affecting and altogether delightful documentary. This is the archive of The Observer up until 21/04/2025. The Observer is now owned and operated by Tortoise Media.",
-            "publishedAt": "Sat, 19 May 2012 07:00:00 GMT",
+            "title": "The Glass Man review – lo-fi Brit horror still full of chills | Movies - The Guardian",
+            "url": "https://www.theguardian.com/film/2020/dec/01/the-glass-man-review-lo-fi-brit-horror-still-full-of-chills",
+            "extract": "Andy Nyman is a treat as a middle-class man in debt forced to accompany a mysterious criminal for a night in a film made in 2011 but still relevant T his low-budget British psychological horror first premiered at FrightFest all the way back in 2011 but, due to a rights dispute, is only now receiving a wider release. This long delay hasn’t done The Glass Man much harm, thanks to the continuing relevance of its recessionary backdrop and the growing fame of lead actor Andy Nyman, now well known for the 2017 film adaptation of his stage hit Ghost Stories . A clean-shaven Nyman stars as Martin Pyrite, a man whose apparently comfortable, upper-middle class life is falling apart behind the scenes. He’s been fired from his job for reasons that are unclear, amassed a huge amount of debt, and is keeping all this secret from his genteel wife Julie (Neve Campbell). After a traumatic confrontation with his furious boss (Don Warrington) and an avoidant HR manager (Lorraine Burroughs), Martin spends a day deferring the inevitable, chit-chatting politely with shop assistants, while indulging in little luxuries he can ill-afford. It’s a tense and unsustainable situation, which comes to a head when a mysterious debt collector named Pecco (James Cosmo, by turns menacing and avuncular) arrives at the Pyrites’ front door. This Pecco is offering an impossible choice: pay up immediately or become his accomplice for a wild night of unspecified criminal acts. Cristian Solimeno’s script is witty, well-plotted and goes to darker-than-expected places, but his direction isn’t always up to the necessary task of disguising budgetary constraints. The Glass Man looks cheaply and hurriedly made, which is a particular problem when it comes to depicting the supposedly well-heeled surroundings of characters like Martin and his old school chum-turned-movie star Toby Huxley (played by Solimeno in one pivotal scene). The performances are assured though, leading to an appropriately shattering conclusion.",
+            "publishedAt": "Tue, 01 Dec 2020 08:00:00 GMT",
             "discoveryProvider": "Google News — theguardian.com",
             "kind": "independent-review"
           },
           {
-            "name": "Empire",
-            "title": "Arnie's Christmas comeback movie The Man With The Bag is a load of festive codswallop – Review - Empire",
-            "url": "https://www.empireonline.com/movies/reviews/the-man-with-the-bag/",
-            "extract": "It’s been 30 years since Arnold Schwarzenegger first did Christmas in Jingle All The Way , chasing down a hard-to-get toy for Anakin Skywalker. Unfortunately, The Man With The Bag makes his first family festive foray look like You Can See Everything . Adam Shankman’s limp Christmas comedy is built on a promising star-driven premise — what if the Austrian Oak were Santa Claus? — but fails to deliver on pretty much every level. It's a painfully slow set-up. Schwarzenegger’s Santa’s sack has been stolen by naughty elf Swizzle (Awkwafina), depleting St Nick’s powers and putting Christmas at risk. So, he enlists Vance (Alan Ritchson), a down-on-his-luck crim, to steal it back due to the old man being incapable of doing anything naughty (is retrieving something that belongs to you naughty? Discuss). The film then moves into laboured heist-mode as Santa, Vance and his two accomplices — impersonator Vinny (Kyle Mooney) and comms expert JJ (Liza Koshy) — scope out Swizzle’s hideaway, a swish hotel suite, before the film devolves in a risible last act as the gang try to bag the bag. Might be the first cinematic Father Christmas at pains to keep explaining how strong he is. Around the main plot is an insipid storyline about deadbeat dad Vance connecting with his daughter Emma (Berkeley James), hogwash about an evil elf-witch and some terrible CGI as Santa shows off his powers by flying Vance around New York tourist spots in his sleigh. There is a lot going on here, but somehow it still feels as thin as a celebrity exiting the jungle. The Man With The Bag is at its best — which is not saying a lot — when it’s a fish-out-of-water comedy (shades of Hercules In New York ). Schwarzenegger twinkles as an outsider discovering the joys of the Big Apple, whether its milkshakes, the Rockefeller ice rink, pastrami and pretzels or a barroom sing-song (‘Santa Claus Is Comin’ To Town’, obviously). Surprisingly, there are some novel life lessons — life is not as binary as naughty or nice — but, perhaps unsurprisingly, this might be the first cinematic Father Christmas at pains to keep explaining how strong he is. Ritchson is less Reacher and more reaching here for charm and a comic sensibility he never finds. Awkwafina huffs and puffs but can’t make her ill-thought-through character arc work. Supporting players Koshy, Mooney and Michael Cyril Creighton as a disgruntled elf (who lives in elf Mariah Carey’s apartment while she resides in Vegas) raise the odd smile, but this is weak sauce. Formulaic, visually bland and witless, this bag is empty.",
-            "publishedAt": "Thu, 03 Dec 2026 18:11:31 GMT",
+            "name": "IGN",
+            "title": "The Man With the Bag Review - IGN",
+            "url": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
+            "extract": "Outside of the plot, that's the selling point, or what's considered the selling point, for Prime Video's The Man With the Bag. A close second, gimmick wise, is the idea of two generations of muscle men colliding, as Reacher 's Alan Ritchson (who I saw astutely referred to online as \"ethically sourced Chris Pratt\") joins Arnold Schwarzenegger for this flick, which is a sadly undercooked holiday adventure. It's fun to see Ritchson color outside the lines of a gruff, stoic clobberer like Reacher, and Schwarzenegger gives us his darnedest remix on Elf's overly cheerful/naive/optimistic goofball, Buddy, but The Man With the Bag is comedically flat. Arnold's had successful comedies in the past, but it was despite himself. They were projects that knew how to use someone with his build and accent, and who's also not a natural comedic performer. The Man With the Bag mostly highlights how weak Arnold's comedy chops are. He's got charisma, and always has, but he was never a revelation like fellow swoll dudes John Cena or Dave Bautista when it comes to wit and timing. Ritchson is the \"reactor\" in The Man With the Bag, and he does that fairly well, though the whole script needed one or two more joke passes so that he wasn't saddled with generic NPC responses. Do streaming movies even get punch-ups? Does anyone care that much about improving the zingers of online \"content?\" Who knows? It's a shame because outside of Ritchson and Schwarzenegger, you have actual funny people in this – like Awkwafina, Kyle Mooney, Michael Cyril Creighton, Liza Koshy, and Jane Krakowski (as herself) – and they're given scraps to say. Even the ad libs land with a thud. There's a montage where Arnold's Santa has kids on his lap, all telling him what they want for Christmas, and not one moment of it is funny. And we've seen him have funny moments with kids in Kindergarten Cop, so we know it can work. The centerpiece here is Ritchson, who plays Vance, a well-meaning dad who's just out of prison and is somehow getting custody of his estranged young daughter, Emma (Berkeley James), for a week leading up to Christmas (best to not logic police this one). Having just beefed a big jewel heist, Vance, who also apparently wasn't reformed at all by four years in prison, desperately needs a new naughty gig in order to afford the holidays. Enter Arnold's Santa, who convinces Vance to help him retrieve his stolen magic bag of Christmas gifts. The New York-set caper that ensues teaches Vance how to be a better man, bonds him with his daughter, and ticks off all the usual boxes one expects from a Christmas movie. But that's the bulk of the movie: checking off good cheer items on a list. Most holiday movies are designed to be harmless and benign and it's the reason why we haven't had an agreed-upon Christmas classic since, what? Elf? Which was over 20 years ago? It's hard to be genuinely clever and funny in a way that actually appeals to both kids and grown-ups, and it's even more challenging to slap a Christmas sheen on top of it. Elf was lightning in a bottle, truly. Most of the time, Christmas rotation movies are decided on by a generation growing up and and looking back on what they saw as kids, good or bad, with nostalgia goggles. Christmas Vacation was that way and we're currently seeing this happen with the Jim Carrey Grinch movie. And speaking of 2000's How the Grinch Stole Christmas, it helps if your Christmas movie has a bit of cool, subversive messaging. Like how all the Whos in Whoville were greedy, materialistic bullies. The Man With the Bag actually has a decent message outside of the expected, which is basically that the naughty list is bullshit. The film doesn't fully rail against the evils of prosperity theology, but it comes closer than you'd think. For that, I applaud it. That's right: YOU learn a lesson, Santa. Part of me feels bad for even reviewing The Man with the Bag because 80% (or more?) of streaming movies don't really require reviews, right? There are exceptions, sure, but the overall cost/entry point for people at home just popping on some streaming movie to watch is near zero. I know the hope here is that families gather around the hearth of TV's warming glow to watch this one, but that's just one slice of the pie chart of how these types of movies are consumed. As a movie that either has to hold a someone's actual attention for two hours or as a movie that can just be put on in the background at any point, it's sort of obliged to deliver nothing. Let's call it \"drab leisure.\" Alan Ritchson is winning as the bad dad in need of rad dad redemption, and Arnold Schwarzenegger's Santa is an earnest swing-and-a-miss, but mostly The Man With the Bag is a bunch of funny people with comedic muzzles on. We see it all the time. Talented people square-pegged into innocuous projects that don't move any true creative needles. If you're looking for a movie that has an equal chance of slightly boring both kids and their parents, then search no further.",
+            "publishedAt": "Wed, 02 Dec 2026 08:01:00 GMT",
             "discoveryProvider": "Google News",
             "kind": "independent-review"
           },
@@ -10829,9 +10829,9 @@
             "kind": "independent-review"
           },
           {
-            "name": "YouTube — Prime Video India",
-            "url": "https://www.youtube.com/watch?v=dQHLcj0NmUs",
-            "extract": "Verified public, embeddable promotional trailer: The Man with the Bag - Official Trailer | Available In Multi - Audio | Prime Video India",
+            "name": "YouTube — Amazon Prime Video UK & IE",
+            "url": "https://www.youtube.com/watch?v=xigL6w9YMTU",
+            "extract": "Verified public, embeddable promotional trailer: The Man with the Bag - Official Trailer | Prime Video",
             "kind": "promotional"
           }
         ],
@@ -10842,29 +10842,29 @@
             "Bing News RSS"
           ],
           "feedsSearched": 17,
-          "feedItems": 836,
+          "feedItems": 1007,
           "candidatesFound": 48,
-          "articlesFetched": 5,
+          "articlesFetched": 11,
           "fetchDiagnostics": {
             "attempted": 48,
-            "httpErrors": 11,
+            "httpErrors": 12,
             "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 2,
+            "shortOrEmptyArticle": 5,
             "fetchExceptions": 0,
-            "aggregatorResolved": 7,
-            "resolutionFailed": 30,
+            "aggregatorResolved": 16,
+            "resolutionFailed": 20,
             "finalHosts": [
-              "theguardian.com",
-              "hollywoodreporter.com",
-              "empireonline.com",
               "variety.com",
+              "hollywoodreporter.com",
+              "theguardian.com",
+              "ign.com",
               "screenrant.com"
             ]
           },
           "independentReviewCount": 3,
           "distinctReviewPublishers": [
             "theguardian.com",
-            "empireonline.com",
+            "ign.com",
             "screenrant.com"
           ],
           "officialSourceCollected": true,
@@ -10873,9 +10873,9 @@
         },
         "reviewReadiness": "review",
         "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
-        "youtubeVideoId": "dQHLcj0NmUs",
-        "youtubeVideoTitle": "The Man with the Bag - Official Trailer | Available In Multi - Audio | Prime Video India",
-        "youtubeChannel": "Prime Video India",
+        "youtubeVideoId": "xigL6w9YMTU",
+        "youtubeVideoTitle": "The Man with the Bag - Official Trailer | Prime Video",
+        "youtubeChannel": "Amazon Prime Video UK & IE",
         "homepage": "https://www.amazon.com/gp/video/detail/B0HKV815KW",
         "tagline": "Naughty, meet nice.",
         "budget": null,
@@ -10888,9 +10888,8 @@
           "heist",
           "theft",
           "christmas",
-          "whimsical",
-          "amused",
-          "frustrated"
+          "frustrated",
+          "elf"
         ],
         "watchProviders": {
           "country": "DZ",
@@ -10947,19 +10946,28 @@
         "productionCountries": [
           "United States"
         ],
-        "rating": 6.139,
+        "rating": 6.236,
         "ratingScale": 10,
-        "votes": 90,
+        "votes": 138,
         "poster": "https://image.tmdb.org/t/p/w780/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
-        "externalRatings": [],
-        "omdbAwards": "N/A",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "5.8/10"
+          },
+          {
+            "source": "Metacritic",
+            "value": "44/100"
+          }
+        ],
+        "omdbAwards": "1 nomination total",
         "omdbBoxOffice": "N/A",
         "omdbRated": "PG"
       },
       "sections": [],
       "article": null,
-      "lastError": "Editorial review rejected article (score 2/10): تحويل القزم إلى قزم بدلاً من إلف حسب الأدلة; إدراج عضو طاقم غير موجود (كن جونغ) دون دليل; عدم توضيح مصدر بعض الادعاءات مثل اسم الكاتب ألان رايس; استخدام مصدر غير ذي صلة (مقال Guardian) إذا استُشهد به",
+      "lastError": "Quality lint failed: ذكر IMDb بينما مصدر التقييم TMDB",
       "resumeStatus": "queued"
     },
     "series:130853": {
@@ -13435,7 +13443,7 @@
     },
     "2026-12-05": {
       "articles": 6,
-      "requests": 13,
+      "requests": 15,
       "tokens": 44700
     }
   },
