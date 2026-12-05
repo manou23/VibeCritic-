@@ -1,22 +1,22 @@
 {
   "version": 1,
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T12:19:24.067Z",
+  "updatedAt": "2026-12-05T13:19:52.241Z",
   "providers": {
     "gemini": {
-      "usedTokens": 30145,
+      "usedTokens": 45435,
       "reservedTokens": 0,
-      "dailyRequests": 5
+      "dailyRequests": 6
     },
     "groq": {
       "usedTokens": 0,
       "reservedTokens": 0,
-      "dailyRequests": 1
+      "dailyRequests": 2
     },
     "openrouter": {
-      "usedTokens": 0,
+      "usedTokens": 8290,
       "reservedTokens": 0,
-      "dailyRequests": 1
+      "dailyRequests": 2
     }
   }
 }
