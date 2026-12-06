@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-06T19:15:59.902Z",
+  "updatedAt": "2026-12-06T22:52:42.842Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -9314,14 +9314,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 4,
+      "attempts": 5,
       "createdAt": "2026-12-03T10:43:24.421Z",
-      "updatedAt": "2026-12-05T13:19:52.242Z",
-      "nextAttemptAt": "2026-12-05T21:19:52.242Z",
+      "updatedAt": "2026-12-06T22:52:42.841Z",
+      "nextAttemptAt": "2026-12-07T14:52:42.841Z",
       "evidence": {
         "title": "Frostpunk 2",
         "type": "game",
-        "collectedAt": "2026-12-05T13:16:17.975Z",
+        "collectedAt": "2026-12-06T22:51:47.890Z",
         "sourceId": "game:647660",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/frostpunk-2",
@@ -9432,24 +9432,25 @@
             "Bing News RSS"
           ],
           "feedsSearched": 16,
-          "feedItems": 632,
+          "feedItems": 577,
           "candidatesFound": 48,
           "articlesFetched": 13,
           "fetchDiagnostics": {
             "attempted": 48,
-            "httpErrors": 6,
+            "httpErrors": 1,
             "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 8,
+            "shortOrEmptyArticle": 9,
             "fetchExceptions": 0,
-            "aggregatorResolved": 21,
-            "resolutionFailed": 21,
+            "aggregatorResolved": 22,
+            "resolutionFailed": 25,
             "finalHosts": [
               "eurogamer.net",
-              "de.ign.com",
+              "pk.ign.com",
               "nordic.ign.com",
+              "de.ign.com",
               "ign.com",
-              "gamesradar.com",
               "pcgamer.com",
+              "gamesradar.com",
               "digitaltrends.com",
               "sea.ign.com",
               "kotaku.com",
@@ -9519,7 +9520,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): gemini: The operation was aborted due to timeout | groq: groq HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"max completion tokens reached before generating a valid document\"}}\n | openrouter: The operation was aborted due to timeout",
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini run request budget exhausted | groq: groq HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"max completion tokens reached before generating a valid document\"}}\n | openrouter: رد النموذج JSON غير مكتمل أو ينقصه قوس إغلاق",
       "resumeStatus": "queued"
     },
     "game:849517": {
@@ -12879,7 +12880,7 @@
     },
     "2026-12-06": {
       "articles": 2,
-      "requests": 4,
+      "requests": 8,
       "tokens": 23461
     }
   },
