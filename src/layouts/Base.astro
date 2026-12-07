@@ -255,7 +255,7 @@ normalizedSearchInput?.addEventListener('input',()=>{
 <script>
 (() => {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const revealTargets = document.querySelectorAll('.catalog-section,.discovery-hero,.category-discovery,.article-page,.ai-review-promo');
+  const revealTargets = document.querySelectorAll('.catalog-section,.discovery-hero,.category-discovery,.article-page,.ai-review-promo,.catalog-rail > .review-card,.trend-card');
   if (!reduceMotion && 'IntersectionObserver' in window) {
     const revealObserver = new IntersectionObserver((entries, observer) => {
       for (const entry of entries) if (entry.isIntersecting) {
