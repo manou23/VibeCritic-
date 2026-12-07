@@ -46,7 +46,7 @@ jobs:
             for key in OPENAI_API_KEY GEMINI_API_KEY GROQ_API_KEY OPENROUTER_API_KEY CF_WORKERS_AI_API_TOKEN CF_AI_GATEWAY_ACCOUNT_ID; do
               if [ -n "${!key}" ]; then echo "- $key: configured"; else echo "- $key: missing/empty"; fi
             done
-            node --input-type=module -e 'import { availableProviders } from "./scripts/publishing-v3/providers.mjs"; console.log("- Effective provider order: " + availableProviders().map(provider => provider.id + " (" + provider.model + ")").join(" -> ") || "none");'
+            node --input-type=module -e 'import { availableProviders } from "./scripts/publishing-v3/providers.mjs"; const providers = availableProviders(); console.log("- Effective provider order: " + (providers.length ? providers.map(provider => provider.id + " (" + provider.model + ")").join(" -> ") : "none"));'
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Run one bounded V3 publishing cycle with budgeted provider fallback
         id: publisher
