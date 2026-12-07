@@ -13,6 +13,8 @@ const OPENAI_MAX_OUTPUT_TOKENS = 10000;
 export function availableProviders() {
   const providers = [];
   const openAiEnabled = /^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_OPENAI_ENABLED || "").trim());
+  // OpenAI is the primary writer; free providers are ordered fallbacks.
+  if (String(env.OPENAI_API_KEY || "").trim() && openAiEnabled) providers.push({id:"openai",key:"OPENAI_API_KEY",model:env.PUBLISHER_V3_OPENAI_MODEL||"gpt-6-luna"});
   if (String(env.GEMINI_API_KEY || "").trim() && String(env.PUBLISHER_V3_GEMINI_ENABLED || "").trim().toLowerCase() !== "false") {
     providers.push({id:"gemini",key:"GEMINI_API_KEY",model:env.PUBLISHER_V3_GEMINI_MODEL||"gemini-3.8-flash"});
   }
@@ -21,7 +23,6 @@ export function availableProviders() {
     providers.push({id:"cloudflare-workers-ai",key:"CF_WORKERS_AI_API_TOKEN",model:env.PUBLISHER_V3_CF_WORKERS_AI_MODEL||"@cf/openai/gpt-oss-20b"});
   }
   if (String(env.OPENROUTER_API_KEY || "").trim()) providers.push({id:"openrouter",key:"OPENROUTER_API_KEY",model:env.PUBLISHER_V3_OPENROUTER_MODEL||"openrouter/free"});
-  if (String(env.OPENAI_API_KEY || "").trim() && openAiEnabled) providers.push({id:"openai",key:"OPENAI_API_KEY",model:env.PUBLISHER_V3_OPENAI_MODEL||"gpt-6-luna"});
   return providers;
 }
 
@@ -255,7 +256,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
   }
 
   // Quality retries stay with the provider that wrote the first draft. Initial attempts
-  // use Gemini first and fall back to OpenAI only when Gemini is unavailable or fails.
+  // use OpenAI first, then the configured free providers as fallbacks.
   // An explicit providerId pins this attempt to one provider. skipProviderId
   // does the opposite: exclude the provider that wrote the rejected draft and
   // move directly to the remaining configured provider(s).
