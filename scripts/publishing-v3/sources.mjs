@@ -655,14 +655,9 @@ export function compactEvidenceForPrompt(evidence) {
     })),
     // Keep review-source metadata bounded: the previous raw array could silently
     // inflate prompts beyond every provider's per-run token budget.
-    editorialReviewSources:Array.isArray(evidence?.editorialReviewSources)
-      ? evidence.editorialReviewSources.slice(0, 6).map(item => ({
-          name:String(item?.name || "").slice(0, 120),
-          url:String(item?.url || "").slice(0, 300),
-          publisher:String(item?.publisher || "").slice(0, 120),
-          kind:String(item?.kind || "").slice(0, 60)
-        }))
-      : [],
+    // This field is a count, not a source array. Clamp it to a small numeric
+    // summary so unexpected upstream values cannot inflate the AI prompt.
+    editorialReviewSources:Math.min(10, Math.max(0, Number(evidence?.editorialReviewSources) || 0)),
     researchSummary,
     reviewReadiness:evidence?.reviewReadiness,
     reviewReadinessReason:String(evidence?.reviewReadinessReason || "").slice(0, 500),
