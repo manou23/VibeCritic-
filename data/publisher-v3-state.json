@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-06T22:52:42.842Z",
+  "updatedAt": "2026-12-07T01:14:34.859Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -9943,7 +9943,7 @@
       "stage": 0,
       "attempts": 3,
       "createdAt": "2026-12-03T10:50:12.516Z",
-      "updatedAt": "2026-12-05T16:25:48.459Z",
+      "updatedAt": "2026-12-07T01:14:34.859Z",
       "nextAttemptAt": null,
       "evidence": {
         "title": "Star Wars Outlaws",
@@ -12882,6 +12882,11 @@
       "articles": 2,
       "requests": 8,
       "tokens": 23461
+    },
+    "2026-12-07": {
+      "articles": 0,
+      "requests": 0,
+      "tokens": 0
     }
   },
   "history": [],
