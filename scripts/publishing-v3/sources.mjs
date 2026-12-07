@@ -653,7 +653,16 @@ export function compactEvidenceForPrompt(evidence) {
       name:source?.name, url:source?.url, kind:source?.kind,
       extract:String(source?.extract || "").slice(0, sourceLimit(source))
     })),
-    editorialReviewSources:evidence?.editorialReviewSources,
+    // Keep review-source metadata bounded: the previous raw array could silently
+    // inflate prompts beyond every provider's per-run token budget.
+    editorialReviewSources:Array.isArray(evidence?.editorialReviewSources)
+      ? evidence.editorialReviewSources.slice(0, 6).map(item => ({
+          name:String(item?.name || "").slice(0, 120),
+          url:String(item?.url || "").slice(0, 300),
+          publisher:String(item?.publisher || "").slice(0, 120),
+          kind:String(item?.kind || "").slice(0, 60)
+        }))
+      : [],
     researchSummary,
     reviewReadiness:evidence?.reviewReadiness,
     reviewReadinessReason:String(evidence?.reviewReadinessReason || "").slice(0, 500),
