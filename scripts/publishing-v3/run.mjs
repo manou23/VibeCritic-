@@ -46,6 +46,11 @@ const result = await withRunLock(async () => {
       try { await fs.access(job.articlePath); transition(job,"verifying"); }
       catch { transition(job,"ready"); }
     }
+    if (job.status === "verifying" && (!job.article || job.article.sourceId !== job.key || job.article.title !== job.title)) {
+      transition(job,"rejected",{lastError:"Live verification blocked: the saved generated article payload is missing or does not match this publishing job. An existing URL alone cannot prove that this job created and published a new article."});
+      await saveState(state);
+      return { action:"verification-rejected-missing-article", key:job.key, url:job.verifiedUrl || null };
+    }
     while (job.status === "verifying") {
       const response = await fetch(job.verifiedUrl,{signal:AbortSignal.timeout(15000),headers:{"cache-control":"no-cache"}});
       if (redirectedToDifferentPath(response,job.verifiedUrl)) {
