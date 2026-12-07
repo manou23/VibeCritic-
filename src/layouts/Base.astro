@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import '../styles/experience-3d.css';
 import { getCollection } from 'astro:content';
 import PagefindConfig from 'astro-pagefind/components/PagefindConfig.astro';
 import { SITE_NAME, SITE_DESC, url } from '../consts';
@@ -251,5 +252,45 @@ normalizedSearchInput?.addEventListener('input',()=>{
  if(!matches.length){const empty=document.createElement('p');empty.textContent='لا توجد مراجعات مطابقة. جرّب كتابة جزء آخر من الاسم.';normalizedSearchResults.append(empty);return;}
  for(const item of matches){const link=document.createElement('a');link.className='site-search-result';link.href=item.href;const title=document.createElement('strong');title.textContent=item.title;const summary=document.createElement('span');summary.textContent=item.summary;link.append(title,summary);normalizedSearchResults.append(link);}
 });</script>
+<script>
+(() => {
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealTargets = document.querySelectorAll('.catalog-section,.discovery-hero,.category-discovery,.article-page,.ai-review-promo,.catalog-rail > .review-card,.trend-card');
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      for (const entry of entries) if (entry.isIntersecting) {
+        entry.target.classList.add('vc-visible');
+        observer.unobserve(entry.target);
+      }
+    }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+    revealTargets.forEach((element) => { element.classList.add('vc-reveal'); revealObserver.observe(element); });
+  } else revealTargets.forEach((element) => element.classList.add('vc-visible'));
+
+  if (reduceMotion || !window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  document.querySelectorAll('.review-card,.catalog-poster-card,.trend-card').forEach((card) => {
+    card.dataset.vcTilt = 'true';
+    card.addEventListener('pointermove', (event) => {
+      const rect = card.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width;
+      const y = (event.clientY - rect.top) / rect.height;
+      const rotateY = (x - .5) * 7;
+      const rotateX = (.5 - y) * 6;
+      card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translate3d(0,-7px,18px)`;
+    });
+    card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+  });
+
+  const hero = document.querySelector('.discovery-hero');
+  if (hero) {
+    hero.addEventListener('pointermove', (event) => {
+      const rect = hero.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - .5;
+      const y = (event.clientY - rect.top) / rect.height - .5;
+      hero.style.transform = `perspective(1400px) rotateX(${-y * 1.5}deg) rotateY(${x * 1.8}deg)`;
+    });
+    hero.addEventListener('pointerleave', () => { hero.style.transform = ''; });
+  }
+})();
+</script>
 </body>
 </html>
