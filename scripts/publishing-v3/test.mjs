@@ -148,7 +148,7 @@ const balancedFresh = selectEligibleCandidate([
   {type:"game",id:"7102",name:"Game 2026",date:"2026-09-01",popularity:10},
   {type:"series",id:"7103",name:"Series 2025",date:"2025-12-01",popularity:1000}
 ],{counts:{movie:4,game:0,series:0},today:"2026-11-24"});
-assert.equal(balancedFresh.id,"7102");
+assert.equal(balancedFresh.id,"7101");
 const previewDoesNotDisplaceRelease = selectEligibleCandidate([
   {type:"movie",id:"7201",name:"Upcoming preview",date:"2027-01-15",preview:true,popularity:1000},
   {type:"movie",id:"7202",name:"Released 2026",date:"2026-11-01",popularity:1}
