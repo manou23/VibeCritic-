@@ -480,9 +480,10 @@ export function selectEligibleCandidate(candidates, { used = new Set(), jobs = {
     !hasPublishedIdentity(x,used) &&
     !jobs[x.type + ":" + x.id]
   );
-  // Prefer recently released works (2026, then 2025, then 2024). Upcoming
-  // previews remain eligible but do not displace released works. Within each
-  // release-year tier, preserve category balance before popularity.
+  // Strongly prioritize the newest releases: 2026, then 2025, then 2024.
+  // Within each year, the actual release date outranks category balancing so
+  // a more recent work is not skipped just because another category has fewer
+  // published articles. Upcoming previews never displace released works.
   const releaseTier = candidate => {
     if (candidate.preview || String(candidate.date || "") > today) return 0;
     const year = Number(String(candidate.date || "").slice(0,4));
@@ -492,8 +493,8 @@ export function selectEligibleCandidate(candidates, { used = new Set(), jobs = {
   };
   eligible.sort((a,b) =>
     releaseTier(b) - releaseTier(a) ||
-    (counts[a.type] ?? 0) - (counts[b.type] ?? 0) ||
     String(b.date || "").localeCompare(String(a.date || "")) ||
+    (counts[a.type] ?? 0) - (counts[b.type] ?? 0) ||
     Number(b.popularity || 0) - Number(a.popularity || 0)
   );
   return eligible[0] || null;

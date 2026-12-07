@@ -148,7 +148,7 @@ const balancedFresh = selectEligibleCandidate([
   {type:"game",id:"7102",name:"Game 2026",date:"2026-09-01",popularity:10},
   {type:"series",id:"7103",name:"Series 2025",date:"2025-12-01",popularity:1000}
 ],{counts:{movie:4,game:0,series:0},today:"2026-11-24"});
-assert.equal(balancedFresh.id,"7102");
+assert.equal(balancedFresh.id,"7101");
 const previewDoesNotDisplaceRelease = selectEligibleCandidate([
   {type:"movie",id:"7201",name:"Upcoming preview",date:"2027-01-15",preview:true,popularity:1000},
   {type:"movie",id:"7202",name:"Released 2026",date:"2026-11-01",popularity:1}
@@ -323,18 +323,27 @@ const stateFile = path.join(dir,"state.json");
 await saveState(createState(),stateFile);
 assert.equal((await loadState(stateFile)).version,3);
 
-// Gemini is the primary writer; OpenAI is a fallback and retries stay with the original writer.
+// OpenAI is primary; Gemini remains available for explicitly pinned retries and fallback tests.
 process.env.GEMINI_API_KEY = "test-gemini-writer-key";
 process.env.PUBLISHER_V3_GEMINI_ENABLED = "true";
 delete process.env.PUBLISHER_V3_GEMINI_MODEL;
 process.env.OPENAI_API_KEY = "test-openai-key";
 process.env.PUBLISHER_V3_OPENAI_ENABLED = "true";
 delete process.env.PUBLISHER_V3_OPENAI_MODEL;
-const writerProviders = await import("./providers.mjs?gemini-primary-writer-test");
-assert.deepEqual(writerProviders.availableProviders().map(x=>x.id),["gemini","openai"]);
-assert.equal(writerProviders.availableProviders()[0].model,"gemini-3.8-flash");
-assert.equal(writerProviders.availableProviders()[1].model,"gpt-6-luna");
+const writerProviders = await import("./providers.mjs?openai-primary-writer-test");
+assert.deepEqual(writerProviders.availableProviders().map(x=>x.id),["openai","gemini"]);
+assert.equal(writerProviders.availableProviders()[0].model,"gpt-6-luna");
+assert.equal(writerProviders.availableProviders()[1].model,"gemini-3.8-flash");
 const originalFetch = globalThis.fetch;
+globalThis.fetch = async (url, options) => {
+  assert.equal(url,"https://api.openai.com/v1/responses");
+  assert.equal(options.headers.authorization,"Bearer test-openai-key");
+  assert.equal(JSON.parse(options.body).model,"gpt-6-luna");
+  return {ok:true,json:async()=>({status:"completed",output:[{type:"message",content:[{type:"output_text",text:'{"writer":"openai-primary"}'}]}],usage:{input_tokens:7,output_tokens:4,total_tokens:11}})};
+};
+const openAiPrimaryDraft = await writerProviders.generateJson("verify OpenAI primary");
+assert.equal(openAiPrimaryDraft.provider,"openai");
+assert.deepEqual(openAiPrimaryDraft.value,{writer:"openai-primary"});
 let geminiWriterCalls = 0;
 globalThis.fetch = async (url, options) => {
   geminiWriterCalls++;
@@ -349,7 +358,7 @@ globalThis.fetch = async (url, options) => {
     usageMetadata:{promptTokenCount:12,candidatesTokenCount:8}
   })};
 };
-const geminiDraft = await writerProviders.generateJson("write a review",{maxTokens:10000});
+const geminiDraft = await writerProviders.generateJson("write a review",{providerId:"gemini",maxTokens:10000});
 assert.deepEqual(geminiDraft.value,{writer:"gemini"});
 assert.equal(geminiDraft.provider,"gemini");
 assert.equal(geminiDraft.tokens,20);
@@ -429,7 +438,7 @@ globalThis.fetch = async (url, options) => {
     usage:{input_tokens:10,output_tokens:7,total_tokens:17}
   })};
 };
-const fallbackDraft = await writerProviders.generateJson("fallback draft");
+const fallbackDraft = await writerProviders.generateJson("fallback draft",{providerId:"gemini",fallbackOnProviderFailure:true});
 assert.deepEqual(fallbackDraft.value,{writer:"openai-fallback"});
 assert.equal(fallbackDraft.provider,"openai");
 assert.equal(fallbackDraft.tokens,17);
@@ -462,7 +471,7 @@ globalThis.fetch = async (url) => {
     usage:{input_tokens:11,output_tokens:9,total_tokens:20}
   })};
 };
-const allDownFallbackDraft = await writerProviders.generateJson("fallback after all Gemini models return 503");
+const allDownFallbackDraft = await writerProviders.generateJson("fallback after all Gemini models return 503",{providerId:"gemini",fallbackOnProviderFailure:true});
 assert.equal(allDownFallbackDraft.provider,"openai");
 assert.deepEqual(allDownFallbackDraft.value,{writer:"openai-after-all-gemini-503"});
 assert.deepEqual(allDownGeminiModels,[
@@ -494,7 +503,7 @@ globalThis.fetch = async (url) => {
   }
   throw new Error("OpenAI should not be called after Gemini recovers");
 };
-const recoveredDraft = await writerProviders.generateJson("retry transient Gemini failure");
+const recoveredDraft = await writerProviders.generateJson("retry transient Gemini failure",{providerId:"gemini"});
 assert.equal(recoveredDraft.provider,"gemini");
 assert.deepEqual(recoveredDraft.value,{writer:"gemini-recovered"});
 assert.equal(recoveredDraft.requests,2);
@@ -519,7 +528,7 @@ globalThis.fetch = async (url) => {
   })};
   throw new Error("Unexpected Gemini model: "+model);
 };
-const fallbackModelDraft = await writerProviders.generateJson("use Gemini model fallback");
+const fallbackModelDraft = await writerProviders.generateJson("use Gemini model fallback",{providerId:"gemini"});
 assert.equal(fallbackModelDraft.provider,"gemini");
 assert.equal(fallbackModelDraft.model,"gemini-capacity-fallback-two-test");
 assert.deepEqual(fallbackModelDraft.value,{writer:"gemini-fallback-model"});
@@ -545,7 +554,9 @@ globalThis.fetch = async (url) => {
   };
   throw new Error("Unexpected provider URL after Gemini quota: "+url);
 };
-const quotaFallbackDraft = await writerProviders.generateJson("fall back after shared Gemini project quota is exhausted");
+process.env.PUBLISHER_V3_OPENAI_ENABLED = "false";
+const quotaFallbackDraft = await writerProviders.generateJson("fall back after shared Gemini project quota is exhausted",{providerId:"gemini",fallbackOnProviderFailure:true});
+process.env.PUBLISHER_V3_OPENAI_ENABLED = "true";
 assert.equal(quotaFallbackDraft.provider,"groq");
 assert.deepEqual(quotaFallbackDraft.value,{writer:"groq-after-gemini-quota"});
 assert.equal(quotaFallbackDraft.requests,2);
