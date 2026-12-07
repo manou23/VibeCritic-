@@ -38,12 +38,15 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           CF_WORKERS_AI_API_TOKEN: ${{ secrets.CF_WORKERS_AI_API_TOKEN }}
           CF_AI_GATEWAY_ACCOUNT_ID: ${{ secrets.CF_AI_GATEWAY_ACCOUNT_ID }}
+          PUBLISHER_V3_OPENAI_ENABLED: 'true'
+          PUBLISHER_V3_OPENAI_MODEL: gpt-6-luna
         run: |
           {
             echo "## V3 provider configuration"
             for key in OPENAI_API_KEY GEMINI_API_KEY GROQ_API_KEY OPENROUTER_API_KEY CF_WORKERS_AI_API_TOKEN CF_AI_GATEWAY_ACCOUNT_ID; do
               if [ -n "${!key}" ]; then echo "- $key: configured"; else echo "- $key: missing/empty"; fi
             done
+            node --input-type=module -e 'import { availableProviders } from "./scripts/publishing-v3/providers.mjs"; const providers = availableProviders(); console.log("- Effective provider order: " + (providers.length ? providers.map(provider => provider.id + " (" + provider.model + ")").join(" -> ") : "none"));'
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Run one bounded V3 publishing cycle with budgeted provider fallback
         id: publisher

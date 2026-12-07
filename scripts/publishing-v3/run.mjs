@@ -83,11 +83,11 @@ const result = await withRunLock(async () => {
         const completedPath = job.articlePath;
         const completedUrl = job.verifiedUrl;
         const completedProvider = job.provider;
-        transition(job,"published",{publishedAt:new Date().toISOString(),article:null,evidence:null});
+        transition(job,"published",{publishedAt:new Date().toISOString(),article:null,evidence:null,lastError:null,nextAttemptAt:null,resumeStatus:null});
         await saveState(state);
-        // End after verification so one publishing cycle cannot spend its remaining
-        // provider request allowance on a second candidate and fail mid-cycle.
-        return { action:"published", key:completedKey, articlePath:completedPath, url:completedUrl, provider:completedProvider };
+        // This path verifies an article generated in an earlier cycle; it does not
+        // create a new Markdown file in the current workflow run.
+        return { action:"deployment-verified", newArticleCreated:false, key:completedKey, articlePath:completedPath, url:completedUrl, provider:completedProvider };
       }
     }
     if (job.status === "queued") {
@@ -170,7 +170,7 @@ const result = await withRunLock(async () => {
       }
       transition(job,"verifying");
       await saveState(state);
-      return { action:"article-created-awaiting-deploy", key:job.key, articlePath:job.articlePath, url:job.verifiedUrl, provider:job.provider, daily };
+      return { action:"article-created-awaiting-deploy", newArticleCreated:true, key:job.key, articlePath:job.articlePath, url:job.verifiedUrl, provider:job.provider, daily };
     }
     await saveState(state);
     return { action:job.status, key:job.key };
@@ -194,5 +194,5 @@ const result = await withRunLock(async () => {
 });
 console.log("VibeCritic Publishing V3:",JSON.stringify(result));
 if (process.env.GITHUB_STEP_SUMMARY) {
-  await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,"## VibeCritic Publishing V3\n- Result: "+result.action+"\n- Article: "+(result.url||"—")+"\n");
+  await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,"## VibeCritic Publishing V3\n- Result: "+result.action+"\n- New article created in this run: "+(result.newArticleCreated ? "yes" : "no")+"\n- Article: "+(result.url||"—")+"\n");
 }

@@ -251,6 +251,8 @@ async function generateWithOpenAI(prompt, provider, maxTokens) {
 
 export async function generateJson(prompt, { providerId, skipProviderId, fallbackOnProviderFailure = false, maxTokens = 10000 } = {}) {
   const providers = availableProviders();
+  console.log("[V3 provider availability] " + (providers.length ? providers.map(provider=>provider.id+" ("+provider.model+")").join(" -> ") : "none configured"));
+  console.log("[V3 prompt size] " + String(prompt||"").length + " characters; estimated request tokens at max output " + estimateRequestTokens(prompt,Math.min(maxTokens,10000)) + ".");
   if (!providers.length) {
     throw new Error("No writing provider is configured: add GEMINI_API_KEY (primary) or enable OpenAI with OPENAI_API_KEY and PUBLISHER_V3_OPENAI_ENABLED=true");
   }
