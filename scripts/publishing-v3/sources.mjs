@@ -358,16 +358,25 @@ export function hasPublishedIdentity(candidate, published) {
   }
   return false;
 }
+export function readFrontmatterField(content, name) {
+  const line = String(content || "").split(/\\r?\\n/).find(item => item.startsWith(name + ":"));
+  if (!line) return "";
+  const raw = line.slice(name.length + 1).trim();
+  if (raw.length >= 2 && raw.startsWith('"') && raw.endsWith('"')) {
+    return raw.slice(1, -1).replace(/\\\\(["\\\\])/g, "$1");
+  }
+  if (raw.length >= 2 && raw.startsWith("'") && raw.endsWith("'")) {
+    return raw.slice(1, -1).replace(/''/g, "'");
+  }
+  return raw;
+}
 async function publishedKeys(excludeFile = "") {
   const keys = new Set();
   const excludedName = String(excludeFile || "").split("/").pop();
   for (const file of await fs.readdir(ROOT).catch(()=>[])) {
     if (!file.endsWith(".md") || (excludedName && file === excludedName)) continue;
     const content = await fs.readFile(ROOT + "/" + file,"utf8");
-    const field = name => {
-      const match = content.match(new RegExp("^" + name + ":\\s*(?:[\"']([^\"']*)[\"']|([^\\r\\n]+))", "m"));
-      return String(match?.[1] ?? match?.[2] ?? "").trim();
-    };
+    const field = name => readFrontmatterField(content,name);
     const type = field("type").toLowerCase();
     const title = field("originalTitle") || field("title");
     const aliases = [field("rawgSourceId"),field("tmdbSourceId"),field("tmdbId")].filter(Boolean);
