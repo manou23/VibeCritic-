@@ -4,7 +4,7 @@ import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, hasPublishedIdentity, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, compactEvidenceForPrompt } from "./sources.mjs";
+import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, compactEvidenceForPrompt } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -160,6 +160,15 @@ assert.equal(selectEligibleCandidate(discoveryCandidates,{
   counts:{movie:0,series:0,game:0},
   today:"2026-11-22"
 }),null);
+
+// Regression: double-quoted YAML titles may contain apostrophes; preserve the entire title
+// so the pre-generation duplicate guard catches Marvel's Wolverine before spending AI requests.
+const wolverineFrontmatter = 'type: game\\noriginalTitle: "Marvel\\'s Wolverine"\\nreleaseDate: "2026-09-15"';
+const wolverineTitle = readFrontmatterField(wolverineFrontmatter,"originalTitle");
+assert.equal(wolverineTitle,"Marvel's Wolverine");
+const wolverineKeys = publishedIdentityKeys("game","",wolverineTitle,readFrontmatterField(wolverineFrontmatter,"releaseDate"));
+assert.ok(wolverineKeys.includes("title:marvelswolverine"));
+assert.equal(hasPublishedIdentity({type:"game",id:"662318",name:"Marvel's Wolverine",date:"2026-09-15"},new Set(wolverineKeys)),true);
 
 assert.ok(publishedIdentityKeys("series","279246","الإمبراطورة المتزوجة مجدداً").includes("series:279246"));
 assert.ok(publishedIdentityKeys("series","series:279246","The Remarried Empress").includes("series:279246"));
