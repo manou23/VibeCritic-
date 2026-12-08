@@ -347,9 +347,13 @@ export function publishedIdentityKeys(type, sourceId, title, releaseDate = "", a
 // append an editorial hook (e.g. "Blade Runner 2099: ...") without conflating
 // short franchise names or separately named seasons/sequels.
 export function hasPublishedIdentity(candidate, published) {
-  const candidateKeys = publishedIdentityKeys(candidate?.type,candidate?.id,candidate?.name,candidate?.date,candidate?.aliases || []);
+  // Catalog adapters are not consistent: RAWG/TMDB may expose "name" or "title",
+  // and some sources call the release date "releaseDate". Normalize both shapes.
+  const candidateTitle = candidate?.name || candidate?.title || candidate?.originalTitle || "";
+  const candidateDate = candidate?.date || candidate?.releaseDate || "";
+  const candidateKeys = publishedIdentityKeys(candidate?.type,candidate?.id,candidateTitle,candidateDate,candidate?.aliases || []);
   if (candidateKeys.some(key=>published.has(key))) return true;
-  const title = normalizeWorkTitle(candidate?.name);
+  const title = normalizeWorkTitle(candidateTitle);
   if (title.length < 14) return false;
   for (const key of published) {
     if (!key.startsWith("title:")) continue;
