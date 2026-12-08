@@ -171,6 +171,9 @@ assert.equal(wolverineTitle,"Marvel's Wolverine");
 const wolverineKeys = publishedIdentityKeys("game","",wolverineTitle,readFrontmatterField(wolverineFrontmatter,"releaseDate"));
 assert.ok(wolverineKeys.includes("title:marvelswolverine"));
 assert.equal(hasPublishedIdentity({type:"game",id:"662318",name:"Marvel's Wolverine",date:"2026-09-15"},new Set(wolverineKeys)),true);
+// Catalog discovery may return the same identity under title/releaseDate rather than name/date.
+assert.equal(hasPublishedIdentity({type:"game",id:"662318",title:"Marvel's Wolverine",releaseDate:"2026-09-15"},new Set(wolverineKeys)),true);
+assert.equal(hasPublishedIdentity({type:"game",id:"different-catalog-id",title:"Marvel’s Wolverine",releaseDate:"2027-01-01"},new Set(wolverineKeys)),true);
 
 assert.ok(publishedIdentityKeys("series","279246","الإمبراطورة المتزوجة مجدداً").includes("series:279246"));
 assert.ok(publishedIdentityKeys("series","series:279246","The Remarried Empress").includes("series:279246"));
