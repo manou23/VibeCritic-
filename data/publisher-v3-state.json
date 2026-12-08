@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-08T16:01:32.790Z",
+  "updatedAt": "2026-12-08T16:17:24.499Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -9861,6 +9861,219 @@
       "article": null,
       "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
       "resumeStatus": "queued"
+    },
+    "movie:1379537": {
+      "key": "movie:1379537",
+      "type": "movie",
+      "id": "1379537",
+      "title": "The Gallerist",
+      "item": {
+        "type": "movie",
+        "id": "1379537",
+        "name": "The Gallerist",
+        "date": "2026-12-04",
+        "preview": false,
+        "popularity": 92.3377,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-08T16:16:07.669Z",
+      "updatedAt": "2026-12-08T16:17:24.499Z",
+      "nextAttemptAt": "2026-12-08T17:17:24.499Z",
+      "evidence": {
+        "title": "The Gallerist",
+        "type": "movie",
+        "collectedAt": "2026-12-08T16:16:13.519Z",
+        "sourceId": "movie:1379537",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1379537",
+        "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1379537",
+            "extract": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Gallerist",
+            "extract": "The Gallerist may refer to: The Gallerist (board game), a worker placement game The Gallerist (film), a 2026 comedy thriller film by Cathy Yan",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt34382912. External ratings: Rotten Tomatoes 45%. Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1379537",
+            "extract": "Tagline: Lie, cheat and deal.. Budget: not supplied. Revenue: not supplied. Keywords: drug abuse, miami, florida, museum, dark comedy, gallery owner, art, dramedy, frantic, drama, comedy. Watch providers (DZ): Netflix",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "The Gallerist's Ending Is More Than Just A Critique Of The Art World - ScreenRant",
+            "url": "https://screenrant.com/the-gallerists-ending-2026/",
+            "extract": "The following contains for The Gallerist The Gallerist nominally presents itself as an art-scene parody, but there's a lot more going on beneath the surface. The film follows Polina, an aspiring art gallery owner whose encounter with Dalton, an art influencer/former college rival, takes a gruesome turn when he accidentally gets himself impaled on a piece in her gallery. Desperate to hide the accidental death, Polina disguises his body as an art installation. Unfortunately, this change offends the artist and horrifies the staff. It also surprisingly generates a massive amount of buzz that Polina, her assistant, the artist, and a ruthless art curator decide to use to earn a massive payday while hiding the death and truly disguising it as just another art piece. The new gallows comedy uses the set-up for lots of silly beats and bits poking fun at the art scene, with lots of gags targeting the surface-level failings of art collectors. What makes the movie work as a more thematically compelling story is the way The Gallerist gives the characters their own tragic arcs that underscore the true cost of being a success in the art scene. The Gallerist is, on the external level, a prickly critique of the art scene that isn't afraid to touch on some tricky material. Natalie Portman's Polina is portrayed as a gallery owner whose ambitions to prove herself following a messy divorce give her an emotional bedrock for her morally questionable choices. In the process, she drags otherwise innocent artists and curators into her web of deceit after Dalton's death. The film positions the rest of the art scene as unwitting dopes, who find meaning in unintentional accidents or just want a chance to take a selfie next to something famous. Even the one person who finally recognizes Dalton's body for what it is, his girlfriend Alex, ultimately keeps quiet about Polina and the others selling his corpse as a \"mannequin art piece\" in exchange for a shot at her own installation. The movie intersects all of these elements with questions about representation in the art world, with Dalton's casually racist dismissal of Stella's work leaving her unsure if Polina genuinely wants to curate her art or just sees her as a means to an end. While Polina does genuinely seem to believe in Stella as an artist, her perspective as a curator means she'll change her art for the sake of their scheme. The Gallerist uses the absurdist stakes of the art scene to poke fun at the ultra-wealthy and the desperate culture fixtures who try to get wins by manipulating them, with lots of gallows humor that largely works as a grim comedy. However, those aspects of the film are just the surface-level targets, with the film really coming to life in little bursts of humanity that break through their impromptu cover-up. The Gallerist makes a deliberate choice when it kills Dalton entirely by accident. It even has Polina help him back up after he first slips, only for a second one to doom him. Throughout the film, the actual emotional ramifications of what they've done pop up time and time again, leaving most of the main cast in a more panicked state. Kiki repeatedly finds herself sick to her stomach over the matter, eventually going along with the plan and even embracing the opportunity to showcase her skills. However, she's left quietly unsettled at an after-party, surrounded by friends and unable to connect. Stella, meanwhile, seems shaken on a deeper level as she reckons with her aunt's warning not to become like her. While she's not as guilty about Dalton's death given its unsavory aspects, she is shaken by how her art was transformed and commercialized so ruthlessly to cover it up. She may be a millionaire now, but Stella is forced to admit that her artistic intentions and creative motivations had to be destroyed and molded by someone else to actually succeed. The most clear-cut moments of guilt come for Polina, who repeatedly rushes to a restroom in the film to try and wash the blood off her hands. At first its literally, but it gradually become more metaphorical and powerful. Even after she's succeeded by the end of the film, having made her gallery a massive success and even made peace with her ex while covering up Dalton's death, she's still horrified. [ The Gallerist ] highlights the personal cost of success without ever undercutting the movie's goofier elements, delivering a silly satire with a tragic bite. Cathy Yan and James Pedersen's screenplay for The Gallerist doesn't let itself just be defined by its goofy art scene commentary. Instead, it spends time with each character in turn as they have little moments to be alone and reckon with what they've done - and what they're still willing to do to cover up their mistakes and make a buck at the same time. All it takes is for them to sacrifice their morals and standards. Each main character ultimately gets their win, with Stella's most intimate painting even finding a genuine admirer in Polina's ex-husband Tom. Even that minor victory for the artist is blunted by her somber reflection that going forward, she'll be forced to \"live up\" to the impact of a statue she didn't intend to have a body impaled upon. By earning their win, the group has doomed Stella's artistic impulses to a career of replicating heights she never intended for. Kiki's ambitions have been laid bare, her bright future now much more of a gloomy path forward. Polina got everything she wanted, but may never be able to wash the blood off her hands, a clear allusion to Lady Macbeth's iconic guilt complex. This level of depth gives The Gallerist its true thematic power. It's a movie about how \"art\" can be anything we need it to be, instead of just being something we need. Polina, Stella, and Kiki work with the ruthless Marianne to have the best payday imaginable, and all it cost them was their morals. It highlights the personal cost of success without ever undercutting the movie's goofier elements, delivering a silly satire with a tragic bite.",
+            "publishedAt": "Fri, 04 Dec 2026 22:21:19 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Comic Book Resources",
+            "title": "The Gallerist Review: Natalie Portman Shines in a Darkly Funny Art World Thriller - Comic Book Resources",
+            "url": "https://www.cbr.com/the-gallerist-review/",
+            "extract": "The Gallerist opens with an Andy Warhol quote: “Art is what you can get away with.” With Cathy Yan returning to indie filmmaking, her latest film navigates art, the profound effect it can have on people, and where art belongs in a culture dominated by wealth, power, and egos. It’s also absurdly funny from the get-go, reminiscent of a South Park episode . Natalie Portman stars as Polina Polinski, a struggling gallery curator trying to make a name for herself, as she’s about to open up an art collection and introduce unknown artist Stella Burgess (Da’Vine Joy Randolph) to the public. Things go sideways when obnoxious art influencer Dalton Hardberry ( Zach Galifianakis ) demands a VVIP tour of Burgess’ work. And in a classic, almost Rube Goldberg-like fashion, a horrible accident occurs near the centerpiece, titled “The Emasculator.” Burgess’ original piece – an enormous statue of a cattle castration tool her father used – now has a dead body impaled on it. For Polinski and her assistant Kiki (Jenna Ortega), the worst of the worst just happened. They’re going to jail. Like real jail, jail. Like Kiki says at some point in the film, it’s not the kind of jail made out of toothpicks, made to highlight a profound point about the prison complex. But things take a twist: The doors open, as the art appreciators come in, and everyone seems to not only not notice the dead body on the spike, but they’re taking pictures and praising the work. Played like a blunt, absurdist comedy, The Gallerist begins to tip over its dominoes, from one insane decision to another, as Polinski attempts to live up to the Andy Warhol quote and tries to sell the piece with the dead body on it. After all, the gallery hasn’t sold a thing in a long time. They have no money, and Polinski has no standing in the industry. After all, the gallery was bought using her divorce money. As she manipulates the people around her to help with this heist-like crime, the film gets more and more ridiculous as more characters come into play. Catherine Zeta-Jones stuns on screen as Marianne Gorman, Kiki’s aunt and world-renowned art dealer, who sees through the fraud immediately but understands why it would work nonetheless. Polinski’s wealthy ex-husband Tom (Sterling K. Brown) suddenly appears at her gallery, with opinions of his own about the “art piece,” as it goes viral on social media. And then there’s Daniel Brühl as wealthy playboy Cristos, who our criminals are trying to sell the piece to. There’s even a minor appearance by Charli xcx, as Dalton’s girlfriend, who might or might not discover what’s going on. This surprisingly stacked ensemble does wonders for what is essentially a single-location thriller, like if Birdman had a baby with Alfred Hitchcock’s Rope . Yan and cinematographer Federico Cesca would glide the camera around the halls of the gallery via unique tilted angles. Even in moments of dialogue where two or more actors get to spar and have their nervous breakdowns, the camera and musical score is doing something unhinged. The screen would tilt from a Dutch angle one way to a Dutch angle another way, only to then follow that character out the door or through a wall and bam, we’re on our way again because it’s showtime. It plays off like a deranged runway photoshoot that perfectly accompanies its satirical attitude towards the art world, from the buyers and sellers down to our fame-obsessed culture. But Yan remembers to keep the story grounded through the actual – and only – artist in the film, that is Burgess. As an artist whose original piece has now been tainted, Burgess reckons with many difficult ideas. Who is the art really for? What happens if you’re going to be best known for something you’ve never actually made? It’s an introspective and moving performance from Randolph, a much-needed contrast from the narcissistic energy from Portman, the panic from Ortega, and the zaniness from the supporting players. And all the while, quietly but clearly if one is paying attention, her actual work is being recognized. It is doing what art should be doing: move someone. From the risks at play for Burgess as a Black artist, where the events of the film are completely out of her control, to the people who have a genuine emotional response to her work and what she says, Yan’s thematic ideas are clear as day. Even with the loud, booming noise of fame, attention, and corporate profit, where awful people get away with awful things every day, if we look and listen closely enough, art will always speak to someone. The Gallerist had its world premiere January 24, 2026 at Sundance and is awaiting distribution.",
+            "publishedAt": "Tue, 27 Jan 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Apne Style Me ",
+            "url": "https://www.youtube.com/watch?v=GF4flXoWwps",
+            "extract": "Verified public, embeddable promotional trailer: The Gallerist (2026) Official Trailer Hindi|The Gallerist Movie Trailer|Natalie Portman,Jenna Ortega",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 2,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 853,
+          "candidatesFound": 48,
+          "articlesFetched": 3,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 4,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 5,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 8,
+            "resolutionFailed": 36,
+            "finalHosts": [
+              "screenrant.com",
+              "deadline.com",
+              "variety.com",
+              "hollywoodreporter.com",
+              "indiewire.com",
+              "cbr.com"
+            ]
+          },
+          "independentReviewCount": 2,
+          "distinctReviewPublishers": [
+            "screenrant.com",
+            "cbr.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "GF4flXoWwps",
+        "youtubeVideoTitle": "The Gallerist (2026) Official Trailer Hindi|The Gallerist Movie Trailer|Natalie Portman,Jenna Ortega",
+        "youtubeChannel": "Apne Style Me ",
+        "homepage": "",
+        "tagline": "Lie, cheat and deal.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "drug abuse",
+          "miami, florida",
+          "museum",
+          "dark comedy",
+          "gallery owner",
+          "art",
+          "dramedy",
+          "frantic",
+          "drama",
+          "comedy"
+        ],
+        "watchProviders": {
+          "country": "DZ",
+          "link": "https://www.themoviedb.org/movie/1379537-the-gallerist/watch?locale=DZ",
+          "flatrate": [
+            "Netflix"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 1379537,
+          "imdb_id": "tt34382912",
+          "wikidata_id": "Q131381634",
+          "facebook_id": null,
+          "instagram_id": "thegalleristfilm",
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-04",
+        "genres": [
+          "Comedy",
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Natalie Portman",
+          "Jenna Ortega",
+          "Catherine Zeta-Jones",
+          "Da'Vine Joy Randolph",
+          "Zach Galifianakis",
+          "Sterling K. Brown",
+          "Charli xcx",
+          "Daniel Brühl",
+          "Youssef Kerkour",
+          "Lucie Fleming"
+        ],
+        "crew": [
+          "Cathy Yan",
+          "James Pedersen"
+        ],
+        "productionCompanies": [
+          "Peninsula Films",
+          "Concordia Studio",
+          "MountainA",
+          "Slow Pony",
+          "MRC"
+        ],
+        "networks": [],
+        "runtime": 89,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States",
+          "France"
+        ],
+        "rating": 6.222,
+        "ratingScale": 10,
+        "votes": 72,
+        "poster": "https://image.tmdb.org/t/p/w780/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+        "externalRatings": [
+          {
+            "source": "Rotten Tomatoes",
+            "value": "45%"
+          }
+        ],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -9962,7 +10175,7 @@
     },
     "2026-12-08": {
       "articles": 0,
-      "requests": 7,
+      "requests": 10,
       "tokens": 0
     }
   },
