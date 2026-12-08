@@ -163,7 +163,9 @@ assert.equal(selectEligibleCandidate(discoveryCandidates,{
 
 // Regression: double-quoted YAML titles may contain apostrophes; preserve the entire title
 // so the pre-generation duplicate guard catches Marvel's Wolverine before spending AI requests.
-const wolverineFrontmatter = 'type: game\\noriginalTitle: "Marvel\\'s Wolverine"\\nreleaseDate: "2026-09-15"';
+const wolverineFrontmatter = `type: game
+originalTitle: "Marvel's Wolverine"
+releaseDate: "2026-09-15"`;
 const wolverineTitle = readFrontmatterField(wolverineFrontmatter,"originalTitle");
 assert.equal(wolverineTitle,"Marvel's Wolverine");
 const wolverineKeys = publishedIdentityKeys("game","",wolverineTitle,readFrontmatterField(wolverineFrontmatter,"releaseDate"));
