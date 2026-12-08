@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-08T19:20:13.315Z",
+  "updatedAt": "2026-12-08T19:36:34.809Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -9885,14 +9885,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-08T16:16:07.669Z",
-      "updatedAt": "2026-12-08T16:17:24.499Z",
-      "nextAttemptAt": "2026-12-08T17:17:24.499Z",
+      "updatedAt": "2026-12-08T19:36:34.808Z",
+      "nextAttemptAt": "2026-12-08T21:36:34.808Z",
       "evidence": {
         "title": "The Gallerist",
         "type": "movie",
-        "collectedAt": "2026-12-08T16:16:13.519Z",
+        "collectedAt": "2026-12-08T19:33:37.750Z",
         "sourceId": "movie:1379537",
         "sourceName": "TMDB",
         "sourceUrl": "https://www.themoviedb.org/movie/1379537",
@@ -9942,9 +9942,9 @@
             "kind": "independent-review"
           },
           {
-            "name": "YouTube — Apne Style Me ",
-            "url": "https://www.youtube.com/watch?v=GF4flXoWwps",
-            "extract": "Verified public, embeddable promotional trailer: The Gallerist (2026) Official Trailer Hindi|The Gallerist Movie Trailer|Natalie Portman,Jenna Ortega",
+            "name": "YouTube — Adam H Films",
+            "url": "https://www.youtube.com/watch?v=9-ZRsdAXWr4",
+            "extract": "Verified public, embeddable promotional trailer: The Gallerist - Trailer - Short Film",
             "kind": "promotional"
           }
         ],
@@ -9955,7 +9955,7 @@
             "Bing News RSS"
           ],
           "feedsSearched": 17,
-          "feedItems": 853,
+          "feedItems": 1007,
           "candidatesFound": 48,
           "articlesFetched": 3,
           "fetchDiagnostics": {
@@ -9970,8 +9970,8 @@
               "screenrant.com",
               "deadline.com",
               "variety.com",
-              "hollywoodreporter.com",
               "indiewire.com",
+              "hollywoodreporter.com",
               "cbr.com"
             ]
           },
@@ -9986,9 +9986,9 @@
         },
         "reviewReadiness": "review",
         "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
-        "youtubeVideoId": "GF4flXoWwps",
-        "youtubeVideoTitle": "The Gallerist (2026) Official Trailer Hindi|The Gallerist Movie Trailer|Natalie Portman,Jenna Ortega",
-        "youtubeChannel": "Apne Style Me ",
+        "youtubeVideoId": "9-ZRsdAXWr4",
+        "youtubeVideoTitle": "The Gallerist - Trailer - Short Film",
+        "youtubeChannel": "Adam H Films",
         "homepage": "",
         "tagline": "Lie, cheat and deal.",
         "budget": null,
@@ -10062,7 +10062,7 @@
           "United States",
           "France"
         ],
-        "rating": 6.222,
+        "rating": 6.2,
         "ratingScale": 10,
         "votes": 72,
         "poster": "https://image.tmdb.org/t/p/w780/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
@@ -10079,7 +10079,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): openai: openai run request budget exhausted | gemini: The operation was aborted due to timeout | groq: groq HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"max completion tokens reached before generating a valid document\"}}\n | openrouter: openrouter returned an empty response",
       "resumeStatus": "queued"
     }
   },
@@ -10182,7 +10182,7 @@
     },
     "2026-12-08": {
       "articles": 0,
-      "requests": 13,
+      "requests": 16,
       "tokens": 0
     }
   },
