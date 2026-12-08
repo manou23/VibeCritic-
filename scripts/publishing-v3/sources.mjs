@@ -359,11 +359,11 @@ export function hasPublishedIdentity(candidate, published) {
   return false;
 }
 export function readFrontmatterField(content, name) {
-  const line = String(content || "").split(/\\r?\\n/).find(item => item.startsWith(name + ":"));
+  const line = String(content || "").split(/\r?\n/).find(item => item.startsWith(name + ":"));
   if (!line) return "";
   const raw = line.slice(name.length + 1).trim();
   if (raw.length >= 2 && raw.startsWith('"') && raw.endsWith('"')) {
-    return raw.slice(1, -1).replace(/\\\\(["\\\\])/g, "$1");
+    return raw.slice(1, -1).replace(/\\(["\\])/g, "$1");
   }
   if (raw.length >= 2 && raw.startsWith("'") && raw.endsWith("'")) {
     return raw.slice(1, -1).replace(/''/g, "'");
