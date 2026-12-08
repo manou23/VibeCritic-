@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-07T23:02:47.966Z",
+  "updatedAt": "2026-12-08T07:16:10.635Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10139,7 +10139,7 @@
       "stage": 0,
       "attempts": 2,
       "createdAt": "2026-12-03T14:06:22.263Z",
-      "updatedAt": "2026-12-07T07:16:05.185Z",
+      "updatedAt": "2026-12-08T07:16:10.635Z",
       "nextAttemptAt": null,
       "evidence": {
         "title": "Marvel's Wolverine",
@@ -10635,6 +10635,11 @@
       "articles": 1,
       "requests": 4,
       "tokens": 12905
+    },
+    "2026-12-08": {
+      "articles": 0,
+      "requests": 0,
+      "tokens": 0
     }
   },
   "history": [],
