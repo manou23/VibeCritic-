@@ -153,6 +153,19 @@ const result = await withRunLock(async () => {
         daily.tokens += Number(editorial.tokens)||0;
         await saveState(state);
       }
+      // Final safety net: never create a second URL if a generated draft resolves
+      // to a work already present in the published review library.
+      if (await isPublishedCandidate({
+        type:job.article.type,
+        id:job.article.sourceId || job.item?.id,
+        name:job.article.originalTitle || job.article.title || job.title,
+        date:job.article.releaseDate || job.item?.date || job.item?.releaseDate,
+        aliases:job.article.aliases || []
+      })) {
+        transition(job,"rejected",{lastError:"Generated draft matches an already published work; duplicate blocked before writing a second article URL.",article:null,evidence:null,sections:[]});
+        await saveState(state);
+        return {action:"duplicate-candidate-skipped",newArticleCreated:false,key:job.key,reason:job.lastError};
+      }
       job.articlePath = articleFilePath(job.article);
       const slug = job.articlePath.split("/").pop().replace(/\.md$/,"");
       job.verifiedUrl = "https://vibecritic.pages.dev/reviews/" + encodeURIComponent(slug) + "/";
