@@ -14,9 +14,7 @@ const normalizeWorkTitle = value => String(value || '')
   .replace(/[أإآٱ]/g, 'ا')
   .replace(/ة/g, 'ه')
   .replace(/ى/g, 'ي')
-  .replace(/[^\p{L}\p{N}]+/gu, ' ')
-  .trim()
-  .replace(/\s+/g, ' ');
+  .replace(/[^\p{L}\p{N}]+/gu, '');
 
 for (const file of files) {
   const fullPath = path.join(root, file);
