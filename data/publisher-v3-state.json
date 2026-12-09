@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-09T19:16:04.022Z",
+  "updatedAt": "2026-12-09T20:52:59.550Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10241,6 +10241,290 @@
       "articlePath": "src/content/reviews/movie-how-to-rob-a-bank-1437511.md",
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-how-to-rob-a-bank-1437511/",
       "publishedAt": "2026-12-09T19:16:04.021Z"
+    },
+    "series:336108": {
+      "key": "series:336108",
+      "type": "series",
+      "id": "336108",
+      "title": "Grifters",
+      "item": {
+        "type": "series",
+        "id": "336108",
+        "name": "Grifters",
+        "date": "2026-12-09",
+        "preview": false,
+        "popularity": 2.9478,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-09T20:49:55.284Z",
+      "updatedAt": "2026-12-09T20:49:55.537Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Grifters"
+    },
+    "movie:1402181": {
+      "key": "movie:1402181",
+      "type": "movie",
+      "id": "1402181",
+      "title": "Scene",
+      "item": {
+        "type": "movie",
+        "id": "1402181",
+        "name": "Scene",
+        "date": "2026-11-05",
+        "preview": false,
+        "popularity": 175.1088,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-09T20:49:57.113Z",
+      "updatedAt": "2026-12-09T20:52:59.549Z",
+      "nextAttemptAt": "2026-12-09T21:52:59.549Z",
+      "evidence": {
+        "title": "Scene",
+        "type": "movie",
+        "collectedAt": "2026-12-09T20:50:04.500Z",
+        "sourceId": "movie:1402181",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1402181",
+        "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1402181",
+            "extract": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Scene",
+            "extract": "Scene (from Greek σκηνή skēnḗ) may refer to: == General == Scene (performing arts), a part of the story held in a single location Scene (perception), a set of information that can flow from a physical environment into a perceptual system via sensory transduction == Arts, entertainment, and media == === Music === Scene (subculture), a youth subculture from the early 2000s characterized by a distinct music and style ==== Groups and performers ==== Scene, the stage name used by Japanese Punk guitarist Minoru Kojima Selena Gomez & the Scene, an American band The Scene (Canadian band), a late 1960s psychedelic Canadian band The Scene (Dutch band), a Dutch band formed by Thé Lau ==== Albums ==== Scene, a 2005 noise album by Merzbow Scenes (album), a 1992 music album by Marty Friedman The Scene (Eskimo Callboy album), an Eskimo Callboy album The Scene, the debut album of The Scene ==== Other uses in music ==== S.C.E.N.E. Music Festival, an annual festival held in downtown St. Catharines, Ontario, Canada \"The Scene\" (song), a song by Canadian band Big Sugar from their 1998 album Heated === Periodicals === Scene (see London Advertiser, a bi-weekly entertainment magazine published for London, Ontario, Canada...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — vercineo.net",
+            "url": "https://vercineo.net/",
+            "extract": "Disfruta de los mejores estrenos de películas y series online gratis en VerCineo. Disponible en Español Latino, Castellano y Subtitulado en calidad Full… Disfruta de los mejores estrenos de películas y series online gratis en VerCineo. Disponible en Español Latino, Castellano y Subtitulado en calidad Full HD 720p y 1080p sin cortes.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt38192494. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1402181",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: investigation, murder mystery, teamwork, situational humor, dark humor, crime hunt. Watch providers (DZ): Netflix",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "The Hollywood Reporter",
+            "title": "‘Stranger Things’ Season 5 Gets Review Bombed Amid Will’s Coming Out Scene - The Hollywood Reporter",
+            "url": "https://www.hollywoodreporter.com/tv/tv-news/stranger-things-season-5-review-bombed-will-gay-1236460308/",
+            "extract": "The Rotten Tomatoes audience score for the final season of Stranger Things has turned upside down. The show’s score has plummeted in the wake of the release of the second batch of episodes from season five, falling to a series-low 57 percent. The show has also received plenty of blowback on social media since the Vol. 2 episodes were released on Christmas Day. The reasons are a bit complex. The show already received some pushback during the release of Vol. 1 last month with an audience score that was reportedly in the 70s — below prior seasons, which averaged 86 percent or higher. Some fans griped that the writing of the new season hasn’t been as strong, with characters voicing too much overlapping exposition and bickering amid thick layers of special effects. Related Stories Business Streaming Users Are Really Settling Into Their Subscription Choices TV Life as a Struggling Stand-Up Can Be Rough. Jon Rudnitsky Stars in New Netflix Doc About How Hard It Can Really Be (Especially After Losing 'SNL' Gig) “Some of the worst writing I’ve ever seen on a major TV show,” wrote one fan on X. “Every single scene in season 5 is exposition.” Complaints about the show skyrocketed with last week’s release of Vol. 2, with one moment in particular becoming a flashpoint. In the show’s penultimate episode, “The Bridge,” Will Byers (Noah Schnapp) came out to his friends in a lengthy monologue. The moment came as the Hawkins kids prepared to face the villainous demon Vecna. “The Bridge” is now the show’s lowest-rated episode on IMDb. The backlash is partly exactly what you expect: that Stranger Things went “woke.” Elon Musk, for example, waded in: “It’s completely unnecessary and forced on an audience that just wants to enjoy some basic science fiction.” But much of the backlash isn’t centered on Will being gay, or even that he came out — and this is where things get more nuanced. Will’s sexuality has been apparent from the first season. Much of the backlash is about how the moment was handled — a show-stopping speech right as the show’s action was escalating into its climactic crisis that some felt was cringey and jarring. “The forcing of everyone into a room to sit and be quiet then listen to every awkward word that came out of Will’s mouth when most already knew and didn’t give a f—k because they are trying to save the world,” one wrote on X. One site pointed out, “This isn’t about Will being gay. Nobody is offended by that … You don’t need to pause the apocalypse to spell out character traits everyone already understands. You don’t need to sacrifice pacing, tension and logic to make a statement that adds nothing to the plot … These kids have … stared down literal hell and lived to tell the story. Somehow, through all of that chaos, Will’s sexuality was the one big secret nobody noticed?” Some compared Stranger Things ‘ handling of Will’s coming out to HBO’s surprise hit Heated Rivalry , which chronicles a sports romance between two gay hockey players. “I super enjoyed Heated Rivalry , which is by far the sluttiest series of the year,” wrote one fan. “The difference is between a fantasy series that forces minutes into the plot that don’t add up and a series that doesn’t deny what it is.” Even USA Today pointed out , “Something was off about the scene. For five seasons, Stranger has struggled with how to deal with Will, who started out as the show’s almost personality-less kidnap victim back in Season 1 and never developed much from there. While his coming out moment could have been triumphant and inspirational, it ends up being underwhelming and awkward.” Yet other fans defended the scene. “As a gay person who came out in front of 20 classmates in the 2000s, I felt deeply seen by Will’s confession — sharing his truth with the people he calls family,” wrote one fan on X. “If it was hard in 2003, I can’t imagine doing it in the ’80s, when being gay or lesbian meant surviving a witch hunt.” Another argued that Will’s sexuality being previously established is precisely why it had to be paid off as he went to confront Vecna: “Will being gay has been a part of the show since Season 1 … But coming out in the ’80s was not an easy thing to do and Vecna latches on to YOUR WORST FEAR to control you … [So] Will coming out should have been something you all expected to see if you have actually been paying attention. It wasn’t woke; it wasn’t an agenda. It was just part of the story.” Creators the Duffer brothers haven’t responded to a request to comment on the controversy, but they previously discussed creating the coming-out scene with The Hollywood Reporter . The Duffers said they spent the longest amount of time of the series writing that pivotal scene, which they also co-directed (they shared duties with executive producer Shawn Levy on the 66-minute episode). “I just know it took forever,” Matt Duffer said. “Originally, it was just going to be him coming out to his mom, and then we felt it needed to be more than that and that it needed to involve his friends. We worked on that for a while with just Joyce [Winona Ryder], and it just never felt right. So, once we involved the friends, it started to click a little bit more into place. I don’t recall exactly how long it took. I just remember it taking quite a long time, and then being nervous when we showed it to Noah. Because so much of it is close to what he’s been through, but, also he knows Will so well. So it had to be truthful for him on two fronts. And so the fact that it resonated with him was great, and then we felt so much relief, and the pressure kind of went onto Noah. “He does put a lot of pressure on himself,” he continued. “But he did have the script several months in advance, and he spent a lot of time by himself working and prepping the scene. Most of what you see in the show is the first close-up shot that we did. We actually did hardly any directing … Most of it is from take one. He just killed it. Killed it. And he felt such immense relief, I think, when he did.” Added Ross Duffer: “It’s rare, but sometimes there are moments where you’re like, ‘We just won’t capture that again.'” The duo also teased that Will will be pivotal to the series finale. “We’ve always known that Will was going to be key,” Ross Duffer said. “And obviously, we’ve kept this connection to the Upside Down going, even at the end of season two when they got the Mind Flayer out of him. But it was one of the first ideas, probably the first idea we had as we sat down to break season five — that the story began with Will’s kidnapping, and so it felt right to end with the need to center a lot of the season around Will one more time as we come to a conclusion.”",
+            "publishedAt": "Mon, 29 Dec 2025 08:00:00 GMT",
+            "discoveryProvider": "Google News — hollywoodreporter.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "IndieWire",
+            "title": "‘Preacher’ Review: The Year’s Best Fight Scene is the Highlight of a Neon-Infused Noir Episode - IndieWire",
+            "url": "https://www.indiewire.com/features/general/preacher-season-2-episode-3-review-damsels-recap-spoilers-1201849417/",
+            "extract": "By providing your information, you agree to our Terms of Use and our Privacy Policy . We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA Enterprise and the Google Privacy Policy and Terms of Service apply. After the Saint of Killers-inspired bloodbaths of the opening of Season 2, “ Preacher ” set its gaze on New Orleans, the ultimate destination teased at the outset. The camaraderie that made those first few installments so freeing and energizing fell by the wayside in “Damsels,” but what took its place was a mystery that dug deeper into the philosophical and delivered another prime action set-piece as a chaser. Before we resumed with Jesse, Tulip and Cassidy in the Big Easy, it was high time the show finally addressed the Hellephant in the room and gave us some Eugene-related answers. Seeing the unfortunate teenager lively and spry and free of any physical or emotional scars was even more jarring than the Jesse and Tulip flashback at the close of Season 1. Related Stories New York City’s East Side Will Lose Yet Another Movie Theater with Imminent Closure of AMC Kips Bay Paramount Is Reportedly Putting Into Writing Its Commitment to Movie Theaters — Will It Make a Difference? “Preacher” is no stranger to irony, but the triumphant orchestral flourish underneath Eugene’s bike ride to Tracy Loach’s house should have been Clue #1 that this was going to be a fateful peek into the past for all the wrong reasons. One poorly-timed kiss in Tracy’s hour of need turns tragic in a split second. When the shotgun turns on Eugene, it’s the answer to a question that comic-blind viewers have been wondering since the show’s pilot. READ MORE: ‘Preacher’ Review: A Bloody Search for God in New Orleans Uncovers a More Focused and Colorful Season 2 After a nightmarish, “Groundhog Day”-esque montage of splattered brains and teenage disgust, that answer also made for the ideal segue into our newest view of Hell (those all-caps, full-screen title cards may never get anything less than unsettling). Eugene has yet to speak more than a handful of words this season, but as his episode-closing companion indicates, Godwin’s Law apparently applies to fictional depictions of damnation, too. As we highlighted in our season review , seeing “Preacher” leave the drab palette of Annville behind is a welcome change. But Eugene wandering around his clinical Hell barracks is all the sadder when we get a glimpse of the kaleidoscopic new locale for Jesse’s search. Up topside, far away from the heavenly video chat back in Annville, God (or the lack thereof) continues to be a joke. In their first New Orleans stop, when asking around about the disappearing deity, the trio gets unwittingly led to an underground kink operation. Before Cassidy can cough up the pocket cash to see what the dog-suited fuss is all about, Jesse pulls the group back toward a different establishment. Jesse breaks off from the group to follow a lead, making for the first bit of quality solo time we’ve had with the man of the collar in a while. As he takes up a perch as the city’s newest barfly, “Damsels” reinforces the idea that this character is a conduit. It’s not just Genesis that’s exerting its power through Jesse as its host. Jesse’s purpose is leading him to absorb the city and people around him. With tiny violent outbursts, late-night jazz show visits, Jesse seems to think that the best way to find his target is to acclimate. In the process, “Preacher” will not only test whether Jesse’s all-consuming search is sustainable, but if that one-track mind approach means an end to his and Tulip’s reemerging romance. Jesse isn’t the greatest multi-tasker, and if this episode’s slight diversions to Denis’ apartment and hinting at Tulip’s inescapable past are any indication, the show isn’t always either. Luckily, a well-staged brawl was here to the rescue. Michael Slovis has long been one of TV’s best directors — this episode was another fitting showcase. Jesse’s brawl against a handful of white-suited henchmen is as entertaining a setpiece as the all-out highway gunfight that kicked off the season, even in a protracted runtime. It’s an ideal medium between a choppily-edited sequence meant to disguise stunt involvement and the constricting choreography of some of the early “Daredevil” showdowns. But Jesse isn’t interested in shows of force, really. He’s too busy being caught up in the music. A tip sends him on a post-blackout trip to La Cheminée, where his encounter with a lounge singer (Julie Ann Emery) eventually moves from a sultry performance of Elvis Costello’s “Almost Blue” through a perplexing riddle of patriotism through a living room encounter that serves as Genesis’ latest cameo. Of course, Jesse doesn’t know that he’s the mark in a sting operation, that this is the first emergence of Featherstone and that this “super-secret, crypto-religious fascist organization with designs on total word domination” might be back on his doorstep sooner than he’s anticipating. READ MORE: The Ultimate Summer Binge Guide: Where to Stream The Best Summer TV, Ever — IndieWire Critics Survey For now, before “Preacher” resumes its cosmic duel of Heaven and Hell, this episode’s biggest value was in pausing to take a deep breath, backed by atonal deep cut. It’s rare that a show can poke fun at a cultural institution like jazz while still extolling its virtues. Much like the Almighty that the unlikely trio is chasing, “Preacher” finds a helpful place for it right between punchline and devotion. As Jesse bids farewell to who he assumed was just a streetwise New Orleans songstress, he explains of thinking about God: “Not many people have.” At the moment, it’s occupying most of the waking thoughts of “Preacher.” It might not be sustainable, but if those ominous parting shots of Herr Starr are indication, the reinforcements are on their way.",
+            "publishedAt": "Mon, 03 Jul 2017 07:00:00 GMT",
+            "discoveryProvider": "Google News — indiewire.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Empire",
+            "title": "Cross: Season 1 Review: 'Aldis Hodge elevates every scene' - Empire",
+            "url": "https://www.empireonline.com/tv/reviews/cross-season-1/",
+            "extract": "In such a competitive marketplace, all the big streaming services have been forced to carve out their own niche, something that sets it apart as something special. For Prime Video, that's become the Dad Thriller. It’s the home of Dadcore. Think Lee Child’s Reacher , Tom Clancy’s Jack Ryan , and Jack Carr’s The Terminal List — all serviceable thrillers adapted from the pages of airport fiction. The latest to join these ranks, James Patterson's Cross , is attempting something different from the usual Dadcore fare, and it's better off for it. As the star of over thirty books, not to mention two Morgan Freeman films and another starring Tyler Perry, Alex Cross is by this point a household name. Showrunner Ben Watkins could have easily played it safe and adapted an established book. Instead, Cross revolves around a new serial killer, takes in a family stalker subplot, and includes thorny discussions about what it means to be a Black police officer in today's political climate. Such ambition should be lauded in an overstuffed genre, and for the most part, it works, gripping with a tight slow-burn that swings between police procedural and psychological thriller. It can be a lot to grapple with all at once, especially when it comes to the more improbable twists and occasionally wooden dialogue. Thankfully, longtime star-in-waiting Aldis Hodge steps up and elevates every scene with what's easily the best on-screen version of Alex Cross to date. Not only is he a better fit for the role physically, Hodge is charmingly convincing throughout, whether sharing a tender family moment or losing his cool as the grief becomes all-consuming. It's just as well then that he and the rest of the equally capable cast are set to return for season two. Yet even with that confirmed, Cross doesn't leave us hanging with a frustrating cliffhanger. Season one feels like a largely self-contained book in that sense, despite not being adapted from one, so dads everywhere can just sit back and fully enjoy the story that unfolds.",
+            "publishedAt": "Fri, 15 Nov 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News — empireonline.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Ghosted review – dating-scene romcom is Bridget Jones tribute act - The Guardian",
+            "url": "https://www.theguardian.com/film/2025/jul/15/ghosted-review-romcom-jade-asha",
+            "extract": "British film about the relationship travails of a 30-year-old would-be actor falls flat and feels dated I t is a truth universally acknowledged that there was some drop-off in quality between the first incomparable Bridget Jones film and its sequels, but this cheap would-be spiritual successor will have you crawling after even the worst Bridget film begging for forgiveness. Ghosted hews close to the template, to the point of feeling like a tribute act – but unfortunately not the kind of tribute act that sells out arenas but the kind that plays down the Dog & Duck of a Saturday night. Mercy (Jade Asha) is unhappily single, on the hunt for Mr Right, and hoping to improve her career (ideally from waitress to international acting superstar). Part of the film’s problem is that Bridget Jones’ Diary is of its time, and to hear a 30-year-old supposedly modern and progressive heroine in 2025 complain that she is a decade older than the majority of singles definitely feels dated. Thirty in 2025 is not the same as 30 in the 1990s, and it’s peculiar to watch someone today bemoan it as the end of their youth. It also doesn’t help that the Ghosted’s narration borrows so overtly from Bridget-speak, including the dropping of personal pronouns and definite articles as in the original – but without a diary as the prop, the point of these pleasing abbreviations vanishes completely. Meanwhile the attempts to wring the same humour from pratfalls and workplace calamities fails utterly. Perhaps worst of all, Mercy is still drawn to a cad long after he reveals himself to be dodgy. It’s as if Bridget had responded to Daniel Cleaver’s cheating not with vodka and Chaka Khan but by inventing terrible excuses for why it was OK and by letting herself be treated like a doormat. It may be true to how people behave in real life, but if you’re trying to create a fun romantic comedy, you need a perfectly imperfect heroine you can cheer on.",
+            "publishedAt": "Tue, 15 Jul 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News — theguardian.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "A.V. Club",
+            "title": "Industry showrunner calls out \"puritanism\" of sex scene critics - A.V. Club",
+            "url": "https://www.avclub.com/industry-showrunner-sex-scene-critics-puritanism-1849609899",
+            "extract": "Not to beat a dead horse, but doesn&rsquo;t it seem today that all you see is violence in movies and sex on TV? Over on HBO, an uncle is romancing his niece and everybody on Industry is romancing everyone else. Even the intimacy coordinator David Thackeray agrees that filming the latter series &ldquo;was pretty full-on.&rdquo; But is that so wrong? Showrunners Konrad Kay and Mickey Down don&rsquo;t think so! Although Industry was recently derided by The New Statesman as &ldquo;porn posing as prestige TV,&rdquo; Kay and Down used to actually work in finance, so they know that which they speak. And, to Kay&rsquo;s mind, &ldquo;I find the puritanism about it really strange. I don&rsquo;t understand why people find sex on screen so weird. It&rsquo;s as human as breathing,&rdquo; he tells The Sunday Times . Fair enough. And in an era that has more television than ever but also a complete dearth of sensuality in Hollywood (at least, to some minds ), why shouldn&rsquo;t a few shows be unapologetically horny ? &ldquo;We wanted to make an authentic, youthful show, and part of being young, in the early flush of your life, is all the fun you have doing stuff behind closed doors,&rdquo; Kay says. Apparently, it&rsquo;s also realistic and standard for the world of investment banking. &ldquo;They are driven by the hunt for dopamine,&rdquo; Kay explains. &ldquo;You get a neurological response to earning money, which is the same as having an orgasm.&rdquo; The more you know! Anyway, series don&rsquo;t have to be strictly realistic in order to throw some steamy scenes in the mix. ( House Of The Dragon has also pledged itself to be realistic in its medieval portrayal of sexual violence, despite being a literal fantasy&ndash;but that&rsquo;s a whole other story.) Even if the New Statesman is correct in labeling Industry &ldquo;outlandishly exaggerated view of the sex lives of young people,&rdquo; there&rsquo;s plenty of room in the television landscape for all sorts of views of the sex lives of young people.",
+            "publishedAt": "Mon, 03 Oct 2022 18:21:26 GMT",
+            "discoveryProvider": "Google News — avclub.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Vulture",
+            "title": "What the Critics Are Saying About Blue Is the Warmest Color’s Sex Scene - Vulture",
+            "url": "https://www.vulture.com/2013/10/critics-on-blue-is-the-warmest-colors-sex-scene.html",
+            "extract": "If you’ve heard anything about Blue Is the Warmest Color , you’ve probably heard about its lengthy lesbian sex scenes. The critics widely concur on the cinematic importance of such scenes, agreeing that they are not about audience titillation but are integral to the movie’s emotional power. So how to describe the act itself? In trying to persuade us that we aren’t watching porn, but high art, we find some of our critics dusting off flowery language they probably haven’t used since their undergraduate poetry seminars. Others are more evasive, trying to brush the sex off as old news or focusing on the controversy surrounding the scene instead. Here’s how critics are talking, or awkwardly avoiding talking, about the infamous sex scene. “Ah, yes, oysters. They’re a motif in ­Kechiche’s most heavy-handed but ­amusing scenes. Adèle is grossed out by them. So Emma induces her (at dinner with Emma’s freewheeling gourmand parents) to eat one—quivering in its shell, alive as it slips down Adèle’s throat. We get it. And we’re well primed for the movie’s already-legendary set pieces, those extended (borderline hard-core) sex scenes with long takes and wide shots of the lovers as they kiss and suck and duck in and out of crevices and occasionally slap each other on their butts.” —David Edelstein, New York “And so to bed. A strong feminist case could and will be made against ‘Blue Is the Warmest Color,’ alleging that its most naked aspect is Kechiche’s unblinking gaze. To be blunt, is he not getting off on these women, and arranging them to his own satisfaction? Maybe so, but, in reply, his fans will point to the force and the firepower of the lovers’ intent: a fusillade of cries and clutches, grabs and slaps—a pitch of pleasure so entwined with desperation that we find ourselves not in the realm of the pornographic but on the brink of romantic agony. How can it last? Emma is more worldly and less woundable, but Adèle, like any new recruit to a revolution, believes that it can and must endure. Thus, when the camera rises over the pair of them, locked and prostrated by the eager geometry of soixante-neuf , and floating on a bedsheet of oceanic blue, it is, if anything, a relief to see them as pure bodies, blissed out at full length, and no longer just as heads trapped in closeup and besieged with worries, words, and all the other short-term fripperies that keep us from the epic of love.” —Anthony Lane, The New Yorker “But they don’t talk at all during the insistently unrefined carnal couplings that have earned the film notoriety and free publicity before it even opens Stateside. They moan and grunt and yelp — you know, like people do when they’re having sex. ” —Ella Taylor, the Wrap “After a brief heterosexual relationship in which she loses her virginity, 15-year-old Adéle (Adéle Exarchopoulos) falls hard for chic art student Emma (Léa Seydoux), and the moment they get the chance to take their clothes off the passion explodes. In the cavalcade of kissing, licking, slapping and moaning that follows, Kechiche makes apparent the intensity of their physical bond, which later enhances the heartbreak caused by watching it fall apart.” —Eric Kohn, Indiewire “Yet, the bedroom scenes are a far cry from softcore porn or art-house exploitation: what they show – amid various positions, moaning and exposed flesh (not to mention suggestive oyster slurping, in one playful sequence) — is that sex and love can, in the best cases, become one and the same, uniting two people who might actually have less in common than they believe.” —Jordan Mintzer, THR “The scenes aren’t merely for titillation, but rather for a non-judgmental extension of the emotional bond formed between two people engaging in a fundamentally natural act on their own. Kechiche wisely equates the naked body with classical art, eventually filtered through Emma’s own art that uses Adèle as its muse. His focal point are each of the lovers’ lips, a reoccurring theme whether he uses a close-up of the characters eating dinner or whether locked in a moment of passion, but his infatuation points towards an interesting overall theme that the lips are the focus of not only their sexual identities but also nourishment and the linguistic center of human nature.” —Sean Hutchinson, Criterion Cast “Blue Is the Warmest Color features long, graphic sex scenes that are crucial in establishing the all-consuming physical passion that is the foundation of the bond between Adèle and Emma (what U.S. distributors will do with all the full-frontal flesh, saliva, spanking, and panting is anybody’s guess). But though it instantly joins works like Ang Lee’s Brokeback Mountain on the too-short list of great big-screen same-sex romances, the movie adds up to much more than a lesbian love story; by the time it reaches its quietly devastating, though hopeful, final shot, Kechiche’s film has become a map of the human soul.” -—Jon Frosch, The Atlantic “Still, it’s scorching, NC-17-level stuff, if it gets rated at all; the individual scenes are sustained for minutes at a time and lensed from a multitude of angles, with enough wide shots to erase any suspicion of body doubles. Trying out almost every position imaginable and blurring the line between simulated and unsimulated acts, Exarchopoulos and Seydoux are utterly fearless, conveying an almost feral hunger as their characters make love with increasing abandon. Audience titillation, though certainly there for the taking, couldn’t be more beside the point; each coupling signifies a deeper level of intimacy, laying an emotional foundation that pays off to shattering effect in the film’s third hour.” —Justin Chang, Variety “The sex scenes themselves must surely be amongst the most graphic in the history of non-pornographic cinema, but because they are so completely unabashed, they are also entirely unembarrassing. We have all cringed while watching two Hollywood actors grunt and thrash away in a tangle of limbs and bedsheets, but Kechiche lights and stages these sequences with such frankness and clarity that they are, quite simply, a joy to watch.” —Robbie Collin, Telegraph “And then there are the film’s much-ballyhooed sex scenes, which are shot with a surgical precision that’s provocative in the way that it seeks to key itself to the idea of love being genderless, a theory voiced to Adèle by an overzealous queen after she walks into her first gay club. Pornographic only in the most literal sense, these sequences aren’t expressions of a lurid male fantasy, but articulations of the characters’ intense sexual chemistry, and they convey, especially in a scene where Adèle and Emma madly lick and grab at each other inside a coffee shop some time after they break up, how the world and everyone who lives in it has a way of evaporating when lovers lock more than just eyes.” —Ed Gonzales, Slant “But ‘Blue Is the Warmest Color’ is ardently and sincerely committed to capturing the fullness of Adèle’s experience — sensory, cerebral and emotional. The sex is essential to that intention, even though Mr. Kechiche’s way of filming does not quite succeed in fulfilling it. Trying to push the boundaries of empathy, to communicate physical rapture by visual means, he bumps into the limits of the medium and lapses into voyeurism, turning erotic sensation into a spectacle of flesh.” —A.O. Scott, New York Times “As for the sex scenes, they’re as insanely erotic as advertised; it’s not just their frankness and duration that counts, but their emotional intensity too. While many movies make sex look either sleazy or pantomimed, here’s one that depicts it honestly—as a messy, sometimes ungraceful act of connection. For some, it may be impossible to separate these prolonged simulations, which were surely no picnic to film, from the allegations of unprofessionalism the actresses have leveled against Kechiche. But only a hopeless prude could confuse any of it for pornography. There’s too much raw emotion, too much fierceness and beauty, in the way Exarchopoulos and Seydoux embrace.” —A.A Dowd, A.V. Club “Now, it’s perfectly true that French films contain more casual nudity and unadorned sexuality than their American counterparts; it’s a point of national pride. But even by French standards, “Blue Is the Warmest Color” is pretty doggone racy. There are several extended scenes of Emma and Adèle going at it in athletic and indeed gymnastic fashion that leave nothing to the imagination, and that blur any possible boundaries between simulated movie-sex and the real thing.” —Andrew O’Hehir, Salon “Adèle and Emma consummate their relationship via a vigorous, 10-minute lovemaking session that has completely dominated discussion of the film since it won the Palme D’Or last May. How people view this one sequence tends to color how they feel about the film overall, and not unfairly: Those who attack it as pornographic and heteronormative are likely to see the further adventures of Adèle and Emma as a prime example of the way movies are filtered through the male gaze. Those struck by its audacity are more willing to accept it as of a piece with Kechiche’s outsized vision of love, which is awash in a sensuality he doesn’t care to temper with discretion.” —Scott Tobias, the Dissolve “Still, there are inherent difficulties for this much-praised film. The sex scenes are graphic, extensive and earned ‘Blue’ an NC-17 rating. The affair is between women, but ‘Blue’ does not play like an exploitation movie about lesbians in love. It’s an intriguing and intimate look at two people at their most elemental and vulnerable.” —Betsy Sharkey, L.A. Times “Instead of wondering why there is so much whoopee in Blue Is the Warmest Color — and it’s actually not that much: about nine minutes in the nearly three-hour film — one might ask why there is so little in most other movies.” —Richard Corliss, TIME “The sex scenes constitute maybe eight minutes of the film, and they’re extraordinary, free of the varnished, composed",
+            "publishedAt": "Fri, 25 Oct 2013 07:00:00 GMT",
+            "discoveryProvider": "Google News — vulture.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "BBC",
+            "title": "Rachel Reeves' spending review sets Wales' 2026 election scene - BBC",
+            "url": "https://www.bbc.com/news/articles/cr4z9g0kv0eo",
+            "extract": "The spending review that Chancellor Rachel Reeves will deliver this week isn't just a big deal in Westminster, it will also prepare the ground for next year's Senedd election. She will tell UK government departments how much they will get to spend over the next three years. In doing so, she will also reveal the funding available to the Welsh government that voters will elect next May. Various parts of the UK government have been negotiating with the Treasury. The Welsh government – which is responsible for the NHS, education and other big public services – has been doing something similar. It can raise money through taxes, but the vast majority of its budget comes in a grant from Westminster. That means the chancellor's decisions have a huge influence on what the Welsh government can and cannot do. For months, Welsh government officials have been busily working on their own spending review, making long-term plans for the years beyond 2025. But so far they have lacked a crucial piece of information: How much money to expect from the UK Treasury. You might have heard of the Barnett formula - an obscure piece of mathematics that has a big impact on politics. When the UK government spends more on things that are devolved to Wales the formula triggers a top-up to Wales' budget. It looks likely the NHS will be prioritised by Reeves. Because health is devolved that would swell the Welsh government's budget. But cuts to other UK departments could drag Wales' budget back down again. The funding for the day-to-day running of public services, which pays for wages and administration costs, is likely to grow in this spending review. But if lots of that is swallowed by health and defence, other parts of the government could suffer. Reeves will have to make trade-offs between these competing priorities. Tough choices are \"unavoidable\", says the respected think-tank the Institute for Fiscal Studies. The outcome will be closely watched in Cardiff, where political parties will soon start writing manifestos for next year's elections. Decisions about how to pay for the policies in those manifestos will depend on how much money is spat out by the Barnett formula. Eluned Morgan says she has asked Sir Keir Starmer for extra funding to reduce hospital waiting times, which have grown to record-high levels recently, and for social housing. Her government is also waiting to see if plans for five railway stations around Cardiff and Newport are approved . Morgan will hope Reeves offers something to turn around Welsh Labour's poor performance in recent opinion polls . Those poll ratings make the Labour landslide at last year's general election seem like a distant memory. At that time, Labour promised to form a government in Westminster that would work with the Labour government in Cardiff. The spending review will be scrutinised as a crucial test of whether it is living up to that promise.",
+            "publishedAt": "Tue, 10 Jun 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News — bbc.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Netflix India",
+            "url": "https://www.youtube.com/watch?v=1Zydh3CSMYA",
+            "extract": "Verified public, embeddable promotional trailer: Scene | Official Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 7,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 1467,
+          "candidatesFound": 48,
+          "articlesFetched": 23,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 9,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 13,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 36,
+            "resolutionFailed": 3,
+            "finalHosts": [
+              "hollywoodreporter.com",
+              "indiewire.com",
+              "empireonline.com",
+              "theguardian.com",
+              "avclub.com",
+              "vulture.com",
+              "bbc.com",
+              "deadline.com"
+            ]
+          },
+          "independentReviewCount": 7,
+          "distinctReviewPublishers": [
+            "hollywoodreporter.com",
+            "indiewire.com",
+            "empireonline.com",
+            "theguardian.com",
+            "avclub.com",
+            "vulture.com",
+            "bbc.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "1Zydh3CSMYA",
+        "youtubeVideoTitle": "Scene | Official Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
+        "youtubeChannel": "Netflix India",
+        "homepage": "https://VerCin𝖾o.net",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "investigation",
+          "murder mystery",
+          "teamwork",
+          "situational humor",
+          "dark humor",
+          "crime hunt"
+        ],
+        "watchProviders": {
+          "country": "DZ",
+          "link": "https://www.themoviedb.org/movie/1402181-cin/watch?locale=DZ",
+          "flatrate": [
+            "Netflix"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 1402181,
+          "imdb_id": "tt38192494",
+          "wikidata_id": "Q141438727",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-11-05",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Crime",
+          "Action"
+        ],
+        "platforms": [],
+        "cast": [
+          "Suriya",
+          "Nazriya Nazim",
+          "Naslen",
+          "Anandaraj",
+          "Suresh Mathiyalagan",
+          "Lal",
+          "Raj Priyan",
+          "Thilagavathi",
+          "Rajalakshmi",
+          "Gajaraj"
+        ],
+        "crew": [
+          "Jithu Madhavan"
+        ],
+        "productionCompanies": [
+          "Zhagaram Studios",
+          "2D Entertainment"
+        ],
+        "networks": [],
+        "runtime": 149,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "ta",
+        "productionCountries": [
+          "India"
+        ],
+        "rating": 7.757,
+        "ratingScale": 10,
+        "votes": 37,
+        "poster": "https://image.tmdb.org/t/p/w780/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Editorial review rejected article (score 3.5/10): اختلاق أحكام وتقييمات نقدية تفصيلية (مثل كيمياء الممثلين، إخراج المشاهد، وترهل الإيقاع في النصف الأوسط) دون استناد لمراجعات نقدية في الأدلة; الاعتماد على مصادر مستقلة غير ذات صلة بالعمل (تشابهت فقط في ورود كلمة Scene) وتبرير غيابها باهتمامها بأعمال أخرى; انتحال نبرة مشاهدة وانطباع مباشر والخلط بين بيانات الحبكة المجردة والتحليل الفني للعمل; خلو المقال من درجة تقييم نهائية واضحة رغم تصنيفه كمراجعة نقدية كاملة ذات درجة نهائية",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -10347,7 +10631,7 @@
     },
     "2026-12-09": {
       "articles": 1,
-      "requests": 9,
+      "requests": 12,
       "tokens": 14983
     }
   },
