@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-09T21:24:28.186Z",
+  "updatedAt": "2026-12-09T21:36:20.002Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10560,6 +10560,273 @@
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-klara-and-the-sun-858035/",
       "publishedAt": "2026-12-09T21:24:28.185Z",
       "resumeStatus": null
+    },
+    "movie:1401459": {
+      "key": "movie:1401459",
+      "type": "movie",
+      "id": "1401459",
+      "title": "Fjord",
+      "item": {
+        "type": "movie",
+        "id": "1401459",
+        "name": "Fjord",
+        "date": "2026-06-13",
+        "preview": false,
+        "popularity": 40.8333,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-09T21:34:40.742Z",
+      "updatedAt": "2026-12-09T21:36:20.002Z",
+      "nextAttemptAt": "2026-12-09T22:36:20.002Z",
+      "evidence": {
+        "title": "Fjord",
+        "type": "movie",
+        "collectedAt": "2026-12-09T21:34:48.456Z",
+        "sourceId": "movie:1401459",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1401459",
+        "overview": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1401459",
+            "extract": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Fjord",
+            "extract": "In physical geography, a fjord ( FYORD, fee-ORD; also spelled fiord, a variant most common in New Zealand English) is a long, relatively narrow sea inlet with steep sides or cliffs in a valley created by a former glacier, which has since become inundated with water. They are the glacial equivalent of drowned river valleys, known as rias. Fjords exist on the coasts of Antarctica, the Arctic, and surrounding landmasses of the northern and southern hemispheres. Areas with extensive fjords demonstrate an extreme example of the coastline paradox: Norway's coastline is estimated to be 29,000 km (18,000 mi) long with its nearly 1,200 fjords, but only 2,500 km (1,600 mi) long when excluding the fjords. == Formation == A fjord is formed when a glacier cuts a U-shaped valley by ice segregation and abrasion of the surrounding bedrock. According to the standard model, glaciers formed in pre-glacial valleys with a gently sloping valley floor. The work of the glacier then left an overdeepened U-shaped valley that ends abruptly at a valley or trough end. Such valleys are fjords when flooded by the ocean. Thresholds above sea level create freshwater lakes. Glacial melting is accompanied by the rebounding...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.neonrated.com",
+            "url": "https://www.neonrated.com/film/fjord",
+            "extract": "When a devout Romanian family (Sebastian Stan, Renate Reinsve) resettles in a small Norwegian town, they become the subject of public scandal when their daughter shows up to school with unexplained bruises. As allegations of abuse emerge, they are swept up in an investigation that blurs the line between concern and prejudice. From two⁠-⁠time Palme d’Or winner Cristian Mungiu, a Norwegian woman and her devout Romanian husband relocate with their five children to a remote, close⁠-⁠knit, coastal town. Their teenage children form a fast bond with a neighboring family as unease begins to simmer around their rigid beliefs. When allegations of abuse emerge, they are forced to confront a system of judgment that blurs the line between concern and prejudice. “While documenting and making the film, I was trying to explore, to learn, to doubt and to understand. It would be a great flaw for me if Fjord just confirms to you the ideas that you already had before watching it.”",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt35410859. External ratings: Internet Movie Database 7.6/10; Rotten Tomatoes 91%; Metacritic 78/100. Awards: 3 wins & 2 nominations total. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1401459",
+            "extract": "Tagline: When does protection become control?. Budget: 4750000. Revenue: 3618852. Keywords: small town, child abuse, based on true story, norway, societal hypocrisy, family drama, evangelical christianity, parents, secularism, romania, cultural conflict, family tension, immigrant family, legal drama, cautionary, romanian immigrant, absurd, ambiguous, ambivalent, romanian family. Watch providers (US): Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Variety Australia",
+            "title": "'Fjord' Review: The Family That Prays Together Is Torn Asunder in Cristian Mungiu's Brilliantly Knotted Social Drama, Led by Sebastian Stan and Renate Reinsve - Variety Australia",
+            "url": "https://au.variety.com/2026/film/news/fjord-review-sebastian-stan-renate-reinsve-36724/",
+            "extract": "An actual avalanche happens in the background of an early scene in “ Fjord ,” as snow gathers and masses and tumbles down a hill behind the school in a small, close-knit Norwegian village, eventually stalling before it becomes any kind of disaster. Later in the film, another happens in the same spot, this time breaking closer to the schoolhouse in a misty white burst, but no one is fazed: Protocol is followed, everyone heads inside, and the day proceeds as planned. Nature is no big deal in Cristian Mungiu ‘s superb new drama of systemic order and individual disarray, which takes in the sprawling waters and monochrome mountainscapes of the region with a placidly appreciative eye. It’s human nature, concentrated and scrutinized and made ugly amid this splendor, that causes all the alarm. The sixth feature from the Romanian writer-director — and the fifth to premiere in competition at Cannes, 19 years after “4 Months, 3 Weeks and 2 Days” landed the Palme d’Or — is his first to be set and shot outside his home country, with an international cast intelligently fronted by Sebastian Stan (in a rare onscreen reminder of his Romanian roots) and Norway’s Renate Reinsve . Many a great world cinema auteur has come unstuck when venturing farther afield, but in Mungiu’s case, the journey makes perfect sense: So much of his work has been preoccupied with globalization, migration and cultural divides between eastern and western Europe that “Fjord” feels immediately of a piece with his searching, bristling oeuvre, despite its crisp new setting. If we’re well accustomed to seeing Mungiu unpicking the corrupt workings of various Romanian institutions — from church to state, healthcare to education — “Fjord” presents his keen anti-authoritarian eye with a new challenge: finding the moral wrinkles and manifold ambiguities in the ostensibly more orderly, progressive systems governing Norway, made all the more difficult to determine by the troubling, sometimes unreadable actions of outsider characters who fall afoul of social norms, and perhaps the law too. As a small-town case of possible child abuse is blown up into an international cause célèbre protesting perceived religious persecution, Mungiu’s typically intricate, immaculate script repeatedly steers the viewer away from any firm conclusion or confident judgment on the many, many matters at hand. Following several serene establishing shots of the rippling titular inlet, set to the austere instrumental strains of “Amazing Grace,” Mungiu’s first interior scene places us on the back foot straight away — opening without context on a strangely solemn domestic tableau, as teenagers Elia (Vanessa Ceban) and Emmanuel (Jonathan Ciprian Breazu) embrace their parents, Mihai (Stan) and Lisbet (Reinsve), with a dutiful stiffness that speaks more of instruction than spontaneous affection. “You need to learn to admit when you’re wrong,” says Mihai, quietly but not softly admonishing them for some apparent, unidentified misdemeanor. If a lesson has just been learned, it doesn’t look like a fun one. Meet the Gheorghiu family, recently relocated from Mihai’s homeland in Romania to Lisbet’s native Norway following the death of his parents, in the interests of giving their five children a safer, gentler, more domestically centered way of life. The small village they’ve chosen as their home is wholesome and welcoming, and everyone there knows everyone’s business: Their next-door neighbor Mats (Markus Scarth Tønseth) is a friendly family man who also happens to be the principal at the kids’ inclusive new school, while Mihai’s new job — an IT position for which he’s severely over-qualified, but these are the sacrifices you make to live in a Nordic paradise — is connected to his place in the church. That church, by the way, is of the sternly Evangelical variety, and the Gheorghius take it very seriously indeed. Daily prayers and Bible study sessions are strictly regimented for the children; cellphones, computer games and secular music, among many other things, are verboten. Though the locals are generally accepting and open-minded, the family’s pious conservatism does mark them as other in a society where agnostic liberalism is the status quo: From early on, the children have to be cautioned by their teachers against any kind of religious expression at school. Still, that difference doesn’t stop Elia from forming a fast, close friendship with Mats’ similarly aged stepdaughter Noora (Henrikke Lund-Olsen) — an intense bond that the chilly Mihai, who isn’t shy to voice and teach his conviction that a family can only begin with a man and a woman, regards somewhat askance. When Elia turns up in gym class with bruises on her body — a day after a domestic altercation with Lisbet that Mungiu also depicts in interrupted fashion — her teachers are concerned, and quick to act. Child services are notified, and Elia and Emmanuel questioned: When they admit that their parents will often dole out “a slap to the butt” as punishment, they and their siblings are swiftly placed in protective care, as required by Norwegian law. Blindsided by this sudden turn of events, their parents don’t deny the accusations, but do get tangled up in semantics: While Mihai doesn’t see “slapping” as equivalent to “hitting,” the authorities see no difference. Get your daily dose of everything happening in music, film and TV in Australia and abroad. This is just the first point of contention in a minefield of cultural barriers, letter-of-the-law distinctions, personal prejudices and perhaps some plain mistruth here and there. It’s never made precisely clear just how severely, or how knowingly, Mihai and Lisbet have harmed their children, while both Stan’s and Reinsve’s measured, tightly clenched performances are courageously dour in affect, inviting no easy sympathy from viewers, whatever their degree of culpability. As this community scandal grows, mutates and eventually reaches the judiciary — not to mention the court of social media, thanks to Mihai’s highly emotive YouTube videos calling for global solidarity from fellow Evangelicals — the stakes shift: In certain lines of questioning from the prosecution, the Gheorghius’ personal beliefs seem to be on trial as much as their parenting. These multiple, variously sized arcs of dramatic tension, political consciousness and philosophical inquiry are ingeniously disentangled — before again being densely intermeshed — by Mungiu and editor Mircea Olteanu to form a kind of Rohrschach procedural thriller in which the roles of protagonist and antagonist, victim and aggressor, are very much up for discussion. “Fjord” often darts around the perspectives of the most innocent party here, the Gheorghiu children, to symphonically conduct the verbal and ideological warfare of the elder parties who claim to be acting in their best interests. The two-and-a-half-hour result is riveting, acted with careworn nuance down the line by an excellent ensemble, yawing this way and that in terms of narrative and emotional momentum, even as we sense early on that no clear, cathartic resolution will ever be forthcoming. It’s shot, like Mungiu’s last two features “R.M.N.” and “Graduation,” in coolly ravishing widescreen by the gifted DP Tudor Vladimir Panduru, in tones of sleety, silvery blue that scarcely warm up as this saga spreads across seasons: Action is layered in the film’s deep, expansive frames to an extent that demands our intent, undivided gaze, to catch the incidental conversation playing out in the middle distance, the nervy surveillance off to one side, or another avalanche building in the background to nobody’s great concern. Everything is happening at all times in “Fjord,” as befits a film sharply attuned to the world’s ever-expanding possibilities for movement, misunderstanding and conflict — a great many of them playing out in one pretty, postcard-scaled Norwegian settlement, lapped by snow and water, with the opaque impurity of ice.",
+            "publishedAt": "Tue, 19 May 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News — variety.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "BBC",
+            "title": "Front Row | Review: Palme D'or winning film Fjord and Jonathan Coe's novel Lessons in Harmony - BBC",
+            "url": "https://www.bbc.com/audio/play/m003418n",
+            "extract": "Nicola Coughlan of Bridgerton and Derry Girls fame on her latest TV drama I Am Helen Review Show: You Can See Everything, Grand Theft Auto 6, Van Eyck: The Portraits Review Show: London Museum and Rob Brydon in the TV sitcom Bill's Included Dolly Alderton on adapting Pride and Prejudice for a modern TV audience Tom MacRae on his musical Fourteen Again, inspired by the songs of Victoria Wood Tom Sutcliffe is joined by art historian Frances Spalding and journalist Tristram Fane Saunders to review: The Palme D'or winning film Fjord which stars Sebastian Stan and Renate Reinsve as a conservative couple who face scrutiny when they move with their five children to the wife's progressive hometown in Norway. Jonathan Coe's new novel Lessons in Harmony about the unlikely friendship between composers Maurice Ravel and Ralph Vaughan Williams. Vanessa Bell and Duncan Grant: Inside Bloomsbury exhibition at Tate Britain, which explores the long creative partnership between the two artists and includes a section of their studio relocated from Charleston. And in light of the allegations made against David Walliams, Maia Snow, News and Web Editor at The Bookseller, explains how the children’s book industry has been responding.",
+            "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News — bbc.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Empire",
+            "title": "Fjord Review – 'A thoughtful and riveting watch' - Empire",
+            "url": "https://www.empireonline.com/movies/reviews/fjord/",
+            "extract": "This is a fantastically knotty and thought-provoking drama from Romanian director Cristian Mungiu; little wonder that it took home the top prize at Cannes earlier this year. (Mungiu previously stormed the festival with abortion drama 4 Months, 3 Weeks And 2 Days .) In a quiet village in Norway, a devoutly Christian Romanian family joins the community. The Gheorghius are a large brood headed by Mihai (Sebastian Stan) and his Norwegian wife Lisbet (Renate Reinsve). But while they are welcomed, the gap between the more liberal Norwegians and the more traditional Romanians begins to widen — and becomes fjord-sized when Mihai is accused of child abuse. Stan — looking near-unrecognisable bald and bearded, his flowing Bucky Barnes barnet fully shaved — is superb as Mihai, in yet another genuinely interesting, surprising and textured performance. He plays him not as a caricature, but as a complicated man, one who clearly loves his family and children, but has an evident blind spot when it comes to cultural differences. Reinsve, re-teaming with Stan after previously appearing together in the underrated 2024 drama A Different Man , is also superb, in a chameleonic role which sheds the carefree Millennial youth of her breakout role in The Worst Person In The World to reveal a buttoned-down Christian mother whose children are suddenly taken away; her response to child services arriving at her door is genuinely heartbreaking. Mungiu takes care to present these sides with dignity and respect, gently challenging the liberal orthodoxy, while at the same time taking care not to paint the Romanians as heroes (the battle gets uglier when the family’s cause is adopted by right-wing Romanian media). Though it sometimes seems as though Mungiu has one viewpoint he falls down upon, he directs with a cool head and a realistic approach, and his ability to make all the characters feel reasonable and real is impressive. There is a fascinating moral quandary at the heart of this drama, which is loosely based on the real-life case of the Bodnariu family, whose children were seized by Norwegian child welfare services in 2015. As in that case, the film prompts meaty questions about religious freedom and child safety, and competing rights in a pluralistic political landscape, but Mungiu’s ability to tune into the characters’ very human responses to it all, with ambiguity on both sides, is what makes Fjord so compelling.",
+            "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Madman Films",
+            "url": "https://www.youtube.com/watch?v=vu9Tq0WkuYc",
+            "extract": "Verified public, embeddable promotional trailer: Fjord - Official Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 3,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 1133,
+          "candidatesFound": 48,
+          "articlesFetched": 3,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 6,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 3,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 6,
+            "resolutionFailed": 36,
+            "finalHosts": [
+              "bbc.com",
+              "deadline.com",
+              "au.variety.com",
+              "empireonline.com",
+              "hollywoodreporter.com",
+              "variety.com"
+            ]
+          },
+          "independentReviewCount": 3,
+          "distinctReviewPublishers": [
+            "au.variety.com",
+            "bbc.com",
+            "empireonline.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "vu9Tq0WkuYc",
+        "youtubeVideoTitle": "Fjord - Official Trailer",
+        "youtubeChannel": "Madman Films",
+        "homepage": "https://www.neonrated.com/film/fjord",
+        "tagline": "When does protection become control?",
+        "budget": 4750000,
+        "revenue": 3618852,
+        "keywords": [
+          "small town",
+          "child abuse",
+          "based on true story",
+          "norway",
+          "societal hypocrisy",
+          "family drama",
+          "evangelical christianity",
+          "parents",
+          "secularism",
+          "romania",
+          "cultural conflict",
+          "family tension",
+          "immigrant family",
+          "legal drama",
+          "cautionary",
+          "romanian immigrant",
+          "absurd",
+          "ambiguous",
+          "ambivalent",
+          "romanian family"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/movie/1401459-fjord/watch?locale=US",
+          "flatrate": [],
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 1401459,
+          "imdb_id": "tt35410859",
+          "wikidata_id": "Q137652478",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-06-13",
+        "genres": [
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Sebastian Stan",
+          "Renate Reinsve",
+          "Lisa Carlehed",
+          "Ellen Dorrit Petersen",
+          "Lisa Loven Kongsli",
+          "Henrikke Lund Olsen",
+          "Markus Tønseth",
+          "Vanessa Ceban",
+          "Jonathan Ciprian Breazu",
+          "Christian Rubeck"
+        ],
+        "crew": [
+          "Cristian Mungiu"
+        ],
+        "productionCompanies": [
+          "Mobra Films",
+          "Why Not Productions",
+          "Eye Eye Pictures",
+          "Snowglobe",
+          "Aamu Film Company",
+          "Garagefilm International",
+          "Film i Väst",
+          "France 3 Cinéma",
+          "Goodfellas",
+          "Library Pictures International",
+          "L.E.A.F. Entertainment",
+          "Mediefondet Zefyr"
+        ],
+        "networks": [],
+        "runtime": 147,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "ro",
+        "productionCountries": [
+          "Romania",
+          "Norway",
+          "France",
+          "Finland",
+          "Denmark",
+          "Sweden",
+          "United States"
+        ],
+        "rating": 7.3,
+        "ratingScale": 10,
+        "votes": 218,
+        "poster": "https://image.tmdb.org/t/p/w780/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.6/10"
+          },
+          {
+            "source": "Rotten Tomatoes",
+            "value": "91%"
+          },
+          {
+            "source": "Metacritic",
+            "value": "78/100"
+          }
+        ],
+        "omdbAwards": "3 wins & 2 nominations total",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): gemini: gemini run request budget exhausted | openai: openai blocked for this run after a quota/rate-limit response | groq: groq HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"max completion tokens reached before generating a valid document\"}}\n | openrouter: openrouter returned an empty response",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -10666,7 +10933,7 @@
     },
     "2026-12-09": {
       "articles": 2,
-      "requests": 15,
+      "requests": 18,
       "tokens": 28107
     }
   },
