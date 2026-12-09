@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-09T12:41:35.355Z",
+  "updatedAt": "2026-12-09T13:16:14.820Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10221,16 +10221,17 @@
         "popularity": 85.5723,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-09T07:16:31.472Z",
-      "updatedAt": "2026-12-09T07:16:31.472Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-09T13:16:14.820Z",
+      "nextAttemptAt": "2026-12-09T14:16:14.820Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Source HTTP 429 (en.wikipedia.org)",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
