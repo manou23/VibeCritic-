@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-09T21:41:05.113Z",
+  "updatedAt": "2026-12-09T21:41:40.793Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -11063,12 +11063,12 @@
         "popularity": 286,
         "source": "RAWG"
       },
-      "status": "verifying",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-09T21:38:46.033Z",
-      "updatedAt": "2026-12-09T21:41:05.112Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-09T21:41:40.791Z",
+      "nextAttemptAt": "2026-12-09T21:42:40.791Z",
       "evidence": {
         "title": "Reanimal",
         "type": "game",
@@ -11426,7 +11426,7 @@
         "reviewMode": "review",
         "score": 8.2
       },
-      "lastError": null,
+      "lastError": "Article file exists, but the live site still returns HTTP 404; deployment verification will retry.",
       "provider": "groq",
       "tokens": 4876,
       "editorialReview": {
@@ -11434,7 +11434,8 @@
         "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: openai, gemini, groq, openrouter): openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini run token budget insufficient (estimated 45186 tokens; per-run limit 36000); request skipped before API ca"
       },
       "articlePath": "src/content/reviews/game-reanimal-988099.md",
-      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-reanimal-988099/"
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-reanimal-988099/",
+      "resumeStatus": "verifying"
     }
   },
   "providers": {},
