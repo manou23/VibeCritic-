@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-09T13:16:14.820Z",
+  "updatedAt": "2026-12-09T16:17:49.723Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10221,17 +10221,393 @@
         "popularity": 85.5723,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "verifying",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-12-09T07:16:31.472Z",
-      "updatedAt": "2026-12-09T13:16:14.820Z",
-      "nextAttemptAt": "2026-12-09T14:16:14.820Z",
-      "evidence": null,
+      "updatedAt": "2026-12-09T16:17:49.722Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "How to Rob a Bank",
+        "type": "movie",
+        "collectedAt": "2026-12-09T16:16:10.075Z",
+        "sourceId": "movie:1437511",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1437511",
+        "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1437511",
+            "extract": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/How_to_Rob_a_Bank",
+            "extract": "How to Rob a Bank may refer to: How to Rob a Bank (2007 film), a 2007 American crime comedy film How to Rob a Bank (2024 film), a 2024 American documentary film How to Rob a Bank (2026 film), a 2026 American heist film",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.amazon.com",
+            "url": "https://www.amazon.com/salp/howtorobabank?hhf",
+            "extract": "In HOW TO ROB A BANK, a crew of social media-savvy bank robbers put everything on the line for their most ambitious heist yet.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt35866986. External ratings: Rotten Tomatoes 42%. Awards: N/A. Box office: N/A. Content rating: R",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1437511",
+            "extract": "Tagline: Who's robbing who?. Budget: 60000000. Revenue: 18986178. Keywords: heist, bank robbery, armed robbery, live stream, action comedy, comedy thriller, heist comedy. Watch providers (US): Amazon Video, Apple TV Store, Fandango At Home, Plex, Amazon Video, Apple TV Store, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "A.V. Club",
+            "title": "How To Rob A Bank review: \"Hollywood\" thief gets Hollywood doc treatment - A.V. Club",
+            "url": "https://www.avclub.com/how-to-rob-a-bank-review-hollywood-thief-gets-hollyw-1851514538",
+            "extract": "Spoiler alert: How To Rob A Bank is not going to teach you how to make off with millions from a local financial institution. It is, however, a more compact, marketable title than How This One Dude Robbed A Bunch Of Banks For As Long As He Could , and calculates that the 2007 Nick Stahl comedy heist flick of the same name doesn&rsquo;t have a particularly rabid fan base to confuse the two in anyone&rsquo;s mind. It&rsquo;s a true-life tale from early &lsquo;90s Seattle, one that mostly does not involve the famous music scene, but stems from similar impulses. From a certain point of view, a charismatic fellow who disliked the corporate influx of dot-com start-ups and mega-chains could either pick up a guitar and rage against the machine…or pick up a gun and decide to hit them in the pocketbook. Not that Scott Scurlock was as noble as he may have framed himself. As seen on a treasure trove of home video footage, Scurlock was one of those spontaneous, hedonistic thrill-seeker types who lived for the moment and off the grid, a nudist frequently showcasing his perfectly chiseled physique and movie-star eyes. He&rsquo;s the kind of guy that gets all the girls in his 20s, then loses them all in his 40s when it becomes clear that having no long-term plan isn&rsquo;t sexy forever. Being a modern-day Robin Hood might have sounded fun to say, but it was also perhaps an inevitable outgrowth of ruining his promising pre-med college career by dealing the purest crystal meth in town. Imagine a younger Walter White with no cancer, who simply broke bad with his chemistry skills for the adrenaline rush. Inspired by movies, Scurlock put his considerable intellect towards bank robbery, where his clearly researched patterns and prosthetic makeup earned him the nickname &ldquo;Hollywood.&rdquo; It is in that spirit that directors Stephen Robert Morse ( In The Cold Dark Night ) and Seth Porges ( Class Action Park ) appropriately deliver a cinematically slick documentary in his name. Directors of photography Jacob Sacks Jones and Domenic Barbero light and film subjects in their home environments to look like a multimillion dollar production. The FBI offices and homes where we see the real survivors have major studio set vibes, while dramatic recreations of the robberies (shot by Michael Wale) give them the movie treatment Scurlock no doubt imagined he&rsquo;d receive one day. Where visuals of certain events are unavailable, like Scurlock writing in his journal at night, fully colored and animated storyboards fill in the gaps. It&rsquo;s an odd semi-glorification, even as How To Rob A Bank throws in a few token mentions of robbery survivors with PTSD at the end, and offers a sense that Scurlock fell into the Butch Cassidy trap of being so hooked on robberies he never knew when to quit. Indeed, for a guy who studied heist movies so well to learn their tricks, he couldn&rsquo;t take in the biggest clich&eacute; of all: That &ldquo;one last job&rdquo; is more likely to bite you in the ass than provide a lifetime retirement. The notion of a Robin Hood figure still seems appealing, and certainly would have been to the handful of friends who attest that Scurlock helped out with generous donations. If there were victims aside from a handful of bystanders traumatized by gunpoint robbery, and the future potential of same, How To Rob A Bank isn&rsquo;t especially interested in them. Scurlock planned his crimes well, and his finances terribly, burning through his gains both as charity to his buddies and his primary source of income. One might assume the banks were insured, but someone had to lose all that cash. We don&rsquo;t really know, though, and that may be attributable to Scurlock&rsquo;s distracting charm, even through VHS tapes of three decades ago. If he can dazzle the filmmakers who have direct access to the law enforcement agents who were on his tail, he can certainly charm other viewers. He&rsquo;d probably have been extremely happy to be immortalized in a film like this one, and the dramatic one sure to follow. (Actors watching How To Rob A Bank are likely to be just as enamored of its central figure.) If there&rsquo;s a lesson for latter-day would-be Scurlocks, it&rsquo;s that getting locked into even the anti-career &ldquo;career track&rdquo; of bank robber seemed to become as much of a prison, by the end, as any other corporate paycheck job might have been. He clearly didn&rsquo;t have the patience to take a long time earning credentials for high-paying jobs, and even in his elaborate, self-made treehouse, he depended on more income than simpler jobs could provide, to the point that the FBI started to predict when he&rsquo;d run out of money each month and need to rob again. The ultimate nonconformist, even while breaking all the rules, still found himself beholden to routine. As a story in a book, or newspaper, it might read as a pointless fate. As the directors well know, though, when you put Scott Scurlock on the screen, he sure seems convincing. Scurlock was probably high on more than just life, but whenever he shows up, he seems to be living a fun one. His journals, and savvier friends, offer glimpses of a counter-narrative, but is it a bit late for that? Despite the ultimate end of his journey, a viewer may well come away wondering if they&rsquo;d rather root for the still-bickering FBI guys pointing fingers at which of them screwed things up the most, or the sexy wild child who lived dangerously and burned out rather than fading away. As in so many James Cagney gangster movies constrained by the Hays production code, any last-minute moralizing feels like a mandated afterthought to abruptly balance the scales.",
+            "publishedAt": "Tue, 04 Jun 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News — avclub.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Empire",
+            "title": "How To Rob A Bank review — 'tolerably exciting in bursts' - Empire",
+            "url": "https://www.empireonline.com/movies/reviews/how-to-rob-a-bank/",
+            "extract": "At one point in How To Rob A Bank , the rumpled veteran crook-chaser played by rumpled John C. Reilly tells the quirky-yet-brilliant computer whizz played by quirky-yet-brilliant Zoë Kravitz that he was inspired to join the FBI by Point Break . She tells him that she loves that film too but it made her want to rob banks. It’s a fair bet screenwriter Mark Bianculli ( The Good Neighbour ) is also a fan of Kathryn Bigelow’s pulse-pounding 1991 crime movie — though on the evidence of this script, he might mean the soon-forgotten 2015 remake (he’s written an upcoming redo of Cliffhanger ). Directed by David Leitch, the action guy who made Bullet Train and The Fall Guy , How To Rob A Bank has a lot of flash, a likeable cast and some bursts of excitement, but keeps switching tones and fizzling out. It’s always a challenge for filmmakers (on the whole, grown-ups) to tackle social media made for younger audiences. The Wolf crew seem to be making YouTube clips in landscape in an era when the clicks would be on TikToks in portrait. The gang package and post their basic hold-ups — they run into banks, point guns and demand cash money — online as instructional videos with to-do lists and jazzy graphics. The imbalance between fun crime hijinks and socialist editorial is awkward. The pitch is comical, but Nicholas Hoult’s ringleader turns out to have a tragic backstory which explains why he’s recruited downtrodden (but hot and tattooed) people played by Anna Sawai and Pete Davidson to attack financial institutions. Meanwhile, Christian Slater pops up as the slimy banker who can be blamed for everything — though, considering their individual woes, the gang ought to have more beefs with America’s ruthless health-insurance industry and lack of government support for veterans. The imbalance between fun crime hijinks and socialist editorial is awkward. But the film’s major issue is that Reilly and Kravitz — who bring depth to thinly written stereotypes — are more interesting than the robbers, and yet get dropped from long stretches of the action.",
+            "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "IndieWire",
+            "title": "‘How to Rob a Bank’ Review: David Leitch’s Fun and Poppy YouTube Heist Movie Almost Gets Away with It - IndieWire",
+            "url": "https://www.indiewire.com/criticism/movies/how-to-rob-a-bank-movie-review-1235226457/",
+            "extract": "By providing your information, you agree to our Terms of Use and our Privacy Policy . We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA Enterprise and the Google Privacy Policy and Terms of Service apply. The major Hollywood studios tend to shy away from the subject of class warfare because they know they can’t pull them off with a straight face. But young people in this country are increasingly animated by radical leftist ideas like “earning a livable wage” and “being able to buy a home before they die,” and at a certain point the movies will have to meet them where they live. Perhaps that point is now. How else to explain why Jeff Bezos would fund a Robin Hood-esque heist thriller that not only encourages its target demographic to commit armed robberies, but also kinda sorta teaches them how? (No one is going to confuse a David Leitch movie for “The Anarchist Cookbook.”) At a time when internet activists like Hasan Piker have come to occupy more space in the public imagination than Marvel superheroes, selling the masses on fanciful stories about the downward redistribution of wealth might be the billionaire class’ best protection against the threat of it actually happening in real life. It’s a lot more fun than paying a proportional tax rate, at least. Related Stories Casting John Malkovich in ‘Wild Horse Nine’ Required a Lifetime’s Worth of Research — Watch Matt Reeves Signs Multi-Year First-Look Film Deal with Warner Bros. Of course, the poppy and frenetic “ How to Rob a Bank ” wouldn’t dare to take aim at massive corporations that widen the wealth gap by destroying small businesses, normalizing exploitative labor practices, and accelerating worldwide environmental collapse. This is very specifically a film about how banks are bad and should be fucked with, an opinion that the founder of Amazon might actually share with the average ticket-buyer. And it’s not like the director of “ Bullet Train ” suddenly made a serious call to action that’s poised to inspire a wave of copycat robberies. Shot with all the propulsiveness of “Trainspotting” but almost none of its unbridled lust for life, Leitch’s YouTube-era fairy tale is no more dangerous to America’s power structures than “Verity” or “Project Hail Mary” (to name some of its studio’s other recent titles). Compared to the lawlessness of “ Grand Theft Auto VI ,” it might as well be the “Ocarina of Time” remake “Nintendo Switch Sports Resort.” Still, its cast is hot, its heart is in the right place, and while the Amazon Punk of it all has a tendency to make its fantasy seem more like a sale, there’s something indivisibly real and relatable to the premise of a heist movie whose characters feel like they have to steal the most basic principles of the life they were promised. Ryan (Nicolas Hoult, channeling a very effective smidgeon of the destructive intensity that made him so terrifying in “The Order”) isn’t trying to get rich or spark a revolution, he and his accomplices just want a fair shot at the same thing that previous generations have been afforded as part of the American contract: The chance to support his family, and maybe a fair shot at revenge against the people and/or system who denied him that opportunity. In most respects, that shot has never been more unfair than it is now, but the internet — which has become the most powerful system for socioeconomic oppression this side of sharecropping — has turned attention into a currency more valuable than cash, and young people are still inventing new ways to harness those riches for themselves. For Ryan, that process starts with stealing money the old-fashioned way, as he and his four-person crew film themselves knocking off every bank in Pittsburgh (their identities protected by giant animal masks). But the cash seems to be less important than the content that it buys them, as the gang’s real passion is reserved for the splashy, hi-octane YouTube tutorials that Hugo (an upbeat Rhenzy Feliz) cuts together and posts online after each job. “You know what’s more powerful than a gun?,” Ryan says. “An audience.” That’s us! We rule. What the animal brigade plans to use that audience for is a mystery for most of the movie, but the big reveal is satisfying enough so long as you’re willing to accept your hard-edged socioeconomic commentary with a side of “The Thomas Crown Affair”-flavored silliness. Slapped with titles like “Lowkey Best Heist Ever,” the videos proselytize against complacency, as Ryan — still disguised as “The Wolf,” despite the fact that Hoult’s blond dye job makes his blue eyes pop like crazy — informs the masses that the odds of earning six figures in this economy are less than half the odds of pulling off an armed robbery. Sure, pulling something off isn’t the same thing as getting away with it , but who has time to quibble when they’re being fucked to death by the one percent? And every member of Ryan’s crew has been done rather dirty. Iraq War vet Vince (an affectingly subdued Pete Davidson as the resident gun expert) has learned the hard way that “a country you fight for may not fight for you,” while Ryan shares a tragic backstory with his partner and getaway driver Emi (a wildly underused Anna Sawai) that only comes out after Mark Bianculli’s script pulls the ripcord on its propulsive first half and settles into its characters’ flimsiness during the comparatively leaden stretch that follows. We never learn anything about how the crew found each other, and unlike in the “Fast & Furious” saga, that familial energy fails to galvanize into something bigger than the sum of its parts. Still, Hoult could get the job done by channeling even a smidgeon of the destructive intensity that he brought to “The Order,” and the religious fervor he instills in Ryan’s mission is enough to keep “How to Rob a Bank” moving forward even when the film is just spinning its wheels. Or, as the case might be, when the film pivots to a parallel track that never meaningfully overlaps with the main plot. It’s hard to be mad at this movie for casting John C. Reilly as the Al Pacino in an eat the rich Gen-Z “Heat” (not when he gets to bark things like “Put some fucking pepper on it!” at his subordinates), or for pairing him with Zoë Kravitz as a grungy hacker who’s roped into the case in exchange for her freedom (and use of her glossed-over surveillance software), but the mild comedy of their mismatched vibe never compensates for how disconnected they both are from the main plot. Whatever inter-generational friction is gained — and then smoothed over — between them in a movie that makes bizarrely little attempt to weave them into Ryan’s tale. For all of its hashtag agitprop, “How to Rob a Bank” isn’t nearly high-minded enough to justify putting ideas before its plot, and it’s an enormous self-own that Kravitz never so much as interacts with the Hoult side of things. Be that as it may, Leitch leans into the movie’s digital revolution as hard as circumstances allow, and what his film sometimes lacks in detail or precision it strives to compensate for with smiling verve and some bone-crunching action (there isn’t enough physical violence for this to stack up to the rest of 87North Productions’ body of work, but it’s nice that Leitch shoehorns a few solid brawls into the mix just because he can). Not since “The Perks of Being a Wallflower” has a studio movie gotten so much out of Pittsburgh, and the overbroad political messaging of “How to Rob a Bank” is sharpened by its rich sense of place, and specifically the way its locations reflect the story’s larger collision between the old world and the new. That temporal confusion is well-served by a film that resolves as more of a fairy tale than anything else — a heist movie full of talking animals, and one that hinges on YouTube as a modern form of spellcasting. It’s all just real enough to suggest that we have the power to make it realer. Amazon MGM Studios will release “How to Rob a Bank” in theaters on Friday, November 13.",
+            "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Collider",
+            "title": "‘How to Rob a Bank’ Takes the Fun Out of Crime | Review - Collider",
+            "url": "https://collider.com/how-to-rob-a-bank-review-nicholas-hoult-david-leitch/",
+            "extract": "If there's ever been a moment to release movies about heroes who rob from the rich and give to the poor , it's now. It's not just that we're living in an era of monumental wealth inequality; it's also a time when playing by the rules has largely been framed as old-fashioned, something that will only keep you from surviving in an increasingly rigged system. It's an atmosphere that naturally lends itself to the sort of juicy philosophical questions that have fueled great outlaw films from Bonnie and Clyde to Point Break to Fight Club : who decides what makes a crime a crime, and a criminal a criminal? What are your moral obligations when you're fighting corporate forces that would happily ruin your entire life to save $100? And what happens when you eventually go too far ? How to Rob a Bank , David Leitch 's new action-comedy about a modern-day Robin Hood ( Nicholas Hoult ) who, along with his band of GoPro-toting Merry Men, knocks off banks, gives the money to charity, and then makes anti-capitalist YouTube videos about it, was obviously conceived with all that in mind. But the shallow end product shies away from any morally messy territory, giving us the most upstanding batch of bank robbers in recent memory. Too scared to place its heroes in any gray areas, How to Rob a Bank sets us up to cheer for its squeaky-clean criminals as they engage in some DIY wealth redistribution — but it's also too timid to make the FBI agents hunting the gang into villains, creating an \"Oops! All Good Guys!\" scenario with almost no tension. All of this might not matter if the film leaned hard on the action and comedy chops that have helped Leitch carve out a compelling Hollywood niche over the past decade. After getting his start producing (and co-directing) the first John Wick film, the stunt-performer-turned-filmmaker has helmed almost every kind of action picture and crafted some real standouts along the way, including Charlize Theron 's moody Cold War action thriller Atomic Blonde and Brad Pitt's hyper-stylized action-comedy Bullet Train. But despite a profusion of neon colors, fast cuts, and, y'know, bank robberies, How to Rob a Bank is surprisingly tedious. With a mix of barely-sketched characters, unengaging plotting and inert dialogue — paired with a puzzling lack of the gorgeously choreographed action scenes that Leitch is known for — How to Rob a Bank somehow takes all the fun out of crime . Ryan (Hoult) is a type of person who could only exist in 2026: a bank robber with a Machine Gun Kelly hairdo who's more concerned with his viewer count than his money. Along with his friends Vince ( Pete Davidson) and Hugo ( Rhenzy Feliz ), and his love, Emi ( Anna Sawai ), Ryan dons animal masks and robs banks all over Pittsburgh, as the leader of the \"Who's Hungry?\" gang. But the important part comes later, when the group edits together footage from their heists into YouTube videos that educate their loyal fanbase about how an economy run by uncaring corporate overlords has left average schmucks like them royally screwed , with few opportunities for advancement . . . except robbing their own banks. Of course, many people in law enforcement are not thrilled by the gang's messaging, including FBI agent John West ( John C. Reilly ), who's sympathetic to their talk about economic struggles, but thinks anarchy might be better in theory than in practice. Since the Bureau isn't equipped to track down these tech-wise millennials, he recruits Reagan Gardner ( Zoe Kravitz ), a junk food-addicted slacker/ computer science genius currently under house arrest after a program she created to track down an ex-boyfriend was used in a federal crime. West will free her if she agrees to help him track down Who's Hungry — even though Reagan, like almost everyone in this film who isn't a cop or an evil millionaire, is thoroughly enchanted by the gang's antics. A shocking mid-film pivot takes things into more serious territory, abandoning the initially irreverent tone for something more dour as the gang head towards their biggest score yet, and the FBI work overtime to stop them — a task that becomes much more complicated when the public, radicalized by Who's Hungry's videos, show up to support them. Whether you're watching dead-serious fare like The Godfather or a comedy caper like Snatch , the pleasure of crime movies lies largely in being seduced by their morally ambiguous protagonists. But How to Rob a Bank largely skips over this. Despite a few moments in which FBI agent West shouts out the value of law and order, we're largely told that Who's Hungry are on the right side — sometimes literally, as in a man-on-the-street bit where seemingly every single person in Pittsburgh is revealed to love these adorable bank robbers. If their public support and anti-capitalist rhetoric aren't enough for you, the members of the gang are also driven by incredibly tragic backstories that renders all moral debate moot: these are the heroes . But the film paints that goodness in incredibly broad strokes ; we spend minimal time with the gang's members when they're not masked up and waving around machine guns (filled with blanks, as the film emphasizes more than once), meaning they never become anything more than vague outlines of characters. Most of our knowledge of who these people are and what drives them comes via their glossy, highly produced, and thoroughly cringe-inducing YouTube videos, which instruct viewers on economic inequality talking points and the finer points of bank robbery. These videos are shown in their entirety several times throughout the film, but don't contribute much except making you wonder how exactly these college improv group-style skits gained them millions of followers. Far more fleshed out and ambiguous is Kravitz's Reagan, who has actually committed a selfish crime, and is also the most compelling character in the film. Though she's not given much to work with, Kravitz charms as Reilly's unlikely second-in-command, even if she's rehashing about three different characters she's played in the past. At certain times, it seems like Reagan's emerging mentorship with Agent West might be the film's focus — they're given time to chit-chat and idly talk about their life philosophies in a way that no member of Who's Hungry is. Reilly's West plays it surprisingly straight; he feels like a slightly odd choice to be the face of good-hearted traditional authority, but he's able to keep up as Kravitz's straight man. However, the film pivots away from Reagan and West's story midway through, with a sudden tonal shift that changes the viewing experience into something far more severe. It's not to say that an ostensible comedy can't deal in serious issues, but after this plot twist, How to Rob a Bank becomes a far more serious movie, suddenly dealing in grief and other heavy emotions that the first half didn't touch. The film's most shocking twist, however, is the way it almost entirely abandons the balletic fight choreography that Leitch is known for. A quick fight scene in a moving truck and a brief confrontation with a security guard offer some John Wick -ian thrills, and a chase involving an armored car serves as a fun mid-film centerpiece, but the action is kept to a minimum overall. Most of the gang's robberies proceed totally unimpeded, and when Who's Hungry decide to engage in some actual violence later in the film, there's little cat-and-mouse aspect to it; their enemies are dispatched quickly so we can get to the film's hurried ending that much faster. One of the most overquoted lines in crime film history is Tom Sizemore 's declaration to Robert DeNiro in Heat that \"For me, the action is the juice.\" But it's impossible to watch How to Rob a Bank and not wonder about the juice motivating Who's Hungry. Given that plenty of average Americans suffer tragedies that somehow don't transform them into media-savvy bank robbers, how exactly do a group of normal people become Point Break- style adrenaline-junkie criminals? There's an interesting film in that answer. But this one isn't it. How to Rob a Bank certainly has its heart in the right place, and is probably the biggest film since Parasite to probe the failings of modern capitalism. But its big-hearted politics alone aren't enough. In the end, How to Rob a Bank feels like actually going through all the trouble of robbing a bank, only to find out that the vault had been empty the entire time.",
+            "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Sony Pictures Releasing Australia",
+            "url": "https://www.youtube.com/watch?v=66vIgz52Dvc",
+            "extract": "Verified public, embeddable promotional trailer: HOW TO ROB A BANK - Official Trailer 2 - In Cinemas November 12, 2026",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 4,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 1045,
+          "candidatesFound": 48,
+          "articlesFetched": 4,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 5,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 3,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 7,
+            "resolutionFailed": 36,
+            "finalHosts": [
+              "empireonline.com",
+              "indiewire.com",
+              "variety.com",
+              "avclub.com",
+              "hollywoodreporter.com",
+              "deadline.com",
+              "collider.com"
+            ]
+          },
+          "independentReviewCount": 4,
+          "distinctReviewPublishers": [
+            "avclub.com",
+            "empireonline.com",
+            "indiewire.com",
+            "collider.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "66vIgz52Dvc",
+        "youtubeVideoTitle": "HOW TO ROB A BANK - Official Trailer 2 - In Cinemas November 12, 2026",
+        "youtubeChannel": "Sony Pictures Releasing Australia",
+        "homepage": "https://www.amazon.com/salp/howtorobabank?hhf",
+        "tagline": "Who's robbing who?",
+        "budget": 60000000,
+        "revenue": 18986178,
+        "keywords": [
+          "heist",
+          "bank robbery",
+          "armed robbery",
+          "live stream",
+          "action comedy",
+          "comedy thriller",
+          "heist comedy"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/movie/1437511-how-to-rob-a-bank/watch?locale=US",
+          "flatrate": [],
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home",
+            "Plex"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 1437511,
+          "imdb_id": "tt35866986",
+          "wikidata_id": "Q134520822",
+          "facebook_id": "howtorobabank",
+          "instagram_id": "howtorobabank",
+          "twitter_id": null
+        },
+        "releaseDate": "2026-11-10",
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Nicholas Hoult",
+          "Zoë Kravitz",
+          "Pete Davidson",
+          "John C. Reilly",
+          "Anna Sawai",
+          "Rhenzy Feliz",
+          "Christian Slater",
+          "Tati Gabrielle",
+          "Paul Sparks",
+          "Young Mazino"
+        ],
+        "crew": [
+          "David Leitch",
+          "Mark Bianculli"
+        ],
+        "productionCompanies": [
+          "87North Productions",
+          "Imagine Entertainment",
+          "Amazon MGM Studios"
+        ],
+        "networks": [],
+        "runtime": 122,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 6.3,
+        "ratingScale": 10,
+        "votes": 107,
+        "poster": "https://image.tmdb.org/t/p/w780/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+        "externalRatings": [
+          {
+            "source": "Rotten Tomatoes",
+            "value": "42%"
+          }
+        ],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "R"
+      },
       "sections": [],
-      "article": null,
+      "article": {
+        "headline": "مراجعة فيلم How to Rob a Bank (2026): إثارة بصرية خفيفة تُربكها السطحية وتذبذب النبرة",
+        "summary": "يقدم فيلم How to Rob a Bank (2026) للمخرج ديفيد ليتش تجربة إثارة وجريمة تحاول دمج طاقة أفلام السطو التقليدية مع ثقافة البث المباشر ووسائل التواصل الاجتماعي الحديثة. يدور العمل حول عصابة من السارقين المهارة في استخدام شبكات التواصل يستعرضون عملياتهم الجريئة على الهواء مباشرة، مما يضعهم في مواجهة ثنائي غير متوقع يضم جميلاً مخضركاً من مكتب التحقيقات الفيدرالي ومهندسة برمجيات عبقرية. ورغم وجود طاقم تمثيلي مميز يضم جون سي رايلي وزوي كرافيتز ونيكولاس هولت، وأسلوب بصري حركي، فإن الفيلم يواجه صعوبة في الحفاظ على وتيرة متماسكة. تظهر المراجعات النقدية المستقلة، مثل تلك الصادرة عن مجلتي Empire وIndieWire، تبايناً واضحاً في التلقي، حيث حصد الفيلم تقييماً بنسبة 42% على موقع Rotten Tomatoes وفق قاعدة بيانات OMDb، مما يعكس تشتت النص بين الكوميديا والإثارة والتعليق الاجتماعي.",
+        "verdict": "فيلم How to Rob a Bank هو عمل إثارة متوسط المستوى يقدم جرعات متفرقة من التسلية والبهرجة البصرية التي تميز أعمال المخرج ديفيد ليتش، لكنه يخفق في تقديم حبكة محكمة أو رؤية نقدية عميقة للواقع المعاصر. يستحق الفيلم المشاهدة بشكل أساسي لعشاق أفلام السطو الخفيفة ومحبي أداء جون سي رايلي وزوي كرافيتز، والذين يبحثون عن فيلم أكشن سريع ولا يمانعون التغاضي عن الهفوات الكتابية وتذبذب الإيقاع. في المقابل، يفضل تجنبه لمن يبحث عن دراما جريمة جادة ذات حبكة منطقية متماسكة، أو لمن يزعجهم التناول السطحي لآليات وسائل التواصل الاجتماعي وتشتت النص. إنه عمل يملك المقومات السطحية للنجاح لكنه يفتقر إلى العمق والروح اللذين يضمنان استمراريته.",
+        "body": "### مقدمة وسياق\nيعود المخرج ديفيد ليتش، صاحب الأعمال الجماهيرية الشهيرة مثل Bullet Train وThe Fall Guy، بفيلم الجريمة والإثارة How to Rob a Bank (2026) المنشور بواسطة شركة Sony Pictures ومن كتابة مارك بيانكولي. يضم الفيلم كوكبة من النجوم بينهم نيكولاس هولت، وزوي كرافيتز، وجون سي رايلي، وبيتر ديفيدسون. يأتي هذا العمل في سوق ملئ بإنتاجات الأكشن، محاولاً الاستفادة من ثقافة البث المباشر والصدام الجيلي في قالب سينمائي مليء بالحركة. غير أن استجابة النقاد جاءت حذرة وفاترة، حيث يسجل الفيلم نسبة 42% على موقع Rotten Tomatoes بحسب بيانات OMDb، ومتوسط تقييم جماهيري يبلغ 6.3 من 10 على قاعدة بيانات TMDB.\n\n### ما الذي يقدمه العمل؟\nاستناداً إلى ملخص البيانات الرسمية من TMDB، تتركز قصة الفيلم حول عصابة من السارقين الذين يستغلون خبرتهم في وسائل التواصل الاجتماعي لبث عمليات سرقة البنوك الجريئة على الهواء مباشرة. ودون علمهم، تصبح شهرتهم الفيروسية المتصاعدة سبباً في وقوعهم تحت مجهر ثنائي غير متوقع يتكون من عميل مخضرم في مكتب التحقيقات الفيدرالي (يقوم بدوره جون سي رايلي) ومهندسة برمجيات عبقرية (تؤدي دورها زوي كرافيتز). ومع تضييق الخناق عليهم، يقرر أعضاء العصابة التمادي وتجاوز حدودهم للمخاطرة بكل شيء في عملية سرقة هي الأكثر طموحاً في مسيرتهم.\n\n### عناصر التميز\nأشارت مجلة Empire في مراجعتها إلى أن الفيلم يمتلك قدراً كبيراً من البهرجة البصرية والإثارة اللحظية، بالإضافة إلى طاقم تمثيلي محبب يضيف جاذبية للمشاهد. تتجلى قوة العمل في أسلوب الإخراج الحركي المميز لديفيد ليتش والحوارات التفاعلية الطريفة بين الشخصيات؛ مثل الحوار المتبادل بين عميل الـ FBI ومهندسة البرمجيات حول فيلم الأكشن الكلاسيكي Point Break، والذي يعكس التناقض الجيلي والفلسفي بينهما. كما ينوه موقع IndieWire بأن الفيلم يلامس موضوعات اجتماعية حية تشغل بال الشباب مثل الصراع الطبقي والإحباط المالي، مستحضراً روح الصعلوك النبيل بأسلوب هوليوودي تجاري.\n\n### ملاحظات النقاد ونقاط الخلاف\nعلى الجانب الآخر، اتفقت المصادر النقدية المستقلة على وجود خلل في التوازن العام للفيلم. يرى ناقد Empire أن الفيلم يعاني من تذبذب في النبرة وفقدان الحماس تدريجياً، موضحاً أن صناع الفيلم واجهوا صعوبة في معالجة ثقافة وسائل التواصل الحديثة الموجهة للشباب بشكل دقيق؛ حيث تظهر العصابة وهي تصنع مقاطع يوتيوب بالوضع الأفقي بدلاً من الفيديوهات الراسية المعتادة على منصات مثل تيك توك. كما أشار موقع A.V. Club في تحليله للسياق الدرامي والدوافع التاريخية لقصص سرقة البنوك إلى الفارق بين المتمردين الحقيقيين والتجسيد الهوليوودي المبسط الذي يعتمد على الإثارة السطحية والنزعة الاستهلاكية.\n\n### لمن يناسب؟\nيناسب الفيلم عشاق أفلام الجريمة الخفيفة والإثارة السريعة الذين يفضلون الأعمال البصرية التي لا تتطلب تركيزاً درامياً عميقاً. كما يجد فيه محبو أعمال ديفيد ليتش ومتابعي الممثلين جون سي رايلي وزوي كرافيتز ونيكولاس هولت تجربة ترفيهية مسلية لليلة سينمائية خفيفة.\n\n### هل يستحق وقتك؟\nإذا كانت توقعاتك تقتصر على مشاهدة فيلم حركة تجاري ممتع بصرياً ويحتوي على لقطات أكشن سريعة وحوارات طريفة بين الحين والآخر، فإن الفيلم يقدم وجبة ترفيهية مقبولة. أما إذا كنت تبحث عن حبكة متماسكة أو معالجة ذكية لواقع وسائل التواصل الاجتماعي والتناقضات الطبقية، فإن تشتت السيناريو وضعف التوجيه الدرامي قد يسببان شعوراً بالإحباط.\n\n### الحكم النهائي\nيقدم How to Rob a Bank تجربة سينمائية متباينة تجمع بين مهارة الحركة الاستعراضية وضعف النص الدرامي. ورغم الاجتهاد البصري والأداء الجيد من فريق التمثيل، إلا أن تذبذب النبرة والإخفاق في تقديم معالجة عصرية مقنعة لثقافة الإنترنت منعا الفيلم من الارتقاء إلى مستوى الأعمال الكلاسيكية في هذا التصنيف.",
+        "scores": {
+          "story": 5.5,
+          "visuals": 7.5,
+          "sound": 7,
+          "pacing": 6
+        },
+        "pros": [
+          "طاقم تمثيلي محبب يقدم أداءً جذاباً يتقدمه جون سي رايلي وزوي كرافيتز ونيكولاس هولت.",
+          "مشاهد أكشن واستعراضات بصرية ممتعة بتوقيع المخرج ديفيد ليتش وفقاً لنقد Empire.",
+          "طرح موضوعات معاصرة تلامس الصراع الطبقي والإحباط المالي لدى الشباب حسب إشارة IndieWire.",
+          "حوارات طريفة وتفاعلات ممتازة بين شخصية عميل الـ FBI ومهندسة البرمجيات."
+        ],
+        "cons": [
+          "تذبذب واضح في النبرة والإيقاع يفقد الفيلم حماسه وتماسكه الدرامي بحسب Empire.",
+          "معالجة سطحية وغير دقيقة لآليات وسائل التواصل الاجتماعي وصناعة المحتوى المعاصر.",
+          "ضعف وتشتت في الحبكة السينمائية انعكس على تقييم النقاد المنخفض (42% في Rotten Tomatoes)."
+        ],
+        "title": "How to Rob a Bank",
+        "type": "movie",
+        "sourceId": "movie:1437511",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1437511",
+        "sourceRating": 6.3,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 107,
+        "sourceRatingCheckedAt": "2026-12-09T16:16:10.075Z",
+        "externalRatings": [
+          {
+            "source": "Rotten Tomatoes",
+            "value": "42%"
+          }
+        ],
+        "externalAwards": "N/A",
+        "externalBoxOffice": "N/A",
+        "externalContentRating": "R",
+        "externalRatingsSource": "OMDb",
+        "externalRatingsCheckedAt": "2026-12-09T16:16:10.075Z",
+        "audienceScore": 6.3,
+        "releaseDate": "2026-11-10",
+        "poster": "https://image.tmdb.org/t/p/w780/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Nicholas Hoult",
+          "Zoë Kravitz",
+          "Pete Davidson",
+          "John C. Reilly",
+          "Anna Sawai",
+          "Rhenzy Feliz",
+          "Christian Slater",
+          "Tati Gabrielle",
+          "Paul Sparks",
+          "Young Mazino"
+        ],
+        "crew": [
+          "David Leitch",
+          "Mark Bianculli"
+        ],
+        "tags": [
+          "Action",
+          "Crime",
+          "Thriller"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1437511",
+            "extract": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/How_to_Rob_a_Bank",
+            "extract": "How to Rob a Bank may refer to: How to Rob a Bank (2007 film), a 2007 American crime comedy film How to Rob a Bank (2024 film), a 2024 American documentary film How to Rob a Bank (2026 film), a 2026 American heist film",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.amazon.com",
+            "url": "https://www.amazon.com/salp/howtorobabank?hhf",
+            "extract": "In HOW TO ROB A BANK, a crew of social media-savvy bank robbers put everything on the line for their most ambitious heist yet.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt35866986. External ratings: Rotten Tomatoes 42%. Awards: N/A. Box office: N/A. Content rating: R",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1437511",
+            "extract": "Tagline: Who's robbing who?. Budget: 60000000. Revenue: 18986178. Keywords: heist, bank robbery, armed robbery, live stream, action comedy, comedy thriller, heist comedy. Watch providers (US): Amazon Video, Apple TV Store, Fandango At Home, Plex, Amazon Video, Apple TV Store, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "A.V. Club",
+            "title": "How To Rob A Bank review: \"Hollywood\" thief gets Hollywood doc treatment - A.V. Club",
+            "url": "https://www.avclub.com/how-to-rob-a-bank-review-hollywood-thief-gets-hollyw-1851514538",
+            "extract": "Spoiler alert: How To Rob A Bank is not going to teach you how to make off with millions from a local financial institution. It is, however, a more compact, marketable title than How This One Dude Robbed A Bunch Of Banks For As Long As He Could , and calculates that the 2007 Nick Stahl comedy heist flick of the same name doesn&rsquo;t have a particularly rabid fan base to confuse the two in anyone&rsquo;s mind. It&rsquo;s a true-life tale from early &lsquo;90s Seattle, one that mostly does not involve the famous music scene, but stems from similar impulses. From a certain point of view, a charismatic fellow who disliked the corporate influx of dot-com start-ups and mega-chains could either pick up a guitar and rage against the machine…or pick up a gun and decide to hit them in the pocketbook. Not that Scott Scurlock was as noble as he may have framed himself. As seen on a treasure trove of home video footage, Scurlock was one of those spontaneous, hedonistic thrill-seeker types who lived for the moment and off the grid, a nudist frequently showcasing his perfectly chiseled physique and movie-star eyes. He&rsquo;s the kind of guy that gets all the girls in his 20s, then loses them all in his 40s when it becomes clear that having no long-term plan isn&rsquo;t sexy forever. Being a modern-day Robin Hood might have sounded fun to say, but it was also perhaps an inevitable outgrowth of ruining his promising pre-med college career by dealing the purest crystal meth in town. Imagine a younger Walter White with no cancer, who simply broke bad with his chemistry skills for the adrenaline rush. Inspired by movies, Scurlock put his considerable intellect towards bank robbery, where his clearly researched patterns and prosthetic makeup earned him the nickname &ldquo;Hollywood.&rdquo; It is in that spirit that directors Stephen Robert Morse ( In The Cold Dark Night ) and Seth Porges ( Class Action Park ) appropriately deliver a cinematically slick documentary in his name. Directors of photography Jacob Sacks Jones and Domenic Barbero light and film subjects in their home environments to look like a multimillion dollar production. The FBI offices and homes where we see the real survivors have major studio set vibes, while dramatic recreations of the robberies (shot by Michael Wale) give them the movie treatment Scurlock no doubt imagined he&rsquo;d receive one day. Where visuals of certain events are unavailable, like Scurlock writing in his journal at night, fully colored and animated storyboards fill in the gaps. It&rsquo;s an odd semi-glorification, even as How To Rob A Bank throws in a few token mentions of robbery survivors with PTSD at the end, and offers a sense that Scurlock fell into the Butch Cassidy trap of being so hooked on robberies he never knew when to quit. Indeed, for a guy who studied heist movies so well to learn their tricks, he couldn&rsquo;t take in the biggest clich&eacute; of all: That &ldquo;one last job&rdquo; is more likely to bite you in the ass than provide a lifetime retirement. The notion of a Robin Hood figure still seems appealing, and certainly would have been to the handful of friends who attest that Scurlock helped out with generous donations. If there were victims aside from a handful of bystanders traumatized by gunpoint robbery, and the future potential of same, How To Rob A Bank isn&rsquo;t especially interested in them. Scurlock planned his crimes well, and his finances terribly, burning through his gains both as charity to his buddies and his primary source of income. One might assume the banks were insured, but someone had to lose all that cash. We don&rsquo;t really know, though, and that may be attributable to Scurlock&rsquo;s distracting charm, even through VHS tapes of three decades ago. If he can dazzle the filmmakers who have direct access to the law enforcement agents who were on his tail, he can certainly charm other viewers. He&rsquo;d probably have been extremely happy to be immortalized in a film like this one, and the dramatic one sure to follow. (Actors watching How To Rob A Bank are likely to be just as enamored of its central figure.) If there&rsquo;s a lesson for latter-day would-be Scurlocks, it&rsquo;s that getting locked into even the anti-career &ldquo;career track&rdquo; of bank robber seemed to become as much of a prison, by the end, as any other corporate paycheck job might have been. He clearly didn&rsquo;t have the patience to take a long time earning credentials for high-paying jobs, and even in his elaborate, self-made treehouse, he depended on more income than simpler jobs could provide, to the point that the FBI started to predict when he&rsquo;d run out of money each month and need to rob again. The ultimate nonconformist, even while breaking all the rules, still found himself beholden to routine. As a story in a book, or newspaper, it might read as a pointless fate. As the directors well know, though, when you put Scott Scurlock on the screen, he sure seems convincing. Scurlock was probably high on more than just life, but whenever he shows up, he seems to be living a fun one. His journals, and savvier friends, offer glimpses of a counter-narrative, but is it a bit late for that? Despite the ultimate end of his journey, a viewer may well come away wondering if they&rsquo;d rather root for the still-bickering FBI guys pointing fingers at which of them screwed things up the most, or the sexy wild child who lived dangerously and burned out rather than fading away. As in so many James Cagney gangster movies constrained by the Hays production code, any last-minute moralizing feels like a mandated afterthought to abruptly balance the scales.",
+            "publishedAt": "Tue, 04 Jun 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News — avclub.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Empire",
+            "title": "How To Rob A Bank review — 'tolerably exciting in bursts' - Empire",
+            "url": "https://www.empireonline.com/movies/reviews/how-to-rob-a-bank/",
+            "extract": "At one point in How To Rob A Bank , the rumpled veteran crook-chaser played by rumpled John C. Reilly tells the quirky-yet-brilliant computer whizz played by quirky-yet-brilliant Zoë Kravitz that he was inspired to join the FBI by Point Break . She tells him that she loves that film too but it made her want to rob banks. It’s a fair bet screenwriter Mark Bianculli ( The Good Neighbour ) is also a fan of Kathryn Bigelow’s pulse-pounding 1991 crime movie — though on the evidence of this script, he might mean the soon-forgotten 2015 remake (he’s written an upcoming redo of Cliffhanger ). Directed by David Leitch, the action guy who made Bullet Train and The Fall Guy , How To Rob A Bank has a lot of flash, a likeable cast and some bursts of excitement, but keeps switching tones and fizzling out. It’s always a challenge for filmmakers (on the whole, grown-ups) to tackle social media made for younger audiences. The Wolf crew seem to be making YouTube clips in landscape in an era when the clicks would be on TikToks in portrait. The gang package and post their basic hold-ups — they run into banks, point guns and demand cash money — online as instructional videos with to-do lists and jazzy graphics. The imbalance between fun crime hijinks and socialist editorial is awkward. The pitch is comical, but Nicholas Hoult’s ringleader turns out to have a tragic backstory which explains why he’s recruited downtrodden (but hot and tattooed) people played by Anna Sawai and Pete Davidson to attack financial institutions. Meanwhile, Christian Slater pops up as the slimy banker who can be blamed for everything — though, considering their individual woes, the gang ought to have more beefs with America’s ruthless health-insurance industry and lack of government support for veterans. The imbalance between fun crime hijinks and socialist editorial is awkward. But the film’s major issue is that Reilly and Kravitz — who bring depth to thinly written stereotypes — are more interesting than the robbers, and yet get dropped from long stretches of the action.",
+            "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "IndieWire",
+            "title": "‘How to Rob a Bank’ Review: David Leitch’s Fun and Poppy YouTube Heist Movie Almost Gets Away with It - IndieWire",
+            "url": "https://www.indiewire.com/criticism/movies/how-to-rob-a-bank-movie-review-1235226457/",
+            "extract": "By providing your information, you agree to our Terms of Use and our Privacy Policy . We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA Enterprise and the Google Privacy Policy and Terms of Service apply. The major Hollywood studios tend to shy away from the subject of class warfare because they know they can’t pull them off with a straight face. But young people in this country are increasingly animated by radical leftist ideas like “earning a livable wage” and “being able to buy a home before they die,” and at a certain point the movies will have to meet them where they live. Perhaps that point is now. How else to explain why Jeff Bezos would fund a Robin Hood-esque heist thriller that not only encourages its target demographic to commit armed robberies, but also kinda sorta teaches them how? (No one is going to confuse a David Leitch movie for “The Anarchist Cookbook.”) At a time when internet activists like Hasan Piker have come to occupy more space in the public imagination than Marvel superheroes, selling the masses on fanciful stories about the downward redistribution of wealth might be the billionaire class’ best protection against the threat of it actually happening in real life. It’s a lot more fun than paying a proportional tax rate, at least. Related Stories Casting John Malkovich in ‘Wild Horse Nine’ Required a Lifetime’s Worth of Research — Watch Matt Reeves Signs Multi-Year First-Look Film Deal with Warner Bros. Of course, the poppy and frenetic “ How to Rob a Bank ” wouldn’t dare to take aim at massive corporations that widen the wealth gap by destroying small businesses, normalizing exploitative labor practices, and accelerating worldwide environmental collapse. This is very specifically a film about how banks are bad and should be fucked with, an opinion that the founder of Amazon might actually share with the average ticket-buyer. And it’s not like the director of “ Bullet Train ” suddenly made a serious call to action that’s poised to inspire a wave of copycat robberies. Shot with all the propulsiveness of “Trainspotting” but almost none of its unbridled lust for life, Leitch’s YouTube-era fairy tale is no more dangerous to America’s power structures than “Verity” or “Project Hail Mary” (to name some of its studio’s other recent titles). Compared to the lawlessness of “ Grand Theft Auto VI ,” it might as well be the “Ocarina of Time” remake “Nintendo Switch Sports Resort.” Still, its cast is hot, its heart is in the right place, and while the Amazon Punk of it all has a tendency to make its fantasy seem more like a sale, there’s something indivisibly real and relatable to the premise of a heist movie whose characters feel like they have to steal the most basic principles of the life they were promised. Ryan (Nicolas Hoult, channeling a very effective smidgeon of the destructive intensity that made him so terrifying in “The Order”) isn’t trying to get rich or spark a revolution, he and his accomplices just want a fair shot at the same thing that previous generations have been afforded as part of the American contract: The chance to support his family, and maybe a fair shot at revenge against the people and/or system who denied him that opportunity. In most respects, that shot has never been more unfair than it is now, but the internet — which has become the most powerful system for socioeconomic oppression this side of sharecropping — has turned attention into a currency more valuable than cash, and young people are still inventing new ways to harness those riches for themselves. For Ryan, that process starts with stealing money the old-fashioned way, as he and his four-person crew film themselves knocking off every bank in Pittsburgh (their identities protected by giant animal masks). But the cash seems to be less important than the content that it buys them, as the gang’s real passion is reserved for the splashy, hi-octane YouTube tutorials that Hugo (an upbeat Rhenzy Feliz) cuts together and posts online after each job. “You know what’s more powerful than a gun?,” Ryan says. “An audience.” That’s us! We rule. What the animal brigade plans to use that audience for is a mystery for most of the movie, but the big reveal is satisfying enough so long as you’re willing to accept your hard-edged socioeconomic commentary with a side of “The Thomas Crown Affair”-flavored silliness. Slapped with titles like “Lowkey Best Heist Ever,” the videos proselytize against complacency, as Ryan — still disguised as “The Wolf,” despite the fact that Hoult’s blond dye job makes his blue eyes pop like crazy — informs the masses that the odds of earning six figures in this economy are less than half the odds of pulling off an armed robbery. Sure, pulling something off isn’t the same thing as getting away with it , but who has time to quibble when they’re being fucked to death by the one percent? And every member of Ryan’s crew has been done rather dirty. Iraq War vet Vince (an affectingly subdued Pete Davidson as the resident gun expert) has learned the hard way that “a country you fight for may not fight for you,” while Ryan shares a tragic backstory with his partner and getaway driver Emi (a wildly underused Anna Sawai) that only comes out after Mark Bianculli’s script pulls the ripcord on its propulsive first half and settles into its characters’ flimsiness during the comparatively leaden stretch that follows. We never learn anything about how the crew found each other, and unlike in the “Fast & Furious” saga, that familial energy fails to galvanize into something bigger than the sum of its parts. Still, Hoult could get the job done by channeling even a smidgeon of the destructive intensity that he brought to “The Order,” and the religious fervor he instills in Ryan’s mission is enough to keep “How to Rob a Bank” moving forward even when the film is just spinning its wheels. Or, as the case might be, when the film pivots to a parallel track that never meaningfully overlaps with the main plot. It’s hard to be mad at this movie for casting John C. Reilly as the Al Pacino in an eat the rich Gen-Z “Heat” (not when he gets to bark things like “Put some fucking pepper on it!” at his subordinates), or for pairing him with Zoë Kravitz as a grungy hacker who’s roped into the case in exchange for her freedom (and use of her glossed-over surveillance software), but the mild comedy of their mismatched vibe never compensates for how disconnected they both are from the main plot. Whatever inter-generational friction is gained — and then smoothed over — between them in a movie that makes bizarrely little attempt to weave them into Ryan’s tale. For all of its hashtag agitprop, “How to Rob a Bank” isn’t nearly high-minded enough to justify putting ideas before its plot, and it’s an enormous self-own that Kravitz never so much as interacts with the Hoult side of things. Be that as it may, Leitch leans into the movie’s digital revolution as hard as circumstances allow, and what his film sometimes lacks in detail or precision it strives to compensate for with smiling verve and some bone-crunching action (there isn’t enough physical violence for this to stack up to the rest of 87North Productions’ body of work, but it’s nice that Leitch shoehorns a few solid brawls into the mix just because he can). Not since “The Perks of Being a Wallflower” has a studio movie gotten so much out of Pittsburgh, and the overbroad political messaging of “How to Rob a Bank” is sharpened by its rich sense of place, and specifically the way its locations reflect the story’s larger collision between the old world and the new. That temporal confusion is well-served by a film that resolves as more of a fairy tale than anything else — a heist movie full of talking animals, and one that hinges on YouTube as a modern form of spellcasting. It’s all just real enough to suggest that we have the power to make it realer. Amazon MGM Studios will release “How to Rob a Bank” in theaters on Friday, November 13.",
+            "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Collider",
+            "title": "‘How to Rob a Bank’ Takes the Fun Out of Crime | Review - Collider",
+            "url": "https://collider.com/how-to-rob-a-bank-review-nicholas-hoult-david-leitch/",
+            "extract": "If there's ever been a moment to release movies about heroes who rob from the rich and give to the poor , it's now. It's not just that we're living in an era of monumental wealth inequality; it's also a time when playing by the rules has largely been framed as old-fashioned, something that will only keep you from surviving in an increasingly rigged system. It's an atmosphere that naturally lends itself to the sort of juicy philosophical questions that have fueled great outlaw films from Bonnie and Clyde to Point Break to Fight Club : who decides what makes a crime a crime, and a criminal a criminal? What are your moral obligations when you're fighting corporate forces that would happily ruin your entire life to save $100? And what happens when you eventually go too far ? How to Rob a Bank , David Leitch 's new action-comedy about a modern-day Robin Hood ( Nicholas Hoult ) who, along with his band of GoPro-toting Merry Men, knocks off banks, gives the money to charity, and then makes anti-capitalist YouTube videos about it, was obviously conceived with all that in mind. But the shallow end product shies away from any morally messy territory, giving us the most upstanding batch of bank robbers in recent memory. Too scared to place its heroes in any gray areas, How to Rob a Bank sets us up to cheer for its squeaky-clean criminals as they engage in some DIY wealth redistribution — but it's also too timid to make the FBI agents hunting the gang into villains, creating an \"Oops! All Good Guys!\" scenario with almost no tension. All of this might not matter if the film leaned hard on the action and comedy chops that have helped Leitch carve out a compelling Hollywood niche over the past decade. After getting his start producing (and co-directing) the first John Wick film, the stunt-performer-turned-filmmaker has helmed almost every kind of action picture and crafted some real standouts along the way, including Charlize Theron 's moody Cold War action thriller Atomic Blonde and Brad Pitt's hyper-stylized action-comedy Bullet Train. But despite a profusion of neon colors, fast cuts, and, y'know, bank robberies, How to Rob a Bank is surprisingly tedious. With a mix of barely-sketched characters, unengaging plotting and inert dialogue — paired with a puzzling lack of the gorgeously choreographed action scenes that Leitch is known for — How to Rob a Bank somehow takes all the fun out of crime . Ryan (Hoult) is a type of person who could only exist in 2026: a bank robber with a Machine Gun Kelly hairdo who's more concerned with his viewer count than his money. Along with his friends Vince ( Pete Davidson) and Hugo ( Rhenzy Feliz ), and his love, Emi ( Anna Sawai ), Ryan dons animal masks and robs banks all over Pittsburgh, as the leader of the \"Who's Hungry?\" gang. But the important part comes later, when the group edits together footage from their heists into YouTube videos that educate their loyal fanbase about how an economy run by uncaring corporate overlords has left average schmucks like them royally screwed , with few opportunities for advancement . . . except robbing their own banks. Of course, many people in law enforcement are not thrilled by the gang's messaging, including FBI agent John West ( John C. Reilly ), who's sympathetic to their talk about economic struggles, but thinks anarchy might be better in theory than in practice. Since the Bureau isn't equipped to track down these tech-wise millennials, he recruits Reagan Gardner ( Zoe Kravitz ), a junk food-addicted slacker/ computer science genius currently under house arrest after a program she created to track down an ex-boyfriend was used in a federal crime. West will free her if she agrees to help him track down Who's Hungry — even though Reagan, like almost everyone in this film who isn't a cop or an evil millionaire, is thoroughly enchanted by the gang's antics. A shocking mid-film pivot takes things into more serious territory, abandoning the initially irreverent tone for something more dour as the gang head towards their biggest score yet, and the FBI work overtime to stop them — a task that becomes much more complicated when the public, radicalized by Who's Hungry's videos, show up to support them. Whether you're watching dead-serious fare like The Godfather or a comedy caper like Snatch , the pleasure of crime movies lies largely in being seduced by their morally ambiguous protagonists. But How to Rob a Bank largely skips over this. Despite a few moments in which FBI agent West shouts out the value of law and order, we're largely told that Who's Hungry are on the right side — sometimes literally, as in a man-on-the-street bit where seemingly every single person in Pittsburgh is revealed to love these adorable bank robbers. If their public support and anti-capitalist rhetoric aren't enough for you, the members of the gang are also driven by incredibly tragic backstories that renders all moral debate moot: these are the heroes . But the film paints that goodness in incredibly broad strokes ; we spend minimal time with the gang's members when they're not masked up and waving around machine guns (filled with blanks, as the film emphasizes more than once), meaning they never become anything more than vague outlines of characters. Most of our knowledge of who these people are and what drives them comes via their glossy, highly produced, and thoroughly cringe-inducing YouTube videos, which instruct viewers on economic inequality talking points and the finer points of bank robbery. These videos are shown in their entirety several times throughout the film, but don't contribute much except making you wonder how exactly these college improv group-style skits gained them millions of followers. Far more fleshed out and ambiguous is Kravitz's Reagan, who has actually committed a selfish crime, and is also the most compelling character in the film. Though she's not given much to work with, Kravitz charms as Reilly's unlikely second-in-command, even if she's rehashing about three different characters she's played in the past. At certain times, it seems like Reagan's emerging mentorship with Agent West might be the film's focus — they're given time to chit-chat and idly talk about their life philosophies in a way that no member of Who's Hungry is. Reilly's West plays it surprisingly straight; he feels like a slightly odd choice to be the face of good-hearted traditional authority, but he's able to keep up as Kravitz's straight man. However, the film pivots away from Reagan and West's story midway through, with a sudden tonal shift that changes the viewing experience into something far more severe. It's not to say that an ostensible comedy can't deal in serious issues, but after this plot twist, How to Rob a Bank becomes a far more serious movie, suddenly dealing in grief and other heavy emotions that the first half didn't touch. The film's most shocking twist, however, is the way it almost entirely abandons the balletic fight choreography that Leitch is known for. A quick fight scene in a moving truck and a brief confrontation with a security guard offer some John Wick -ian thrills, and a chase involving an armored car serves as a fun mid-film centerpiece, but the action is kept to a minimum overall. Most of the gang's robberies proceed totally unimpeded, and when Who's Hungry decide to engage in some actual violence later in the film, there's little cat-and-mouse aspect to it; their enemies are dispatched quickly so we can get to the film's hurried ending that much faster. One of the most overquoted lines in crime film history is Tom Sizemore 's declaration to Robert DeNiro in Heat that \"For me, the action is the juice.\" But it's impossible to watch How to Rob a Bank and not wonder about the juice motivating Who's Hungry. Given that plenty of average Americans suffer tragedies that somehow don't transform them into media-savvy bank robbers, how exactly do a group of normal people become Point Break- style adrenaline-junkie criminals? There's an interesting film in that answer. But this one isn't it. How to Rob a Bank certainly has its heart in the right place, and is probably the biggest film since Parasite to probe the failings of modern capitalism. But its big-hearted politics alone aren't enough. In the end, How to Rob a Bank feels like actually going through all the trouble of robbing a bank, only to find out that the vault had been empty the entire time.",
+            "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Sony Pictures Releasing Australia",
+            "url": "https://www.youtube.com/watch?v=66vIgz52Dvc",
+            "extract": "Verified public, embeddable promotional trailer: HOW TO ROB A BANK - Official Trailer 2 - In Cinemas November 12, 2026",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "66vIgz52Dvc",
+        "youtubeVideoTitle": "HOW TO ROB A BANK - Official Trailer 2 - In Cinemas November 12, 2026",
+        "reviewMode": "review",
+        "score": 6.4
+      },
       "lastError": "Source HTTP 429 (en.wikipedia.org)",
-      "resumeStatus": "queued"
+      "resumeStatus": null,
+      "provider": "gemini",
+      "tokens": 14983,
+      "editorialReview": {
+        "skipped": true,
+        "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: openai, gemini, groq, openrouter): openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini run request budget exhausted | groq: groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `open"
+      },
+      "articlePath": "src/content/reviews/movie-how-to-rob-a-bank-1437511.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-how-to-rob-a-bank-1437511/"
     }
   },
   "providers": {},
@@ -10337,9 +10713,9 @@
       "tokens": 24702
     },
     "2026-12-09": {
-      "articles": 0,
-      "requests": 4,
-      "tokens": 0
+      "articles": 1,
+      "requests": 9,
+      "tokens": 14983
     }
   },
   "history": [],
