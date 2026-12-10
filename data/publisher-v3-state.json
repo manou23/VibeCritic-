@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-10T14:40:48.907Z",
+  "updatedAt": "2026-12-10T16:18:10.243Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10837,6 +10837,346 @@
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-reanimal-988099/",
       "resumeStatus": null,
       "publishedAt": "2026-12-09T21:45:08.979Z"
+    },
+    "series:270596": {
+      "key": "series:270596",
+      "type": "series",
+      "id": "270596",
+      "title": "The Murder of JonBenét Ramsey",
+      "item": {
+        "type": "series",
+        "id": "270596",
+        "name": "The Murder of JonBenét Ramsey",
+        "date": "2026-12-10",
+        "preview": false,
+        "popularity": 9.6862,
+        "source": "TMDB"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-10T16:16:04.799Z",
+      "updatedAt": "2026-12-10T16:18:10.243Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "The Murder of JonBenét Ramsey",
+        "type": "series",
+        "collectedAt": "2026-12-10T16:16:08.530Z",
+        "sourceId": "series:270596",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/270596",
+        "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/270596",
+            "extract": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+            "extract": "The Murder of JonBenét Ramsey is an American true crime drama miniseries created by Harrison Query, Tommy Wallach, and Richard LaGravenese. It stars Melissa McCarthy and Clive Owen as Patsy and John Ramsey, before and after the murder of their daughter JonBenét Ramsey. It premiered on Netflix on December 10, 2026. == Premise == The series explores the life of the Ramsey family, before and after the murder of JonBenét Ramsey. == Cast == === Main === Melissa McCarthy as Patsy Ramsey Clive Owen as John Bennett Ramsey Emily Mitchell as JonBenét Ramsey Angus K. Caldwell as Burke Ramsey Garrett Hedlund as Detective Steve Thomas Shea Whigham as District Attorney Alex Hunter Alison Pill as Detective Linda Arndt Clifton Collins Jr. as Detective Thomas Trujillo Will Patton as Lou Smit Rory Cochrane as Detective Commander John Eller Chris Bauer as Police Chief Tom Koby Owen Teague as Jeff Shapiro Margo Martindale as Nedra Paugh, Patsy’s mom Jeremy Bobb as Pete Hofstrom Jamie Ray Newman as Amelia Hunt Josh Stamberg as Reed Hunt === Guest === John Billingsley as Bill McReynolds Tzi Ma as Dr. Henry Lee == Episodes == == Production == === Development === In March 2024, it was announced MTV Entertainment...",
+            "receptionExtract": "==Reception== On the [[review aggregator]] website [[Rotten Tomatoes]], 83% of 6 critics' reviews are positive, with an average rating of 6.50/10. {{Cite Rotten Tomatoes |id=the_murder_of_jonbenet_ramsey |type=tv |season=1 |access-date=2026-12-10 |publisher_hide=y}}{{cbignore}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the series a score of 50 out of 100, based on 13 critics, indicating \"mixed or average reviews\". {{Cite Metacritic |id=the-murder-of-jonbenet-ramsey |type=tv |access-date=2026-12-10 |publisher_hide=y}}{{cbignore}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey#Reception",
+            "extract": "==Reception== On the [[review aggregator]] website [[Rotten Tomatoes]], 83% of 6 critics' reviews are positive, with an average rating of 6.50/10. {{Cite Rotten Tomatoes |id=the_murder_of_jonbenet_ramsey |type=tv |season=1 |access-date=2026-12-10 |publisher_hide=y}}{{cbignore}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the series a score of 50 out of 100, based on 13 critics, indicating \"mixed or average reviews\". {{Cite Metacritic |id=the-murder-of-jonbenet-ramsey |type=tv |access-date=2026-12-10 |publisher_hide=y}}{{cbignore}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — www.netflix.com",
+            "url": "https://www.netflix.com/title/82925778",
+            "extract": "Patsy and John Ramsey navigate grief and scrutiny after their daughter&#x27;s murder — while a flawed investigation unravels amid conflict and media frenzy. On the morning of Dec. 26, 1996, Patsy and John Ramsey wake to the horror of their daughter missing and a ransom note left inside their home. As the police begin interviewing witnesses, the media catches wind of JonBenét's murder and the investigation morphs into a painfully public story. With the investigation entering its second week, the police focus on Patsy and John as suspects. Shane gets illicit access to a vital clue. After months pass without a suspect to charge, detective Lou Smit joins the investigation and follows a new lead that advances the home-invasion theory. John and Patsy finally consent to an interrogation in April 1997. But their answers only widen the rift between Boulder police and the D.A.'s office. Under public pressure, D.A. Alex Hunter calls a grand jury as resignations reshape Boulder PD — and the Ramseys spend years reckoning with the aftermath.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt31614143. External ratings: . Awards: N/A. Box office: . Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/270596",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: child murder, miniseries, true crime, 1990s. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Collider",
+            "title": "Netflix’s ‘The Murder of JonBenét Ramsey’ Examines an Infamous Investigation From a New Perspective | Review - Collider",
+            "url": "https://collider.com/the-murder-of-jonbenet-ramsey-netflix-review/",
+            "extract": "True crime shows have been a major driver of the streaming era, exploring unusual cases that keep viewers on the edge of their seats. Series like Tiger King , The Dropout , and American Crime Story have brought in millions of viewers who follow the clues, line up the suspects, and draw their own conclusions. Now, it’s time for one of the biggest cases of the last century, as Netflix debuts its new drama The Murder of JonBenét Ramsey . With Oscar nominees Melissa McCarthy and Clive Owen in the lead roles, can this miniseries do justice to one of true crime's most infamous investigations? Netflix's miniseries is a dramatization of the killing of JonBenét Ramsey ( Emily Mitchell ), a six-year-old from Boulder, Colorado, who was reported missing on December 26 and later found dead during a search of the house. A long ransom note and evidence on the body point to a kidnapping, but the basement discovery and other evidence make her parents, wealthy businessman John Ramsey (Owen) and his wife Patsy (McCarthy), prime suspects. As media speculation builds surrounding the former child beauty pageant winner’s murderer, the Boulder police department fights to investigate the couple against the wishes of the District Attorney’s office and faces the might of the Ramseys’ legal defense. The longer the investigation continues, the more questions arise. The Murder of JonBenét Ramsey has been in development since 2024 and was originally intended for release on Paramount+ . However, Paramount+ ultimately opted not to release it, and Netflix later bought the distribution rights. The streaming giant has had previous experience telling this story, having released the 2024 documentary Cold Case: Who Killed JonBenét Ramsey . If you have any prior knowledge of the real-life case, you’ll be aware that the enduring fascination surrounding it stems partly from the crime remaining unsolved. That knowledge carries a degree of frustration , particularly during the middle of The Murder of JonBenét Ramsey 's six episodes, which focuses on the procedural aspects of the case. Fortunately, the series wields that uncertainty , metaphorically giving the viewer a badge and letting them play detective. This whodunit may not have a definitive conclusion, but it does lay the facts out for assessment. The series also discusses how press intrusion both hinders and helps the authorities. The rampant theories about the family circulated by the tabloid press are undoubtedly damaging, and yet all sides of the investigation use these outlets to generate sympathy for their cause, only heightening the circus that surrounds them. Because the case unfolded at a time before social media and relentless online coverage, The Murder of JonBenét Ramsey prompts us to question whether justice is possible when the audience is so intensely invested . Best known for her big-screen comedies, Melissa McCarthy rarely takes on dramatic roles , but on the basis of her performance in The Murder of JonBenét Ramsey , she should consider doing more of them . As Patsy Ramsey, McCarthy portrays a woman whose objectionable personality prompts you to wonder whether it makes her a murderer. A success-obsessed, pushy mom, Patsy is shown living vicariously through her child, subjecting her to the often-criticized world of child pageants, and striving to make her home life seem perfect. These flaws make her the series' most intriguing character and a central focus for viewers playing detective at home. The rest of The Murder of JonBenét Ramsey 's cast is a mixed bag . Despite having several emotional moments, Owen feels detached from the story as John Ramsey, a businessman unable to fully express his grief or anger over what is happening (the actor’s English accent also slips through several times). Alison Pill is solid as Detective Linda Arndt, one of the first officers on scene and someone who struggles to separate her emotions from the case. The series' standout, however, is Garrett Hedlund as Detective Steve Thomas, the man who passionately believes the Ramseys are murderers and fights tooth and nail against the bureaucracy. He’s ably supported by Shea Whigham as District Attorney Alex Hunter and Chris Bauer as Police Chief Tom Koby, two men at opposite ends of the same case finding themselves wrapped up in red tape. During a tense exchange in The Murder of JonBenét Ramsey ’s final episode, Clive Owen’s John Ramsey asks intrepid journalist John Shapiro ( Owen Teague ) , “Do you really think you know what happened?” to which the writer replies: “Everybody thinks they know.” Therein lies the most interesting part of the miniseries – not the case itself, but what people take from it . McCarthy and Owen’s performances leave enough ambiguity for those who suspect the parents to latch on to, while passionate defenses by the likes of veteran detective Lou Smit (a Columbo-like Will Patton ) also get plenty of screen time. All the theories about their guilt or innocence are laid out, sometimes with re-enactments, and by the end, it’s up to your gut instinct whether the family got away with murder or became collateral damage of poor police work. This approach takes The Murder of JonBenét Ramsey out of the realm of soap opera and gives it slightly more substance . Yes, there are moments when you’re invited to interpret a mysterious stare, an unclear story, or a piece of evidence as a sign of guilt, but there are also adequate reminders that these are human beings who have potentially been put through hell by public scrutiny. The Murder of JonBenét Ramsey is a gripping but occasionally frustrating dramatization of one of the great unsolved crimes in American history. It may not sway your opinion one way or the other, but its ability to pit your curiosity against your empathy ensures you’ll have a lively discussion afterward. Following the murder of six-year-old JonBen&eacute;t Ramsey in Boulder, Colorado, in 1996, her parents, John and Patsy Ramsey, find themselves at the center of a criminal investigation and a national media frenzy. Told through multiple perspectives, the true-crime limited series dramatizes the investigation, the family's struggle with grief and public scrutiny, and the conflicting accounts surrounding the unsolved case.",
+            "publishedAt": "Thu, 10 Dec 2026 08:01:13 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "Melissa McCarthy & Clive Owen Shine In Netflix’s Mostly Unnecessary JonBenét Ramsey Series | Review - ScreenRant",
+            "url": "https://screenrant.com/the-murder-of-jonbenet-ramsey-netflix-review/",
+            "extract": "Cher Thompson is a Senior Staff Writer at Screen Rant, where she covers everything from explosive reality TV moments to cast interviews about the twists and turns of scripted dramas. With a background in creative writing, marketing, and teaching, Cher knows how to spot both the storytelling genius and the guilty pleasures in pop culture. Her work blends wit with insight, making readers feel like they’re chatting with a friend who just happens to know way too much about TV. Few true crime cases have captivated public attention like the tragedy of JonBenét Ramsey, and while Netflix's new miniseries, The Murder of JonBenét Ramsey , starring Melissa McCarthy and Clive Owen as JonBenét's grief-stricken-yet-suspicious parents, Patsy and John, walks through the case from several angles, it doesn't bring anything new to the table. The series dramatizes the events of JonBenét's murder and explores the lives of the Ramsey family as well as the investigation and subsequent media frenzy that ensued. Emily Mitchell plays JonBenét, a vibrant, sweet girl who doesn't get the chance to grow up, in a haunting miniseries. With McCarthy and Owen taking on the complicated Ramseys, the series also features Alison Pill, Garrett Hedlund, and Shea Whigham as Boulder, Colorado, law enforcement, along with an ensemble that brings the case to life. In the 30 years since JonBenét's murder, with no one ever having been convicted of the crime, there's been a near-constant stream of speculation both based on the case itself and the more inflammatory reads of the case from the general public. From TV specials, books, podcasts, and even another Netflix investigation in 2024's Cold Case: Who Killed JonBenét Ramsey , the buzz around JonBenét's murder has never quieted down. [Its] lack of decisiveness causes the miniseries to feel more like an unnecessary look at a public tragedy than a true re-examination of a cultural event. Despite how the Netflix series breaks down the case with each perspective represented well, the series revisits the tragedy without passing any major judgment on what took place. Unfortunately, that lack of decisiveness causes the miniseries to feel more like an unnecessary look at a public tragedy than a true re-examination of a cultural event. The strongest part of The Murder of JonBenét Ramsey , far and away, is the ensemble cast of the series, who are all able to embody their characters in ways that feel gut-wrenchingly authentic. McCarthy and Owen, who play Patsy and John Ramsey with care and intensity , are easy to watch as the focal point of the series. McCarthy, specifically, is able to step into the complex shoes of Patsy with a grace and command that allow the well-known actor to slip away, leaving the woman who does it all, whether her family wants it or not, in her place. Owen, who plays John with a quiet intensity that's always just about to bubble over in the background, is a great complement to McCarthy's Patsy, especially as the series documents the couple's difficult life after losing their daughter. Standout performances from Alison Pill, who plays Boulder Police Department detective Linda Arndt with an intricate intensity, and Garrett Hedlund, who plays detective Steve Thomas, bring together the investigative side of the story, which often struggles to pick a lane. While the complexities of the investigation are given their due, the number of moving parts often makes it difficult to stay clear on what the series is trying to convey through the noise of the case. National treasure Margo Martindale , who plays Patsy's intense mother Nedra Paugh in a guest-starring role, is a quiet force on the Ramsey side of the story. Each member of the ensemble cast on the family's side of the story allowed for a dark sense of humanity to thread through the Ramseys, which both created a richer story but left a consistently hazy sense of confusion around it. One of the most confounding aspects of the Netflix miniseries was that the story was consistently unclear, and intentionally so. The Murder of JonBenét Ramsey is meant to push its viewers to look at the case from several different angles. The investigation itself spread out over multiple theories, some with the Ramsey family at the core and others with an outsider having committed the murder. The Netflix series explains all of these theories in detail and ensures that viewers have the same information that investigators did, but rather than focusing on the case itself in many moments, the series zeroes in on its characters. The show doesn't point fingers, but it also refuses to have a point of view on the crime that provides any clarity as to why this series is being made in the first place. While this is, more or less, a better avenue than dredging up an unsolved case that will likely remain unsolved for good, each of the characters at play here is looking for an answer that the series never actually provides. With unfulfilled desires all around, The Murder of JonBenét Ramsey tries to tap into the nuance of each of its characters' perspectives on the case. From Patsy, John, and even JonBenét's brother, Burke Ramsey (Angus K. Caldwell), who are looking for answers about how their lives were so quickly turned upside down, to the investigative team, who are looking to figure out the truth of what happened, no one actually gets what they want. Despite this being the reality of the situation, it makes for a tough watch. The Murder of JonBenét Ramsey purposefully tries to drill into the mindsets of these characters, but it's a struggle to move past the desire for answers and go deeper into what they're thinking or feeling when the case and its national media buzz are hanging overhead. The show doesn't point fingers, but it also refuses to have a point of view on the crime that provides any clarity as to why this series is being made in the first place. With stunning performances and blurry motivation, The Murder of JonBenét Ramsey feels intentionally unbalanced as its episodes continue, which makes it tough to root for. The Ramsey family, at times, feel like they're more or less being tortured with media attention and questions about their daughter's murder, and in other moments feel undeniably guilty. While this is likely intentional, it isn't something that the public consciousness hasn't already felt for thirty years. JonBenét's murder, which remains unsolved to this day, has always felt like something that's just out of reach – whether that be because of the botched investigation, the intensity of the media, or the family at its core. That feeling of the crime's resolution being just out of grasp weaves its way through the series, and while it does embody the major beats of the story as a whole, it doesn't bring anything new to light to add to the conversation. Instead, it bends the nostalgia factor with pre-episode newsreels about the trends of the time like the Spice Girls, then presents the intricacies of the case and the family with a smoothed-over quality, allowing the public to once again make their own judgments. Whether viewers have always had their theories or are making new ones as the series continues, the show goes against its own central thesis of considering all sides. During a later episode, The Murder of JonBenét Ramsey finally features Owen's character speaking out against the slant of the press, condemning the media for what it's done to his family. In a way that shouldn't be lost on viewers, the Netflix series feels like it's admonishing itself for its own existence, which seems to be predicated on presenting the cultural phenomenon without anything new to add to the larger understanding of what happened to JonBenét herself. All episodes of T he Murder of JonBenét Ramsey are now streaming on Netflix.",
+            "publishedAt": "Thu, 10 Dec 2026 08:01:20 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Netflix",
+            "url": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
+            "extract": "Verified public, embeddable promotional trailer: The Murder of JonBenét Ramsey | Official Trailer | Netflix",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 2,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 873,
+          "candidatesFound": 48,
+          "articlesFetched": 3,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 8,
+            "untrustedFinalUrl": 7,
+            "shortOrEmptyArticle": 10,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 12,
+            "resolutionFailed": 20,
+            "finalHosts": [
+              "hollywoodreporter.com",
+              "variety.com",
+              "indiewire.com",
+              "collider.com",
+              "screenrant.com"
+            ]
+          },
+          "independentReviewCount": 2,
+          "distinctReviewPublishers": [
+            "collider.com",
+            "screenrant.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "3cSNBmJxHhg",
+        "youtubeVideoTitle": "The Murder of JonBenét Ramsey | Official Trailer | Netflix",
+        "youtubeChannel": "Netflix",
+        "homepage": "https://www.netflix.com/title/82925778",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "child murder",
+          "miniseries",
+          "true crime",
+          "1990s"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 270596,
+          "imdb_id": "tt31614143",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 454159,
+          "tvrage_id": null,
+          "wikidata_id": "Q134437778",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-10",
+        "genres": [
+          "Drama",
+          "Crime"
+        ],
+        "platforms": [],
+        "cast": [
+          "Melissa McCarthy",
+          "Clive Owen",
+          "Emily Mitchell",
+          "Garrett Hedlund",
+          "Alison Pill",
+          "Shea Whigham",
+          "Owen Teague",
+          "Clifton Collins Jr.",
+          "Angus K. Caldwell",
+          "Jaime Ray Newman"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "101 Studios"
+        ],
+        "networks": [
+          "Netflix"
+        ],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": 1,
+        "episodes": 8,
+        "status": "Returning Series",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 10,
+        "ratingScale": 10,
+        "votes": 1,
+        "poster": "https://image.tmdb.org/t/p/w780/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": {
+        "headline": "مراجعة نقدية لمسلسل The Murder of JonBenét Ramsey: دراما جريمة واقعية تعتمد على التمثيل وتفتقر للتجديد",
+        "summary": "يعيد مسلسل الجريمة الواقعية الدرامي \"The Murder of JonBenét Ramsey\" المعروض على منصة نيتفليكس (Netflix) تسليط الضوء على واحدة من أكثر قضايا القتل غموضاً وجدلاً في التاريخ الأمريكي الحديث. يستعرض المسلسل المكون من ثماني حلقات حادثة مقتل الطفلة \"جونبينيه رمزي\" ذات الستة أعوام في ديسمبر 1996 بولاية كولورادو، متتبعاً الصدمة التي لحقت بوالديها باتسي (ميليسا مكارثي) وجون (كلايف أواين)، إلى جانب التحقيق الشرطي المليء بالفجوات والتغطية الإعلامية الشرسة التي حوّلت العائلة إلى متهمين رئيسيين. بناءً على بيانات TMDB ومراجعات النقاد المستقلين، يقدم المسلسل معالجة درامية كلاسيكية تعتمد على أداء تمثيلي قوي من طاقم البطولة، لكنه يواجه انتقادات نقدية تركز على افتقاره للرؤية الجديدة أو كشف أدلة مبتكرة.",
+        "scores": {
+          "story": 6.5,
+          "visuals": 7,
+          "sound": 6.5,
+          "pacing": 6
+        },
+        "pros": [
+          "أداء تمثيلي قوي ومتزن من النجمين ميليسا مكارثي وكلايف أواين في تجسيد شخصيتي الوالدين.",
+          "إعادة بناء دقيقة للأحداث التاريخية وسياق التحقيقات والتغطية الإعلامية المكثفة عام 1996.",
+          "طاقم تمثيلي مساند متميز يضم غاريت هيدلوند وشيا ويغام وأليسون بيل.",
+          "استعراض القضية من زوايا متعددة ترصد التعثر الشرطي والصراع بين الادعاء العام والمحققين."
+        ],
+        "cons": [
+          "اعتماد النص على إعادة سرد القضايا المعروفة دون تقديم أي معطيات أو زوايا تحليلية جديدة (بحسب ScreenRant).",
+          "التباين في التقييمات النقدية حيث سجل العمل معدل 50/100 على Metacritic مما يعكس رتابة المعالجة.",
+          "تباطؤ الإيقاع في بعض الحلقات نتيجة التكرار في تناول التكهنات الإعلامية ومراحل التحقيق الميداني."
+        ],
+        "body": "### مقدمة وسياق\nتستمر منصة نيتفليكس (Netflix) في استغلال الشغف الجماهيري المتزايد بأعمال الجريمة الواقعية من خلال إنتاج السلسلة القصيرة \"The Murder of JonBenét Ramsey\"، وهي من إبتكار هاريسون كويري وتومي والاك وريتشارد لاغرافينيز. وفقاً لبيانات موقع TMDB والسجلات التوثيقية، يتناول المسلسل قضية مقتل طفلة مسابقات التجميل \"جونبينيه رمزي\" في بولدر بولاية كولورادو عام 1996. وكما أشار موقع Collider في مراجعته، تأتي هذه السلسلة لتنضم إلى قائمة الأعمال الدرامية المستوحاة من قضايا شهيرة مثل \"The Dropout\" و\"American Crime Story\"، محاولةً سبر أغوار قضية لم تُحسم ألغازها رسمياً حتى اليوم.\n\n### ما الذي يقدمه العمل؟\nوفقاً للبيانات الرسمية للمسلسل وتفاصيل القصة المعلنة، تبدأ الأحداث في صباح 26 ديسمبر 1996، عندما يستيقظ الزوجان جون رمزي (كلايف أواين) وباتسي رمزي (ميليسا مكارثي) ليجدا رسالة طلب فدية طويلة داخل المنزل واختفاء ابنتهما الصغيرة. سرعان ما تتطور الأحداث بعد العثور على جثة الطفلة في قبو المنزل، لتتحول القضية إلى سيرك إعلامي وتحقيق شرطي محفوف بالأخطاء والتخبط القضايا. يركز العمل على متابعة التحقيقات التي أجراها المحقق ستيف توماس (غاريت هيدلوند) والمدعي العام أليكس هانتر (شيا ويغام)، والضغط الهائل الذي تعرضت له العائلة بعد توجيه أصابع الاتهام النيابية والإعلامية نحو الوالدين.\n\n### عناصر التميز\nيتفق النقاد على أن نقطة القوة الرئيسية في المسلسل تكمن في الاختيارات التمثيلية للبطولة؛ إذ يقدّم كل من ميليسا مكارثي وكلايف أواين، وكلاهما ترشح لجوائز الأوسكار سابقاً، تجسيداً عاطفياً يعكس مشاعر الحزن والارتباك تحت مجهر الرأي العام. كما ينوه موقع Collider بالأداء المتقن لطاقم الممثلين المساند في نقل مناخ التحقيقات وتوتر المؤسسات الأمنية والقضائية في تلك الفترة. من الناحية الإنتاجية والبصرية، تعتمد السلسلة على واقعية الحقبة الزمنية والتصوير الدرامي المباشر الذي يخدم البناء التوثيقي للأحداث.\n\n### ملاحظات النقاد ونقاط الخلاف\nرغم طاقم التمثيل القوي، أظهرت المؤشرات النقدية تبايناً واضحاً؛ فحسب قسم الاستقبال النقدي على ويكيبيديا (Wikipedia) والمحدث في ديسمبر 2026، حقق المسلسل نسبة قبول بلغت 83% على موقع Rotten Tomatoes بناءً على 6 مراجعات بمعدل تقييم 6.50/10، في حين منح موقع Metacritic السلسلة درجة 50 من 100 استناداً إلى 13 مراجعة نقدية، مما يدل على انطباعات متضاربة إلى متوسطة. وفي مراجعتها المستقلة لحساب موقع ScreenRant، أوضحت الناقدة شير ثومبسون أن المسلسل، رغم مروره على أبعاد القضية من زوايا متعددة، \"لا يقدم أي جديد على الطاولة\" ولا يضيف عمقاً استكشافياً يتجاوز ما هو معروف شعبياً وإعلامياً عن Tragedy JonBenét.\n\n### لمن يناسب؟\nيناسب المسلسل عشاق الدراما التلفزيونية المأخوذة عن جرائم حقيقية، والجمهور المهتم بمتابعة الأداء التمثيلي للثنائي مكارثي وأواين. كما يخدم المتابعين الذين لم يعايشوا التغطية الإعلامية للقضية في التسعينيات ويرغبون في السرد التوثيقي الدرامي لملابساتها.\n\n### هل يستحق وقتك؟\nإذا كنت تبحث عن دراما جريمة مشغولة بإتقان تمثيلي وتود الاطلاع على خط زمني منتظم للقضية، فإن العمل يقدم تجربة مشاهدة مقبولة؛ لكن إذا كنت تتوقع اكتشاف حقائق جديدة أو تقديم تحليل جنائي غير مسبوق، فقد تشعر بالإحباط تماشياً مع الطرح النقدي لموقع ScreenRant.",
+        "verdict": "يمثل مسلسل \"The Murder of JonBenét Ramsey\" مراجعة درامية منضبطة وإعادة تجسيد توثيقية لأحداث قضية جنائية هزت الرأي العام العالمي، معتمدة بالكامل على القيمة التمثيلية للثنائي ميليسا مكارثي وكلايف أواين. ومع ذلك، وكما أشارت مراجعة موقع ScreenRant ودرجة 6.5/100 على موقع Metacritic، فإن السلسلة لا تقدم معطيات جديدة أو تحليلاً عميقاً يضيف قيمة حقيقية لمن هم على دراية سابقة بالواقعة. يُوصى بالمسلسل بشكل أساسي لمتابعي دراما الجريمة الواقعية الذين يفضلون الأعمال القائمة على أداء الممثلين والتحقيقات القضائية والمعالجة التلفزيونية الجادة. أما السبب الرئيسي الذي قد يدفعك لتجاوزه، فهو التكرار وافتقار النص لإضافات تحليلية تتجاوز ما هو معروف بالفعل للجمهور، مما يجعل متابعته خياراً غير ضروري لغير المهتمين بتفاصيل القضية التقليدية.",
+        "title": "The Murder of JonBenét Ramsey",
+        "type": "series",
+        "sourceId": "series:270596",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/270596",
+        "sourceRating": 10,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 1,
+        "sourceRatingCheckedAt": "2026-12-10T16:16:08.530Z",
+        "externalRatings": [],
+        "externalAwards": "N/A",
+        "externalBoxOffice": "",
+        "externalContentRating": "N/A",
+        "externalRatingsSource": "",
+        "externalRatingsCheckedAt": null,
+        "audienceScore": 10,
+        "releaseDate": "2026-12-10",
+        "poster": "https://image.tmdb.org/t/p/w780/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+        "genres": [
+          "Drama",
+          "Crime"
+        ],
+        "platforms": [],
+        "cast": [
+          "Melissa McCarthy",
+          "Clive Owen",
+          "Emily Mitchell",
+          "Garrett Hedlund",
+          "Alison Pill",
+          "Shea Whigham",
+          "Owen Teague",
+          "Clifton Collins Jr.",
+          "Angus K. Caldwell",
+          "Jaime Ray Newman"
+        ],
+        "crew": [],
+        "tags": [
+          "Drama",
+          "Crime"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/270596",
+            "extract": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+            "extract": "The Murder of JonBenét Ramsey is an American true crime drama miniseries created by Harrison Query, Tommy Wallach, and Richard LaGravenese. It stars Melissa McCarthy and Clive Owen as Patsy and John Ramsey, before and after the murder of their daughter JonBenét Ramsey. It premiered on Netflix on December 10, 2026. == Premise == The series explores the life of the Ramsey family, before and after the murder of JonBenét Ramsey. == Cast == === Main === Melissa McCarthy as Patsy Ramsey Clive Owen as John Bennett Ramsey Emily Mitchell as JonBenét Ramsey Angus K. Caldwell as Burke Ramsey Garrett Hedlund as Detective Steve Thomas Shea Whigham as District Attorney Alex Hunter Alison Pill as Detective Linda Arndt Clifton Collins Jr. as Detective Thomas Trujillo Will Patton as Lou Smit Rory Cochrane as Detective Commander John Eller Chris Bauer as Police Chief Tom Koby Owen Teague as Jeff Shapiro Margo Martindale as Nedra Paugh, Patsy’s mom Jeremy Bobb as Pete Hofstrom Jamie Ray Newman as Amelia Hunt Josh Stamberg as Reed Hunt === Guest === John Billingsley as Bill McReynolds Tzi Ma as Dr. Henry Lee == Episodes == == Production == === Development === In March 2024, it was announced MTV Entertainment...",
+            "receptionExtract": "==Reception== On the [[review aggregator]] website [[Rotten Tomatoes]], 83% of 6 critics' reviews are positive, with an average rating of 6.50/10. {{Cite Rotten Tomatoes |id=the_murder_of_jonbenet_ramsey |type=tv |season=1 |access-date=2026-12-10 |publisher_hide=y}}{{cbignore}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the series a score of 50 out of 100, based on 13 critics, indicating \"mixed or average reviews\". {{Cite Metacritic |id=the-murder-of-jonbenet-ramsey |type=tv |access-date=2026-12-10 |publisher_hide=y}}{{cbignore}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey#Reception",
+            "extract": "==Reception== On the [[review aggregator]] website [[Rotten Tomatoes]], 83% of 6 critics' reviews are positive, with an average rating of 6.50/10. {{Cite Rotten Tomatoes |id=the_murder_of_jonbenet_ramsey |type=tv |season=1 |access-date=2026-12-10 |publisher_hide=y}}{{cbignore}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the series a score of 50 out of 100, based on 13 critics, indicating \"mixed or average reviews\". {{Cite Metacritic |id=the-murder-of-jonbenet-ramsey |type=tv |access-date=2026-12-10 |publisher_hide=y}}{{cbignore}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — www.netflix.com",
+            "url": "https://www.netflix.com/title/82925778",
+            "extract": "Patsy and John Ramsey navigate grief and scrutiny after their daughter&#x27;s murder — while a flawed investigation unravels amid conflict and media frenzy. On the morning of Dec. 26, 1996, Patsy and John Ramsey wake to the horror of their daughter missing and a ransom note left inside their home. As the police begin interviewing witnesses, the media catches wind of JonBenét's murder and the investigation morphs into a painfully public story. With the investigation entering its second week, the police focus on Patsy and John as suspects. Shane gets illicit access to a vital clue. After months pass without a suspect to charge, detective Lou Smit joins the investigation and follows a new lead that advances the home-invasion theory. John and Patsy finally consent to an interrogation in April 1997. But their answers only widen the rift between Boulder police and the D.A.'s office. Under public pressure, D.A. Alex Hunter calls a grand jury as resignations reshape Boulder PD — and the Ramseys spend years reckoning with the aftermath.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt31614143. External ratings: . Awards: N/A. Box office: . Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/270596",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: child murder, miniseries, true crime, 1990s. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Collider",
+            "title": "Netflix’s ‘The Murder of JonBenét Ramsey’ Examines an Infamous Investigation From a New Perspective | Review - Collider",
+            "url": "https://collider.com/the-murder-of-jonbenet-ramsey-netflix-review/",
+            "extract": "True crime shows have been a major driver of the streaming era, exploring unusual cases that keep viewers on the edge of their seats. Series like Tiger King , The Dropout , and American Crime Story have brought in millions of viewers who follow the clues, line up the suspects, and draw their own conclusions. Now, it’s time for one of the biggest cases of the last century, as Netflix debuts its new drama The Murder of JonBenét Ramsey . With Oscar nominees Melissa McCarthy and Clive Owen in the lead roles, can this miniseries do justice to one of true crime's most infamous investigations? Netflix's miniseries is a dramatization of the killing of JonBenét Ramsey ( Emily Mitchell ), a six-year-old from Boulder, Colorado, who was reported missing on December 26 and later found dead during a search of the house. A long ransom note and evidence on the body point to a kidnapping, but the basement discovery and other evidence make her parents, wealthy businessman John Ramsey (Owen) and his wife Patsy (McCarthy), prime suspects. As media speculation builds surrounding the former child beauty pageant winner’s murderer, the Boulder police department fights to investigate the couple against the wishes of the District Attorney’s office and faces the might of the Ramseys’ legal defense. The longer the investigation continues, the more questions arise. The Murder of JonBenét Ramsey has been in development since 2024 and was originally intended for release on Paramount+ . However, Paramount+ ultimately opted not to release it, and Netflix later bought the distribution rights. The streaming giant has had previous experience telling this story, having released the 2024 documentary Cold Case: Who Killed JonBenét Ramsey . If you have any prior knowledge of the real-life case, you’ll be aware that the enduring fascination surrounding it stems partly from the crime remaining unsolved. That knowledge carries a degree of frustration , particularly during the middle of The Murder of JonBenét Ramsey 's six episodes, which focuses on the procedural aspects of the case. Fortunately, the series wields that uncertainty , metaphorically giving the viewer a badge and letting them play detective. This whodunit may not have a definitive conclusion, but it does lay the facts out for assessment. The series also discusses how press intrusion both hinders and helps the authorities. The rampant theories about the family circulated by the tabloid press are undoubtedly damaging, and yet all sides of the investigation use these outlets to generate sympathy for their cause, only heightening the circus that surrounds them. Because the case unfolded at a time before social media and relentless online coverage, The Murder of JonBenét Ramsey prompts us to question whether justice is possible when the audience is so intensely invested . Best known for her big-screen comedies, Melissa McCarthy rarely takes on dramatic roles , but on the basis of her performance in The Murder of JonBenét Ramsey , she should consider doing more of them . As Patsy Ramsey, McCarthy portrays a woman whose objectionable personality prompts you to wonder whether it makes her a murderer. A success-obsessed, pushy mom, Patsy is shown living vicariously through her child, subjecting her to the often-criticized world of child pageants, and striving to make her home life seem perfect. These flaws make her the series' most intriguing character and a central focus for viewers playing detective at home. The rest of The Murder of JonBenét Ramsey 's cast is a mixed bag . Despite having several emotional moments, Owen feels detached from the story as John Ramsey, a businessman unable to fully express his grief or anger over what is happening (the actor’s English accent also slips through several times). Alison Pill is solid as Detective Linda Arndt, one of the first officers on scene and someone who struggles to separate her emotions from the case. The series' standout, however, is Garrett Hedlund as Detective Steve Thomas, the man who passionately believes the Ramseys are murderers and fights tooth and nail against the bureaucracy. He’s ably supported by Shea Whigham as District Attorney Alex Hunter and Chris Bauer as Police Chief Tom Koby, two men at opposite ends of the same case finding themselves wrapped up in red tape. During a tense exchange in The Murder of JonBenét Ramsey ’s final episode, Clive Owen’s John Ramsey asks intrepid journalist John Shapiro ( Owen Teague ) , “Do you really think you know what happened?” to which the writer replies: “Everybody thinks they know.” Therein lies the most interesting part of the miniseries – not the case itself, but what people take from it . McCarthy and Owen’s performances leave enough ambiguity for those who suspect the parents to latch on to, while passionate defenses by the likes of veteran detective Lou Smit (a Columbo-like Will Patton ) also get plenty of screen time. All the theories about their guilt or innocence are laid out, sometimes with re-enactments, and by the end, it’s up to your gut instinct whether the family got away with murder or became collateral damage of poor police work. This approach takes The Murder of JonBenét Ramsey out of the realm of soap opera and gives it slightly more substance . Yes, there are moments when you’re invited to interpret a mysterious stare, an unclear story, or a piece of evidence as a sign of guilt, but there are also adequate reminders that these are human beings who have potentially been put through hell by public scrutiny. The Murder of JonBenét Ramsey is a gripping but occasionally frustrating dramatization of one of the great unsolved crimes in American history. It may not sway your opinion one way or the other, but its ability to pit your curiosity against your empathy ensures you’ll have a lively discussion afterward. Following the murder of six-year-old JonBen&eacute;t Ramsey in Boulder, Colorado, in 1996, her parents, John and Patsy Ramsey, find themselves at the center of a criminal investigation and a national media frenzy. Told through multiple perspectives, the true-crime limited series dramatizes the investigation, the family's struggle with grief and public scrutiny, and the conflicting accounts surrounding the unsolved case.",
+            "publishedAt": "Thu, 10 Dec 2026 08:01:13 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "Melissa McCarthy & Clive Owen Shine In Netflix’s Mostly Unnecessary JonBenét Ramsey Series | Review - ScreenRant",
+            "url": "https://screenrant.com/the-murder-of-jonbenet-ramsey-netflix-review/",
+            "extract": "Cher Thompson is a Senior Staff Writer at Screen Rant, where she covers everything from explosive reality TV moments to cast interviews about the twists and turns of scripted dramas. With a background in creative writing, marketing, and teaching, Cher knows how to spot both the storytelling genius and the guilty pleasures in pop culture. Her work blends wit with insight, making readers feel like they’re chatting with a friend who just happens to know way too much about TV. Few true crime cases have captivated public attention like the tragedy of JonBenét Ramsey, and while Netflix's new miniseries, The Murder of JonBenét Ramsey , starring Melissa McCarthy and Clive Owen as JonBenét's grief-stricken-yet-suspicious parents, Patsy and John, walks through the case from several angles, it doesn't bring anything new to the table. The series dramatizes the events of JonBenét's murder and explores the lives of the Ramsey family as well as the investigation and subsequent media frenzy that ensued. Emily Mitchell plays JonBenét, a vibrant, sweet girl who doesn't get the chance to grow up, in a haunting miniseries. With McCarthy and Owen taking on the complicated Ramseys, the series also features Alison Pill, Garrett Hedlund, and Shea Whigham as Boulder, Colorado, law enforcement, along with an ensemble that brings the case to life. In the 30 years since JonBenét's murder, with no one ever having been convicted of the crime, there's been a near-constant stream of speculation both based on the case itself and the more inflammatory reads of the case from the general public. From TV specials, books, podcasts, and even another Netflix investigation in 2024's Cold Case: Who Killed JonBenét Ramsey , the buzz around JonBenét's murder has never quieted down. [Its] lack of decisiveness causes the miniseries to feel more like an unnecessary look at a public tragedy than a true re-examination of a cultural event. Despite how the Netflix series breaks down the case with each perspective represented well, the series revisits the tragedy without passing any major judgment on what took place. Unfortunately, that lack of decisiveness causes the miniseries to feel more like an unnecessary look at a public tragedy than a true re-examination of a cultural event. The strongest part of The Murder of JonBenét Ramsey , far and away, is the ensemble cast of the series, who are all able to embody their characters in ways that feel gut-wrenchingly authentic. McCarthy and Owen, who play Patsy and John Ramsey with care and intensity , are easy to watch as the focal point of the series. McCarthy, specifically, is able to step into the complex shoes of Patsy with a grace and command that allow the well-known actor to slip away, leaving the woman who does it all, whether her family wants it or not, in her place. Owen, who plays John with a quiet intensity that's always just about to bubble over in the background, is a great complement to McCarthy's Patsy, especially as the series documents the couple's difficult life after losing their daughter. Standout performances from Alison Pill, who plays Boulder Police Department detective Linda Arndt with an intricate intensity, and Garrett Hedlund, who plays detective Steve Thomas, bring together the investigative side of the story, which often struggles to pick a lane. While the complexities of the investigation are given their due, the number of moving parts often makes it difficult to stay clear on what the series is trying to convey through the noise of the case. National treasure Margo Martindale , who plays Patsy's intense mother Nedra Paugh in a guest-starring role, is a quiet force on the Ramsey side of the story. Each member of the ensemble cast on the family's side of the story allowed for a dark sense of humanity to thread through the Ramseys, which both created a richer story but left a consistently hazy sense of confusion around it. One of the most confounding aspects of the Netflix miniseries was that the story was consistently unclear, and intentionally so. The Murder of JonBenét Ramsey is meant to push its viewers to look at the case from several different angles. The investigation itself spread out over multiple theories, some with the Ramsey family at the core and others with an outsider having committed the murder. The Netflix series explains all of these theories in detail and ensures that viewers have the same information that investigators did, but rather than focusing on the case itself in many moments, the series zeroes in on its characters. The show doesn't point fingers, but it also refuses to have a point of view on the crime that provides any clarity as to why this series is being made in the first place. While this is, more or less, a better avenue than dredging up an unsolved case that will likely remain unsolved for good, each of the characters at play here is looking for an answer that the series never actually provides. With unfulfilled desires all around, The Murder of JonBenét Ramsey tries to tap into the nuance of each of its characters' perspectives on the case. From Patsy, John, and even JonBenét's brother, Burke Ramsey (Angus K. Caldwell), who are looking for answers about how their lives were so quickly turned upside down, to the investigative team, who are looking to figure out the truth of what happened, no one actually gets what they want. Despite this being the reality of the situation, it makes for a tough watch. The Murder of JonBenét Ramsey purposefully tries to drill into the mindsets of these characters, but it's a struggle to move past the desire for answers and go deeper into what they're thinking or feeling when the case and its national media buzz are hanging overhead. The show doesn't point fingers, but it also refuses to have a point of view on the crime that provides any clarity as to why this series is being made in the first place. With stunning performances and blurry motivation, The Murder of JonBenét Ramsey feels intentionally unbalanced as its episodes continue, which makes it tough to root for. The Ramsey family, at times, feel like they're more or less being tortured with media attention and questions about their daughter's murder, and in other moments feel undeniably guilty. While this is likely intentional, it isn't something that the public consciousness hasn't already felt for thirty years. JonBenét's murder, which remains unsolved to this day, has always felt like something that's just out of reach – whether that be because of the botched investigation, the intensity of the media, or the family at its core. That feeling of the crime's resolution being just out of grasp weaves its way through the series, and while it does embody the major beats of the story as a whole, it doesn't bring anything new to light to add to the conversation. Instead, it bends the nostalgia factor with pre-episode newsreels about the trends of the time like the Spice Girls, then presents the intricacies of the case and the family with a smoothed-over quality, allowing the public to once again make their own judgments. Whether viewers have always had their theories or are making new ones as the series continues, the show goes against its own central thesis of considering all sides. During a later episode, The Murder of JonBenét Ramsey finally features Owen's character speaking out against the slant of the press, condemning the media for what it's done to his family. In a way that shouldn't be lost on viewers, the Netflix series feels like it's admonishing itself for its own existence, which seems to be predicated on presenting the cultural phenomenon without anything new to add to the larger understanding of what happened to JonBenét herself. All episodes of T he Murder of JonBenét Ramsey are now streaming on Netflix.",
+            "publishedAt": "Thu, 10 Dec 2026 08:01:20 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Netflix",
+            "url": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
+            "extract": "Verified public, embeddable promotional trailer: The Murder of JonBenét Ramsey | Official Trailer | Netflix",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "3cSNBmJxHhg",
+        "youtubeVideoTitle": "The Murder of JonBenét Ramsey | Official Trailer | Netflix",
+        "reviewMode": "review",
+        "score": 6.5
+      },
+      "lastError": null,
+      "provider": "gemini",
+      "tokens": 6802,
+      "editorialReview": {
+        "skipped": true,
+        "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: openai, gemini, groq, openrouter): openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini run request budget exhausted | groq: groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `open"
+      },
+      "articlePath": "src/content/reviews/series-the-murder-of-jonbene-t-ramsey-270596.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/series-the-murder-of-jonbene-t-ramsey-270596/"
     }
   },
   "providers": {},
@@ -10947,9 +11287,9 @@
       "tokens": 49082
     },
     "2026-12-10": {
-      "articles": 0,
-      "requests": 9,
-      "tokens": 0
+      "articles": 1,
+      "requests": 14,
+      "tokens": 6802
     }
   },
   "history": [],
