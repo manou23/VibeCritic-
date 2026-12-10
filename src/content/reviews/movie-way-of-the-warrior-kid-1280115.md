@@ -10,6 +10,10 @@ verdict: "أفضل ما في الفيلم هو رسالته التي تفرق ب
 reviewVersion: 8
 reviewMode: "review"
 score: 5.2
+storyScore: 4.8
+visualsScore: 5.5
+soundScore: 5.2
+pacingScore: 5.3
 criticApproval: 33
 criticReviewCount: 24
 audienceApproval: 83
