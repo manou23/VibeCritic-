@@ -1428,3 +1428,36 @@ img{max-width:100%}
 @media(prefers-reduced-motion:reduce){
   .article-poster{transition:none}
 }
+
+
+/* VibeCritic New Year celebration — lightweight, accessible and shared site-wide */
+.vc-newyear-countdown{position:fixed;z-index:70;inset-inline-start:16px;bottom:16px;display:flex;flex-direction:column;gap:5px;width:min(290px,calc(100vw - 32px));padding:14px 16px;border:1px solid color-mix(in srgb,#a77aff 48%,var(--vc-border));border-radius:16px;background:color-mix(in srgb,var(--vc-surface) 92%,#a77aff 8%);color:var(--vc-text);box-shadow:0 14px 40px #17102124;backdrop-filter:blur(16px)}
+.vc-newyear-countdown[hidden],.vc-newyear-overlay[hidden]{display:none!important}
+.vc-newyear-countdown-kicker{color:#9865dc;font-size:9px;font-weight:950;letter-spacing:1.5px}
+.vc-newyear-countdown>strong{font-size:13px;font-weight:900}
+.vc-newyear-countdown-time{direction:ltr;text-align:center;font-variant-numeric:tabular-nums;font-size:23px;font-weight:950;letter-spacing:1px;color:#9865dc}
+.vc-newyear-countdown-caption{color:var(--vc-muted);font-size:10px}
+.vc-newyear-overlay{position:fixed;z-index:9999;inset:0;display:grid;place-items:center;overflow:hidden;padding:22px;background:radial-gradient(ellipse at 50% 44%,#30204e 0%,#171020 48%,#090811 100%);perspective:1100px;isolation:isolate}
+body.vc-newyear-open{overflow:hidden}
+.vc-newyear-fireworks{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.vc-newyear-scene{position:absolute;inset:0;z-index:0;transform-style:preserve-3d;pointer-events:none}
+.vc-newyear-orb{position:absolute;display:block;width:clamp(220px,40vw,520px);aspect-ratio:1;border:1px solid #c29aff42;border-radius:50%;box-shadow:inset 0 0 70px #9d6bff0b,0 0 80px #9d6bff14;animation:vc-newyear-orbit 16s linear infinite}
+.vc-newyear-orb-one{top:8%;left:-8%;transform:rotateX(68deg) rotateZ(-24deg)}
+.vc-newyear-orb-two{right:-9%;bottom:2%;width:clamp(180px,32vw,420px);border-color:#f2c76b38;animation-direction:reverse;animation-duration:20s}
+.vc-newyear-star{position:absolute;top:13%;left:50%;color:#f5d58c;font-size:clamp(42px,8vw,90px);text-shadow:0 0 32px #f5d58c;animation:vc-newyear-pulse 2.8s ease-in-out infinite}
+.vc-newyear-card{position:relative;z-index:2;width:min(480px,100%);padding:clamp(28px,6vw,54px) 24px;text-align:center;color:#fff;border:1px solid #ffffff2c;border-radius:28px;background:linear-gradient(145deg,#ffffff19,#ffffff08);box-shadow:0 30px 100px #0008,inset 0 1px #ffffff30;backdrop-filter:blur(22px);transform:rotateX(3deg);animation:vc-newyear-arrive .85s cubic-bezier(.18,.8,.2,1) both}
+.vc-newyear-eyebrow{display:block;color:#d6b7ff;font-size:10px;font-weight:950;letter-spacing:2.6px}
+.vc-newyear-sparkle{display:block;margin:20px 0 4px;color:#f4d17e;font-size:30px;letter-spacing:13px;text-shadow:0 0 25px #f4d17e88}
+.vc-newyear-card h2{margin:8px 0 12px;font-size:clamp(36px,8vw,62px);line-height:1.25;font-weight:950;letter-spacing:-1.5px}
+.vc-newyear-card h2 span{display:block;color:#d4b0ff;text-shadow:0 0 34px #a56aff66}
+.vc-newyear-card p{margin:0;color:#e3d9ef;font-size:14px;line-height:1.9}
+.vc-newyear-brand{display:block;margin:24px 0;color:#fff;font-size:22px;letter-spacing:-.7px}.vc-newyear-brand span{color:#c49aff}
+.vc-newyear-card button{min-height:48px;padding:0 23px;border:0;border-radius:999px;background:linear-gradient(100deg,#a46be8,#7650c9);color:#fff;font:inherit;font-size:13px;font-weight:950;cursor:pointer;box-shadow:0 8px 28px #9860e955;transition:transform .2s,box-shadow .2s}
+.vc-newyear-card button:hover{transform:translateY(-3px);box-shadow:0 14px 34px #9860e977}
+.vc-newyear-card button span{display:inline-block;margin-inline-start:8px}
+@keyframes vc-newyear-arrive{from{opacity:0;transform:translateY(28px) rotateX(14deg) scale(.88)}to{opacity:1;transform:translateY(0) rotateX(3deg) scale(1)}}
+@keyframes vc-newyear-orbit{to{transform:rotateX(68deg) rotateZ(336deg)}}
+@keyframes vc-newyear-pulse{0%,100%{opacity:.5;transform:translateX(-50%) scale(.8) rotate(-12deg)}50%{opacity:1;transform:translateX(-50%) scale(1.12) rotate(12deg)}}
+.dark-mode .vc-newyear-countdown{background:color-mix(in srgb,#211f1a 92%,#9865dc 8%)}
+@media(max-width:600px){.vc-newyear-countdown{inset-inline:10px;bottom:10px;width:auto;padding:11px 14px}.vc-newyear-countdown-time{font-size:20px}.vc-newyear-card{border-radius:22px}.vc-newyear-card p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.vc-newyear-card,.vc-newyear-orb,.vc-newyear-star{animation:none!important}.vc-newyear-card{transform:none}}
