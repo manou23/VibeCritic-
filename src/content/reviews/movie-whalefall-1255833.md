@@ -7,6 +7,10 @@ verdict: "تمنح الفرضية Whalefall ميزة فورية: مكان مغل
 reviewVersion: 8
 reviewMode: "review"
 score: 6.8
+storyScore: 6.5
+visualsScore: 7.5
+soundScore: 6.8
+pacingScore: 6.5
 date: 2026-11-30
 publishedAt: "2026-11-30T13:17:03.192Z"
 releaseDate: "2026-10-16"
