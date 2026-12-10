@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-10T13:18:09.610Z",
+  "updatedAt": "2026-12-10T14:40:48.907Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10342,14 +10342,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 2,
+      "attempts": 3,
       "createdAt": "2026-12-09T21:34:40.742Z",
-      "updatedAt": "2026-12-10T07:18:32.486Z",
-      "nextAttemptAt": "2026-12-10T09:18:32.486Z",
+      "updatedAt": "2026-12-10T14:40:48.907Z",
+      "nextAttemptAt": "2026-12-10T18:40:48.907Z",
       "evidence": {
         "title": "Fjord",
         "type": "movie",
-        "collectedAt": "2026-12-10T07:16:08.440Z",
+        "collectedAt": "2026-12-10T14:38:13.075Z",
         "sourceId": "movie:1401459",
         "sourceName": "TMDB",
         "sourceUrl": "https://www.themoviedb.org/movie/1401459",
@@ -10405,52 +10405,42 @@
             "kind": "independent-review"
           },
           {
-            "name": "The Guardian",
-            "title": "Fjord review - Cristian Mungiu at sea with strange child abuse drama starring Renate Reinsve and Sebastian Stan - The Guardian",
-            "url": "https://www.theguardian.com/film/2026/may/18/fjord-review-cristian-mungiu-at-sea-with-strange-child-abuse-drama-starring-renate-reinsve-and-sebastian-stan",
-            "extract": "The Palme laureate here makes a misstep with an odd, disquieting film that leaves too many issues unresolved R omanian director and Palme laureate Cristian Mungiu – the winner here in 2007 with his stunning 4 Months, 3 Weeks and 2 Days – comes to Cannes with an anticlimactic, underpowered movie which it seems to me could be part of an odd phenomenon at this year’s festival, detectable also in films here by Kantemir Balagov and Ryusuke Hamaguchi: auteurs making coproduction movies outside their home turf and mother tongue with big foreign stars, perhaps as a result of creative conversations at international film festivals with admirers from all over the world – and losing focus. Fjord is an odd film, bearing Mungiu’s signature, certainly, with enigmatic long shots and avoidance of closeups, and one very distinctive crowding of faces in a dinner-scene tableau. But the ostensible pain and trauma of its story is conveyed without the rewarding complexity that we have come to associate with him, and without revelation or mystery. Ultimately, the film does not compellingly deliver a blazing truth about its various relationships – but neither does it intriguingly withhold any such truth from us. Sebastian Stan plays a Romanian guy called Mihai, married to a Norwegian woman called Lisbet (Renate Reinsve); they have to come to live in the beautiful, remote village of Lisbet’s birth because Mihai, a qualified software engineer, can get an IT job and there is a strong church community thereabouts which is a great attraction as Mihai and Lisbet are fundamentalist conservative Christians who are very strict. They are given a warm welcome by their (non-Christian) neighbours, who are the school’s headteacher and his wife. The film begins on a disquieting, ambiguous moment: Mihai has clearly just delivered a punishment of some sort to their teenage daughter who is now required to give him a penitent hug. The school’s staff notice that the children have marks and bruises. They are gently but pointedly questioned and (perhaps) incriminate their parents because they are not sufficiently proficient in any language other than Romanian. Perhaps the language issue also contributes to the calamitous statement Mihai then gives to the police with no lawyer present. With lightning speed, the children are taken into provisional care pending a hearing and criminal trial. Things are complicated by a growing concern about their neighbours’ elderly disabled father and about Mihai and Lisbet’s daughter forming a close relationship with their neighbours’ rebellious teen daughter. There is something undoubtedly ingenious in the way Mungiu invites the audience to sympathise with the children, and side against this ice-cold patriarch – and then almost side with the patriarch against the blandly smug, supercilious officers of a system weighted against them. Liberal prejudice against them as Christians or as Romanians arguably plays its part. But the facts of the matter do not seem to be in doubt: Mihai concedes he smacks or slaps the children occasionally – quite normal in the robust world of Romania. But don’t those bruises and marks show something worse than that? The matter is not resolved in court or in the film and then we have a strangely inert and suspense-free finale at the ferry terminal which reveals that the relationship between the teen girls Elia (Vanessa Ceban) and Noora (Henrikke Lund-Olsen) is something else the film has not sufficiently told or not told us about. Mungiu’s technique will always be interesting but this is a disappointment.",
-            "publishedAt": "Mon, 18 May 2026 07:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
             "name": "YouTube — Madman Films",
             "url": "https://www.youtube.com/watch?v=vu9Tq0WkuYc",
             "extract": "Verified public, embeddable promotional trailer: Fjord - Official Trailer",
             "kind": "promotional"
           }
         ],
-        "editorialReviewSources": 3,
+        "editorialReviewSources": 2,
         "researchSummary": {
           "discoveryProviders": [
             "Google News RSS",
             "Bing News RSS"
           ],
           "feedsSearched": 17,
-          "feedItems": 1007,
+          "feedItems": 1081,
           "candidatesFound": 48,
-          "articlesFetched": 3,
+          "articlesFetched": 2,
           "fetchDiagnostics": {
             "attempted": 48,
-            "httpErrors": 15,
+            "httpErrors": 7,
             "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 2,
+            "shortOrEmptyArticle": 3,
             "fetchExceptions": 0,
             "aggregatorResolved": 5,
-            "resolutionFailed": 28,
+            "resolutionFailed": 36,
             "finalHosts": [
               "bbc.com",
+              "deadline.com",
               "empireonline.com",
-              "theguardian.com",
               "hollywoodreporter.com",
               "variety.com"
             ]
           },
-          "independentReviewCount": 3,
+          "independentReviewCount": 2,
           "distinctReviewPublishers": [
             "bbc.com",
-            "empireonline.com",
-            "theguardian.com"
+            "empireonline.com"
           ],
           "officialSourceCollected": true,
           "catalogSource": "TMDB",
@@ -10589,7 +10579,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): openai: openai run request budget exhausted | gemini: gemini returned invalid/incomplete JSON: لم يرجع النموذج كائناً JSON يبدأ بالقوس الافتتاحي دون نص أو مصفوفة قبله | groq: groq HTTP 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"max completion tokens reached before generating a valid document\"}}\n | openrouter: The operation was aborted due to timeout",
       "resumeStatus": "queued"
     },
     "movie:1083381": {
@@ -10958,7 +10948,7 @@
     },
     "2026-12-10": {
       "articles": 0,
-      "requests": 5,
+      "requests": 9,
       "tokens": 0
     }
   },
