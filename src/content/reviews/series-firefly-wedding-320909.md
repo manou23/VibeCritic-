@@ -7,6 +7,10 @@ verdict: "يمتلك Firefly Wedding فرضية قوية وشخصية رئيسي
 reviewVersion: 7
 reviewMode: "review"
 score: 7.7
+storyScore: 8
+visualsScore: 7.8
+soundScore: 7.5
+pacingScore: 7.5
 date: 2026-11-26
 publishedAt: "2026-11-26T13:39:15.220Z"
 releaseDate: "2026-10-09"
