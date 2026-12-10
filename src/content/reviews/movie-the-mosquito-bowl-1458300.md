@@ -7,6 +7,10 @@ verdict: "يمتلك الفيلم أساساً تاريخياً مؤثراً، �
 reviewVersion: 7
 reviewMode: "review"
 score: 5.4
+storyScore: 5.1
+visualsScore: 5.8
+soundScore: 5.4
+pacingScore: 5.4
 date: 2026-11-27
 publishedAt: "2026-11-27T13:16:27.869Z"
 releaseDate: "2026-10-29"
