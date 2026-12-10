@@ -7,6 +7,10 @@ verdict: "أفضل ما في Breeder هو وضوح هويته الغريبة و�
 reviewVersion: 7
 reviewMode: "review"
 score: 7
+storyScore: 7.1
+visualsScore: 7
+soundScore: 6.8
+pacingScore: 7
 date: 2026-11-26
 publishedAt: "2026-11-26T07:16:26.296Z"
 releaseDate: "2026-10-28"
