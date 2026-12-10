@@ -7,6 +7,10 @@ verdict: "تمنح القضية الفيلم ضرورة موضوعية، ويض�
 reviewVersion: 7
 reviewMode: "review"
 score: 6.1
+storyScore: 6.2
+visualsScore: 6.1
+soundScore: 6
+pacingScore: 6
 date: 2026-11-24
 publishedAt: "2026-11-24T07:16:41.355Z"
 releaseDate: "2026-10-09"
