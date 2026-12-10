@@ -10,6 +10,10 @@ verdict: "قوة الموسم الثاني في العلاقة المركزية 
 reviewVersion: 9
 reviewMode: "review"
 score: 7.4
+storyScore: 7.2
+visualsScore: 7.3
+soundScore: 7.4
+pacingScore: 7.7
 criticApproval: 90
 criticReviewCount: 10
 ratingSource: "Rotten Tomatoes"
