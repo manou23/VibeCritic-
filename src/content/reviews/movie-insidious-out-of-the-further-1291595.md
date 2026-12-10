@@ -7,6 +7,10 @@ verdict: "تمنح فكرة انتقال الخطر من العالم الآخر
 reviewVersion: 8
 reviewMode: "review"
 score: 6
+storyScore: 5.7
+visualsScore: 6.3
+soundScore: 6.1
+pacingScore: 5.9
 date: 2026-11-30
 publishedAt: "2026-11-30T13:17:03.192Z"
 releaseDate: "2026-08-21"
