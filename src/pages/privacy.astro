@@ -2,27 +2,179 @@
 import Base from '../layouts/Base.astro';
 import { url } from '../consts';
 ---
-<Base title="سياسة الخصوصية" description="تعرف على البيانات التي قد يعالجها VibeCritic، والتخزين المحلي، وخدمات الأطراف الخارجية.">
-<section class="info-page">
- <header class="info-hero"><p class="info-kicker">PRIVACY / TRANSPARENCY</p><h1>سياسة الخصوصية</h1><p>نوضح هنا ما قد تتم معالجته عند استخدام VibeCritic، وكيف تتعامل بعض ميزات الموقع مع الخدمات الخارجية. آخر تحديث: 24 نوفمبر 2026.</p></header>
- <div class="policy-content">
-  <section><h2>1. نطاق السياسة</h2><p>تنطبق هذه السياسة على موقع VibeCritic المنشور على <a href="https://vibecritic.pages.dev/">vibecritic.pages.dev</a>. قد تتغير الممارسات عند إضافة ميزات أو مزودين جدد؛ وسنحدّث هذه الصفحة عند حدوث تغيير جوهري.</p></section>
-  <section><h2>2. المعلومات التي تقدمها</h2><p>يمكنك تصفح صفحات المراجعات والكتالوج دون إنشاء حساب. عند استخدام «المراجع الذكي»، يرسل المتصفح اسم العمل الذي أدخلته ونوعه وبيانات التحقق الأمني اللازمة إلى خادم الموقع لمعالجة الطلب وإرجاع المراجعة. لا تدخل كلمات مرور أو بيانات مالية أو معلومات شخصية حساسة في هذه الأداة.</p></section>
-  <section><h2>3. نموذج التواصل والرسائل</h2><p>عند إرسال رسالة عبر نموذج التواصل، نعالج الاسم والبريد الإلكتروني وموضوع الرسالة ونصها حتى نتمكن من الرد أو متابعة البلاغ. يمرر النموذج هذه البيانات إلى خدمة FormSubmit عبر <a href="https://formsubmit.co/" target="_blank" rel="noopener noreferrer">formsubmit.co</a> لتصفية الرسائل غير المرغوبة وإيصالها إلى بريد التواصل الخاص بالموقع. قد تعالج الخدمة أيضاً بيانات تقنية لازمة لتشغيل النموذج ومنع إساءة الاستخدام. لا نتحكم في أنظمة الخدمة أو مدد احتفاظها؛ راجع <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">سياسة خصوصية FormSubmit</a>. وتُحفظ الرسائل التي تصل إلى صندوق البريد وفق إعدادات ذلك البريد. لا ترسل كلمات مرور أو بيانات دفع أو مفاتيح API أو معلومات شخصية حساسة عبر النموذج.</p></section>
-  <section><h2>4. خدمات الذكاء الاصطناعي</h2><p>لإنشاء المراجعة، قد يرسل الخادم تفاصيل الطلب والنص اللازم لتوليد الإجابة إلى مزود نموذج ذكاء اصطناعي مهيأ للخدمة، مثل OpenRouter أو Groq أو Google أو OpenAI أو Cloudflare Workers AI، بحسب المزود المفعّل وإعدادات الخدمة والتوافر. تعالج هذه الجهات البيانات وفق شروطها وسياسات الخصوصية الخاصة بها. لا تُرسل مفاتيح API السرية إلى متصفح الزائر. لا يمكننا ضمان سياسات الاحتفاظ أو المعالجة لدى كل مزود؛ راجع سياسة المزود المستخدم عند الحاجة.</p></section>
-  <section><h2>5. ملفات التخزين والكوكيز</h2><p>يحفظ الموقع اختيار المظهر الفاتح أو الداكن محلياً في مساحة التخزين المحلية للمتصفح تحت المفتاح <code>vc-theme</code>. هذا التفضيل ليس كلمة مرور ولا يتطلب حساباً. قد تستخدم خدمات الحماية أو الاستضافة أو المحتوى المضمّن تقنيات تخزين أو ملفات تعريف ارتباط خاصة بها وفق إعداداتها وسياساتها. يمكنك التحكم في التخزين والكوكيز من إعدادات المتصفح، مع العلم أن تعطيل بعضها قد يؤثر في بعض الميزات.</p></section>
-  <section><h2>6. خدمات ومصادر خارجية</h2><p>يعرض الموقع صوراً وبيانات قد تُحمّل من خدمات مثل TMDb وRAWG وIGDB، وقد يعرض مقطع YouTube عند توفره في بعض النتائج. كما يستخدم Cloudflare للاستضافة ووظائف الخادم والحماية. عند تحميل مورد خارجي أو استخدام ميزة تعتمد عليه، قد يتلقى مزود الخدمة معلومات تقنية مثل عنوان IP وبيانات المتصفح والطلب وفق سياساته. راجع سياسات هذه الجهات مباشرة لمعرفة تفاصيل المعالجة.</p><ul><li><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">سياسة خصوصية Cloudflare</a></li><li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google وYouTube</a></li><li><a href="https://www.themoviedb.org/privacy-policy" target="_blank" rel="noopener noreferrer">سياسة خصوصية TMDb</a></li><li><a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener noreferrer">سياسة خصوصية OpenAI</a></li></ul></section>
-  <section><h2>7. السجلات والأمان</h2><p>قد تنشئ خدمات الاستضافة والحماية سجلات تشغيل وأمان لازمة لتقديم الخدمة ومنع إساءة الاستخدام وتشخيص الأعطال. نستخدم تدابير معقولة لحماية مفاتيح الخدمات على الخادم، لكن لا توجد وسيلة نقل أو تخزين إلكترونية مضمونة الأمان بالكامل.</p></section>
-  <section><h2>8. الإعلانات والتحليلات</h2><p>يحمّل الموقع حالياً Google Analytics 4 (GA4) لقياس استخدام الصفحات. قد تعالج Google بيانات تقنية واستخدامية مرتبطة بالزيارة، مثل الصفحة التي تمت زيارتها ومصدر الإحالة ونوع المتصفح والجهاز والتفاعلات التي يرسلها الموقع، وقد تستخدم ملفات تعريف ارتباط أو معرّفات مشابهة بحسب إعدادات الخدمة. تخضع هذه المعالجة لإعدادات Google Analytics وسياسة خصوصية Google (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>).</p><p>قد يستخدم الموقع Google AdSense لعرض الإعلانات إذا تم قبول الموقع وتفعيل الخدمة. عند عرض إعلانات من Google أو شركائها، قد تضع هذه الجهات ملفات تعريف ارتباط على متصفحك أو تقرأها، وقد تستخدم إشارات الويب وعناوين IP وتقنيات مشابهة لجمع معلومات عن زياراتك لهذا الموقع أو مواقع أخرى، وذلك لتقديم الإعلانات وقياس أدائها، وقد تُستخدم هذه المعلومات لتخصيص الإعلانات وفق إعداداتك والقوانين السارية. تختلف ملفات تعريف الارتباط والبيانات التي تعالجها الجهات الخارجية بحسب الإعدادات والخدمات المفعّلة.</p><p>يمكنك الاطلاع على <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">كيفية استخدام Google للمعلومات من المواقع أو التطبيقات التي تستخدم خدماتها</a> وإدارة إعدادات الإعلانات من <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">مركز إعلانات Google</a>. قد تتغير خدمات القياس أو الإعلانات عند تحديث الموقع؛ وسنحدّث هذه السياسة عند إضافة مزود أو تغيير جوهري، مع إضافة الإفصاحات وآليات الموافقة المطلوبة بحسب القوانين والسياسات السارية. هذه الفقرة توضح طريقة المعالجة المحتملة ولا تعني أن الإعلانات معروضة حالياً.</p></section>
-  <section><h2>9. حقوقك والتواصل</h2><p>إذا كان لديك استفسار عن الخصوصية أو طلب متعلق بمعلومات أرسلتها عبر ميزة المراجع الذكي، يرجى التواصل معنا عبر صفحة <a href={url('contact/')}>اتصل بنا</a>، مع تجنب نشر بيانات شخصية أو أسرار في البلاغات العامة.</p></section>
-  <section><h2>10. تحديثات السياسة</h2><p>قد نراجع هذه السياسة عند تغيير الخدمات أو الميزات. يظهر تاريخ آخر تحديث أعلى الصفحة، ويُنصح بمراجعتها دورياً.</p></section>
- </div>
+<Base title="سياسة الخصوصية" description="سياسة الخصوصية في VibeCritic: البيانات التي نعالجها، وملفات الارتباط، والتحليلات، والخدمات الخارجية، وحقوق الزوار.">
+<section class="privacy-page" dir="rtl">
+  <header class="privacy-hero">
+    <div class="privacy-eyebrow"><span class="privacy-dot"></span> الخصوصية والشفافية</div>
+    <h1>سياسة <span>الخصوصية</span></h1>
+    <p class="privacy-lead">خصوصيتك مهمة. توضح هذه الصفحة بشفافية المعلومات التي قد تُعالج عند زيارة VibeCritic أو استخدام ميزاته، ولماذا تتم معالجتها، والخيارات المتاحة لك.</p>
+    <div class="policy-meta">
+      <span><span class="meta-label">آخر تحديث</span><strong>10 ديسمبر 2026</strong></span>
+      <span class="meta-divider"></span>
+      <span><span class="meta-label">نطاق السياسة</span><strong>vibecritic.pages.dev</strong></span>
+    </div>
+  </header>
+
+  <div class="privacy-layout">
+    <aside class="privacy-aside" aria-label="محتويات سياسة الخصوصية">
+      <p class="aside-title">في هذه الصفحة</p>
+      <a href="#scope">نطاق السياسة</a>
+      <a href="#data">المعلومات التي نعالجها</a>
+      <a href="#contact-form">التواصل والرسائل</a>
+      <a href="#ai">ميزات الذكاء الاصطناعي</a>
+      <a href="#cookies">ملفات الارتباط والتخزين</a>
+      <a href="#third-parties">الخدمات الخارجية</a>
+      <a href="#analytics">التحليلات والإعلانات</a>
+      <a href="#retention">الاحتفاظ بالبيانات</a>
+      <a href="#security">الأمان</a>
+      <a href="#rights">حقوقك واختياراتك</a>
+      <a href="#children">خصوصية الأطفال</a>
+      <a href="#updates">التعديلات والتواصل</a>
+    </aside>
+
+    <article class="policy-body">
+      <div class="policy-intro">
+        <strong>ملخص سريع</strong>
+        <p>يمكنك تصفح المحتوى المنشور دون إنشاء حساب. قد تُعالج بعض البيانات التقنية لتشغيل الموقع وحمايته وقياس استخدامه، كما تُرسل البيانات التي تقدمها طوعاً عند استخدام أدوات معينة إلى الجهات اللازمة لتقديم تلك الأدوات.</p>
+      </div>
+
+      <section id="scope">
+        <span class="section-number">01</span>
+        <div><h2>نطاق هذه السياسة</h2>
+        <p>تنطبق هذه السياسة على موقع VibeCritic المتاح عبر <a href="https://vibecritic.pages.dev/">vibecritic.pages.dev</a>، بما في ذلك صفحات المراجعات والكتالوج ونموذج التواصل وميزة «المراجع الذكي» عند إتاحتها. لا تنطبق هذه الصفحة تلقائياً على مواقع أو خدمات الأطراف الخارجية التي قد تصل إليها عبر روابط أو محتوى مضمّن؛ فلكل جهة سياساتها الخاصة.</p></div>
+      </section>
+
+      <section id="data">
+        <span class="section-number">02</span>
+        <div><h2>المعلومات التي قد نعالجها</h2>
+        <p><strong>معلومات تقدمها مباشرة:</strong> مثل الاسم والبريد الإلكتروني وموضوع الرسالة ومحتواها عند مراسلتنا، أو اسم العمل ونوعه وأي تفاصيل تدخلها عند استخدام أداة المراجعة.</p>
+        <p><strong>معلومات تقنية واستخدامية:</strong> قد تتضمن عنوان IP، ونوع المتصفح والجهاز، والصفحات المطلوبة، ومصدر الإحالة، ووقت الطلب، وسجلات الأخطاء والأمان. وقد تجمعها خدمات الاستضافة أو التحليلات أو الحماية وفق إعداداتها.</p>
+        <p>لا نطلب منك إنشاء حساب لتصفح المراجعات والكتالوج. يرجى عدم إدخال كلمات مرور أو بيانات دفع أو معلومات شخصية حساسة في نماذج الموقع أو أدواته.</p></div>
+      </section>
+
+      <section id="contact-form">
+        <span class="section-number">03</span>
+        <div><h2>نموذج التواصل والرسائل</h2>
+        <p>إذا أرسلت رسالة عبر نموذج التواصل، تُستخدم البيانات التي تقدمها لفهم طلبك والرد عليه أو متابعة البلاغ. يعتمد النموذج على خدمة <a href="https://formsubmit.co/" target="_blank" rel="noopener noreferrer">FormSubmit</a> لإيصال الرسائل، وقد تعالج الخدمة بيانات تقنية لازمة لتشغيل النموذج ومكافحة الرسائل غير المرغوبة.</p>
+        <p>تخضع معالجة FormSubmit لسياساتها وشروطها، ولا نتحكم في أنظمتها أو مدد احتفاظها. يمكنك مراجعة <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">سياسة خصوصية FormSubmit</a>. كما قد تبقى الرسائل التي تصل إلى صندوق البريد محفوظة وفق إعدادات مزود البريد المستخدم.</p></div>
+      </section>
+
+      <section id="ai">
+        <span class="section-number">04</span>
+        <div><h2>ميزات الذكاء الاصطناعي</h2>
+        <p>عند استخدام «المراجع الذكي»، تتم معالجة تفاصيل الطلب اللازمة لإنشاء النتيجة، مثل اسم العمل ونوعه والنص أو السياق الذي تقدمه. يرسل خادم الموقع هذه البيانات إلى مزود نموذج ذكاء اصطناعي مهيأ للخدمة، وقد يشمل ذلك OpenRouter أو Groq أو Google أو OpenAI أو Cloudflare Workers AI، بحسب المزود المفعّل والتوافر وإعدادات التشغيل.</p>
+        <p>تختلف ممارسات المعالجة والاحتفاظ بين المزودين، وتخضع البيانات المرسلة لشروط وسياسات الجهة التي تعالج الطلب. لا تُرسل مفاتيح API السرية الخاصة بالخادم إلى متصفح الزائر. لا تستخدم الأداة لإرسال بيانات شخصية حساسة أو معلومات لا تملك حق مشاركتها.</p></div>
+      </section>
+
+      <section id="cookies">
+        <span class="section-number">05</span>
+        <div><h2>ملفات تعريف الارتباط والتخزين المحلي</h2>
+        <p>يستخدم الموقع التخزين المحلي للمتصفح لحفظ تفضيل المظهر الفاتح أو الداكن تحت المفتاح <code dir="ltr">vc-theme</code>. هذا التفضيل محفوظ على جهازك ولا يتطلب إنشاء حساب.</p>
+        <p>قد تستخدم خدمات خارجية، مثل التحليلات أو الحماية أو المحتوى المضمّن، ملفات تعريف ارتباط أو تقنيات تخزين ومعرّفات مشابهة وفق إعداداتها. يمكنك إدارة ملفات الارتباط أو حذفها من إعدادات المتصفح. وقد يؤدي تعطيل بعض التقنيات الضرورية إلى التأثير في عمل بعض الميزات.</p></div>
+      </section>
+
+      <section id="third-parties">
+        <span class="section-number">06</span>
+        <div><h2>الخدمات والمحتوى من أطراف خارجية</h2>
+        <p>يعتمد تشغيل الموقع على خدمات بنية تحتية واستضافة وحماية، وقد يعرض بيانات أو صوراً أو مقاطع من مصادر خارجية مثل TMDb وRAWG وIGDB وYouTube. عند تحميل مورد خارجي أو التفاعل معه، قد يتلقى مزود الخدمة بيانات تقنية، مثل عنوان IP ومعلومات المتصفح والطلب، وفق سياسته وإعداداته.</p>
+        <ul class="policy-links">
+          <li><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">سياسة خصوصية Cloudflare</a></li>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google وYouTube</a></li>
+          <li><a href="https://www.themoviedb.org/privacy-policy" target="_blank" rel="noopener noreferrer">سياسة خصوصية TMDb</a></li>
+          <li><a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener noreferrer">سياسة خصوصية OpenAI</a></li>
+        </ul>
+        <p>هذه الجهات مستقلة عن VibeCritic، ولا نتحكم بصورة كاملة في ممارساتها أو تغييرات سياساتها. ننصح بمراجعة إشعارات الخصوصية الخاصة بها عند استخدام خدماتها.</p></div>
+      </section>
+
+      <section id="analytics">
+        <span class="section-number">07</span>
+        <div><h2>التحليلات والإعلانات</h2>
+        <h3>قياس استخدام الموقع</h3>
+        <p>يستخدم الموقع Google Analytics 4 (GA4) لقياس الزيارات وفهم كيفية استخدام الصفحات وتحسين الأداء والمحتوى. قد تشمل البيانات المقاسة معلومات عن الصفحة ومصدر الزيارة والجهاز والمتصفح والتفاعلات. تخضع هذه المعالجة لإعدادات التحليلات وسياسة <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">خصوصية Google</a>.</p>
+        <h3>الإعلانات</h3>
+        <p>قد يستخدم الموقع Google AdSense إذا تم قبول الموقع في البرنامج وتفعيل عرض الإعلانات. عند تفعيل هذه الخدمة، قد تستخدم Google وشركاؤها ملفات تعريف الارتباط أو معرّفات وتقنيات مشابهة لعرض الإعلانات وقياس أدائها، وقد تُستخدم بعض المعلومات لتخصيص الإعلانات وفق إعدادات المستخدم والقوانين السارية.</p>
+        <p>يمكنك الاطلاع على <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">كيفية استخدام Google للمعلومات من المواقع والتطبيقات</a> وإدارة تفضيلات الإعلانات عبر <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">مركز إعلانات Google</a>. ذكر AdSense هنا يشرح طريقة المعالجة المحتملة عند تفعيل الخدمة، ولا يعني بالضرورة أن الإعلانات معروضة حالياً.</p></div>
+      </section>
+
+      <section id="retention">
+        <span class="section-number">08</span>
+        <div><h2>الاحتفاظ بالمعلومات</h2>
+        <p>نحتفظ بالمعلومات بالقدر والمدة اللازمين للأغراض الموضحة في هذه السياسة، مثل الرد على الرسائل، وتشغيل الميزات، وحماية الموقع، ومعالجة الأعطال أو الالتزامات النظامية عند انطباقها. وقد تحتفظ خدمات الأطراف الخارجية بنسخ وفق سياساتها وجداول الاحتفاظ الخاصة بها. تختلف المدة بحسب نوع البيانات والغرض منها وإعدادات الخدمة.</p></div>
+      </section>
+
+      <section id="security">
+        <span class="section-number">09</span>
+        <div><h2>حماية المعلومات</h2>
+        <p>نعتمد تدابير تقنية وتنظيمية معقولة لحماية الموقع والبيانات التي تمر عبره، بما في ذلك حماية أسرار الخدمات على الخادم والاستفادة من خدمات الاستضافة والحماية. ومع ذلك، لا توجد وسيلة نقل أو تخزين إلكترونية يمكن ضمان أمانها بصورة مطلقة، لذلك لا يمكننا التعهد بأمان كامل في جميع الظروف.</p></div>
+      </section>
+
+      <section id="rights">
+        <span class="section-number">10</span>
+        <div><h2>حقوقك واختياراتك</h2>
+        <p>يمكنك التحكم في بعض البيانات من خلال إعدادات المتصفح، مثل حذف ملفات الارتباط والتخزين المحلي أو تقييدهما. ويمكنك أيضاً التواصل معنا للاستفسار عن المعلومات التي أرسلتها مباشرة أو لطلب تصحيحها أو حذفها، حيثما كان ذلك ممكناً ومسموحاً بموجب القوانين السارية.</p>
+        <p>قد نحتاج إلى التحقق من الطلب قبل تنفيذه، وقد يتعذر حذف بعض السجلات التي يلزم الاحتفاظ بها لأسباب أمنية أو تشغيلية أو قانونية. كما قد تتطلب الطلبات المتعلقة ببيانات لدى مزود خارجي التواصل مع ذلك المزود مباشرة.</p></div>
+      </section>
+
+      <section id="children">
+        <span class="section-number">11</span>
+        <div><h2>خصوصية الأطفال</h2>
+        <p>الموقع ومحتواه موجهان إلى جمهور عام، ولا نسعى عن قصد إلى جمع معلومات شخصية من الأطفال دون موافقة ولي الأمر عندما تكون هذه الموافقة مطلوبة. إذا كنت ولي أمر وتعتقد أن طفلاً أرسل إلينا معلومات شخصية، يرجى التواصل معنا لبحث الطلب واتخاذ الإجراء المناسب وفق القوانين السارية.</p></div>
+      </section>
+
+      <section id="updates">
+        <span class="section-number">12</span>
+        <div><h2>التعديلات والتواصل معنا</h2>
+        <p>قد نحدّث هذه السياسة عند إضافة ميزات أو تغيير مزودي الخدمات أو تعديل ممارسات معالجة البيانات. سنغيّر تاريخ التحديث أعلى الصفحة، ويُعد استمرار استخدام الموقع بعد نشر التعديلات خاضعاً للنسخة المنشورة من السياسة.</p>
+        <div class="contact-panel">
+          <div><strong>لديك سؤال حول الخصوصية؟</strong><p>يمكنك إرسال استفسارك عبر صفحة التواصل الرسمية.</p></div>
+          <a href={url('contact/')} class="contact-link">تواصل معنا <span aria-hidden="true">←</span></a>
+        </div></div>
+      </section>
+
+      <p class="policy-footnote">تقدم هذه الصفحة معلومات عن ممارسات الخصوصية في الموقع، ولا تُعد استشارة قانونية. قد تختلف الحقوق والمتطلبات بحسب بلد إقامتك والقوانين المنطبقة.</p>
+    </article>
+  </div>
 </section>
 <style>
-.info-page{width:min(900px,calc(100% - 40px));margin:0 auto;padding:clamp(46px,8vw,90px) 0;color:var(--vc-text)}
-.info-hero{max-width:760px;margin-bottom:34px}.info-kicker{font:800 11px/1.5 ui-monospace,monospace;letter-spacing:.16em;color:var(--vc-accent);margin:0 0 16px}
-.info-hero h1{font-size:clamp(36px,7vw,62px);line-height:1.15;margin:0 0 15px}.info-hero>p:last-child{font-size:15px;line-height:2;color:var(--vc-muted)}
-.policy-content{border:1px solid var(--vc-border);border-radius:18px;background:var(--vc-surface);padding:clamp(20px,4vw,36px)}
-.policy-content section+section{border-top:1px solid var(--vc-border);margin-top:20px;padding-top:18px}.policy-content h2{font-size:18px;margin:0 0 9px}.policy-content p,.policy-content li{font-size:13px;line-height:2.05;color:var(--vc-muted)}.policy-content p{margin:0}.policy-content ul{padding-right:22px}.policy-content a{color:var(--vc-accent-deep);text-decoration:underline;text-underline-offset:3px}.policy-content code{direction:ltr;unicode-bidi:isolate}
+.privacy-page{width:min(1160px,calc(100% - 40px));margin:0 auto;padding:clamp(42px,7vw,82px) 0 30px;color:var(--vc-text)}
+.privacy-hero{max-width:850px;margin:0 auto 48px;text-align:center}
+.privacy-eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--vc-accent-deep);font-size:11px;font-weight:900;letter-spacing:.12em}
+.privacy-dot{width:8px;height:8px;border-radius:50%;background:var(--vc-accent);box-shadow:0 0 0 5px color-mix(in srgb,var(--vc-accent) 13%,transparent)}
+.privacy-hero h1{margin:19px 0 14px;font-size:clamp(39px,7vw,68px);line-height:1.15;font-weight:950;letter-spacing:-2px}
+.privacy-hero h1 span{color:var(--vc-accent)}
+.privacy-lead{max-width:700px;margin:0 auto;color:var(--vc-muted);font-size:15px;line-height:2.1}
+.policy-meta{display:flex;align-items:center;justify-content:center;gap:24px;margin-top:26px;color:var(--vc-muted);font-size:11px}
+.policy-meta>span:not(.meta-divider){display:flex;align-items:center;gap:8px}
+.meta-label{color:var(--vc-muted)}.policy-meta strong{color:var(--vc-text);font-weight:800}
+.meta-divider{width:1px;height:20px;background:var(--vc-border)}
+.privacy-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:34px;align-items:start}
+.privacy-aside{position:sticky;top:105px;padding:18px 16px;border:1px solid var(--vc-border);border-radius:14px;background:var(--vc-surface)}
+.aside-title{margin:0 0 12px;font-size:12px;font-weight:950;color:var(--vc-text)}
+.privacy-aside a{display:block;padding:8px 9px;border-radius:7px;color:var(--vc-muted);font-size:11px;line-height:1.7;transition:background .2s,color .2s}
+.privacy-aside a:hover{background:var(--vc-surface-muted);color:var(--vc-accent-deep)}
+.policy-body{min-width:0;padding:clamp(20px,4vw,38px);border:1px solid var(--vc-border);border-radius:18px;background:var(--vc-surface);box-shadow:0 16px 50px #19191908}
+.policy-intro{padding:18px 20px;margin-bottom:26px;border:1px solid color-mix(in srgb,var(--vc-accent) 28%,var(--vc-border));border-right:3px solid var(--vc-accent);border-radius:10px;background:color-mix(in srgb,var(--vc-accent) 5%,var(--vc-surface))}
+.policy-intro strong{font-size:13px;font-weight:950}.policy-intro p{margin:7px 0 0;color:var(--vc-muted);font-size:12px;line-height:2}
+.policy-body section{display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;padding:25px 0;border-bottom:1px solid var(--vc-border);scroll-margin-top:100px}
+.section-number{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--vc-surface-muted);color:var(--vc-accent-deep);font:800 11px/1 ui-monospace,monospace}
+.policy-body h2{margin:2px 0 12px;font-size:18px;font-weight:950;line-height:1.5}
+.policy-body h3{margin:17px 0 7px;font-size:14px;font-weight:900}
+.policy-body p,.policy-body li{color:var(--vc-muted);font-size:12.5px;line-height:2.15}
+.policy-body p{margin:0 0 10px}.policy-body p:last-child{margin-bottom:0}
+.policy-body strong{color:var(--vc-text);font-weight:850}
+.policy-body a{color:var(--vc-accent-deep);text-decoration:underline;text-underline-offset:3px}
+.policy-body code{direction:ltr;unicode-bidi:isolate;padding:2px 6px;border-radius:5px;background:var(--vc-surface-muted);font-size:11px}
+.policy-links{margin:8px 0 12px;padding-right:20px}.policy-links li{margin:5px 0}
+.contact-panel{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:18px;padding:17px;border:1px solid var(--vc-border);border-radius:11px;background:var(--vc-surface-muted)}
+.contact-panel strong{font-size:13px}.contact-panel p{margin-top:5px;font-size:11px}
+.contact-link{display:inline-flex;align-items:center;gap:12px;flex:0 0 auto;padding:11px 15px;border-radius:7px;background:var(--vc-accent);color:#fff!important;font-size:11px;font-weight:900;text-decoration:none!important}
+.contact-link span{font-size:16px}
+.policy-footnote{padding-top:20px!important;color:var(--vc-muted);font-size:10px!important}
+.dark-mode .policy-body{box-shadow:none}
+.dark-mode .policy-intro{background:color-mix(in srgb,var(--vc-accent) 8%,var(--vc-surface))}
+.dark-mode .section-number{background:#302d26}
+.dark-mode .contact-panel{background:#24221d}
+@media(max-width:820px){.privacy-layout{grid-template-columns:1fr;gap:16px}.privacy-aside{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}.aside-title{grid-column:1/-1}.privacy-aside a{padding:7px 8px}}
+@media(max-width:560px){.privacy-page{width:calc(100% - 28px);padding-top:38px}.privacy-hero{margin-bottom:30px}.privacy-hero h1{letter-spacing:-1px}.privacy-lead{font-size:13px}.policy-meta{gap:10px;font-size:9px}.policy-meta>span:not(.meta-divider){gap:5px}.privacy-aside{padding:13px 10px}.privacy-aside a{font-size:10px}.policy-body{padding:17px 14px;border-radius:13px}.policy-body section{grid-template-columns:29px minmax(0,1fr);gap:10px;padding:20px 0}.section-number{width:28px;height:28px;font-size:9px}.policy-body h2{font-size:16px}.policy-body p,.policy-body li{font-size:11.5px}.contact-panel{align-items:flex-start;flex-direction:column}.contact-link{min-height:42px}}
+@media(prefers-reduced-motion:reduce){.privacy-page *{scroll-behavior:auto!important;transition:none!important}}
 </style>
-</Base>
