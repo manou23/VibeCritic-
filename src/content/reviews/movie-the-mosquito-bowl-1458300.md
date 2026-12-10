@@ -6,6 +6,12 @@ summary: "يتتبع الفيلم أربعة نجوم كرة قدم جامعية
 verdict: "يمتلك الفيلم أساساً تاريخياً مؤثراً، ويمنح التقاء الرياضة بالحرب فرصة لطرح سؤال عن الصداقة والبطولة والثمن الإنساني. غير أن هذا الاتساع لا يتحول بالضرورة إلى بناء درامي متماسك؛ إذ أشار نقد The Times إلى مفارقة أن فيلماً مليئاً بالعنف يبدو بارداً عاطفياً. الفجوة الكبيرة بين تقييم النقاد والجمهور تؤكد اختلاف الاستجابة. درجة 5.4/10 تعكس مادة تستحق الاهتمام لكن تنفيذها لم يقنع النقاد على نطاق واسع."
 reviewVersion: 7
 reviewMode: "review"
+audienceReviewCountLabel: "100+ تقييم موثق"
+audienceApproval: 90
+ratingCheckedAt: "2026-12-10"
+ratingSource: "Rotten Tomatoes"
+criticReviewCount: 55
+criticApproval: 38
 score: 5.4
 storyScore: 5.1
 visualsScore: 5.8
