@@ -7,6 +7,10 @@ verdict: "تملك Verity مادة مناسبة لإثارة نفسية تقوم
 reviewVersion: 8
 reviewMode: "review"
 score: 5.1
+storyScore: 4.7
+visualsScore: 5.3
+soundScore: 5.1
+pacingScore: 5.3
 date: 2026-11-30
 publishedAt: "2026-11-30T16:16:59.345Z"
 releaseDate: "2026-09-30"
