@@ -6,6 +6,12 @@ summary: "يتحول عرض التمويل الغريب في Breeder إلى مد
 verdict: "أفضل ما في Breeder هو وضوح هويته الغريبة واستثماره فرضية صغيرة قابلة للتصعيد بدلاً من الاتكاء على الرعب الجاهز. يبرز الاستقبال النقدي أن Alex Goyette يعرف كيف يوازن التوتر والفكاهة السوداء ويمنح شخصياته مساحة إنسانية، لكن الاعتراض على الخاتمة يكشف أن التصعيد لا يضمن نهاية بالقوة نفسها. النتيجة فيلم رعب مستقل واعد وممتع لمحبي الغرابة، لا عمل متكامل بلا عيوب. الدرجة التحريرية 7.0/10 تعكس إيجابية الاستقبال مع خصم واضح بسبب التحفظات على الإغلاق الدرامي."
 reviewVersion: 7
 reviewMode: "review"
+audienceReviewCountLabel: "50+ تقييم موثق"
+audienceApproval: 70
+ratingCheckedAt: "2026-12-10"
+ratingSource: "Rotten Tomatoes"
+criticReviewCount: 49
+criticApproval: 90
 score: 7
 storyScore: 7.1
 visualsScore: 7
