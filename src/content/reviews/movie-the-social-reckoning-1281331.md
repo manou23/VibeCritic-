@@ -6,6 +6,12 @@ summary: "يتناول The Social Reckoning تعاون فرانسيس هاوغن
 verdict: "تمنح القضية الفيلم ضرورة موضوعية، ويضيف أداء الممثلين وزناً إنسانياً إلى قصة الصحافة الاستقصائية ومساءلة شركات التقنية. لكن الاستقبال المنقسم يكشف أن قوة الموضوع لا تعالج وحدها مشكلات البناء: بعض النقاد وجدوا السيناريو متكرراً ومباشراً، بينما رأى آخرون أن خاتمته ثقيلة لكنها تقول حقائق يصعب تجاهلها. The Social Reckoning فيلم مهم في موضوعه ومتفاوت في إنجازه، وتقييم VibeCritic التحريري 6.1/10 يعكس قيمة النقاش مع محدودية الصياغة الدرامية."
 reviewVersion: 7
 reviewMode: "review"
+audienceReviewCountLabel: "500+ تقييم موثق"
+audienceApproval: 70
+ratingCheckedAt: "2026-12-10"
+ratingSource: "Rotten Tomatoes"
+criticReviewCount: 278
+criticApproval: 53
 score: 6.1
 storyScore: 6.2
 visualsScore: 6.1
