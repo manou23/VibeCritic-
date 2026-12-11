@@ -18,9 +18,9 @@ function decodeXml(value = '') {
 
 function tagValue(xml, names) {
   for (const name of names) {
-    const escaped = name.replace(':', '\\:');
-    const match = xml.match(new RegExp('<' + escaped + '(?:\\s[^>]*)?>([\\s\\S]*?)<\\/' + escaped + '\\s*>', 'i'));
-    if (match) return decodeXml(match[1].replace(/<[^>]+>/g, ' ').replace(/\\s+/g, ' ').trim());
+    const escaped = name.replace(':', '\:');
+    const match = xml.match(new RegExp('<' + escaped + '(?:\s[^>]*)?>([\s\S]*?)<\/' + escaped + '\s*>', 'i'));
+    if (match) return decodeXml(match[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
   }
   return '';
 }
@@ -35,17 +35,17 @@ function safeArticleUrl(raw, hosts) {
 }
 
 export function parseNewsFeed(xml, source, now = Date.now()) {
-  const blocks = [...xml.matchAll(/<(item|entry)\\b[^>]*>([\\s\\S]*?)<\\/\\1>/gi)].map((match) => match[2]);
+  const blocks = [...xml.matchAll(/<(item|entry)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map((match) => match[2]);
   const cutoff = now - 21 * 24 * 60 * 60 * 1000;
   return blocks.map((block) => {
     const title = tagValue(block, ['title']);
     const rawLink = tagValue(block, ['link']);
-    const atomLink = block.match(/<link\\b[^>]*href=["']([^"']+)["'][^>]*\\/?\\s*>/i)?.[1] || '';
+    const atomLink = block.match(/<link\b[^>]*href=["']([^"']+)["'][^>]*\/?\s*>/i)?.[1] || '';
     const link = safeArticleUrl(rawLink || atomLink, source.hosts);
     const dateText = tagValue(block, ['pubDate', 'published', 'updated', 'dc:date']);
     const publishedAt = Date.parse(dateText);
     const description = tagValue(block, ['description', 'summary', 'content:encoded']);
-    const summary = description.replace(/<[^>]*>/g, ' ').replace(/\\s+/g, ' ').trim().slice(0, 220);
+    const summary = description.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 220);
     if (!title || !link || !Number.isFinite(publishedAt) || publishedAt > now + 5 * 60 * 1000 || publishedAt < cutoff) return null;
     return { title: title.slice(0, 180), url: link, publishedAt: new Date(publishedAt).toISOString(), summary, source: source.name, category: source.category };
   }).filter(Boolean);
@@ -65,7 +65,7 @@ export async function getVerifiedNews({ fetchImpl = fetch, now = Date.now(), tim
   }));
   const seen = new Set();
   return results.flat().filter((item) => {
-    const key = item.url.split('#')[0].replace(/\\/$/, '');
+    const key = item.url.split('#')[0].replace(/\/$/, '');
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
