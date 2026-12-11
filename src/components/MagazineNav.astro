@@ -4,6 +4,9 @@ import { url } from '../consts';
 interface Props { active: string }
 const { active } = Astro.props;
 const links = [
+  { id: 'news', label: 'الأخبار', href: 'news/' },
+  { id: 'coming-soon', label: 'قريباً', href: 'coming-soon/' },
+  { id: 'release-calendar', label: 'تقويم الإصدارات', href: 'release-calendar/' },
   { id: 'home', label: 'المجلة', href: 'magazine/' },
   { id: 'recommendations', label: 'الترشيحات', href: 'magazine/recommendations/' },
   { id: 'lists', label: 'القوائم', href: 'magazine/lists/' },
