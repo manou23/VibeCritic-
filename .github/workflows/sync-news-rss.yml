@@ -28,6 +28,8 @@ jobs:
           node-version: 22.23.4
       - name: Validate sync script
         run: node --check scripts/sync-news-rss.mjs
+      - name: Test newsroom category classification
+        run: node scripts/test-news-category.mjs
       - name: Fetch and normalize publisher feeds
         run: node scripts/sync-news-rss.mjs
       - name: Commit changed newsroom data
