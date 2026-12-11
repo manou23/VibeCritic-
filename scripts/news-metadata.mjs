@@ -32,9 +32,11 @@ export function extractArticleMetadata(html = '', pageUrl = '') {
     || metaContent(html, 'twitter:image', 'name')
     || metaContent(html, 'twitter:image');
   let image = '';
-  try {
-    const parsed = new URL(rawImage, pageUrl);
-    if (parsed.protocol === 'https:') image = parsed.href;
-  } catch {}
+  if (rawImage) {
+    try {
+      const parsed = new URL(rawImage, pageUrl);
+      if (parsed.protocol === 'https:') image = parsed.href;
+    } catch {}
+  }
   return { summary: summary.replace(/\s+/g, ' ').slice(0, 360), image };
 }
