@@ -1,0 +1,26 @@
+name: News relevance tests
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/news-relevance.mjs'
+      - 'scripts/test-news-relevance.mjs'
+      - 'scripts/sync-news-rss.mjs'
+      - '.github/workflows/test-news-relevance.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-news-relevance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run relevance tests
+        run: npm run test:news-relevance
