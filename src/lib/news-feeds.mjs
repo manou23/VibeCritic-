@@ -1,5 +1,7 @@
 const FEEDS = [
   { name: 'IGN', url: 'https://feeds.feedburner.com/ign/news', hosts: ['ign.com'], category: 'متنوع' },
+  { name: 'Variety — أفلام', url: 'https://variety.com/v/film/feed/', hosts: ['variety.com'], category: 'أفلام' },
+  { name: 'Variety — تلفزيون', url: 'https://variety.com/v/tv/feed/', hosts: ['variety.com'], category: 'مسلسلات' },
   { name: 'GameSpot', url: 'https://www.gamespot.com/feeds/news/', hosts: ['gamespot.com'], category: 'ألعاب' },
   { name: 'PC Gamer', url: 'https://www.pcgamer.com/feeds.xml', hosts: ['pcgamer.com'], category: 'ألعاب' },
   { name: 'Rock Paper Shotgun', url: 'https://www.rockpapershotgun.com/feed', hosts: ['rockpapershotgun.com'], category: 'ألعاب' },
