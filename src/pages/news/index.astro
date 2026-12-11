@@ -10,55 +10,126 @@ const byPublished = [...all].sort((a,b)=>(b.data.publishedAt ?? b.data.date).val
 const latestReviews = byPublished.filter(item => item.data.reviewMode === 'review').slice(0,8);
 const previews = byPublished.filter(item => item.data.reviewMode === 'preview').slice(0,4);
 const newsItems = [...newsData].sort((a,b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+const featured = newsItems[0];
 const groups = [
-  { key: 'games', title: 'أخبار الألعاب', eyebrow: 'GAMES', description: 'إعلانات الألعاب والمنصات وتحديثاتها.' },
-  { key: 'movies', title: 'أخبار الأفلام', eyebrow: 'MOVIES', description: 'أخبار الإنتاج والسينما والإصدارات.' },
-  { key: 'series', title: 'أخبار المسلسلات', eyebrow: 'TV & STREAMING', description: 'تطورات المسلسلات ومنصات البث.' },
-  { key: 'industry', title: 'صناعة الترفيه', eyebrow: 'INDUSTRY', description: 'الأعمال والاستوديوهات وتحولات الصناعة.' },
+  { key: 'all', title: 'كل الأخبار' },
+  { key: 'games', title: 'الألعاب' },
+  { key: 'movies', title: 'الأفلام' },
+  { key: 'series', title: 'المسلسلات' },
+  { key: 'industry', title: 'الصناعة' },
 ];
+const categoryName = (key) => ({ games: 'الألعاب', movies: 'الأفلام', series: 'المسلسلات', industry: 'صناعة الترفيه' }[key] ?? 'أخبار');
 const dateLabel = (value) => new Intl.DateTimeFormat('ar', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Africa/Algiers' }).format(new Date(value));
 ---
 <Base title="الأخبار والتغطية" description="آخر أخبار الألعاب والأفلام والمسلسلات وصناعة الترفيه، مع روابط مباشرة إلى المصادر الأصلية.">
-  <section class="wrap news-page">
-    <header class="news-hero">
-      <p class="catalog-eyebrow">VIBECRITIC / NEWSROOM</p>
-      <h1>الأخبار والتغطية</h1>
-      <p>موجز متجدد لأبرز أخبار الألعاب والسينما والتلفزيون، مع إظهار المصدر الأصلي وتاريخ النشر والرابط المباشر لكل مادة.</p>
-      <div class="news-hero-meta">
-        <span>{newsItems.length} مادة إخبارية في آخر 14 يوماً</span>
-        <span>تحديث آلي ثلاث مرات يومياً</span>
+  <section class="wrap newsroom">
+    <header class="news-masthead">
+      <div class="masthead-copy">
+        <p class="catalog-eyebrow">VIBECRITIC / THE NEWSROOM</p>
+        <h1>نبض عالم الترفيه<span>.</span></h1>
+        <p>آخر التطورات من عالم الألعاب والسينما والتلفزيون. تغطية متجددة، ومصادر واضحة، وكل قصة تقودك إلى ناشرها الأصلي.</p>
+        <div class="masthead-stats"><span><b>{newsItems.length}</b> مادة خلال 14 يوماً</span><span>تحديث آلي · 3 مرات يومياً</span></div>
       </div>
-      <div class="news-hero-links"><a href={url('coming-soon/')}>الإصدارات القادمة ←</a><a href={url('release-calendar/')}>تقويم الإصدارات ←</a></div>
+      <div class="masthead-mark" aria-hidden="true"><span>VC</span><i></i></div>
     </header>
-    <div class="news-integrity-note"><strong>معيارنا التحريري</strong><p>نعرض العناوين والملخصات القصيرة كما ترد من الناشرين، ونحيلك إلى المصدر الأصلي لقراءة المادة كاملة. لا نعيد نشر المقالات، ولا نعرض خبراً بلا رابط مصدر وتاريخ نشر صالح. قد تتأخر بعض المصادر أو تتوقف مؤقتاً.</p></div>
-    {newsItems.length > 0 ? groups.map(group => {
-      const items = newsItems.filter(item => item.category === group.key).slice(0, 12);
-      return items.length ? <section class="catalog-section news-section">
-        <div class="catalog-heading"><div><p class="catalog-eyebrow">{group.eyebrow}</p><h2>{group.title}</h2><p>{group.description}</p></div></div>
-        <div class="news-feed-grid">
-          {items.map(item => <article class="news-item">
-            {item.image ? <a class="news-image" href={item.url} target="_blank" rel="noopener noreferrer" aria-label={item.title}><img src={item.image} alt="" loading="lazy" referrerpolicy="no-referrer" /></a> : <div class="news-image news-image-empty"><span>V / C</span></div>}
-            <div class="news-item-body">
-              <div class="news-item-meta"><span>{item.source}</span><time datetime={item.publishedAt}>{dateLabel(item.publishedAt)}</time></div>
-              <h3><a href={item.url} target="_blank" rel="noopener noreferrer">{item.title}</a></h3>
-              {item.summary && <p>{item.summary}</p>}
-              <a class="news-source-link" href={item.url} target="_blank" rel="noopener noreferrer">اقرأ لدى المصدر الأصلي <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>)}
+
+    {featured && <a class="featured-story" href={featured.url} target="_blank" rel="noopener noreferrer">
+      {featured.image && <img class="featured-image" src={featured.image} alt="" fetchpriority="high" referrerpolicy="no-referrer" />}
+      <div class="featured-shade"></div>
+      <div class="featured-content">
+        <span class="featured-kicker">القصة الأحدث · {categoryName(featured.category)}</span>
+        <h2>{featured.title}</h2>
+        {featured.summary && <p>{featured.summary}</p>}
+        <span class="featured-cta">اقرأ الخبر من المصدر <b>↗</b></span>
+        <small>{featured.source} · <time datetime={featured.publishedAt}>{dateLabel(featured.publishedAt)}</time></small>
+      </div>
+    </a>}
+
+    <div class="news-toolbar">
+      <div class="toolbar-heading"><p class="catalog-eyebrow">LATEST UPDATES</p><h2>غرفة الأخبار</h2></div>
+      <label class="news-search"><span aria-hidden="true">⌕</span><input id="news-search" type="search" placeholder="ابحث في العناوين والمصادر…" autocomplete="off" aria-label="ابحث في الأخبار" /></label>
+      <label class="news-sort"><span>الترتيب</span><select id="news-sort" aria-label="ترتيب الأخبار"><option value="newest">الأحدث أولاً</option><option value="oldest">الأقدم أولاً</option></select></label>
+    </div>
+
+    <nav class="news-filters" aria-label="تصفية الأخبار">
+      {groups.map((group,index) => <button type="button" class:list={['news-filter', { active: index === 0 }]} data-category={group.key} aria-pressed={index === 0 ? 'true' : 'false'}>{group.title}{group.key === 'all' && <span>{newsItems.length}</span>}</button>)}
+    </nav>
+
+    <div class="news-results-line"><span id="news-results-count">{newsItems.length} خبر</span><span>جميع الروابط تفتح المصدر الأصلي</span></div>
+    <div class="news-grid" id="news-grid">
+      {newsItems.map(item => <article class="news-card" data-category={item.category} data-date={item.publishedAt} data-search={(item.title + ' ' + item.source + ' ' + (item.summary ?? '')).toLocaleLowerCase()}>
+        <a class="news-card-image" href={item.url} target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          {item.image ? <img src={item.image} alt="" loading="lazy" referrerpolicy="no-referrer" /> : <span class="image-placeholder">V<span>/</span>C</span>}
+          <span class="card-category">{categoryName(item.category)}</span>
+        </a>
+        <div class="news-card-body">
+          <div class="news-card-meta"><span>{item.source}</span><time datetime={item.publishedAt}>{dateLabel(item.publishedAt)}</time></div>
+          <h3><a href={item.url} target="_blank" rel="noopener noreferrer">{item.title}</a></h3>
+          {item.summary && <p>{item.summary}</p>}
+          <a class="source-link" href={item.url} target="_blank" rel="noopener noreferrer">التفاصيل لدى المصدر <span>↗</span></a>
         </div>
-      </section> : null;
-    }) : <div class="news-empty"><strong>يجري تجهيز الموجز الإخباري</strong><p>لم تصل بعد مواد صالحة من المصادر. لن نملأ الصفحة بأخبار تجريبية أو غير موثقة؛ سيظهر المحتوى فور نجاح أول مزامنة.</p></div>}
-    <section class="catalog-section news-section">
-      <div class="catalog-heading"><div><p class="catalog-eyebrow">LATEST REVIEWS</p><h2>أحدث المراجعات</h2><p>الأحكام التحريرية المنشورة في مكتبة VibeCritic.</p></div><a class="catalog-more" href={url('magazine/latest/')}>كل المراجعات ←</a></div>
+      </article>)}
+    </div>
+    <div class="news-no-results" id="news-no-results" hidden><strong>لم نعثر على أخبار مطابقة</strong><p>جرّب كلمة بحث أخرى أو اختر تصنيفاً مختلفاً.</p></div>
+
+    <aside class="editorial-note"><div><span class="catalog-eyebrow">OUR EDITORIAL STANDARD</span><h2>الخبر من مصدره.</h2></div><p>نعرض بيانات الخبر الأساسية ونحيلك إلى الناشر الأصلي لقراءة التفاصيل كاملة. لا نعيد نشر المقالات، ولا نضيف أخباراً تجريبية أو بلا تاريخ ورابط صالح. قد تتأخر بعض المصادر أو تتوقف مؤقتاً.</p></aside>
+
+    <section class="catalog-section news-extra">
+      <div class="catalog-heading"><div><p class="catalog-eyebrow">LATEST REVIEWS</p><h2>من غرفة النقد</h2><p>أحدث الأحكام التحريرية المنشورة في مكتبة VibeCritic.</p></div><a class="catalog-more" href={url('magazine/latest/')}>كل المراجعات ←</a></div>
       {latestReviews.length ? <div class="news-review-grid">{latestReviews.map(review => <ReviewCard review={review}/>)}</div> : <p class="news-empty">لا توجد مراجعات منشورة حالياً.</p>}
     </section>
-    <section class="catalog-section news-section">
-      <div class="catalog-heading"><div><p class="catalog-eyebrow">ADVANCE COVERAGE</p><h2>معاينات الأعمال المنتظرة</h2><p>قراءات مبنية على المعلومات المتاحة قبل الإصدار، وليست مراجعات نهائية.</p></div><a class="catalog-more" href={url('coming-soon/')}>كل القادم ←</a></div>
+    <section class="catalog-section news-extra">
+      <div class="catalog-heading"><div><p class="catalog-eyebrow">ADVANCE COVERAGE</p><h2>على رادارنا</h2><p>معاينات للأعمال المنتظرة مبنية على المعلومات المتاحة قبل الإصدار.</p></div><a class="catalog-more" href={url('coming-soon/')}>كل القادم ←</a></div>
       {previews.length ? <div class="news-review-grid">{previews.map(review => <ReviewCard review={review}/>)}</div> : <p class="news-empty">لا توجد معاينات استباقية منشورة حالياً.</p>}
     </section>
   </section>
 </Base>
+<script>
+  const grid = document.querySelector('#news-grid');
+  if (grid) {
+    const cards = [...grid.querySelectorAll('.news-card')];
+    const search = document.querySelector('#news-search');
+    const sort = document.querySelector('#news-sort');
+    const count = document.querySelector('#news-results-count');
+    const empty = document.querySelector('#news-no-results');
+    const filters = [...document.querySelectorAll('.news-filter')];
+    let category = 'all';
+    const refresh = () => {
+      const query = (search?.value ?? '').trim().toLocaleLowerCase();
+      const visible = cards.filter(card => (category === 'all' || card.dataset.category === category) && (card.dataset.search ?? '').includes(query));
+      const direction = sort?.value === 'oldest' ? 1 : -1;
+      visible.sort((a,b) => direction * (Date.parse(a.dataset.date) - Date.parse(b.dataset.date)));
+      visible.forEach(card => grid.append(card));
+      cards.forEach(card => { card.hidden = !visible.includes(card); });
+      count.textContent = visible.length + ' خبر';
+      empty.hidden = visible.length > 0;
+    };
+    filters.forEach(button => button.addEventListener('click', () => {
+      category = button.dataset.category ?? 'all';
+      filters.forEach(filter => {
+        const active = filter === button;
+        filter.classList.toggle('active', active);
+        filter.setAttribute('aria-pressed', String(active));
+      });
+      refresh();
+    }));
+    search?.addEventListener('input', refresh);
+    sort?.addEventListener('change', refresh);
+    refresh();
+  }
+</script>
 <style>
-.news-page{padding:clamp(28px,5vw,58px) 0 76px}.news-hero{position:relative;overflow:hidden;padding:clamp(26px,5vw,54px);border:1px solid var(--vc-border);border-radius:24px;background:radial-gradient(circle at 12% 18%,color-mix(in srgb,var(--vc-accent) 19%,transparent),transparent 34%),var(--vc-surface)}.news-hero h1{margin:8px 0 12px;font-size:clamp(2rem,5vw,3.8rem);font-weight:950;line-height:1.2;letter-spacing:-.035em}.news-hero>p:not(.catalog-eyebrow){max-width:760px;color:var(--vc-muted);line-height:2}.news-hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.news-hero-meta span{padding:7px 11px;border:1px solid var(--vc-border);border-radius:999px;color:var(--vc-muted);font-size:11px;font-weight:800}.news-hero-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.news-hero-links a{display:inline-flex;align-items:center;min-height:42px;padding:0 15px;border:1px solid var(--vc-border);border-radius:999px;color:var(--vc-text);font-size:11px;font-weight:900;text-decoration:none}.news-hero-links a:first-child{border-color:var(--vc-accent);background:var(--vc-accent);color:#17120b}.news-integrity-note{display:grid;grid-template-columns:145px minmax(0,1fr);gap:16px;margin:22px 0 36px;padding:18px 20px;border-inline-start:4px solid var(--vc-accent);border-radius:12px;background:var(--vc-surface-muted)}.news-integrity-note strong{font-size:13px;font-weight:950}.news-integrity-note p{margin:0;color:var(--vc-muted);font-size:12px;line-height:1.9}.news-section{margin-top:36px}.news-feed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.news-item{overflow:hidden;border:1px solid var(--vc-border);border-radius:16px;background:var(--vc-surface);transition:transform .22s ease,border-color .22s ease}.news-item:hover{transform:translateY(-4px);border-color:var(--vc-accent)}.news-image{display:block;aspect-ratio:16/9;overflow:hidden;background:var(--vc-surface-muted)}.news-image img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}.news-item:hover .news-image img{transform:scale(1.035)}.news-image-empty{display:grid;place-items:center;color:var(--vc-accent);font-size:28px;font-weight:950}.news-item-body{padding:15px}.news-item-meta{display:flex;justify-content:space-between;gap:8px;color:var(--vc-muted);font-size:10px;font-weight:800}.news-item h3{margin:12px 0 8px;font-size:16px;line-height:1.65;font-weight:900}.news-item h3 a{color:var(--vc-text);text-decoration:none}.news-item-body>p{display:-webkit-box;overflow:hidden;-webkit-line-clamp:3;-webkit-box-orient:vertical;margin:0 0 14px;color:var(--vc-muted);font-size:12px;line-height:1.8}.news-source-link{display:inline-flex;gap:6px;align-items:center;color:var(--vc-accent);font-size:11px;font-weight:900;text-decoration:none}.news-empty{padding:24px;border:1px dashed var(--vc-border);border-radius:14px;color:var(--vc-muted);text-align:center}.news-empty p{margin:7px 0 0;font-size:12px;line-height:1.8}.news-review-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 14px}
-@media(max-width:900px){.news-feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-review-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.news-integrity-note{grid-template-columns:1fr;gap:6px;padding:14px}.news-feed-grid{grid-template-columns:1fr}.news-item{display:grid;grid-template-columns:38% minmax(0,1fr)}.news-image{height:100%;min-height:170px;aspect-ratio:auto}.news-item-body{padding:12px}.news-item h3{font-size:14px;line-height:1.55}.news-item-meta{flex-direction:column;gap:3px}.news-review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 10px}}
+.newsroom{padding:clamp(26px,5vw,58px) 0 78px}
+.news-masthead{position:relative;display:flex;align-items:center;justify-content:space-between;min-height:260px;padding:clamp(26px,5vw,54px);overflow:hidden;border:1px solid var(--vc-border);border-radius:26px;background:radial-gradient(ellipse at 8% 12%,color-mix(in srgb,var(--vc-accent) 20%,transparent),transparent 42%),var(--vc-surface)}
+.masthead-copy{position:relative;z-index:1;max-width:760px}.news-masthead h1{margin:12px 0;font-size:clamp(2.25rem,6vw,4.6rem);font-weight:950;line-height:1.12;letter-spacing:-.05em}.news-masthead h1 span{color:var(--vc-accent)}.masthead-copy>p:not(.catalog-eyebrow){max-width:650px;color:var(--vc-muted);line-height:2}.masthead-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.masthead-stats span{padding:8px 12px;border:1px solid var(--vc-border);border-radius:999px;color:var(--vc-muted);font-size:11px}.masthead-stats b{color:var(--vc-text);font-size:14px}
+.masthead-mark{position:relative;display:grid;place-items:center;width:190px;height:190px;flex:none;margin-inline-start:24px;border:1px solid color-mix(in srgb,var(--vc-accent) 35%,var(--vc-border));border-radius:50%;color:var(--vc-accent);font-size:58px;font-weight:950;transform:rotate(-12deg)}.masthead-mark:before,.masthead-mark:after{position:absolute;content:"";inset:14px;border:1px solid var(--vc-border);border-radius:50%}.masthead-mark:after{inset:-12px;border-style:dashed;opacity:.6}.masthead-mark i{position:absolute;width:12px;height:12px;top:20px;right:25px;border-radius:50%;background:var(--vc-accent);box-shadow:0 0 24px var(--vc-accent);animation:news-pulse 2.4s ease-in-out infinite}
+.featured-story{position:relative;display:flex;align-items:flex-end;min-height:360px;margin-top:22px;overflow:hidden;border:1px solid var(--vc-border);border-radius:22px;background:var(--vc-surface-muted);color:white;text-decoration:none;isolation:isolate}.featured-image,.featured-shade{position:absolute;inset:0;width:100%;height:100%}.featured-image{z-index:-2;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1)}.featured-story:hover .featured-image{transform:scale(1.035)}.featured-shade{z-index:-1;background:linear-gradient(0deg,rgba(8,8,12,.96),rgba(8,8,12,.64) 48%,rgba(8,8,12,.08))}.featured-content{max-width:900px;padding:clamp(22px,5vw,42px)}.featured-kicker{display:inline-flex;padding:6px 10px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:10px;font-weight:900}.featured-content h2{max-width:850px;margin:14px 0;font-size:clamp(1.6rem,4vw,2.8rem);font-weight:950;line-height:1.35}.featured-content p{max-width:720px;color:rgba(255,255,255,.78);font-size:13px;line-height:1.8}.featured-cta{display:inline-flex;gap:9px;align-items:center;margin-top:10px;font-size:12px;font-weight:900}.featured-cta b{color:var(--vc-accent)}.featured-content small{display:block;margin-top:15px;color:rgba(255,255,255,.66);font-size:10px}
+.news-toolbar{display:flex;align-items:flex-end;gap:14px;margin-top:42px}.toolbar-heading{margin-inline-end:auto}.toolbar-heading h2{margin:4px 0 0;font-size:clamp(1.5rem,3vw,2rem);font-weight:950}.news-search{display:flex;align-items:center;gap:9px;width:min(340px,34vw);height:44px;padding:0 13px;border:1px solid var(--vc-border);border-radius:12px;background:var(--vc-surface);color:var(--vc-muted)}.news-search span{font-size:24px}.news-search input{width:100%;border:0;outline:0;background:transparent;color:var(--vc-text);font:inherit;font-size:12px}.news-search:focus-within{border-color:var(--vc-accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--vc-accent) 14%,transparent)}.news-sort{display:flex;align-items:center;gap:8px;height:44px;padding:0 11px;border:1px solid var(--vc-border);border-radius:12px;color:var(--vc-muted);font-size:11px}.news-sort select{border:0;outline:0;background:transparent;color:var(--vc-text);font:inherit;font-weight:800}
+.news-filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px;padding-bottom:15px;border-bottom:1px solid var(--vc-border)}.news-filter{display:inline-flex;align-items:center;gap:8px;min-height:37px;padding:0 14px;border:1px solid var(--vc-border);border-radius:999px;background:transparent;color:var(--vc-muted);font:inherit;font-size:11px;font-weight:850;cursor:pointer;transition:background .2s,color .2s,border-color .2s}.news-filter:hover,.news-filter.active{border-color:var(--vc-accent);background:var(--vc-accent);color:#17120b}.news-filter span{font-size:10px;opacity:.75}.news-results-line{display:flex;justify-content:space-between;gap:12px;margin:14px 0;color:var(--vc-muted);font-size:10px}
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.news-card{overflow:hidden;border:1px solid var(--vc-border);border-radius:17px;background:var(--vc-surface);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}.news-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--vc-accent) 65%,var(--vc-border));box-shadow:0 14px 34px rgba(0,0,0,.08)}.news-card[hidden]{display:none}.news-card-image{position:relative;display:grid;place-items:center;aspect-ratio:16/9;overflow:hidden;background:var(--vc-surface-muted)}.news-card-image img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}.news-card:hover .news-card-image img{transform:scale(1.045)}.image-placeholder{color:var(--vc-accent);font-size:32px;font-weight:950}.image-placeholder span{opacity:.45}.card-category{position:absolute;right:12px;bottom:12px;padding:6px 9px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(12,12,16,.78);color:white;font-size:10px;font-weight:850;backdrop-filter:blur(10px)}.news-card-body{padding:15px}.news-card-meta{display:flex;justify-content:space-between;gap:8px;color:var(--vc-muted);font-size:10px;font-weight:800}.news-card h3{margin:12px 0 9px;font-size:15px;font-weight:900;line-height:1.7}.news-card h3 a{color:var(--vc-text);text-decoration:none}.news-card h3 a:hover{color:var(--vc-accent)}.news-card-body>p{display:-webkit-box;overflow:hidden;-webkit-line-clamp:3;-webkit-box-orient:vertical;margin:0 0 14px;color:var(--vc-muted);font-size:11px;line-height:1.85}.source-link{display:inline-flex;gap:7px;align-items:center;color:var(--vc-accent);font-size:11px;font-weight:900;text-decoration:none}.source-link span{transition:transform .2s}.source-link:hover span{transform:translate(2px,-2px)}
+.news-no-results,.news-empty{padding:32px;border:1px dashed var(--vc-border);border-radius:16px;color:var(--vc-muted);text-align:center}.news-no-results[hidden]{display:none}.news-no-results strong{color:var(--vc-text)}.news-no-results p{margin:8px 0 0;font-size:12px}.editorial-note{display:grid;grid-template-columns:minmax(180px,.7fr) minmax(0,1.3fr);gap:24px;margin:42px 0;padding:22px 24px;border-inline-start:3px solid var(--vc-accent);border-radius:12px;background:var(--vc-surface-muted)}.editorial-note h2{margin:5px 0 0;font-size:20px;font-weight:950}.editorial-note>p{margin:0;color:var(--vc-muted);font-size:12px;line-height:2}.news-extra{margin-top:44px}.news-review-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 14px}.news-empty{font-size:12px}
+@keyframes news-pulse{0%,100%{transform:scale(.85);opacity:.7}50%{transform:scale(1.2);opacity:1}}
+@media(prefers-reduced-motion:reduce){.masthead-mark i{animation:none}.news-card,.news-card-image img,.featured-image{transition:none}}
+@media(max-width:900px){.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-review-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.masthead-mark{width:135px;height:135px;font-size:42px}}
+@media(max-width:620px){.news-masthead{min-height:0;padding:24px}.masthead-mark{width:76px;height:76px;margin-inline-start:8px;font-size:25px}.masthead-mark:before{inset:7px}.masthead-mark:after{inset:-7px}.masthead-mark i{width:8px;height:8px;top:7px;right:10px}.news-masthead h1{font-size:clamp(2rem,9vw,3rem)}.featured-story{min-height:330px}.news-toolbar{align-items:stretch;flex-wrap:wrap}.toolbar-heading{width:100%}.news-search{width:100%;flex:1}.news-sort{flex:none}.news-grid{grid-template-columns:1fr;gap:13px}.news-card{display:grid;grid-template-columns:37% minmax(0,1fr)}.news-card-image{height:100%;min-height:172px;aspect-ratio:auto}.news-card-body{padding:12px}.news-card h3{margin:9px 0;font-size:13px;line-height:1.6}.news-card-meta{flex-direction:column;gap:4px}.news-card-body>p{font-size:10px;-webkit-line-clamp:2}.source-link{font-size:10px}.editorial-note{grid-template-columns:1fr;gap:9px;padding:17px}.news-review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.news-results-line{font-size:9px}}
 </style>
