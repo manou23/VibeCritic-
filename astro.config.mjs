@@ -16,7 +16,7 @@ export default defineConfig({
   base: isCloudflarePages ? '/' : '/VibeCritic-',
   trailingSlash: 'always',
   compressHTML: true,
-  integrations: [sitemap(), pagefind()],
+  integrations: [\n    sitemap({\n      // Limited-evidence articles carry a noindex directive and must not be advertised in XML sitemaps.\n      filter: (page) => !page.includes('/reviews/movie-heart-of-the-beast-1263337/'),\n    }),\n    pagefind(),\n  ],
   vite: {
     plugins: [tailwindcss()],
     build: { minify: 'esbuild', cssMinify: 'esbuild' },
