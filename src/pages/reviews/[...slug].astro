@@ -78,7 +78,7 @@ const reviewStructuredData = {
   '@context': 'https://schema.org',
   '@type': hasFinalRating ? 'Review' : 'Article',
   headline: d.headline,
-  name: d.title + (isPreview ? ' — قراءة استباقية' : isAudience ? ' — تقييم الجمهور' : isGtaLaunchReading ? ' — قراءة إطلاق أولية' : isLimited ? ' — قراءة محدودة الأدلة' : ' — مراجعة وتقييم'),
+  name: d.title + (isPreview ? ' — قراءة استباقية' : isAudience ? ' — تقييم الجمهور' : isGtaLaunchReading ? ' — قراءة إطلاق أولية' : isLimited ? ' — قراءة معلوماتية محدودة' : ' — مراجعة وتقييم'),
   description: d.summary,
   url: canonicalUrl,
   datePublished: (d.publishedAt ?? d.date).toISOString(),
@@ -94,7 +94,7 @@ const reviewStructuredData = {
 };
 
 ---
-<Base title={`${d.title} — ${isPreview ? 'قراءة استباقية' : isAudience ? 'تقييم الجمهور' : isLimited ? 'قراءة محدودة الأدلة' : 'مراجعة وتقييم'}`} description={reviewDescription} keywords={reviewKeywords} structuredData={reviewStructuredData} image={optimizeImage(d.backdrop || d.poster, 'backdrop')} pageType="article" publishedAt={(d.publishedAt ?? d.date).toISOString()} articleSection={typeLabel} noindex={isLimited}>
+<Base title={`${d.title} — ${isPreview ? 'قراءة استباقية' : isAudience ? 'تقييم الجمهور' : isLimited ? 'قراءة معلوماتية محدودة' : 'مراجعة وتقييم'}`} description={reviewDescription} keywords={reviewKeywords} structuredData={reviewStructuredData} image={optimizeImage(d.backdrop || d.poster, 'backdrop')} pageType="article" publishedAt={(d.publishedAt ?? d.date).toISOString()} articleSection={typeLabel} noindex={isLimited}>
 <ReadingProgress />
 <article class="wrap article-page">
   <nav class="article-breadcrumbs" aria-label="مسار الصفحة"><a href={url('')}>الرئيسية</a><span aria-hidden="true">/</span><a href={url(`category/${d.type}/`)}>{TYPE_LABEL[d.type]}</a><span aria-hidden="true">/</span><span aria-current="page">{d.title}</span></nav>
@@ -191,7 +191,7 @@ const reviewStructuredData = {
               <h3>{entry.data.title}</h3>
               <p>{entry.data.headline}</p>
               <div class="related-review-meta">
-                <span>{entry.data.reviewMode === 'preview' ? 'قراءة استباقية' : entry.data.reviewMode === 'limited' ? 'قراءة محدودة الأدلة' : entry.data.reviewMode === 'audience' ? 'جمهور ' + (entry.data.sourceName || 'المصدر') + ' · ' + Number(entry.data.sourceRating).toFixed(1) + '/' + (entry.data.sourceRatingScale || 10) : Number.isFinite(Number(entry.data.score)) ? Number(entry.data.score).toFixed(1) + ' / 10' : 'غير مصنف'}</span>
+                <span>{entry.data.reviewMode === 'preview' ? 'قراءة استباقية' : entry.data.reviewMode === 'limited' ? 'قراءة معلوماتية محدودة' : entry.data.reviewMode === 'audience' ? 'جمهور ' + (entry.data.sourceName || 'المصدر') + ' · ' + Number(entry.data.sourceRating).toFixed(1) + '/' + (entry.data.sourceRatingScale || 10) : Number.isFinite(Number(entry.data.score)) ? Number(entry.data.score).toFixed(1) + ' / 10' : 'غير مصنف'}</span>
                 <span>{similarReviews.length>0 ? (tagHits>0 ? 'موضوعات مشتركة' : 'تصنيفات متقاربة') : 'أحدث مراجعة'}</span>
               </div>
             </div>
