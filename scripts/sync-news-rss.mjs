@@ -57,6 +57,15 @@ const cleanTitle = (s) => plainText(s).replace(/\s*[|—-]\s*(PlayStation\.Blog|
 const now = Date.now();
 const cutoff = now - MAX_AGE_DAYS * 86400000;
 const collected = [];
+const previousByUrl = new Map();
+try {
+  const previous = JSON.parse(await readFile(OUT, 'utf8'));
+  if (Array.isArray(previous)) {
+    for (const item of previous) {
+      if (item?.url) previousByUrl.set(item.url.toLowerCase().replace(/\/$/, ''), item);
+    }
+  }
+} catch {}
 
 for (const source of SOURCES) {
   try {
@@ -74,11 +83,14 @@ for (const source of SOURCES) {
       const link = canonical(attr(linkNode?.[1] ?? '', 'href') || plainText(tag(item, 'link')) || plainText(tag(item, 'guid')));
       const dateRaw = tag(item, 'pubDate') || tag(item, 'published') || tag(item, 'updated') || tag(item, 'date');
       const publishedAt = new Date(plainText(dateRaw));
-      const summary = plainText(tag(item, 'description') || tag(item, 'summary') || tag(item, 'encoded')).slice(0, 360);
+      const rssSummary = plainText(tag(item, 'description') || tag(item, 'summary') || tag(item, 'encoded')).slice(0, 360);
       if (!title || !link || !Number.isFinite(publishedAt.valueOf()) || publishedAt.valueOf() > now + 86400000 || publishedAt.valueOf() < cutoff) continue;
+      const previous = previousByUrl.get(link.toLowerCase().replace(/\/$/, ''));
       collected.push({
-        id: link, title, url: link, publishedAt: publishedAt.toISOString(), summary,
-        image: imageFrom(item), source: source.name, category: resolveNewsCategory(link, source.category), sourceType: source.kind,
+        id: link, title, url: link, publishedAt: publishedAt.toISOString(),
+        summary: rssSummary || previous?.summary || '',
+        image: imageFrom(item) || previous?.image || '',
+        source: source.name, category: resolveNewsCategory(link, source.category), sourceType: source.kind,
       });
       accepted++;
     }
