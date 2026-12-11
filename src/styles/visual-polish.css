@@ -1,0 +1,83 @@
+/* VibeCritic — restrained visual polish; preserves the existing layout and palette. */
+:root{
+  --vc-polish-ease:cubic-bezier(.2,.75,.25,1);
+}
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{
+  outline:3px solid color-mix(in srgb,var(--vc-accent) 78%,white)!important;
+  outline-offset:3px!important;
+}
+.site-header{
+  box-shadow:0 5px 22px rgba(32,25,16,.045);
+  transition:background-color .22s ease,box-shadow .22s ease;
+}
+.site-nav{min-height:74px}
+.site-links a{
+  text-underline-offset:6px;
+  text-decoration-thickness:2px;
+  transition:color .2s ease,background-color .2s ease;
+}
+.header-search,.theme-toggle,.menu-toggle,.site-search-close,
+.spotlight-controls button,.trending-controls button{
+  min-width:44px;
+  min-height:44px;
+  border-radius:12px;
+  transition:transform .2s var(--vc-polish-ease),background-color .2s ease,border-color .2s ease;
+}
+.header-search:hover,.theme-toggle:hover,.menu-toggle:hover,
+.site-search-close:hover,.spotlight-controls button:hover:not(:disabled),
+.trending-controls button:hover{
+  transform:translateY(-2px);
+}
+.catalog-section{scroll-margin-top:96px}
+.catalog-heading{margin-bottom:22px}
+.catalog-heading h2{line-height:1.35}
+.catalog-heading>div>p:last-child{
+  max-width:680px;
+  line-height:1.9;
+}
+.catalog-more{min-height:40px;align-items:center}
+.catalog-rail{
+  scroll-padding-inline:8px;
+  overscroll-behavior-inline:contain;
+}
+.review-card,.trend-card,.category-tile{
+  transition:transform .28s var(--vc-polish-ease),box-shadow .28s ease,border-color .2s ease;
+}
+.review-card:hover,.trend-card:hover,.category-tile:hover{
+  transform:translateY(-4px);
+}
+.review-poster-wrap{isolation:isolate}
+.review-poster{backface-visibility:hidden}
+.review-title{overflow-wrap:anywhere}
+.review-headline{line-height:1.85}
+.discovery-hero,.spotlight-slider{
+  box-shadow:0 18px 46px rgba(32,25,16,.10);
+}
+.spotlight-title{ text-wrap:balance; }
+.site-search-dialog{
+  border:1px solid var(--vc-border);
+  box-shadow:0 24px 80px rgba(20,16,12,.24);
+}
+.site-search-dialog::backdrop{background:rgba(15,13,11,.58);backdrop-filter:blur(3px)}
+.article-body h2{scroll-margin-top:100px}
+.article-body img{max-width:100%;height:auto;border-radius:12px}
+.site-footer{line-height:2.1}
+.dark-mode .site-header{box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.dark-mode .discovery-hero,.dark-mode .spotlight-slider{box-shadow:0 18px 48px rgba(0,0,0,.24)}
+.dark-mode .site-search-dialog{background:var(--vc-surface);color:var(--vc-text)}
+@media(max-width:760px){
+  .site-nav{min-height:66px}
+  .catalog-heading{align-items:flex-start}
+  .catalog-heading>div{min-width:0}
+  .catalog-more{flex:0 0 auto}
+  .review-card:hover,.trend-card:hover,.category-tile:hover{transform:none}
+  .discovery-hero,.spotlight-slider{box-shadow:0 12px 30px rgba(32,25,16,.09)}
+}
+@media(max-width:390px){
+  .header-search,.theme-toggle,.menu-toggle{min-width:40px;min-height:40px}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-header,.site-links a,.header-search,.theme-toggle,.menu-toggle,
+  .site-search-close,.spotlight-controls button,.trending-controls button,
+  .review-card,.trend-card,.category-tile{transition:none!important}
+}
