@@ -26,7 +26,7 @@ const tag = (xml, name) => {
   const re = new RegExp('<(?:[\\w.-]+:)?' + name + '(?:\\s[^>]*)?>([\\s\\S]*?)<\\/(?:[\\w.-]+:)?' + name + '\\s*>', 'i');
   return re.exec(xml)?.[1] ?? '';
 };
-const attr = (xml, name) => new RegExp('\\b' + name + '=["\\']([^"\\']+)["\\']', 'i').exec(xml)?.[1] ?? '';
+const attr = (xml, name) => { const double = new RegExp(name + '="([^"]+)"', 'i').exec(xml)?.[1]; const single = new RegExp(name + "='([^']+)'", 'i').exec(xml)?.[1]; return double ?? single ?? ''; };
 const imageFrom = (item) => {
   const enclosure = /<(?:[\w.-]+:)?enclosure\b([^>]*)>/i.exec(item)?.[1] ?? '';
   const media = /<(?:media|itunes):(?:content|thumbnail)\b([^>]*)>/i.exec(item)?.[1] ?? '';
