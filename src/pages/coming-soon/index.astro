@@ -1,0 +1,57 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, TYPE_LABEL, optimizeImage } from '../../consts';
+const all = await getCollection('reviews');
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Algiers' }).format(new Date());
+const upcoming = all
+  .filter((item) => {
+    const date = String(item.data.releaseDate || '').slice(0, 10);
+    return /^\d{4}-\d{2}-\d{2}$/.test(date) && date >= today;
+  })
+  .sort((a, b) => String(a.data.releaseDate).localeCompare(String(b.data.releaseDate)));
+const featured = upcoming[0];
+const formatDate = (value) => new Intl.DateTimeFormat('ar-DZ', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(value + 'T00:00:00Z'));
+---
+<Base title="قريباً — الإصدارات المنتظرة" description="تابع مواعيد إصدار الألعاب والأفلام والمسلسلات القادمة، واكتشف المعاينات الاستباقية المنشورة على VibeCritic." image={featured?.data.backdrop || featured?.data.poster}>
+  <section class="wrap discovery-page">
+    <header class="discovery-heading">
+      <p class="catalog-eyebrow">VIBECRITIC / COMING SOON</p>
+      <h1>قريباً على شاشتك ومنصاتك</h1>
+      <p>دليل الإصدارات القادمة من الألعاب والأفلام والمسلسلات، مرتب حسب موعد الإصدار المسجل. نعرض المعاينات بوصفها قراءة استباقية، لا مراجعات نهائية.</p>
+    </header>
+    {featured && <a class="coming-feature" href={url(`reviews/${featured.id}/`)}>
+      {featured.data.backdrop || featured.data.poster ? <img src={optimizeImage(featured.data.backdrop || featured.data.poster)} alt="" loading="eager"/> : null}
+      <span class="coming-feature-shade"></span>
+      <span class="coming-feature-copy">
+        <span class="coming-feature-kicker">أقرب إصدار مسجل</span>
+        <strong>{featured.data.title}</strong>
+        <span>{formatDate(String(featured.data.releaseDate).slice(0,10))} · {TYPE_LABEL[featured.data.type]}</span>
+        <span class="coming-feature-cta">اكتشف التفاصيل ←</span>
+      </span>
+    </a>}
+    <div class="catalog-heading coming-list-heading">
+      <div><p class="catalog-eyebrow">UPCOMING RELEASES</p><h2>قائمة الإصدارات القادمة</h2><p>{upcoming.length} عملاً بتاريخ إصدار مستقبلي مسجل في مكتبة الموقع.</p></div>
+      <a class="catalog-more" href={url('release-calendar/')}>عرض التقويم ←</a>
+    </div>
+    <div class="coming-grid">
+      {upcoming.map((item) => <a class="coming-card" href={url(`reviews/${item.id}/`)}>
+        <span class="coming-poster">{item.data.poster ? <img src={optimizeImage(item.data.poster)} alt="" loading="lazy"/> : <span aria-hidden="true">✦</span>}</span>
+        <span class="coming-copy">
+          <span class="coming-meta">{TYPE_LABEL[item.data.type]} <i>•</i> {formatDate(String(item.data.releaseDate).slice(0,10))}</span>
+          <strong>{item.data.title}</strong>
+          <span class="coming-summary">{item.data.summary}</span>
+          <span class="coming-link">{item.data.reviewMode === 'preview' ? 'اقرأ المعاينة' : 'تفاصيل العمل'} ←</span>
+        </span>
+      </a>)}
+    </div>
+    {upcoming.length === 0 && <p class="coming-empty">لا توجد حالياً إصدارات قادمة بتاريخ موثوق في مكتبة VibeCritic. لن نعرض مواعيد تخمينية.</p>}
+  </section>
+</Base>
+<style>
+.discovery-page{padding:clamp(28px,5vw,58px) 0 76px}.discovery-heading{max-width:850px;margin-bottom:30px}.discovery-heading h1{margin:8px 0 12px;font-size:clamp(2rem,5vw,3.8rem);font-weight:950;line-height:1.2;letter-spacing:-.035em}.discovery-heading>p:last-child{max-width:760px;color:var(--vc-muted);line-height:2}
+.coming-feature{position:relative;isolation:isolate;display:flex;min-height:clamp(250px,38vw,430px);overflow:hidden;border:1px solid var(--vc-border);border-radius:24px;background:var(--vc-surface-muted);color:#fff;text-decoration:none}.coming-feature>img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover}.coming-feature-shade{position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,rgba(5,7,12,.94),rgba(5,7,12,.08) 85%),linear-gradient(90deg,rgba(5,7,12,.5),transparent)}.coming-feature-copy{align-self:end;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:clamp(22px,5vw,48px);max-width:800px}.coming-feature-kicker,.coming-meta{font-size:11px;font-weight:900;color:var(--vc-accent);letter-spacing:.04em}.coming-feature-copy strong{font-size:clamp(1.8rem,4vw,3.2rem);font-weight:950;line-height:1.2}.coming-feature-copy>span:nth-child(3){font-size:13px;color:#ffffffd6}.coming-feature-cta{margin-top:6px;padding:10px 15px;border-radius:999px;background:var(--vc-accent);color:#17120b;font-size:12px;font-weight:950}
+.coming-list-heading{margin:48px 0 20px}.coming-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.coming-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:15px;min-width:0;padding:12px;border:1px solid var(--vc-border);border-radius:16px;background:var(--vc-surface);color:var(--vc-text);text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}.coming-card:hover{transform:translateY(-3px);border-color:var(--vc-accent);box-shadow:0 12px 30px #0002}.coming-poster{display:grid;place-items:center;overflow:hidden;aspect-ratio:2/3;border-radius:10px;background:var(--vc-surface-muted);color:var(--vc-accent);font-size:30px}.coming-poster img{width:100%;height:100%;object-fit:cover}.coming-copy{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0;padding:4px 0}.coming-meta{color:var(--vc-muted);font-size:10px}.coming-meta i{font-style:normal;color:var(--vc-accent)}.coming-copy strong{font-size:16px;font-weight:950;line-height:1.55}.coming-summary{display:-webkit-box;overflow:hidden;-webkit-line-clamp:3;-webkit-box-orient:vertical;color:var(--vc-muted);font-size:11px;line-height:1.8}.coming-link{margin-top:auto;color:var(--vc-accent-deep);font-size:11px;font-weight:900}.coming-empty{padding:28px;border:1px dashed var(--vc-border);border-radius:14px;color:var(--vc-muted);text-align:center;line-height:1.9}
+@media(max-width:700px){.coming-grid{grid-template-columns:1fr}.coming-card{grid-template-columns:92px minmax(0,1fr);gap:12px;padding:9px}.coming-copy strong{font-size:14px}.coming-summary{-webkit-line-clamp:2}.coming-feature{min-height:290px}}
+@media(prefers-reduced-motion:reduce){.coming-card{transition:none}.coming-card:hover{transform:none}}
+</style>
