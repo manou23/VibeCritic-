@@ -12,7 +12,7 @@ const preview = { ...review('the-odyssey-preview', 'The Odyssey', 'movie'), data
 
 assert.equal(normalizeReviewTitle('  DUNE:—Part Two! '), 'dune part two');
 assert.equal(findMatchingReview({ title: 'Dune: Part Two', category: 'movies' }, [dune]), dune);
-assert.equal(findMatchingReview({ title: 'Dune Part Two', category: 'movies' }, [dune]), null);
+assert.equal(findMatchingReview({ title: 'Dune Part Two: The Film', category: 'movies' }, [dune]), null);
 assert.equal(findMatchingReview({ title: 'Grand Theft Auto VI', category: 'games' }, [game]), game);
 assert.equal(findMatchingReview({ title: 'Grand Theft Auto VI', category: 'movies' }, [game]), null);
 assert.equal(findMatchingReview({ title: 'The Odyssey', category: 'movies' }, [preview]), null);
