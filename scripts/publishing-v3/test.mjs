@@ -800,6 +800,46 @@ delete process.env.PUBLISHER_V3_GEMINI_MODEL;
 delete process.env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS;
 const optionalReviewer = await geminiReviewer.reviewArticle({title:"Test"}, {});
 assert.equal(optionalReviewer.skipped,true);
+// Long-form fallback hardening: Groq must receive a usable completion budget and a
+// truncated JSON response must be rejected so the next provider can take over.
+process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "false";
+process.env.PUBLISHER_V3_OPENAI_ENABLED = "false";
+process.env.OPENAI_API_KEY = "";
+process.env.GEMINI_API_KEY = "";
+process.env.GROQ_API_KEY = "test-groq-hardening-key";
+process.env.OPENROUTER_API_KEY = "test-openrouter-hardening-key";
+process.env.PUBLISHER_V3_OPENROUTER_MIN_DAILY_REQUESTS = "3";
+let groqHardeningCalls = 0;
+let openRouterHardeningCalls = 0;
+globalThis.fetch = async (url, options) => {
+  if (String(url).includes("api.groq.com")) {
+    groqHardeningCalls++;
+    const body = JSON.parse(options.body);
+    assert.equal(body.max_completion_tokens,6000);
+    return {ok:true,json:async()=>({choices:[{finish_reason:"length",message:{content:'{"unfinished":'}}],usage:{total_tokens:1800}})};
+  }
+  if (String(url) === "https://openrouter.ai/api/v1/key") {
+    return {ok:true,json:async()=>({data:{free_model_daily_requests:{remaining:10,limit:20}}})};
+  }
+  if (String(url).includes("openrouter.ai/api/v1/chat/completions")) {
+    openRouterHardeningCalls++;
+    const body = JSON.parse(options.body);
+    assert.equal(body.max_tokens,6000);
+    return {ok:true,json:async()=>({choices:[{finish_reason:"stop",message:{content:'{"writer":"openrouter-after-truncation"}'}}],usage:{total_tokens:40}})};
+  }
+  throw new Error("Unexpected provider request: "+url);
+};
+const hardenedProviders = await import("./providers.mjs?long-form-fallback-hardening");
+const hardenedDraft = await hardenedProviders.generateJson("long-form article prompt",{maxTokens:14000});
+assert.equal(hardenedDraft.provider,"openrouter");
+assert.deepEqual(hardenedDraft.value,{writer:"openrouter-after-truncation"});
+assert.equal(hardenedDraft.requests,2);
+assert.equal(groqHardeningCalls,1);
+assert.equal(openRouterHardeningCalls,1);
+process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "false";
+process.env.OPENROUTER_API_KEY = "";
+process.env.GROQ_API_KEY = "";
+
 globalThis.fetch = originalFetch;
 
 const after = await withRunLock(async () => "lock-released", lock);
