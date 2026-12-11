@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolveNewsCategory } from './news-category.mjs';
 import { extractArticleMetadata } from './news-metadata.mjs';
+import { isRelevantNews } from './news-relevance.mjs';
 
 const SOURCES = [
   { name: 'PlayStation Blog', url: 'https://blog.playstation.com/feed/', category: 'games', kind: 'official' },
@@ -84,6 +85,7 @@ for (const source of SOURCES) {
       const dateRaw = tag(item, 'pubDate') || tag(item, 'published') || tag(item, 'updated') || tag(item, 'date');
       const publishedAt = new Date(plainText(dateRaw));
       const rssSummary = plainText(tag(item, 'description') || tag(item, 'summary') || tag(item, 'encoded')).slice(0, 360);
+      if (!isRelevantNews({ title, summary: rssSummary, category: source.category })) continue;
       if (!title || !link || !Number.isFinite(publishedAt.valueOf()) || publishedAt.valueOf() > now + 86400000 || publishedAt.valueOf() < cutoff) continue;
       const previous = previousByUrl.get(link.toLowerCase().replace(/\/$/, ''));
       collected.push({
