@@ -101,6 +101,7 @@ const enrichWorker = async () => {
       const page = await fetch(item.url, {
         headers: { 'user-agent': 'VibeCriticNewsBot/1.0 (+https://vibecritic.pages.dev/news/)', accept: 'text/html,application/xhtml+xml' },
         signal: AbortSignal.timeout(7000),
+        redirect: 'manual',
       });
       if (!page.ok || !/text\/html|application\/xhtml\+xml/i.test(page.headers.get('content-type') ?? '')) continue;
       const finalUrl = new URL(page.url);
