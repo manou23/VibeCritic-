@@ -1,4 +1,5 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { resolveNewsCategory } from './news-category.mjs';
 
 const SOURCES = [
   { name: 'PlayStation Blog', url: 'https://blog.playstation.com/feed/', category: 'games', kind: 'official' },
@@ -76,7 +77,7 @@ for (const source of SOURCES) {
       if (!title || !link || !Number.isFinite(publishedAt.valueOf()) || publishedAt.valueOf() > now + 86400000 || publishedAt.valueOf() < cutoff) continue;
       collected.push({
         id: link, title, url: link, publishedAt: publishedAt.toISOString(), summary,
-        image: imageFrom(item), source: source.name, category: source.category, sourceType: source.kind,
+        image: imageFrom(item), source: source.name, category: resolveNewsCategory(link, source.category), sourceType: source.kind,
       });
       accepted++;
     }
