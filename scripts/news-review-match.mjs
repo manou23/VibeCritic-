@@ -8,7 +8,7 @@ export function normalizeReviewTitle(value) {
   return String(value ?? '')
     .normalize('NFKC')
     .toLocaleLowerCase()
-    .replace(/[‘’“”"'\`]/g, '')
+    .replace(/[‘’“”"']/g, '')
     .replace(/[–—-]/g, ' ')
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim()
