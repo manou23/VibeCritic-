@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReviewCard from '../../components/ReviewCard.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../consts';
+const all = await getCollection('reviews');
+const byPublished = [...all].sort((a,b)=>(b.data.publishedAt ?? b.data.date).valueOf()-(a.data.publishedAt ?? a.data.date).valueOf());
+const latestReviews = byPublished.filter(item => item.data.reviewMode === 'review').slice(0,8);
+const previews = byPublished.filter(item => item.data.reviewMode === 'preview').slice(0,4);
+---
+<Base title="الأخبار والتغطية" description="تابع أحدث ما تنشره VibeCritic من مراجعات ومعاينات تحريرية للألعاب والأفلام والمسلسلات.">
+  <section class="wrap news-page">
+    <header class="news-hero">
+      <p class="catalog-eyebrow">VIBECRITIC / NEWSROOM</p>
+      <h1>الأخبار والتغطية</h1>
+      <p>مساحة تجمع أحدث تغطيات VibeCritic التحريرية، من المراجعات المنشورة إلى المعاينات الاستباقية للأعمال المنتظرة.</p>
+      <div class="news-hero-links"><a href={url('coming-soon/')}>الإصدارات القادمة ←</a><a href={url('release-calendar/')}>تقويم الإصدارات ←</a></div>
+    </header>
+    <div class="news-integrity-note"><strong>معيارنا التحريري</strong><p>لا نعرض خبراً عاجلاً أو معلومة متغيرة على أنها حقيقة من دون مصدر يمكن التحقق منه. هذه الصفحة تعرض حالياً مواد VibeCritic التحريرية المنشورة؛ وسيُفصل موجز الأخبار المستقلة عند توفر تدفق موثوق للمصادر.</p></div>
+    <section class="catalog-section news-section">
+      <div class="catalog-heading"><div><p class="catalog-eyebrow">LATEST REVIEWS</p><h2>أحدث المراجعات</h2><p>آخر الأحكام التحريرية المنشورة في مكتبة VibeCritic.</p></div><a class="catalog-more" href={url('magazine/latest/')}>كل المراجعات ←</a></div>
+      {latestReviews.length ? <div class="news-review-grid">{latestReviews.map(review => <ReviewCard review={review}/>)}</div> : <p class="news-empty">لا توجد مراجعات منشورة حالياً.</p>}
+    </section>
+    <section class="catalog-section news-section">
+      <div class="catalog-heading"><div><p class="catalog-eyebrow">ADVANCE COVERAGE</p><h2>معاينات الأعمال المنتظرة</h2><p>قراءات مبنية على المعلومات المتاحة قبل الإصدار، وليست مراجعات نهائية.</p></div><a class="catalog-more" href={url('coming-soon/')}>كل القادم ←</a></div>
+      {previews.length ? <div class="news-review-grid">{previews.map(review => <ReviewCard review={review}/>)}</div> : <p class="news-empty">لا توجد معاينات استباقية منشورة حالياً.</p>}
+    </section>
+  </section>
+</Base>
+<style>
+.news-page{padding:clamp(28px,5vw,58px) 0 76px}.news-hero{position:relative;overflow:hidden;padding:clamp(26px,5vw,54px);border:1px solid var(--vc-border);border-radius:24px;background:radial-gradient(circle at 12% 18%,color-mix(in srgb,var(--vc-accent) 19%,transparent),transparent 34%),var(--vc-surface)}.news-hero h1{margin:8px 0 12px;font-size:clamp(2rem,5vw,3.8rem);font-weight:950;line-height:1.2;letter-spacing:-.035em}.news-hero>p:not(.catalog-eyebrow){max-width:760px;color:var(--vc-muted);line-height:2}.news-hero-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.news-hero-links a{display:inline-flex;align-items:center;min-height:42px;padding:0 15px;border:1px solid var(--vc-border);border-radius:999px;color:var(--vc-text);font-size:11px;font-weight:900;text-decoration:none}.news-hero-links a:first-child{border-color:var(--vc-accent);background:var(--vc-accent);color:#17120b}.news-integrity-note{display:grid;grid-template-columns:145px minmax(0,1fr);gap:16px;margin:22px 0 36px;padding:18px 20px;border-inline-start:4px solid var(--vc-accent);border-radius:12px;background:var(--vc-surface-muted)}.news-integrity-note strong{font-size:13px;font-weight:950}.news-integrity-note p{margin:0;color:var(--vc-muted);font-size:12px;line-height:1.9}.news-section{margin-top:36px}.news-review-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 14px}.news-empty{padding:22px;border:1px dashed var(--vc-border);border-radius:12px;color:var(--vc-muted);text-align:center}
+@media(max-width:850px){.news-review-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.news-integrity-note{grid-template-columns:1fr;gap:6px;padding:14px}.news-review-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 10px}}
+</style>
