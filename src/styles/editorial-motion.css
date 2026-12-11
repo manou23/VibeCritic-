@@ -172,6 +172,28 @@ body {
 .dark-mode .catalog-poster-info small { color: var(--text-secondary); }
 .catalog-empty { background: var(--bg-elevated); border-color: var(--border-subtle); }
 
+
+.review-score-preview {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border-color: var(--border-subtle);
+}
+.review-score-audience {
+  background: color-mix(in srgb, var(--bg-elevated) 88%, var(--accent));
+  color: var(--text-primary);
+  border-color: color-mix(in srgb, var(--accent) 48%, var(--border-subtle));
+}
+.review-score-limited {
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border-color: var(--border-subtle);
+}
+.dark-mode .review-score-preview,
+.dark-mode .review-score-limited {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+}
+
 /* Spotlight: layered cinema glow with restrained, legible controls. */
 .spotlight-slider {
   border: 1px solid rgba(255,255,255,.08);
@@ -215,7 +237,7 @@ body {
 .spotlight-progress span {
   width: 100% !important;
   transform: scaleX(var(--spotlight-progress, .2));
-  transform-origin: left center;
+  transform-origin: right center;
   transition: transform .48s var(--vc-motion-ease);
 }
 .dark-mode .spotlight-slider { border-color: rgba(255,255,255,.08); }
@@ -239,7 +261,7 @@ body {
 .site-search-dialog::backdrop {
   background: rgba(8, 11, 16, .64);
   backdrop-filter: blur(7px);
-  transition: background-color .24s ease, backdrop-filter .24s ease;
+  transition: background-color .24s ease;
 }
 .site-search-panel { background: var(--bg-surface); }
 .site-search-result {
