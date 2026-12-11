@@ -34,7 +34,7 @@ export function extractArticleMetadata(html = '', pageUrl = '') {
   let image = '';
   if (rawImage) {
     try {
-      const parsed = new URL(rawImage, pageUrl);
+      const parsed = new URL(rawImage, pageUrl || undefined);
       if (parsed.protocol === 'https:') image = parsed.href;
     } catch {}
   }
