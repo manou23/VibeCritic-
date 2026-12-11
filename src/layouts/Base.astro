@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import '../styles/visual-polish.css';
+import '../styles/editorial-motion.css';
 import { getCollection } from 'astro:content';
 import PagefindConfig from 'astro-pagefind/components/PagefindConfig.astro';
 import { SITE_NAME, SITE_DESC, url } from '../consts';
@@ -271,6 +272,50 @@ normalizedSearchInput?.addEventListener('input',()=>{
  if(!matches.length){const empty=document.createElement('p');empty.textContent='لا توجد مراجعات مطابقة. جرّب كتابة جزء آخر من الاسم.';normalizedSearchResults.append(empty);return;}
  for(const item of matches){const link=document.createElement('a');link.className='site-search-result';link.href=item.href;const title=document.createElement('strong');title.textContent=item.title;const summary=document.createElement('span');summary.textContent=item.summary;link.append(title,summary);normalizedSearchResults.append(link);}
 });</script>
+
+<script is:inline>
+/* VibeCritic editorial motion: one-shot reveals and a paint-light sticky header state. */
+(() => {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const header = document.querySelector('.site-header');
+  let headerScrolled = false;
+  const syncHeader = () => {
+    const next = window.scrollY > 12;
+    if (next === headerScrolled) return;
+    headerScrolled = next;
+    header?.classList.toggle('is-scrolled', next);
+  };
+  syncHeader();
+  window.addEventListener('scroll', syncHeader, { passive: true });
+
+  if (reducedMotion || !('IntersectionObserver' in window)) return;
+  const targets = [...document.querySelectorAll(
+    '.catalog-heading, .catalog-rail > *, .review-grid > .review-card, .spotlight-copy, .spotlight-controls'
+  )];
+  if (!targets.length) return;
+
+  targets.forEach((target, index) => {
+    target.setAttribute('data-vc-reveal', '');
+    target.style.setProperty('--vc-reveal-delay', Math.min(index % 8, 5) * 55 + 'ms');
+  });
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const target = entry.target;
+      target.style.willChange = 'transform, opacity';
+      target.classList.add('is-visible');
+      observer.unobserve(target);
+      target.addEventListener('transitionend', () => {
+        target.style.willChange = 'auto';
+      }, { once: true });
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -7% 0px' });
+
+  document.documentElement.classList.add('vc-motion-ready');
+  targets.forEach((target) => observer.observe(target));
+})();
+</script>
 
 <script is:inline>
 (()=>{
