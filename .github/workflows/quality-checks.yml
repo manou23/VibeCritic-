@@ -106,6 +106,8 @@ jobs:
           node --check scripts/ingest-d1-catalog-knowledge.mjs
           npm run test:knowledge-catalog
           npm run test:knowledge-retrieval
+      - name: Test verified news feeds
+        run: npm run test:news-feeds
       - name: Validate review scores
         run: npm run validate:reviews
       - name: Build production site
