@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-11T10:16:23.957Z",
+  "updatedAt": "2026-12-11T13:16:58.522Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -11064,14 +11064,237 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-11T10:16:23.824Z",
-      "updatedAt": "2026-12-11T10:16:23.957Z",
-      "nextAttemptAt": "2026-12-11T11:16:23.957Z",
-      "evidence": null,
+      "updatedAt": "2026-12-11T13:16:58.521Z",
+      "nextAttemptAt": "2026-12-11T15:16:58.521Z",
+      "evidence": {
+        "title": "Digger",
+        "type": "movie",
+        "collectedAt": "2026-12-11T13:16:15.002Z",
+        "sourceId": "movie:1248832",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1248832",
+        "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1248832",
+            "extract": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Digger",
+            "extract": "A Digger is someone who digs. Digger or diggers may refer to: == Equipment == Digger D-250, a demining machine produced by Digger Foundation Excavator, heavy construction equipment consisting of a boom, dipper, bucket and cab on a rotating platform Backhoe loader, digger or mini digger in British parlance Backhoe, digger or mini digger in British parlance == People == Digger (nickname) Digger (soldier), Australian and New Zealand slang for a veteran Digger Okonkwo (born 1977), Nigerian former footballer who played in Malta Digger Indians, ethnic slur for various groups of Native Americans in the southwestern US Digger, a person who frequently submits or reads stories on the website Digg == Arts and entertainment == The Diggers (Van Gogh), an 1889 painting by Vincent van Gogh === Fictional characters === Willard \"Digger\" Barnes, in the American television series Dallas George \"Digger\" Harkness, the first Captain Boomerang DC Comics villain Digby \"Digger\" O'Dell, on the American radio and television shows Life of Riley and the 1949 film Diggers, characters in the video game Mega Man Legends Digger (Marvel Comics), the name of two Marvel Comics characters Digger, a character in Kathryn Lasky...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.diggermovie.com",
+            "url": "https://www.diggermovie.com/",
+            "extract": "Find showtimes near you and see Tom Cruise in Alejandro G. Iñárritu’s VistaVision comedy. Get tickets for Digger, now playing in theaters and IMAX. Academy Award-winning filmmaker Alejandro G. Iñárritu returns with his original film DIGGER , starring Tom Cruise in the title role. The most powerful man in the world embarks on a frantic mission to prove he is humanity’s savior before the disaster he’s unleashed destroys everything. Cruise stars alongside Oscar winner Riz Ahmed, John Goodman, Oscar nominee Sandra Hüller, Michael Stuhlbarg, and Oscar nominee Jesse Plemons. Iñárritu directed from a screenplay by Iñárritu & Oscar-winners Alexander Dinelaris & Nicolás Giacobone, and Sabina Berman, story by Berman & Iñárritu and Jez Butterworth. The film is produced by Iñárritu, Oscar nominee Mary Parent, Cruise, and executive produced by Joshua Grode. Joining Iñárritu behind the camera are previous collaborators Oscar-winning director of photography Emmanuel Lubezki; editors Conor O’Neill and Oscar winner Stephen Mirrone; Oscar-nominated costume designer Jacqueline West; Oscar-winning makeup and hair designer Alessandro Bertolazzi; and Oscar-nominated casting director Francine Maisler; along with Oscar-winning production designer Dennis Gassner and production designer Richard Johnson, Oscar-winning prosthetic makeup designer Kazu Hiro, and composer Cosmo Sheldrake. Warner Bros. Pictures Presents A Legendary Pictures Production, An Alejandro G. Iñárritu Film, DIGGER , shot entirely in VistaVision and released in theaters and IMAX® across North America on October 2, and internationally beginning 30 September 2026. It will be distributed by Warner Bros. Pictures.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt31450459. External ratings: Rotten Tomatoes 53%. Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1248832",
+            "extract": "Tagline: A man. A plan. A meltdown.. Budget: 180000000. Revenue: 50850116. Keywords: capitalism, greed, climate change, dark comedy, redemption, satire, billionaire, oil industry, ego, corporate power, political satire, aggressive, environmental disaster, satirical, ironic, political, power, absurd, depressing, assertive. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "www.empireonline.com",
+            "title": "The Well-Digger’s Daughter Review - www.empireonline.com",
+            "url": "https://www.empireonline.com/movies/reviews/well-digger-daughter-review/",
+            "extract": "Daniel Auteuil shot to fame in adaptations of Marcel Pagnol’s Jean De Florette and Manon Des Sources. Now he’s made his directorial debut adapting another Pagnol tale, which the writer himself filmed in 1940. It’s a sweetly emotional business about the travails between the proud well-digger (Auteuil), his beauteous daughter (Astrid Bergès-Frisbey) and a rich man’s son (Nicolas Duvauchelle), who flies off to war not knowing he’s left the poor girl pregnant. With Papa’s honour sullied and his kind, middle- aged pal (Kad Merad) offering marriage, what’s a girl to do? An expert ensemble and assured direction incline to the lighter side of melodrama and the young lovers are pretty, as are the sunny locations.",
+            "publishedAt": "Thu, 24 Nov 2011 08:00:00 GMT",
+            "discoveryProvider": "Google News — empireonline.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Gold Digger review – the twisty toyboy thriller that will get everyone talking - The Guardian",
+            "url": "https://www.theguardian.com/tv-and-radio/2019/nov/12/gold-digger-review-the-twisty-toyboy-thriller-that-will-get-everyone-talking",
+            "extract": "Julia Ormond stars in an unnerving drama that squashes stereotypes about women’s sexuality. Prepare to be hooked A s someone who lived through this seminal moment in human history, I can confidently state that the simplicity to febrile conversational avenues ratio attained by the premise of Indecent Proposal in 1993 – what would you do if multimillionaire Robert Redford offered you $1m to sleep with your wife – will never be equalled. But Gold Digger (BBC One) is a bold and hugely entertaining attempt by writer Marnie Dickens. It asks how you would react if your 60-year-old mother/ex-wife/friend became involved with a man nearly 30 years her junior – or how you would react if a man nearly half your age came on to you. And, of course, poses the wider question of how society views female sexuality versus men’s as they move through life, and how brutal it can be. There is something for everyone here, my friends. Julia Day (Julia Ormond, and please, while we’re here, why don’t we see more of Ormond? She is so good everywhere and brilliantly believable in this) falls into conversation with Benjamin (Ben Barnes) during a visit to the British Museum after a planned 60th birthday celebration that all three of her children failed to attend. Her husband, Tom (Alex Jennings), ran off with her best friend, Marsha (Nikki Amuka-Bird), a while ago and she is altogether at a low ebb. She and Benjamin get chatting, he asks her to go for a drink, an affair begins that evolves into a relationship and, a year later, a wedding is being prepared. Well? What would you have done? Been secretly flattered, laughed it off, but gone about the rest of your day with a lighter step? Been instantly defensive and sent him away with a flea in his young ear? Or confidently accepted it as your due? Whatever the answer, you are unlikely not to be hooked for the rest of the series. There is nothing more compelling than dramas in which every scene delivers the story and a new Rorschach test at the same time. And if you were one of her three children presented with him at dinner a few short months later, how would you react? Her sons Patrick (Sebastian Armesto) and Leo (Archie Renaux) are instantly appalled, and suspicious of his motives. Their mother is a rich woman and Benjamin is a copywriter who, in all fairness to the boys, appears to do very little copywriting. And they do love and want to protect her; they have all but stopped speaking to their father after his betrayal and Patrick especially understands how much she has been hurt. This is also partly why he is manfully trying to resist having an affair with a colleague while his newborn baby is turning his life upside down at home. Julia’s daughter Della (Jemima Rooper) is relatively sanguine about the relationship, noting that her mother seems happy for the first time since Tom left (and possibly reasoning that if cashing in a few ISAs was the price of being with a thirtysomething with Benjamin’s lean muscle/body fat percentage it is money well spent – though I may be projecting. But that is half the fun of watching any drama in which sexual politics swirl so potently). Benjamin appears almost to revel in the family’s discomfort. Whether this means he is truly the wrong ’un they fear him to be, only the next five weeks will make clear. The first scenes in this opening episode are of a distraught Julia muddying her wedding dress as she runs for her car before driving off in haste. But surely the obvious inference is too obvious, no? Then we must factor in the chances of a drama having been written and commissioned that ends in the humiliation of an older woman by a younger lover, instead of fighting the good fight for a cultural shift that no longer pushes anyone over the age of 35 out of the sexual (televisual) arena. However, Gold Digger works beautifully as a soapy drama that promises to be full of twists and turns but emotional and psychological substance too. Jennings surely has much more to show us with Tom (otherwise, y’know, you don’t get Jennings) and Ormond grounds the whole thing in truth. If it turns out that their relationship is real and Benjamin on the side of the angels, it will work. If the rippling ambiguities send things another way, that will be wholly earned too. I would give myself up to it body and soul if I could just stop worrying about the stress it must have caused the casting directors. It’s bad enough when you just have to find and pair actors viewers will believe are having sex without age gaps, possibly nefarious intentions and assorted other curveballs being lobbed in. But you did brilliantly. We all look forward to next week and many chats round the water cooler before then.",
+            "publishedAt": "Tue, 12 Nov 2019 08:00:00 GMT",
+            "discoveryProvider": "Google News — theguardian.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "BBC",
+            "title": "Front Row | Review Show: Tom Cruise in the film Digger - BBC",
+            "url": "https://www.bbc.com/audio/play/m00325dp",
+            "extract": "Review Show: The Social Reckoning, The 90s at Tate Britain and reaction to Nobel Prize winner Anne Carson Taika Waititi on adapting Kazuo Ishiguro's novel Klara and the Sun for the big screen Audrey Niffenegger on the sequel to her hugely successful novel The Time Traveller's Wife John Malkovich and Sam Rockwell on Martin McDonagh's new film Wild Horse Nine Review Show: RSC's Middlemarch, Agatha Christie exhibition and Gentle Monster film Grandmaster Flash, one of the founding fathers of hip-hop, talks about his life in music. Musician Nitin Sawhney and writer Samantha Harvey's Orbiting Orbital collaboration Thriller writer Karin Slaughter on adapting her novel, The Good Daughter, for TV Honey, a new darkly comedic Cold War thriller from the makers of Killing Eve Review: Palme D'or winning film Fjord and Jonathan Coe's novel Lessons in Harmony Nicola Coughlan of Bridgerton and Derry Girls fame on her latest TV drama I Am Helen Review Show: You Can See Everything, Grand Theft Auto 6, Van Eyck: The Portraits Susannah Clapp and Nick Hilton join Tom Sutcliffe to review Tom Cruise as a prosthetic laden billionaire oil tycoon in the film Digger, who is out to save humanity after causing a global catastrophe. They also discuss Sky legal drama War – where Sienna Miller and Dominic West play a power couple who are getting divorced. And they offer their verdicts on The Standard of Living, Dear England writer James Graham’s play about the life of economist John Maynard Keynes, played by Rory Kinnear. Plus chair of judges, and former Front Row presenter, Kirsty Lang talks about the 2026 Baillie Gifford Prize for Non-Fiction's shortlist which has been announced today.",
+            "publishedAt": "Thu, 01 Oct 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News — bbc.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Collider",
+            "title": "Tom Cruise Might Finally Win That Oscar for 'Digger' | Review - Collider",
+            "url": "https://collider.com/tom-cruise-digger-review/",
+            "extract": "Just what exactly is Digger ? That’s a complicated question, as Alejandro González Iñárritu’s highly-anticipated movie, to some extent, defies definition. The Best Director-winning art house icon teamed up with Mr. Blockbuster himself, Tom Cruise , to craft a movie that turns the star into an aging, pot-bellied oil baron who prances around his mansion in a ten-gallon hat, caring for his dying cat. It’s about as far from Ethan Hunt as you can get, and it's perhaps because of that fact that so many movie fans have been eagerly anticipating this performance. Many theories about what actually goes on within the movie have circulated around social media, and while we won’t spoil that for you here, it’s safe to say this is a film that thrives on defying expectations. It also happens to be Cruise’s best work in years. The Top Gun star plays Digger Rockwell, a foul-mouthed, eccentric Southern oil baron who is one of the most powerful men in the world. His influence means he has the ear of the President ( John Goodman ), and is surrounded by experts in every field who cower from his tantrums. One morning, Digger’s environmental expert, Dr. Ganesh ( Riz Ahmed ) , informs him that his company’s drilling has caused an ice shelf to separate; it is now heading for Europe with potentially world-threatening ramifications. Faced with being blamed for the death of millions, Digger decides to set out to become humanity’s savior . That is about as much of the plot that can be discussed without getting into spoiler territory. There is a reveal at the close of the first act that adds an extra dimension to the story, taking it in an entirely new direction that's different from what many would expect. While it is a tricky prospect for those of us reviewing the film, the swerve is in keeping with Iñárritu’s philosophy as a filmmaker . Just as his Oscar-winning Birdman ascended into surreal, introspective territory, so too does Digger become a film about much more than a billionaire with a God complex. It’s no spoiler to say that Digger looks at the consequences of capitalist hubris — in particular, the effect that corporate greed has on our planet, and how it may be a case of who we blame for the climate crisis rather than how we stop it. There are elements of Stanley Kubrick’s 1964 satire Dr. Strangelove present, as well as Iñárritu’s previous work, in the way that the movie turns tragedy into comedy through its absurd portrayals of power. Yet, through a clever framing device, it never underplays the seriousness of what is being discussed. There will be as many winces as there are chuckles, but as you come to the film’s bitter end, you sense that something important is being explored . Initial reactions have been divisive , and it’s likely that this will extend to the responses of theater audiences, as well. It’s a movie that challenges, disorients, and hammers home its message in an occasionally jarring way. Some will love it, some will leave the theater scratching their heads, others will feel bruised by watching a satire of something that feels like it’s unfolding in real time. One thing’s for sure, however, and that’s that no one will leave Digger feeling indifferent. This is Tom Cruise’s first non-sequel film since 2017’s American Made . That film subverted expectations, but Digger (appropriately) blows them out of the water. After initial trailers surfaced online, some speculated that the character would be an extension of his loose-limbed performance in 2008’s Tropic Thunder , but besides the same hysterical shouting and heavy prosthetic makeup, this is an entirely different prospect. On the surface, Digger is lewd, cartoonish, and abrasive, but through Iñárritu’s lens, he becomes a caricature of the brittle egos of America’s ruling classes. He could have simply parodied Donald Trump or Elon Musk , but his performance speaks to something more troubling about the deification of the wealthy. This is never more present than in the film’s standout scene, a prolonged monologue where Digger faces an angry Senate. Without special effects or stunts, the veteran star holds your attention throughout, grandstanding in a way that feels like an Oscar moment both in its intention and its impact. Every so often, the actor delivers an artistic left turn that catches audiences by surprise – Interview with the Vampire , Magnolia , Collateral – and at the age of 64, it’s a reminder that while he may be remembered for dangling from aircraft and chasing spies through the streets, he is still capable of some spectacular dramatic performances. Digger 's cast is so stacked with talent it leaves some cast members fighting for air. Sandra Hüller has some fine moments as Digger’s irate half-sister, while Goodman and Michael Stuhlbarg make the most of their screen time as the President and Vice President, respectively. Jesse Plemons has some wonderful moments as the mysterious Kenny, but it’s Riz Ahmed’s Ganesh who is the star of the show, perhaps even more so than Cruise. As the mild-mannered, timid environmentalist who slowly loses his temper with Digger as the situation becomes worse, the British actor is gripping to watch. He delivers heart-breaking monologues, including one aimed at Digger while onboard a private plane, but still keeps in line with the absurdist tone of the story, never once shrinking away from his esteemed co-stars. Ahmed's role could have been a frivolous sidebar, but ends up feeling like the soul of Iñárritu’s story. While everyone may be focusing on this movie being Cruise’s time at the Academy Awards , it’s Ahmed (already an Oscar winner for his 2022 short film The Long Goodbye ) who feels like the frontrunner for Best Supporting Actor. Hilarious, infuriating, confusing, but always powerful, Digger is an audacious swing from both the director and its star. Few will see the twist in the tale coming, and not everyone will like how strange things get. For those who do, this is a wildly inventive adventure that sees Tom Cruise relishing his time outside his comfort zone. Digger Rockwell is the most powerful man in the world but, after unleashing a catastrophe, he must now prove to be its savior as well.",
+            "publishedAt": "Tue, 29 Sep 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News — collider.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Ars Technica",
+            "title": "Review: Fine, let’s talk about Digger - Ars Technica",
+            "url": "https://arstechnica.com/culture/2026/10/review-digger-is-both-frustrating-and-brilliant-by-design/",
+            "extract": "I found the trailer for Digger intriguing, starring a nearly unrecognizable Tom Cruise and giving off strong Dr. Strangelove vibes. Plus, it is four-time Oscar-winning director Alejandro G. Iñárritu’s ( Birdman ) first English-language film since 2015’s The Revenant . Those elements quickly moved it near the top of my “must-see” list even if details about the actual plot were lacking. Given Iñárritu’s pedigree, the film seemed poised to be prime Oscar bait. (Major spoilers appear below the gallery. We’ll give you a heads-up when we get there.) By now it’s clear that Digger is on track to be one of the biggest bombs of the year instead, racking up a mere $20 million globally its opening weekend, against a $125 million (possibly more) budget. It has sharply polarized critics and audiences alike, with some appreciating Iñárritu’s bold, creative swings and others finding the film practically unwatchable. Count me among the film’ s unabashed champions , even though Digger turned out to be nothing like what I expected. It’s closer to absurdist theater than satire or dark comedy, and it’s not the Dr. Strangelove of climate change. This is a film that doesn’t just challenge the viewer; it deliberately keeps the audience off-balance, its excesses pushing the boundaries of one’s patience at times—and then Iñárritu sticks the landing with a savagely moving third act in which the final pieces of his vision fall into place. That said, it’s also the kind of film destined to irritate, if not outright alienate, a solid faction of the audience. I get why plenty of people dislike Digger so intensely, even if I came to the opposite conclusion. Iñárritu had the idea for Digger the character shortly after wrapping The Revenant . “I knew who this character was,” he told Variety back in July. “I knew how he spoke, how he survived, how he seduced reality into agreeing with him.” Initially the project was being developed at Netflix with Leonardo DiCaprio as a possible star; Netflix opted to make Don’t Look Up with DiCaprio instead. (Some have compared Digger to Don’t Look Up ; apart from a climate theme, they are very different films.) But the idea piqued Cruise’s interest; the actor was a longtime fan of the director. And thus Digger was born. The film opens with Digger waking up to find his decrepit cat, Maggie, at death’s door. His frenetic morning gets worse from there, when there is an explosion at his company’s drilling operation to extract oil in Greenland, thanks to all that methane under the ice. This dislodges an ice shelf the size of Maryland (nicknamed Judy) and sets it on a collision course with the coast of Norway—a disaster that would see massive tidal waves destroying much of the European coast. He conspires with US President Compson (John Goodman) to keep the news from getting out (there’s a small chance it could melt away in the Atlantic instead), thereby delaying any evacuations. Then comes the film’s big twist: as Digger and Compson are gazing out into Digger’s garden, the camera pulls back to reveal they are standing on a stage set. Cruise is actually playing an actor, Curtis Markson, who in turn is portraying Digger Rockwell in a satirical play called Fossil Fools . Compson and the others we’ve seen thus far are actors too, and this is the final dress rehearsal before opening night. Curtis is not entirely happy with the creative decisions of the play’s director, Hannah (Sophie Wilde). He’s also worried about his daughter, whose whereabouts are unknown after she boarded a plane from Jamaica with a “Category 6” hurricane brewing. Digger ’s colorful set design is aptly “stage-y,” somewhat reminiscent of a Wes Anderson film, only more faded and worn around the edges, with the odd patch of mold. And the director has assembled a terrific cast. But this is Cruise’s star vehicle, and his performance is phenomenal—on par with 1999’s Magnolia . I’ve always found Cruise rather irritating as an actor, but he’s grown considerably since his Risky Business and Top Gun days. He switches easily between Digger’s loud, swaggering, cartoonish personality and the anxiety-ridden Curtis beset by opening night jitters and growing concern for his daughter. Cruise has received multiple Oscar nominations but never won, and his transformative turn as Digger Rockwell is certainly Oscar-worthy (although the critical backlash could dash those hopes, which would be a shame). Granted, the play rehearsal segments are dialed to 11, but this is clearly by design. Curtis even echoes several criticisms leveled at Iñárritu’s film: The caricatures are too broad, the “jokes” aren’t quite landing, and Hannah seems to be more interested in creating an auteur theater production than a crowd-pleasing comedy. Curtis’ discomfort, and ours, builds to a tense crescendo during Digger’s bombastic speech in front of the European Parliament. Iñárritu has described this 10-minute monologue as the “spine” of the film—apparently he wrote 70 versions—but it’s frankly a little too ham-fisted, even for the play-within-a-film, and goes on a bit too long. It’s Jesse Plemons’ Kenny who turns out to be the film’s secret heart. We only see Kenny in brief interactions until the final act, when he breaks up Hannah and Curtis’ latest creative squabble with a powerful speech of his own. Kenny isn’t just any financial backer; he turns out to be the real Digger Rockwell’s nephew. Kenny confirms what has been hinted throughout: We are 25 years past the devastating events being satirized in the play, and the world is now a dystopian hellscape. For Kenny, it doesn’t matter whether the play is a comedy, a tragedy, a farce, or something else entirely. It doesn’t matter if it’s historically accurate or particularly funny. That was never the point. Everyone venturing out to the theater on opening night lost loved ones in the global tragedy. His uncle Digger became the avatar of their grief and rage over their ruined lives. Kenny bought the rights and revived Fossil Fools to give people a cathartic outlet in which to mourn that loss—by laughing and cheering through their pain at the final fate of this hated figure. Digger might boast an A-list star, but it’s not a commercial film by any stretch. Its modest box office take would be considered pretty solid by arthouse standards, if it weren’t for that hefty production budget. (Frankly, that miscalculation is entirely on Warner Bros.) Perhaps if it had been marketed as a quirky arthouse film, critical expectations might have been tempered and the naysayers’ assessments a bit less savage. That said, Iñárritu has always been a staunchly uncompromising director when it comes to his artistic vision. This is the man who made the two-and-a-half-hour, stream-of-consciousness passion project Bardo (2022), after all, which several critics also found rather abrasive and self-indulgent. Los Angeles Times reviewer Amy Nicholson admitted , “While I don’t entirely love this strange comedy, I’m giddy that it’s lurched into existence.” Well, I do kinda love this prickly, imperfect, audacious film, largely because I was still pondering its themes and Iñárritu’s objectives several days after the screening. That’s exactly what art is supposed to do. Besides, cinematic history is rife with critical and financial bombs that became beloved cult classics—Ridley Scott’s Blade Runner chief among them. Only time will tell, but I suspect Digger might join their ranks.",
+            "publishedAt": "Wed, 07 Oct 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Warner Bros. Indonesia",
+            "url": "https://www.youtube.com/watch?v=TspfJSyEqt4",
+            "extract": "Verified public, embeddable promotional trailer: DIGGER | Official Final Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 5,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 789,
+          "candidatesFound": 48,
+          "articlesFetched": 6,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 21,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 6,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 12,
+            "resolutionFailed": 15,
+            "finalHosts": [
+              "hollywoodreporter.com",
+              "theguardian.com",
+              "empireonline.com",
+              "bbc.com",
+              "collider.com",
+              "deadline.com",
+              "arstechnica.com",
+              "variety.com"
+            ]
+          },
+          "independentReviewCount": 5,
+          "distinctReviewPublishers": [
+            "empireonline.com",
+            "theguardian.com",
+            "bbc.com",
+            "collider.com",
+            "arstechnica.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "TspfJSyEqt4",
+        "youtubeVideoTitle": "DIGGER | Official Final Trailer",
+        "youtubeChannel": "Warner Bros. Indonesia",
+        "homepage": "https://www.diggermovie.com",
+        "tagline": "A man. A plan. A meltdown.",
+        "budget": 180000000,
+        "revenue": 50850116,
+        "keywords": [
+          "capitalism",
+          "greed",
+          "climate change",
+          "dark comedy",
+          "redemption",
+          "satire",
+          "billionaire",
+          "oil industry",
+          "ego",
+          "corporate power",
+          "political satire",
+          "aggressive",
+          "environmental disaster",
+          "satirical",
+          "ironic",
+          "political",
+          "power",
+          "absurd",
+          "depressing",
+          "assertive"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1248832,
+          "imdb_id": "tt31450459",
+          "wikidata_id": "Q129677718",
+          "facebook_id": "DiggerTheMovie",
+          "instagram_id": "diggerthemovie",
+          "twitter_id": "diggerthemovie"
+        },
+        "releaseDate": "2026-09-28",
+        "genres": [
+          "Comedy",
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Tom Cruise",
+          "Riz Ahmed",
+          "John Goodman",
+          "Sandra Hüller",
+          "Michael Stuhlbarg",
+          "Jesse Plemons",
+          "Robert John Burke",
+          "Emma D'Arcy",
+          "Burn Gorman",
+          "Sophie Wilde"
+        ],
+        "crew": [
+          "Alejandro G. Iñárritu"
+        ],
+        "productionCompanies": [
+          "Warner Bros. Pictures",
+          "Legendary Pictures",
+          "Domain Entertainment"
+        ],
+        "networks": [],
+        "runtime": 129,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 7.5,
+        "ratingScale": 10,
+        "votes": 558,
+        "poster": "https://image.tmdb.org/t/p/w780/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+        "externalRatings": [
+          {
+            "source": "Rotten Tomatoes",
+            "value": "53%"
+          }
+        ],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
       "sections": [],
       "article": null,
-      "lastError": "Source HTTP 429 (en.wikipedia.org)",
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
       "resumeStatus": "queued"
     }
   },
@@ -11189,7 +11412,7 @@
     },
     "2026-12-11": {
       "articles": 0,
-      "requests": 0,
+      "requests": 3,
       "tokens": 0
     }
   },
