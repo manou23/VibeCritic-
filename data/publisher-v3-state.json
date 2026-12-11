@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-11T16:16:00.554Z",
+  "updatedAt": "2026-12-11T19:16:21.537Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -11093,6 +11093,333 @@
       "articlePath": "src/content/reviews/movie-digger-1248832.md",
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-digger-1248832/",
       "publishedAt": "2026-12-11T16:16:00.552Z"
+    },
+    "series:310818": {
+      "key": "series:310818",
+      "type": "series",
+      "id": "310818",
+      "title": "Yunchu's Vengeance",
+      "item": {
+        "type": "series",
+        "id": "310818",
+        "name": "Yunchu's Vengeance",
+        "date": "2026-12-09",
+        "preview": false,
+        "popularity": 37.9922,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T19:16:05.347Z",
+      "updatedAt": "2026-12-11T19:16:05.774Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Yunchu's Vengeance"
+    },
+    "series:338215": {
+      "key": "series:338215",
+      "type": "series",
+      "id": "338215",
+      "title": "The Riot",
+      "item": {
+        "type": "series",
+        "id": "338215",
+        "name": "The Riot",
+        "date": "2026-12-09",
+        "preview": false,
+        "popularity": 26.7101,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T19:16:07.347Z",
+      "updatedAt": "2026-12-11T19:16:07.801Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for The Riot"
+    },
+    "series:317326": {
+      "key": "series:317326",
+      "type": "series",
+      "id": "317326",
+      "title": "Fool in Love",
+      "item": {
+        "type": "series",
+        "id": "317326",
+        "name": "Fool in Love",
+        "date": "2026-10-08",
+        "preview": false,
+        "popularity": 42.3607,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T19:16:08.914Z",
+      "updatedAt": "2026-12-11T19:16:09.293Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Fool in Love"
+    },
+    "series:285574": {
+      "key": "series:285574",
+      "type": "series",
+      "id": "285574",
+      "title": "I Want to Love You Till Your Dying Day",
+      "item": {
+        "type": "series",
+        "id": "285574",
+        "name": "I Want to Love You Till Your Dying Day",
+        "date": "2026-07-07",
+        "preview": false,
+        "popularity": 65.4248,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T19:16:15.107Z",
+      "updatedAt": "2026-12-11T19:16:17.181Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "I Want to Love You Till Your Dying Day",
+        "type": "series",
+        "collectedAt": "2026-12-11T19:16:17.180Z",
+        "sourceId": "series:285574",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/285574",
+        "overview": "At a secret academy where orphaned girls are raised as weapons, death is routine and grief is forbidden. Sheena, a 14-year-old who questions this brutal life, meets Mimi, a mysterious, blood-soaked girl who refuses to break. In a world built on violence, the two cling to fragile hope and fight to hold on to their humanity.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/285574",
+            "extract": "At a secret academy where orphaned girls are raised as weapons, death is routine and grief is forbidden. Sheena, a 14-year-old who questions this brutal life, meets Mimi, a mysterious, blood-soaked girl who refuses to break. In a world built on violence, the two cling to fragile hope and fight to hold on to their humanity.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/I_Want_to_Love_You_Till_Your_Dying_Day",
+            "extract": "I Want to Love You Till Your Dying Day (Japanese: きみが死ぬまで恋をしたい, Hepburn: Kimi ga Shinu made Koi o Shitai) is a Japanese yuri manga series written and illustrated by Aono Nachi. It was serialized in Ichijinsha's Comic Yuri Hime from August 2018 to December 2019, before moving to online serialization on both PixivYurihime and Ichijin Plus. Kodansha USA licensed the series for an English-language release. An anime television series adaptation produced by Roll2 aired from July to September 2026. == Synopsis == At a school that takes in orphaned children and raises them to be magical weapons for war, one morning, a 14-year-old Sheena Totsuki suddenly loses her roommate. Sheena suppresses her grief and tries to act strong, until later that evening when a girl covered in blood approaches her. Despite her injuries, the girl remains cheerful, much to Sheena's confusion. The next day, the girl joins Sheena's class as a new student and introduces herself as Mimi Kagari, while Sheena finds out that Mimi is rumored to be the school's secret weapon as she is seemingly unable to die. The pair become roommates and grow closer despite their different outlooks on their situation within their school....",
+            "receptionExtract": "==Reception== ''I Want to Love You Till Your Dying Day'' was nominated for the 2019 [[Next Manga Award]] in the print manga category. {{cite web|script-title=ja:そのほかノミネート作品はこちら！|url=https://tsugimanga.jp/winner/2019/comics|website=[[Next Manga Award]]|access-date=July 30, 2024|language=ja|archive-date=September 1, 2024|archive-url=https://web.archive.org/web/20240901141410/https://tsugimanga.jp/winner/2019/comics|url-status=live}} It was also featured in [[MyAnimeList]]'s 2024 \"You Should Read This Manga\" list within the Unique Art/Story category. {{cite web|url=https://mxj.myanimelist.net/readthismanga/2024/unique|title=Unique Art/Story|publisher=[[MyAnimeList]]|access-date=July 30, 2024|archive-date=September 1, 2024|archive-url=https://web.archive.org/web/20240901141259/https://mxj.myanimelist.net/readthismanga/2024/unique|url-status=live}} {{cite web|last=Mateo|first=Alex|url=https://www.animenewsnetwork.com/interest/2024-04-10/myanimelist-rolls-out-list-of-manga-recommendations-for-2024/.209704|title=MyAnimeList Rolls Out List of Manga Recommendations for 2024|website=[[Anime News Network]]|date=April 10, 2024|access-date=July 30, 2024|archive-date=August 27, 2024|archive-url=https://web.archive.org/web/20240827223921/https://www.animenewsnetwork.com/interest/2024-04-10/myanimelist-rolls-out-list-of-manga-recommendations-for-2024/.209704|url-status=live}} Tatsuya Kusunoki, editor of ''[[Bloom Into You]]'' at manga magazine ''[[Dengeki Daioh]]'', praised the series for its setting. {{Cite web|script-title=ja:【特別対談】『やがて君になる』仲谷鳰×担当編集・クスノキ「エゴがキャラクターを決める」 {{!}} コミスペ！|url=https://media.comicspace.jp/archives/8411|access-date=2025-11-03|website=コミスペ！|language=ja|archive-url=https://web.archive.org/web/20251208111628/https://media.comicspace.jp/archives/8411|archive-date=2025-12-08|url-status=dead}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/I_Want_to_Love_You_Till_Your_Dying_Day#Reception",
+            "extract": "==Reception== ''I Want to Love You Till Your Dying Day'' was nominated for the 2019 [[Next Manga Award]] in the print manga category. {{cite web|script-title=ja:そのほかノミネート作品はこちら！|url=https://tsugimanga.jp/winner/2019/comics|website=[[Next Manga Award]]|access-date=July 30, 2024|language=ja|archive-date=September 1, 2024|archive-url=https://web.archive.org/web/20240901141410/https://tsugimanga.jp/winner/2019/comics|url-status=live}} It was also featured in [[MyAnimeList]]'s 2024 \"You Should Read This Manga\" list within the Unique Art/Story category. {{cite web|url=https://mxj.myanimelist.net/readthismanga/2024/unique|title=Unique Art/Story|publisher=[[MyAnimeList]]|access-date=July 30, 2024|archive-date=September 1, 2024|archive-url=https://web.archive.org/web/20240901141259/https://mxj.myanimelist.net/readthismanga/2024/unique|url-status=live}} {{cite web|last=Mateo|first=Alex|url=https://www.animenewsnetwork.com/interest/2024-04-10/myanimelist-rolls-out-list-of-manga-recommendations-for-2024/.209704|title=MyAnimeList Rolls Out List of Manga Recommendations for 2024|website=[[Anime News Network]]|date=April 10, 2024|access-date=July 30, 2024|archive-date=August 27, 2024|archive-url=https://web.archive.org/web/20240827223921/https://www.animenewsnetwork.com/interest/2024-04-10/myanimelist-rolls-out-list-of-manga-recommendations-for-2024/.209704|url-status=live}} Tatsuya Kusunoki, editor of ''[[Bloom Into You]]'' at manga magazine ''[[Dengeki Daioh]]'', praised the series for its setting. {{Cite web|script-title=ja:【特別対談】『やがて君になる』仲谷鳰×担当編集・クスノキ「エゴがキャラクターを決める」 {{!}} コミスペ！|url=https://media.comicspace.jp/archives/8411|access-date=2025-11-03|website=コミスペ！|language=ja|archive-url=https://web.archive.org/web/20251208111628/https://media.comicspace.jp/archives/8411|archive-date=2025-12-08|url-status=dead}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — kimishinu-anime.com",
+            "url": "https://kimishinu-anime.com/",
+            "extract": "戦争用兵器として育てられる少女たちの生と死と恋の物語、待望のTVアニメ化。2026年7月放送開始！ 身寄りのない子供を戦争用の兵器として 育てる学校に通う少女たち。 人を殺すための授業、誰が死んでも 悲しむことさえままならない日常。 ここは不条理で、 常に死と隣り合わせの日々が、 「当たり前」な世界。 「どうしてみんな平気なの？」 自分の境遇を受け入れられずにいる 14才のシーナはある夜、 血まみれの小さな女の子・ミミと出会う――",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt36056731. External ratings: Internet Movie Database 7.7/10. Awards: N/A. Box office: . Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/285574",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: magic, romance, school, based on manga, death, dark fantasy, anime, yuri, war, girls' love (gl), power. Watch providers (US): Crunchyroll Amazon Channel",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — TrailerWorlds TV",
+            "url": "https://www.youtube.com/watch?v=KvTSopeJqXA",
+            "extract": "Verified public, embeddable promotional trailer: I Want to Love You Till Your Dying Day | Official Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 49,
+          "candidatesFound": 5,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 5,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 5,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "KvTSopeJqXA",
+        "youtubeVideoTitle": "I Want to Love You Till Your Dying Day | Official Trailer",
+        "youtubeChannel": "TrailerWorlds TV",
+        "homepage": "https://infinitedayo.jp/special/kimishinu-anime",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "magic",
+          "romance",
+          "school",
+          "based on manga",
+          "death",
+          "dark fantasy",
+          "anime",
+          "yuri",
+          "war",
+          "girls' love (gl)",
+          "power"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/tv/285574-kimiga-si-numade-lian-oshitai/watch?locale=US",
+          "flatrate": [
+            "Crunchyroll Amazon Channel"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 285574,
+          "imdb_id": "tt36056731",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 460899,
+          "tvrage_id": null,
+          "wikidata_id": "Q132860612",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": "anime_kimishinu"
+        },
+        "releaseDate": "2026-07-07",
+        "genres": [
+          "Animation",
+          "Drama",
+          "Sci-Fi & Fantasy"
+        ],
+        "platforms": [],
+        "cast": [
+          "Rie Takahashi",
+          "Rina Hidaka",
+          "Asami Seto",
+          "Yui Ishikawa",
+          "Yumi Uchiyama",
+          "Ai Kayano"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "infinite",
+          "ROLL2",
+          "KADOKAWA",
+          "Ichijinsha",
+          "movic",
+          "NewGin",
+          "WOWOW",
+          "AT-X",
+          "KADOKAWA Media House"
+        ],
+        "networks": [
+          "AT-X"
+        ],
+        "runtime": null,
+        "episodeRuntime": [
+          24
+        ],
+        "seasons": 1,
+        "episodes": 13,
+        "status": "Ended",
+        "originalLanguage": "ja",
+        "productionCountries": [
+          "Japan"
+        ],
+        "rating": 8.2,
+        "ratingScale": 10,
+        "votes": 20,
+        "poster": "https://image.tmdb.org/t/p/w780/nRGfKMc1nBRDEn5jQMFTcoSnb2l.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ppR5S0tqg53tVFA8Gc8CfkWkQG8.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.7/10"
+          }
+        ],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "series:326225": {
+      "key": "series:326225",
+      "type": "series",
+      "id": "326225",
+      "title": "A Madrasta",
+      "item": {
+        "type": "series",
+        "id": "326225",
+        "name": "A Madrasta",
+        "date": "2026-06-22",
+        "preview": false,
+        "popularity": 45.1003,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T19:16:18.671Z",
+      "updatedAt": "2026-12-11T19:16:18.769Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Primary catalog description is too thin"
+    },
+    "series:277439": {
+      "key": "series:277439",
+      "type": "series",
+      "id": "277439",
+      "title": "Cape Fear",
+      "item": {
+        "type": "series",
+        "id": "277439",
+        "name": "Cape Fear",
+        "date": "2026-06-04",
+        "preview": false,
+        "popularity": 111.4116,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T19:16:21.537Z",
+      "updatedAt": "2026-12-11T19:16:21.537Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
