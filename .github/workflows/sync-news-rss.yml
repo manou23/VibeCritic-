@@ -32,6 +32,8 @@ jobs:
         run: node scripts/test-news-category.mjs
       - name: Test publisher metadata extraction
         run: node scripts/test-news-metadata.mjs
+      - name: Test entertainment-news relevance filter
+        run: npm run test:news-relevance
       - name: Fetch and normalize publisher feeds
         run: node scripts/sync-news-rss.mjs
       - name: Commit changed newsroom data
