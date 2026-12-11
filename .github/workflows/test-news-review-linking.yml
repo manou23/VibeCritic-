@@ -1,0 +1,26 @@
+name: Newsroom review-link tests
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/news-review-match.mjs'
+      - 'scripts/test-news-review-match.mjs'
+      - 'src/pages/news/index.astro'
+      - '.github/workflows/test-news-review-linking.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-news-review-linking:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test conservative review matching
+        run: npm run test:news-review-match
