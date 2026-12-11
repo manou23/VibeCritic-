@@ -1,7 +1,5 @@
 ---
 import '../styles/global.css';
-import '../styles/purple-premium.css';
-import '../styles/premium-experience.css';
 import { getCollection } from 'astro:content';
 import PagefindConfig from 'astro-pagefind/components/PagefindConfig.astro';
 import { SITE_NAME, SITE_DESC, url } from '../consts';
@@ -301,54 +299,6 @@ normalizedSearchInput?.addEventListener('input',()=>{
  window.addEventListener('resize',()=>{if(!overlay.hidden&&!reducedMotion)resizeCanvas()},{passive:true});
  const tick=()=>{const p=parts();const year=p.year; if(p.month===12&&p.day===31){countdown.hidden=false;const target=Date.UTC(year+1,0,1,0,0,0)-60*60*1000;let remaining=Math.max(0,target-Date.now());const day=Math.floor(remaining/86400000);remaining%=86400000;const hour=Math.floor(remaining/3600000);remaining%=3600000;const minute=Math.floor(remaining/60000);const second=Math.floor((remaining%60000)/1000);const digits=n=>String(n).padStart(2,'0');countdownTime.textContent=[digits(day),digits(hour),digits(minute),digits(second)].join(' : ');if(target-Date.now()<=0)showCelebration(year+1)}else{countdown.hidden=true;if(p.month===1&&p.day===1)showCelebration(year)}};
  tick();window.setInterval(tick,1000);
-})();
-</script>
-
-
-<script is:inline>
-(() => {
-  const header = document.querySelector('.site-header');
-  if (header) {
-    let queued = false;
-    const updateHeader = () => {
-      header.classList.toggle('is-scrolled', window.scrollY > 12);
-      queued = false;
-    };
-    window.addEventListener('scroll', () => {
-      if (queued) return;
-      queued = true;
-      window.requestAnimationFrame(updateHeader);
-    }, { passive: true });
-    updateHeader();
-  }
-
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const revealTargets = document.querySelectorAll(
-    '.catalog-section, .review-card, .category-discovery, .article-page, .ai-review-promo, .site-footer'
-  );
-  if (!revealTargets.length) return;
-  if (reduced || !('IntersectionObserver' in window)) return;
-
-  document.documentElement.classList.add('vc-motion-ready');
-  const observer = new IntersectionObserver((entries, instance) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add('is-visible');
-      instance.unobserve(entry.target);
-    });
-  }, { root: null, rootMargin: '0px 0px -7% 0px', threshold: 0.08 });
-
-  revealTargets.forEach((element, index) => {
-    element.classList.add('vc-reveal');
-    if (element.classList.contains('review-card')) {
-      const siblings = Array.from(element.parentElement?.children || []);
-      const position = siblings.indexOf(element);
-      element.style.setProperty('--vc-reveal-delay', (Math.max(0, position) % 6) * 65 + 'ms');
-    } else {
-      element.style.setProperty('--vc-reveal-delay', (index % 3) * 45 + 'ms');
-    }
-    observer.observe(element);
-  });
 })();
 </script>
 
