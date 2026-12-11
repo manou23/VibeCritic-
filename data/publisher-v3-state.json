@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-11T07:16:03.242Z",
+  "updatedAt": "2026-12-11T10:16:23.957Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -10656,6 +10656,423 @@
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/series-the-murder-of-jonbene-t-ramsey-270596/",
       "publishedAt": "2026-12-11T00:13:49.416Z",
       "resumeStatus": null
+    },
+    "series:256726": {
+      "key": "series:256726",
+      "type": "series",
+      "id": "256726",
+      "title": "Tantara",
+      "item": {
+        "type": "series",
+        "id": "256726",
+        "name": "Tantara",
+        "date": "2026-12-11",
+        "preview": false,
+        "popularity": 10.2042,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T10:16:09.477Z",
+      "updatedAt": "2026-12-11T10:16:10.725Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Tantara"
+    },
+    "movie:1515392": {
+      "key": "movie:1515392",
+      "type": "movie",
+      "id": "1515392",
+      "title": "Bad Day",
+      "item": {
+        "type": "movie",
+        "id": "1515392",
+        "name": "Bad Day",
+        "date": "2026-12-11",
+        "preview": false,
+        "popularity": 8.4007,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T10:16:11.700Z",
+      "updatedAt": "2026-12-11T10:16:18.053Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Bad Day",
+        "type": "movie",
+        "collectedAt": "2026-12-11T10:16:18.052Z",
+        "sourceId": "movie:1515392",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1515392",
+        "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1515392",
+            "extract": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bad_Day",
+            "extract": "Bad Day or Bad Days may refer to: == Film and TV == Bad Day (viral video), a viral Internet video Bad Day (2010 film), a direct-to-DVD film Bad Day (2026 film), American action comedy film starring Cameron Diaz \"Bad Day\" (TMNT 2003 Episode), a 2005 episode of Teenage Mutant Ninja Turtles \"A Bad Day\", an episode of the TV series Pocoyo == Music == \"Bad Day\" (Daniel Powter song), 2005 \"Bad Day\" (Fuel song), 2001 \"Bad Day\" (Justin Bieber song), 2013 \"Bad Day\" (R.E.M. song), 2003 \"Bad Day\", by Blackbear from Misery Lake, 2021 \"Bad Day\", by Blur from Leisure, 1991 \"Bad Day\", by Carmel from The Drum Is Everything, 1983 \"Bad Day\", by Juliana Hatfield from Bed, 1998 \"Bad Days\", by Moby from Ambient \"Bad Days\", by the Flaming Lips from Clouds Taste Metallic \"Bad Days\", by Space from Tin Planet \"Bad Days\", by Tove Lo from Blue Lips",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.netflix.com",
+            "url": "https://www.netflix.com/title/81481306",
+            "extract": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter in this comedy starring Cameron Diaz.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt37593192. External ratings: . Awards: N/A. Box office: N/A. Content rating: PG-13",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1515392",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: mother daughter relationship, action comedy. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Bad Day at the Office review – gratuitously entertaining Go-Pro thriller is like Crank meets The Hangover - The Guardian",
+            "url": "https://www.theguardian.com/film/2026/oct/26/bad-day-at-the-office-review-john-hannah",
+            "extract": "John Hannah parkours through gangland London in a hyperactive first-person action film that has to keep the heartrate down T his ludicrous, rabid thriller, shot largely on first-person GoPros, is like Peep Show on PCP. The cumulative effect is of being crammed into a monster-truck tyre and rolled down Mount Everest. It is relentlessly committed to packing the frame with gratuitously entertaining gimmickry, and needlessly annotates the action in pink graffiti – for example, totting up at one point how many people the hero has knocked unconscious with a dildo – so that it borderline qualifies as experimental cinema. Among the many advantages of its perspective is that it helps us buy that John Hannah, 64, is a parkour genius. Hannah plays Karl Davis – or that is apparently his name, when this amnesiac wakes up to a Hangover-like bombsite of a hotel room. He’s got a banging headache, party detritus is littered everywhere, and there is a dead body in the bathtub. Or perhaps this scenario is Crank inverted; Davis has left a box of pills and a note to self to take one whenever his heart rate gets too elevated. Which of course happens 10 seconds later. A pair of fake police officers arrive to search the room, only for Davis to trounce them with scary efficiency, just as maid Molly (Radha Mitchell), with whom he shacked up the night before, walks through the door. Director Chee Keong Cheung showed promising kinetic-action chops with last year’s more serious Lagos-set thriller Son of the Soil . But his hyperactivity is constantly in the red here, as the film flips manically between the perspectives of Karl, Molly and Ivan (Tim Fellingham), a Serbian gangster whose dad was in the tub. As the price on Karl’s head rises, there’s hardly any time to register the delirious barrage through the London underworld: parkouring down a multi-storey car park, dodging a machine gun-toting killer-clown DJ, fending off nightclub patrons using only the aforementioned sex toy, a plunger and a stream of his own urine. It’s kind of glorious. But, unsurprisingly Cheung can’t keep the novelty level up. Once he gets back to the actual plot after the hour mark, the film reverts to less-than-interesting gangland-retribution shtick. Even making allowances for the hypersonic tempo, Cheung also misses opportunities for adding more deft interludes such as the one in which Molly browses patisserie while Karl is scrabbling across rooftops. If nothing else, Bad Day at the Office is an editor’s lesson in the relationship between pacing and the viewing experience: at 111 hyperventilating minutes, it feels about six hours long.",
+            "publishedAt": "Mon, 26 Oct 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — AfricaOnNetflix",
+            "url": "https://www.youtube.com/watch?v=JsqqvlXsvlo",
+            "extract": "Verified public, embeddable promotional trailer: Bad Day | Cameron Diaz | Official Trailer | AfricaOnNetflix",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 1,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 1069,
+          "candidatesFound": 48,
+          "articlesFetched": 1,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 11,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 2,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 3,
+            "resolutionFailed": 34,
+            "finalHosts": [
+              "theguardian.com",
+              "variety.com",
+              "hollywoodreporter.com"
+            ]
+          },
+          "independentReviewCount": 1,
+          "distinctReviewPublishers": [
+            "theguardian.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "JsqqvlXsvlo",
+        "youtubeVideoTitle": "Bad Day | Cameron Diaz | Official Trailer | AfricaOnNetflix",
+        "youtubeChannel": "AfricaOnNetflix",
+        "homepage": "https://www.netflix.com/title/81481306",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "mother daughter relationship",
+          "action comedy"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1515392,
+          "imdb_id": "tt37593192",
+          "wikidata_id": "Q136410908",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-11",
+        "genres": [
+          "Comedy",
+          "Action"
+        ],
+        "platforms": [],
+        "cast": [
+          "Cameron Diaz",
+          "Danielle Brooks",
+          "Ed O'Neill",
+          "Rhenzy Feliz",
+          "John Higgins",
+          "Mark Duplass",
+          "Jessica Belkin",
+          "Rob Corddry",
+          "Ayden Mayeri",
+          "Ben Schwartz"
+        ],
+        "crew": [
+          "Jake Szymanski",
+          "Laura Solon"
+        ],
+        "productionCompanies": [
+          "Good One"
+        ],
+        "networks": [],
+        "runtime": 100,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": null,
+        "ratingScale": 10,
+        "votes": 0,
+        "poster": "https://image.tmdb.org/t/p/w780/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "PG-13"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "movie:1625106": {
+      "key": "movie:1625106",
+      "type": "movie",
+      "id": "1625106",
+      "title": "Permafrost",
+      "item": {
+        "type": "movie",
+        "id": "1625106",
+        "name": "Permafrost",
+        "date": "2026-12-10",
+        "preview": false,
+        "popularity": 24.3182,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T10:16:19.668Z",
+      "updatedAt": "2026-12-11T10:16:20.997Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Permafrost",
+        "type": "movie",
+        "collectedAt": "2026-12-11T10:16:20.996Z",
+        "sourceId": "movie:1625106",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1625106",
+        "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1625106",
+            "extract": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Permafrost",
+            "extract": "Permafrost (from perma- 'permanent' and frost) is soil or underwater sediment which continuously remains below 0 °C (32 °F) for two years or more; the oldest permafrost has been continuously frozen for around 700,000 years. Whilst the shallowest permafrost has a vertical extent of below a meter (3 ft), the deepest is greater than 1,500 m (4,900 ft). Similarly, the area of individual permafrost zones may be limited to narrow mountain summits or extend across vast Arctic regions. The ground beneath glaciers and ice sheets is not usually defined as permafrost, so on land, permafrost is generally located beneath a so-called active layer of soil which freezes and thaws depending on the season. Around 15% of the exposed land surface of the Northern Hemisphere, and 11% of the global land surface, is underlain by permafrost, covering a total area of around 18 million km2 (6.9 million sq mi). This includes large areas of Alaska, Canada, Greenland, and Siberia. It is also located in high mountain regions, with the Tibetan Plateau being a prominent example. Only a minority of permafrost exists in the Southern Hemisphere, where it is consigned to mountain slopes like in the Andes of Patagonia...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.netflix.com",
+            "url": "https://www.netflix.com/title/81907559",
+            "extract": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm&#x27;s Nobel Prize ceremony.",
+            "kind": "official"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1625106",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: nobel prize, stockholm, sweden, rogue cop, buddy cop, action comedy, exciting, unexpected connection, nobel week, goofy. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — Netflix",
+            "url": "https://www.youtube.com/watch?v=G18Dztgn81c",
+            "extract": "Verified public, embeddable promotional trailer: Permafrost | Official Trailer | Netflix",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 137,
+          "candidatesFound": 7,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 7,
+            "httpErrors": 1,
+            "untrustedFinalUrl": 2,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 4,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "G18Dztgn81c",
+        "youtubeVideoTitle": "Permafrost | Official Trailer | Netflix",
+        "youtubeChannel": "Netflix",
+        "homepage": "https://www.netflix.com/title/81907559",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "nobel prize",
+          "stockholm, sweden",
+          "rogue cop",
+          "buddy cop",
+          "action comedy",
+          "exciting",
+          "unexpected connection",
+          "nobel week",
+          "goofy"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1625106,
+          "imdb_id": "tt39396318",
+          "wikidata_id": "Q137863048",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-10",
+        "genres": [
+          "Comedy",
+          "Action"
+        ],
+        "platforms": [],
+        "cast": [
+          "Björn Gustafsson",
+          "Aliette Opheim",
+          "Bahador Foladi",
+          "Marie Richardson",
+          "Vera Vitali",
+          "Peter Eggers",
+          "Maria Lundqvist",
+          "Jimmy Lindström",
+          "Fredrik Hiller",
+          "Leo Razzak"
+        ],
+        "crew": [
+          "Patrik Eklund",
+          "Peter Arrhenius"
+        ],
+        "productionCompanies": [
+          "Jarowskij",
+          "Yellow Bird"
+        ],
+        "networks": [],
+        "runtime": 105,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "sv",
+        "productionCountries": [
+          "Sweden"
+        ],
+        "rating": 6,
+        "ratingScale": 10,
+        "votes": 2,
+        "poster": "https://image.tmdb.org/t/p/w780/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "series:304083": {
+      "key": "series:304083",
+      "type": "series",
+      "id": "304083",
+      "title": "Live in This Moment",
+      "item": {
+        "type": "series",
+        "id": "304083",
+        "name": "Live in This Moment",
+        "date": "2026-12-03",
+        "preview": false,
+        "popularity": 46.099,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-11T10:16:22.182Z",
+      "updatedAt": "2026-12-11T10:16:22.674Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No verified official YouTube trailer found for Live in This Moment"
+    },
+    "movie:1248832": {
+      "key": "movie:1248832",
+      "type": "movie",
+      "id": "1248832",
+      "title": "Digger",
+      "item": {
+        "type": "movie",
+        "id": "1248832",
+        "name": "Digger",
+        "date": "2026-09-28",
+        "preview": false,
+        "popularity": 38.2759,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-11T10:16:23.824Z",
+      "updatedAt": "2026-12-11T10:16:23.957Z",
+      "nextAttemptAt": "2026-12-11T11:16:23.957Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Source HTTP 429 (en.wikipedia.org)",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
