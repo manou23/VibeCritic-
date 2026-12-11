@@ -9,6 +9,10 @@ const MAX_CALLS_PER_PROVIDER_PER_RUN = 5;
 const unavailableGeminiModels = new Map();
 const GEMINI_MAX_OUTPUT_TOKENS = 10000;
 const OPENAI_MAX_OUTPUT_TOKENS = 10000;
+const GROQ_MAX_OUTPUT_TOKENS = 6000;
+const OPENROUTER_MAX_OUTPUT_TOKENS = 6000;
+const CLOUDFLARE_MAX_OUTPUT_TOKENS = 4000;
+const GEMINI_REQUEST_TIMEOUT_MS = Math.min(180000,Math.max(30000,Number(env.PUBLISHER_V3_GEMINI_TIMEOUT_MS)||150000));
 
 export function availableProviders() {
   const providers = [];
@@ -146,30 +150,38 @@ function blockProvider(provider) {
   if(/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim()))providerUsage(provider).blocked=true;
 }
 
+function readOpenAICompatibleContent(data,providerId) {
+  const choice=data?.choices?.[0];
+  let raw=choice?.message?.content;
+  if(Array.isArray(raw))raw=raw.map(part=>typeof part==="string"?part:part?.text||"").join("");
+  const finishReason=String(choice?.finish_reason||choice?.native_finish_reason||"unknown");
+  if(/^(length|max_tokens|max_output_tokens|incomplete)$/i.test(finishReason)) {
+    throw new Error(providerId+" output truncated at token limit (finish_reason="+finishReason+")");
+  }
+  if(typeof raw!=="string"||!raw.trim()) {
+    const detail=String(data?.error?.message||choice?.message?.refusal||"no message content").slice(0,180);
+    throw new Error(providerId+" returned an empty response (finish_reason="+finishReason+"; "+detail+")");
+  }
+  return raw;
+}
+
 async function generateWithGroq(prompt,provider,maxTokens) {
-  const response=await fetch("https://api.groq.com/openai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.GROQ_API_KEY},body:JSON.stringify({model:provider.model,temperature:.35,max_tokens:Math.min(maxTokens,1800),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(90000)});
+  const response=await fetch("https://api.groq.com/openai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.GROQ_API_KEY},body:JSON.stringify({model:provider.model,temperature:.35,max_completion_tokens:Math.min(maxTokens,GROQ_MAX_OUTPUT_TOKENS),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(90000)});
   if(!response.ok)throw new Error("groq HTTP "+response.status+": "+(await response.text()).slice(0,500));
-  const data=await response.json(),raw=data.choices?.[0]?.message?.content;
-  if(!raw)throw new Error("groq returned an empty response");
+  const data=await response.json(),raw=readOpenAICompatibleContent(data,"groq");
   return {value:parseJsonResponse(raw),provider:"groq",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
 }
 async function generateWithCloudflareWorkersAI(prompt,provider,maxTokens) {
   const account=String(env.CF_AI_GATEWAY_ACCOUNT_ID||"").trim();
-  const response=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(account)+"/ai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.CF_WORKERS_AI_API_TOKEN},body:JSON.stringify({model:provider.model,temperature:.35,max_tokens:Math.min(maxTokens,3000),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(120000)});
+  const response=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(account)+"/ai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.CF_WORKERS_AI_API_TOKEN},body:JSON.stringify({model:provider.model,temperature:.35,max_tokens:Math.min(maxTokens,CLOUDFLARE_MAX_OUTPUT_TOKENS),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(120000)});
   if(!response.ok)throw new Error("cloudflare-workers-ai HTTP "+response.status+": "+(await response.text()).slice(0,500));
-  const data=await response.json();let raw=data.choices?.[0]?.message?.content;
-  if(Array.isArray(raw))raw=raw.map(part=>part.text||"").join("");
-  if(typeof raw!=="string"||!raw.trim())throw new Error("cloudflare-workers-ai returned an empty response");
+  const data=await response.json(),raw=readOpenAICompatibleContent(data,"cloudflare-workers-ai");
   return {value:parseJsonResponse(raw),provider:"cloudflare-workers-ai",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
 }
 async function generateWithOpenRouter(prompt,provider,maxTokens) {
-  const quota=await refreshOpenRouterQuota();
-  if(!quota?.available)throw new Error("openrouter free quota unavailable; "+(quota?.reason||("remaining requests "+(quota?.remaining??"unknown"))));
-  const response=await fetch("https://openrouter.ai/api/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.OPENROUTER_API_KEY,"HTTP-Referer":"https://vibecritic.pages.dev/","X-Title":"VibeCritic"},body:JSON.stringify({model:provider.model,temperature:.3,max_tokens:Math.min(maxTokens,3000),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(90000)});
+  const response=await fetch("https://openrouter.ai/api/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.OPENROUTER_API_KEY,"HTTP-Referer":"https://vibecritic.pages.dev/","X-Title":"VibeCritic"},body:JSON.stringify({model:provider.model,temperature:.3,max_tokens:Math.min(maxTokens,OPENROUTER_MAX_OUTPUT_TOKENS),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(90000)});
   if(!response.ok)throw new Error("openrouter HTTP "+response.status+": "+(await response.text()).slice(0,500));
-  const data=await response.json();let raw=data.choices?.[0]?.message?.content;
-  if(Array.isArray(raw))raw=raw.map(part=>part.text||"").join("");
-  if(typeof raw!=="string"||!raw.trim())throw new Error("openrouter returned an empty response");
+  const data=await response.json(),raw=readOpenAICompatibleContent(data,"openrouter");
   return {value:parseJsonResponse(raw),provider:"openrouter",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
 }
 
@@ -184,7 +196,7 @@ async function generateWithGemini(prompt, provider, maxTokens) {
         contents:[{role:"user",parts:[{text:prompt}]}],
         generationConfig:{temperature:0.55,responseMimeType:"application/json",maxOutputTokens:Math.min(maxTokens,GEMINI_MAX_OUTPUT_TOKENS)}
       }),
-      signal:AbortSignal.timeout(120000)
+      signal:AbortSignal.timeout(GEMINI_REQUEST_TIMEOUT_MS)
     }
   );
   if (!response.ok) throw new Error("gemini HTTP " + response.status + ": " + (await response.text()).slice(0,500));
@@ -231,7 +243,7 @@ async function generateWithOpenAI(prompt, provider, maxTokens) {
     .filter(item=>item.type==="output_text")
     .map(item=>item.text || "")
     .join("");
-  if (!raw) {
+  if (!raw || data.status === "incomplete" || data.incomplete_details?.reason) {
     const reason = data.incomplete_details?.reason || data.status || "unknown";
     throw new Error("openai returned an empty/incomplete response (reason=" + reason + ")");
   }
@@ -347,7 +359,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
           const quota = await refreshOpenRouterQuota();
           if (!quota?.available) throw new Error("openrouter free quota unavailable; " + (quota?.reason || ("remaining requests " + (quota?.remaining ?? "unknown"))));
         }
-        const providerOutputLimit = provider.id === "groq" ? 1800 : provider.id === "openrouter" ? 3000 : provider.id === "cloudflare-workers-ai" ? 3000 : OPENAI_MAX_OUTPUT_TOKENS;
+        const providerOutputLimit = provider.id === "groq" ? GROQ_MAX_OUTPUT_TOKENS : provider.id === "openrouter" ? OPENROUTER_MAX_OUTPUT_TOKENS : provider.id === "cloudflare-workers-ai" ? CLOUDFLARE_MAX_OUTPUT_TOKENS : OPENAI_MAX_OUTPUT_TOKENS;
         const reservation = await reserveCall(provider,prompt,Math.min(maxTokens,providerOutputLimit));
         providerRequests += 1;
         try {
