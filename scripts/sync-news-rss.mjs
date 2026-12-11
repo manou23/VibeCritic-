@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolveNewsCategory } from './news-category.mjs';
+import { extractArticleMetadata } from './news-metadata.mjs';
 
 const SOURCES = [
   { name: 'PlayStation Blog', url: 'https://blog.playstation.com/feed/', category: 'games', kind: 'official' },
@@ -86,6 +87,36 @@ for (const source of SOURCES) {
     console.warn('[news] Source skipped: ' + source.name + ' — ' + error.message);
   }
 }
+
+// Fill missing excerpts and artwork only from publisher-authored page metadata.
+const needsMetadata = collected
+  .filter(item => !item.summary || !item.image)
+  .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
+  .slice(0, 18);
+let metadataCursor = 0;
+const enrichWorker = async () => {
+  while (metadataCursor < needsMetadata.length) {
+    const item = needsMetadata[metadataCursor++];
+    try {
+      const page = await fetch(item.url, {
+        headers: { 'user-agent': 'VibeCriticNewsBot/1.0 (+https://vibecritic.pages.dev/news/)', accept: 'text/html,application/xhtml+xml' },
+        signal: AbortSignal.timeout(7000),
+      });
+      if (!page.ok || !/text\/html|application\/xhtml\+xml/i.test(page.headers.get('content-type') ?? '')) continue;
+      const finalUrl = new URL(page.url);
+      const originalUrl = new URL(item.url);
+      if (finalUrl.hostname !== originalUrl.hostname && !finalUrl.hostname.endsWith('.' + originalUrl.hostname)) continue;
+      const html = (await page.text()).slice(0, 500_000);
+      const metadata = extractArticleMetadata(html, page.url || item.url);
+      if (!item.summary && metadata.summary) item.summary = metadata.summary;
+      if (!item.image && metadata.image) item.image = metadata.image;
+    } catch (error) {
+      console.warn('[news] Metadata unavailable for ' + item.url + ' — ' + error.message);
+    }
+  }
+};
+await Promise.all(Array.from({ length: Math.min(4, needsMetadata.length) }, enrichWorker));
+console.log('[news] Enriched metadata for up to ' + needsMetadata.length + ' recent articles.');
 
 const unique = new Map();
 for (const item of collected.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))) {
