@@ -4,7 +4,7 @@ const WORK_SIGNALS = [
   /\bsteam\b/i, /\bdlc\b/i, /\bexpansion\b/i, /\bconsole\b/i,
   /\bmovies?\b/i, /\bfilms?\b/i, /\bcinema\b/i, /\bbox office\b/i,
   /\bactors?\b/i, /\bactresses\b/i, /\bcast\b/i, /\bdirectors?\b/i,
-  /\bfilmmakers?\b/i, /\bproduction\b/i, /\bpremiere\b/i,
+  /\bfilmmakers?\b/i, /\bstars?\b/i, /\bcasting\b/i, /\bproduction\b/i, /\bpremiere\b/i,
   /\bseries\b/i, /\bseasons?\b/i, /\bepisodes?\b/i, /\btelevision\b/i,
   /\btv show\b/i, /\bstreaming series\b/i, /\btrailer\b/i,
   /\bsoundtracks?\b/i, /\bfilm score\b/i, /\bcomposer\b/i,
