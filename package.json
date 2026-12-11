@@ -30,6 +30,7 @@
     "test:tmdb-sync": "node scripts/test-sync-tmdb.mjs",
     "test:catalog-api": "node scripts/test-catalog-api.mjs",
     "test:news-review-match": "node scripts/test-news-review-match.mjs",
+    "test:news-relevance": "node scripts/test-news-relevance.mjs",
     "test:review-validation": "node scripts/test-review-validation.mjs",
     "test:judgment-history": "node scripts/test-judgment-history.mjs",
     "knowledge:ingest-reviews": "node scripts/ingest-review-knowledge.mjs",
