@@ -177,7 +177,7 @@ if(hero){
    if(count)count.textContent=String(current+1).padStart(2,'0');
    hero.querySelector('.spotlight-copy')?.classList.remove('is-changing');
   },reduced?0:220);
-  if(progress)progress.style.width=((current+1)/data.length*100)+'%';
+  if(progress)progress.style.setProperty('--spotlight-progress',String((current+1)/data.length));
  }
  function stop(){if(timer){window.clearInterval(timer);timer=undefined;}}
  function start(){stop();if(data.length<2||reduced||paused||temporarilyStopped)return;timer=window.setInterval(()=>show(current+1),duration);}
