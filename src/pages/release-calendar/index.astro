@@ -1,0 +1,74 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, TYPE_LABEL, optimizeImage } from '../../consts';
+const all = await getCollection('reviews');
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Algiers' }).format(new Date());
+const releases = all
+  .filter((item) => {
+    const date = String(item.data.releaseDate || '').slice(0, 10);
+    return /^\d{4}-\d{2}-\d{2}$/.test(date) && date >= today;
+  })
+  .sort((a, b) => String(a.data.releaseDate).localeCompare(String(b.data.releaseDate)));
+const formatDate = (value) => new Intl.DateTimeFormat('ar-DZ', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(value + 'T00:00:00Z'));
+const grouped = releases.reduce((groups, item) => {
+  const month = String(item.data.releaseDate).slice(0, 7);
+  (groups[month] ||= []).push(item);
+  return groups;
+}, {});
+const monthLabel = (value) => new Intl.DateTimeFormat('ar-DZ', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(value + '-01T00:00:00Z'));
+---
+<Base title="تقويم الإصدارات" description="تقويم زمني لمواعيد إصدار الألعاب والأفلام والمسلسلات القادمة المسجلة في VibeCritic.">
+  <section class="wrap release-calendar-page">
+    <header class="calendar-heading">
+      <p class="catalog-eyebrow">VIBECRITIC / RELEASE CALENDAR</p>
+      <h1>تقويم الإصدارات</h1>
+      <p>تابع ما سيصدر قريباً، واعرف موعد كل لعبة أو فيلم أو مسلسل. يعتمد التقويم على تواريخ الإصدار المسجلة في صفحات الأعمال، وقد تتغير المواعيد من الشركات المنتجة.</p>
+    </header>
+    <div class="calendar-toolbar">
+      <div><strong>{releases.length}</strong><span>إصدار قادم بتاريخ مسجل</span></div>
+      <div class="calendar-filters" role="group" aria-label="تصفية حسب نوع العمل">
+        <button type="button" class="is-active" data-filter="all" aria-pressed="true">الكل</button>
+        <button type="button" data-filter="game" aria-pressed="false">الألعاب</button>
+        <button type="button" data-filter="movie" aria-pressed="false">الأفلام</button>
+        <button type="button" data-filter="series" aria-pressed="false">المسلسلات</button>
+      </div>
+    </div>
+    {Object.entries(grouped).map(([month, items]) => <section class="calendar-month" aria-label={monthLabel(month)}>
+      <h2>{monthLabel(month)}</h2>
+      <div class="calendar-items">
+        {items.map((item) => <article class="calendar-item" data-type={item.data.type}>
+          <time class="calendar-date" datetime={String(item.data.releaseDate).slice(0,10)}><strong>{new Intl.DateTimeFormat('ar-DZ',{day:'2-digit',timeZone:'UTC'}).format(new Date(String(item.data.releaseDate).slice(0,10)+'T00:00:00Z'))}</strong><span>{new Intl.DateTimeFormat('ar-DZ',{month:'short',timeZone:'UTC'}).format(new Date(String(item.data.releaseDate).slice(0,10)+'T00:00:00Z'))}</span></time>
+          <a class="calendar-art" href={url(`reviews/${item.id}/`)}>{item.data.poster ? <img src={optimizeImage(item.data.poster)} alt="" loading="lazy"/> : <span aria-hidden="true">✦</span>}</a>
+          <div class="calendar-copy"><span class="calendar-type">{TYPE_LABEL[item.data.type]}</span><h3><a href={url(`reviews/${item.id}/`)}>{item.data.title}</a></h3><p>{item.data.headline}</p><span class="calendar-exact-date">{formatDate(String(item.data.releaseDate).slice(0,10))}</span></div>
+          <a class="calendar-detail" href={url(`reviews/${item.id}/`)} aria-label={`تفاصيل ${item.data.title}`}>←</a>
+        </article>)}
+      </div>
+    </section>)}
+    {releases.length === 0 && <p class="calendar-empty">لا توجد إصدارات قادمة بتاريخ موثوق حالياً. سنعرض المواعيد عند توفرها في بيانات الأعمال.</p>}
+    <p class="calendar-note">تنبيه: التواريخ المعروضة هي التواريخ المسجلة في قاعدة بيانات VibeCritic، وليست ضماناً لعدم تغيير موعد الإصدار.</p>
+  </section>
+</Base>
+<script>
+const buttons = [...document.querySelectorAll<HTMLButtonElement>('.calendar-filters button')];
+const items = [...document.querySelectorAll<HTMLElement>('.calendar-item')];
+buttons.forEach((button) => button.addEventListener('click', () => {
+  const filter = button.dataset.filter || 'all';
+  buttons.forEach((entry) => {
+    const active = entry === button;
+    entry.classList.toggle('is-active', active);
+    entry.setAttribute('aria-pressed', String(active));
+  });
+  items.forEach((item) => { item.hidden = filter !== 'all' && item.dataset.type !== filter; });
+  document.querySelectorAll<HTMLElement>('.calendar-month').forEach((month) => {
+    month.hidden = !month.querySelector('.calendar-item:not([hidden])');
+  });
+}));
+</script>
+<style>
+.release-calendar-page{padding:clamp(28px,5vw,58px) 0 76px}.calendar-heading{max-width:850px}.calendar-heading h1{margin:8px 0 12px;font-size:clamp(2rem,5vw,3.8rem);font-weight:950;line-height:1.2;letter-spacing:-.035em}.calendar-heading>p:last-child{color:var(--vc-muted);line-height:2}
+.calendar-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:30px 0 34px;padding:16px 18px;border:1px solid var(--vc-border);border-radius:15px;background:var(--vc-surface)}.calendar-toolbar>div:first-child{display:flex;align-items:baseline;gap:9px;color:var(--vc-muted);font-size:12px}.calendar-toolbar>div:first-child strong{color:var(--vc-accent);font-size:25px;font-weight:950}.calendar-filters{display:flex;gap:7px;flex-wrap:wrap}.calendar-filters button{min-height:40px;padding:0 14px;border:1px solid var(--vc-border);border-radius:999px;background:var(--vc-surface-muted);color:var(--vc-text);font:inherit;font-size:11px;font-weight:900;cursor:pointer}.calendar-filters button.is-active{border-color:var(--vc-accent);background:var(--vc-accent);color:#17120b}
+.calendar-month{margin:32px 0}.calendar-month h2{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:20px;font-weight:950}.calendar-month h2:after{content:"";height:1px;flex:1;background:var(--vc-border)}.calendar-items{display:grid;gap:10px}.calendar-item{display:grid;grid-template-columns:66px 64px minmax(0,1fr) 36px;align-items:center;gap:14px;padding:12px;border:1px solid var(--vc-border);border-radius:15px;background:var(--vc-surface);transition:border-color .18s,transform .18s}.calendar-item:hover{border-color:var(--vc-accent);transform:translateX(-2px)}.calendar-item[hidden],.calendar-month[hidden]{display:none}.calendar-date{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--vc-muted)}.calendar-date strong{color:var(--vc-text);font-size:24px;font-weight:950;line-height:1.2}.calendar-date span{font-size:10px;font-weight:800}.calendar-art{display:block;overflow:hidden;width:64px;aspect-ratio:2/3;border-radius:8px;background:var(--vc-surface-muted)}.calendar-art img{width:100%;height:100%;object-fit:cover}.calendar-copy{min-width:0}.calendar-type{color:var(--vc-accent-deep);font-size:10px;font-weight:950}.calendar-copy h3{margin:3px 0 4px;font-size:15px;font-weight:950;line-height:1.5}.calendar-copy h3 a{color:var(--vc-text);text-decoration:none}.calendar-copy p{display:-webkit-box;overflow:hidden;margin:0;color:var(--vc-muted);font-size:11px;line-height:1.7;-webkit-line-clamp:2;-webkit-box-orient:vertical}.calendar-exact-date{display:block;margin-top:5px;color:var(--vc-muted);font-size:10px}.calendar-detail{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--vc-surface-muted);color:var(--vc-accent);text-decoration:none;font-size:18px}.calendar-empty,.calendar-note{padding:18px;border:1px dashed var(--vc-border);border-radius:13px;color:var(--vc-muted);font-size:12px;line-height:1.9}.calendar-note{margin-top:32px;border-style:solid;background:var(--vc-surface-muted)}
+@media(max-width:600px){.calendar-toolbar{align-items:flex-start}.calendar-toolbar>div:first-child{width:100%}.calendar-filters{width:100%}.calendar-filters button{flex:1;padding:0 8px}.calendar-item{grid-template-columns:48px 54px minmax(0,1fr);gap:9px;padding:9px}.calendar-art{width:54px}.calendar-date strong{font-size:20px}.calendar-copy h3{font-size:13px}.calendar-copy p{font-size:10px}.calendar-detail{display:none}}
+@media(prefers-reduced-motion:reduce){.calendar-item{transition:none}.calendar-item:hover{transform:none}}
+</style>
