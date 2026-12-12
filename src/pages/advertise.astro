@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../consts';
+---
+<Base title="الإعلان معنا" description="اكتشف فرص الإعلان والشراكات التجارية على VibeCritic، المنصة العربية لاكتشاف ومراجعة الألعاب والأفلام والمسلسلات.">
+<main class="advertise-page">
+  <section class="advertise-hero">
+    <p class="advertise-kicker">VIBECRITIC · ADVERTISING & PARTNERSHIPS</p>
+    <h1>اجعل علامتك التجارية جزءاً من تجربة الاكتشاف.</h1>
+    <p>تواصل مع جمهور مهتم بالألعاب والأفلام والمسلسلات عبر مساحات إعلانية واضحة ومندمجة بصرياً مع تجربة VibeCritic.</p>
+    <a class="advertise-primary" href={url('contact/')}>تواصل لطلب عرض إعلاني <span aria-hidden="true">↗</span></a>
+    <span class="advertise-note">المساحات المعروضة فرص إعلانية متاحة وليست إعلانات مدفوعة حالياً.</span>
+  </section>
+
+  <section class="advertise-section" aria-labelledby="advertise-placements">
+    <p class="advertise-kicker">AVAILABLE PLACEMENTS</p>
+    <h2 id="advertise-placements">مساحات تناسب أهداف حملتك</h2>
+    <div class="advertise-grid">
+      <article><span class="advertise-number">01</span><h3>الصفحة الرئيسية</h3><p>مساحة بارزة للتعريف بعلامتك التجارية أو إطلاق حملة جديدة أمام زوار الصفحة الرئيسية.</p><small>HOME FEATURE</small></article>
+      <article><span class="advertise-number">02</span><h3>داخل المراجعات</h3><p>موضع إعلاني ضمن صفحات مراجعات الألعاب والأفلام والمسلسلات، مع فصل واضح عن المحتوى التحريري.</p><small>IN-ARTICLE</small></article>
+      <article><span class="advertise-number">03</span><h3>رعاية المحتوى</h3><p>فرص تعاون ورعاية تُناقش بصورة مستقلة، مع توضيح أي علاقة تجارية للقارئ.</p><small>BRAND PARTNERSHIP</small></article>
+    </div>
+  </section>
+
+  <section class="advertise-process">
+    <div><p class="advertise-kicker">HOW IT WORKS</p><h2>خطوات بسيطة لبدء التعاون</h2></div>
+    <ol><li><strong>أرسل طلبك</strong><span>عرّفنا بعلامتك التجارية والمنتج والهدف من الحملة.</span></li><li><strong>نناقش المساحة</strong><span>نراجع الموضع والصيغة والمدة والتكلفة المقترحة معك.</span></li><li><strong>نؤكد التفاصيل</strong><span>لا تُنشر حملة إلا بعد الاتفاق على المواد والشروط والجدول.</span></li></ol>
+  </section>
+
+  <section class="advertise-transparency">
+    <p class="advertise-kicker">EDITORIAL INDEPENDENCE</p>
+    <h2>الإعلان لا يشتري التقييم.</h2>
+    <p>نحافظ على الفصل بين الإعلانات والقرارات التحريرية. لا تمنح الرعاية أو الشراكة المعلن حق تغيير درجات المراجعات أو نتائجها أو استنتاجاتها. وتُعرّف المواد المدفوعة بوضوح على أنها إعلانية أو برعاية.</p>
+  </section>
+
+  <section class="advertise-contact">
+    <h2>هل ترغب في الإعلان على VibeCritic؟</h2>
+    <p>أرسل تفاصيل حملتك، وسنناقش معك المساحة الأنسب والمواد المطلوبة وإمكانية التعاون.</p>
+    <a href={url('contact/')}>ابدأ التواصل معنا ↗</a>
+  </section>
+</main>
+<style>
+.advertise-page{width:min(1100px,calc(100% - 40px));margin:0 auto;padding:clamp(48px,8vw,96px) 0;color:var(--vc-text)}
+.advertise-hero{max-width:850px;padding:clamp(28px,6vw,64px);border:1px solid var(--vc-border);border-radius:26px;background:radial-gradient(ellipse at 15% 15%,color-mix(in srgb,var(--vc-accent) 15%,transparent),transparent 55%),var(--vc-surface)}
+.advertise-kicker{margin:0 0 16px;color:var(--vc-accent);font:850 10px/1.5 ui-monospace,monospace;letter-spacing:.15em}
+.advertise-hero h1{max-width:740px;margin:0 0 18px;font-size:clamp(38px,7vw,72px);line-height:1.16;letter-spacing:-.04em}
+.advertise-hero>p:not(.advertise-kicker){max-width:680px;color:var(--vc-muted);font-size:16px;line-height:2}
+.advertise-primary{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:14px;padding:0 22px;border-radius:999px;background:var(--vc-accent);color:white;font-size:13px;font-weight:900}
+.advertise-note{display:block;margin-top:14px;color:var(--vc-muted);font-size:11px}
+.advertise-section,.advertise-process,.advertise-transparency{margin-top:58px}
+.advertise-section h2,.advertise-process h2,.advertise-transparency h2,.advertise-contact h2{margin:0 0 20px;font-size:clamp(24px,4vw,36px);letter-spacing:-.03em}
+.advertise-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.advertise-grid article{position:relative;min-height:220px;padding:25px;border:1px solid var(--vc-border);border-radius:18px;background:var(--vc-surface)}
+.advertise-number{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:color-mix(in srgb,var(--vc-accent) 13%,transparent);color:var(--vc-accent);font-size:12px;font-weight:900}
+.advertise-grid h3{margin:18px 0 8px;font-size:19px}.advertise-grid p,.advertise-transparency>p:last-child,.advertise-contact p{color:var(--vc-muted);font-size:13px;line-height:2}
+.advertise-grid small{display:block;margin-top:18px;color:var(--vc-accent);font:800 9px/1.5 ui-monospace,monospace;letter-spacing:.12em}
+.advertise-process{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;padding:30px;border:1px solid var(--vc-border);border-radius:20px;background:var(--vc-surface)}
+.advertise-process ol{display:grid;gap:18px;margin:0;padding:0;list-style:none;counter-reset:steps}
+.advertise-process li{display:grid;gap:5px;counter-increment:steps}
+.advertise-process li:before{content:"0" counter(steps);color:var(--vc-accent);font:800 10px ui-monospace,monospace}
+.advertise-process li span{color:var(--vc-muted);font-size:12px;line-height:1.8}
+.advertise-transparency{padding:26px;border-inline-start:3px solid var(--vc-accent);background:var(--vc-surface)}
+.advertise-contact{margin-top:48px;padding:clamp(24px,5vw,42px);border-radius:20px;background:var(--vc-text);color:var(--vc-bg)}
+.advertise-contact p{max-width:650px;color:var(--vc-muted)}
+.advertise-contact a{display:inline-flex;margin-top:10px;color:var(--vc-accent);font-weight:900;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.advertise-grid{grid-template-columns:1fr}.advertise-grid article{min-height:0}.advertise-process{grid-template-columns:1fr;padding:22px}.advertise-hero>p:not(.advertise-kicker){font-size:14px}}
+</style>
+</Base>
