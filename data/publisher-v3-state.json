@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-12T16:22:48.107Z",
+  "updatedAt": "2026-12-12T16:32:49.437Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -11922,6 +11922,195 @@
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-zootopia-2-1084242/",
       "publishedAt": "2026-12-12T13:16:04.607Z",
       "resumeStatus": null
+    },
+    "movie:1796104": {
+      "key": "movie:1796104",
+      "type": "movie",
+      "id": "1796104",
+      "title": "Omega",
+      "item": {
+        "type": "movie",
+        "id": "1796104",
+        "name": "Omega",
+        "date": "2026-10-29",
+        "preview": false,
+        "popularity": 31.4148,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-12T16:31:54.442Z",
+      "updatedAt": "2026-12-12T16:32:49.436Z",
+      "nextAttemptAt": "2026-12-12T17:32:49.436Z",
+      "evidence": {
+        "title": "Omega",
+        "type": "movie",
+        "collectedAt": "2026-12-12T16:31:59.929Z",
+        "sourceId": "movie:1796104",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1796104",
+        "overview": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1796104",
+            "extract": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Omega",
+            "extract": "Omega (US: , UK: ;uppercase Ω, lowercase ω) is the twenty-fourth and last letter of the Greek alphabet. In the Greek numeric system/isopsephy, it has a value of 800. The name of the letter was originally ὦ (ō̂ [ɔ̂ː]), but it was later changed to ὦ μέγα (ō̂ méga 'big o') to distinguish it from omicron ⟨ο⟩, whose name means 'small o', as both letters had come to be pronounced [o]. In modern Greek, its name has fused into ωμέγα (oméga). In phonetic terms, the Ancient Greek Ω represented a long open-mid back rounded vowel [ɔː], in contrast to omicron, which represented the close-mid back rounded vowel [o], and the digraph ⟨ου⟩, which represented the long close back rounded vowel [uː]. In modern Greek, both omega and omicron represent the mid back rounded vowel [o̞]. The letter omega is transliterated into a Latin-script alphabet as ō or o. As the final letter in the Greek alphabet, omega is often used to denote the last, the end, or the ultimate limit of a set, in contrast to alpha, the first letter of the Greek alphabet, as in the phrase Alpha and Omega. == History == The letter Ω was not part of the early Greek alphabets in the 8th century BC. It was introduced in the late 7th century...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt40657922. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1796104",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: generative ai. Watch providers (US): Amazon Video, Apple TV Store, Google Play Movies, Fandango At Home, Amazon Video, Apple TV Store, Google Play Movies, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "IndieWire",
+            "title": "ANIME REVIEW: “Death Note: Omega Edition” - IndieWire",
+            "url": "https://www.indiewire.com/criticism/culture/anime-review-death-note-omega-edition-122346/",
+            "extract": "By providing your information, you agree to our Terms of Use and our Privacy Policy . We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA Enterprise and the Google Privacy Policy and Terms of Service apply. Many teen-agers walk around with a chip on their shoulder. Light Yagami (Brad Swaile), the brilliant, alienated hero of the dark fantasy-adventure Death Note (2006) has something more ominous: Ryuk, a Shinigami (god of death), hovers by his shoulder. Bored with his existence in the nether world, Ryuk (Brian Drummond) drops his notebook, the Death Note, into the human world. If anyone writes the name of a human in the book, that person dies within minutes. The book lands on the grounds of his high school; Light picks it up and a chilling tale begins. Although he ranks among the top high school students in Japan, Light is bored—and repulsed by the lack of justice he sees in the world. After testing the Death Note’s powers by causing two criminals to die, Light launches a grandiose vigilante campaign to rid the world of everyone he perceives as an evil-doer. He declares himself the embodiment of justice and sets out to create his vision of a perfect society. But the baffling string of deaths he causes attracts the attention of the social media. Light becomes an Internet celebrity as Kira, the name he’s given by his hordes of followers Related Stories The Best Disney Remake of the Year Is an Anime ‘Little Mermaid’ Retelling Why ‘Jaadugar: A Witch in Mongolia’ Could Be 2026’s Most Fascinating Historical Anime The inexplicable deaths also attract the attention of the police, who call in the super-secretive master detective known only as L (Alessandro Juliani). Although he’s as brilliant as he is arrogant, Light finds himself hard-pressed to stay ahead of L in a deadly game of cat and mouse. Director Tetsuro Araki plays up the physical differences between the opponents. Cool, handsome and well-groomed, Light strides through the world looking like he’s available at fine stores everywhere. Pallid, slovenly L hunches over plates of sweets and seems to think with his twitchy bare feet as well as his redoubtable brain. Although it begins slowly, Death Note grows more interesting as the stakes grow higher. When the story builds to its climax, Araki introduces new complications, turning the two-man intellectual duel between Light and L into a hexagon of interlocking relationships. L also acquires followers: two spooky orphans who complete at solving intellectual puzzles. Near (Cathy Weseluck), toys with his shaggy hair and builds elaborate structures out of matches and dice; the more emotional Mello (David Hurwitz) shares L’s addiction to sweets. Light tires of the Misa (Shannon Chan-Kent), the scattered-brained model/singer who adores him, and finds a disciple in Teru (Kirby Morrow), a worshipful monomaniac who’s eager to “delete” everyone he dislikes. During the six years that have passed since he found the Death Note, Light has surrounded himself with human pawns to conceal his identity as Kira. But Near and Mello counter every gambit and sacrifice. Whether Light establishes himself as a god on Earth or the world lurches back to something approaching normalcy comes down to a three-part battle of wits. Neither Near nor Mello alone can match Light, but working together, they prove themselves worthy successors to the eclipsingly brilliant L. Voice actor Brad Swaile gives an impressive performance as Light crumbles into madness. Near and Mellow are intriguing characters, but they lack the haunting presence of L. The most compelling parts of Death Note center on the struggle between him and Light. The 37 episodes of the broadcast series were recut into two feature-length specials: Death Note Relight—Visions of a God (2007) and Death Note Relight—L’s Successors (2008), which are included in the new “Omega Edition.” Also included is a bonus booklet of the first installment of the original manga by Tsugumi Ohba and Takeshi Obata. Death Note proved so popular, it was also adapted to three live action features and a live action TV series.",
+            "publishedAt": "Wed, 23 Mar 2016 07:00:00 GMT",
+            "discoveryProvider": "Google News — indiewire.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "www.empireonline.com",
+            "title": "Wipeout Omega Collection Review - www.empireonline.com",
+            "url": "https://www.empireonline.com/gaming/reviews/wipeout-omega-collection-review/",
+            "extract": "When you're screaming around hairpin corners in an anti-grav bullet car on a futuristic race track set against some of the most breathtaking scenery imaginable, it's almost shocking to think that WipEout Omega Collection is a remastering of games with their origins on PSP and PS Vita. Packaging together 4K remakes of the Vita's WipEout 2048 and PS3's WipEout HD (plus its beefy expansion pack, Fury ), which itself was an upgrade of PSP's WipEout Pure and Pulse , this crams in a huge amount of material for racing fans. The fact that the original handheld versions were likely missed by a lot of WipEout fans, and are now tricky to find, only adds to the appeal of this PS4 compendium. Every track, vehicle, and mode of the originals makes an appearance here, all lovingly recreated in Ultra HD. You'll only get the benefit of that if you're playing on a PS4 Pro with a 4K TV, but even on a slovenly 'regular' PS4 and 1080p screen, this looks astounding, with a richness and detail that has to be seen to be believed. Factor in the trance-inducing EDM soundtrack – a definitive part of the WipEout experience, with a playlist that wouldn't feel out of place in some unspeakably cool east London club – and the 60fps frame rate, and racing around around Omega Collection 's dozens of tracks becomes almost literally hypnotic. However, the more recent 2048 feels sharper and more precise to control than HD or Fury , benefitting from smoother handling where the latter two offer jerky corners and volatile air braking that shunts your vehicle uncontrollably from side to side. This can only disappoint when the series demands rapid reflexes and should offer vehicles that respond in turn. Thankfully, and perhaps surprisingly for newcomers, WipEout isn't just about racing. Alternate modes add variety, and test player skill in ways other than merely beating the competition. Zone offers endurance tests, a sort of one-man Le Mans where you zoom through sections at increasing speed for as long as your ship's energy holds up. Each knock against track walls diminishes it, making boost pads an increasing menace rather than a boon, as they are in races. Combat races see you pick up weapons and earn points by blasting the competition rather than out-pacing them – arguably the only time weapons serve much purpose, as the incredible speed of actual races renders them largely redundant on the track. Throw in the likes of Time Trials and speed targets and there's plenty to keep even the least competitive player's interest. Whether this lives up to its title and proves the final WipEout game remains to be seen – Sony closed down original developer Studio Liverpool, formerly known as Psygnosis, in 2012; the Vita version of WipEout 2048 was its last original project. If it is though, Omega Collection is a hell of a victory lap.",
+            "publishedAt": "Tue, 06 Jun 2017 07:00:00 GMT",
+            "discoveryProvider": "Google News — empireonline.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — HyperNova Films",
+            "url": "https://www.youtube.com/watch?v=U8oZ-0AnysU",
+            "extract": "Verified public, embeddable promotional trailer: PROJECT OMEGA | Official Trailer (2026) | 1 Million Views 🔥",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 2,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 936,
+          "candidatesFound": 48,
+          "articlesFetched": 5,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 14,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 5,
+            "resolutionFailed": 29,
+            "finalHosts": [
+              "empireonline.com",
+              "indiewire.com"
+            ]
+          },
+          "independentReviewCount": 2,
+          "distinctReviewPublishers": [
+            "indiewire.com",
+            "empireonline.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "U8oZ-0AnysU",
+        "youtubeVideoTitle": "PROJECT OMEGA | Official Trailer (2026) | 1 Million Views 🔥",
+        "youtubeChannel": "HyperNova Films",
+        "homepage": "",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "generative ai"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/movie/1796104-omega/watch?locale=US",
+          "flatrate": [],
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "Fandango At Home"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 1796104,
+          "imdb_id": "tt40657922",
+          "wikidata_id": null,
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-10-29",
+        "genres": [
+          "Adventure",
+          "Action"
+        ],
+        "platforms": [],
+        "cast": [
+          "Franzi Schissler",
+          "Shereen Walker",
+          "Justin Price",
+          "Carolina Hilderbrand",
+          "Jan Bjornsdottir",
+          "Iris Brueck"
+        ],
+        "crew": [
+          "Justin Price"
+        ],
+        "productionCompanies": [],
+        "networks": [],
+        "runtime": 85,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [],
+        "rating": 5.7,
+        "ratingScale": 10,
+        "votes": 16,
+        "poster": "https://image.tmdb.org/t/p/w780/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Article needs at least three distinct analysis headings",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -12043,7 +12232,7 @@
     },
     "2026-12-12": {
       "articles": 3,
-      "requests": 15,
+      "requests": 19,
       "tokens": 37545
     }
   },
