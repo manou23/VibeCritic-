@@ -218,10 +218,10 @@ export function matchesReviewIdentity(item,title,type,releaseDate = "") {
   const shortTitleHasYear = titleTokens.length > 1 || !releaseYear ||
     new RegExp("(^|[^0-9])" + releaseYear + "([^0-9]|$)").test(itemText);
   const mediumMismatch = type === "movie"
-    ? /\\b(tv series|television series|episode|season [0-9]|the walking dead)\\b/i.test(itemText)
+    ? /\b(tv series|television series|episode|season [0-9]|the walking dead)\b/i.test(itemText)
     : type === "series"
-      ? /\\b(video game|game review|gameplay|playstation|xbox|nintendo switch)\\b/i.test(itemText)
-      : /\\b(film review|movie review|tv series|television series|episode review)\\b/i.test(itemText);
+      ? /\b(video game|game review|gameplay|playstation|xbox|nintendo switch)\b/i.test(itemText)
+      : /\b(film review|movie review|tv series|television series|episode review)\b/i.test(itemText);
   const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(itemText);
   return reviewSignal && overlap >= Math.min(2,titleTokens.length) && exactTitleMatch &&
     shortTitleHasYear && !mediumMismatch;
