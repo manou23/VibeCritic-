@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-12T16:32:49.437Z",
+  "updatedAt": "2026-12-12T16:42:16.477Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -12111,6 +12111,251 @@
       "article": null,
       "lastError": "Article needs at least three distinct analysis headings",
       "resumeStatus": "queued"
+    },
+    "movie:936075": {
+      "key": "movie:936075",
+      "type": "movie",
+      "id": "936075",
+      "title": "Michael",
+      "item": {
+        "type": "movie",
+        "id": "936075",
+        "name": "Michael",
+        "date": "2026-04-22",
+        "preview": false,
+        "popularity": 31.549,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-12T16:36:49.857Z",
+      "updatedAt": "2026-12-12T16:42:16.477Z",
+      "nextAttemptAt": "2026-12-12T17:42:16.477Z",
+      "evidence": {
+        "title": "Michael",
+        "type": "movie",
+        "collectedAt": "2026-12-12T16:36:59.361Z",
+        "sourceId": "movie:936075",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/936075",
+        "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/936075",
+            "extract": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Michael",
+            "extract": "Michael may refer to: == People == Michael (given name) Michael (surname), including a list of people with the surname Michael === Mononymously known as === Michael (bishop elect), English 13th-century Bishop of Hereford elect Michael (Khoroshy) (1885–1977), cleric of the Ukrainian Orthodox Church of Canada Michael Donnellan (fashion designer) (1915–1985), Irish-born London fashion designer, often referred to simply as \"Michael\" Michael (footballer, born 1982), Brazilian footballer Michael (footballer, born 1983), Brazilian footballer Michael (footballer, born 1993), Brazilian footballer Michael (footballer, born February 1996), Brazilian footballer Michael (footballer, born March 1996), Brazilian footballer Michael (footballer, born 1999), Brazilian footballer === Rulers === ==== Byzantine emperors ==== Michael I Rangabe (d. 844), married the daughter of Emperor Nikephoros I Michael II (770–829), called \"the Stammerer\" and \"the Amorian\" Michael III (840–867), called \"the Drunkard\", youngest child of Theophilos Michael IV the Paphlagonian (1010–1041), husband of Zoë, came from a peasant family Michael V Kalaphates (1015–1042), or \"the Caulker\", nephew of Michael IV Michael VI Bringas (d. 1059...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — michael.movie",
+            "url": "https://michael.movie/",
+            "extract": "Watch MICHAEL the Official Movie Trailer. In Theatres April 24, 2026. MICHAEL will bring audiences a riveting portrayal of Michael Jackson (The King of Pop), the man behind hit songs like Thriller, Billie Jean and Black or White. This biopic will cover his life from early childhood to his death, his public and private struggles. Starring cast members, his nephew Jaafar Jackson as Michael Jackson, Nia Long, Miles Teller, Colman Domingo, Laura Harrier. Directed by: Antoine Fuqua.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt11378946. External ratings: Internet Movie Database 7.3/10; Rotten Tomatoes 38%; Metacritic 39/100. Awards: 8 wins & 9 nominations total. Box office: $372,303,388. Content rating: PG-13",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/936075",
+            "extract": "Tagline: Discover the making of a king.. Budget: 250000000. Revenue: 1028703388. Keywords: child abuse, sibling relationship, 1970s, abusive father, ambition, biography, based on true story, singer, period drama, music history, price of fame, singer-songwriter, rise to fame, 1980s, 1960s, introspective, music, admiring, enchant, biographical drama. Watch providers (US): Philo, Starz Amazon Channel, Starz, Starz Apple TV channel, Starz Roku Premium Channel, Amazon Video, Apple TV Store, Fandango At Home, FlixFling, Plex, Amazon Video, Apple TV Store, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "The Hollywood Reporter",
+            "title": "‘Michael’ Wins Best Picture at African American Film Critics Association Awards - The Hollywood Reporter",
+            "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-best-picture-aafca-awards-1236772570/",
+            "extract": "Michael has won the best picture prize at the African American Film Critics Association ( AAFCA ) Awards , the organization announced Wednesday. The film, starring Jaafar Jackson as his uncle Michael Jackson, also won best director for Antoine Fuqua, best supporting actor for Colman Domingo, best supporting actress for Nia Long, best ensemble and best emerging actor for Jaafar Jackson. Mahershala Ali was named best actor for his performance in Your Mother Your Mother Your Mother , while Rosalind Eleazar won best actress for Misty Green . Related Stories Movies This Is the Problem With Films Like 'NAZA' Movies How 'One in a Million' Filmmakers Kept Up With a Refugee Family Crossing Europe on Foot The 18th annual AAFCA Awards will celebrate the winners at an invite-only luncheon on Jan. 31, 2027, at the Skirball Cultural Center in Los Angeles. “AAFCA congratulates the filmmakers and creative teams behind this year’s selected movies. Their work reinforces the vital role that storytelling plays in shaping our culture,” says AAFCA president and co-founder Gil Robertson. “Black storytellers continue to do great work in all aspects and levels of Hollywood production, but the industry’s commitment to diverse storytelling simply isn’t at the same level it was even a few years ago and it appears the lessons of the past are being forgotten. Our hope is that the progress that we had begun to make will find its way back to being a priority. We’re watching.” The AAFCA will also recognize individuals and organizations with honorary awards: Bradford Young will receive the Innovator Award for Amazon MGM Studios’ The Thomas Crown Affair, releasing March 5, while sound designer Willie D. Burton will receive the Legacy Award for The Odyssey. Tyler Perry Studios will be honored with the Salute to Excellence Award, while Being Heumann will be honored with the Karen and Stanley Kramer Social Justice Award. Costume designer Marci Rodgers will receive the Salute to Excellence Award for her work on Michael .",
+            "publishedAt": "Wed, 09 Dec 2026 17:01:24 GMT",
+            "discoveryProvider": "Google News — hollywoodreporter.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "IndieWire",
+            "title": "Review: Michael Winterbottom’s ‘The Trip To Italy’ Starring Steve Coogan And Rob Brydon - IndieWire",
+            "url": "https://www.indiewire.com/criticism/culture/review-michael-winterbottoms-the-trip-to-italy-starring-steve-coogan-and-rob-brydon-273589/",
+            "extract": "By providing your information, you agree to our Terms of Use and our Privacy Policy . We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA Enterprise and the Google Privacy Policy and Terms of Service apply. If you haven’t seen Michael Winterbottom ’s 2010 “ The Trip ,” stop everything right this second and watch it (hint: it’s on Netflix .) Initiated as a BBC television show, UK viewers have already been put in stitches by Steve Coogan and Rob Brydon ’s antics therein. Playing fictionalized versions of themselves, not unlike John Malkovich in “ Being John Malkovich,” while traveling the English countryside reviewing restaurants for UK’s The Observer , the pair’s carrying on is similar to a fond memory of two instinctively funny acquaintances you’re not sure you’ll ever meet again. Luckily, Steve and Rob reunite for “ The Trip To Italy, ”and the effect amounts to déjà-vu, with the added bonus of seeing the resplendent Italian coast. Related Stories ‘Bunker’ Review: A Tech Billionaire Asks Javier Bardem to Build a Doomsday Ark in Florian Zeller’s Heavy-Handed Social Thriller ‘Ink’ Review: Danny Boyle’s Rupert Murdoch Pressure Cooker Is a Journalism Thriller Tabloid-Ready for Our Political Apocalypse After the surprising success of his first restaurant reviews for The Observer , Steve is now asked to visit six restaurants in six different Italian coastal cities, starting in Liguria and ending in Capri. He asks his friend Rob to join him, and the latter jumps at the opportunity to take a vacation from his life of family and relative fame. The two rent a Mini and start the road trip, with musical accompaniment provided by Alanis Morisette ’s 1995 classic Jagged Little Pill . It’s not long before the Michael Caine impersonations set in, updated to reference “ The Dark Knight Rises, ” followed by a discussion on the hardships of understanding Tom Hardy ’s Bane. Along the way, they meet their guide Lucy ( Rosie Fellner ), who helps them sail for part of their trip and who falls for Rob’s colloquial charm and spot-on Hugh Grant impression. This only complicates matters for Rob, who is increasingly confronted by the distance he feels from his wife and a desire to detach from fatherhood. Meanwhile, Steve takes a more settled approach to his personal tribulations; his primary concern is reconnecting with the son he never gets to see. But don’t be fooled into thinking “The Trip To Italy” veers too far into dramatic territory; nothing could be further from the truth. These private moments end up augmenting the laughs, making the whole experience feel that much more organic. If there was ever any doubt that Coogan and Brydon reside somewhere in the upper echelons of British comedy, “The Trip To Italy” should put that debate to rest forever. You haven’t seen on-screen chemistry until you’ve seen these two compete, constantly busting each other’s balls on fame, fortune, family life and their own looks. The fictionalized Coogan and Brydon are equally vain and insecure peas in a pod whether they’d ever admit it or not, and the biggest reason why “The Trip To Italy” works so effortlessly (much like its predecessor). Their exchanges will immerse you quicker than any flying 3D projectiles from semi-brainless blockbusters. Look out for Rob explaining how affable he is, the peculiarity of pronouncing the word kumquat, and Steve’s barely disguised jealousy over Rob’s offer to star in the new Michael Mann film. Needless to say, we’d pay a fortune to see that movie. This must have been the easiest directing job Michael Winterbottom ever had, with the first series probably a close second. Not only can he just let the camera roll on Coogan and Brydon (two actors he’s worked with plenty of times previously), but this time around he’s traveling along the Italian coastline, so it’s easy to make the exterior shots gorgeous. Still, props must go to his regular DP James Clarke who does fantastic work, whether it’s in the busy Italian kitchens or on the gently ebbing coastline. In lesser hands, this picture could have easily been over-cooked or under-boiled, but with Winterbottom’s screenplay anchoring the humor with real-life tribulations, “The Trip To Italy” is as balanced as its meals are delicious. And the meals look positively scrumptious, and will be a real treat for foodies. It’s quite simple, really. If you enjoyed the first trip, there is no reason you won’t enjoy the second. It’s familiar enough with its brand of improvisational humor, but just different enough (apart from the location) to stretch out the expiry date. For example, Steve’s newfound maturity is tested when an old flame appears from ‘The Trip,’ and Rob’s conundrum over Lucy isn’t just swept under the rug of movie magic. On top of this carefully balanced tone, it feels like the cultural and literary references come even thicker and faster the second time around. By the time the curtains draw to a bittersweet close, you’ll walk out feeling rejuvenated, satisfied, well replenished in humor and culture, and already planning your own trip to Italy. [A]",
+            "publishedAt": "Tue, 12 Aug 2014 07:00:00 GMT",
+            "discoveryProvider": "Google News — indiewire.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Netflix",
+            "url": "https://www.youtube.com/watch?v=rcp-j0StBR0",
+            "extract": "Verified public, embeddable promotional trailer: Michael Jackson: The Verdict | Official Trailer | Netflix",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 2,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 1496,
+          "candidatesFound": 48,
+          "articlesFetched": 18,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 30,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 48,
+            "resolutionFailed": 0,
+            "finalHosts": [
+              "hollywoodreporter.com",
+              "variety.com",
+              "indiewire.com"
+            ]
+          },
+          "independentReviewCount": 2,
+          "distinctReviewPublishers": [
+            "hollywoodreporter.com",
+            "indiewire.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "rcp-j0StBR0",
+        "youtubeVideoTitle": "Michael Jackson: The Verdict | Official Trailer | Netflix",
+        "youtubeChannel": "Netflix",
+        "homepage": "https://michael.movie",
+        "tagline": "Discover the making of a king.",
+        "budget": 250000000,
+        "revenue": 1028703388,
+        "keywords": [
+          "child abuse",
+          "sibling relationship",
+          "1970s",
+          "abusive father",
+          "ambition",
+          "biography",
+          "based on true story",
+          "singer",
+          "period drama",
+          "music history",
+          "price of fame",
+          "singer-songwriter",
+          "rise to fame",
+          "1980s",
+          "1960s",
+          "introspective",
+          "music",
+          "admiring",
+          "enchant",
+          "biographical drama"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/movie/936075-michael/watch?locale=US",
+          "flatrate": [
+            "Philo",
+            "Starz Amazon Channel",
+            "Starz",
+            "Starz Apple TV channel",
+            "Starz Roku Premium Channel"
+          ],
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home",
+            "FlixFling",
+            "Plex"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 936075,
+          "imdb_id": "tt11378946",
+          "wikidata_id": "Q116677364",
+          "facebook_id": "michaelmovie",
+          "instagram_id": "michaelmovie",
+          "twitter_id": "michaelmovie"
+        },
+        "releaseDate": "2026-04-22",
+        "genres": [
+          "Music",
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Jaafar Jackson",
+          "Colman Domingo",
+          "Nia Long",
+          "Juliano Valdi",
+          "KeiLyn Durrel Jones",
+          "Miles Teller",
+          "Larenz Tate",
+          "Laura Harrier",
+          "Mike Myers",
+          "Kendrick Sampson"
+        ],
+        "crew": [
+          "John Logan",
+          "Antoine Fuqua"
+        ],
+        "productionCompanies": [
+          "Lionsgate",
+          "GK Films",
+          "Optimum Productions"
+        ],
+        "networks": [],
+        "runtime": 128,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 8.54,
+        "ratingScale": 10,
+        "votes": 4880,
+        "poster": "https://image.tmdb.org/t/p/w780/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.3/10"
+          },
+          {
+            "source": "Rotten Tomatoes",
+            "value": "38%"
+          },
+          {
+            "source": "Metacritic",
+            "value": "39/100"
+          }
+        ],
+        "omdbAwards": "8 wins & 9 nominations total",
+        "omdbBoxOffice": "$372,303,388",
+        "omdbRated": "PG-13"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Editorial review rejected article (score 4/10): خطأ في نتيجة Metacritic (ذكر 6.5/100 بدلاً من 39/100); نسبة IndieWire لمراجعة غير موجودة والربط بمقال غير ذي صلة; تاريخ الإصدار غير دقيق (22 أبريل بدلاً من 24 أبريل); استخدام TMDB كمصدر للأغاني بينما المصدر الرسمي هو الموقع الرسمي; استنتاج غير مبرر من غياب مراجعة IndieWire",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -12232,7 +12477,7 @@
     },
     "2026-12-12": {
       "articles": 3,
-      "requests": 19,
+      "requests": 24,
       "tokens": 37545
     }
   },
