@@ -4,7 +4,7 @@ import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, compactEvidenceForPrompt } from "./sources.mjs";
+import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -53,6 +53,12 @@ const evidence = { title:"x", type:"game", overview:"A".repeat(100), sources:[{u
 assert.equal(validateEvidence(evidence), true);
 assert.equal(isTrustedReviewUrl("https://www.ign.com/articles/example-review"),true);
 assert.equal(isTrustedReviewUrl("https://unknown-review-blog.example/review"),false);
+assert.equal(matchesReviewIdentity({title:"The Walking Dead: Omega Review",description:"TV episode review"}, "Omega", "movie", "2026-03-01"),false);
+assert.equal(matchesReviewIdentity({title:"Omega Review (2026)",description:"A film review of Omega"}, "Omega", "movie", "2026-03-01"),true);
+assert.equal(matchesReviewIdentity({title:"Omega Review (2025)",description:"A film review of Omega"}, "Omega", "movie", "2026-03-01"),false);
+assert.equal(matchesReviewIdentity({title:"Omega video game review",description:"Gameplay review"}, "Omega", "movie", "2026-03-01"),false);
+assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review"}, "Example Film", "movie", "2025-01-01"),true);
+
 const editorialEvidence = [
   {kind:"independent-review",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
   {kind:"independent-review",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(600)}
