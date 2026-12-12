@@ -1,9 +1,9 @@
 ---
 title: "Reanimal"
-headline: "Reanimal delivers a haunting co‑op horror adventure, but its fragmented narrative hampers full immersion"
-hook: "مقدمة وسياق\nReanimal هو لعبة رعب مغامرات تم تطويرها من قبل Tarsier Studios ونشرها عبر THQ Nordic، صدرت في 13 فبراير 2026 على منصات متعددة (Wikipedia). تم الإعلان عنها في Gamescom 2024 وتُعد استمرارية للروح المظلمة التي ميزت Little Nightmares™ I & II (RAWG)."
-summary: "Reanimal, the 2026 horror‑adventure from Tarsier Studios—the creators of Little Nightmares™—places a brother‑sister duo on a flooded, nightmarish island where they must rescue three missing friends. The game launched on February 13, 2026 across Switch 2, PS5, Xbox Series X/S and PC, and has gathered generally positive scores (Metacritic 83/100 on Switch 2, 80/100 on PC/PS5) (Metacritic). Critics praise its atmospheric sound design, striking visual art direction and inventive co‑op puzzles (GamesRadar+, Polygon, Rock Paper Shotgun). However, the story is described as a series of loosely connected vignettes that can feel disjointed, and pacing suffers when puzzle sections linger too long. The game’s strengths lie in its unsettling ambience and collaborative gameplay, while its narrative cohesion and pacing are its main drawbacks."
-verdict: "Reanimal is a solid addition to the modern horror‑adventure genre, especially for players who enjoy atmospheric co‑op experiences and the signature Tarsier aesthetic. The visual and audio craftsmanship—highlighted by GamesRadar+ as \"beautifully designed scenarios, landscapes and creatures\" and by Wikipedia’s reception noting praise for its atmosphere and sound—elevate the tension and immersion. The cooperative puzzles provide fresh moments of terror and teamwork, a point emphasized by Polygon’s hands‑on preview. Yet, the fragmented storytelling, which GamesRadar+ calls \"a series of vignettes shuffled together,\" may leave narrative‑driven players wanting more cohesion. Pacing can feel uneven, with some sections dragging before the next scare arrives, a criticism echoed by Rock Paper Shotgun’s observation of occasional disjointedness. In short, Reanimal excels when played with a partner seeking a spooky, visually striking challenge, but those prioritising a tightly woven plot should temper expectations. It merits a place in any horror fan’s library, provided they accept its episodic structure."
+headline: "Reanimal: رعب تعاوني بأجواء آسرة وسرد لا يحافظ دائماً على تماسكه"
+hook: "تجمع Reanimal بين الرعب والاستكشاف التعاوني في عالم كئيب صنعته Tarsier Studios. يقود اللاعبان أخاً وأخته عبر جزيرة غارقة بحثاً عن أصدقائهما، وسط مخلوقات غريبة وألغاز تعتمد على التعاون. تبرز اللعبة بأجوائها البصرية والصوتية، بينما تبدو حكايتها أقل تماسكاً من عالمها."
+summary: "تقدم Reanimal مغامرة رعب تعاونية من تطوير Tarsier Studios ونشر THQ Nordic، وتضع أخاً وأخته في رحلة عبر جزيرة غارقة لإنقاذ ثلاثة أصدقاء مفقودين. تعتمد التجربة على الاستكشاف وحل الألغاز ومواجهة مخلوقات مشوهة، وتستفيد من تصميم فني قاتم ومؤثرات صوتية تعزز التوتر. أشاد نقاد بالبيئات والجو العام والأفكار التعاونية، لكن بعض المراجعات رأت أن السرد أقرب إلى مشاهد متفرقة، وأن الإيقاع يهدأ أحياناً خلال الألغاز. تبدو اللعبة أكثر إقناعاً عند اللعب مع شخص آخر، فيما لا يقدم اللعب الفردي التجربة التعاونية نفسها."
+verdict: "تنجح Reanimal في بناء عالم رعب بصري وصوتي لافت، وتمنح التعاون بين لاعبين دوراً أساسياً في حل الألغاز ومواجهة الأخطار. غير أن تتابع الحكاية لا يحافظ دائماً على ترابط واضح، كما أن بعض المقاطع تتباطأ قبل الوصول إلى المواجهة التالية. لذلك تناسب اللعبة من يبحث عن مغامرة رعب مشتركة وأجواء قوية، أكثر من الباحث عن سرد محكم أو إيقاع متواصل. وتبقى قيمة التجربة أعلى حين يخوضها اللاعب مع شريك بشري."
 reviewVersion: 7
 reviewMode: review
 score: 8.20
@@ -36,20 +36,20 @@ cast:
 crew:
  []
 pros:
-  - "Atmospheric sound design praised by Wikipedia’s reception"
-  - "Stunning visual art direction highlighted by GamesRadar+"
-  - "Co‑op puzzles encourage teamwork and create memorable scares (Polygon)"
-  - "Creative monster and environment design noted by Rock Paper Shotgun"
+  - "أجواء صوتية كثيفة نالت إشادة في تغطية استقبال اللعبة."
+  - "هوية بصرية لافتة وتكوينات بيئية أشاد بها نقاد."
+  - "ألغاز تعاونية تشجع التنسيق بين اللاعبين وتولد لحظات توتر."
+  - "تصميم مبتكر للمخلوقات والبيئات يميز عالم اللعبة."
 cons:
-  - "Narrative feels fragmented and vignette‑like (GamesRadar+)"
-  - "Pacing can lag during puzzle sections (Rock Paper Shotgun)"
-  - "Solo play with AI companion is less satisfying (Polygon)"
+  - "السرد يبدو متقطعاً في بعض أجزائه ولا يحافظ دائماً على ترابط واضح."
+  - "يتباطأ الإيقاع أحياناً خلال مقاطع الألغاز."
+  - "اللعب الفردي مع رفيق يتحكم به الذكاء الاصطناعي أقل إمتاعاً من اللعب التعاوني الحقيقي."
 tags:
   - "Adventure"
 ---
 
 ## مقدمة وسياق
-Reanimal هو لعبة رعب مغامرات تم تطويرها من قبل Tarsier Studios ونشرها عبر THQ Nordic، صدرت في 13 فبراير 2026 على منصات متعددة (Wikipedia). تم الإعلان عنها في Gamescom 2024 وتُعد استمرارية للروح المظلمة التي ميزت Little Nightmares™ I & II (RAWG). 
+Reanimal هو لعبة رعب مغامرات تم تطويرها من قبل Tarsier Studios ونشرها عبر THQ Nordic، صدرت في 13 فبراير 2026 على منصات متعددة (Wikipedia). تم الإعلان عنها في Gamescom 2024 وتُعد امتداداً روحياً للأجواء المظلمة التي ميزت Little Nightmares™ I & II (RAWG). 
 
 ## ما الذي يقدمه العمل؟
 تقدم اللعبة تجربة تعاونية ثنائية اللاعبين حيث يتحكم اللاعبان في أخ وأخت يتنقلان عبر جزيرة غارقة مليئة بالمخلوقات العدائية، مع ضرورة حل الألغاز واستخدام الذكاء للبقاء (RAWG). يمكن اللعب منفرداً مع رفيق AI، لكن التجربة المشتركة تُعَدّ الأكثر إمتاعاً بحسب Polygon. 
