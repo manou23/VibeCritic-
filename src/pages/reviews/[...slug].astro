@@ -64,6 +64,7 @@ const reviewKeywords = [...new Set([
 ].map(cleanKeyword).filter(Boolean))].slice(0, 20);
 const reviewDescription = d.title + ' — ' + (isPreview ? 'قراءة استباقية لـ' : isAudience ? 'تقييم الجمهور لـ' : isGtaLaunchReading ? 'قراءة إطلاق أولية لـ' : isLimited ? 'قراءة معلوماتية محدودة لـ' : 'مراجعة نقدية لـ') + typeKeyword + (isPreview || isAudience || isLimited ? '. ' : ' وتحليل القصة والعناصر الفنية. ') + d.summary + (isPreview ? ' هذه قراءة قبل الإصدار ولا تتضمن تقييماً نهائياً.' : isAudience ? ' تقييم الجمهور في ' + d.sourceName + ': ' + Number(d.sourceRating).toFixed(1) + '/' + d.sourceRatingScale + (Number(d.sourceVoteCount) > 0 ? ' استناداً إلى نحو ' + Number(d.sourceVoteCount).toLocaleString('ar') + ' صوت.' : '.') : isGtaLaunchReading ? ' بدأ الإصدار، لكن الصفحة لا تمنح درجة نهائية قبل اختبار مستقل كافٍ.' : isLimited ? ' لا تمنح هذه الصفحة تقييماً نهائياً لأن الأدلة المنشورة غير كافية.' : ' تقييم VibeCritic: ' + d.score + '/10.');
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
+const reportUrl = url('contact/form/?subject='+encodeURIComponent('تصحيح معلومة في مقال')+'&url='+encodeURIComponent(canonicalUrl));
 const schemaType = d.type === 'game' ? 'Game' : d.type === 'series' ? 'CreativeWorkSeries' : 'Movie';
 const reviewedItem = {
   '@type': schemaType,
@@ -229,9 +230,20 @@ const reviewStructuredData = {
     </aside>
   </div>
 
+  <a class="article-report-error" href={reportUrl}><span aria-hidden="true">!</span><span><strong>أبلغ عن خطأ</strong><small>لاحظت معلومة غير دقيقة؟ أرسل لنا رابط هذه المراجعة وتفاصيل التصحيح.</small></span><span aria-hidden="true">←</span></a>
   <ReviewShare title={d.title} shareUrl={canonicalUrl} />
 </article>
 </Base>
+
+<style>
+.article-report-error{display:flex;align-items:center;gap:13px;margin:22px 0;padding:16px 18px;border:1px solid var(--vc-border);border-radius:15px;background:var(--vc-surface);color:var(--vc-text);text-decoration:none;transition:border-color .2s,transform .2s}
+.article-report-error:hover{border-color:var(--vc-accent);transform:translateY(-1px)}
+.article-report-error>span:first-child{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:color-mix(in srgb,var(--vc-accent) 14%,transparent);color:var(--vc-accent);font-weight:900}
+.article-report-error>span:nth-child(2){display:grid;gap:3px;flex:1;min-width:0}
+.article-report-error strong{font-size:14px}.article-report-error small{font-size:12px;line-height:1.8;color:var(--vc-muted)}
+.article-report-error>span:last-child{color:var(--vc-accent);font-size:18px}
+@media(prefers-reduced-motion:reduce){.article-report-error{transition:none}.article-report-error:hover{transform:none}}
+</style>
 
 <script>
 const voteButtons=[...document.querySelectorAll<HTMLButtonElement>('[data-review-vote]')];

@@ -202,9 +202,9 @@ export async function onRequestPost({request,env}){
   const verification=await verifyTurnstile(body.turnstileToken,request,env);
   if(verification.misconfigured)return Response.json({error:'إعداد تحقق الأمان غير مكتمل على الخادم.'},{status:503,headers:{'cache-control':'no-store'}});
   if(!verification.ok)return Response.json({error:'تعذر تأكيد تحقق الأمان. أعد التحقق ثم حاول مجدداً.'},{status:403,headers:{'cache-control':'no-store'}});
-  const limit=await consumeRateLimit(ip,env);
-  if(limit.unavailable)return Response.json({error:'خدمة الحماية غير مهيأة أو غير متاحة حالياً. يرجى المحاولة لاحقاً.'},{status:503,headers:{'cache-control':'no-store'}});
-  if(!limit.allowed)return Response.json({error:'وصلت إلى الحد المسموح من طلبات المراجعة. حاول بعد قليل.'},{status:429,headers:{'cache-control':'no-store'}});
+  // Serve a valid cached result before consuming the per-IP generation quota.
+  // Cache hits still require same-origin + Turnstile verification above, but do not
+  // spend an AI-generation token or call any upstream provider.
   const cache=typeof caches!=='undefined'?caches.default:null;
   const cacheKey=await reviewCacheKey(title,kind,request);
   if(cache){
@@ -216,6 +216,9 @@ export async function onRequestPost({request,env}){
     }
    }catch(error){console.warn('AI review cache read failed:',error.message);}
   }
+  const limit=await consumeRateLimit(ip,env);
+  if(limit.unavailable)return Response.json({error:'خدمة الحماية غير مهيأة أو غير متاحة حالياً. يرجى المحاولة لاحقاً.'},{status:503,headers:{'cache-control':'no-store'}});
+  if(!limit.allowed)return Response.json({error:'وصلت إلى الحد المسموح من طلبات المراجعة. حاول بعد قليل.'},{status:429,headers:{'cache-control':'no-store'}});
   const prompt=['اسم العمل: '+title,'النوع: '+(kind==='game'?'لعبة فيديو':kind==='series'?'مسلسل تلفزيوني':'فيلم سينمائي'),'أنشئ مراجعة نقدية عميقة ومحددة، لا وصفاً عاماً ولا نصاً تسويقياً. إذا كان الاسم ملتبساً فصرّح بذلك داخل hook ولا تنسب معلومات لعمل غير مؤكد.','اكتب لكل محور تحليلاً مستقلاً: القصة، الأسلوب/الإخراج، الصورة، الصوت، الأداء التقني، تجربة المستخدم، والمقارنة بالبدائل. اشرح في كل محور ما الذي يحدث ولماذا يهم المستخدم وما أثره العملي. تجنب تكرار الفكرة بين المحاور.','حلل تجربة المستخدم من منظور رحلة الاستخدام/المشاهدة/اللعب: سهولة الفهم والدخول، التحكم والاستجابة أو الإيقاع، منحنى التعلم، التوازن بين التحدي والمكافأة، نقاط الاحتكاك، ولمن تناسب التجربة. لا تدّع أنك اختبرت العمل بنفسك ولا تستخدم صيغة المتكلم.','الأداء التقني: لا تذكر FPS أو دقة أو أعطالاً أو أوقات تحميل أو توافقاً إلا إذا كانت معلومة موثوقة متاحة. إن غابت البيانات، اذكر بوضوح أن الأداء غير قابل للحسم من المعلومات الحالية.','المقارنة: قارن ببديلين معروفين أو بمعايير النوع فقط عندما تكون المقارنة دقيقة وذات صلة. اذكر معيار المقارنة والفارق الحقيقي، ولا تخترع ميزات أو أسعاراً أو منصات. إذا لم تتوفر قاعدة موثوقة فاكتب أن المقارنة محدودة.','نقاط القوة والضعف: نقاط محددة قابلة للفهم، مع شرح أثر كل منها؛ لا تضع عيوباً شكلية لإكمال القائمة.','التقييم الرقمي من 0 إلى 10 يجب أن يتسق مع الحجج، لا مع الشهرة أو الترند. لا تخترع وقائع أو تجارب مباشرة أو انطباعات جماهيرية. افصل الحقيقة عن الاستنتاج، وصرّح بنقص المعلومات بدلاً من التخمين.','أعد JSON فقط بالمفاتيح: title, hook, story, style, visuals, audio, performance, experience, comparison, pros, cons, verdict, score. اكتب بالعربية الفصحى.'].join(String.fromCharCode(10));
   const [reviewResult,trailerResult]=await Promise.allSettled([generate(env,prompt,title,kind),findYoutubeTrailer(env,title,kind)]);
   if(reviewResult.status==='rejected')throw reviewResult.reason;
