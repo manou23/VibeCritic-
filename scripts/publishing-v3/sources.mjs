@@ -207,7 +207,7 @@ export function buildReviewSearchFeeds(title,type) {
     ...targeted
   ];
 }
-async function collectIndependentReviews(title,type) {
+async function collectIndependentReviews(title,type,releaseDate = "") {
   const feeds = buildReviewSearchFeeds(title,type);
   const feedResults = await Promise.all(feeds.map(async feed=>{
     try {
@@ -240,7 +240,18 @@ async function collectIndependentReviews(title,type) {
     const publisherTrusted = isTrustedReviewUrl(item.publisherUrl);
     let linkHost = "";
     try { linkHost = new URL(item.link).hostname.toLowerCase(); } catch {}
-    return reviewSignal && overlap >= Math.min(2,titleTokens.length) &&
+    const normalizedItem = normalizeWorkTitle(item.title + " " + item.description);
+    const exactTitleMatch = normalizedItem.includes(normalizeWorkTitle(title));
+    const releaseYear = String(releaseDate || "").slice(0,4);
+    const shortTitleHasYear = titleTokens.length > 1 || !releaseYear ||
+      new RegExp("(^|[^0-9])" + releaseYear + "([^0-9]|$)").test(item.title + " " + item.description);
+    const mediumMismatch = type === "movie"
+      ? /\\b(tv series|television series|episode|season [0-9]|the walking dead)\\b/i.test(item.title + " " + item.description)
+      : type === "series"
+        ? /\\b(video game|game review|gameplay|playstation|xbox|nintendo switch)\\b/i.test(item.title + " " + item.description)
+        : /\\b(film review|movie review|tv series|television series|episode review)\\b/i.test(item.title + " " + item.description);
+    return reviewSignal && overlap >= Math.min(2,titleTokens.length) && exactTitleMatch &&
+      shortTitleHasYear && !mediumMismatch &&
       (publisherTrusted || isTrustedReviewUrl(item.link) || aggregatorHost(linkHost));
   }).sort((a,b)=>{
     const priority = item => (isTrustedReviewArticleUrl(item.publisherUrl) ? 4 : 0)
@@ -720,7 +731,7 @@ export async function collectEvidence(candidate) {
   const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
     wikiEvidence(candidate.name),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
-    collectIndependentReviews(candidate.name,candidate.type),
+    collectIndependentReviews(candidate.name,candidate.type,metadata.releaseDate),
     fetchOfficialSource(metadata.homepage)
   ]);
   const editorialReviews = reviewResearch.sources;
