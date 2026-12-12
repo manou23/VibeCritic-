@@ -194,7 +194,7 @@ const result = await withRunLock(async () => {
       // A factual/editorial rejection is terminal for this candidate. Do not
       // put the same ambiguous work back into the queue for another costly
       // generation attempt; the next scheduled cycle will discover another.
-      if (/^Editorial review rejected article\\b/.test(message)) {
+      if (/^Editorial review rejected article\b/.test(message)) {
         transition(job,"rejected",{lastError:message,article:null,evidence:null,sections:[],nextAttemptAt:null,resumeStatus:null});
         await saveState(state);
         return {action:"candidate-rejected-editorial",newArticleCreated:false,key:job.key,reason:message};
