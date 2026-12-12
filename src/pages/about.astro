@@ -5,6 +5,10 @@ import { url } from '../consts';
 <Base title="من نحن" description="تعرّف إلى VibeCritic ومنهجه في مراجعة الألعاب والأفلام والمسلسلات.">
 <section class="info-page">
  <header class="info-hero"><p class="info-kicker">ABOUT VIBECRITIC · OUR EDITORIAL APPROACH</p><h1>نراجع بوضوح، ونترك القرار لك.</h1><p>VibeCritic منصة تحريرية عربية لاكتشاف الألعاب والأفلام والمسلسلات. نعمل على تقديم قراءة نقدية مفهومة ومتوازنة تساعدك على تكوين رأيك واتخاذ قرار يناسب ذوقك ووقتك.</p></header>
+ <section class="publisher-profile" id="publisher-profile" aria-labelledby="publisher-profile-title">
+  <div class="publisher-profile-monogram" aria-hidden="true">M</div>
+  <div><p class="info-kicker">PUBLISHER · VIBECRITIC</p><h2 id="publisher-profile-title">Mesût</h2><p>ناشر VibeCritic، ويشرف على نشر المنصة وتطوير هويتها التحريرية وتجربة القراءة فيها.</p></div>
+ </section>
  <div class="info-grid">
   <article><span>01 / رسالتنا</span><h2>رأي نقدي لا إعلان ترويجي</h2><p>نهدف إلى تقديم قراءة متوازنة تشرح ما ينجح في العمل وما قد لا يناسب بعض الجمهور، مع توضيح أسباب الأحكام بدلاً من الاكتفاء بعبارات عامة.</p></article>
   <article><span>02 / منهجنا</span><h2>الأدلة قبل الانطباعات</h2><p>نميز بين المعلومات الموثقة والتحليل والاستنتاج. لا نزعم إجراء اختبار لعب أو مشاهدة شخصية ما لم يكن ذلك مثبتاً، ونوضح حدود المعرفة عندما لا تتوافر بيانات كافية.</p></article>
@@ -28,6 +32,9 @@ import { url } from '../consts';
 .info-page{width:min(1000px,calc(100% - 40px));margin:0 auto;padding:clamp(48px,8vw,100px) 0;color:var(--vc-text)}
 .info-hero{max-width:780px;margin-bottom:42px}.info-kicker{font:800 11px/1.5 ui-monospace,monospace;letter-spacing:.16em;color:var(--vc-accent);margin:0 0 18px}
 .info-hero h1{font-size:clamp(38px,7vw,68px);line-height:1.15;letter-spacing:-.04em;margin:0 0 18px}.info-hero>p:last-child{font-size:17px;line-height:2;color:var(--vc-muted);max-width:700px}.about-meta{display:flex;align-items:center;gap:12px;margin-top:22px;color:var(--vc-accent-deep);font-size:11px;font-weight:900}.about-meta i{width:4px;height:4px;border-radius:50%;background:var(--vc-accent)}
+.publisher-profile{display:flex;align-items:center;gap:18px;margin:0 0 22px;padding:22px;border:1px solid var(--vc-border);border-radius:18px;background:var(--vc-surface)}
+.publisher-profile-monogram{display:grid;place-items:center;flex:0 0 58px;width:58px;height:58px;border-radius:17px;background:color-mix(in srgb,var(--vc-accent) 14%,transparent);color:var(--vc-accent);font-size:25px;font-weight:900}
+.publisher-profile .info-kicker{margin-bottom:4px}.publisher-profile h2{margin:0 0 5px;font-size:22px}.publisher-profile p:last-child{margin:0;color:var(--vc-muted);font-size:14px;line-height:1.8}
 .info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.info-grid article,.info-callout{border:1px solid var(--vc-border);border-radius:18px;padding:clamp(20px,4vw,30px);background:var(--vc-surface)}
 .info-grid article>span{font:750 10px/1.5 ui-monospace,monospace;letter-spacing:.12em;color:var(--vc-accent)}.info-grid h2,.info-callout h2{font-size:21px;margin:12px 0}.info-grid p,.info-callout p{font-size:14px;line-height:2;color:var(--vc-muted);margin:0}
 .info-callout{margin-top:18px}.info-callout a{display:inline-flex;margin-top:16px;color:var(--vc-accent-deep);font-weight:800;text-decoration:underline;text-underline-offset:4px}.info-callout .secondary-policy-link{margin-right:20px;color:var(--vc-muted)}
