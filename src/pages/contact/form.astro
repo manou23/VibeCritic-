@@ -1,6 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 const sent = Astro.url.searchParams.get('sent') === '1';
+const requestedSubject = Astro.url.searchParams.get('subject') === 'تصحيح معلومة في مقال' ? 'تصحيح معلومة في مقال' : '';
+const requestedUrl = String(Astro.url.searchParams.get('url') || '').slice(0, 500);
+const initialMessage = requestedUrl ? 'رابط الصفحة: '+requestedUrl+'\\n\\nوصف الخطأ والتصحيح المقترح:' : '';
 ---
 <Base title="نموذج التواصل" description="أرسل رسالة إلى فريق VibeCritic عبر نموذج التواصل المباشر.">
 <section class="info-page">
@@ -24,10 +27,10 @@ const sent = Astro.url.searchParams.get('sent') === '1';
    <label>موضوع الرسالة
     <select name="subject" required>
      <option value="" selected disabled>اختر موضوع الرسالة</option>
-     <option>ملاحظة أو اقتراح</option><option>تصحيح معلومة في مقال</option><option>حقوق المحتوى والملكية</option><option>مشكلة تقنية في الموقع</option><option>شراكة أو استفسار تجاري</option><option>أخرى</option>
+     <option>ملاحظة أو اقتراح</option><option selected={requestedSubject === 'تصحيح معلومة في مقال'}>تصحيح معلومة في مقال</option><option>حقوق المحتوى والملكية</option><option>مشكلة تقنية في الموقع</option><option>شراكة أو استفسار تجاري</option><option>أخرى</option>
     </select>
    </label>
-   <label>نص الرسالة<textarea name="message" rows="7" placeholder="اكتب رسالتك هنا بالتفصيل..." minlength="10" maxlength="5000" required></textarea></label>
+   <label>نص الرسالة<textarea name="message" rows="7" placeholder="اكتب رسالتك هنا بالتفصيل..." minlength="10" maxlength="5000" required>{initialMessage}</textarea></label>
    <button type="submit">إرسال الرسالة <span aria-hidden="true">←</span></button>
    <p class="form-privacy">لا ترفق كلمات مرور أو بيانات دفع أو مفاتيح API أو معلومات شخصية حساسة.</p>
   </form>
