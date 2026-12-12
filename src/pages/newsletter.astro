@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '';
+---
+<Base title="النشرة الأسبوعية" description="اشترك في نشرة VibeCritic الأسبوعية لتصلك أحدث مراجعات الألعاب والأفلام والمسلسلات.">
+<section class="newsletter-page">
+ <div class="newsletter-hero"><p class="newsletter-kicker">VIBECRITIC / THE WEEKLY EDIT</p><h1>أسبوعك الترفيهي، <span>في رسالة واحدة.</span></h1><p>خلاصة منتقاة من أحدث مراجعات الألعاب والأفلام والمسلسلات، مع اختيارات تستحق وقتك وإصدارات نترقبها.</p>
+ <form id="newsletter-form" class="newsletter-form">
+  <label for="newsletter-email">بريدك الإلكتروني</label><input id="newsletter-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com" required>
+  {siteKey ? <div class="cf-turnstile" data-sitekey={siteKey} data-theme="auto" data-action="newsletter_subscribe"></div> : <p class="newsletter-note">التحقق الأمني غير مهيأ حالياً. حاول لاحقاً.</p>}
+  <button type="submit" disabled={!siteKey}>اشترك مجاناً <span aria-hidden="true">←</span></button>
+  <p class="newsletter-note">اشتراك اختياري ومجاني. لن نرسل إليك رسائل إلا بعد تأكيد بريدك، ويمكنك إلغاء الاشتراك في أي وقت.</p>
+  <p id="newsletter-status" class="newsletter-status" role="status" aria-live="polite"></p>
+ </form></div>
+ <div class="newsletter-benefits"><article><span>01 / REVIEWS</span><h2>مراجعات جديدة</h2><p>أبرز القراءات النقدية المنشورة خلال الأسبوع.</p></article><article><span>02 / DISCOVERY</span><h2>اكتشافات مختارة</h2><p>أعمال وألعاب تستحق أن تضيفها إلى قائمتك.</p></article><article><span>03 / WHAT'S NEXT</span><h2>القادم قريباً</h2><p>إصدارات ومواعيد تستحق المتابعة.</p></article></div>
+</section>
+<script>
+const form=document.querySelector('#newsletter-form');
+const status=document.querySelector('#newsletter-status');
+form?.addEventListener('submit',async event=>{event.preventDefault();const button=form.querySelector('button');const token=form.querySelector('[name="cf-turnstile-response"]')?.value||'';button.disabled=true;status.textContent='جارٍ إرسال طلب الاشتراك...';try{const response=await fetch('/api/newsletter',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:form.querySelector('[name="email"]').value,turnstileToken:token})});const result=await response.json();if(!response.ok)throw new Error(result.error||'تعذر إرسال الطلب.');status.textContent=result.message;form.reset();window.turnstile?.reset()}catch(error){status.textContent=error.message}finally{button.disabled=false}});
+</script>
+<style>
+.newsletter-page{width:min(1080px,calc(100% - 32px));margin:auto;padding:clamp(44px,8vw,100px) 0;color:var(--vc-text)}.newsletter-hero{max-width:780px;margin:0 auto 42px;text-align:center}.newsletter-kicker,.newsletter-benefits article>span{font:800 10px/1.5 ui-monospace,monospace;letter-spacing:.15em;color:var(--vc-accent)}.newsletter-hero h1{font-size:clamp(38px,7vw,70px);line-height:1.12;letter-spacing:-.045em;margin:16px 0}.newsletter-hero h1 span{color:var(--vc-accent)}.newsletter-hero>p:not(.newsletter-kicker){max-width:620px;margin:0 auto 28px;color:var(--vc-muted);font-size:16px;line-height:2}.newsletter-form{max-width:470px;margin:auto;padding:24px;border:1px solid var(--vc-border);border-radius:18px;background:var(--vc-surface);text-align:start}.newsletter-form label{display:block;font-size:13px;font-weight:800;margin-bottom:8px}.newsletter-form input{box-sizing:border-box;width:100%;padding:14px;border:1px solid var(--vc-border);border-radius:10px;background:var(--vc-bg);color:var(--vc-text);font:inherit;direction:ltr;text-align:left}.newsletter-form .cf-turnstile{margin:16px 0;display:flex;justify-content:center;min-height:65px}.newsletter-form button{width:100%;padding:14px;border:0;border-radius:10px;background:var(--vc-accent);color:#fff;font:inherit;font-weight:850;cursor:pointer}.newsletter-form button:disabled{opacity:.55;cursor:not-allowed}.newsletter-note,.newsletter-status{font-size:11px;line-height:1.9;color:var(--vc-muted);margin:12px 0 0}.newsletter-status{font-size:13px}.newsletter-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.newsletter-benefits article{padding:22px;border:1px solid var(--vc-border);border-radius:16px;background:var(--vc-surface)}.newsletter-benefits h2{font-size:18px;margin:10px 0}.newsletter-benefits p{font-size:13px;line-height:1.9;color:var(--vc-muted)}@media(max-width:680px){.newsletter-benefits{grid-template-columns:1fr}.newsletter-form{padding:18px}.newsletter-hero>p:not(.newsletter-kicker){font-size:14px}}
+</style>
+</Base>
