@@ -2,6 +2,8 @@
 import '../styles/global.css';
 import '../styles/visual-polish.css';
 import '../styles/editorial-motion.css';
+import '../styles/sitewide-cinematic.css';
+import '../styles/sitewide-brand-palette.css';
 import { getCollection } from 'astro:content';
 import PagefindConfig from 'astro-pagefind/components/PagefindConfig.astro';
 import { SITE_NAME, SITE_DESC, url } from '../consts';
@@ -345,6 +347,75 @@ normalizedSearchInput?.addEventListener('input',()=>{
  window.addEventListener('resize',()=>{if(!overlay.hidden&&!reducedMotion)resizeCanvas()},{passive:true});
  const tick=()=>{const p=parts();const year=p.year; if(p.month===12&&p.day===31){countdown.hidden=false;const target=Date.UTC(year+1,0,1,0,0,0)-60*60*1000;let remaining=Math.max(0,target-Date.now());const day=Math.floor(remaining/86400000);remaining%=86400000;const hour=Math.floor(remaining/3600000);remaining%=3600000;const minute=Math.floor(remaining/60000);const second=Math.floor((remaining%60000)/1000);const digits=n=>String(n).padStart(2,'0');countdownTime.textContent=[digits(day),digits(hour),digits(minute),digits(second)].join(' : ');if(target-Date.now()<=0)showCelebration(year+1)}else{countdown.hidden=true;if(p.month===1&&p.day===1)showCelebration(year)}};
  tick();window.setInterval(tick,1000);
+})();
+</script>
+
+
+<script is:inline>
+/* VibeCritic cinematic interactions: restrained pointer depth, hero parallax and section reveals. */
+(() => {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (!reducedMotion && finePointer) {
+    document.querySelectorAll('.review-card, .trend-card, .catalog-poster-card').forEach((card) => {
+      let frame = 0;
+      const reset = () => {
+        if (frame) cancelAnimationFrame(frame);
+        card.style.setProperty('--vc-tilt-x', '0deg');
+        card.style.setProperty('--vc-tilt-y', '0deg');
+        card.style.setProperty('--vc-pointer-x', '50%');
+        card.style.setProperty('--vc-pointer-y', '50%');
+      };
+      card.addEventListener('pointermove', (event) => {
+        if (event.pointerType !== 'mouse') return;
+        if (frame) cancelAnimationFrame(frame);
+        frame = requestAnimationFrame(() => {
+          const rect = card.getBoundingClientRect();
+          if (!rect.width || !rect.height) return;
+          const x = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
+          const y = Math.max(0, Math.min(1, (event.clientY - rect.top) / rect.height));
+          card.style.setProperty('--vc-pointer-x', (x * 100) + '%');
+          card.style.setProperty('--vc-pointer-y', (y * 100) + '%');
+          card.style.setProperty('--vc-tilt-x', ((.5 - y) * 4.5) + 'deg');
+          card.style.setProperty('--vc-tilt-y', ((x - .5) * 4.5) + 'deg');
+        });
+      }, { passive: true });
+      card.addEventListener('pointerleave', reset, { passive: true });
+      card.addEventListener('pointercancel', reset, { passive: true });
+    });
+
+    const hero = document.querySelector('.spotlight-slider');
+    hero?.addEventListener('pointermove', (event) => {
+      if (event.pointerType !== 'mouse') return;
+      const rect = hero.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - .5;
+      const y = (event.clientY - rect.top) / rect.height - .5;
+      hero.style.setProperty('--vc-hero-x', (-x * 9) + 'px');
+      hero.style.setProperty('--vc-hero-y', (-y * 7) + 'px');
+    }, { passive: true });
+    hero?.addEventListener('pointerleave', () => {
+      hero.style.setProperty('--vc-hero-x', '0px');
+      hero.style.setProperty('--vc-hero-y', '0px');
+    }, { passive: true });
+  }
+
+  if (reducedMotion || !('IntersectionObserver' in window)) return;
+  const targets = [...document.querySelectorAll(
+    '.catalog-section, .vc-ad-slot, .article-header, .article-backdrop, .article-layout, .article-verdict-grid, .category-discovery, .catalog-toolbar'
+  )];
+  if (!targets.length) return;
+  targets.forEach((target, index) => {
+    target.classList.add('vc-cinematic-reveal');
+    target.style.setProperty('--vc-cinematic-delay', (Math.min(index % 4, 3) * 65) + 'ms');
+  });
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-cinematic-visible');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: .06, rootMargin: '0px 0px -6% 0px' });
+  targets.forEach((target) => observer.observe(target));
 })();
 </script>
 
