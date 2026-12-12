@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import ScoreCard from '../../components/ScoreCard.astro';
 import ReviewShare from '../../components/ReviewShare.astro';
+import AdSlot from '../../components/AdSlot.astro';
 import ReadingProgress from '../../components/ReadingProgress.astro';
 import { getCollection, render } from 'astro:content';
 import { TYPE_LABEL, fmtDate, url, optimizeImage, SITE_NAME } from '../../consts';
@@ -146,6 +147,7 @@ const reviewStructuredData = {
         <p>{d.summary}</p>
       </section>
       <div class="article-body prose"><Content/></div>
+      <AdSlot placement="article" label="مساحة إعلانية داخل المراجعة" />
       <div class="article-verdict-grid">
         <section class="verdict-panel pros-panel">
           <h2><span>+</span> {isPreview ? 'عناصر واعدة' : isLimited ? 'معلومات يمكن تأكيدها' : isAudience ? 'مؤشرات إيجابية في بيانات الجمهور' : 'نقاط القوة'}</h2>
