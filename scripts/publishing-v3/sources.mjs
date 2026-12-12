@@ -207,7 +207,27 @@ export function buildReviewSearchFeeds(title,type) {
     ...targeted
   ];
 }
-async function collectIndependentReviews(title,type) {
+export function matchesReviewIdentity(item,title,type,releaseDate = "") {
+  const itemText = String(item?.title || "") + " " + String(item?.description || "");
+  const titleTokens = [...new Set(normalizeWords(title))];
+  const words = normalizeWords(itemText);
+  const overlap = titleTokens.filter(token=>words.includes(token)).length;
+  const normalizedItem = normalizeWorkTitle(itemText);
+  const exactTitleMatch = Boolean(normalizeWorkTitle(title)) && normalizedItem.includes(normalizeWorkTitle(title));
+  const releaseYear = String(releaseDate || "").slice(0,4);
+  const shortTitleHasYear = titleTokens.length > 1 || !releaseYear ||
+    new RegExp("(^|[^0-9])" + releaseYear + "([^0-9]|$)").test(itemText);
+  const mediumMismatch = type === "movie"
+    ? /\b(tv series|television series|episode|season [0-9]|the walking dead)\b/i.test(itemText)
+    : type === "series"
+      ? /\b(video game|game review|gameplay|playstation|xbox|nintendo switch)\b/i.test(itemText)
+      : /\b(film review|movie review|tv series|television series|episode review)\b/i.test(itemText);
+  const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(itemText);
+  return reviewSignal && overlap >= Math.min(2,titleTokens.length) && exactTitleMatch &&
+    shortTitleHasYear && !mediumMismatch;
+}
+
+async function collectIndependentReviews(title,type,releaseDate = "") {
   const feeds = buildReviewSearchFeeds(title,type);
   const feedResults = await Promise.all(feeds.map(async feed=>{
     try {
@@ -234,13 +254,10 @@ async function collectIndependentReviews(title,type) {
     }
   }
   const candidates = [...mergedItems.values()].filter(item=>{
-    const words = normalizeWords(item.title+" "+item.description);
-    const overlap = titleTokens.filter(token=>words.includes(token)).length;
-    const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(item.title+" "+item.description);
     const publisherTrusted = isTrustedReviewUrl(item.publisherUrl);
     let linkHost = "";
     try { linkHost = new URL(item.link).hostname.toLowerCase(); } catch {}
-    return reviewSignal && overlap >= Math.min(2,titleTokens.length) &&
+    return matchesReviewIdentity(item,title,type,releaseDate) &&
       (publisherTrusted || isTrustedReviewUrl(item.link) || aggregatorHost(linkHost));
   }).sort((a,b)=>{
     const priority = item => (isTrustedReviewArticleUrl(item.publisherUrl) ? 4 : 0)
@@ -720,7 +737,7 @@ export async function collectEvidence(candidate) {
   const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
     wikiEvidence(candidate.name),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
-    collectIndependentReviews(candidate.name,candidate.type),
+    collectIndependentReviews(candidate.name,candidate.type,metadata.releaseDate),
     fetchOfficialSource(metadata.homepage)
   ]);
   const editorialReviews = reviewResearch.sources;
