@@ -19,3 +19,12 @@ CREATE TABLE IF NOT EXISTS newsletter_requests (
   requested_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_newsletter_requests_ip_time ON newsletter_requests(ip_hash, requested_at);
+
+-- One issue can only be delivered once to each confirmed address.
+CREATE TABLE IF NOT EXISTS newsletter_deliveries (
+  email TEXT NOT NULL COLLATE NOCASE,
+  issue_key TEXT NOT NULL,
+  sent_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (email, issue_key)
+);
+CREATE INDEX IF NOT EXISTS idx_newsletter_deliveries_issue ON newsletter_deliveries(issue_key);
