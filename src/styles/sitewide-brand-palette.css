@@ -1,0 +1,157 @@
+/* Restore the original VibeCritic brand palette while retaining the new cinematic layout and motion. */
+:root {
+  --vc-bg: #f3f0e8;
+  --vc-text: #191919;
+  --vc-accent: #e45c38;
+  --vc-border: #d9d3c7;
+  --vc-muted: #777066;
+  --vc-accent-deep: #b34b30;
+  --vc-surface: #ffffff;
+  --vc-surface-muted: #e9e4d9;
+  --vc-card-border: #e2ddd3;
+  --vc-nav: #57534d;
+  --vc-on-dark: #f3f0e8;
+  --vc-logo-bg: #191919;
+  --vc-logo-v: #f3f0e8;
+  --vc-logo-c: var(--vc-accent);
+  color-scheme: light;
+  background: var(--vc-bg);
+}
+html.dark-mode {
+  --vc-bg: #171613;
+  --vc-text: #f3f0e8;
+  --vc-border: #38352e;
+  --vc-muted: #aaa092;
+  --vc-surface: #211f1a;
+  --vc-surface-muted: #24221d;
+  --vc-card-border: #38352e;
+  --vc-nav: #d2cabc;
+  color-scheme: dark;
+}
+html:not(.dark-mode) {
+  --vc-bg: #f3f0e8;
+  --vc-text: #191919;
+  --vc-accent: #e45c38;
+  --vc-accent-deep: #b34b30;
+  --vc-border: #d9d3c7;
+  --vc-muted: #777066;
+  --vc-surface: #fff;
+  --vc-surface-muted: #e9e4d9;
+  --vc-card-border: #e2ddd3;
+  --vc-nav: #57534d;
+  color-scheme: light;
+  background: var(--vc-bg);
+}
+html, body { background-color: var(--vc-bg); color: var(--vc-text); }
+body {
+  background:
+    radial-gradient(ellipse at 84% -14%, rgba(228,92,56,.12), transparent 36rem),
+    radial-gradient(ellipse at 8% 38%, rgba(179,75,48,.055), transparent 34rem),
+    var(--vc-bg);
+}
+body::before {
+  opacity: .28;
+  background-image:
+    linear-gradient(rgba(68,53,37,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(68,53,37,.025) 1px, transparent 1px);
+}
+::selection { background: #ef6b45; color: #f3f0e8; }
+.site-header { border-color: var(--vc-border); }
+.site-links a:hover {
+  background: color-mix(in srgb, var(--vc-accent) 9%, transparent);
+  border-color: color-mix(in srgb, var(--vc-accent) 18%, transparent);
+}
+.site-links a[aria-current="page"] {
+  background: color-mix(in srgb, var(--vc-accent) 12%, var(--vc-surface));
+  border-color: color-mix(in srgb, var(--vc-accent) 30%, transparent);
+}
+.header-search:hover, .theme-toggle:hover, .menu-toggle:hover {
+  border-color: color-mix(in srgb, var(--vc-accent) 55%, var(--vc-border));
+  background: color-mix(in srgb, var(--vc-accent) 10%, var(--vc-surface));
+}
+.discovery-hero.spotlight-slider {
+  border-color: rgba(243,240,232,.22);
+  box-shadow: 0 34px 100px rgba(40,32,25,.25), 0 0 70px rgba(228,92,56,.08);
+}
+.discovery-shade {
+  background:
+    linear-gradient(270deg, rgba(18,15,12,.97) 0%, rgba(18,15,12,.88) 24%, rgba(18,15,12,.58) 50%, rgba(18,15,12,.12) 100%),
+    linear-gradient(0deg, rgba(18,15,12,.72), transparent 44%);
+}
+.discovery-hero::after {
+  border-color: rgba(243,240,232,.12);
+  box-shadow: 0 0 0 44px rgba(243,240,232,.025), 0 0 0 92px rgba(243,240,232,.018);
+}
+.discovery-kicker { color: #f1b19e; }
+.discovery-kicker span { background: linear-gradient(90deg, #b34b30, #f1b19e); box-shadow: 0 0 16px rgba(228,92,56,.45); }
+.spotlight-category { border-color: rgba(243,240,232,.28); color: #f7e7df; }
+.discovery-primary {
+  background: linear-gradient(115deg, #b34b30, #e45c38 70%, #f08a69);
+  box-shadow: 0 12px 34px rgba(179,75,48,.28), inset 0 1px rgba(255,255,255,.28);
+}
+.discovery-primary:hover { box-shadow: 0 18px 42px rgba(179,75,48,.38); }
+.spotlight-controls button:hover:not(:disabled) { background: #b34b30; border-color: #f1b19e; }
+.discovery-index strong { color: #f1b19e; }
+.spotlight-progress span { background: linear-gradient(90deg,#b34b30,#f1b19e); box-shadow: 0 0 18px rgba(228,92,56,.45); }
+.catalog-eyebrow, .catalog-more, .catalog-total { color: var(--vc-accent-deep); }
+.catalog-more:hover { border-color: var(--vc-accent); background: color-mix(in srgb, var(--vc-accent) 9%, transparent); }
+.review-card:hover, .trend-card:hover, .catalog-poster-card:hover {
+  border-color: color-mix(in srgb, var(--vc-accent) 52%, var(--vc-card-border));
+  box-shadow: 0 25px 60px rgba(40,32,25,.18), 0 0 28px color-mix(in srgb, var(--vc-accent) 9%, transparent);
+}
+.review-card::before, .trend-card::before, .catalog-poster-card::before {
+  background: radial-gradient(280px circle at var(--vc-pointer-x, 50%) var(--vc-pointer-y, 50%), rgba(228,92,56,.13), transparent 66%);
+}
+.review-score { background: linear-gradient(125deg,#b34b30,#e45c38); box-shadow: 0 8px 22px rgba(120,48,29,.28); }
+.article-category { background: linear-gradient(120deg,#b34b30,#e45c38); }
+.article-body h2 { border-right-color: var(--vc-accent); }
+.article-body h3, .article-back, .article-return span, .article-source a { color: var(--vc-accent-deep); }
+.vc-ad-slot {
+  background:
+    radial-gradient(circle at 12% 50%, color-mix(in srgb, var(--vc-accent) 13%, transparent), transparent 18rem),
+    linear-gradient(115deg, var(--vc-surface), color-mix(in srgb, var(--vc-surface) 88%, var(--vc-accent)));
+}
+.vc-ad-slot__eyebrow { color: var(--vc-accent-deep); }
+.site-footer { border-color: var(--vc-border); }
+html:not(.dark-mode) body {
+  background:
+    radial-gradient(ellipse at 84% -14%, rgba(228,92,56,.10), transparent 36rem),
+    radial-gradient(ellipse at 8% 38%, rgba(179,75,48,.045), transparent 34rem),
+    var(--vc-bg);
+}
+html:not(.dark-mode) body::before {
+  opacity: .3;
+  background-image:
+    linear-gradient(rgba(68,53,37,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(68,53,37,.025) 1px, transparent 1px);
+}
+html:not(.dark-mode) .site-header { background: rgba(243,240,232,.84); }
+html:not(.dark-mode) .site-header.is-scrolled { background: rgba(243,240,232,.95); }
+html:not(.dark-mode) .discovery-hero.spotlight-slider { box-shadow: 0 28px 82px rgba(40,32,25,.17), 0 0 55px rgba(228,92,56,.07); }
+html:not(.dark-mode) .review-card, html:not(.dark-mode) .trend-card, html:not(.dark-mode) .catalog-poster-card {
+  background: linear-gradient(155deg,#fff,#f7f4ed);
+  box-shadow: 0 14px 38px rgba(40,32,25,.07);
+}
+html:not(.dark-mode) .review-card:hover, html:not(.dark-mode) .trend-card:hover, html:not(.dark-mode) .catalog-poster-card:hover {
+  box-shadow: 0 25px 58px rgba(40,32,25,.14), 0 0 28px rgba(228,92,56,.08);
+}
+html:not(.dark-mode) .article-body { color: #45413a; }
+html:not(.dark-mode) .article-body h2 { color: #191919; }
+html:not(.dark-mode) .article-body blockquote { color: #45413a; }
+html.dark-mode body {
+  background:
+    radial-gradient(ellipse at 84% -14%, rgba(228,92,56,.10), transparent 36rem),
+    radial-gradient(ellipse at 8% 38%, rgba(179,75,48,.045), transparent 34rem),
+    var(--vc-bg);
+}
+html.dark-mode .site-header { background: rgba(23,22,19,.82); }
+html.dark-mode .site-header.is-scrolled { background: rgba(23,22,19,.95); }
+html.dark-mode .review-card, html.dark-mode .trend-card, html.dark-mode .catalog-poster-card {
+  background: linear-gradient(155deg,#25221d,#211f1a);
+}
+html.dark-mode .review-type { background: rgba(23,22,19,.82); color: var(--vc-text); }
+html.dark-mode .article-body { color: #d5cec2; }
+html.dark-mode .article-body h2, html.dark-mode .article-body h3 { color: var(--vc-text); }
+@media (prefers-reduced-motion: reduce) {
+  .vc-cinematic-reveal { opacity: 1 !important; transform: none !important; }
+}
