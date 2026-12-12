@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import ReviewCard from '../components/ReviewCard.astro';
+import AdSlot from '../components/AdSlot.astro';
 import { getCollection } from 'astro:content';
 import { url, TYPE_PLURAL, optimizeImage, responsiveImageSrcSet } from '../consts';
 import trending from '../data/trending.json';
@@ -98,6 +99,7 @@ const latestReviews=reviews
   {trendReviews.map(item=><i data-title={item.title} data-summary={item.summary||''} data-backdrop={item.backdrop||item.poster||''} data-backdrop-srcset={responsiveImageSrcSet(item.backdrop||item.poster)} data-poster={item.poster||''} data-type={item.type} data-source={item.source||''} data-href={item.href} data-external={String(item.external)} data-review={String(Boolean(item.review))} data-preview={String(item.preview||false)}></i>)}
  </div>
 </section>
+<AdSlot placement="home" label="مساحة إعلانية مميزة" />
 <section class="wrap catalog-section home-latest-section" id="latest-reviews">
  <div class="catalog-heading">
   <div><p class="catalog-eyebrow">FRESH FROM VIBECRITIC</p><h2>وصل حديثاً</h2><p>أحدث الألعاب والأفلام والمسلسلات حسب تاريخ صدورها، وليس تاريخ نشر مراجعاتها.</p></div>
