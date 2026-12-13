@@ -11,7 +11,7 @@ date: 2026-12-13
 releaseDate: "2027-04-08"
 reviewMode: preview
 poster: "https://i.ytimg.com/vi/qWS8wAAXM1w/maxresdefault.jpg"
-backdrop: "https://i.ytimg.com/vi/qWS8wAAXM1w/maxresdefault.jpg"
+backdrop: "https://imguscdn.gamespress.com/cdn/files/Square-Enix/2026/12/110041-f3a9d628/2026_12_FFVII_Rev_Screenshot_03.png?w=450&mode=max&otf=y&quality=90&format=png&bgcolor=transparent&sky=c74d76fc409cc317df90129702dde75f961bcc467f2a6b388de51f03c3531679"
 mediaVerified: true
 youtubeVideoId: "qWS8wAAXM1w"
 youtubeVideoTitle: "FINAL FANTASY VII REVELATION — Battle for the Planet Trailer"
