@@ -10,7 +10,7 @@ type: game
 date: 2026-12-13
 releaseDate: "2027-04-08"
 reviewMode: preview
-poster: "https://i.ytimg.com/vi/qWS8wAAXM1w/maxresdefault.jpg"
+poster: "https://i.ytimg.com/vi/qWS8wAAXM1w/hqdefault.jpg"
 backdrop: "https://i.ytimg.com/vi/qWS8wAAXM1w/maxresdefault.jpg"
 youtubeVideoId: "qWS8wAAXM1w"
 youtubeVideoTitle: "FINAL FANTASY VII REVELATION | Battle for the Planet Trailer"
