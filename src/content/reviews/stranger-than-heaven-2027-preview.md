@@ -10,7 +10,7 @@ type: game
 date: 2026-12-13
 releaseDate: "2027-01-15"
 reviewMode: preview
-poster: "https://i.ytimg.com/vi/FWZwa6CC_YA/maxresdefault.jpg"
+poster: "https://i.ytimg.com/vi/FWZwa6CC_YA/hqdefault.jpg"
 backdrop: "https://i.ytimg.com/vi/FWZwa6CC_YA/maxresdefault.jpg"
 youtubeVideoId: "FWZwa6CC_YA"
 youtubeVideoTitle: "STRANGER THAN HEAVEN | Complete Story Trailer"
