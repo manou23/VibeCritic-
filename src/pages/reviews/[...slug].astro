@@ -98,7 +98,7 @@ const reviewStructuredData = {
 ---
 <Base title={`${d.title} — ${isPreview ? 'قراءة استباقية' : isAudience ? 'تقييم الجمهور' : isLimited ? 'قراءة محدودة الأدلة' : 'مراجعة وتقييم'}`} description={reviewDescription} keywords={reviewKeywords} structuredData={reviewStructuredData} image={optimizeImage(d.backdrop || d.poster, 'backdrop')} pageType="article" publishedAt={(d.publishedAt ?? d.date).toISOString()} articleSection={typeLabel} noindex={isLimited}>
 <ReadingProgress />
-<article class="wrap article-page">
+<article id="top" class="wrap article-page">
   <nav class="article-breadcrumbs" aria-label="مسار الصفحة"><a href={url('')}>الرئيسية</a><span aria-hidden="true">/</span><a href={url(`category/${d.type}/`)}>{TYPE_LABEL[d.type]}</a><span aria-hidden="true">/</span><span aria-current="page">{d.title}</span></nav>
   <a href={url('')} class="article-back">← العودة إلى VibeCritic</a>
   <header class="article-header">
@@ -115,6 +115,7 @@ const reviewStructuredData = {
     <h1>{d.title}</h1>
     {d.originalTitle && d.originalTitle !== d.title && <p class="article-original-title" lang="en" dir="auto">{d.originalTitle}</p>}
     <p class="article-deck">{d.headline}</p>
+    <div class="article-reading-meta" data-article-reading-meta aria-label="معلومات القراءة"><span>يُحسب وقت القراءة تلقائياً</span></div>
   </header>
 
   {(d.backdrop || d.poster)&&<figure class="article-backdrop"><img data-review-media-image data-fallback-src={d.poster && d.poster !== d.backdrop ? optimizeImage(d.poster) : undefined} src={optimizeImage(d.backdrop || d.poster, d.backdrop ? 'backdrop' : 'poster')} alt={d.title} loading="eager" fetchpriority="high" decoding="async"/><figcaption>VibeCritic — قراءة نقدية بلا مجاملة</figcaption></figure>}
@@ -229,6 +230,12 @@ const reviewStructuredData = {
           {d.genres?.length > 0 && <div><dt>التصنيف</dt><dd>{d.genres.join('، ')}</dd></div>}
         </dl>
       </section>}
+      <nav class="article-toc" aria-label="محتويات المقال" data-article-toc hidden>
+        <p class="article-toc-kicker">دليل القراءة</p>
+        <h2>داخل هذه المراجعة</h2>
+        <ol data-article-toc-list></ol>
+        <a class="article-toc-top" href="#top" data-article-toc-top>العودة إلى بداية المقال ↑</a>
+      </nav>
     </aside>
   </div>
 
@@ -304,6 +311,72 @@ document.querySelectorAll<HTMLElement>('[data-youtube-facade]').forEach((facade)
   facade.replaceChildren(frame);
  },{once:true});
 });
+
+// Editorial reading tools: estimated reading time and an automatically generated contents rail.
+(() => {
+ const article = document.querySelector<HTMLElement>('.article-page');
+ const body = article?.querySelector<HTMLElement>('.article-body');
+ const meta = article?.querySelector<HTMLElement>('[data-article-reading-meta]');
+ const toc = article?.querySelector<HTMLElement>('[data-article-toc]');
+ const tocList = toc?.querySelector<HTMLOListElement>('[data-article-toc-list]');
+ if (!article || !body) return;
+ const text = (body.innerText || body.textContent || '').trim();
+ const words = text.split(/\s+/u).filter(Boolean).length;
+ const minutes = Math.max(1, Math.ceil(words / 180));
+ if (meta) {
+   meta.replaceChildren();
+   const reading = document.createElement('span');
+   reading.className = 'article-reading-chip';
+   reading.textContent = '◷ ' + minutes + ' دقائق قراءة تقريباً';
+   const length = document.createElement('span');
+   length.className = 'article-reading-chip';
+   length.textContent = words.toLocaleString('ar') + ' كلمة';
+   const separator = document.createElement('span');
+   separator.className = 'article-reading-separator';
+   separator.setAttribute('aria-hidden', 'true');
+   separator.textContent = '•';
+   meta.append(reading, separator, length);
+ }
+ const headings = [...body.querySelectorAll<HTMLElement>('h2, h3')]
+   .filter(heading => (heading.textContent || '').trim().length > 1);
+ if (!toc || !tocList || headings.length < 2) return;
+ const usedIds = new Set<string>();
+ headings.forEach(heading => {
+   if (!heading.id) {
+     const base = (heading.textContent || 'section').trim().toLocaleLowerCase('ar')
+       .replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'section';
+     let id = 'article-section-' + base;
+     let suffix = 2;
+     while (document.getElementById(id) || usedIds.has(id)) id = 'article-section-' + base + '-' + suffix++;
+     heading.id = id;
+   }
+   usedIds.add(heading.id);
+   const item = document.createElement('li');
+   if (heading.tagName === 'H3') item.className = 'article-toc-subitem';
+   const link = document.createElement('a');
+   link.href = '#' + encodeURIComponent(heading.id);
+   link.textContent = (heading.textContent || '').trim();
+   link.addEventListener('click', () => {
+     tocList.querySelectorAll('a[aria-current="location"]').forEach(active => active.removeAttribute('aria-current'));
+     link.setAttribute('aria-current', 'location');
+   });
+   item.append(link);
+   tocList.append(item);
+ });
+ toc.hidden = false;
+ if ('IntersectionObserver' in window) {
+   const observer = new IntersectionObserver(entries => {
+     entries.forEach(entry => {
+       if (!entry.isIntersecting) return;
+       const active = tocList.querySelector('a[href="#' + encodeURIComponent(entry.target.id) + '"]');
+       if (!active) return;
+       tocList.querySelectorAll('a[aria-current="location"]').forEach(link => link.removeAttribute('aria-current'));
+       active.setAttribute('aria-current', 'location');
+     });
+   }, { rootMargin: '-18% 0px -68% 0px', threshold: 0 });
+   headings.forEach(heading => observer.observe(heading));
+ }
+})();
 </script>
 
 <style>
@@ -330,4 +403,36 @@ document.querySelectorAll<HTMLElement>('[data-youtube-facade]').forEach((facade)
 
 <style>
 .article-research-note{margin:1rem 0;padding:.85rem 1rem;border-inline-start:3px solid var(--accent,#7655d6);border-radius:.65rem;background:var(--surface-muted,rgba(127,127,127,.08));color:var(--text-secondary,inherit);font-size:.92rem;line-height:1.7}
+</style>
+
+
+<style>
+/* V2 article experience: reading metadata, section navigation and stronger editorial hierarchy. */
+.article-reading-meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:18px;color:var(--vc-muted);font-size:11px}
+.article-reading-chip{display:inline-flex;align-items:center;gap:6px;min-height:29px;padding:5px 10px;border:1px solid var(--vc-border);border-radius:999px;background:color-mix(in srgb,var(--vc-surface-muted) 70%,transparent);color:var(--vc-text);font-weight:700}
+.article-reading-separator{color:var(--vc-accent);font-weight:900}
+.article-toc{padding:19px 18px;border:1px solid color-mix(in srgb,var(--vc-accent) 26%,var(--vc-border));border-radius:17px;background:linear-gradient(150deg,color-mix(in srgb,var(--vc-accent) 5%,var(--vc-surface)),var(--vc-surface))}
+.article-toc[hidden]{display:none}
+.article-toc-kicker{margin:0 0 5px;color:var(--vc-accent-deep);font-size:10px;font-weight:900;letter-spacing:.08em}
+.article-toc h2{margin:0 0 13px;color:var(--vc-text);font-size:16px;line-height:1.5}
+.article-toc ol{display:grid;gap:4px;margin:0;padding:0;list-style:none;counter-reset:toc-item}
+.article-toc li{min-width:0;counter-increment:toc-item}
+.article-toc li a{position:relative;display:block;padding:8px 27px 8px 9px;border-radius:9px;color:var(--vc-muted);font-size:12px;line-height:1.65;text-decoration:none;transition:background .18s ease,color .18s ease}
+.article-toc li a::before{position:absolute;inset-inline-start:9px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--vc-border);content:"";transform:translateY(-50%)}
+.article-toc li a:hover,.article-toc li a[aria-current="location"]{background:color-mix(in srgb,var(--vc-accent) 10%,var(--vc-surface));color:var(--vc-text)}
+.article-toc li a[aria-current="location"]::before{background:var(--vc-accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--vc-accent) 15%,transparent)}
+.article-toc .article-toc-subitem a{padding-inline-start:22px;font-size:11px}
+.article-toc-top{display:inline-flex;margin-top:12px;padding-top:11px;border-top:1px solid var(--vc-border);width:100%;color:var(--vc-accent-deep);font-size:11px;font-weight:800;text-decoration:none}
+.article-body.prose{counter-reset:vc-section}
+.article-body.prose h2{scroll-margin-top:100px;counter-increment:vc-section}
+.article-body.prose h2::before{content:counter(vc-section,decimal-leading-zero);display:inline-grid;place-items:center;min-width:31px;height:27px;margin-inline-end:10px;border-radius:8px;background:color-mix(in srgb,var(--vc-accent) 12%,var(--vc-surface-muted));color:var(--vc-accent-deep);font-size:11px;font-weight:900;vertical-align:middle}
+.article-body.prose h3{scroll-margin-top:100px}
+.article-aside{gap:14px}
+.article-score-wrap{position:relative;overflow:hidden}
+.article-score-wrap::before{position:absolute;inset-inline-start:-28px;top:-38px;width:110px;height:110px;border:1px solid color-mix(in srgb,var(--vc-accent) 18%,transparent);border-radius:50%;content:"";pointer-events:none}
+.article-score-wrap>.eyebrow{position:relative;z-index:1}
+@media(min-width:901px){.article-aside{max-height:calc(100vh - 124px);overflow:auto;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--vc-accent) 35%,transparent) transparent}}
+@media(max-width:900px){.article-toc{grid-column:1/-1}.article-reading-meta{margin-top:14px}}
+@media(max-width:600px){.article-reading-meta{gap:6px}.article-reading-chip{font-size:10px}.article-toc{padding:16px}.article-body.prose h2::before{min-width:27px;height:24px;margin-inline-end:7px}}
+@media(prefers-reduced-motion:reduce){.article-toc li a{transition:none}}
 </style>
