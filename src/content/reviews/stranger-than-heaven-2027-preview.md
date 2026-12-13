@@ -10,6 +10,11 @@ type: game
 date: 2026-12-13
 releaseDate: "2027-01-15"
 reviewMode: preview
+poster: "https://i.ytimg.com/vi/FWZwa6CC_YA/maxresdefault.jpg"
+backdrop: "https://i.ytimg.com/vi/FWZwa6CC_YA/maxresdefault.jpg"
+mediaVerified: true
+youtubeVideoId: "FWZwa6CC_YA"
+youtubeVideoTitle: "STRANGER THAN HEAVEN — Complete Story Trailer"
 platforms:
   - "PlayStation 5"
   - "Xbox Series X|S"
