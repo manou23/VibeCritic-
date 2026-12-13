@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-12T23:08:35.493Z",
+  "updatedAt": "2026-12-13T07:17:58.411Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -12433,6 +12433,620 @@
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-the-outer-worlds-2-617120/",
       "publishedAt": "2026-12-12T23:08:35.492Z",
       "resumeStatus": null
+    },
+    "movie:1408207": {
+      "key": "movie:1408207",
+      "type": "movie",
+      "id": "1408207",
+      "title": "Zero A.D.: The Birth of Christ",
+      "item": {
+        "type": "movie",
+        "id": "1408207",
+        "name": "Zero A.D.: The Birth of Christ",
+        "date": "2026-12-03",
+        "preview": false,
+        "popularity": 32.5836,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-13T07:16:03.792Z",
+      "updatedAt": "2026-12-13T07:16:05.556Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Zero A.D.: The Birth of Christ",
+        "type": "movie",
+        "collectedAt": "2026-12-13T07:16:05.556Z",
+        "sourceId": "movie:1408207",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1408207",
+        "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1408207",
+            "extract": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Zero_A.D.%3A_The_Birth_of_Christ",
+            "extract": "Zero A. D.: The Birth of Christ is a 2026 American epic biblical drama film set during the Massacre of the Innocents as told in the Gospel of Matthew from the Bible. Directed by Alejandro Monteverde, it stars Deva Cassel, Sam Worthington, Ben Mendelsohn, Gael García Bernal, and Jim Caviezel. Zero A. D.: The Birth of Christ premiered in Washington, D.C., on December 1, 2026, and released theatrically in the United States on December 11. The film received mixed-to-negative reviews from critics. == Premise == A young Joseph and Mary protect their child Jesus from a murderous King Herod. == Cast == Deva Cassel as Mary Sophie Sloan as Young Mary Sam Worthington as Antipater, Herod's son Ben Mendelsohn as Nahash Gael García Bernal as Joachim Jim Caviezel as King Herod Jamie Ward as Joseph David Harewood as Balthazar Alexander Siddig == Production == The film, originally titled Bethlehem and described as a \"spiritual thriller\" revolving around the Massacre of the Innocents, was announced in November 2024, with Alejandro Gómez Monteverde set to direct for Angel Studios, marking their third collaboration. The cast includes Jim Caviezel as King Herod, Sam Worthington as Herod's son Antipater...",
+            "receptionExtract": "==Reception== ===Box office=== The film is projected to make $10–$15 million domestic in its opening weekend. {{cite web|url=https://boxofficetheory.com/weekend-box-office-forecast-zero-ad-birth-of-christ-angel-studios-hunger-games-sunrise-reaping-dunesday/|title=Will ZERO A.D.: THE BIRTH OF CHRIST Dethrone THE HUNGER GAMES: SUNRISE ON THE REAPING at #1 Ahead of ‘Dunesday’?|publisher=Box Office Theory|author=Shawn Robbins|date=2026-12-10|accessdate=2026-12-12}} ===Critical response=== {{RT prose|44|5.6|25|ref=y|access-date=December 12, 2026}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the film a score of 28 out of 100, based on four critics, indicating \"generally unfavorable\" reviews. {{cite web |title=''Zero A.D.: The Birth of Christ'' |url=https://www.metacritic.com/movie/zero-ad-the-birth-of-christ/ |website=[[Metacritic]] |publisher=[[Fandom (website)#Fandom, Inc.|Fandom, Inc.]] |access-date=December 12, 2026 |archive-url= |archive-date= |url-status=}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Zero_A.D.%3A_The_Birth_of_Christ#Reception",
+            "extract": "==Reception== ===Box office=== The film is projected to make $10–$15 million domestic in its opening weekend. {{cite web|url=https://boxofficetheory.com/weekend-box-office-forecast-zero-ad-birth-of-christ-angel-studios-hunger-games-sunrise-reaping-dunesday/|title=Will ZERO A.D.: THE BIRTH OF CHRIST Dethrone THE HUNGER GAMES: SUNRISE ON THE REAPING at #1 Ahead of ‘Dunesday’?|publisher=Box Office Theory|author=Shawn Robbins|date=2026-12-10|accessdate=2026-12-12}} ===Critical response=== {{RT prose|44|5.6|25|ref=y|access-date=December 12, 2026}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the film a score of 28 out of 100, based on four critics, indicating \"generally unfavorable\" reviews. {{cite web |title=''Zero A.D.: The Birth of Christ'' |url=https://www.metacritic.com/movie/zero-ad-the-birth-of-christ/ |website=[[Metacritic]] |publisher=[[Fandom (website)#Fandom, Inc.|Fandom, Inc.]] |access-date=December 12, 2026 |archive-url= |archive-date= |url-status=}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — www.angel.com",
+            "url": "https://www.angel.com/movies/zero-ad",
+            "extract": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save ... An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod’s terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins—not for a throne, but for the soul of mankind. Our press kit has resources designed to provide journalists and media outlets with all the necessary materials for Zero A.D.: The Birth of Christ. Rated PG-13 for strong violent content, bloody images and thematic elements.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt34491649. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1408207",
+            "extract": "Tagline: The beginning was nearly the end.. Budget: 17500000. Revenue: not supplied. Keywords: bethlehem, religion, prophet, virgin mary, biblical. Watch providers (US): Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "Zero A.D.: The Birth Of Christ Review - A Talented Cast Can’t Save Dull, Brooding Movie - ScreenRant",
+            "url": "https://screenrant.com/zero-ad-movie-review/",
+            "extract": "It’s December once again, which means countless families around the world are watching (and re-watching) Christmas movies. That probably has you thinking of titles like Home Alone, It’s a Wonderful Life, National Lampoon’s Christmas Vacation, or Elf ; all of these films perfectly capture the spirit of the holiday, promoting themes such as kindness and giving along the way. This holiday season, however, Angel Studios hopes to add to the list of Christmas classics, but with a very different kind of film. Zero A.D.: The Birth of Christ , which premieres today in theaters, doesn’t feature snow or Santa Claus. Instead, it harkens back to the very roots of the holiday, telling the story of Jesus’ birth. Zero A.D . begins with Mary (Deva Cassel) as she navigates her surprise pregnancy, and the birth of her child causes chaos. King Herod (Jim Caviezel) feels threatened by Jesus’ arrival, beginning a violent spree of attacks all across his kingdom in the hopes of quelling Mary and her baby. Zero A.D . features a strong supporting cast as well, with Sam Worthington, Ben Mendelsohn, and Gael García Bernal all appearing in the film. The opening sequence of Zero A.D . features Mary and her father, Joachim (Garcia Bernal), as they travel into their local town to make a sacrifice. Joachim suggests that they choose a dove to commit to God, but Mary says they must give over her beloved pet lamb, with whom she’s developed a strong bond. The film then shows several lambs being prepared for slaughter, all in slow motion, with epic music playing in the background. It then cuts to Mary’s lamb, who is hung upside down on a cross, imagery that serves as a reminder of what’s to come for her own son. This scene perfectly encapsulates Zero A.D. On the one hand, it's surprisingly well-made, with director Alejandro Gómez Monteverde crafting some beautifully shot scenes that highlight the time period incredibly well. The image of the lamb on the cross, for example, sticks in the memory well after the scene itself has passed. Not only that, but it’s clear that Angel Studios has taken the task of making this film very seriously, putting in a lot of effort into almost every aspect, from the production design to the costumes, and even the makeup and bodysuit for Jim Caviezel’s character (more on him later). At the same time, the seriousness with which the filmmakers approached Zero A.D. ends up actively taking away from the movie. There is a distinct brooding quality to it, with far too much time spent dwelling on shots of characters staring off into the distance as they attempt (and usually fail) to say something profound. Once again, this does give Monteverde the opportunity to show off the exceptional production design and costumes, but it also highlights how severely lacking the story is overall. As stated, audiences will likely recognize several members of the supporting cast. There is, of course, Avatar 's Sam Worthington , who starred in the highest-grossing movie of all time and is now playing Antipater, the son of King Herod. Worthington is given surprisingly little to do here, as the film doesn’t take full advantage of his skill set (or his fame). The presence of Antipater is relatively consistent throughout the story, but he fails to make much of an impact, even despite some potential for his character. The concept of his character is deeply compelling: a soldier, the son of a murderous and volatile king, is tasked with hunting down a young child, only to then have doubts about whether he should follow through with these orders. Yet, the film doesn’t take full advantage of that potential, nor of Worthington's potential as an actor. Caviezel gives an eccentric performance, too, almost as if he was attempting to compensate for the added elements to his face and body. Jim Caviezel is likely to be the supporting cast member who gets the most attention upon release. The Sound of Freedom star is almost unrecognizable here, with extensive prosthetics on his face and a large bodysuit around his chest and waist. Caviezel gives an eccentric performance, too, almost as if he was attempting to compensate for the added elements to his face and body. To give him some credit, he is the closest thing to injecting some kind of heart and soul into Zero A.D. , as his performance is generally enough to command the audience's attention in a film that too often loses it. But Zero A.D. wallows in its bleak tone, humorless dialogue, and dull characters, and even he is unable to give this movie the kiss of life. ​​​​​​ Zero A.D.: The Birth of Christ releases in theaters on Friday, December 11.",
+            "publishedAt": "Thu, 10 Dec 2026 17:09:29 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — FilmSpot Trailer",
+            "url": "https://www.youtube.com/watch?v=FP63jVuVIKc",
+            "extract": "Verified public, embeddable promotional trailer: ZERO A D THE BIRTH OF CHRIST Official Trailer 2 (NEW 2026)",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 1,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 709,
+          "candidatesFound": 21,
+          "articlesFetched": 1,
+          "fetchDiagnostics": {
+            "attempted": 21,
+            "httpErrors": 5,
+            "untrustedFinalUrl": 2,
+            "shortOrEmptyArticle": 2,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 3,
+            "resolutionFailed": 11,
+            "finalHosts": [
+              "deadline.com",
+              "variety.com",
+              "screenrant.com"
+            ]
+          },
+          "independentReviewCount": 1,
+          "distinctReviewPublishers": [
+            "screenrant.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "FP63jVuVIKc",
+        "youtubeVideoTitle": "ZERO A D THE BIRTH OF CHRIST Official Trailer 2 (NEW 2026)",
+        "youtubeChannel": "FilmSpot Trailer",
+        "homepage": "https://www.angel.com/movies/zero-ad",
+        "tagline": "The beginning was nearly the end.",
+        "budget": 17500000,
+        "revenue": null,
+        "keywords": [
+          "bethlehem",
+          "religion",
+          "prophet",
+          "virgin mary",
+          "biblical"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/movie/1408207-zero-a-d-the-birth-of-christ/watch?locale=US",
+          "flatrate": [],
+          "rent": [],
+          "buy": [
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 1408207,
+          "imdb_id": "tt34491649",
+          "wikidata_id": "Q131144618",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-03",
+        "genres": [
+          "Drama",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Deva Cassel",
+          "Jamie Ward",
+          "Jim Caviezel",
+          "Sam Worthington",
+          "Ben Mendelsohn",
+          "Gael García Bernal",
+          "James Oliver Wheatley",
+          "Yahya Mahayni",
+          "Marco Khan",
+          "Valentina Kamenova"
+        ],
+        "crew": [
+          "Alejandro Monteverde",
+          "Rod Barr",
+          "Leo Severino"
+        ],
+        "productionCompanies": [
+          "Angel Studios",
+          "Kasbah Films",
+          "2521 Entertainment",
+          "Cloud9 Studios"
+        ],
+        "networks": [],
+        "runtime": 115,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States",
+          "Morocco"
+        ],
+        "rating": 8.429,
+        "ratingScale": 10,
+        "votes": 7,
+        "poster": "https://image.tmdb.org/t/p/w780/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "movie:1480276": {
+      "key": "movie:1480276",
+      "type": "movie",
+      "id": "1480276",
+      "title": "Inherit",
+      "item": {
+        "type": "movie",
+        "id": "1480276",
+        "name": "Inherit",
+        "date": "2026-11-19",
+        "preview": false,
+        "popularity": 36.4857,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-13T07:16:06.254Z",
+      "updatedAt": "2026-12-13T07:16:08.765Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Inherit",
+        "type": "movie",
+        "collectedAt": "2026-12-13T07:16:08.765Z",
+        "sourceId": "movie:1480276",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1480276",
+        "overview": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1480276",
+            "extract": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Inherit",
+            "extract": "Inherit or Inherited may refer to: Inheritance, passing on of property after someone's death Heredity, passing of genetic traits to offspring Inheritance (object-oriented programming), way to compartmentalize and re-use computer code Inherit (album), 2008 work by the group Free Kitten Inherit (film), 2026 Thai film Inherited (script), name for dependent script characters, like diacritics (ISO code Zinh) InHerit, online portal of the Heritage Council of Western Australia",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — mubi.com",
+            "url": "https://mubi.com/en/us/films/inherit",
+            "extract": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline. Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt36948856. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1480276",
+            "extract": "Tagline: I've chosen you.. Budget: not supplied. Revenue: not supplied. Keywords: based on novel or book, curse, centipede, demonic possession, grandmother, octogenarian, family curse, immortal, supernatural horror, body horror, paranormal horror. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — Amazon MGM Studios",
+            "url": "https://www.youtube.com/watch?v=1PKkLSCuiEE",
+            "extract": "Verified public, embeddable promotional trailer: Inherit the Wind (1960) | Official Trailer | MGM Studios",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 1205,
+          "candidatesFound": 6,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 6,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 6,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "1PKkLSCuiEE",
+        "youtubeVideoTitle": "Inherit the Wind (1960) | Official Trailer | MGM Studios",
+        "youtubeChannel": "Amazon MGM Studios",
+        "homepage": "https://mubi.com/en/us/films/inherit",
+        "tagline": "I've chosen you.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "based on novel or book",
+          "curse",
+          "centipede",
+          "demonic possession",
+          "grandmother",
+          "octogenarian",
+          "family curse",
+          "immortal",
+          "supernatural horror",
+          "body horror",
+          "paranormal horror"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1480276,
+          "imdb_id": "tt36948856",
+          "wikidata_id": "Q142083981",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-11-19",
+        "genres": [
+          "Horror",
+          "Thriller",
+          "Mystery"
+        ],
+        "platforms": [],
+        "cast": [
+          "Davika Hoorne",
+          "Thitiya Jirapornsilp",
+          "Sinjai Plengpanich",
+          "Warattaya Nilkuha",
+          "Trin Settachoke",
+          "Pongsatorn Jongwilas",
+          "Pakin Kuna-anuwit",
+          "Chayanon Phakthin",
+          "Kowit Wattanakul",
+          "Kanjanaporn Plodpai"
+        ],
+        "crew": [
+          "Banjong Pisanthanakun"
+        ],
+        "productionCompanies": [
+          "GDH 559",
+          "TOFU Films"
+        ],
+        "networks": [],
+        "runtime": 128,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "th",
+        "productionCountries": [
+          "Thailand"
+        ],
+        "rating": 6,
+        "ratingScale": 10,
+        "votes": 2,
+        "poster": "https://image.tmdb.org/t/p/w780/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "movie:950028": {
+      "key": "movie:950028",
+      "type": "movie",
+      "id": "950028",
+      "title": "The Invite",
+      "item": {
+        "type": "movie",
+        "id": "950028",
+        "name": "The Invite",
+        "date": "2026-06-25",
+        "preview": false,
+        "popularity": 28.0822,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-13T07:16:09.473Z",
+      "updatedAt": "2026-12-13T07:17:58.410Z",
+      "nextAttemptAt": "2026-12-13T08:17:58.410Z",
+      "evidence": {
+        "title": "The Invite",
+        "type": "movie",
+        "collectedAt": "2026-12-13T07:16:14.552Z",
+        "sourceId": "movie:950028",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/950028",
+        "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/950028",
+            "extract": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Invite",
+            "extract": "The Invite is a 2026 American sex comedy drama film directed by Olivia Wilde from a screenplay by Will McCormack and Rashida Jones. It is an English-language remake of the 2020 Spanish film The People Upstairs (Sentimental) by Cesc Gay. The film stars Seth Rogen, Wilde, Penélope Cruz, and Edward Norton. The film premiered at the Eccles Theater as a part of the 2026 Sundance Film Festival on January 24, receiving positive reviews. It received a limited release in the United States on June 26, before opening wide on July 10, by A24, and has grossed $62.9 million worldwide. == Plot == In San Francisco, musician Joe arrives home from his job as a band teacher at a conservatory, to discover his stay-at-home wife, Angela, has invited their upstairs neighbors, divorcée Piña and widower Hawk, to dinner at their apartment. Joe and Angela's marriage is rocky, and they bicker constantly, most recently over the loud sex sounds they often hear from upstairs. Joe plans to confront the couple, but Angela, who is desperate to impress their neighbors, demands he keep calm and quiet. Piña and Hawk arrive at the apartment as Joe and Angela are mid-argument. Unprepared to host a dinner party, Angela makes...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — a24films.com",
+            "url": "https://a24films.com/films/the-invite",
+            "extract": "Directed by Olivia Wilde. Starring Edward Norton and Seth Rogen. Watch at home now, or rent and buy direct from A24. When a couple on the brink invites…",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt14173636. External ratings: Internet Movie Database 7.5/10; Rotten Tomatoes 95%; Metacritic 82/100. Awards: 2 wins & 8 nominations total. Box office: $25,939,377. Content rating: R",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/950028",
+            "extract": "Tagline: It'll be fun.. Budget: 12000000. Revenue: 55505476. Keywords: husband wife relationship, san francisco, california, dark comedy, remake, firefighter, sexologist, aggressive, candid, anxious, exuberant, neighbors. Watch providers (US): HBO Max Amazon Channel, HBO Max, Amazon Video, Apple TV Store, Fandango At Home, FlixFling, Plex, Amazon Video, Apple TV Store, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "BBC",
+            "title": "Front Row | Review Show: Penélope Cruz in The Invite, Pride the Musical - BBC",
+            "url": "https://www.bbc.com/audio/play/m002ybly",
+            "extract": "Christopher Nolan on his film The Odyssey, Little House on the Prairie, novelist Candice Carty-Williams Review: Christopher Nolan's film The Odyssey with Matt Damon and Zendaya The first PM with an English degree, plus a new museum of WWII espionage Mary Beard reveals the Booker Prize longlist, plus Bill Pullman on taking on Chekhov Live from the Edinburgh Festivals: Stockard Channing on directing Krapp's Last Tape The Light opens in Durham, and Iain Stirling on the art of sandscastles From the Edinburgh Festivals: Ann Droid and Motherland star Paul Ready; founder of Wikipedia Jimmy Wales; comedian Rosie Holt Review Show: Rachel Cusk's new novel and the return of the Looney Tunes YouTube's Pedro Pina on the future of television, and celebrating Tim Curry Tom Sutcliffe is joined by critics Bidisha and David Benedict to review: The Invite, a new film directed by Olivia Wilde about two couples who join each other for dinner, starring Seth Rogan and Olivia Wilde as hosts and Edward Norton and Penélope Cruz as their guests. Pride the Musical, created by the same team as the hit 2014 film, which tells the true story of a group of LGBT activists who support a Welsh mining community during the 1980's miners' strikes. And the novel Trouble Was by Charlotte Edwardes which is told from the perspective of young schoolboy Frank whose family leaves their home to move in with their aunt in her farmhouse, during the 1976 heatwave. Tom also talks to journalist William Lee Adams about the news that Canada is joining Eurovision.",
+            "publishedAt": "Thu, 02 Jul 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News — bbc.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Empire",
+            "title": "The Invite review: Olivia Wilde's relationship drama is 'very tense and very funny' - Empire",
+            "url": "https://www.empireonline.com/movies/reviews/the-invite/",
+            "extract": "“The power of love… a force from above… cleaning my soul.” So sang Frankie Goes To Hollywood. A beautiful sentiment it is too. Such musings dominate music, poetry, literature and cinema. But what about when love dies? When your soul isn’t getting cleaned, but dragged through the dirt? That’s power. A rotten, bleak, creeping power, but power all the same. This is the power that drives Olivia Wilde’s The Invite, and it is very much not a date movie. It’s more of a warning: to keep perspective, to not let the rot set in before it’s too late. Also, it’s a comedy. Screenwriting partnership Rashida Jones and Will McCormack are behind the script — they previously wrote 2012’s divorce romcom Celeste And Jesse Forever , and here they have adapted Spanish filmmaker Cesc Gay’s 2020 film Sentimental, in which a relentlessly argumentative married couple invite their saucy upstairs neighbours in for some meat and cheese. The big plot-point arrives about halfway through; let’s just say that after a bit of wine and weed, much shit hits many fans, and there is talk of pegging. This is a perfectly cast film. Seth Rogen is in king-schlub mode as Joe, miserable, petulant and antagonistic, a man who has zoned out of his job, his relationship, everything, reluctantly going through every single motion. Wilde plays his quite literally buttoned-up wife Angela, desperate and flailing, dreaming of having her decor appreciated. At best, they bicker; at worst they’re at each other’s throats, the endlessly petty grievances amounting to depressing discord. Their loose and liberated guests are great too, Edward Norton brilliantly smug as the seemingly enlightened Hawk, and a peroxided Penélope Cruz gloriously unfiltered and incredibly European as Pína. All four of these people are fantastically annoying. Aren’t we all? There’s a real naturalism to the back and forths, the dynamic between everybody working wonders. Wilde hems them all into this apartment, jamming them in some sort of psychological trial, where resentments, frustrations, fears and desires bubble up, boil over and get thrown in faces. It’s a tonal tightrope, keeping things tense and often upsetting while never forgetting that it’s a comedy — there are lots of LOLs. Here and there it is a little overcooked, the dialogue working a little too hard, and it can be zanier than necessary. Regardless, there’s a real naturalism to the back and forths, the dynamic between everybody working wonders, with much overlapping dialogue and seemingly improvised ripostes. And, vicious as it is, the light finds its way in. The film wants the best for all four of them. It’s all too easy to get lost in life’s quagmire, and the cruelty of stagnating relationships can make for great cinema: Eternal Sunshine Of The Spotless Mind , Before Midnight , Marriage Story . The Invite gets there too, with all its heart and soul.",
+            "publishedAt": "Mon, 22 Jun 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Los Angeles Times",
+            "title": "Review: For a dinner party gone entertainingly wrong — or is it right? — accept 'The Invite' - Los Angeles Times",
+            "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-06-25/la-et-invite-review-olivia-wilde-seth-rogen-penelope-cruz-edward-norton-a24",
+            "extract": "For a long time, the lifestyles and foibles of the modest bourgeoisie were a mainstay of art-house cinema, with urbane, upscale audiences happy to turn out to see versions of their own lives depicted on the screen. But more recently, as ideas about what middle age looks like have shifted, along with the changing demographics of viewers, these films have largely disappeared. Which is what makes the seriocomic “The Invite” feel both fresh and something of a throwback — a movie for those who worry about losing their edge. Directed by Olivia Wilde, “The Invite” was a clear standout when it premiered at the Sundance Film Festival in January and now arrives in theaters as one of the best dramas of the year so far. It feels daring for how it wants to actually examine the emotional costs of contemporary grown-up life, bringing wincing laughs of recognition. The film begins with married couple Angela and Joe, played by Wilde and Seth Rogen, checking back in at their home in San Francisco at the end of the day. He has been at the teaching job he resents and she has been frantically preparing for the dinner party she may not have told him about. Their daughter is away at a sleepover for the evening and it seems they no longer fully know how to relate to each other. As they bicker and jab, their quiet dissatisfaction with their lives stops being so quiet. Angela has invited over their neighbors from the apartment upstairs, who they do not know well and who often have loud sex. That couple, Piña and Hawk, played by Penélope Cruz and Edward Norton, seems more assured, self-possessed and adventurous, the kind of people you can absent-mindedly invent stories about, assuming their lives are much cooler than your own. Things go in ways both expected and unexpected, the two couples warily feeling each other out as they wait to spring their own private agendas. Over the course of the evening, things will be alternately tense, flirty, vulnerable and revelatory as surprisingly little food is eaten. (Other substances get ingested instead.) An adaptation of Cesc Gay’s 2020 Spanish film “Sentimental,” the screenplay is credited to Rashida Jones and Will McCormack. In an unusual step, the script was further workshopped and developed with the cast during rehearsals. Rogen came up with some of the biggest laugh lines and Norton wrote the deeply earnest monologue he delivers late in the film. (The popular Belgian psychotherapist Esther Perel is also credited as a consultant.) This American version expands upon the characters more than Gay’s original film while consistently returning to the disappointment of Angela and Joe’s lives in terms both big and small. Neither of them are the people they once thought they might become. Whether two people who are each unhappy can make it as a couple becomes the overriding theme of the film. This is Wilde’s third movie as a director and it is, by far, her most cohesive and accomplished, both contained and expansive. Her debut, 2019’s charming end-of-high-school tale “Booksmart,” had a throw-everything-at-the-wall quality, as if she wanted to get out every idea and try every trick in case she never got another chance to direct. Wilde's follow-up, the 2022 psychodrama “Don’t Worry Darling,” became mired in behind-the-scenes gossip and tabloid speculation that overshadowed what was intended as a stylized portrait of female rage and discontent. Her latest fulfills and exceeds the promise of those earlier movies. Shot on 35mm film by cinematographer Adam Newport-Berra, the action of “The Invite” is almost entirely confined to Angela and Joe’s apartment, which thanks to a recent renovation has plenty of rooms to explore. All four players are exceptional in their roles, playing smartly off their screen personas while exploring the nuances of the characters and their intersecting dynamics. Wilde’s Angela is expressive and antic; Rogen’s Joe is sullen and snarky. Cruz is alluring and watchful, while Norton turns out to be the film’s secret weapon. He has a low-key comic energy and helps guide the story through a few of its trickier emotional turns. At one point he simply rises from behind a couch and it plays like a punchline. Skip the next two paragraphs if you want to hold onto the film's purest pleasures. Those noises from upstairs have been Piña and Hawk hosting group sex parties and they are now cruising Angela and Joe for some extramarital couples' fun. Here, the movie pivots from passive-aggressive party conversation into farce, as Angela and Joe try to process the idea anyone else might find them desirable, as they have long since given up on seeing themselves in that way. Wilde in particular lights up during this section, Angela's mind racing at possibilities she never considered for herself while fumbling over the practicalities of protocols and just how this would work. Before pushing the film into its final forlorn section, the excitement that something sexy might happen charges the actors. It is very likely that streams of Sade's seductive \"By Your Side\" will skyrocket. But the focus stays very much on the struggles of married life. One of the biggest strengths of “The Invite” is the way it keeps evolving as the night progresses so it never feels claustrophobic or repetitive. There is a sense of visual invention and imagination to the film that continues all the way through, such as a moment when Wilde crouches down to check on a doomed soufflé in the oven and addresses the camera directly, looking up as if talking to Rogen. The viewer is frequently placed in an adjacent POV to the different characters, as if you are there in the room too. The film has a propulsive rhythm to it, a relentlessness, even as Wilde and editors Yorgos Mavropsaridis and Anthony Boys know when to ease off the throttle and take it easy for a bit. The film breathes in a dynamic way, the last few beats taking a startling turn toward a somber wistfulness. The ending is just enigmatic enough to have audiences talking it through as they make their way out of the theater. The end credits include a handwritten dedication, “For Diane,” a nod to Diane Keaton. The live-wire wit and idiosyncratic verve that she embodied in \"Reds\" and \"Something's Gotta Give\" are very much on display here. Early in the story, Norton dryly notes, “We love a contentious environment.” Thanks to Wilde’s confident direction and the ensemble’s unpredictable performances, audiences will too.",
+            "publishedAt": "Thu, 25 Jun 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — I Wonder Pictures",
+            "url": "https://www.youtube.com/watch?v=xVn866BbWAU",
+            "extract": "Verified public, embeddable promotional trailer: THE INVITE - Il piacere è tutto nostro | Trailer Italiano Ufficiale HD",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 3,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 1381,
+          "candidatesFound": 48,
+          "articlesFetched": 3,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 7,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 2,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 5,
+            "resolutionFailed": 36,
+            "finalHosts": [
+              "variety.com",
+              "bbc.com",
+              "empireonline.com",
+              "indiewire.com",
+              "latimes.com"
+            ]
+          },
+          "independentReviewCount": 3,
+          "distinctReviewPublishers": [
+            "bbc.com",
+            "empireonline.com",
+            "latimes.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "xVn866BbWAU",
+        "youtubeVideoTitle": "THE INVITE - Il piacere è tutto nostro | Trailer Italiano Ufficiale HD",
+        "youtubeChannel": "I Wonder Pictures",
+        "homepage": "https://a24films.com/films/the-invite",
+        "tagline": "It'll be fun.",
+        "budget": 12000000,
+        "revenue": 55505476,
+        "keywords": [
+          "husband wife relationship",
+          "san francisco, california",
+          "dark comedy",
+          "remake",
+          "firefighter",
+          "sexologist",
+          "aggressive",
+          "candid",
+          "anxious",
+          "exuberant",
+          "neighbors"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/movie/950028-the-invite/watch?locale=US",
+          "flatrate": [
+            "HBO Max Amazon Channel",
+            "HBO Max"
+          ],
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home",
+            "FlixFling",
+            "Plex"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 950028,
+          "imdb_id": "tt14173636",
+          "wikidata_id": "Q134083296",
+          "facebook_id": "theinvitemovie",
+          "instagram_id": "theinvitemov",
+          "twitter_id": null
+        },
+        "releaseDate": "2026-06-25",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance"
+        ],
+        "platforms": [],
+        "cast": [
+          "Olivia Wilde",
+          "Seth Rogen",
+          "Penélope Cruz",
+          "Edward Norton"
+        ],
+        "crew": [
+          "Olivia Wilde"
+        ],
+        "productionCompanies": [
+          "Annapurna Pictures",
+          "FilmNation Entertainment",
+          "Permut Presentations"
+        ],
+        "networks": [],
+        "runtime": 107,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 7.184,
+        "ratingScale": 10,
+        "votes": 1103,
+        "poster": "https://image.tmdb.org/t/p/w780/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.5/10"
+          },
+          {
+            "source": "Rotten Tomatoes",
+            "value": "95%"
+          },
+          {
+            "source": "Metacritic",
+            "value": "82/100"
+          }
+        ],
+        "omdbAwards": "2 wins & 8 nominations total",
+        "omdbBoxOffice": "$25,939,377",
+        "omdbRated": "R"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Quality lint failed: ذكر IMDb بينما مصدر التقييم TMDB",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -12556,6 +13170,11 @@
       "articles": 5,
       "requests": 33,
       "tokens": 65287
+    },
+    "2026-12-13": {
+      "articles": 0,
+      "requests": 2,
+      "tokens": 0
     }
   },
   "history": [],
