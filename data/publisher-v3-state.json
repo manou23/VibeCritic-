@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-13T21:14:29.916Z",
+  "updatedAt": "2026-12-13T21:18:25.125Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -13041,6 +13041,55 @@
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-escape-the-backrooms-812168/",
       "publishedAt": "2026-12-13T21:14:29.914Z",
       "resumeStatus": null
+    },
+    "game:392384": {
+      "key": "game:392384",
+      "type": "game",
+      "id": "392384",
+      "title": "Necesse",
+      "item": {
+        "type": "game",
+        "id": "392384",
+        "name": "Necesse",
+        "date": "2025-10-16",
+        "popularity": 378,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-13T21:17:08.353Z",
+      "updatedAt": "2026-12-13T21:17:08.790Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Necesse"
+    },
+    "game:965464": {
+      "key": "game:965464",
+      "type": "game",
+      "id": "965464",
+      "title": "Little Nightmares III",
+      "item": {
+        "type": "game",
+        "id": "965464",
+        "name": "Little Nightmares III",
+        "date": "2025-10-09",
+        "popularity": 274,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-13T21:17:10.311Z",
+      "updatedAt": "2026-12-13T21:18:25.124Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Editorial review rejected article (score 6/10): عدم وجود تحليل أعمق للعب على Nintendo Switch 2; تكرار كثير من النقاط دون إضافة معلومات جديدة; عدم الإشارة إلى بعض المراجعات التقنية مثل IGN; غياب تقييم شامل للـ performance على جميع المنصات",
+      "resumeStatus": null
     }
   },
   "providers": {},
@@ -13167,7 +13216,7 @@
     },
     "2026-12-13": {
       "articles": 2,
-      "requests": 12,
+      "requests": 15,
       "tokens": 33640
     }
   },
