@@ -10,7 +10,7 @@ type: game
 date: 2026-12-13
 releaseDate: "2027-01-28"
 reviewMode: preview
-poster: "https://i.ytimg.com/vi/QpVZ9OvRLZI/maxresdefault.jpg"
+poster: "https://i.ytimg.com/vi/QpVZ9OvRLZI/hqdefault.jpg"
 backdrop: "https://i.ytimg.com/vi/QpVZ9OvRLZI/maxresdefault.jpg"
 youtubeVideoId: "QpVZ9OvRLZI"
 youtubeVideoTitle: "Until Dawn 2 — Official Announcement Trailer"
