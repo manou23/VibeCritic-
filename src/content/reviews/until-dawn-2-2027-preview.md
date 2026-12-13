@@ -10,7 +10,7 @@ type: game
 date: 2026-12-13
 releaseDate: "2027-01-28"
 reviewMode: preview
-poster: "https://blog.playstation.com/tachyon/2026/06/24d6baa6678736b4031d07d1a0f299b8932557fb.jpg?crop=0px%2C0px%2C1920px%2C1080px&resize=1088%2C612"
+poster: "https://i.ytimg.com/vi/QpVZ9OvRLZI/maxresdefault.jpg"
 backdrop: "https://blog.playstation.com/tachyon/2026/06/24d6baa6678736b4031d07d1a0f299b8932557fb.jpg?crop=0px%2C0px%2C1920px%2C1080px&resize=1088%2C612"
 mediaVerified: true
 youtubeVideoId: "QpVZ9OvRLZI"
