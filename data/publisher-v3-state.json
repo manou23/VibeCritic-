@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-13T13:16:07.976Z",
+  "updatedAt": "2026-12-13T16:19:18.648Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -12843,6 +12843,435 @@
       "articlePath": "src/content/reviews/movie-the-invite-950028.md",
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/movie-the-invite-950028/",
       "publishedAt": "2026-12-13T13:16:07.975Z"
+    },
+    "series:255834": {
+      "key": "series:255834",
+      "type": "series",
+      "id": "255834",
+      "title": "Garfield",
+      "item": {
+        "type": "series",
+        "id": "255834",
+        "name": "Garfield",
+        "date": "2026-12-11",
+        "preview": false,
+        "popularity": 14.274,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-13T16:16:08.810Z",
+      "updatedAt": "2026-12-13T16:16:11.311Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Garfield",
+        "type": "series",
+        "collectedAt": "2026-12-13T16:16:11.310Z",
+        "sourceId": "series:255834",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/255834",
+        "overview": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/255834",
+            "extract": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Garfield",
+            "extract": "Garfield is an American comic strip and media franchise created by Jim Davis. Originally published locally as Jon in 1976 (later changed to Garfield in 1977), then in nationwide syndication from 1978, it chronicles the life of the title character Garfield, a lazy, gluttonous, and sarcastic cat, along with a dim-witted dog named Odie and their human owner, Jon Arbuckle. As of 2013, it was syndicated in roughly 2,580 newspapers and journals; the comic held the Guinness World Record for being the world's most widely syndicated comic strip. Though the strip's setting is rarely mentioned in print, the television special Happy Birthday, Garfield states that Garfield lives in Muncie, Indiana, the hometown of the creator Jim Davis. The strip frequently focuses on Garfield's appetite, laziness, and interactions with other characters. Garfield has been adapted into various forms of media. Several animated half-hour television specials aired on CBS between 1982 and 1991, starting with Here Comes Garfield and ending with Garfield Gets a Life. Also airing on CBS from 1988 to 1994 was the animated series Garfield and Friends, which additionally adapted Davis' comic strip U.S. Acres. All of these...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/255834",
+            "extract": "Tagline: Big city. Bigger appetite.. Budget: not supplied. Revenue: not supplied. Keywords: cat, based on comic strip. Watch providers (US): Paramount Plus Premium, Paramount Plus Essential, Paramount Plus Apple TV channel, Paramount+ Amazon Channel",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — Paramount Plus",
+            "url": "https://www.youtube.com/watch?v=QL-Z4fYqEYc",
+            "extract": "Verified public, embeddable promotional trailer: Garfield | Official Trailer | Paramount+",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 1294,
+          "candidatesFound": 0,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 0,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 0,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "QL-Z4fYqEYc",
+        "youtubeVideoTitle": "Garfield | Official Trailer | Paramount+",
+        "youtubeChannel": "Paramount Plus",
+        "homepage": "https://www.paramountplus.com/shows/garfield/",
+        "tagline": "Big city. Bigger appetite.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "cat",
+          "based on comic strip"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/tv/255834-garfield/watch?locale=US",
+          "flatrate": [
+            "Paramount Plus Premium",
+            "Paramount Plus Essential",
+            "Paramount Plus Apple TV channel",
+            "Paramount+ Amazon Channel"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 255834,
+          "imdb_id": "tt40476444",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 346018,
+          "tvrage_id": null,
+          "wikidata_id": "Q142210810",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-11",
+        "genres": [
+          "Animation",
+          "Comedy",
+          "Family"
+        ],
+        "platforms": [],
+        "cast": [
+          "Lamorne Morris",
+          "Joe Brogie",
+          "Dave H. Johnson",
+          "Michelle Ortiz",
+          "Alex Cazares"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "Nickelodeon Animation Studios",
+          "Alcon Entertainment",
+          "Snipple Animation"
+        ],
+        "networks": [
+          "Paramount+"
+        ],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": 1,
+        "episodes": 17,
+        "status": "Returning Series",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 10,
+        "ratingScale": 10,
+        "votes": 1,
+        "poster": "https://image.tmdb.org/t/p/w780/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:812168": {
+      "key": "game:812168",
+      "type": "game",
+      "id": "812168",
+      "title": "Escape the Backrooms",
+      "item": {
+        "type": "game",
+        "id": "812168",
+        "name": "Escape the Backrooms",
+        "date": "2025-10-23",
+        "popularity": 303,
+        "source": "RAWG"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-13T16:16:12.217Z",
+      "updatedAt": "2026-12-13T16:19:18.647Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Escape the Backrooms",
+        "type": "game",
+        "collectedAt": "2026-12-13T16:16:13.507Z",
+        "sourceId": "game:812168",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/escape-the-backrooms-2",
+        "overview": "Explore the backrooms in this horror game.Features Explore procedurally generated backrooms based on internet folklore. Traverse through multiple levels in the backrooms with different nostalgic scenery. Hide from the evil entities that exist in the backrooms. Escape from the infinite cycle of levels. \"If you're not careful and noclip out of reality in the wrong areas, you'll end up in the Backrooms, where it's nothing but the stink of old moist carpet, the madness of mono-yellow, the endless background noise of fluorescent lights at maximum hum-buzz, and approximately six hundred million square miles of randomly segmented empty rooms to be trapped in. God save you if you hear something wandering around nearby, because it sure as hell has heard you.\"",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/escape-the-backrooms-2",
+            "extract": "Explore the backrooms in this horror game.Features Explore procedurally generated backrooms based on internet folklore. Traverse through multiple levels in the backrooms with different nostalgic scenery. Hide from the evil entities that exist in the backrooms. Escape from the infinite cycle of levels. \"If you're not careful and noclip out of reality in the wrong areas, you'll end up in the Backrooms, where it's nothing but the stink of old moist carpet, the madness of mono-yellow, the endless background noise of fluorescent lights at maximum hum-buzz, and approximately six hundred million square miles of randomly segmented empty rooms to be trapped in. God save you if you hear something wandering around nearby, because it sure as hell has heard you.\"",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Escape_the_Backrooms",
+            "extract": "Escape the Backrooms is a cooperative horror video game developed by Fancy Games and Blackbird Interactive and published by Secret Mode. It was officially released on 23 October 2025, for Windows, after an early access version released on 11 August 2022. The game was released for PlayStation 5 and Xbox Series on 28 May 2026, and on 7 July 2026 for Nintendo Switch 2. == Gameplay == Set in the Backrooms, a fictional liminal space location, up to four players can explore the 30+ unique levels which range from levels original to the game and those adapted from other sources, in particular recreating shots and aesthetics from Kane Parsons' \"The Backrooms (Found Footage)\" and his subsequent web series, including the Async organisation, whose main workers the players play as, as well as shots and aesthetics from Jared Pike's \"The Poolrooms\". Players begin in the yellow-colored level 0 and explore to find exits of it and each subsequent level. Players can sprint and find items such as flashlights and food on most levels. Players can use the food items to manage sanity, a tracked stat that results in hallucinations when below 15%, and death of the player if it drops to zero. Players encounter...",
+            "receptionExtract": "==Reception== {{Video game reviews |GSpot=6/10 }} The game received a largely positive reception from players, with it being praised for its amount of content, sound design and enjoyable multiplayer experience. {{cite web |last1=Barnes |first1=Jakob |title=Forgotten Steam horror game's player count skyrockets 300% in a day |url=https://www.pcgamesn.com/escape-the-backrooms/player-count-skyrockets |website=[[PCGamesN]] |access-date=24 February 2026 |date=29 January 2024}} It was described as one of the six best horror games that may have been missed by players in 2022 by Luiz H. C. of ''[[Bloody Disgusting]]''. {{cite web |last1=H. C. |first1=Luiz |title=Six of the Best Indie Horror Video Games You May Have Missed in 2022 |url=https://bloody-disgusting.com/editorials/3743984/six-of-the-best-indie-horror-video-games-you-may-have-missed-in-2022/ |website=[[Bloody Disgusting]] |access-date=24 February 2026 |date=26 December 2022 |archive-date=12 February 2023 |archive-url=https://web.archive.org/web/20230212014544/https://bloody-disgusting.com/editorials/3743984/six-of-the-best-indie-horror-video-games-you-may-have-missed-in-2022/ |url-status=live }} After the full Windows release, the game surpassed 30,000 concurrent players in under two days. {{cite web |last1=Baqery |first1=Mohsen |title=Co-Op Horror Game Is Blowing Up on Steam |url=https://gamerant.com/steam-best-new-co-op-horror-games-escape-the-backrooms/ |website=[[GameRant]] |access-date=24 February 2026 |date=24 October 2025}} Mark Delaney of ''[[GameSpot]]'' rated the game a 6/10. He described the gameplay loop as \"sparse,\" though enjoyed the appearance and experience of finding new levels. {{cite web |last1=Delaney |first1=Mark |title=Escape The Backrooms Review - Haunting The Vibes Museum |url=https://www.gamespot.com/reviews/escape-the-backrooms-review/1900-6418431/ |website=[[GameSpot]] |access-date=24 February 2026 |date=27 October 2025}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Escape_the_Backrooms#Reception",
+            "extract": "==Reception== {{Video game reviews |GSpot=6/10 }} The game received a largely positive reception from players, with it being praised for its amount of content, sound design and enjoyable multiplayer experience. {{cite web |last1=Barnes |first1=Jakob |title=Forgotten Steam horror game's player count skyrockets 300% in a day |url=https://www.pcgamesn.com/escape-the-backrooms/player-count-skyrockets |website=[[PCGamesN]] |access-date=24 February 2026 |date=29 January 2024}} It was described as one of the six best horror games that may have been missed by players in 2022 by Luiz H. C. of ''[[Bloody Disgusting]]''. {{cite web |last1=H. C. |first1=Luiz |title=Six of the Best Indie Horror Video Games You May Have Missed in 2022 |url=https://bloody-disgusting.com/editorials/3743984/six-of-the-best-indie-horror-video-games-you-may-have-missed-in-2022/ |website=[[Bloody Disgusting]] |access-date=24 February 2026 |date=26 December 2022 |archive-date=12 February 2023 |archive-url=https://web.archive.org/web/20230212014544/https://bloody-disgusting.com/editorials/3743984/six-of-the-best-indie-horror-video-games-you-may-have-missed-in-2022/ |url-status=live }} After the full Windows release, the game surpassed 30,000 concurrent players in under two days. {{cite web |last1=Baqery |first1=Mohsen |title=Co-Op Horror Game Is Blowing Up on Steam |url=https://gamerant.com/steam-best-new-co-op-horror-games-escape-the-backrooms/ |website=[[GameRant]] |access-date=24 February 2026 |date=24 October 2025}} Mark Delaney of ''[[GameSpot]]'' rated the game a 6/10. He described the gameplay loop as \"sparse,\" though enjoyed the appearance and experience of finding new levels. {{cite web |last1=Delaney |first1=Mark |title=Escape The Backrooms Review - Haunting The Vibes Museum |url=https://www.gamespot.com/reviews/escape-the-backrooms-review/1900-6418431/ |website=[[GameSpot]] |access-date=24 February 2026 |date=27 October 2025}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Nintendo Life",
+            "title": "Escape The Backrooms (Switch eShop) - News, Reviews & Guides - Nintendo Life",
+            "url": "https://www.nintendolife.com/games/switch-eshop/escape_the_backrooms",
+            "extract": "Step into the eerie, endless maze of ESCAPE THE BACKROOMS, where reality bends and every corner hides a new threat. Navigate through dimly lit corridors, solve cryptic puzzles, and avoid sinister entities that lurk in the shadows. Each level challenges your wits, nerves, and survival instincts as you attempt to find the exit before it’s too late. Features: • Terrifying Exploration: Immerse yourself in endless, randomly generated backrooms filled with unsettling details. • Clever Puzzles: Solve challenging puzzles to unlock doors, passageways, and secrets. • Hide and Survive: Evade hostile entities that stalk your every move. • Atmospheric Horror: Experience tense sound design, flickering lights, and a creeping sense of dread. Can you escape the backrooms, or will you become another lost soul wandering the endless maze?",
+            "publishedAt": "Fri, 21 Nov 2025 08:00:00 GMT",
+            "discoveryProvider": "Google News — nintendolife.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Push Square",
+            "title": "Review: Escape the Backrooms (PS5) - Impressively Expansive Co-Op Fun - Push Square",
+            "url": "https://www.pushsquare.com/reviews/ps5/escape-the-backrooms",
+            "extract": "At first glance, Escape the Backrooms is just a cheap cash-grab to capitalise on the success of Kane Parson’s Backrooms movie. That’s certainly what I thought when I picked it up for a tenner on the PS Store . The graphics aren’t the best, the sound design is so-so, and there are myriad things you could nit-pick. But I thought it would be a laugh with my mates thanks to its four-player online co-op, so I decided to give it a go. What followed was a hilariously fun horror experience that is far larger in scope than any one of my friends imagined. Instead of its price tempering our expectations, we were quickly asking, “How is this game only a tenner?” Escape the Backrooms is fairly simple in its design. You will spawn into different themed backrooms, whether that’s the classic office yellow design or the ever-popular liminal pools. With no real form of direction, you must then explore the level together to figure out how to escape, whilst avoiding a spooky monster or two. Usually, the levels aren’t too complex. It involves turning some switches to open doors, navigating your way through mazes, or even tackling some deadly form of obstacles. But I was genuinely quite impressed by how much the game is able to mix things up continually across its campaign. I was over 10 hours in when the game dropped us into a pitch-black tunnel system, which we had to illuminate with a lidar sensor, whilst sneaking around some kind of horrifying silhouette. A few missions later, we were trying to download gate keys off PCs in a foggy suburban area while fleshy creatures with crowbars waited in hallways, and some sort of tripodal eye thumped its way around the streets. Or there was the linear hallway level, which just tasked us with running away from the most horrific-sounding creature ever. None of its levels were so good that I suddenly thought “Oh, this is a great game now”, but its collection of experiences kept things fresh for my friends and I with each new session. It has an incredible fun factor about it too, where there's always something that would spook at least one of us out. Like other horror co-op giants like Content Warning or Lethal Company , Escape The Backrooms manages to walk that fine line of hilarious and horrifying. I knew the game had hit that right balance when my group chat became swarmed with hysterical clips of us all screaming and dying in a variety of ways. And even though its visuals aren’t the best, the game is still able to capture the vibe of its various haunting backrooms. Whether it's entirely different styles of areas or the simple use of lighting and elements like fog, it keeps things visually interesting throughout. It’s helped all the more with a neat use of proximity chat, where the voices of you and your friends will echo and react to the environment. It's been done similarly by others in the genre, but it still adds an extra level of fear to it all, especially when everyone scampers from a monster, and you’re cautiously calling out to see if anyone survived. The only real pain point for me is movement. For a game filled with tight corridors and narrow doorways, I was often getting caught on my friends as we all floundered about as some murderous creature stomped towards us. If we sprinted down a corridor close to each other, we would often be brought out of the running animation and have to start again, giving it a very stuttery feel. Overall, the game certainly has some rough edges, with funky animations, and sometimes interacting with small objects can be a bit finicky, adding to this. Personally, I'd love for a bit more polish, but I'm also aware that this is a smaller budget game, so we can't quite go in expecting Sony-level polish. Performance is also pretty much on par with what I expected. The game doesn’t have performance options, but it’s clearly not hitting 60fps. Is it really an issue? For this particular game, it’s not something that really bugged me too much. Sure, I’m always keen on an extra frame or two, but you’re mainly slowly sneaking around. At least it has an FOV slider. I've heard reports of online connection issues, but I haven't experienced them myself. Each time we booted up the game, we entered a room code, jumped into a level, and played for hours without interruption or issue. At the end of the day, Escape the Backrooms is just a fantastically fun and scary co-op experience. It’s not some highly curated horror with flashy graphics and audio design, nor does it break the wheel in any wild way. But considering you are basically being put in a level with some murderous creature and being asked to avoid it and escape time and time again, Escape the Backrooms manages to keep things impressively fresh.",
+            "publishedAt": "Wed, 08 Jul 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — XBOX",
+            "url": "https://www.youtube.com/watch?v=GUBOtZOV1H4",
+            "extract": "Verified public, embeddable promotional trailer: Escape the Backrooms - Official XBOX Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 2,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 168,
+          "candidatesFound": 6,
+          "articlesFetched": 3,
+          "fetchDiagnostics": {
+            "attempted": 6,
+            "httpErrors": 2,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 3,
+            "resolutionFailed": 1,
+            "finalHosts": [
+              "pushsquare.com",
+              "nintendolife.com"
+            ]
+          },
+          "independentReviewCount": 2,
+          "distinctReviewPublishers": [
+            "nintendolife.com",
+            "pushsquare.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "GUBOtZOV1H4",
+        "youtubeVideoTitle": "Escape the Backrooms - Official XBOX Launch Trailer",
+        "youtubeChannel": "XBOX",
+        "homepage": "",
+        "releaseDate": "2025-10-23",
+        "genres": [
+          "Indie"
+        ],
+        "platforms": [
+          "PC",
+          "macOS"
+        ],
+        "developers": [
+          "Fancy Games"
+        ],
+        "publishers": [
+          "Fancy Games"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Steam Achievements",
+          "Multiplayer",
+          "First-Person",
+          "Horror",
+          "Exploration",
+          "Free to Play",
+          "Stealth",
+          "Action-Adventure",
+          "Survival Horror",
+          "3D",
+          "VR"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": 4,
+        "rating": 3.44,
+        "ratingScale": 5,
+        "votes": 46,
+        "poster": "https://media.rawg.io/media/games/cd5/cd52fa03bd5013a5284c0eddd030dabd.jpg"
+      },
+      "sections": [],
+      "article": {
+        "headline": "مراجعة لعبة Escape the Backrooms: رعب المساحات الموحشة بتجربة تعاونية ممتعة ومتواضعة تقنياً",
+        "summary": "تستند لعبة Escape the Backrooms، المطورة من قِبل Fancy Games وBlackbird Interactive والمنشورة عبر Secret Mode، إلى أساطير الإنترنت الشهيرة حول المساحات الحدية المجهولة، لتقدم تجربة رعب وبقاء جماعية تمتد عبر أكثر من ثلاثين مستوى فريداً. تمكنت اللعبة، بعد انتقالها من مرحلة الوصول المبكر إلى الإصدار الكامل الرسمي، من جذب اهتمام واسع بفضل دعمها اللعب التعاوني لما يصل إلى أربعة لاعبين، والتركيز على الهروب من المتاهات وحل الألغاز البيئية وتفادي الكيانات المفترسة. ورغم أن التقييمات النقدية تؤكد بساطة آليات اللعب وتواضع مظهرها البصري مقارنة بالإنتاجات الضخمة، فإن تكلفتها المنخفضة وحجم المحتوى واللحظات الكوميدية والمرعبة المشتركة بين الأصدقاء يمنحها قيمة ترفيهية ملحوظة، مما يجعلها خياراً مسلياً لمحبي الرعب المستقل وفولكلور الباكرومز دون توقع عمق سردي أو مصقول تقنياً.",
+        "scores": {
+          "story": 6.8,
+          "visuals": 7,
+          "sound": 7.2,
+          "pacing": 7.4
+        },
+        "pros": [
+          "تجربة لعب تعاونية ممتعة وفوضوية تدعم حتى أربعة لاعبين وتخلق لحظات رعب وضحك مشتركة وفقاً لمراجعة Push Square.",
+          "تنوع ضخم في المحتوى مع تجاوز عدد المراحل 30 مستوى يعيد تجسيد عوالم كين بارسونز والمساحات الحدية المألوفة.",
+          "ألغاز بيئية وأجواء توتر قائمة على الاستكشاف والهروب والتخفي كما أوضحت منصة Nintendo Life.",
+          "سعر اقتصادي منخفض للغاية يمنح اللعبة قيمة ممتازة مقابل ما تقدمه من ساعات لعب وفقاً لتقييم Push Square."
+        ],
+        "cons": [
+          "مستوى الرسوميات متواضع جداً ولا يرقى إلى معايير الألعاب الحديثة بحسب تأكيد Push Square.",
+          "بساطة مفرطة وتكرار في آليات اللعب التي تقتصر غالباً على تفعيل المفاتيح والتجول دون توجيه واضح.",
+          "غياب قصة سردية تقليدية واعتماد التجربة كلياً على بيئات الكريبياستا وألغاز الهروب المجردة."
+        ],
+        "body": "### مقدمة وسياق\nانطلقت ظاهرة \"الباكرومز\" من منشورات الفولكلور الرقمي ومقاطع الفيديو التأسيسية التي ابتكرها كين بارسونز، لتتحول سريعاً إلى هوس جماهيري بعوالم المساحات الحدية (Liminal Spaces). وفي هذا السياق، خاضت لعبة Escape the Backrooms مساراً طويلاً بدأ مع مرحلة الوصول المبكر في أغسطس 2022 قبل أن تصل إلى إطلاقها الكامل للحاسب في أكتوبر 2025 ثم للأجهزة المنزلية بما فيها بلايستيشن 5 وإكس بوكس في مايو 2026. وتُظهر السجلات التحريرية، بحسب ما أورده موقع PCGamesN في تقاريره الإخبارية، قفزات هائلة في أعداد اللاعبين على منصة ستيم، في حين صنفها لويس إتش سي عبر موقع Bloody Disgusting كواحدة من أفضل ألعاب الرعب المستقلة التي قد تكون فاتت الجمهور خلال عام 2022.\n\n### ما الذي يقدمه العمل؟\nتضع اللعبة مستخدميها في قلب متاهات لانهائية من السجاد المبتل والإضاءة الصفراء وطنين مصابيح الفلورسنت المزعج، حيث يتعين على فريق يصل إلى أربعة لاعبين العمل سوياً لاكتشاف مخارج الغرف وتجنب كيانات عدائية غامضة. ووفقاً للبيانات التوثيقية في ويكيبيديا، تتضمن اللعبة أكثر من 30 مستوى متنوعاً يحاكي تصاميم الإنترنت الشهيرة كغرف المكاتب الصفراء ومسابح المياه الفارغة المغلقة، مع آليات تعتمد على حل الألغاز البيئية البسيطة والضغط على المفاتيح وفتح الأبواب أثناء الهرب والتخفي.\n\n### عناصر التميز\nتكمن القوة الحقيقية للعمل في التجربة الاجتماعية المشتركة؛ إذ يؤكد الناقد في موقع Push Square أن اللعبة، رغم مظهرها الأولي البسيط، تقدم مغامرة تعاونية شديدة المرح والإثارة تفوق بكثير ما يتوقعه اللاعب بناءً على سعرها المتواضع البالغ عشرة دولارات فقط. من جانبه، يشير استعراض Nintendo Life إلى أن أجواء الاستكشاف العشوائي والرعب النفسي المتولد من الممرات الضيقة، إلى جانب تفادي الوحوش وحل الألغاز لفتح الممرات، يمنح تجربة البقاء طابعاً مشدود الأعصاب يتكامل مع تصاميم الصوت البيئية التي تعزز الإحساس بالعزلة والضياع.\n\n### ملاحظات النقاد ونقاط الخلاف\nتتفق المراجعات على وجود فجوات إنتاجية واضحة؛ حيث ذكرت Push Square بصراحة أن الرسوميات ليست الأفضل وأن هندسة الصوت متوسطة مع وجود تفاصيل تقنية وبصرية تستدعي الانتقاد، علاوة على بساطة التصميم الذي يدور غالباً حول تحريك القواطع الكهربائية والتجول بلا توجيه محدد. كما يعكس منح موقع GameSpot للعبة درجة 6/10 (وفق توثيق ويكيبيديا لقسم المراجعات) تبايناً في تقييم جودتها كمنتج تقني مكتمل مقارنة بمتعتها كحالة لعب ترفيهية بين الأصدقاء. وعلى صعيد الجمهور، سجلت منصة RAWG متوسط تقييم بلغ 3.44 من 5 عبر 46 صوتاً، وهو مؤشر شعبي مستقل يوضح أن التجربة تحظى برضا مقبول إلى جيد لكنها لا ترقى للإجماع الكامل.\n\n### لمن يناسب؟\nيناسب هذا العنوان بالدرجة الأولى مجموعات الأصدقاء الباحثين عن لعبة رعب جماعية خفيفة وعفوية لا تتطلب عتاداً خارقاً أو تركيزاً سردياً معقداً، فضلاً عن عشاق فولكلور الكريبياستا والمساحات الحدية المستلهمة من أعمال كين بارسونز.\n\n### هل يستحق وقتك؟\nنعم، يستحق العمل وقت اللاعبين إذا توفرت الرغبة في خوض مغامرة تعاونية ترفيهية بتكلفة مالية زهيدة لا تشكل مخاطرة، بينما لن يجد فيه الباحثون عن تجارب الرعب الفردية ذات الإنتاج البصري المبهر والحبكات السينمائية أي جاذبية حقيقية.",
+        "verdict": "تمثل Escape the Backrooms نموذجاً كلاسيكياً لألعاب الرعب التعاونية المستقلة التي تعوض تواضع مواردها التقنية ومظهرها الرسومي البسيط بجرعة مكثفة من المتعة التشاركية والأجواء الكابوسية المألوفة لرواد الإنترنت. وبناءً على التحليل التحريري المقارن بين آراء Push Square وNintendo Life والبيانات الموثقة، تنجح اللعبة بامتياز كخيار ترفيهي منخفض التكلفة لمجموعات الأصدقاء بفضل تنوع مستوياتها وألغازها وسرعة وتيرتها الفوضوية. ومع ذلك، فإن السطحية السردية وبساطة المهام التي تدور حول تفعيل المفاتيح والركض بلا بوصلة واضحة تمثل سبباً جوهرياً قد يدفع محبي ألعاب الرعب الفردية المصقولة أو السردية لتجاوزها دون تردد.",
+        "title": "Escape the Backrooms",
+        "type": "game",
+        "sourceId": "game:812168",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/escape-the-backrooms-2",
+        "sourceRating": 3.44,
+        "sourceRatingScale": 5,
+        "sourceVoteCount": 46,
+        "sourceRatingCheckedAt": "2026-12-13T16:16:13.507Z",
+        "externalRatings": [],
+        "externalAwards": "",
+        "externalBoxOffice": "",
+        "externalContentRating": "",
+        "externalRatingsSource": "",
+        "externalRatingsCheckedAt": null,
+        "audienceScore": 6.9,
+        "releaseDate": "2025-10-23",
+        "poster": "https://media.rawg.io/media/games/cd5/cd52fa03bd5013a5284c0eddd030dabd.jpg",
+        "backdrop": "https://media.rawg.io/media/games/cd5/cd52fa03bd5013a5284c0eddd030dabd.jpg",
+        "genres": [
+          "Indie"
+        ],
+        "platforms": [
+          "PC",
+          "macOS"
+        ],
+        "cast": [],
+        "crew": [],
+        "tags": [
+          "Indie"
+        ],
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/escape-the-backrooms-2",
+            "extract": "Explore the backrooms in this horror game.Features Explore procedurally generated backrooms based on internet folklore. Traverse through multiple levels in the backrooms with different nostalgic scenery. Hide from the evil entities that exist in the backrooms. Escape from the infinite cycle of levels. \"If you're not careful and noclip out of reality in the wrong areas, you'll end up in the Backrooms, where it's nothing but the stink of old moist carpet, the madness of mono-yellow, the endless background noise of fluorescent lights at maximum hum-buzz, and approximately six hundred million square miles of randomly segmented empty rooms to be trapped in. God save you if you hear something wandering around nearby, because it sure as hell has heard you.\"",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Escape_the_Backrooms",
+            "extract": "Escape the Backrooms is a cooperative horror video game developed by Fancy Games and Blackbird Interactive and published by Secret Mode. It was officially released on 23 October 2025, for Windows, after an early access version released on 11 August 2022. The game was released for PlayStation 5 and Xbox Series on 28 May 2026, and on 7 July 2026 for Nintendo Switch 2. == Gameplay == Set in the Backrooms, a fictional liminal space location, up to four players can explore the 30+ unique levels which range from levels original to the game and those adapted from other sources, in particular recreating shots and aesthetics from Kane Parsons' \"The Backrooms (Found Footage)\" and his subsequent web series, including the Async organisation, whose main workers the players play as, as well as shots and aesthetics from Jared Pike's \"The Poolrooms\". Players begin in the yellow-colored level 0 and explore to find exits of it and each subsequent level. Players can sprint and find items such as flashlights and food on most levels. Players can use the food items to manage sanity, a tracked stat that results in hallucinations when below 15%, and death of the player if it drops to zero. Players encounter...",
+            "receptionExtract": "==Reception== {{Video game reviews |GSpot=6/10 }} The game received a largely positive reception from players, with it being praised for its amount of content, sound design and enjoyable multiplayer experience. {{cite web |last1=Barnes |first1=Jakob |title=Forgotten Steam horror game's player count skyrockets 300% in a day |url=https://www.pcgamesn.com/escape-the-backrooms/player-count-skyrockets |website=[[PCGamesN]] |access-date=24 February 2026 |date=29 January 2024}} It was described as one of the six best horror games that may have been missed by players in 2022 by Luiz H. C. of ''[[Bloody Disgusting]]''. {{cite web |last1=H. C. |first1=Luiz |title=Six of the Best Indie Horror Video Games You May Have Missed in 2022 |url=https://bloody-disgusting.com/editorials/3743984/six-of-the-best-indie-horror-video-games-you-may-have-missed-in-2022/ |website=[[Bloody Disgusting]] |access-date=24 February 2026 |date=26 December 2022 |archive-date=12 February 2023 |archive-url=https://web.archive.org/web/20230212014544/https://bloody-disgusting.com/editorials/3743984/six-of-the-best-indie-horror-video-games-you-may-have-missed-in-2022/ |url-status=live }} After the full Windows release, the game surpassed 30,000 concurrent players in under two days. {{cite web |last1=Baqery |first1=Mohsen |title=Co-Op Horror Game Is Blowing Up on Steam |url=https://gamerant.com/steam-best-new-co-op-horror-games-escape-the-backrooms/ |website=[[GameRant]] |access-date=24 February 2026 |date=24 October 2025}} Mark Delaney of ''[[GameSpot]]'' rated the game a 6/10. He described the gameplay loop as \"sparse,\" though enjoyed the appearance and experience of finding new levels. {{cite web |last1=Delaney |first1=Mark |title=Escape The Backrooms Review - Haunting The Vibes Museum |url=https://www.gamespot.com/reviews/escape-the-backrooms-review/1900-6418431/ |website=[[GameSpot]] |access-date=24 February 2026 |date=27 October 2025}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Escape_the_Backrooms#Reception",
+            "extract": "==Reception== {{Video game reviews |GSpot=6/10 }} The game received a largely positive reception from players, with it being praised for its amount of content, sound design and enjoyable multiplayer experience. {{cite web |last1=Barnes |first1=Jakob |title=Forgotten Steam horror game's player count skyrockets 300% in a day |url=https://www.pcgamesn.com/escape-the-backrooms/player-count-skyrockets |website=[[PCGamesN]] |access-date=24 February 2026 |date=29 January 2024}} It was described as one of the six best horror games that may have been missed by players in 2022 by Luiz H. C. of ''[[Bloody Disgusting]]''. {{cite web |last1=H. C. |first1=Luiz |title=Six of the Best Indie Horror Video Games You May Have Missed in 2022 |url=https://bloody-disgusting.com/editorials/3743984/six-of-the-best-indie-horror-video-games-you-may-have-missed-in-2022/ |website=[[Bloody Disgusting]] |access-date=24 February 2026 |date=26 December 2022 |archive-date=12 February 2023 |archive-url=https://web.archive.org/web/20230212014544/https://bloody-disgusting.com/editorials/3743984/six-of-the-best-indie-horror-video-games-you-may-have-missed-in-2022/ |url-status=live }} After the full Windows release, the game surpassed 30,000 concurrent players in under two days. {{cite web |last1=Baqery |first1=Mohsen |title=Co-Op Horror Game Is Blowing Up on Steam |url=https://gamerant.com/steam-best-new-co-op-horror-games-escape-the-backrooms/ |website=[[GameRant]] |access-date=24 February 2026 |date=24 October 2025}} Mark Delaney of ''[[GameSpot]]'' rated the game a 6/10. He described the gameplay loop as \"sparse,\" though enjoyed the appearance and experience of finding new levels. {{cite web |last1=Delaney |first1=Mark |title=Escape The Backrooms Review - Haunting The Vibes Museum |url=https://www.gamespot.com/reviews/escape-the-backrooms-review/1900-6418431/ |website=[[GameSpot]] |access-date=24 February 2026 |date=27 October 2025}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Nintendo Life",
+            "title": "Escape The Backrooms (Switch eShop) - News, Reviews & Guides - Nintendo Life",
+            "url": "https://www.nintendolife.com/games/switch-eshop/escape_the_backrooms",
+            "extract": "Step into the eerie, endless maze of ESCAPE THE BACKROOMS, where reality bends and every corner hides a new threat. Navigate through dimly lit corridors, solve cryptic puzzles, and avoid sinister entities that lurk in the shadows. Each level challenges your wits, nerves, and survival instincts as you attempt to find the exit before it’s too late. Features: • Terrifying Exploration: Immerse yourself in endless, randomly generated backrooms filled with unsettling details. • Clever Puzzles: Solve challenging puzzles to unlock doors, passageways, and secrets. • Hide and Survive: Evade hostile entities that stalk your every move. • Atmospheric Horror: Experience tense sound design, flickering lights, and a creeping sense of dread. Can you escape the backrooms, or will you become another lost soul wandering the endless maze?",
+            "publishedAt": "Fri, 21 Nov 2025 08:00:00 GMT",
+            "discoveryProvider": "Google News — nintendolife.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Push Square",
+            "title": "Review: Escape the Backrooms (PS5) - Impressively Expansive Co-Op Fun - Push Square",
+            "url": "https://www.pushsquare.com/reviews/ps5/escape-the-backrooms",
+            "extract": "At first glance, Escape the Backrooms is just a cheap cash-grab to capitalise on the success of Kane Parson’s Backrooms movie. That’s certainly what I thought when I picked it up for a tenner on the PS Store . The graphics aren’t the best, the sound design is so-so, and there are myriad things you could nit-pick. But I thought it would be a laugh with my mates thanks to its four-player online co-op, so I decided to give it a go. What followed was a hilariously fun horror experience that is far larger in scope than any one of my friends imagined. Instead of its price tempering our expectations, we were quickly asking, “How is this game only a tenner?” Escape the Backrooms is fairly simple in its design. You will spawn into different themed backrooms, whether that’s the classic office yellow design or the ever-popular liminal pools. With no real form of direction, you must then explore the level together to figure out how to escape, whilst avoiding a spooky monster or two. Usually, the levels aren’t too complex. It involves turning some switches to open doors, navigating your way through mazes, or even tackling some deadly form of obstacles. But I was genuinely quite impressed by how much the game is able to mix things up continually across its campaign. I was over 10 hours in when the game dropped us into a pitch-black tunnel system, which we had to illuminate with a lidar sensor, whilst sneaking around some kind of horrifying silhouette. A few missions later, we were trying to download gate keys off PCs in a foggy suburban area while fleshy creatures with crowbars waited in hallways, and some sort of tripodal eye thumped its way around the streets. Or there was the linear hallway level, which just tasked us with running away from the most horrific-sounding creature ever. None of its levels were so good that I suddenly thought “Oh, this is a great game now”, but its collection of experiences kept things fresh for my friends and I with each new session. It has an incredible fun factor about it too, where there's always something that would spook at least one of us out. Like other horror co-op giants like Content Warning or Lethal Company , Escape The Backrooms manages to walk that fine line of hilarious and horrifying. I knew the game had hit that right balance when my group chat became swarmed with hysterical clips of us all screaming and dying in a variety of ways. And even though its visuals aren’t the best, the game is still able to capture the vibe of its various haunting backrooms. Whether it's entirely different styles of areas or the simple use of lighting and elements like fog, it keeps things visually interesting throughout. It’s helped all the more with a neat use of proximity chat, where the voices of you and your friends will echo and react to the environment. It's been done similarly by others in the genre, but it still adds an extra level of fear to it all, especially when everyone scampers from a monster, and you’re cautiously calling out to see if anyone survived. The only real pain point for me is movement. For a game filled with tight corridors and narrow doorways, I was often getting caught on my friends as we all floundered about as some murderous creature stomped towards us. If we sprinted down a corridor close to each other, we would often be brought out of the running animation and have to start again, giving it a very stuttery feel. Overall, the game certainly has some rough edges, with funky animations, and sometimes interacting with small objects can be a bit finicky, adding to this. Personally, I'd love for a bit more polish, but I'm also aware that this is a smaller budget game, so we can't quite go in expecting Sony-level polish. Performance is also pretty much on par with what I expected. The game doesn’t have performance options, but it’s clearly not hitting 60fps. Is it really an issue? For this particular game, it’s not something that really bugged me too much. Sure, I’m always keen on an extra frame or two, but you’re mainly slowly sneaking around. At least it has an FOV slider. I've heard reports of online connection issues, but I haven't experienced them myself. Each time we booted up the game, we entered a room code, jumped into a level, and played for hours without interruption or issue. At the end of the day, Escape the Backrooms is just a fantastically fun and scary co-op experience. It’s not some highly curated horror with flashy graphics and audio design, nor does it break the wheel in any wild way. But considering you are basically being put in a level with some murderous creature and being asked to avoid it and escape time and time again, Escape the Backrooms manages to keep things impressively fresh.",
+            "publishedAt": "Wed, 08 Jul 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — XBOX",
+            "url": "https://www.youtube.com/watch?v=GUBOtZOV1H4",
+            "extract": "Verified public, embeddable promotional trailer: Escape the Backrooms - Official XBOX Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "GUBOtZOV1H4",
+        "youtubeVideoTitle": "Escape the Backrooms - Official XBOX Launch Trailer",
+        "reviewMode": "review",
+        "score": 7.1
+      },
+      "lastError": null,
+      "provider": "gemini",
+      "tokens": 18855,
+      "editorialReview": {
+        "approved": true,
+        "score": 8,
+        "factualRisk": "low",
+        "repetition": "medium",
+        "exaggeration": "low",
+        "issues": [
+          "عدم ذكر سعر اللعبة في المصادر",
+          "قليل من التكرار في الفقرات",
+          "بعض الادعاءات غير موثقة بالكامل"
+        ],
+        "notes": "المقال متوازن ويستند إلى مصادر موثوقة، لكن هناك إشارة إلى سعر اللعبة غير مدعومة بالمصادر وتكرار بسيط لبعض المعلومات."
+      },
+      "articlePath": "src/content/reviews/game-escape-the-backrooms-812168.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-escape-the-backrooms-812168/"
     }
   },
   "providers": {},
@@ -12968,9 +13397,9 @@
       "tokens": 65287
     },
     "2026-12-13": {
-      "articles": 1,
-      "requests": 5,
-      "tokens": 14785
+      "articles": 2,
+      "requests": 9,
+      "tokens": 33640
     }
   },
   "history": [],
