@@ -328,7 +328,7 @@ const createdPath = await publishArticle(article,reviewRoot);
 const conciseReviewRoot = path.join(dir,"concise-reviews");
 const conciseReviewPath = await publishArticle(conciseReview.article,conciseReviewRoot);
 assert.equal(conciseReviewPath,articleFilePath(conciseReview.article,conciseReviewRoot));
-assert.match(renderMarkdown(conciseReview.article),/قراءة نقدية للسرد والبناء/);
+assert.match(renderMarkdown(conciseReview.article),/القصة والشخصيات/);
 assert.equal(createdPath,articleFilePath(article,reviewRoot));
 const renderedPreview = renderMarkdown({ ...article, verdict:"The final rating is 6/10.", body:body+"\n\n**التقييم النهائي: 6/10**" });
 assert.ok(renderedPreview.includes('verdict: "The final rating is 7.0/10."'));
