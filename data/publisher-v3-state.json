@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-14T19:16:05.452Z",
+  "updatedAt": "2026-12-14T19:33:07.072Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -8128,14 +8128,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 11,
+      "attempts": 12,
       "createdAt": "2026-12-03T13:50:44.240Z",
-      "updatedAt": "2026-12-13T19:18:19.091Z",
-      "nextAttemptAt": "2026-12-14T19:18:19.091Z",
+      "updatedAt": "2026-12-14T19:33:07.071Z",
+      "nextAttemptAt": "2026-12-15T19:33:07.071Z",
       "evidence": {
         "title": "The Man with the Bag",
         "type": "movie",
-        "collectedAt": "2026-12-13T19:16:11.828Z",
+        "collectedAt": "2026-12-14T19:30:45.603Z",
         "sourceId": "movie:1137888",
         "sourceName": "TMDB",
         "sourceUrl": "https://www.themoviedb.org/movie/1137888",
@@ -8222,21 +8222,21 @@
             "Bing News RSS"
           ],
           "feedsSearched": 17,
-          "feedItems": 987,
-          "candidatesFound": 47,
+          "feedItems": 978,
+          "candidatesFound": 43,
           "articlesFetched": 4,
           "fetchDiagnostics": {
-            "attempted": 47,
-            "httpErrors": 8,
+            "attempted": 43,
+            "httpErrors": 6,
             "untrustedFinalUrl": 7,
-            "shortOrEmptyArticle": 2,
+            "shortOrEmptyArticle": 3,
             "fetchExceptions": 0,
             "aggregatorResolved": 4,
-            "resolutionFailed": 26,
+            "resolutionFailed": 23,
             "finalHosts": [
-              "hollywoodreporter.com",
-              "empireonline.com",
               "variety.com",
+              "empireonline.com",
+              "hollywoodreporter.com",
               "screenrant.com",
               "theguardian.com",
               "ign.com"
@@ -8337,9 +8337,9 @@
         "productionCountries": [
           "United States"
         ],
-        "rating": 6.577,
+        "rating": 6.559,
         "ratingScale": 10,
-        "votes": 350,
+        "votes": 383,
         "poster": "https://image.tmdb.org/t/p/w780/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
         "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
         "externalRatings": [
@@ -8358,7 +8358,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "Quality lint failed: ذكر IMDb بينما مصدر التقييم TMDB",
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
       "resumeStatus": "queued"
     },
     "series:130853": {
@@ -13707,7 +13707,7 @@
     },
     "2026-12-14": {
       "articles": 3,
-      "requests": 10,
+      "requests": 13,
       "tokens": 41090
     }
   },
