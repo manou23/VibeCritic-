@@ -74,7 +74,9 @@ const startedAt = new Date().toISOString();
 
 try {
   assertResearchOnly();
-  const evidence = await collectEvidence({ type, id, name: title, preview: false });
+  // Research-only runs deliberately exclude optional OMDb credentials as well.
+  delete process.env.OMDB_API_KEY;
+  const evidence = await collectEvidence({ type, id, name: title, preview: false, researchOnly: true });
   const payload = {
     status: "completed",
     mode: "research",
