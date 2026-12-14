@@ -33,12 +33,12 @@ function assertSafeFreeGeneration() {
 }
 
 function wordCount(value) {
-  return (String(value || "").match(/[\\p{L}\\p{N}]+/gu) || []).length;
+  return (String(value || "").match(/[\p{L}\p{N}]+/gu) || []).length;
 }
 
 function renderMarkdown(article, result) {
-  const pros = (article.pros || []).map(item => "- " + item).join("\\n");
-  const cons = (article.cons || []).map(item => "- " + item).join("\\n");
+  const pros = (article.pros || []).map(item => "- " + item).join("\n");
+  const cons = (article.cons || []).map(item => "- " + item).join("\n");
   return [
     "# " + (article.headline || article.title),
     "",
@@ -74,7 +74,7 @@ function renderMarkdown(article, result) {
     "- الرموز المسجلة: " + result.tokens,
     "- مراجعة الجودة الآلية: " + (result.editorialReview?.skipped ? "تخطيت: " + result.editorialReview.reason : "اجتازت بوابة المراجعة"),
     ""
-  ].join("\\n");
+  ].join("\n");
 }
 
 await fs.mkdir(outputDir, { recursive: true });
@@ -123,11 +123,11 @@ try {
   };
 
   await fs.writeFile(path.join(outputDir, "generated-draft.json"),
-    JSON.stringify({ report, article: result.article }, null, 2) + "\\n");
+    JSON.stringify({ report, article: result.article }, null, 2) + "\n");
   await fs.writeFile(path.join(outputDir, "generated-draft.md"),
-    renderMarkdown(result.article, report) + "\\n");
+    renderMarkdown(result.article, report) + "\n");
   await fs.writeFile(path.join(outputDir, "generation-report.json"),
-    JSON.stringify(report, null, 2) + "\\n");
+    JSON.stringify(report, null, 2) + "\n");
   console.log(JSON.stringify(report, null, 2));
 } catch (error) {
   const failure = {
@@ -140,7 +140,7 @@ try {
     safety: { openaiUsed: false, published: false, contentDirectoryModified: false }
   };
   await fs.writeFile(path.join(outputDir, "generation-failure.json"),
-    JSON.stringify(failure, null, 2) + "\\n");
+    JSON.stringify(failure, null, 2) + "\n");
   console.error(failure.error);
   process.exitCode = 1;
 }
