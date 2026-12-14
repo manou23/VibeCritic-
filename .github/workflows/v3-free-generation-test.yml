@@ -7,12 +7,13 @@ on:
     paths:
       - ".github/workflows/v3-free-generation-test.yml"
       - "scripts/publishing-v3/isolated-free-generation.mjs"
+      - "scripts/publishing-v3/providers.mjs"
       - "scripts/publishing-v3/writer.mjs"
       - "scripts/publishing-v3/editorial-depth.mjs"
 
 permissions:
   actions: read
-  contents: read
+  contents: write
 
 concurrency:
   group: vibecritic-v3-free-generation-test
@@ -60,6 +61,24 @@ jobs:
             console.log("Verified: Gemini is the only configured provider.");
           '
 
+      - name: Preflight persistent daily Gemini budget (no model request)
+        id: budget-preflight
+        env:
+          PUBLISHER_V3_BUDGET_STATE_PATH: "data/v3-isolated-gemini-budget.json"
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from "node:fs";
+          const file = process.env.PUBLISHER_V3_BUDGET_STATE_PATH;
+          const today = new Date().toISOString().slice(0, 10);
+          const state = JSON.parse(fs.readFileSync(file, "utf8"));
+          const usage = state.date === today ? (state.providers?.gemini || {}) : {};
+          const tokens = Number(usage.usedTokens || 0) + Number(usage.reservedTokens || 0);
+          const requests = Number(usage.dailyRequests || 0);
+          const allowed = tokens < 36000 && requests < 3;
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, "allowed=" + String(allowed) + "\n");
+          console.log("[V3 budget preflight] UTC date " + today + "; cumulative Gemini tokens " + tokens + "/36000; requests " + requests + "/3.");
+          console.log(allowed ? "One isolated generation may proceed." : "Daily budget reached. No Gemini request will be made; wait for the next UTC day.");
+          NODE
       - name: Generate and review one isolated draft with strict request limits
         env:
           V3_ISOLATED_MODE: "generate-free"
@@ -71,6 +90,7 @@ jobs:
           PUBLISHER_V3_GEMINI_ENABLED: "true"
           PUBLISHER_V3_GEMINI_MODEL: "gemini-3.6-flash"
           PUBLISHER_V3_GEMINI_THINKING_LEVEL: "LOW"
+          PUBLISHER_V3_GEMINI_TIMEOUT_MS: "180000"
           PUBLISHER_V3_GEMINI_FALLBACK_DISABLED: "true"
           PUBLISHER_V3_OPENAI_ENABLED: "false"
           PUBLISHER_V3_RESOURCE_BUDGET_ENABLED: "true"
@@ -79,9 +99,24 @@ jobs:
           PUBLISHER_V3_GEMINI_RUN_TOKEN_BUDGET: "36000"
           PUBLISHER_V3_GEMINI_DAILY_REQUEST_BUDGET: "3"
           PUBLISHER_V3_GEMINI_DAILY_TOKEN_BUDGET: "36000"
-          PUBLISHER_V3_BUDGET_STATE_PATH: "artifacts/v3-isolated/gemini-budget.json"
+          PUBLISHER_V3_BUDGET_STATE_PATH: "data/v3-isolated-gemini-budget.json"
+        if: steps.budget-preflight.outputs.allowed == 'true'
         run: node scripts/publishing-v3/isolated-free-generation.mjs
 
+      - name: Persist updated isolated Gemini budget on the test branch
+        if: always()
+        run: |
+          if [ -f data/v3-isolated-gemini-budget.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/v3-isolated-gemini-budget.json
+            if ! git diff --cached --quiet; then
+              git commit -m "test: persist isolated Gemini daily budget"
+              git push origin HEAD:test/v3-isolated-research-2026-12-14
+            else
+              echo "Daily budget state unchanged; no commit needed."
+            fi
+          fi
       - name: Upload generated draft and diagnostics
         if: always()
         uses: actions/upload-artifact@v6
