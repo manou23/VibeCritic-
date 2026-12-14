@@ -217,7 +217,7 @@ const conciseReviewBody = [
   depthParagraph,
   "## هل تستحق وقتك؟",
   depthParagraph
-].join("\\n\\n");
+].join("\n\n");
 const conciseReviewEvidence = {
   ...evidence,
   sourceId:"game:42",
