@@ -70,6 +70,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PUBLISHER_V3_GEMINI_ENABLED: "true"
           PUBLISHER_V3_GEMINI_MODEL: "gemini-3.8-flash"
+          PUBLISHER_V3_GEMINI_FALLBACK_DISABLED: "true"
           PUBLISHER_V3_OPENAI_ENABLED: "false"
           PUBLISHER_V3_RESOURCE_BUDGET_ENABLED: "true"
           PUBLISHER_V3_TOTAL_RUN_REQUEST_BUDGET: "3"
