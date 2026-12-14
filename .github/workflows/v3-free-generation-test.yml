@@ -1,0 +1,88 @@
+name: V3 Isolated Free-Provider Generation Test
+
+on:
+  push:
+    branches:
+      - test/v3-isolated-research-2026-12-14
+    paths:
+      - ".github/workflows/v3-free-generation-test.yml"
+      - "scripts/publishing-v3/isolated-free-generation.mjs"
+
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  group: vibecritic-v3-free-generation-test
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: test/v3-isolated-research-2026-12-14
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Download the already-collected evidence (no new research requests)
+        uses: actions/download-artifact@v6
+        with:
+          name: vibecritic-v3-isolated-movie-1226863
+          repository: ${{ github.repository }}
+          run-id: 49188803746
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: artifacts/v3-isolated/input
+
+      - name: Verify Gemini-only free-provider configuration
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PUBLISHER_V3_GEMINI_ENABLED: "true"
+          PUBLISHER_V3_OPENAI_ENABLED: "false"
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "GEMINI_API_KEY is missing. Stopping before any model request."
+            exit 1
+          fi
+          node --input-type=module -e '
+            import { availableProviders } from "./scripts/publishing-v3/providers.mjs";
+            const providers = availableProviders();
+            if (providers.length !== 1 || providers[0].id !== "gemini") {
+              throw new Error("Safety stop: only Gemini may be configured; found " + providers.map(p => p.id).join(", "));
+            }
+            console.log("Verified: Gemini is the only configured provider.");
+          '
+
+      - name: Generate and review one isolated draft with strict request limits
+        env:
+          V3_ISOLATED_MODE: "generate-free"
+          V3_ISOLATED_CONFIRM_FREE_QUOTA: "YES"
+          V3_ISOLATED_CANDIDATE_TYPE: "movie"
+          V3_ISOLATED_CANDIDATE_ID: "1226863"
+          V3_ISOLATED_CANDIDATE_TITLE: "The Super Mario Galaxy Movie"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PUBLISHER_V3_GEMINI_ENABLED: "true"
+          PUBLISHER_V3_GEMINI_MODEL: "gemini-3.8-flash"
+          PUBLISHER_V3_OPENAI_ENABLED: "false"
+          PUBLISHER_V3_RESOURCE_BUDGET_ENABLED: "true"
+          PUBLISHER_V3_TOTAL_RUN_REQUEST_BUDGET: "3"
+          PUBLISHER_V3_GEMINI_RUN_REQUEST_BUDGET: "3"
+          PUBLISHER_V3_GEMINI_RUN_TOKEN_BUDGET: "36000"
+          PUBLISHER_V3_GEMINI_DAILY_REQUEST_BUDGET: "3"
+          PUBLISHER_V3_GEMINI_DAILY_TOKEN_BUDGET: "36000"
+          PUBLISHER_V3_BUDGET_STATE_PATH: "artifacts/v3-isolated/gemini-budget.json"
+        run: node scripts/publishing-v3/isolated-free-generation.mjs
+
+      - name: Upload generated draft and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: vibecritic-v3-gemini-only-draft-1226863
+          path: artifacts/v3-isolated/
+          if-no-files-found: ignore
+          retention-days: 7
