@@ -1,4 +1,4 @@
-const WORD = /[\\p{L}\\p{N}]+(?:[’'-][\\p{L}\\p{N}]+)*/gu;
+const WORD = /[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu;
 const SECTION_GROUPS = {
   game: [
     /قص[ةص]|سرد|شخصي|حبك|حوار|درام/iu,
@@ -31,10 +31,10 @@ const countWords = value => (String(value || "").match(WORD) || []).length;
 export function validateReviewDepth(article, { minWords = 1000, minHeadings = 6, minSubstantiveParagraphs = 8 } = {}) {
   const body = String(article?.body || "");
   const words = countWords(body);
-  const headings = [...body.matchAll(/^#{2,3}\\s+(.+)$/gm)].map(match => match[1].trim());
-  const paragraphs = body.split(/\\n\\s*\\n/)
+  const headings = [...body.matchAll(/^#{2,3}\s+(.+)$/gm)].map(match => match[1].trim());
+  const paragraphs = body.split(/\n\s*\n/)
     .map(part => part.trim())
-    .filter(part => !/^#{1,6}\\s/.test(part) && !/^>/.test(part) && countWords(part) >= 45);
+    .filter(part => !/^#{1,6}\s/.test(part) && !/^>/.test(part) && countWords(part) >= 45);
   const issues = [];
 
   if (words < minWords) issues.push("Review body is too short for a full editorial review: " + words + " words; minimum " + minWords);
