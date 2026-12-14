@@ -7,6 +7,8 @@ on:
     paths:
       - ".github/workflows/v3-free-generation-test.yml"
       - "scripts/publishing-v3/isolated-free-generation.mjs"
+      - "scripts/publishing-v3/writer.mjs"
+      - "scripts/publishing-v3/editorial-depth.mjs"
 
 permissions:
   actions: read
