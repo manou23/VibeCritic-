@@ -16,7 +16,17 @@ export function lintArticle(article,{maxCaveatsPer1000=6}={}){
  for(const s of ss){if(seen.has(s))dup++;seen.add(s);}if(dup)issues.push("جمل مكررة حرفياً: "+dup);
  if(article?.summary&&article?.verdict&&similarity(article.summary,article.verdict)>.5)issues.push("summary وverdict متشابهان جداً");
  if(article?.hook&&article?.summary&&similarity(article.hook,article.summary)>.8)issues.push("hook يكرر summary");
- if(/\bIMDb\b/i.test(all)&&article?.sourceName&&!/imdb/i.test(article.sourceName))issues.push("ذكر IMDb بينما مصدر التقييم "+article.sourceName);
+ if(article?.sourceName&&!/imdb/i.test(article.sourceName)){
+  // Attribute only when a rating term is directly attached to the IMDb mention.
+  // A nearby historical/comparative mention must not be treated as the rating source.
+  const ratingTerms=/(?:تقييم|متوسط|درجة|عدد\s+الأصوات|rating|average|score|votes)/i;
+  const imdbMentions=[...all.matchAll(/\bIMDb\b/gi)];
+  const misattributed=imdbMentions.some(match=>{
+   const start=Math.max(0,match.index-28),end=Math.min(all.length,match.index+match[0].length+28);
+   return ratingTerms.test(all.slice(start,end));
+  });
+  if(misattributed)issues.push("نسبة تقييم إلى IMDb بينما مصدر التقييم "+article.sourceName);
+ }
  const crew=(article?.crew||[]).map(norm);if(crew.length!==new Set(crew).size)issues.push("أسماء مكررة في crew");
  return {ok:!issues.length,issues,metrics:{words:words(body).length,caveatsPer1000:per1000,duplicateSentences:dup}};
 }
