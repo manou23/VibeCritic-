@@ -199,25 +199,22 @@ assert.ok(validateArticle(article).words >= 650);
 
 // A scored review can pass below 650 words when it is structurally complete;
 // editorial depth and evidence review, not a word-count threshold, decide acceptance.
-const depthParagraph = "تشرح هذه الفقرة اختياراً محدداً في العمل، وتربطه بالأثر الذي يتركه في التجربة وبالسياق الذي يناقشه النقاد. ويقارن التحليل بين ما يذكره IGN وما يبرزه GameSpot دون تحويل رأي أي منهما إلى إجماع، ثم يوضح ما يمكن للقارئ استنتاجه وما لا تسمح المصادر بحسمه. ".repeat(4);
-const conciseReviewBody = [
+const depthHeadings = [
   "## القصة والشخصيات",
-  depthParagraph,
   "## أسلوب اللعب والآليات",
-  depthParagraph,
   "## العالم وتصميم المراحل",
-  depthParagraph,
   "## الإخراج والصورة والصوت",
-  depthParagraph,
   "## التقدم والمحتوى والأداء",
-  depthParagraph,
   "## اختلاف آراء النقاد",
-  depthParagraph,
   "## لمن تناسب التجربة؟",
-  depthParagraph,
-  "## هل تستحق وقتك؟",
-  depthParagraph
-].join("\n\n");
+  "## هل تستحق وقتك؟"
+];
+const conciseReviewBody = depthHeadings.flatMap((heading, sectionIndex) => [
+  heading,
+  Array.from({length:5},(_,sentenceIndex)=>
+    `في المحور ${sectionIndex+1}، تقارن هذه الفقرة بين ما يذكره IGN وما يبرزه GameSpot في المراجعتين المستقلتين، وتشرح أثر العنصر في التجربة والسياق، وتفصل الوقائع المنشورة عن القراءة التحريرية، وتحدد ما الذي تضيفه الملاحظة إلى فهم القارئ، وما حدود الاستنتاج الممكن دون ادعاء تجربة مباشرة، مع بيان سبب أهمية التفصيل رقم ${sentenceIndex+1} لهذا المحور.`
+  ).join(" ")
+]).join("\n\n");
 const conciseReviewEvidence = {
   ...evidence,
   sourceId:"game:42",
