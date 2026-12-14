@@ -186,6 +186,13 @@ async function generateWithOpenRouter(prompt,provider,maxTokens) {
 }
 
 async function generateWithGemini(prompt, provider, maxTokens) {
+  const thinkingLevel = String(env.PUBLISHER_V3_GEMINI_THINKING_LEVEL || "").trim().toUpperCase();
+  const generationConfig = {
+    temperature:0.55,
+    responseMimeType:"application/json",
+    maxOutputTokens:Math.min(maxTokens,GEMINI_MAX_OUTPUT_TOKENS)
+  };
+  if (thinkingLevel) generationConfig.thinkingConfig = { thinkingLevel };
   const response = await fetch(
     "https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(provider.model) + ":generateContent",
     {
@@ -194,7 +201,7 @@ async function generateWithGemini(prompt, provider, maxTokens) {
       body:JSON.stringify({
         systemInstruction:{parts:[{text:"أنت كاتب صحفي وناقد ترفيهي محترف لموقع VibeCritic. اكتب بالعربية الفصحى السلسة، وكن دقيقاً ولا تختلق معلومات. أعد JSON صالحاً فقط."}]},
         contents:[{role:"user",parts:[{text:prompt}]}],
-        generationConfig:{temperature:0.55,responseMimeType:"application/json",maxOutputTokens:Math.min(maxTokens,GEMINI_MAX_OUTPUT_TOKENS)}
+        generationConfig
       }),
       signal:AbortSignal.timeout(GEMINI_REQUEST_TIMEOUT_MS)
     }
