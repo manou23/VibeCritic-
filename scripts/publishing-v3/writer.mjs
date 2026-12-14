@@ -5,6 +5,7 @@ import { validateArticle } from "./core.mjs";
 import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rubric.mjs";
 import { validateEditorialCopy } from "./editorial-quality.mjs";
 import { lintArticle } from "./quality-lint.mjs";
+import { validateReviewDepth } from "./editorial-depth.mjs";
 
 export function normalizeFinalRating(text, score) {
   const canonical = Number(score).toFixed(1) + "/10";
@@ -67,7 +68,8 @@ export function assemble(value, evidence) {
     article.score = calculateWeightedReviewScore({ story:article.scores?.story, visuals:article.scores?.visuals, sound:article.scores?.sound, pacing:article.scores?.pacing });
     article.verdict = normalizeFinalRating(article.verdict, article.score);
     article.body = normalizeBodyFinalRating(article.body, article.score);
-    const quality = validateArticle(article, { minWords:0, minCharacters:0 });
+    const quality = validateArticle(article, { minWords:1000, minCharacters:5000 });
+    quality.depth = validateReviewDepth(article);
     if (String(article.verdict||"").trim().length < 90) throw new Error("Final verdict is too short");
     if (String(article.summary||"").trim().length < 90) throw new Error("Review summary is too short");
     return { article, quality };
@@ -129,15 +131,15 @@ export function buildPrompt(evidence) {
   ] : [
     "اكتب مراجعة نقدية عربية نهائية كاملة واحترافية لموقع VibeCritic تساعد القارئ على اتخاذ قرار المشاهدة أو اللعب، اعتماداً حصراً على المعلومات الموثقة أدناه.",
     "هذه مراجعة نهائية تحريرية للعمل بعد صدوره، وليست معاينة استباقية ولا مسودة ولا قراءة محدودة. يجب إصدار حكم نقدي واضح ودرجة نهائية مبررة. لا تدّع أنك لعبت اللعبة أو شاهدت الفيلم/المسلسل بنفسك؛ قدّمها بأمانة بوصفها مراجعة تحريرية نهائية مبنية على معلومات موثقة ومواد رسمية ومصادر مستقلة كافية، وافصل بوضوح بين الحقائق والاستنتاجات.",
-    "اكتب مراجعة مكتملة بالقدر الذي تتطلبه الأدلة وتعقيد العمل. لا يوجد عدد كلمات مستهدف أو حد أدنى آلي؛ قد تكون المراجعة أقصر إذا كانت عميقة ومتكاملة، وأطول إذا احتاج التحليل ذلك. احذف الحشو والتكرار، ولا توسّع النص لمجرد بلوغ عدد كلمات.",
-    "نظّم المقال بعناوين قصيرة مناسبة لنوع العمل: مقدمة وسياق؛ ما الذي يقدمه العمل؟؛ عناصر التميز؛ ملاحظات النقاد ونقاط الخلاف؛ هل تحتاج إلى الأجزاء السابقة؟ (عند انطباق ذلك)؛ لمن يناسب؟؛ هل يستحق وقتك؟؛ الحكم النهائي. حلّل الصورة والصوت والإيقاع أو أسلوب اللعب فقط عندما تسندها مراجعات نقدية فعلية.",
+    "اكتب مراجعة معمقة لا تقل عن 1000 كلمة عربية فعلية، مع ثمانية فقرات تحليلية جوهرية على الأقل وستة عناوين مستقلة على الأقل. لا تكرر الفكرة لزيادة الطول؛ كل فقرة يجب أن تضيف تحليلاً أو مقارنة أو سياقاً موثقاً جديداً.",
+    "نظّم المقال في ستة محاور تحليلية على الأقل، مع تكييفها لنوع العمل: القصة والشخصيات؛ أسلوب اللعب وآلياته أو أداء الممثلين؛ العالم وتصميم التجربة؛ الإخراج والصورة والصوت؛ الإيقاع والتقدم/البنية؛ اختلاف آراء النقاد؛ لمن يناسب العمل وهل يستحق الوقت. لا تستخدم محوراً لا تسنده الأدلة.",
     "قدّم تفاصيل محددة لا كلاماً إنشائياً عاماً. اربط كل معلومة أو استنتاج نقدي محدد بالمصدر المناسب بذكر اسم الناشر داخل الفقرة، وميّز بوضوح بين المعلومة الرسمية ورأي الناقد والاستنتاج التحريري. قارن بين المصادر النقدية المستقلة ولا تنسب رأي مصدر واحد إلى إجماع النقاد. لا تخترع أحداثاً أو مشاهد أو آليات لعب أو أداءً أو مشكلات تقنية أو انطباعات تجربة مباشرة. إذا لم تتوفر أدلة كافية على عنصر بعينه، لا تملأ الفراغ بالتخمين.",
     "استخدم المصادر النقدية المستقلة المتاحة واذكر أسماء ناشريها بوضوح. لخّص نقاط الاتفاق والاختلاف دون ادعاء إجماع غير موجود. يمكن الاستفادة من قسم Reception في ويكيبيديا كملخص ثانوي لاستقبال النقاد، مع نسبته صراحة إلى ويكيبيديا وعدم تقديمه كمصدر أولي. استخدم TMDB والبيانات الرسمية للحقائق التعريفية والإنتاجية، وOMDb لمؤشرات Rotten Tomatoes وMetacritic عند توفرها مع تاريخ الفحص. لا تخلط تقييمات المنصات بدرجة VibeCritic. لا تمنح أي محور درجة إلا إذا دعمه نقد منشور واضح.",
     "اختم بتوصية تحريرية صريحة ومعللة: هل يستحق المشاهدة/اللعب، ولأي جمهور، وما أهم سبب قد يجعل شخصاً يتجاوزه. لا تدّع تجربة مباشرة. لا تضع رقماً نهائياً في verdict أو body من عندك؛ سيُحتسب الرقم آلياً من درجات المحاور.",
     "إذا تضمن ملف الأدلة متوسط تقييم جمهور أو عدد أصوات من منصة، فاذكره فقط بوصفه مؤشراً جماهيرياً ثانوياً منسوباً بوضوح إلى مصدره، ولا تستخدمه بديلاً عن حكم VibeCritic التحريري أو عن الدرجات المستقلة للمحاور.",
     "أخرج JSON كاملاً صالحاً فقط بالمفاتيح: headline, summary, verdict, body, scores, pros, cons.",
     "scores كائن يحوي story وvisuals وsound وpacing بأرقام من 0 إلى 10. معيار المعايرة: " + SCORE_SCALE_PROMPT + ". يجب أن تكون كل درجة مدعومة بأدلة فعلية عن العنصر الذي تقيسه.",
-    "pros أربع نقاط محددة على الأقل، وcons ثلاث نقاط محددة على الأقل. verdict حكم نهائي معلل لا يقل عن 90 كلمة. summary لا يقل عن 90 كلمة.",
+    "pros أربع نقاط محددة ومدعومة على الأقل، وcons ثلاث نقاط محددة ومدعومة على الأقل. verdict حكم نهائي معلل لا يقل عن 90 كلمة. summary لا يقل عن 90 كلمة. يجب أن يحتوي body على 1000 كلمة عربية فعلية على الأقل وثمانية فقرات تحليلية جوهرية على الأقل.",
     "بيانات الفيديو الرسمية الموثقة: " + JSON.stringify({youtubeVideoId:evidence.youtubeVideoId,youtubeVideoTitle:evidence.youtubeVideoTitle,youtubeChannel:evidence.youtubeChannel}),
     "الأدلة والمصادر: " + JSON.stringify(compactEvidenceForPrompt(evidence))
   ]).join("\n\n");
@@ -182,7 +184,7 @@ export async function writeArticle(evidence) {
     result = assemble(first.value,evidence);
     if (!isPreview) validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; "));
   } catch (qualityError) {
-    const minimumWords = isLimited || isPreview || isAudience ? 650 : 0;
+    const minimumWords = isLimited || isPreview || isAudience ? 650 : 1000;
     const retryGuidance = isPreview
         ? "أعد كتابة المعاينة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
         : isAudience
