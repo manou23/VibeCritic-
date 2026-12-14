@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T12:15:43.844Z",
+  "providers": {
+    "gemini": {
+      "usedTokens": 38355,
+      "reservedTokens": 0,
+      "dailyRequests": 7
+    }
+  },
+  "audit": {
+    "sourceRuns": [
+      49276198187,
+      49277935603,
+      49283224544,
+      49283501577
+    ],
+    "note": "Consolidated from the four isolated test artifacts; timed-out request charged conservatively; MAX_TOKENS rejection not token-charged."
+  }
+}
