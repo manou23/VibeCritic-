@@ -449,9 +449,12 @@ async function publishedTypeCounts() {
 function normalizeWords(value) {
   return clean(value).toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").split(/[^a-z0-9]+/).filter(word=>word.length>2);
 }
-async function findOfficialYoutubeTrailer(title,type) {
+async function findOfficialYoutubeTrailer(title,type,{allowMissing = false} = {}) {
   const key = String(env.YOUTUBE_API_KEY || "").trim();
-  if (!key) throw new Error("YOUTUBE_API_KEY is not configured; refusing to publish a final review without a verified video");
+  if (!key) {
+    if (allowMissing) return { id:"", title:"", channel:"" };
+    throw new Error("YOUTUBE_API_KEY is not configured; refusing to publish a final review without a verified video");
+  }
   const kind = type === "game" ? "game official trailer" : type === "series" ? "official TV series trailer" : "official movie trailer";
   const query = title + " " + kind;
   const params = new URLSearchParams({
@@ -460,7 +463,10 @@ async function findOfficialYoutubeTrailer(title,type) {
   });
   const search = await get("https://www.googleapis.com/youtube/v3/search?" + params);
   const candidates = (search.items || []).filter(item=>item.id?.videoId && item.snippet?.title);
-  if (!candidates.length) throw new Error("No verified official YouTube trailer found for " + title);
+  if (!candidates.length) {
+    if (allowMissing) return { id:"", title:"", channel:"" };
+    throw new Error("No verified official YouTube trailer found for " + title);
+  }
   const ids = candidates.map(item=>item.id.videoId).join(",");
   const details = await get("https://www.googleapis.com/youtube/v3/videos?" + new URLSearchParams({part:"snippet,status",id:ids,key}));
   const byId = new Map((details.items || []).map(item=>[item.id,item]));
@@ -485,7 +491,10 @@ async function findOfficialYoutubeTrailer(title,type) {
       score:overlap + (trustedChannel.test(channel)?3:0) + (/\bofficial\b/i.test(videoTitle + " " + channel)?2:0) + (/\btrailer\b/i.test(videoTitle)?1:0)
     };
   }).filter(Boolean).sort((a,b)=>b.score-a.score || String(b.publishedAt).localeCompare(String(a.publishedAt)));
-  if (!ranked.length) throw new Error("No verified official YouTube trailer found for " + title);
+  if (!ranked.length) {
+    if (allowMissing) return { id:"", title:"", channel:"" };
+    throw new Error("No verified official YouTube trailer found for " + title);
+  }
   return ranked[0];
 }
 export function isEligibleReleaseDate(date, today = new Date().toISOString().slice(0,10), preview = false) {
@@ -736,7 +745,7 @@ export async function collectEvidence(candidate) {
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
     wikiEvidence(candidate.name),
-    findOfficialYoutubeTrailer(candidate.name,candidate.type),
+    findOfficialYoutubeTrailer(candidate.name,candidate.type,{allowMissing:candidate.researchOnly === true}),
     collectIndependentReviews(candidate.name,candidate.type,metadata.releaseDate),
     fetchOfficialSource(metadata.homepage)
   ]);
@@ -779,7 +788,7 @@ export async function collectEvidence(candidate) {
     ...(officialSource ? [officialSource] : []),
     ...supplementalSources,
     ...editorialReviews,
-    { name:"YouTube — "+youtubeTrailer.channel, url:"https://www.youtube.com/watch?v="+youtubeTrailer.id, extract:"Verified public, embeddable promotional trailer: "+youtubeTrailer.title, kind:"promotional" }
+    ...(youtubeTrailer.id ? [{ name:"YouTube — "+youtubeTrailer.channel, url:"https://www.youtube.com/watch?v="+youtubeTrailer.id, extract:"Verified public, embeddable promotional trailer: "+youtubeTrailer.title, kind:"promotional" }] : [])
   ];
   const isPreview = candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10);
   const hasCriticalEvidence = hasIndependentReviewEvidence(editorialReviews,2);
