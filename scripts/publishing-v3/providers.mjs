@@ -295,7 +295,8 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
         const isCapacityError = error => /gemini HTTP 503\b/.test(String(error?.message||error));
         const isQuotaError = error => /gemini HTTP 429\b/.test(String(error?.message||error));
         const canFailOver = error => isCapacityError(error) || isQuotaError(error);
-        const fallbackModels = String(
+        const disableGeminiModelFallback = /^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_GEMINI_FALLBACK_DISABLED || "").trim());
+        const fallbackModels = disableGeminiModelFallback ? [] : String(
           env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS ||
           env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL ||
           "gemini-3.6-flash,gemini-3.5-flash-lite"
