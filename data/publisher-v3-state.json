@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-13T22:52:46.125Z",
+  "updatedAt": "2026-12-14T00:45:54.302Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -13149,6 +13149,367 @@
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-metal-gear-solid-delta-snake-eater-961198/",
       "publishedAt": "2026-12-13T22:52:46.123Z",
       "resumeStatus": null
+    },
+    "movie:1389765": {
+      "key": "movie:1389765",
+      "type": "movie",
+      "id": "1389765",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "item": {
+        "type": "movie",
+        "id": "1389765",
+        "name": "Batman: Knightfall Part 2: Knightquest",
+        "date": "2026-12-14",
+        "preview": false,
+        "popularity": 45.3251,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-14T00:44:22.607Z",
+      "updatedAt": "2026-12-14T00:44:22.874Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Batman: Knightfall Part 2: Knightquest"
+    },
+    "series:256711": {
+      "key": "series:256711",
+      "type": "series",
+      "id": "256711",
+      "title": "The Rainmaker",
+      "item": {
+        "type": "series",
+        "id": "256711",
+        "name": "The Rainmaker",
+        "date": "2025-08-15",
+        "preview": false,
+        "popularity": 43.3448,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-14T00:44:23.826Z",
+      "updatedAt": "2026-12-14T00:44:24.023Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for The Rainmaker"
+    },
+    "game:616671": {
+      "key": "game:616671",
+      "type": "game",
+      "id": "616671",
+      "title": "The Wandering Village",
+      "item": {
+        "type": "game",
+        "id": "616671",
+        "name": "The Wandering Village",
+        "date": "2025-07-17",
+        "popularity": 278,
+        "source": "RAWG"
+      },
+      "status": "verifying",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-14T00:44:24.935Z",
+      "updatedAt": "2026-12-14T00:45:54.301Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "The Wandering Village",
+        "type": "game",
+        "collectedAt": "2026-12-14T00:44:27.232Z",
+        "sourceId": "game:616671",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/the-wandering-village",
+        "overview": "In a world where mysterious toxic spores are contaminating the planet, a group of people seeks shelter on the back of a giant, wandering creature. Become their leader, build their settlement and form a symbiotic relationship with the creature to survive together in this hostile, yet beautiful world.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/the-wandering-village",
+            "extract": "In a world where mysterious toxic spores are contaminating the planet, a group of people seeks shelter on the back of a giant, wandering creature. Become their leader, build their settlement and form a symbiotic relationship with the creature to survive together in this hostile, yet beautiful world.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Wandering_Village",
+            "extract": "The Wandering Village is a city-building game developed by Stray Fawn Studio, based in Zurich. The game was in development for six years and entered early access on Steam, where it remained for nearly three years. It was released on 17 July 2025, for Windows, macOS, Linux, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X/S. A DLC called the The Last Leviathan is scheduled to be released in 2026. == Gameplay == In The Wandering Village, the player builds a village on the back of a large dinosaur called Onbu (Japanese for 'piggyback ride'). Onbu wanders through various biomes in a world covered by toxic spores. The player must continually respond to the changing environment to ensure the survival of the village. The player has a limited ability to control Onbu's movement using a giant horn, but the creature does not always follow the player's instructions. The plot centers on building a radio tower to establish contact with other villages and discover the cause of the world's post-apocalyptic state. The game was inspired by Nausicaä of the Valley of the Wind and influenced by the games of Impressions Games. == Plot == In a world filled by toxic spores, a village...",
+            "receptionExtract": "== Reception == The PC version of ''The Wandering Village'' received \"generally favorable\" reviews from critics, according to the [[Review aggregator|review aggregation]] website [[Metacritic]]. {{cite web|url=https://www.metacritic.com/game/the-wandering-village/critic-reviews/?platform=pc|title=''The Wandering Village'' PC Critic Reviews|publisher=[[Metacritic]]|access-date=April 18, 2026}} Fellow review aggregator [[OpenCritic]] assessed that the game received strong approval, being recommended by 63% of critics. {{cite web|url=https://opencritic.com/game/13691/the-wandering-village|title=''The Wandering Village''|publisher=[[OpenCritic]]|access-date=October 28, 2025}} A 2022 ''[[Rock Paper Shotgun]]'' review of ''The Wandering Village'' in early access called it a \"top-tier management sim\" and \"gorgeous and captivating\". It praised several aspects of the game, such as the wandering mechanic and tech tree options, but noted a lack of [[worldbuilding]]. The review also noted that ''The Wandering Village'' includes some \"ruthless\" tech options, such as actions which allow the player to extract food and fertilizer by harming Onbu. A 2024 ''Rock Paper Shotgun'' article explained that these options had been expanded by community vote to allow feeding villagers to Onbu, which makes the village form a sacrificial cult; that same article described the game as \"wholesome\". {{Cite news |last=Caldwell |first=Brendan |date=2024-04-26 |title=You can now feed people to the big beast in The Wandering Village |url=https://www.rockpapershotgun.com/you-can-now-feed-people-to-the-big-beast-in-the-wandering-village |access-date=2025-07-24 |work=Rock, Paper, Shotgun |language=en}} In 2025, ''[[Nintendo Life]]'' also criticized the story as \"a bit thin\" and the lack of variety in buildings, while praising the game for having multiple gamemodes. A 2025 review by ''[[Engadget]]'' called it \"one of Steam's coziest games\" and noted that its user reviews on Steam were largely positive. Reviewers at ''[[PCGamesN]]'' saw a late-2024 economy update as adding depth to the game and, on release, praised its animation style. {{Cite web |last=Macpherson |first=Rach |date=2025-07-17 |title=Stunning city builder set on a dinosaur is like a Studio Ghibli Cities Skylines |url=https://www.pcgamesn.com/the-wandering-village/steam-launch |access-date=2025-07-19 |website=PCGamesN |language=en-US}} {{Cite web |last=McHugh |first=Alex |date=2024-11-11 |title=Now is the perfect time to play this unique city building game after a huge game-changing update |url=https://www.pcgamesn.com/the-wandering-village/research-and-economy-update |access-date=2025-07-19 |website=PCGamesN |language=en-US}} ''[[Push Square]]'' praised the game mechanics of ''The Wandering Village'' for lending itself well to multiple playthroughs and different styles of play. {{Cite web |last=Sayers |first=Jade |date=2025-07-18 |title=Review: The Wandering Village (PS5) - A Colossally Good City Builder |url=https://www.pushsquare.com/reviews/ps5/the-wandering-village1 |access-date=2025-07-19 |website=Push Square |language=en-GB}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/The_Wandering_Village#Reception",
+            "extract": "== Reception == The PC version of ''The Wandering Village'' received \"generally favorable\" reviews from critics, according to the [[Review aggregator|review aggregation]] website [[Metacritic]]. {{cite web|url=https://www.metacritic.com/game/the-wandering-village/critic-reviews/?platform=pc|title=''The Wandering Village'' PC Critic Reviews|publisher=[[Metacritic]]|access-date=April 18, 2026}} Fellow review aggregator [[OpenCritic]] assessed that the game received strong approval, being recommended by 63% of critics. {{cite web|url=https://opencritic.com/game/13691/the-wandering-village|title=''The Wandering Village''|publisher=[[OpenCritic]]|access-date=October 28, 2025}} A 2022 ''[[Rock Paper Shotgun]]'' review of ''The Wandering Village'' in early access called it a \"top-tier management sim\" and \"gorgeous and captivating\". It praised several aspects of the game, such as the wandering mechanic and tech tree options, but noted a lack of [[worldbuilding]]. The review also noted that ''The Wandering Village'' includes some \"ruthless\" tech options, such as actions which allow the player to extract food and fertilizer by harming Onbu. A 2024 ''Rock Paper Shotgun'' article explained that these options had been expanded by community vote to allow feeding villagers to Onbu, which makes the village form a sacrificial cult; that same article described the game as \"wholesome\". {{Cite news |last=Caldwell |first=Brendan |date=2024-04-26 |title=You can now feed people to the big beast in The Wandering Village |url=https://www.rockpapershotgun.com/you-can-now-feed-people-to-the-big-beast-in-the-wandering-village |access-date=2025-07-24 |work=Rock, Paper, Shotgun |language=en}} In 2025, ''[[Nintendo Life]]'' also criticized the story as \"a bit thin\" and the lack of variety in buildings, while praising the game for having multiple gamemodes. A 2025 review by ''[[Engadget]]'' called it \"one of Steam's coziest games\" and noted that its user reviews on Steam were largely positive. Reviewers at ''[[PCGamesN]]'' saw a late-2024 economy update as adding depth to the game and, on release, praised its animation style. {{Cite web |last=Macpherson |first=Rach |date=2025-07-17 |title=Stunning city builder set on a dinosaur is like a Studio Ghibli Cities Skylines |url=https://www.pcgamesn.com/the-wandering-village/steam-launch |access-date=2025-07-19 |website=PCGamesN |language=en-US}} {{Cite web |last=McHugh |first=Alex |date=2024-11-11 |title=Now is the perfect time to play this unique city building game after a huge game-changing update |url=https://www.pcgamesn.com/the-wandering-village/research-and-economy-update |access-date=2025-07-19 |website=PCGamesN |language=en-US}} ''[[Push Square]]'' praised the game mechanics of ''The Wandering Village'' for lending itself well to multiple playthroughs and different styles of play. {{Cite web |last=Sayers |first=Jade |date=2025-07-18 |title=Review: The Wandering Village (PS5) - A Colossally Good City Builder |url=https://www.pushsquare.com/reviews/ps5/the-wandering-village1 |access-date=2025-07-19 |website=Push Square |language=en-GB}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Rock Paper Shotgun",
+            "title": "The Wandering Village early access review: a gorgeous city-builder with a loveable colossus - Rock Paper Shotgun",
+            "url": "https://www.rockpapershotgun.com/the-wandering-village-early-access-review",
+            "extract": "I&rsquo;ve always thought each of the sixteen colossi in Shadow Of The Colossus is kinda cute in their own special way. There&rsquo;s just something about the animal-like antics of those immense, lumbering creatures that make them naturally adorable, even though they wouldn&rsquo;t hesitate in breaking every single bone in my small, weak body. Z&uuml;rich-based developers Stray Fawn Studio totally get what I&rsquo;m on about, and have created their own lovable rocky giant in their city-building sim The Wandering Village . Their creature, Onbu, is a colossal six-legged beast, and the walking platform on which your village sits, a plateau of flat land mass on its back making for an excellent settlement ground. Onbu is best described as a gentle giant. They move slowly but carefully, love to munch on fields of wild mushrooms, nap in meadows of soft pink flowers, and tuck in their paws and tail when sleeping. Onbu is the best and I will do anything in my power to protect them, which is the entire point of The Wandering Village. You need to take care of your human settlement while also looking after your new giant dinosaur friend. Getting Onbu to trust you will take some time, but throughout my time with The Wandering Village, I was determined to make this magnificent, hulking monster love me back. Starting a settlement on the back of a megasaur isn&rsquo;t ideal, but the humans in The Wandering Village are desperate. Turns out, the planet is being slowly eroded by toxic spores that make living on the ground near impossible, so the only hope of survival is to hitch a ride on the back of a giant beast. It&rsquo;s a cool idea for a city-builder, and as Onbu wanders across the planet you&rsquo;ll encounter different biomes that force you to adapt to hazards (including regular run-ins with the deadly spores). A big part of The Wandering Village is how you plan and adapt to these changing environments, often on the fly. The beginnings of my settlement started like any other city-builder, as my villagers first start chopping down trees for wood, gathering stones, and harvesting berries. I then built several shelters, a research centre to start unlocking new tech, a water collection system, a kitchen to feed hungry mouths - you know, all the usual bits and bobs. As you play, you&rsquo;ll be savvily moving your workforce around and utilising them as best you can, and it&rsquo;s made as simple as assigning workers to buildings using the plus and minus buttons - it&rsquo;s all very intuitive. You can also prioritise tasks that need doing in a hurry, like quickly growing herbs to cure poisoned villagers. The delicate delegation of jobs with post-apocalyptic survival elements make The Wandering Village feel very Frostpunk but, you know, with less enforced child labour. Not that I ever did that. Haha. Ha. It&rsquo;s the same busywork we&rsquo;ve seen in other city management sims, but it&rsquo;s completely different vibe-wise. The buildings have a painterly look to them and are all super detailed, like how the doctor's hut has medicinal herbs hanging outside and how the kitchen bungalow has a spout with smoke coming out the top. Each building is a different shape and size, making them easy to identify, but they all also aesthetically match as a cohesive whole. The music perfectly matches the visuals. Traditional instruments with heavy percussion underline the game's entire OST, and moments of intensity are accented by a powerful chorus of voices. There's also an impossibly deep didgeridoo that shakes your very core when played. Everything is so rich and colourful, and, compared with other city builders, that's honestly one of the best differences. But the biggest difference is, of course, Onbu, so let me tell you about my colossal BFF. When you first meet Onbu they're sound asleep, giving you some preparation time to set up your village. But I'll never forget the first time he woke up. There was a low rumble and a loud yawning groan, and all of a sudden the background started to shake as they stood up and started slowly stomping forward. I&rsquo;ve put a decent number of hours into the Wandering Village and the excitement of being on Onbu's back never goes away. Even when they got a little grumpy and started shaking their back - destroying a bunch of my village's buildings in the process - I couldn't bring myself to get angry. I mean, look at their goofy face! In the beginning, Onbu doesn&rsquo;t care too much about their new passengers, barely giving your village and its people much attention, but as you begin to earn their trust, you&rsquo;re able to give them instructions and directions, which is vital for weathering upcoming hazards. Speaking in the most reductive of terms, looking after Onbu is kind of like maintaining a ship. It's something you need to maintain and then eventually use to navigate the world. If you don't take care of Onbu, they can mostly look after themselves: eating when they want, sleeping when they want, and moving when they want. It's great that Onbu does what they like, but is it ideal when they decide to take a nap in the middle of a scorching desert? Not particularly, no. Unlocking parts of the tech tree lets you build devices and buildings to gain Onbu&rsquo;s trust and also look after them. I unlocked a special kitchen to make them food, a trebuchet to launch food into their mouth (I repeat, a trebuchet ), a hot air balloon to cure them poison when they're sick, and then also the option to pet them (a big thanks to the Kickstarter backers for that option). It&rsquo;s a lot of work but the focus is to make village life easier while also making Onbu's life easier. It's a somewhat symbiotic relationship. When they started to trust me, I built a giant horn and begin to tactically use my instructions, like asking them to go in certain directions on the giant map. I also regularly asked them to sit before we enter a desert - so I can prepare supplies - and to run through toxic regions, making the spore's impact minimal. I say request, because sometimes they listen and sometimes they don&rsquo;t, which, to anyone who doesn't own a cat, is something you're going to have to get used to. The tech tree also has other more...uhhh ruthless options. I innocently unlocked and built a dung collector, in hopes of using the fertilizer as a way to make my crops grow faster. But I realised with pure horror that the way you collect it is by drilling into Onbu&rsquo;s back which then lowers their trust in you. Distraught by my discovery, I destroyed the horrible creation and gave Onbu plenty of sorry pets. The tech tree also includes a contraption that can extract Onbu's blood as an ingredient to feed your villagers, and it not only lowers Onbu&rsquo;s trust but their health too. Nu-uh. Nope. Not on my watch. Absolutely not. I can't say it's not crossed my mind how appealing these options are. Weather disruptions cause food shortages, during which fertiliser could be incredibly useful. My villagers have lived off berry mush and beet soup for the entire time we&rsquo;ve set up in some areas, and something more filling and hearty might boost their productivity. Those options are there if you&rsquo;re focused on the best survival strategy. No one&rsquo;s going to judge you, promise (you heartless monster). Its city-building mechanics may feel familiar for many, but the setting, aesthetics, and the fact that you&rsquo;re taking care of a giant colossus make The Wandering Village a top-tier management sim. There are definitely some heavy inspirations taken from Ghibli&rsquo;s Nausica&auml; Of The Valley Of The Wind, but Onbu is a wholly unique creature of Stray Fawn&rsquo;s brilliant design. As someone who craves world-building, I would love to see some more lore and world intrigue through the use of your village's scavengers (a two-person team you can assign to leave the village to search for more resources). Your band of humans are pretty isolated on Onbu's back, so some snippets of how the rest of the world is doing would be a welcome addition. There are also some Kickstarter unlockables that I&rsquo;m keen to see added, including flying trade merchants, bird taming, and a ruins biome. But for a game currently in early access, The Wandering Village is pretty much at its destination, and what a gorgeous and captivating destination it is.",
+            "publishedAt": "Fri, 16 Sep 2022 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Nintendo Life",
+            "title": "Review: The Wandering Village (Switch) - Charming City Builder Has You Manage A Community Atop A Marching Giant - Nintendo Life",
+            "url": "https://www.nintendolife.com/reviews/switch-eshop/the-wandering-village",
+            "extract": "The world is an unpredictable place, full of strife and economic instability. So, there will always be room for another cosy city builder. Swiss developer Stray Fawn Studio sticks to the genre formula but delivers a charmingly fresh thematic twist. The Wandering Village casts you as the steward of a tiny community, striving to survive on the back of a gigantic creature that quite literally wanders a post-apocalyptic wasteland. Your chosen Onbu (which roughly translates to 'piggyback ride' in Japanese) ambles across the desolate landscape while villagers scramble over its vertebrae, carving out a life and unlocking the mystery of the world around them. Throughout the journey, your community makes contact with others scattered across the Onbu’s path. Balancing the needs of your villagers with the well-being of their colossal host is a fascinating experience. At any point, you can pull the camera back to watch the Onbu's thunderous footsteps, and zooming out even further reveals the wider biome it currently inhabits. For the most part, this is a traditional management sim, complete with generic building types and a straightforward research tree. But nuances start to emerge once you tailor your playstyle to the living, breathing land mass beneath your people’s feet. The symbiotic relationship between the settlers and their walking province is where the game finds its unique rhythm. Early on, Onbu meanders aimlessly, occasionally stopping to graze or curling up for a nap. As you progress, you’ll unlock tools that let you influence its behaviour and eventually guide its path. You’ll need to feed Onbu, treat it when it gets sick, and steer it using a giant horn. As the game unfolds, your toolset expands. Unique synergy abilities range from the wholesome (yes, you can pet the big goof) to the unsettling (sacrificing your own villagers for the creature’s benefit). An even more sinister layer of control emerges, with abilities that discipline the creature and siphon its bodily fluids for your own gain. Exploit this strange animal that lets you have festivals on its back, or make an effort to nurture it? That choice is left to you. The pace of the main campaign is steady, with a reduced sense of danger that makes for a mostly relaxing experience. The challenge lies in managing staff across your growing infrastructure. Each building requires a specific number of workers, and while nomads will occasionally join your settlement, increasing the population, your workforce is often limited. You’ll find yourself frequently reassigning roles to adapt to whatever issue crops up next. Occasionally, Onbu will pass through hazardous areas that can make it sick. It also needs to be fed regularly, so keeping an eye on the map for nearby grazing spots is essential for its health. You can even build a catapult to launch food into its maw. The story is a bit thin, revolving around the construction of a radio tower that receives transmissions from the world beyond. From there, your village elders try to uncover what led to the collapse of civilisation, while building relationships with other settlements. Aside from a couple of beautiful, Ghibli-esque animated sequences, most of the dialogue unfolds through static text boxes. The size of Onbu’s back makes the build area limited and manageable. Still, things can get hectic. In the late game, you’ll have an army of villagers zipping around at 4x speed, creating a lively little metropolis. The Switch handles things surprisingly well, although zooming in while fast-forwarding occasionally caused a slight judder on the older hardware. Everything is pure controller input, with no touchscreen functionality. Performance on Switch 2 appeared flawless, with the larger screen complementing the format nicely while undocked. While the main story is diverting enough, with multiple layers of difficulty to tweak your game, there are also a couple of other modes designed to encourage that just-one-more-go mentality. Challenge Mode offers a collection of modifiers that adjust the experience, making it as punishing or forgiving as you’d like. There's also a Sandbox Mode, which allows you to disable some of the Onbu and villager debuffs, giving you the freedom to coast through an endless campaign. This level of accessibility is greatly appreciated and often missing from other titles of this ilk. Managing an ever-growing community on what is essentially a Tamagotchi the size of an aircraft carrier is an inspired experience that engages throughout its campaign and into the freeform modes. It delivers the familiar elements of the sim management genre, but with an added layer of responsibility: cohabiting with, neglecting, or even ruling over your adopted home. The Wandering Village is a worthy addition to the city-builder genre. It's a mostly undemanding hybrid that mixes sim management with a touch of pet care. A slight experience, with an uninspired and slow-moving story, but it still manages to charm in its own quiet way.",
+            "publishedAt": "Wed, 16 Jul 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Push Square",
+            "title": "Mini Review: The Wandering Village (PS5) - A Colossally Good City Builder - Push Square",
+            "url": "https://www.pushsquare.com/reviews/ps5/the-wandering-village1",
+            "extract": "Set atop a colossal beast called an Onbu, The Wandering Village takes place in a post-apocalyptic world where poisonous spores have wiped out the world as we know it. Originally released on Steam in 2022, the popular city building simulation has now released on PS5. The Onbu itself is made up of different terrain where inhabitants can find resources; wood, clay, and stone are plentiful, and through a research tree different manufacturing buildings can be unlocked to develop these raw materials further. While it seems simple, the Onbu traverses a diverse map which creates its own set of challenges. Deserts aren’t good for growing certain crops or collecting atmospheric water; the sea gives plentiful water resources but makes the Onbu tired more quickly. It’s these additional challenges outside of the standard city building experience that makes The Wandering Village really stand out. You really have to keep an eye on everything, from the stats of the Onbu to the path it's taking through the world map. You can ask the Onbu to travel in certain directions but, of course, like any animal, it won’t always listen. There’s a vast strategic element to The Wandering Village that lends itself to multiple playthroughs: unlocking research branches differently, leading Onbu to advantageous terrains, sending scavengers to unique spots, and so on. Each of these elements has a different outcome and gives a different overall experience, adding longevity that other city builders perhaps lack. With beautiful Studio Ghibli-esque aesthetics, The Wandering Village is a city building sim with real soul. Beneath it all, there is a really beautiful metaphor at play with a wider message regarding the relationship between a civilisation and its environment.",
+            "publishedAt": "Fri, 18 Jul 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "IGN India",
+            "title": "The Wandering Village Early Access Review — Adorable City-Building Sim With a Twist - IGN India",
+            "url": "https://in.ign.com/the-wandering-village/174677/review/the-wandering-village-early-access-review-adorable-city-building-sim-with-a-twist",
+            "extract": "This review is for the PC version of the game. IGN India received a copy of the game for review. Zürich-based developers Stray Fawn Studio’s new city-building simulation game comes with a twist – you build a village on the back of a giant, wandering creature called Onbu. The objective is to build a settlement and “form a symbiotic relationship with the colossus” as the game describes it – as the world around is littered with poisonous lands. This makes The Wandering Village a unique and challenging game – not only do you have to manage your village, its inhabitants, resources, food production and the like – but you also must pay close attention to the creature and take care of it. The game starts you off with building a settlement atop a platform on the six-legged wandering creature’s back. The tutorial immediately gets you into doing the usual – building a farm, buildings to access water to support the farm, and water tanks to store it. I found the tutorial focused more on the villagers’ side than on Onbu’s upkeep. Onbu the Gentle Giant As Onbu keeps wandering, munching on food and sleeping, it travels through different biomes. You would encounter areas that are too frigid, or too hot, and this affects your plant production and ultimately, your villagers’ efficiency. You also must maintain a certain level of trust with Onbu so that it would listen to your commands when you want it to run quickly through areas that badly affect the village, for example. That is why it becomes important to give equal attention to your village and Onbu. If the creature doesn’t trust you enough, it won’t listen to your commands and that can prove detrimental to the village. Onbu can shake its back violently and destroy most of your buildings if you take too many of its stone spikes to get stones. The workers have to leave their tasks and go repair the buildings, which wastes in-game time. There’s a research tree which is divided into three sections: Village, resources, and the Onbu itself. I found myself forgetting about building stuff for Onbu in the early game and then panickily building buildings to prepare for its food when it starts to feel hungry and starves to death. The ideal way is to equally give attention to all three sections of the research tree. However, some of the research tech appeared to be there just for padding and the waiting time didn't pay off. I shouldn't have to go through researching three technologies just to get bread. Being a Village and Onbu Caretaker is Not Easy As the game progresses, you will be able to recruit more members of the community, gather rarer resources, etc. Some of the nomads that you encounter can be poisoned as well and will die soon. This brings me to poison. Perhaps the most annoying part of the game. Some biomes have poisonous air, which can make poisonous plants and trees sprout on Onbu’s back. These plants can then reproduce and multiply their numbers, so they should be harvested or incinerated quickly. Once poisonous plants start sprouting up on Onbu’s back and you’re not already prepared with multiple buildings to treat villagers and remove the poisoned trees, it’s game over. I also found that the village quickly becomes understaffed. There are too many things to do and very few people. It all becomes chaotic very quick. The UI, at first, appears a bit overwhelming but becomes extremely simple once you spend a few minutes with the game. Managing the workforce and redirecting them to different jobs becomes really simple with the intuitive interface. The controls or the interface never got in my way; it became second nature for me to check on Onbu and manage the villagers, prioritise tasks, and so on. The artwork of the game was the first thing that pulled me in. The game is inspired by Hayao Miyazaki’s film Nausicaä of the Valley of the Wind, and it shows. The cute villagers, to the beautiful surroundings and Onbu itself, the game is a treat to the eyes. The background score is a mix between serenity in the village and the chaos and disruption elsewhere on the planet. The Verdict In a world where mysterious plants are spreading all over the earth, emitting toxic spores as they grow, a group of people seeks shelter on the back of a giant, wandering creature they call ‘Onbu’. Become their leader, build their settlement and form a symbiotic relationship with the creature to thrive together in this hostile, yet beautiful post-apocalyptic world that now surrounds you in the strategic survival RPG The Wandering Village. Plan, build, expand and optimize your village to use the limited space as efficiently as possible and ensure the survival of your villagers. Farm various crops to keep your villagers fed, scout the environment and send out foraging missions to gather rare resources. Try to keep the creature healthy to make sure that it keeps on walking, away from the spores and, hopefully, towards a safer place. Travel through a multitude of different biomes and adapt your village to their unique opportunities and threats.",
+            "publishedAt": "Wed, 14 Sep 2022 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — ID@XBOX",
+            "url": "https://www.youtube.com/watch?v=-q0ku3mXF7o",
+            "extract": "Verified public, embeddable promotional trailer: The Wandering Village Coming To Xbox - Official Announcement Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 4,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 271,
+          "candidatesFound": 13,
+          "articlesFetched": 4,
+          "fetchDiagnostics": {
+            "attempted": 13,
+            "httpErrors": 1,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 4,
+            "resolutionFailed": 8,
+            "finalHosts": [
+              "rockpapershotgun.com",
+              "nintendolife.com",
+              "pushsquare.com",
+              "in.ign.com"
+            ]
+          },
+          "independentReviewCount": 4,
+          "distinctReviewPublishers": [
+            "rockpapershotgun.com",
+            "nintendolife.com",
+            "pushsquare.com",
+            "in.ign.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "-q0ku3mXF7o",
+        "youtubeVideoTitle": "The Wandering Village Coming To Xbox - Official Announcement Trailer",
+        "youtubeChannel": "ID@XBOX",
+        "homepage": "https://thewanderingvillage.com/",
+        "releaseDate": "2025-07-17",
+        "genres": [
+          "Strategy",
+          "Simulation"
+        ],
+        "platforms": [
+          "PC",
+          "Linux",
+          "macOS"
+        ],
+        "developers": [
+          "Stray Fawn Studio"
+        ],
+        "publishers": [
+          "WhisperGames",
+          "Stray Fawn Studio"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Steam Cloud",
+          "Sandbox",
+          "Survival",
+          "Early Access",
+          "Post-apocalyptic",
+          "Roguelike",
+          "Building",
+          "RTS",
+          "Top-Down",
+          "Management",
+          "Roguelite"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": 2,
+        "rating": 3.74,
+        "ratingScale": 5,
+        "votes": 25,
+        "poster": "https://media.rawg.io/media/games/05a/05aa7db05315fb78759bb0b564de0842.jpg"
+      },
+      "sections": [],
+      "article": {
+        "headline": "مراجعة The Wandering Village: تعايش بيئي فريد فوق ظهر عملاق يجوب الخراب",
+        "summary": "تقدم لعبة بناء المدن والمحاكاة الاستراتيجية The Wandering Village، من تطوير الاستوديو السويسري Stray Fawn Studio، تجربة استثنائية في إطار نوعها ترتكز على التعايش التكافلي مع كائن ديناصوري عملاق يدعى Onbu يجوب عالماً ما بعد نهاية العالم تنتشر فيه الأبواغ السامة القاتلة. صدرت اللعبة رسمياً في 17 يوليو 2025 بعد ما يقرب من ثلاث سنوات في مرحلة الوصول المبكر وست سنوات من التطوير، وفقاً للتوثيق الموسوعي في ويكيبيديا. توازن اللعبة بين إدارة مستوطنة بشرية على تضاريس جسد الكائن ورعايته وحمايته، مما يوفر معادلة ممتعة تجمع بين هدوء ألعاب البناء والتحديات البيئية المتبدلة.",
+        "verdict": "تمثل The Wandering Village تجديداً منعشاً ومرحباً به في صنف ألعاب بناء المدن، مستندة إلى فكرة التكافل الحيوي مع عملاق متجول لتخلق رابطاً عاطفياً وإدارياً نادراً بين المستوطنة ومحيطها الحركي. نوصي باللعبة بشدة لعشاق المحاكاة الهادئة والتخطيط الاستراتيجي المتأني الذين يفضلون بناء مجتمعات مترابطة والتأمل في جمال البيئات الطبيعية. في المقابل، فإن أهم سبب قد يدفع لاعباً لتجاوز التجربة هو الإيقاع البطيء الحتمي لخطوات Onbu المتأنية، إلى جانب أن جوهر إدارة الموارد وشجرة الأبحاث يلتزم بالقوالب المألوفة لهذا النوع دون ابتكار جذري خارج فكرة الكائن المضيف.",
+        "body": "### مقدمة وسياق\nشهدت ألعاب إدارة المدن والبقاء توسعاً كبيراً، غير أن الاستوديو السويسري Stray Fawn Studio، المتمركز في زيورخ، اختار تقديم مقاربة غير تقليدية عبر لعبته The Wandering Village. وفقاً لبيانات ويكيبيديا، استغرقت اللعبة ست سنوات من التطوير ودخلت مرحلة الوصول المبكر عبر منصة Steam لما يقارب ثلاث سنوات، قبل إطلاق نسختها الكاملة في 17 يوليو 2025 على الحواسب الشخصية والمنصات المنزلية. تقدم اللعبة فرضية بيئية قاتمة مستوحاة من عوالم ما بعد الكوارث، حيث غطت الأبواغ السامة كوكب الأرض، ما اضطر مجموعة من الناجين للجوء إلى ظهر كائن حجري ديناصوري هائل يدعى Onbu، وتأسيس قريتهم على مساحته المحدودة والمتنقلة.\n\n### ما الذي يقدمه العمل؟\nتضع اللعبة اللاعب في دور المرشد والمخطط لهذه القرية الصغيرة، حيث تتوزع المهام الأساسية بين استخراج الأخشاب والحجارة والطين من تضاريس ظهر الكائن، وتأسيس المزارع، وبناء المباني الخدمية ومراكز الأبحاث. توضح مراجعة Push Square أن البناء على ظهر Onbu يتجاوز كونه مجرد أرض ثابتة؛ فالكائن يقطع خريطة متغيرة تضم بيئات بيولوجية شديدة التباين. على سبيل المثال، تؤدي المناطق الصحراوية إلى شح تجميع المياه في الغلاف الجوي وصعوبة زراعة بعض المحاصيل، في حين توفر البيئات البحرية وفرة مائية لكنها تنهك Onbu وتزيد من إجهاده وسرعة تعبه. تفرض هذه المتغيرات إدارة ديناميكية مستمرة توازن بين طاقة المضيف واحتياجات المستوطنين.\n\n### عناصر التميز\nتكمن القوة الجوهرية للعمل في أن الكائن ليس مجرد منصة جامدة، بل روح حية لها احتياجاتها وأمزجتها. وصفت منصة Rock Paper Shotgun اللعبة بأنها محاكاة إدارة من الطراز الرفيع، مشيدة بالعملاق Onbu الذي يتحرك ببطء وتأنٍ، ويحب التغذي على فطور البراري وأخذ قيلولة بين الأزهار الوردية. هذه الطبيعة اللطيفة تخلق دافعاً عاطفياً لحمايته وليس استغلاله فقط. من ناحية العرض المرئي والصوتي، لفتت Nintendo Life إلى الإبهار البصري المتمثل في القدرة على تغيير زاوية الكاميرا بحرية، من مراقبة القرويين وهم يركضون فوق فقرات الكائن، وصولاً إلى التراجع الكامل لرؤية خطى الوحش الهادرة وموقعه عبر الخريطة البيئية الأوسع، يرافقها تصميم صوتي وأجواء هادئة تتناغم مع تصنيفها كلعبة بناء دافئة ومريحة (Cosy city builder).\n\n### ملاحظات النقاد ونقاط الخلاف\nعلى صعيد الاستقبال النقدي الثانوي الموثق في ويكيبيديا، حصدت نسخة الحاسب الشخصي تقييمات إيجابية بوجه عام على مجمع Metacritic، بينما أظهر مجمع OpenCritic نسبة توصية بلغت 63% من النقاد. وعلى مستوى المؤشرات الجماهيرية عبر موقع RAWG، سجلت اللعبة متوسط تقييم بلغ 3.74 من 5 بناءً على 25 صوتاً مسجلاً. تركزت أوجه الملاحظات، كما أشارت مراجعة Nintendo Life، في أن آليات الإدارة الداخلية وشجرة الأبحاث تعتمد الصيغة التقليدية لهذا النمط من الألعاب دون مفاجآت كبيرة في أنظمة الإنتاج نفسها، مما قد يجعل الروتين مألوفاً للمتمرسين. كما بينت مراجعة Push Square أن محاولة توجيه Onbu قد تصطدم أحياناً بقرارات الكائن الذاتية، وهو ما يراه البعض عنصراً واقعياً لكونه حيواناً مستقلاً، بينما قد يراه آخرون مدعاة لتقلبات وتحديات تخطيطية مفاجئة.\n\n### لمن يناسب؟\nتناسب The Wandering Village محبي ألعاب المحاكاة الهادئة الذين يبحثون عن تجربة تجمع بين التفكير الاستراتيجي والشعور بالسكينة البصرية والارتباط البيئي. وهي خيار مثالي لمن استمتعوا بألعاب مثل Frostpunk ولكن يرغبون في أجواء أقل سوداوية وأكثر دفئاً تركز على رعاية كائن عملاق وتأمين رحلته عبر الأراضي الوعرة.\n\n### هل يستحق وقتك؟\nتستحق اللعبة الاستثمار فيها لكل من يقدر الأفكار الإبداعية الطازجة في تصاميم بيئات اللعب؛ فدمج حياة المستوطنة بحياة مخلوق متحرك يضفي حيوية متجددة على كل قرار تخطيطي، شريطة تقبل إيقاعها الهادئ والصبور الذي لا يتعجل الأحداث.",
+        "scores": {
+          "story": 7.5,
+          "visuals": 8.8,
+          "sound": 7.5,
+          "pacing": 7.8
+        },
+        "pros": [
+          "فكرة تكافلية فريدة تربط بقاء القرية برعاية وصحة كائن عملاق دائم الترحال.",
+          "توجه فني ساحر وتصميم بصري نال ثناء النقاد بقدرته على تصوير التباين بين صغر القرويين وضخامة Onbu.",
+          "تحديات بيئية متغيرة تتأثر بالطقس والتضاريس كالبحار والصحاري وتنعكس مباشرة على استراتيجية الإدارة.",
+          "بناء علاقة عاطفية وطيدة وممتعة مع الوحش المضيف عبر تلبية متطلباته وتوجيهه بحذر."
+        ],
+        "cons": [
+          "الاعتماد على آليات إدارة وإنتاج وشجرة أبحاث مألوفة إلى حد كبير وفق الصيغ الكلاسيكية للنوع.",
+          "إيقاع اللعب والتنقل البطيء قد لا يناسب من يفضلون أسلوب محاكاة واستراتيجية متسارع الوتيرة.",
+          "شعور متوقع بالرتابة في دورة الموارد الأساسية بمجرد استقرار متطلبات المستوطنة واعتياد بيئات الخريطة."
+        ],
+        "title": "The Wandering Village",
+        "type": "game",
+        "sourceId": "game:616671",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/the-wandering-village",
+        "sourceRating": 3.74,
+        "sourceRatingScale": 5,
+        "sourceVoteCount": 25,
+        "sourceRatingCheckedAt": "2026-12-14T00:44:27.232Z",
+        "externalRatings": [],
+        "externalAwards": "",
+        "externalBoxOffice": "",
+        "externalContentRating": "",
+        "externalRatingsSource": "",
+        "externalRatingsCheckedAt": null,
+        "audienceScore": 7.5,
+        "releaseDate": "2025-07-17",
+        "poster": "https://media.rawg.io/media/games/05a/05aa7db05315fb78759bb0b564de0842.jpg",
+        "backdrop": "https://media.rawg.io/media/games/05a/05aa7db05315fb78759bb0b564de0842.jpg",
+        "genres": [
+          "Strategy",
+          "Simulation"
+        ],
+        "platforms": [
+          "PC",
+          "Linux",
+          "macOS"
+        ],
+        "cast": [],
+        "crew": [],
+        "tags": [
+          "Strategy",
+          "Simulation"
+        ],
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/the-wandering-village",
+            "extract": "In a world where mysterious toxic spores are contaminating the planet, a group of people seeks shelter on the back of a giant, wandering creature. Become their leader, build their settlement and form a symbiotic relationship with the creature to survive together in this hostile, yet beautiful world.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Wandering_Village",
+            "extract": "The Wandering Village is a city-building game developed by Stray Fawn Studio, based in Zurich. The game was in development for six years and entered early access on Steam, where it remained for nearly three years. It was released on 17 July 2025, for Windows, macOS, Linux, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X/S. A DLC called the The Last Leviathan is scheduled to be released in 2026. == Gameplay == In The Wandering Village, the player builds a village on the back of a large dinosaur called Onbu (Japanese for 'piggyback ride'). Onbu wanders through various biomes in a world covered by toxic spores. The player must continually respond to the changing environment to ensure the survival of the village. The player has a limited ability to control Onbu's movement using a giant horn, but the creature does not always follow the player's instructions. The plot centers on building a radio tower to establish contact with other villages and discover the cause of the world's post-apocalyptic state. The game was inspired by Nausicaä of the Valley of the Wind and influenced by the games of Impressions Games. == Plot == In a world filled by toxic spores, a village...",
+            "receptionExtract": "== Reception == The PC version of ''The Wandering Village'' received \"generally favorable\" reviews from critics, according to the [[Review aggregator|review aggregation]] website [[Metacritic]]. {{cite web|url=https://www.metacritic.com/game/the-wandering-village/critic-reviews/?platform=pc|title=''The Wandering Village'' PC Critic Reviews|publisher=[[Metacritic]]|access-date=April 18, 2026}} Fellow review aggregator [[OpenCritic]] assessed that the game received strong approval, being recommended by 63% of critics. {{cite web|url=https://opencritic.com/game/13691/the-wandering-village|title=''The Wandering Village''|publisher=[[OpenCritic]]|access-date=October 28, 2025}} A 2022 ''[[Rock Paper Shotgun]]'' review of ''The Wandering Village'' in early access called it a \"top-tier management sim\" and \"gorgeous and captivating\". It praised several aspects of the game, such as the wandering mechanic and tech tree options, but noted a lack of [[worldbuilding]]. The review also noted that ''The Wandering Village'' includes some \"ruthless\" tech options, such as actions which allow the player to extract food and fertilizer by harming Onbu. A 2024 ''Rock Paper Shotgun'' article explained that these options had been expanded by community vote to allow feeding villagers to Onbu, which makes the village form a sacrificial cult; that same article described the game as \"wholesome\". {{Cite news |last=Caldwell |first=Brendan |date=2024-04-26 |title=You can now feed people to the big beast in The Wandering Village |url=https://www.rockpapershotgun.com/you-can-now-feed-people-to-the-big-beast-in-the-wandering-village |access-date=2025-07-24 |work=Rock, Paper, Shotgun |language=en}} In 2025, ''[[Nintendo Life]]'' also criticized the story as \"a bit thin\" and the lack of variety in buildings, while praising the game for having multiple gamemodes. A 2025 review by ''[[Engadget]]'' called it \"one of Steam's coziest games\" and noted that its user reviews on Steam were largely positive. Reviewers at ''[[PCGamesN]]'' saw a late-2024 economy update as adding depth to the game and, on release, praised its animation style. {{Cite web |last=Macpherson |first=Rach |date=2025-07-17 |title=Stunning city builder set on a dinosaur is like a Studio Ghibli Cities Skylines |url=https://www.pcgamesn.com/the-wandering-village/steam-launch |access-date=2025-07-19 |website=PCGamesN |language=en-US}} {{Cite web |last=McHugh |first=Alex |date=2024-11-11 |title=Now is the perfect time to play this unique city building game after a huge game-changing update |url=https://www.pcgamesn.com/the-wandering-village/research-and-economy-update |access-date=2025-07-19 |website=PCGamesN |language=en-US}} ''[[Push Square]]'' praised the game mechanics of ''The Wandering Village'' for lending itself well to multiple playthroughs and different styles of play. {{Cite web |last=Sayers |first=Jade |date=2025-07-18 |title=Review: The Wandering Village (PS5) - A Colossally Good City Builder |url=https://www.pushsquare.com/reviews/ps5/the-wandering-village1 |access-date=2025-07-19 |website=Push Square |language=en-GB}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/The_Wandering_Village#Reception",
+            "extract": "== Reception == The PC version of ''The Wandering Village'' received \"generally favorable\" reviews from critics, according to the [[Review aggregator|review aggregation]] website [[Metacritic]]. {{cite web|url=https://www.metacritic.com/game/the-wandering-village/critic-reviews/?platform=pc|title=''The Wandering Village'' PC Critic Reviews|publisher=[[Metacritic]]|access-date=April 18, 2026}} Fellow review aggregator [[OpenCritic]] assessed that the game received strong approval, being recommended by 63% of critics. {{cite web|url=https://opencritic.com/game/13691/the-wandering-village|title=''The Wandering Village''|publisher=[[OpenCritic]]|access-date=October 28, 2025}} A 2022 ''[[Rock Paper Shotgun]]'' review of ''The Wandering Village'' in early access called it a \"top-tier management sim\" and \"gorgeous and captivating\". It praised several aspects of the game, such as the wandering mechanic and tech tree options, but noted a lack of [[worldbuilding]]. The review also noted that ''The Wandering Village'' includes some \"ruthless\" tech options, such as actions which allow the player to extract food and fertilizer by harming Onbu. A 2024 ''Rock Paper Shotgun'' article explained that these options had been expanded by community vote to allow feeding villagers to Onbu, which makes the village form a sacrificial cult; that same article described the game as \"wholesome\". {{Cite news |last=Caldwell |first=Brendan |date=2024-04-26 |title=You can now feed people to the big beast in The Wandering Village |url=https://www.rockpapershotgun.com/you-can-now-feed-people-to-the-big-beast-in-the-wandering-village |access-date=2025-07-24 |work=Rock, Paper, Shotgun |language=en}} In 2025, ''[[Nintendo Life]]'' also criticized the story as \"a bit thin\" and the lack of variety in buildings, while praising the game for having multiple gamemodes. A 2025 review by ''[[Engadget]]'' called it \"one of Steam's coziest games\" and noted that its user reviews on Steam were largely positive. Reviewers at ''[[PCGamesN]]'' saw a late-2024 economy update as adding depth to the game and, on release, praised its animation style. {{Cite web |last=Macpherson |first=Rach |date=2025-07-17 |title=Stunning city builder set on a dinosaur is like a Studio Ghibli Cities Skylines |url=https://www.pcgamesn.com/the-wandering-village/steam-launch |access-date=2025-07-19 |website=PCGamesN |language=en-US}} {{Cite web |last=McHugh |first=Alex |date=2024-11-11 |title=Now is the perfect time to play this unique city building game after a huge game-changing update |url=https://www.pcgamesn.com/the-wandering-village/research-and-economy-update |access-date=2025-07-19 |website=PCGamesN |language=en-US}} ''[[Push Square]]'' praised the game mechanics of ''The Wandering Village'' for lending itself well to multiple playthroughs and different styles of play. {{Cite web |last=Sayers |first=Jade |date=2025-07-18 |title=Review: The Wandering Village (PS5) - A Colossally Good City Builder |url=https://www.pushsquare.com/reviews/ps5/the-wandering-village1 |access-date=2025-07-19 |website=Push Square |language=en-GB}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Rock Paper Shotgun",
+            "title": "The Wandering Village early access review: a gorgeous city-builder with a loveable colossus - Rock Paper Shotgun",
+            "url": "https://www.rockpapershotgun.com/the-wandering-village-early-access-review",
+            "extract": "I&rsquo;ve always thought each of the sixteen colossi in Shadow Of The Colossus is kinda cute in their own special way. There&rsquo;s just something about the animal-like antics of those immense, lumbering creatures that make them naturally adorable, even though they wouldn&rsquo;t hesitate in breaking every single bone in my small, weak body. Z&uuml;rich-based developers Stray Fawn Studio totally get what I&rsquo;m on about, and have created their own lovable rocky giant in their city-building sim The Wandering Village . Their creature, Onbu, is a colossal six-legged beast, and the walking platform on which your village sits, a plateau of flat land mass on its back making for an excellent settlement ground. Onbu is best described as a gentle giant. They move slowly but carefully, love to munch on fields of wild mushrooms, nap in meadows of soft pink flowers, and tuck in their paws and tail when sleeping. Onbu is the best and I will do anything in my power to protect them, which is the entire point of The Wandering Village. You need to take care of your human settlement while also looking after your new giant dinosaur friend. Getting Onbu to trust you will take some time, but throughout my time with The Wandering Village, I was determined to make this magnificent, hulking monster love me back. Starting a settlement on the back of a megasaur isn&rsquo;t ideal, but the humans in The Wandering Village are desperate. Turns out, the planet is being slowly eroded by toxic spores that make living on the ground near impossible, so the only hope of survival is to hitch a ride on the back of a giant beast. It&rsquo;s a cool idea for a city-builder, and as Onbu wanders across the planet you&rsquo;ll encounter different biomes that force you to adapt to hazards (including regular run-ins with the deadly spores). A big part of The Wandering Village is how you plan and adapt to these changing environments, often on the fly. The beginnings of my settlement started like any other city-builder, as my villagers first start chopping down trees for wood, gathering stones, and harvesting berries. I then built several shelters, a research centre to start unlocking new tech, a water collection system, a kitchen to feed hungry mouths - you know, all the usual bits and bobs. As you play, you&rsquo;ll be savvily moving your workforce around and utilising them as best you can, and it&rsquo;s made as simple as assigning workers to buildings using the plus and minus buttons - it&rsquo;s all very intuitive. You can also prioritise tasks that need doing in a hurry, like quickly growing herbs to cure poisoned villagers. The delicate delegation of jobs with post-apocalyptic survival elements make The Wandering Village feel very Frostpunk but, you know, with less enforced child labour. Not that I ever did that. Haha. Ha. It&rsquo;s the same busywork we&rsquo;ve seen in other city management sims, but it&rsquo;s completely different vibe-wise. The buildings have a painterly look to them and are all super detailed, like how the doctor's hut has medicinal herbs hanging outside and how the kitchen bungalow has a spout with smoke coming out the top. Each building is a different shape and size, making them easy to identify, but they all also aesthetically match as a cohesive whole. The music perfectly matches the visuals. Traditional instruments with heavy percussion underline the game's entire OST, and moments of intensity are accented by a powerful chorus of voices. There's also an impossibly deep didgeridoo that shakes your very core when played. Everything is so rich and colourful, and, compared with other city builders, that's honestly one of the best differences. But the biggest difference is, of course, Onbu, so let me tell you about my colossal BFF. When you first meet Onbu they're sound asleep, giving you some preparation time to set up your village. But I'll never forget the first time he woke up. There was a low rumble and a loud yawning groan, and all of a sudden the background started to shake as they stood up and started slowly stomping forward. I&rsquo;ve put a decent number of hours into the Wandering Village and the excitement of being on Onbu's back never goes away. Even when they got a little grumpy and started shaking their back - destroying a bunch of my village's buildings in the process - I couldn't bring myself to get angry. I mean, look at their goofy face! In the beginning, Onbu doesn&rsquo;t care too much about their new passengers, barely giving your village and its people much attention, but as you begin to earn their trust, you&rsquo;re able to give them instructions and directions, which is vital for weathering upcoming hazards. Speaking in the most reductive of terms, looking after Onbu is kind of like maintaining a ship. It's something you need to maintain and then eventually use to navigate the world. If you don't take care of Onbu, they can mostly look after themselves: eating when they want, sleeping when they want, and moving when they want. It's great that Onbu does what they like, but is it ideal when they decide to take a nap in the middle of a scorching desert? Not particularly, no. Unlocking parts of the tech tree lets you build devices and buildings to gain Onbu&rsquo;s trust and also look after them. I unlocked a special kitchen to make them food, a trebuchet to launch food into their mouth (I repeat, a trebuchet ), a hot air balloon to cure them poison when they're sick, and then also the option to pet them (a big thanks to the Kickstarter backers for that option). It&rsquo;s a lot of work but the focus is to make village life easier while also making Onbu's life easier. It's a somewhat symbiotic relationship. When they started to trust me, I built a giant horn and begin to tactically use my instructions, like asking them to go in certain directions on the giant map. I also regularly asked them to sit before we enter a desert - so I can prepare supplies - and to run through toxic regions, making the spore's impact minimal. I say request, because sometimes they listen and sometimes they don&rsquo;t, which, to anyone who doesn't own a cat, is something you're going to have to get used to. The tech tree also has other more...uhhh ruthless options. I innocently unlocked and built a dung collector, in hopes of using the fertilizer as a way to make my crops grow faster. But I realised with pure horror that the way you collect it is by drilling into Onbu&rsquo;s back which then lowers their trust in you. Distraught by my discovery, I destroyed the horrible creation and gave Onbu plenty of sorry pets. The tech tree also includes a contraption that can extract Onbu's blood as an ingredient to feed your villagers, and it not only lowers Onbu&rsquo;s trust but their health too. Nu-uh. Nope. Not on my watch. Absolutely not. I can't say it's not crossed my mind how appealing these options are. Weather disruptions cause food shortages, during which fertiliser could be incredibly useful. My villagers have lived off berry mush and beet soup for the entire time we&rsquo;ve set up in some areas, and something more filling and hearty might boost their productivity. Those options are there if you&rsquo;re focused on the best survival strategy. No one&rsquo;s going to judge you, promise (you heartless monster). Its city-building mechanics may feel familiar for many, but the setting, aesthetics, and the fact that you&rsquo;re taking care of a giant colossus make The Wandering Village a top-tier management sim. There are definitely some heavy inspirations taken from Ghibli&rsquo;s Nausica&auml; Of The Valley Of The Wind, but Onbu is a wholly unique creature of Stray Fawn&rsquo;s brilliant design. As someone who craves world-building, I would love to see some more lore and world intrigue through the use of your village's scavengers (a two-person team you can assign to leave the village to search for more resources). Your band of humans are pretty isolated on Onbu's back, so some snippets of how the rest of the world is doing would be a welcome addition. There are also some Kickstarter unlockables that I&rsquo;m keen to see added, including flying trade merchants, bird taming, and a ruins biome. But for a game currently in early access, The Wandering Village is pretty much at its destination, and what a gorgeous and captivating destination it is.",
+            "publishedAt": "Fri, 16 Sep 2022 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Nintendo Life",
+            "title": "Review: The Wandering Village (Switch) - Charming City Builder Has You Manage A Community Atop A Marching Giant - Nintendo Life",
+            "url": "https://www.nintendolife.com/reviews/switch-eshop/the-wandering-village",
+            "extract": "The world is an unpredictable place, full of strife and economic instability. So, there will always be room for another cosy city builder. Swiss developer Stray Fawn Studio sticks to the genre formula but delivers a charmingly fresh thematic twist. The Wandering Village casts you as the steward of a tiny community, striving to survive on the back of a gigantic creature that quite literally wanders a post-apocalyptic wasteland. Your chosen Onbu (which roughly translates to 'piggyback ride' in Japanese) ambles across the desolate landscape while villagers scramble over its vertebrae, carving out a life and unlocking the mystery of the world around them. Throughout the journey, your community makes contact with others scattered across the Onbu’s path. Balancing the needs of your villagers with the well-being of their colossal host is a fascinating experience. At any point, you can pull the camera back to watch the Onbu's thunderous footsteps, and zooming out even further reveals the wider biome it currently inhabits. For the most part, this is a traditional management sim, complete with generic building types and a straightforward research tree. But nuances start to emerge once you tailor your playstyle to the living, breathing land mass beneath your people’s feet. The symbiotic relationship between the settlers and their walking province is where the game finds its unique rhythm. Early on, Onbu meanders aimlessly, occasionally stopping to graze or curling up for a nap. As you progress, you’ll unlock tools that let you influence its behaviour and eventually guide its path. You’ll need to feed Onbu, treat it when it gets sick, and steer it using a giant horn. As the game unfolds, your toolset expands. Unique synergy abilities range from the wholesome (yes, you can pet the big goof) to the unsettling (sacrificing your own villagers for the creature’s benefit). An even more sinister layer of control emerges, with abilities that discipline the creature and siphon its bodily fluids for your own gain. Exploit this strange animal that lets you have festivals on its back, or make an effort to nurture it? That choice is left to you. The pace of the main campaign is steady, with a reduced sense of danger that makes for a mostly relaxing experience. The challenge lies in managing staff across your growing infrastructure. Each building requires a specific number of workers, and while nomads will occasionally join your settlement, increasing the population, your workforce is often limited. You’ll find yourself frequently reassigning roles to adapt to whatever issue crops up next. Occasionally, Onbu will pass through hazardous areas that can make it sick. It also needs to be fed regularly, so keeping an eye on the map for nearby grazing spots is essential for its health. You can even build a catapult to launch food into its maw. The story is a bit thin, revolving around the construction of a radio tower that receives transmissions from the world beyond. From there, your village elders try to uncover what led to the collapse of civilisation, while building relationships with other settlements. Aside from a couple of beautiful, Ghibli-esque animated sequences, most of the dialogue unfolds through static text boxes. The size of Onbu’s back makes the build area limited and manageable. Still, things can get hectic. In the late game, you’ll have an army of villagers zipping around at 4x speed, creating a lively little metropolis. The Switch handles things surprisingly well, although zooming in while fast-forwarding occasionally caused a slight judder on the older hardware. Everything is pure controller input, with no touchscreen functionality. Performance on Switch 2 appeared flawless, with the larger screen complementing the format nicely while undocked. While the main story is diverting enough, with multiple layers of difficulty to tweak your game, there are also a couple of other modes designed to encourage that just-one-more-go mentality. Challenge Mode offers a collection of modifiers that adjust the experience, making it as punishing or forgiving as you’d like. There's also a Sandbox Mode, which allows you to disable some of the Onbu and villager debuffs, giving you the freedom to coast through an endless campaign. This level of accessibility is greatly appreciated and often missing from other titles of this ilk. Managing an ever-growing community on what is essentially a Tamagotchi the size of an aircraft carrier is an inspired experience that engages throughout its campaign and into the freeform modes. It delivers the familiar elements of the sim management genre, but with an added layer of responsibility: cohabiting with, neglecting, or even ruling over your adopted home. The Wandering Village is a worthy addition to the city-builder genre. It's a mostly undemanding hybrid that mixes sim management with a touch of pet care. A slight experience, with an uninspired and slow-moving story, but it still manages to charm in its own quiet way.",
+            "publishedAt": "Wed, 16 Jul 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Push Square",
+            "title": "Mini Review: The Wandering Village (PS5) - A Colossally Good City Builder - Push Square",
+            "url": "https://www.pushsquare.com/reviews/ps5/the-wandering-village1",
+            "extract": "Set atop a colossal beast called an Onbu, The Wandering Village takes place in a post-apocalyptic world where poisonous spores have wiped out the world as we know it. Originally released on Steam in 2022, the popular city building simulation has now released on PS5. The Onbu itself is made up of different terrain where inhabitants can find resources; wood, clay, and stone are plentiful, and through a research tree different manufacturing buildings can be unlocked to develop these raw materials further. While it seems simple, the Onbu traverses a diverse map which creates its own set of challenges. Deserts aren’t good for growing certain crops or collecting atmospheric water; the sea gives plentiful water resources but makes the Onbu tired more quickly. It’s these additional challenges outside of the standard city building experience that makes The Wandering Village really stand out. You really have to keep an eye on everything, from the stats of the Onbu to the path it's taking through the world map. You can ask the Onbu to travel in certain directions but, of course, like any animal, it won’t always listen. There’s a vast strategic element to The Wandering Village that lends itself to multiple playthroughs: unlocking research branches differently, leading Onbu to advantageous terrains, sending scavengers to unique spots, and so on. Each of these elements has a different outcome and gives a different overall experience, adding longevity that other city builders perhaps lack. With beautiful Studio Ghibli-esque aesthetics, The Wandering Village is a city building sim with real soul. Beneath it all, there is a really beautiful metaphor at play with a wider message regarding the relationship between a civilisation and its environment.",
+            "publishedAt": "Fri, 18 Jul 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "IGN India",
+            "title": "The Wandering Village Early Access Review — Adorable City-Building Sim With a Twist - IGN India",
+            "url": "https://in.ign.com/the-wandering-village/174677/review/the-wandering-village-early-access-review-adorable-city-building-sim-with-a-twist",
+            "extract": "This review is for the PC version of the game. IGN India received a copy of the game for review. Zürich-based developers Stray Fawn Studio’s new city-building simulation game comes with a twist – you build a village on the back of a giant, wandering creature called Onbu. The objective is to build a settlement and “form a symbiotic relationship with the colossus” as the game describes it – as the world around is littered with poisonous lands. This makes The Wandering Village a unique and challenging game – not only do you have to manage your village, its inhabitants, resources, food production and the like – but you also must pay close attention to the creature and take care of it. The game starts you off with building a settlement atop a platform on the six-legged wandering creature’s back. The tutorial immediately gets you into doing the usual – building a farm, buildings to access water to support the farm, and water tanks to store it. I found the tutorial focused more on the villagers’ side than on Onbu’s upkeep. Onbu the Gentle Giant As Onbu keeps wandering, munching on food and sleeping, it travels through different biomes. You would encounter areas that are too frigid, or too hot, and this affects your plant production and ultimately, your villagers’ efficiency. You also must maintain a certain level of trust with Onbu so that it would listen to your commands when you want it to run quickly through areas that badly affect the village, for example. That is why it becomes important to give equal attention to your village and Onbu. If the creature doesn’t trust you enough, it won’t listen to your commands and that can prove detrimental to the village. Onbu can shake its back violently and destroy most of your buildings if you take too many of its stone spikes to get stones. The workers have to leave their tasks and go repair the buildings, which wastes in-game time. There’s a research tree which is divided into three sections: Village, resources, and the Onbu itself. I found myself forgetting about building stuff for Onbu in the early game and then panickily building buildings to prepare for its food when it starts to feel hungry and starves to death. The ideal way is to equally give attention to all three sections of the research tree. However, some of the research tech appeared to be there just for padding and the waiting time didn't pay off. I shouldn't have to go through researching three technologies just to get bread. Being a Village and Onbu Caretaker is Not Easy As the game progresses, you will be able to recruit more members of the community, gather rarer resources, etc. Some of the nomads that you encounter can be poisoned as well and will die soon. This brings me to poison. Perhaps the most annoying part of the game. Some biomes have poisonous air, which can make poisonous plants and trees sprout on Onbu’s back. These plants can then reproduce and multiply their numbers, so they should be harvested or incinerated quickly. Once poisonous plants start sprouting up on Onbu’s back and you’re not already prepared with multiple buildings to treat villagers and remove the poisoned trees, it’s game over. I also found that the village quickly becomes understaffed. There are too many things to do and very few people. It all becomes chaotic very quick. The UI, at first, appears a bit overwhelming but becomes extremely simple once you spend a few minutes with the game. Managing the workforce and redirecting them to different jobs becomes really simple with the intuitive interface. The controls or the interface never got in my way; it became second nature for me to check on Onbu and manage the villagers, prioritise tasks, and so on. The artwork of the game was the first thing that pulled me in. The game is inspired by Hayao Miyazaki’s film Nausicaä of the Valley of the Wind, and it shows. The cute villagers, to the beautiful surroundings and Onbu itself, the game is a treat to the eyes. The background score is a mix between serenity in the village and the chaos and disruption elsewhere on the planet. The Verdict In a world where mysterious plants are spreading all over the earth, emitting toxic spores as they grow, a group of people seeks shelter on the back of a giant, wandering creature they call ‘Onbu’. Become their leader, build their settlement and form a symbiotic relationship with the creature to thrive together in this hostile, yet beautiful post-apocalyptic world that now surrounds you in the strategic survival RPG The Wandering Village. Plan, build, expand and optimize your village to use the limited space as efficiently as possible and ensure the survival of your villagers. Farm various crops to keep your villagers fed, scout the environment and send out foraging missions to gather rare resources. Try to keep the creature healthy to make sure that it keeps on walking, away from the spores and, hopefully, towards a safer place. Travel through a multitude of different biomes and adapt your village to their unique opportunities and threats.",
+            "publishedAt": "Wed, 14 Sep 2022 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — ID@XBOX",
+            "url": "https://www.youtube.com/watch?v=-q0ku3mXF7o",
+            "extract": "Verified public, embeddable promotional trailer: The Wandering Village Coming To Xbox - Official Announcement Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "-q0ku3mXF7o",
+        "youtubeVideoTitle": "The Wandering Village Coming To Xbox - Official Announcement Trailer",
+        "reviewMode": "review",
+        "score": 7.9
+      },
+      "lastError": null,
+      "provider": "gemini",
+      "tokens": 26798,
+      "editorialReview": {
+        "approved": true,
+        "score": 9.5,
+        "factualRisk": "low",
+        "repetition": "low",
+        "exaggeration": "low",
+        "issues": [],
+        "notes": "مراجعة نقدية ممتازة وملتزمة بالكامل بملف الأدلة، مع إسناد الآراء بدقة إلى مصادرها النقدية المستقلة وتغطية متوازنة للمزايا والتحفظات دون أي اختلاق أو تسريب لعبارات الكواليس."
+      },
+      "articlePath": "src/content/reviews/game-the-wandering-village-616671.md",
+      "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-the-wandering-village-616671/"
     }
   },
   "providers": {},
@@ -13277,6 +13638,11 @@
       "articles": 3,
       "requests": 17,
       "tokens": 38732
+    },
+    "2026-12-14": {
+      "articles": 1,
+      "requests": 3,
+      "tokens": 26798
     }
   },
   "history": [],
