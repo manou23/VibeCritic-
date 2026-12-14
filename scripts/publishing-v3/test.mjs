@@ -199,14 +199,22 @@ assert.ok(validateArticle(article).words >= 650);
 
 // A scored review can pass below 650 words when it is structurally complete;
 // editorial depth and evidence review, not a word-count threshold, decide acceptance.
-const conciseReviewBody = [
-  "## قراءة نقدية للسرد والبناء\n\nيقدم IGN وGameSpot قراءتين مستقلتين تساعدان على فهم اختيارات العمل. " +
-    Array.from({length:10},(_,i)=>`يشرح هذا التحليل النقطة النقدية رقم ${i+1} وأثرها في البناء العام دون تكرار.`).join(" "),
-  "## العناصر الفنية وأثرها\n\n" +
-    Array.from({length:10},(_,i)=>`يربط التحليل الفني رقم ${i+1} بين القرار الإبداعي وأثره الملموس في التجربة.`).join(" "),
-  "## لمن يناسب العمل؟\n\n" +
-    Array.from({length:10},(_,i)=>`توضح التوصية رقم ${i+1} الجمهور الأنسب وحدود الاختيار وأسبابه بصورة مباشرة.`).join(" ")
-].join("\n\n");
+const depthHeadings = [
+  "## القصة والشخصيات",
+  "## أسلوب اللعب والآليات",
+  "## العالم وتصميم المراحل",
+  "## الإخراج والصورة والصوت",
+  "## التقدم والمحتوى والأداء",
+  "## اختلاف آراء النقاد",
+  "## لمن تناسب التجربة؟",
+  "## هل تستحق وقتك؟"
+];
+const conciseReviewBody = depthHeadings.flatMap((heading, sectionIndex) => [
+  heading,
+  Array.from({length:5},(_,sentenceIndex)=>
+    `في المحور ${sectionIndex+1}، تقارن هذه الفقرة بين ما يذكره IGN وما يبرزه GameSpot في المراجعتين المستقلتين، وتشرح أثر العنصر في التجربة والسياق، وتفصل الوقائع المنشورة عن القراءة التحريرية، وتحدد ما الذي تضيفه الملاحظة إلى فهم القارئ، وما حدود الاستنتاج الممكن دون ادعاء تجربة مباشرة، مع بيان سبب أهمية التفصيل رقم ${sentenceIndex+1} لهذا المحور.`
+  ).join(" ")
+]).join("\n\n");
 const conciseReviewEvidence = {
   ...evidence,
   sourceId:"game:42",
@@ -218,12 +226,14 @@ const conciseReviewEvidence = {
 const conciseReview = assemble({
   ...article,
   body:conciseReviewBody,
+  pros:["قوة سردية مدعومة","تفصيل لعب موثق","عنصر فني موثق","اختيار تصميمي واضح"],
+  cons:["تحفظ نقدي أول","تحفظ نقدي ثان","حد موثق ثالث"],
   summary:"تقدم هذه المراجعة قراءة نقدية مستقلة تشرح أبرز اختيارات العمل الفنية والسردية، وتقارن بين آراء مصادر نقدية موثوقة، وتوضح الجمهور الذي قد يجد فيه قيمة فعلية.",
   verdict:"يستحق العمل اهتمام الجمهور الذي يبحث عن تجربة تحمل اختيارات فنية واضحة، لكن القرار يعتمد على مدى تقبل القارئ لهذه الاختيارات. تستند هذه الخلاصة إلى تحليل المصادر النقدية ولا تدعي تجربة شخصية مباشرة."
 },conciseReviewEvidence);
-assert.ok(conciseReview.quality.words < 650);
+assert.ok(conciseReview.quality.words >= 1000);
 assert.equal(conciseReview.article.reviewMode,"review");
-assert.match(buildPrompt(conciseReviewEvidence),/لا يوجد عدد كلمات مستهدف/);
+assert.match(buildPrompt(conciseReviewEvidence),/1000 كلمة عربية فعلية/);
 const targetedGameFeeds = buildReviewSearchFeeds("Dispatch","game");
 assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:ign.com")));
 assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:gamespot.com")));
@@ -318,7 +328,7 @@ const createdPath = await publishArticle(article,reviewRoot);
 const conciseReviewRoot = path.join(dir,"concise-reviews");
 const conciseReviewPath = await publishArticle(conciseReview.article,conciseReviewRoot);
 assert.equal(conciseReviewPath,articleFilePath(conciseReview.article,conciseReviewRoot));
-assert.match(renderMarkdown(conciseReview.article),/قراءة نقدية للسرد والبناء/);
+assert.match(renderMarkdown(conciseReview.article),/القصة والشخصيات/);
 assert.equal(createdPath,articleFilePath(article,reviewRoot));
 const renderedPreview = renderMarkdown({ ...article, verdict:"The final rating is 6/10.", body:body+"\n\n**التقييم النهائي: 6/10**" });
 assert.ok(renderedPreview.includes('verdict: "The final rating is 7.0/10."'));
