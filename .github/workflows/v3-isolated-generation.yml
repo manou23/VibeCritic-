@@ -7,7 +7,7 @@ on:
         description: "Code branch to test (the runner currently lives on feat/v3-editorial-desk-integration)"
         required: true
         type: string
-        default: "feat/v3-editorial-desk-integration"
+        default: "fix/v3-rating-source-attribution-2026-12-14"
       candidate_type:
         description: "Work type"
         required: true
@@ -28,7 +28,7 @@ on:
         options: [research, generate]
         default: research
       confirm_openai_cost:
-        description: "Explicitly authorize a potentially billable OpenAI generation request (up to two requests)"
+        description: "Explicitly authorize a potentially billable OpenAI generation request (up to three requests)"
         required: true
         type: boolean
         default: false
@@ -78,6 +78,11 @@ jobs:
           OPENAI_API_KEY: ${{ inputs.mode == 'generate' && secrets.OPENAI_API_KEY || '' }}
           PUBLISHER_V3_OPENAI_ENABLED: ${{ inputs.mode == 'generate' && 'true' || 'false' }}
           PUBLISHER_V3_OPENAI_MODEL: gpt-6-luna
+          PUBLISHER_V3_RESOURCE_BUDGET_ENABLED: 'true'
+          PUBLISHER_V3_TOTAL_RUN_REQUEST_BUDGET: '3'
+          PUBLISHER_V3_OPENAI_RUN_REQUEST_BUDGET: '3'
+          PUBLISHER_V3_OPENAI_RUN_TOKEN_BUDGET: '36000'
+          PUBLISHER_V3_BUDGET_STATE_PATH: artifacts/v3-isolated/provider-budget.json
         run: node scripts/publishing-v3/isolated-generation.mjs
 
       - name: Upload isolated evidence and review artifacts
