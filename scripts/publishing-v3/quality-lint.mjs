@@ -17,8 +17,8 @@ export function lintArticle(article,{maxCaveatsPer1000=6}={}){
  if(article?.summary&&article?.verdict&&similarity(article.summary,article.verdict)>.5)issues.push("summary وverdict متشابهان جداً");
  if(article?.hook&&article?.summary&&similarity(article.hook,article.summary)>.8)issues.push("hook يكرر summary");
  if(article?.sourceName&&!/imdb/i.test(article.sourceName)){
-  const ratingTerms=/(?:تقييم|متوسط|درجة|عدد\\s+الأصوات|rating|average|score|votes)/i;
-  const imdbMentions=[...all.matchAll(/\\bIMDb\\b/gi)];
+  const ratingTerms=/(?:تقييم|متوسط|درجة|عدد\s+الأصوات|rating|average|score|votes)/i;
+  const imdbMentions=[...all.matchAll(/\bIMDb\b/gi)];
   const misattributed=imdbMentions.some(match=>{
    const start=Math.max(0,match.index-70),end=Math.min(all.length,match.index+match[0].length+70);
    return ratingTerms.test(all.slice(start,end));
