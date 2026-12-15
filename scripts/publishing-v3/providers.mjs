@@ -12,7 +12,10 @@ const OPENAI_MAX_OUTPUT_TOKENS = 10000;
 const GROQ_MAX_OUTPUT_TOKENS = 6000;
 const OPENROUTER_MAX_OUTPUT_TOKENS = 6000;
 const CLOUDFLARE_MAX_OUTPUT_TOKENS = 4000;
-const GEMINI_REQUEST_TIMEOUT_MS = Math.min(180000,Math.max(30000,Number(env.PUBLISHER_V3_GEMINI_TIMEOUT_MS)||150000));
+const OPENAI_REQUEST_TIMEOUT_MS = Math.min(90000,Math.max(20000,Number(env.PUBLISHER_V3_OPENAI_TIMEOUT_MS)||60000));
+const GEMINI_REQUEST_TIMEOUT_MS = Math.min(90000,Math.max(20000,Number(env.PUBLISHER_V3_GEMINI_TIMEOUT_MS)||60000));
+const GROQ_REQUEST_TIMEOUT_MS = Math.min(60000,Math.max(15000,Number(env.PUBLISHER_V3_GROQ_TIMEOUT_MS)||45000));
+const OPENROUTER_REQUEST_TIMEOUT_MS = Math.min(60000,Math.max(15000,Number(env.PUBLISHER_V3_OPENROUTER_TIMEOUT_MS)||45000));
 
 export function availableProviders() {
   const providers = [];
@@ -166,7 +169,7 @@ function readOpenAICompatibleContent(data,providerId) {
 }
 
 async function generateWithGroq(prompt,provider,maxTokens) {
-  const response=await fetch("https://api.groq.com/openai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.GROQ_API_KEY},body:JSON.stringify({model:provider.model,temperature:.35,max_completion_tokens:Math.min(maxTokens,GROQ_MAX_OUTPUT_TOKENS),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(90000)});
+  const response=await fetch("https://api.groq.com/openai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.GROQ_API_KEY},body:JSON.stringify({model:provider.model,temperature:.35,max_completion_tokens:Math.min(maxTokens,GROQ_MAX_OUTPUT_TOKENS),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(GROQ_REQUEST_TIMEOUT_MS)});
   if(!response.ok)throw new Error("groq HTTP "+response.status+": "+(await response.text()).slice(0,500));
   const data=await response.json(),raw=readOpenAICompatibleContent(data,"groq");
   return {value:parseJsonResponse(raw),provider:"groq",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
@@ -179,7 +182,7 @@ async function generateWithCloudflareWorkersAI(prompt,provider,maxTokens) {
   return {value:parseJsonResponse(raw),provider:"cloudflare-workers-ai",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
 }
 async function generateWithOpenRouter(prompt,provider,maxTokens) {
-  const response=await fetch("https://openrouter.ai/api/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.OPENROUTER_API_KEY,"HTTP-Referer":"https://vibecritic.pages.dev/","X-Title":"VibeCritic"},body:JSON.stringify({model:provider.model,temperature:.3,max_tokens:Math.min(maxTokens,OPENROUTER_MAX_OUTPUT_TOKENS),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(90000)});
+  const response=await fetch("https://openrouter.ai/api/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.OPENROUTER_API_KEY,"HTTP-Referer":"https://vibecritic.pages.dev/","X-Title":"VibeCritic"},body:JSON.stringify({model:provider.model,temperature:.3,max_tokens:Math.min(maxTokens,OPENROUTER_MAX_OUTPUT_TOKENS),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(OPENROUTER_REQUEST_TIMEOUT_MS)});
   if(!response.ok)throw new Error("openrouter HTTP "+response.status+": "+(await response.text()).slice(0,500));
   const data=await response.json(),raw=readOpenAICompatibleContent(data,"openrouter");
   return {value:parseJsonResponse(raw),provider:"openrouter",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
@@ -233,7 +236,7 @@ async function generateWithOpenAI(prompt, provider, maxTokens) {
       max_output_tokens:Math.min(maxTokens,OPENAI_MAX_OUTPUT_TOKENS),
       text:{format:{type:"json_object"}}
     }),
-    signal:AbortSignal.timeout(120000)
+    signal:AbortSignal.timeout(OPENAI_REQUEST_TIMEOUT_MS)
   });
   if (!response.ok) throw new Error("openai HTTP " + response.status + ": " + (await response.text()).slice(0,500));
   const data = await response.json();
@@ -379,7 +382,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
       requests += providerRequests;
       tokens += Number(error?.tokens)||0;
       const message = String(error?.message||error);
-      if (/HTTP (?:401|402|403|404|408|413|429|5\d\d)|quota|rate limit|budget exhausted|temporarily unavailable/i.test(message)) blockProvider(provider);
+      if (/HTTP (?:401|402|403|404|408|413|429|5\d\d)|quota|rate limit|budget exhausted|temporarily unavailable|timeout|timed out|aborted|fetch failed|network error|insufficient|capacity exhausted/i.test(message)) blockProvider(provider);
       const safeDiagnostic = message.replace(/(api[_-]?key|authorization|bearer)\s*[:=]?\s*[^\s,;]+/gi, "$1=[redacted]").slice(0,500);
       console.warn("[V3 provider fallback] " + provider.id + " failed: " + safeDiagnostic);
       failures.push(provider.id + ": " + message);
