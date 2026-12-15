@@ -3,7 +3,7 @@ import { compactEvidenceForPrompt } from "./sources.mjs";
 import { reviewArticle } from "./editorial-reviewer.mjs";
 import { validateArticle } from "./core.mjs";
 import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rubric.mjs";
-import { validateEditorialCopy } from "./editorial-quality.mjs";
+import { validateEditorialCopy, validateArabicFirst } from "./editorial-quality.mjs";
 import { lintArticle } from "./quality-lint.mjs";
 
 export function normalizeFinalRating(text, score) {
@@ -14,9 +14,6 @@ export function normalizeFinalRating(text, score) {
 export function normalizeBodyFinalRating(text, score) {
   const canonical = Number(score).toFixed(1) + "/10";
   const body = String(text || "");
-  // Repair malformed AI-generated ratings such as 78/10 or 81/10 before
-  // the built-site integrity check. Preserve legitimate third-party ratings
-  // already expressed on the ten-point scale.
   return body
     .replace(/(\*{0,2}(?:التقييم النهائي|التقييم العام|الدرجة النهائية|Final score|Overall score)\s*[:：]?\s*)(\d+(?:[.,]\d+)?\s*(?:\/\s*10|من\s*10))(?!\d)(\*{0,2})/gi, (_, label, rating, emphasis) => label + canonical + emphasis)
     .replace(/(?<!\d)(\d{1,3}(?:[.,]\d+)?)\s*\/\s*10\b/g, (match, raw) => {
@@ -86,7 +83,6 @@ export function assemble(value, evidence) {
     return { article, quality };
   }
 
-  // Fail closed: catalog, encyclopedia and promotional material must never become a scored review.
   article.verdict = String(article.verdict || "هذه قراءة معلوماتية محدودة، ولا تتضمن حكماً نهائياً على جودة التنفيذ.");
   const publicText = [article.headline,article.summary,article.verdict,article.body].join("\n").replace(/https?:\/\/[^\s)\]>]+/gi,"");
   if (/(?<![0-9])\d{1,2}(?:[.,]\d+)?\s*(?:\/\s*10|من\s*10)(?![0-9])/i.test(publicText)) {
@@ -103,20 +99,22 @@ export function buildPrompt(evidence) {
   const isLimited = !isPreview && !isAudience && evidence.reviewReadiness !== "review";
   const prompt = (isPreview ? [
     "اكتب معاينة استباقية عربية احترافية لعمل لم يصدر بعد لموقع VibeCritic اعتماداً حصراً على الأدلة.",
+    "اللغة إلزامية: اكتب متن body بالعربية الفصحى؛ لا تكتب فقرات إنجليزية. تبقى أسماء الأعمال والأشخاص والعلامات التجارية بلغتها الأصلية عند الحاجة فقط.",
     "هذه معاينة قبل الإصدار وليست مراجعة نهائية. اذكر موعد الإصدار المستقبلي، ولا تمنح درجة أو حكماً نهائياً ولا تدّع تجربة مباشرة. افصل الحقائق عن التوقعات.",
     "اكتب 650 إلى 850 كلمة عربية مفيدة، مع عرض الفكرة والمعلومات الرسمية وما ننتظره عند الإصدار دون اختلاق تفاصيل أو جودة فنية.",
     "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score. يجب أن تكون pros مصفوفة من 3 نقاط إيجابية مؤكدة على الأقل، وcons مصفوفة من نقطتين على الأقل تصفان ما لا يمكن تأكيده بعد، لا عيوباً مختلقة. لا تترك المصفوفتين فارغتين ولا تستبدلهما بنص. summary وverdict لا يقل كل منهما عن 90 كلمة.",
     "ملف الأدلة: " + JSON.stringify(compactEvidenceForPrompt(evidence))
   ] : isAudience ? [
     "اكتب مقالاً عربياً تحليلياً يساعد القارئ على اتخاذ قرار واضح بشأن العمل، اعتماداً على المعلومات المتاحة ومتوسط تقييم الجمهور الموثق لموقع VibeCritic.",
-    "هذا ليس تقييماً تحريرياً مستقلاً. اعرض متوسط المصدر كما هو مع اسم المنصة ومقياسها وعدد الأصوات، واذكر بوضوح أن الدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic. لا تنشئ أي درجة نهائية أو درجات فرعية أو أحكاماً رقمية من عندك.",
+    "اللغة إلزامية: اكتب متن body بالعربية الفصحى؛ لا تكتب فقرات إنجليزية. تبقى أسماء الأعمال والأشخاص والعلامات التجارية بلغتها الأصلية عند الحاجة فقط.",
+    "هذا ليس تقييماً تحريرياً مستقلاً. اعرض متوسط المصدر كما هو مع اسم المنصة ومقياسها وعدد الأصوات، واذكر بوضوح أن الدرجة المعروضة ليست درجة تحريرية صادرة عن VibeCritic. لا تنشئ أي درجة نهائية أو درجات فرعية أو أحكام رقمية من عندك.",
     "لا تدّع تجربة لعب أو مشاهدة مباشرة. قدّم إجابة عملية: لمن يناسب العمل، ما أبرز ما يميزه وفق المصادر، ما التحفظات التي ذكرها النقاد، وهل يستحق وقت القارئ. اذكر هل يحتاج القارئ إلى مشاهدة الأجزاء السابقة، وأين يتوفر العمل إذا وردت بيانات مشاهدة موثوقة. انسب كل رأي إلى ناشره، وافصل متوسط الجمهور عن النقد والحقائق الرسمية.",
     "اكتب متن body بين 650 و850 كلمة عربية فعلية مع ثلاثة عناوين تحليلية مناسبة على الأقل، وsummary وverdict لا يقل كل منهما عن 90 كلمة.",
     "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score. يجب أن تكون pros مصفوفة من 3 نقاط إيجابية موثقة على الأقل، وcons مصفوفة من نقطتين على الأقل تصفان حدود المعلومات أو الجوانب غير المحسومة، لا عيوباً مختلقة. لا تترك المصفوفتين فارغتين ولا تستبدلهما بنص.",
-    "بيانات متوسط الجمهور ومصدره وعدد الأصوات: " + JSON.stringify({rating:evidence.rating,ratingScale:evidence.ratingScale,votes:evidence.votes,sourceName:evidence.sourceName}),
     "ملف الأدلة: " + JSON.stringify(compactEvidenceForPrompt(evidence))
   ] : isLimited ? [
     "اكتب قراءة معلوماتية عربية محدودة الأدلة لموقع VibeCritic اعتماداً حصراً على ملف الأدلة أدناه.",
+    "اللغة إلزامية: اكتب متن body بالعربية الفصحى؛ لا تكتب فقرات إنجليزية. تبقى أسماء الأعمال والأشخاص والعلامات التجارية بلغتها الأصلية عند الحاجة فقط.",
     "المصادر المتاحة وصف قاعدة بيانات، ومادة موسوعية، وإعلان ترويجي. هذه المصادر تثبت بعض المعلومات الأساسية فقط، ولا تثبت جودة التنفيذ أو تجربة مشاهدة/لعب. لا تقدّم النص بوصفه مراجعة مشاهدة أو مراجعة نهائية، ولا تدّع تجربة شخصية.",
     "ممنوع وضع أي درجة رقمية أو تقييم من 10 أو ترتيب جودة. لا تملأ محاور الإخراج أو الصورة أو الصوت أو الإيقاع بتخمينات. اذكر بوضوح ما نعرفه وما لا تسمح الأدلة بحسمه.",
     "اكتب متن body بين 650 و850 كلمة عربية فعلية، دون حشو أو تكرار. استخدم فقط أقساماً تناسب الأدلة: ## ما الذي نعرفه عن العمل؟؛ ## القصة أو الفكرة المعلنة؛ ## معلومات الإنتاج والطاقم؛ ## ما الذي يمكن تأكيده؟؛ ## ما الذي لا نعرفه بعد؟؛ ## لمن قد يهم هذا العمل؟؛ ## خلاصة حدود الأدلة. احذف أي قسم لا تتوفر له معلومات موثقة.",
@@ -128,15 +126,17 @@ export function buildPrompt(evidence) {
     "ملف الأدلة والمصادر: " + JSON.stringify(compactEvidenceForPrompt(evidence))
   ] : [
     "اكتب مراجعة نقدية عربية نهائية كاملة واحترافية لموقع VibeCritic تساعد القارئ على اتخاذ قرار المشاهدة أو اللعب، اعتماداً حصراً على المعلومات الموثقة أدناه.",
+    "اللغة إلزامية وليست تفضيلاً: يجب أن يكون متن body بالعربية الفصحى، وأن تتجاوز نسبة الحروف العربية 55% من جميع الحروف في المتن. لا تكتب فقرات إنجليزية؛ أبقِ أسماء الأعمال والأشخاص والعلامات التجارية بلغتها الأصلية فقط عند الحاجة.",
     "هذه مراجعة نهائية تحريرية للعمل بعد صدوره، وليست معاينة استباقية ولا مسودة ولا قراءة محدودة. يجب إصدار حكم نقدي واضح ودرجة نهائية مبررة. لا تدّع أنك لعبت اللعبة أو شاهدت الفيلم/المسلسل بنفسك؛ قدّمها بأمانة بوصفها مراجعة تحريرية نهائية مبنية على معلومات موثقة ومواد رسمية ومصادر مستقلة كافية، وافصل بوضوح بين الحقائق والاستنتاجات.",
-    "اكتب مراجعة مكتملة بالقدر الذي تتطلبه الأدلة وتعقيد العمل. لا يوجد عدد كلمات مستهدف أو حد أدنى آلي؛ قد تكون المراجعة أقصر إذا كانت عميقة ومتكاملة، وأطول إذا احتاج التحليل ذلك. احذف الحشو والتكرار، ولا توسّع النص لمجرد بلوغ عدد كلمات.",
-    "نظّم المقال بعناوين قصيرة مناسبة لنوع العمل: مقدمة وسياق؛ ما الذي يقدمه العمل؟؛ عناصر التميز؛ ملاحظات النقاد ونقاط الخلاف؛ هل تحتاج إلى الأجزاء السابقة؟ (عند انطباق ذلك)؛ لمن يناسب؟؛ هل يستحق وقتك؟؛ الحكم النهائي. حلّل الصورة والصوت والإيقاع أو أسلوب اللعب فقط عندما تسندها مراجعات نقدية فعلية.",
+    "اكتب مراجعة مكتملة ومتماسكة، لا حشواً ولا تكراراً. لا توسّع النص لمجرد بلوغ عدد كلمات؛ لكن لا تختزل التحليل إلى ملخص قصير أو إعادة سرد لبيانات الكتالوج.",
+    "نظّم body بعناوين تحليلية قصيرة تناسب نوع العمل: الفكرة والسياق؛ بناء القصة؛ عناصر التميز؛ اختلاف آراء النقاد؛ الأداء أو أسلوب اللعب؛ الصورة والصوت أو الجوانب التقنية عند توافر أدلة نقدية؛ الجمهور المناسب. اختر ما يلائم العمل فقط.",
+    "لا تضع داخل body قسمي ## الحكم النهائي أو ## هل يستحق وقتك؟؛ فهما يعرضان في حقول verdict وsummary/مكونات الصفحة المنفصلة. لا تكرر pros وcons داخل body؛ اجعلها في مصفوفتَي JSON المخصصتين.",
     "قدّم تفاصيل محددة لا كلاماً إنشائياً عاماً. اربط كل معلومة أو استنتاج نقدي محدد بالمصدر المناسب بذكر اسم الناشر داخل الفقرة، وميّز بوضوح بين المعلومة الرسمية ورأي الناقد والاستنتاج التحريري. قارن بين المصادر النقدية المستقلة ولا تنسب رأي مصدر واحد إلى إجماع النقاد. لا تخترع أحداثاً أو مشاهد أو آليات لعب أو أداءً أو مشكلات تقنية أو انطباعات تجربة مباشرة. إذا لم تتوفر أدلة كافية على عنصر بعينه، لا تملأ الفراغ بالتخمين.",
     "استخدم المصادر النقدية المستقلة المتاحة واذكر أسماء ناشريها بوضوح. لخّص نقاط الاتفاق والاختلاف دون ادعاء إجماع غير موجود. يمكن الاستفادة من قسم Reception في ويكيبيديا كملخص ثانوي لاستقبال النقاد، مع نسبته صراحة إلى ويكيبيديا وعدم تقديمه كمصدر أولي. استخدم TMDB والبيانات الرسمية للحقائق التعريفية والإنتاجية، وOMDb لمؤشرات Rotten Tomatoes وMetacritic عند توفرها مع تاريخ الفحص. لا تخلط تقييمات المنصات بدرجة VibeCritic. لا تمنح أي محور درجة إلا إذا دعمه نقد منشور واضح.",
-    "اختم بتوصية تحريرية صريحة ومعللة: هل يستحق المشاهدة/اللعب، ولأي جمهور، وما أهم سبب قد يجعل شخصاً يتجاوزه. لا تدّع تجربة مباشرة. لا تضع رقماً نهائياً في verdict أو body من عندك؛ سيُحتسب الرقم آلياً من درجات المحاور.",
+    "اختم verdict بتوصية تحريرية صريحة ومعللة: هل يستحق المشاهدة/اللعب، ولأي جمهور، وما أهم سبب قد يجعل شخصاً يتجاوزه. لا تدّع تجربة مباشرة. لا تضع رقماً نهائياً في verdict أو body من عندك؛ سيُحتسب الرقم آلياً من درجات المحاور.",
     "إذا تضمن ملف الأدلة متوسط تقييم جمهور أو عدد أصوات من منصة، فاذكره فقط بوصفه مؤشراً جماهيرياً ثانوياً منسوباً بوضوح إلى مصدره، ولا تستخدمه بديلاً عن حكم VibeCritic التحريري أو عن الدرجات المستقلة للمحاور.",
     "أخرج JSON كاملاً صالحاً فقط بالمفاتيح: headline, summary, verdict, body, scores, pros, cons.",
-    "scores كائن يحوي story وvisuals وsound وpacing بأرقام من 0 إلى 10. معيار المعايرة: " + SCORE_SCALE_PROMPT + ". يجب أن تكون كل درجة مدعومة بأدلة فعلية عن العنصر الذي تقيسه.",
+    "scores كائن يحوي story وvisuals وsound وpacing بأرقام من 0 إلى 10. معيار المعايرة: " + SCORE_SCALE_PROMPT + ". يجب أن تكون كل درجة مدعومة بأدلة فعلية عن العنصر الذي تقيسه. إذا لم تتوفر أدلة كافية على محور، فاذكر ذلك بوضوح ولا ترفع الدرجة استناداً إلى الإعلان الترويجي.",
     "pros أربع نقاط محددة على الأقل، وcons ثلاث نقاط محددة على الأقل. verdict حكم نهائي معلل لا يقل عن 90 كلمة. summary لا يقل عن 90 كلمة.",
     "بيانات الفيديو الرسمية الموثقة: " + JSON.stringify({youtubeVideoId:evidence.youtubeVideoId,youtubeVideoTitle:evidence.youtubeVideoTitle,youtubeChannel:evidence.youtubeChannel}),
     "الأدلة والمصادر: " + JSON.stringify(compactEvidenceForPrompt(evidence))
@@ -145,6 +145,12 @@ export function buildPrompt(evidence) {
 }
 export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWords, repairGuidance, retryGuidance) {
   const message = String(qualityError?.message || qualityError || "quality validation failed");
+  if (/Arabic-first requirement failed|duplicate section headings|Final verdict and worth-your-time sections/i.test(message)) {
+    return prompt
+      + "\n\nفشلت المسودة في شرط اللغة أو تنظيم الأقسام. أعد كتابة body كاملاً بالعربية الفصحى من البداية، واجعل الحروف العربية أكثر من 55% من جميع حروف المتن. لا تكتف بترجمة العناوين؛ ترجم التحليل كله مع الحفاظ على أسماء الأعمال والأشخاص الأصلية عند الحاجة. احذف العناوين المكررة وقسمي الحكم النهائي وهل يستحق وقتك من body، ولا تكرر pros وcons داخله. لا تحذف الأدلة أو تختلق معلومات. المسودة السابقة: "
+      + JSON.stringify(draft)
+      + "\n\n" + repairGuidance;
+  }
   const shortMatch = message.match(/Article is too short: (\d+) words/);
   if (shortMatch && draft && typeof draft === "object") {
     const actualWords = Number(shortMatch[1]);
@@ -180,7 +186,8 @@ export async function writeArticle(evidence) {
   let generation = first;
   try {
     result = assemble(first.value,evidence);
-    if (!isPreview) validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; "));
+    if (isPreview) validateArabicFirst(result.article); else validateEditorialCopy(result.article);
+    const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; "));
   } catch (qualityError) {
     const minimumWords = isLimited || isPreview || isAudience ? 650 : 0;
     const retryGuidance = isPreview
@@ -193,15 +200,13 @@ export async function writeArticle(evidence) {
     const listRepairGuidance = "شرط إلزامي مستقل: أخرج pros كمصفوفة JSON تحتوي 3 عناصر نصية غير فارغة على الأقل، وcons كمصفوفة JSON تحتوي عنصرين نصيين غير فارغين على الأقل. استخرجها من الأدلة والمتن فقط؛ في المعاينة أو مقال الجمهور أو القراءة المعلوماتية، عبّر في cons عن حدود ما تثبته المعلومات بدلاً من اختلاق عيوب. لا تحذف هذين المفتاحين ولا تضعهما كسلسلتين نصيتين. إذا تعذر إثبات نقطة إيجابية، لا تخترعها؛ أعد صياغة النقاط كحقائق محددة مدعومة بالمصادر. ";
     const retryPrompt = buildQualityRetryPrompt(prompt, first.value, qualityError, minimumWords, listRepairGuidance, retryGuidance);
     const retry = await generateJson(retryPrompt, { providerId:first.provider, fallbackOnProviderFailure:true, maxTokens:14000 });
-    try { result = assemble(retry.value,evidence); if (!isPreview) validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; ")); }
+    try { result = assemble(retry.value,evidence); if (isPreview) validateArabicFirst(result.article); else validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; ")); }
     catch (error) { error.requests = (Number(first.requests)||1) + (Number(retry.requests)||1); throw error; }
     generation = { provider:retry.provider, tokens:(Number(first.tokens)||0)+(Number(retry.tokens)||0), requests:(Number(first.requests)||1)+(Number(retry.requests)||1) };
   }
 
   let editorial;
   try {
-    // Every publishable format receives the same factuality, usefulness and repetition audit.
-    // Audience mode is checked for attribution and evidence quality, never for an editorial score.
     editorial = await reviewArticle(result.article,evidence);
   } catch (error) {
     error.requests = (Number(generation.requests)||1) + Math.max(1,Number(error.requests)||0);
