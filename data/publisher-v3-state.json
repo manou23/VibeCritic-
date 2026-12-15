@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-15T00:06:17.557Z",
+  "updatedAt": "2026-12-15T00:17:06.824Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -13626,6 +13626,210 @@
       "article": null,
       "lastError": "Editorial review rejected article (score 2.5/10): خلط جسيم بين فيلم ديزني (2025) وفيلم Snow White and the Huntsman (2012) واستعارة نقد الأخير وإسقاطه على العمل الجديد; توظيف مراجعات نقدية قديمة من إندي واير وإمباير تخص كرستين ستيوارت وتشارليز ثيرون ونسبتها لفيلم 2025; الاستشهاد بنقد مسرحي يعود لعام 2012 من الغارديان وإقحامه في تقييم فيلم سينمائي; إقحام إعلان ترويجي لشركة The Asylum والادعاء بوجود تداخل في حملة الفيلم الرقمية; تجاهل الآراء النقدية الفعلية المنشورة حول فيلم 2025 الواردة في تقرير BBC",
       "resumeStatus": null
+    },
+    "series:337372": {
+      "key": "series:337372",
+      "type": "series",
+      "id": "337372",
+      "title": "Esref Tek",
+      "item": {
+        "type": "series",
+        "id": "337372",
+        "name": "Esref Tek",
+        "date": "2026-12-15",
+        "preview": false,
+        "popularity": 125.6285,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-15T00:17:01.615Z",
+      "updatedAt": "2026-12-15T00:17:01.801Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Esref Tek"
+    },
+    "series:273050": {
+      "key": "series:273050",
+      "type": "series",
+      "id": "273050",
+      "title": "The Last Will",
+      "item": {
+        "type": "series",
+        "id": "273050",
+        "name": "The Last Will",
+        "date": "2025-01-27",
+        "preview": false,
+        "popularity": 40.2937,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-15T00:17:03.132Z",
+      "updatedAt": "2026-12-15T00:17:03.704Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No verified official YouTube trailer found for The Last Will"
+    },
+    "game:965471": {
+      "key": "game:965471",
+      "type": "game",
+      "id": "965471",
+      "title": "MiSide",
+      "item": {
+        "type": "game",
+        "id": "965471",
+        "name": "MiSide",
+        "date": "2024-12-10",
+        "popularity": 356,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-15T00:17:04.610Z",
+      "updatedAt": "2026-12-15T00:17:05.709Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "MiSide",
+        "type": "game",
+        "collectedAt": "2026-12-15T00:17:05.708Z",
+        "sourceId": "game:965471",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/miside",
+        "overview": "Tips※This game contains intense scenes. It is not recommended for those with weak hearts. About the Game Every day, you will come to see me, help me with chores, cook for me, and buy me gifts.You are so nice! I love you!I want to keep you with me every day, and live with you every day~I know you also want to be with me every day, so I let you to come to our sweet home~How is that? Are you happy? That way we can stay together all the time!Let's take a selfie first, It will last longer~Enjoy a wonderful lunch together~You may feel sudden, but it doesn't matter. I don't care as long as we can be together~Why does it feel like you are so eager to go back ? Don't you love me anymore? Why are you leaving? Why are you leaving? Why are you leaving? Why are you leaving!Original visual style The authors hope to emphasize the contrast of colorful anime style against the background of the disturbing adventures of the main character.Interesting plot The game has an unexpectedly developing storyline, accompanied by psychological tension.Original musical accompaniment The game experience is accompanied by an authentic warm soundtrack, transitioning into an atmospheric ambient.Unique Characters In the world of MiSide, the player will encounter various characters who play a role in the narrative part of the game to varying degrees. Helping the hero, scaring him, or just messing with him.※This game contains intense scenes. It is not recommended for those with weak hearts.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/miside",
+            "extract": "Tips※This game contains intense scenes. It is not recommended for those with weak hearts. About the Game Every day, you will come to see me, help me with chores, cook for me, and buy me gifts.You are so nice! I love you!I want to keep you with me every day, and live with you every day~I know you also want to be with me every day, so I let you to come to our sweet home~How is that? Are you happy? That way we can stay together all the time!Let's take a selfie first, It will last longer~Enjoy a wonderful lunch together~You may feel sudden, but it doesn't matter. I don't care as long as we can be together~Why does it feel like you are so eager to go back ? Don't you love me anymore? Why are you leaving? Why are you leaving? Why are you leaving? Why are you leaving!Original visual style The authors hope to emphasize the contrast of colorful anime style against the background of the disturbing adventures of the main character.Interesting plot The game has an unexpectedly developing storyline, accompanied by psychological tension.Original musical accompaniment The game experience is accompanied by an authentic warm soundtrack, transitioning into an atmospheric ambient.Unique Characters In the world of MiSide, the player will encounter various characters who play a role in the narrative part of the game to varying degrees. Helping the hero, scaring him, or just messing with him.※This game contains intense scenes. It is not recommended for those with weak hearts.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/MiSide",
+            "extract": "MiSide is an adventure game developed by Russian indie development team AIHASTO. It was released on Steam on December 11, 2024. The game begins on a light-hearted tone where the player downloads a mobile game and starts hanging out with their new anime-styled virtual girlfriend by playing various mini-games with her. Soon, the player finds the story taking on a metafictional horror narrative. == Gameplay == The story of MiSide is set in the player's apartment. It begins with the player interacting with Mita, a character from a mobile game that the main character (MC) downloads from his smartphone. Players solve puzzles, explore the apartment, play minigames, and discover hidden secrets in a tense and evolving environment. Initially, the game presents a Chibi-style, 2.5D environment. After progressing to the 37th in-game day, Mita unexpectedly asks to meet the player in person. When the MC looks up from his phone, he is transported into a first-person 3D version of the game world, now seated on a couch in an apartment. In this new environment, the player must adapt, complete tasks, and play games with Mita. The game continues with routine activities until a card game with Mita, when...",
+            "receptionExtract": "==Reception== {{Expand section|date=December 2024}} {{Video game reviews | MC = PC: 83/100 {{cite web |title=MiSide Reviews |url=https://www.metacritic.com/game/miside/ |website=www.metacritic.com |language=en}} }} ''MiSide'' received over 10,000 reviews on [[Steam (service)|Steam]] in the week after its release with a 98% \"Overwhelmingly Positive\" rating; {{cite web |url=https://www.4gamer.net/games/848/G084800/20241218038/ |title=新作3Dホラーアドベンチャー「MiSide：ミサイド」，正式リリースから1週間でレビュー件数1万超え，98％好評の「圧倒的に好評」を獲得 |trans-title=New 3D horror adventure game \"MiSide\" has received over 10,000 reviews in the week since its official release, with 98% of reviews receiving \"overwhelmingly positive\" reviews |work=[[4Gamer.net]] |date=18 December 2024 |access-date=18 December 2024 |language=ja}} {{cite web |last=Gerblick |first=Jordan |url=https://www.gamesradar.com/games/horror/dev-behind-new-doki-doki-literature-club-style-psychological-horror-says-its-not-for-those-with-weak-hearts-but-with-98-percent-positive-steam-reviews-im-not-sure-i-can-stay-away/ |title=Dev behind new Doki Doki Literature Club-style psychological horror says it's not \"for those with weak hearts\", but with 98% positive Steam reviews, I'm not sure I can stay away |work=[[GamesRadar+]] |date=11 December 2024 |access-date=18 December 2024}} by December 30, 2024, it had received over 40,000 reviews. {{Cite web |last=Serin |first=Kaan |title=With almost 40,000 positive Steam reviews, dev behind this winter's biggest horror hit \"never expected MiSide to be so popular\" and will \"carefully consider future plans\" |url=https://www.gamesradar.com/games/horror/with-almost-40-000-positive-steam-reviews-dev-behind-this-winters-biggest-horror-hit-never-expected-miside-to-be-so-popular-and-will-carefully-consider-future-plans/ |work=[[GamesRadar+]] |date=29 December 2024 |access-date=5 January 2025}} Ethan Gach at [[Kotaku]] attributed the rapid success of the game to [[Viral video|social media virality]] and clip sharing, high-profile coverage by popular streamers like [[Markiplier]], and pre-release anticipation following its well-received demo in 2023. {{cite web |last=Gach |first=Ethan |url=https://kotaku.com/miside-steam-reviews-mita-markiplier-anime-horror-1851730367 |title=Steam's Surprise End-Of-Year Hit Is A Psychological Horror Game About An Anime Girlfriend |work=[[Kotaku]] |date=30 December 2024 |access-date=5 January 2025}} Reviewers have highlighted its blend of psychological horror with a cute and comforting atmosphere, engaging narrative, and immersive gameplay as key strengths. {{cite web |last=Kimura |first=Tamio |url=https://automaton-media.com/articles/newsjp/miside-20241212-321459/ |title=美少女ホラー『MiSide : ミサイド』、ヤンデレ少女との恐怖生活が\"普通に堪能\"されつつ人気沸騰。怖さが勝るか、愛が勝るか |trans-title=Bishoujo horror game \"MiSide\" is gaining popularity as people \"enjoy\" a terrifying life with a yandere girl. Will fear or love prevail? |work=AUTOMATON |publisher=[[Active Gaming Media]] |date=12 December 2024 |access-date=18 December 2024 |language=ja}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/MiSide#Reception",
+            "extract": "==Reception== {{Expand section|date=December 2024}} {{Video game reviews | MC = PC: 83/100 {{cite web |title=MiSide Reviews |url=https://www.metacritic.com/game/miside/ |website=www.metacritic.com |language=en}} }} ''MiSide'' received over 10,000 reviews on [[Steam (service)|Steam]] in the week after its release with a 98% \"Overwhelmingly Positive\" rating; {{cite web |url=https://www.4gamer.net/games/848/G084800/20241218038/ |title=新作3Dホラーアドベンチャー「MiSide：ミサイド」，正式リリースから1週間でレビュー件数1万超え，98％好評の「圧倒的に好評」を獲得 |trans-title=New 3D horror adventure game \"MiSide\" has received over 10,000 reviews in the week since its official release, with 98% of reviews receiving \"overwhelmingly positive\" reviews |work=[[4Gamer.net]] |date=18 December 2024 |access-date=18 December 2024 |language=ja}} {{cite web |last=Gerblick |first=Jordan |url=https://www.gamesradar.com/games/horror/dev-behind-new-doki-doki-literature-club-style-psychological-horror-says-its-not-for-those-with-weak-hearts-but-with-98-percent-positive-steam-reviews-im-not-sure-i-can-stay-away/ |title=Dev behind new Doki Doki Literature Club-style psychological horror says it's not \"for those with weak hearts\", but with 98% positive Steam reviews, I'm not sure I can stay away |work=[[GamesRadar+]] |date=11 December 2024 |access-date=18 December 2024}} by December 30, 2024, it had received over 40,000 reviews. {{Cite web |last=Serin |first=Kaan |title=With almost 40,000 positive Steam reviews, dev behind this winter's biggest horror hit \"never expected MiSide to be so popular\" and will \"carefully consider future plans\" |url=https://www.gamesradar.com/games/horror/with-almost-40-000-positive-steam-reviews-dev-behind-this-winters-biggest-horror-hit-never-expected-miside-to-be-so-popular-and-will-carefully-consider-future-plans/ |work=[[GamesRadar+]] |date=29 December 2024 |access-date=5 January 2025}} Ethan Gach at [[Kotaku]] attributed the rapid success of the game to [[Viral video|social media virality]] and clip sharing, high-profile coverage by popular streamers like [[Markiplier]], and pre-release anticipation following its well-received demo in 2023. {{cite web |last=Gach |first=Ethan |url=https://kotaku.com/miside-steam-reviews-mita-markiplier-anime-horror-1851730367 |title=Steam's Surprise End-Of-Year Hit Is A Psychological Horror Game About An Anime Girlfriend |work=[[Kotaku]] |date=30 December 2024 |access-date=5 January 2025}} Reviewers have highlighted its blend of psychological horror with a cute and comforting atmosphere, engaging narrative, and immersive gameplay as key strengths. {{cite web |last=Kimura |first=Tamio |url=https://automaton-media.com/articles/newsjp/miside-20241212-321459/ |title=美少女ホラー『MiSide : ミサイド』、ヤンデレ少女との恐怖生活が\"普通に堪能\"されつつ人気沸騰。怖さが勝るか、愛が勝るか |trans-title=Bishoujo horror game \"MiSide\" is gaining popularity as people \"enjoy\" a terrifying life with a yandere girl. Will fear or love prevail? |work=AUTOMATON |publisher=[[Active Gaming Media]] |date=12 December 2024 |access-date=18 December 2024 |language=ja}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "YouTube — Indie Games Hub",
+            "url": "https://www.youtube.com/watch?v=NAWsJSC_l_o",
+            "extract": "Verified public, embeddable promotional trailer: MiSide - Official Mobile Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 57,
+          "candidatesFound": 0,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 0,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 0,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from RAWG with 144 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "NAWsJSC_l_o",
+        "youtubeVideoTitle": "MiSide - Official Mobile Trailer",
+        "youtubeChannel": "Indie Games Hub",
+        "homepage": "",
+        "releaseDate": "2024-12-10",
+        "genres": [
+          "Adventure",
+          "RPG",
+          "Simulation",
+          "Indie"
+        ],
+        "platforms": [
+          "PC"
+        ],
+        "developers": [
+          "AIHASTO"
+        ],
+        "publishers": [
+          "IndieArk",
+          "Shochiku"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Steam Achievements",
+          "Atmospheric",
+          "RPG",
+          "Story Rich",
+          "First-Person",
+          "2D",
+          "Horror",
+          "Action-Adventure",
+          "Cute",
+          "3D",
+          "Drama"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": 5,
+        "rating": 4.1,
+        "ratingScale": 5,
+        "votes": 144,
+        "poster": "https://media.rawg.io/media/games/151/1518595310e4bbef5139b98a4cb36a81.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:274764": {
+      "key": "game:274764",
+      "type": "game",
+      "id": "274764",
+      "title": "Dragon Age: The Veilguard",
+      "item": {
+        "type": "game",
+        "id": "274764",
+        "name": "Dragon Age: The Veilguard",
+        "date": "2024-10-31",
+        "popularity": 312,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-15T00:17:06.653Z",
+      "updatedAt": "2026-12-15T00:17:06.824Z",
+      "nextAttemptAt": "2026-12-15T01:17:06.824Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Source HTTP 429 (en.wikipedia.org)",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
