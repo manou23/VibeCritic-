@@ -1,27 +1,27 @@
 {
   "version": 1,
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T19:17:12.548Z",
+  "updatedAt": "2026-12-15T19:59:39.681Z",
   "providers": {
     "openai": {
-      "usedTokens": 0,
+      "usedTokens": 5985,
       "reservedTokens": 0,
-      "dailyRequests": 7
+      "dailyRequests": 8
     },
     "gemini": {
-      "usedTokens": 74956,
+      "usedTokens": 90239,
       "reservedTokens": 0,
-      "dailyRequests": 13
+      "dailyRequests": 14
     },
     "groq": {
-      "usedTokens": 20713,
+      "usedTokens": 25610,
       "reservedTokens": 0,
-      "dailyRequests": 4
+      "dailyRequests": 5
     },
     "openrouter": {
       "usedTokens": 11757,
       "reservedTokens": 0,
-      "dailyRequests": 3
+      "dailyRequests": 4
     }
   }
 }
