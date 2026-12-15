@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-15T10:16:03.130Z",
+  "updatedAt": "2026-12-15T13:16:19.270Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -13873,6 +13873,278 @@
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-call-of-duty-black-ops-6-983212/",
       "publishedAt": "2026-12-15T07:16:15.644Z",
       "resumeStatus": null
+    },
+    "series:289560": {
+      "key": "series:289560",
+      "type": "series",
+      "id": "289560",
+      "title": "CIA",
+      "item": {
+        "type": "series",
+        "id": "289560",
+        "name": "CIA",
+        "date": "2026-02-23",
+        "preview": false,
+        "popularity": 25.7517,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-15T13:16:10.414Z",
+      "updatedAt": "2026-12-15T13:16:10.741Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for CIA"
+    },
+    "series:312348": {
+      "key": "series:312348",
+      "type": "series",
+      "id": "312348",
+      "title": "Dr. Aarambhi",
+      "item": {
+        "type": "series",
+        "id": "312348",
+        "name": "Dr. Aarambhi",
+        "date": "2026-01-27",
+        "preview": false,
+        "popularity": 37.8341,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-15T13:16:12.393Z",
+      "updatedAt": "2026-12-15T13:16:12.954Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No verified official YouTube trailer found for Dr. Aarambhi"
+    },
+    "series:290211": {
+      "key": "series:290211",
+      "type": "series",
+      "id": "290211",
+      "title": "Florentina",
+      "item": {
+        "type": "series",
+        "id": "290211",
+        "name": "Florentina",
+        "date": "2026-01-05",
+        "preview": false,
+        "popularity": 40.4841,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-15T13:16:15.660Z",
+      "updatedAt": "2026-12-15T13:16:16.935Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Florentina",
+        "type": "series",
+        "collectedAt": "2026-12-15T13:16:16.934Z",
+        "sourceId": "series:290211",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/290211",
+        "overview": "Florentina: a charming woman with a lot to offer, but who has never really felt accepted. It doesn't help that she works in her mother's wellness and fitness empire - where a slim figure is always central - but does not meet the classic beauty ideals herself. Her life is turned upside down when her fiancé leaves her and she unexpectedly inherits a secret nightclub. But the latter turns out to be a gift from heaven. She makes new friends, she is surrounded by colorful outsiders who inspire her. She learns to love herself and a new world opens up for her. But can Florentina now also resist the expectations of her mother and the toxic family business? And will she ultimately find true love?",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/290211",
+            "extract": "Florentina: a charming woman with a lot to offer, but who has never really felt accepted. It doesn't help that she works in her mother's wellness and fitness empire - where a slim figure is always central - but does not meet the classic beauty ideals herself. Her life is turned upside down when her fiancé leaves her and she unexpectedly inherits a secret nightclub. But the latter turns out to be a gift from heaven. She makes new friends, she is surrounded by colorful outsiders who inspire her. She learns to love herself and a new world opens up for her. But can Florentina now also resist the expectations of her mother and the toxic family business? And will she ultimately find true love?",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Florentina",
+            "extract": "Florentina can refer to: Saint Florentina, Spanish saint Andreea Florentina Grigore, a Romanian artistic gymnast Florentina Bunea, Romanian statistician Florentina Holzinger (born 1986), Austrian choreographer, director and performance artist Florentina Marincu, Romanian track and field athlete Florentina Mosora, Romanian and Belgian biophysicist Florentina Nedelcu, Romanian female volleyball player Florentina Spânu, Romanian football player Mother Ascensión Nicol Goñi, also known as Florentina Nicol Goñi 321 Florentina, an asteroid Littera Florentina A Latin adjectival form for the city of Florence Malus florentina, a species of Malus (apple) Florentina, a fictional town in Sacred videogame. == See also == Florentin (disambiguation) Florentine (disambiguation)",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt38818557. External ratings: Internet Movie Database 5.7/10. Awards: N/A. Box office: . Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/290211",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: love triangle, loss of loved one, fitness, telenovela, plus size, queer club. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — NEWHOUSECINEMA",
+            "url": "https://www.youtube.com/watch?v=V804VrH9H_A",
+            "extract": "Verified public, embeddable promotional trailer: INDIEhype Film Festival - 'Florentina' Trailer (Official Selection)",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 111,
+          "candidatesFound": 1,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 1,
+            "httpErrors": 1,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 0,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "V804VrH9H_A",
+        "youtubeVideoTitle": "INDIEhype Film Festival - 'Florentina' Trailer (Official Selection)",
+        "youtubeChannel": "NEWHOUSECINEMA",
+        "homepage": "https://vtm.be/florentina",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "love triangle",
+          "loss of loved one",
+          "fitness",
+          "telenovela",
+          "plus size",
+          "queer club"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 290211,
+          "imdb_id": "tt38818557",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 472283,
+          "tvrage_id": null,
+          "wikidata_id": null,
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-01-05",
+        "genres": [
+          "Soap",
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Joke Emmers",
+          "Inge Paulussen",
+          "Britt Hellinx",
+          "Frederik Brom",
+          "Yannick Jozefzoon",
+          "Eva Kamanda",
+          "Stan Van Samang",
+          "Manou Kersting",
+          "Rob van der Auwera",
+          "Berthe Kilozo"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "De Mensen",
+          "Gardner & Domm"
+        ],
+        "networks": [
+          "VTM"
+        ],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": 2,
+        "episodes": 160,
+        "status": "Returning Series",
+        "originalLanguage": "nl",
+        "productionCountries": [
+          "Belgium"
+        ],
+        "rating": 10,
+        "ratingScale": 10,
+        "votes": 1,
+        "poster": "https://image.tmdb.org/t/p/w780/Anzvws0BEDp2XZbrGx8ixt5Ksmn.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/oWJ4PbiprS2rFeLqWo1FVgTnDdF.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "5.7/10"
+          }
+        ],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "series:298954": {
+      "key": "series:298954",
+      "type": "series",
+      "id": "298954",
+      "title": "Antigang",
+      "item": {
+        "type": "series",
+        "id": "298954",
+        "name": "Antigang",
+        "date": "2025-09-08",
+        "preview": false,
+        "popularity": 38.3015,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-15T13:16:18.189Z",
+      "updatedAt": "2026-12-15T13:16:18.380Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Antigang"
+    },
+    "series:233519": {
+      "key": "series:233519",
+      "type": "series",
+      "id": "233519",
+      "title": "Anything Goes",
+      "item": {
+        "type": "series",
+        "id": "233519",
+        "name": "Anything Goes",
+        "date": "2025-03-31",
+        "preview": false,
+        "popularity": 38.1047,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-15T13:16:19.138Z",
+      "updatedAt": "2026-12-15T13:16:19.270Z",
+      "nextAttemptAt": "2026-12-15T14:16:19.270Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Source HTTP 429 (en.wikipedia.org)",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
