@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { buildPrompt } from "./writer.mjs";
-import { validateEditorialCopy } from "./editorial-quality.mjs";
+import { validateArabicFirst, validateEditorialCopy } from "./editorial-quality.mjs";
 import { buildReviewSearchFeeds, hasIndependentReviewEvidence, isTrustedReviewUrl } from "./sources.mjs";
 
 // Offline editorial simulation: no API calls, provider calls, publishing, or writes to content.
@@ -21,7 +21,7 @@ const sampleCopy = {
     "تشير مراجعات مستقلة إلى جوانب محددة في طريقة تقديم العمل، مع اختلاف النقاد في وزن بعض العناصر؛ لذلك ننسب كل ملاحظة إلى مصدرها ولا نقدمها كإجماع شامل.",
     "## لمن يناسب؟",
     "يناسب محبي هذا النوع ممن يبحثون عن عمل بهذه السمات، بينما قد لا يلائم من يفضل إيقاعاً أسرع أو معالجة مختلفة للموضوع.",
-    "## هل يستحق وقتك؟",
+    "## خلاصة القراءة",
     "توصيتنا أن يضعه المهتمون بهذا النوع ضمن خياراتهم، مع قراءة نقاط الاختلاف النقدي قبل اتخاذ القرار النهائي."
   ].join("\n\n")
 };
@@ -41,6 +41,8 @@ for (const fixture of fixtures) {
   assert.ok(prompt.includes(fixture.title), fixture.title + ": title missing from prompt");
   assert.ok(prompt.includes("لا تدّع"), fixture.title + ": firsthand-experience safeguard missing");
   assert.ok(prompt.includes("هل يستحق"), fixture.title + ": reader-decision requirement missing");
+  assert.ok(prompt.includes("55%") && prompt.includes("العربية الفصحى"), fixture.title + ": Arabic-first language requirement missing");
+  assert.ok(prompt.includes("لا تضع داخل body قسمي"), fixture.title + ": duplicate verdict-section safeguard missing");
   assert.ok(prompt.includes("IGN") && prompt.includes("GameSpot"), fixture.title + ": independent sources missing");
 
   const feeds = buildReviewSearchFeeds(fixture.title, fixture.type);
@@ -48,6 +50,7 @@ for (const fixture of fixtures) {
   assert.ok(feeds.some(feed => feed.query.includes(fixture.expected)), fixture.title + ": type-specific search label missing");
   assert.equal(hasIndependentReviewEvidence(sources, 2), true, fixture.title + ": two-source evidence threshold failed");
   assert.equal(isTrustedReviewUrl(sources[0].url), true, fixture.title + ": trusted publisher validation failed");
+  validateArabicFirst(sampleCopy);
   validateEditorialCopy(sampleCopy);
 }
 

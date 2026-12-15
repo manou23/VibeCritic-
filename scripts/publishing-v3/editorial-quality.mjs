@@ -15,10 +15,38 @@ function normalizeParagraph(value) {
     .replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/\s+/g, " ");
 }
 
+export function validateArabicFirst(article, minimumRatio = 0.55) {
+  const body = String(article?.body || "");
+  const letters = body.match(/\p{L}/gu) || [];
+  const arabicLetters = body.match(/\p{Script=Arabic}/gu) || [];
+  const ratio = letters.length ? arabicLetters.length / letters.length : 0;
+  const issues = [];
+  if (ratio < minimumRatio) {
+    issues.push("Arabic-first requirement failed: Arabic letter ratio " + ratio.toFixed(3) + "; minimum " + minimumRatio);
+  }
+
+  const headings = [...body.matchAll(/^#{2,3}\s+(.+)$/gm)]
+    .map(match => normalizeParagraph(match[1]));
+  if (new Set(headings).size !== headings.length) {
+    issues.push("Article contains duplicate section headings");
+  }
+  const forbiddenHeadings = headings.filter(heading =>
+    /^(?:الحكم النهائي|هل يستحق وقتك)$/.test(heading)
+  );
+  if (forbiddenHeadings.length) {
+    issues.push("Final verdict and worth-your-time sections belong in structured article fields, not the body");
+  }
+
+  if (issues.length) throw new Error("Arabic-first validation failed: " + issues.join("; "));
+  return { arabicLetterRatio: ratio, headings: headings.length };
+}
+
 export function validateEditorialCopy(article) {
   const fields = ["headline", "summary", "verdict", "body"];
   const publicText = fields.map(key => String(article?.[key] || "")).join("\n\n");
   const issues = [];
+
+  validateArabicFirst(article);
 
   for (const pattern of INTERNAL_LEAKS) {
     const match = publicText.match(pattern);
