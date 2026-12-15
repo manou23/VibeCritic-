@@ -195,9 +195,18 @@ const result = await withRunLock(async () => {
       // put the same ambiguous work back into the queue for another costly
       // generation attempt; the next scheduled cycle will discover another.
       if (/^Editorial review rejected article\b/.test(message)) {
+        const rejectedKey = job.key;
         transition(job,"rejected",{lastError:message,article:null,evidence:null,sections:[],nextAttemptAt:null,resumeStatus:null});
         await saveState(state);
-        return {action:"candidate-rejected-editorial",newArticleCreated:false,key:job.key,reason:message};
+        // Keep the editorial threshold unchanged. Queue a different catalog identity
+        // so one rejected candidate does not end the publishing pipeline.
+        const alternative = await discoverCandidate(state);
+        if (alternative) {
+          const queued = enqueue(state,alternative).job;
+          await saveState(state);
+          return {action:"candidate-rejected-next-queued",newArticleCreated:false,key:rejectedKey,nextKey:queued.key,reason:message};
+        }
+        return {action:"candidate-rejected-no-alternative",newArticleCreated:false,key:rejectedKey,reason:message};
       }
       if (/Candidate release date is still in the future|Primary catalog description is too thin|Independent source is too thin|No exact independent encyclopedia match|Independent source title mismatch|At least two independent HTTPS source domains|No verified official YouTube trailer found|Publishing blocked: evidence supports neither|Publishing blocked: limited-evidence article is not publishable|Publishing blocked: preview requires|Publishing blocked: audience rating requires/.test(message)) {
         transition(job,"rejected",{lastError:message});
