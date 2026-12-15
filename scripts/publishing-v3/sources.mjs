@@ -215,8 +215,16 @@ export function matchesReviewIdentity(item,title,type,releaseDate = "") {
   const normalizedItem = normalizeWorkTitle(itemText);
   const exactTitleMatch = Boolean(normalizeWorkTitle(title)) && normalizedItem.includes(normalizeWorkTitle(title));
   const releaseYear = String(releaseDate || "").slice(0,4);
-  const shortTitleHasYear = titleTokens.length > 1 || !releaseYear ||
+  const titleHasReleaseYear = Boolean(releaseYear) &&
     new RegExp("(^|[^0-9])" + releaseYear + "([^0-9]|$)").test(itemText);
+  const publishedYear = String(item?.publishedAt || "").match(/(?:^|\\D)(20\\d{2})(?:\\D|$)/)?.[1] || "";
+  const publishedYearIsCompatible = Boolean(releaseYear && publishedYear) &&
+    Math.abs(Number(publishedYear) - Number(releaseYear)) <= 1;
+  // Short/franchise-like titles are ambiguous (e.g. Snow White). Require either
+  // the release year in the review headline/snippet or a publication date close
+  // to the catalog release year; never accept decade-old reviews by title alone.
+  const shortTitleHasYear = titleTokens.length > 2 || !releaseYear ||
+    titleHasReleaseYear || publishedYearIsCompatible;
   const mediumMismatch = type === "movie"
     ? /\b(tv series|television series|episode|season [0-9]|the walking dead)\b/i.test(itemText)
     : type === "series"
@@ -680,7 +688,8 @@ export function compactEvidenceForPrompt(evidence) {
     sourceId:evidence?.sourceId, sourceName:evidence?.sourceName, sourceUrl:evidence?.sourceUrl,
     overview:String(evidence?.overview || "").slice(0, 800),
     sources:retained.map(source => ({
-      name:source?.name, url:source?.url, kind:source?.kind,
+      name:source?.name, title:source?.title, publishedAt:source?.publishedAt,
+      url:source?.url, kind:source?.kind,
       extract:String(source?.extract || "").slice(0, sourceLimit(source))
     })),
     editorialReviewSources:evidence?.editorialReviewSources,
