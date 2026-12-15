@@ -197,7 +197,7 @@ const publishedTitleKeys = new Set(["title:bladerunner2099هلتستطيعالس
 assert.equal(hasPublishedIdentity({type:"series",id:"171802",name:"Blade Runner 2099"},publishedTitleKeys),true);
 assert.equal(hasPublishedIdentity({type:"series",id:"171803",name:"Dune"},new Set(["title:duneparttwo"])),false);
 assert.equal(hasPublishedIdentity({type:"series",id:"171803",name:"Blade Runner 2099: New Chapter"},new Set(["title:bladerunner2099"])),true);
-const body = ["## تحليل السرد والبناء\n\nيعرض IGN وGameSpot قراءتين نقديتين مستقلتين لهذا العمل. "+("تحليل نقدي مفصل يشرح البناء الفني والسردي ويوازن بين نقاط القوة والقيود في هذا القسم. ").repeat(45),"## قراءة العناصر الفنية\n\n"+("تفصيل نقدي يربط الخيارات الفنية بالأثر الدرامي ويشرح حدود الأدلة المتاحة للقارئ. ").repeat(45),"## الإيقاع والحكم النهائي\n\n"+("تقييم متوازن يوضح عناصر النجاح ومواطن القصور دون تكرار أو ادعاء تجربة مباشرة. ").repeat(45)].join("\n\n");
+const body = ["## تحليل السرد والبناء\n\nيعرض IGN وGameSpot قراءتين نقديتين مستقلتين لهذا العمل. "+("يشرح هذا التحليل البناء الفني والسردي، ويوازن بين نقاط القوة والقيود، ويربط كل ملاحظة بأثرها في تجربة الجمهور. ").repeat(45),"## قراءة العناصر الفنية\n\n"+("يتناول هذا القسم الخيارات الفنية ضمن سياقها، ويفصل بين ما تؤكده المراجعات وما لا تسمح الأدلة المتاحة بحسمه. ").repeat(45),"## الإيقاع والحكم النهائي\n\n"+("تقدم هذه القراءة تقييماً متوازناً يوضح عناصر النجاح ومواطن القصور، دون تكرار أو ادعاء تجربة مباشرة. ").repeat(45)].join("\n\n");
 const criticalSources = [
   {kind:"independent-review",name:"IGN",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
   {kind:"independent-review",name:"GameSpot",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(600)}
