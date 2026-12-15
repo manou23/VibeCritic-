@@ -231,7 +231,7 @@ const conciseReview = assemble({
 },conciseReviewEvidence);
 assert.ok(conciseReview.quality.words < 650);
 assert.equal(conciseReview.article.reviewMode,"review");
-assert.match(buildPrompt(conciseReviewEvidence),/لا يوجد عدد كلمات مستهدف/);
+assert.match(buildPrompt(conciseReviewEvidence),/اكتب مراجعة مكتملة ومتماسكة/);
 const targetedGameFeeds = buildReviewSearchFeeds("Dispatch","game");
 assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:ign.com")));
 assert.ok(targetedGameFeeds.some(feed=>feed.query.includes("site:gamespot.com")));
