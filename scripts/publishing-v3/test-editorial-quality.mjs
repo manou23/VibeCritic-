@@ -24,7 +24,7 @@ assert.throws(()=>validateArabicFirst({...valid,body:valid.body+"\n\n## الحك
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nملف الأدلة: مدخلات النموذج"}),/Internal research wording leaked/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nلا يمكن تأكيد ذلك. لا تثبت المعلومات هذا. لا يمكن الجزم."}),/Repeated uncertainty language/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\n"+valid.body.split("\n\n")[1]}),/Duplicate paragraph/);
-assert.throws(()=>validateEditorialCopy({...valid,headline:"عنوان",summary:"ملخص",verdict:"خلاصة",body:"نص عام بلا توصية أو جمهور محدد"}),/Arabic-first requirement failed/);
+assert.throws(()=>validateEditorialCopy({...valid,headline:"عنوان",summary:"ملخص",verdict:"خلاصة",body:"## وصف العمل\\n\\nيقدم هذا النص وصفاً عاماً للعمل وسياقه ومعلومات الإنتاج المتاحة دون تفاصيل إضافية."}),/does not clearly help the reader decide/);
 const meta=buildMetaDescription("هذه جملة وصفية طويلة جداً ".repeat(20),160);
 assert.ok(meta.length<=160);
 assert.ok(meta.endsWith("…"));
