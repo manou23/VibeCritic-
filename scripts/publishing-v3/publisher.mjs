@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { randomUUID } from "node:crypto";
 import { validateArticle } from "./core.mjs";
+import { validateArabicFirst } from "./editorial-quality.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating } from "./writer.mjs";
 const quote = value => JSON.stringify(String(value ?? ""));
 export function makeHook(article) {
@@ -20,6 +21,7 @@ export function renderMarkdown(article) {
   const isAudience = reviewMode === "audience";
   const hasScore = reviewMode === "review";
   validateArticle(article, reviewMode !== "review" ? { minWords:650, minCharacters:3200 } : { minWords:0, minCharacters:0 });
+  validateArabicFirst(article);
   if (!/^[A-Za-z0-9_-]{11}$/.test(article.youtubeVideoId || "")) throw new Error("V3 article requires a verified YouTube video ID");
   const list = values => (values||[]).map(x=>"  - "+quote(x)).join("\n") || " []";
   const finalVerdict = hasScore
