@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
-import { validateEditorialCopy, buildMetaDescription } from "./editorial-quality.mjs";
+import { validateArabicFirst, validateEditorialCopy, buildMetaDescription } from "./editorial-quality.mjs";
 
 const valid = {
   headline:"هل يستحق هذا الفيلم المشاهدة؟",
-  summary:"قراءة تحريرية تجمع معلومات الإنتاج والاستقبال النقدي وتوضح الجمهور الذي قد يستمتع بهذا العمل.",
-  verdict:"يستحق المشاهدة لمحبي الدراما ذات الإيقاع الهادئ، بينما قد لا يناسب من يبحث عن أحداث سريعة. التوصية مبنية على مراجعات نقدية منشورة وليست تجربة مشاهدة شخصية.",
+  summary:"تقدم هذه القراءة صورة تحريرية واضحة عن الفيلم وسياقه وما يميزه وفق المعلومات المنشورة ومراجعات النقاد المستقلة.",
+  verdict:"نوصي به لمن يهتم بهذا النوع ويبحث عن تجربة مناسبة لذوقه، وقد لا يكون الخيار الأفضل لمن يفضل إيقاعاً أسرع. الحكم مبني على مراجعات منشورة وليس تجربة مشاهدة شخصية.",
   body:[
     "## ما الذي يقدمه العمل؟",
     "يعرض العمل حكاية درامية تتقدم عبر شخصيات متباينة، وتمنح المراجعات المنشورة صورة أوضح عن أسلوب السرد والموضوعات التي يناقشها.",
@@ -12,15 +12,19 @@ const valid = {
     "تتفق مراجعتا الناشرين على قوة أداء الشخصيات، لكنهما تختلفان في تقدير الإيقاع؛ وهذا الاختلاف مهم لمن يفضل إيقاعاً سريعاً.",
     "## لمن يناسب؟",
     "يناسب محبي الدراما الهادئة، ومن يهتم بالشخصيات أكثر من الحركة. أما من يريد حبكة سريعة فقد لا يكون خياره الأول.",
-    "## هل يستحق وقتك؟",
+    "## خلاصة القراءة",
     "توصيتنا أن تمنحه فرصة إذا كان هذا النوع قريباً من ذوقك، مع الانتباه إلى أن بطء الإيقاع قد لا يناسب الجميع."
   ].join("\n\n")
 };
 assert.equal(validateEditorialCopy(valid).uncertaintyCount,0);
+assert.ok(validateArabicFirst({...valid,body:valid.body+"\n\nيتناول الفيلم The Man with the Bag شخصية سانتا."}).arabicLetterRatio >= 0.55);
+assert.throws(()=>validateArabicFirst({...valid,body:"The film follows a group of characters through a Christmas heist. The pacing is slow and the jokes rarely work."}),/Arabic-first requirement failed/);
+assert.throws(()=>validateArabicFirst({...valid,body:valid.body+"\n\n## ما الذي يقدمه العمل؟\n\nفقرة إضافية عن العمل."}),/duplicate section headings/);
+assert.throws(()=>validateArabicFirst({...valid,body:valid.body+"\n\n## الحكم النهائي\n\nخلاصة مكررة."}),/belong in structured article fields/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nملف الأدلة: مدخلات النموذج"}),/Internal research wording leaked/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nلا يمكن تأكيد ذلك. لا تثبت المعلومات هذا. لا يمكن الجزم."}),/Repeated uncertainty language/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\n"+valid.body.split("\n\n")[1]}),/Duplicate paragraph/);
-assert.throws(()=>validateEditorialCopy({...valid,headline:"عنوان",summary:"ملخص",verdict:"خلاصة",body:"نص عام بلا توصية أو جمهور محدد"}),/does not clearly help the reader decide/);
+assert.throws(()=>validateEditorialCopy({...valid,headline:"عنوان",summary:"ملخص",verdict:"خلاصة",body:"نص عام بلا توصية أو جمهور محدد"}),/Arabic-first requirement failed/);
 const meta=buildMetaDescription("هذه جملة وصفية طويلة جداً ".repeat(20),160);
 assert.ok(meta.length<=160);
 assert.ok(meta.endsWith("…"));
