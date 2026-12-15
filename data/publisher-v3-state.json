@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-14T22:45:08.130Z",
+  "updatedAt": "2026-12-15T00:06:17.557Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -13615,267 +13615,17 @@
         "popularity": 34.2452,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-12-14T22:43:50.516Z",
-      "updatedAt": "2026-12-14T22:45:08.130Z",
-      "nextAttemptAt": "2026-12-14T23:45:08.130Z",
-      "evidence": {
-        "title": "Snow White",
-        "type": "movie",
-        "collectedAt": "2026-12-14T22:43:58.498Z",
-        "sourceId": "movie:447273",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/447273",
-        "overview": "Following the benevolent King's disappearance, the Evil Queen dominated the once fair land with a cruel streak. Princess Snow White flees the castle when the Queen, in her jealousy over Snow White's inner beauty, tries to kill her. Deep into the dark woods, she stumbles upon seven magical dwarves and a young bandit named Jonathan. Together, they strive to survive the Queen's relentless pursuit and aspire to take back the kingdom.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/447273",
-            "extract": "Following the benevolent King's disappearance, the Evil Queen dominated the once fair land with a cruel streak. Princess Snow White flees the castle when the Queen, in her jealousy over Snow White's inner beauty, tries to kill her. Deep into the dark woods, she stumbles upon seven magical dwarves and a young bandit named Jonathan. Together, they strive to survive the Queen's relentless pursuit and aspire to take back the kingdom.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Snow_White",
-            "extract": "\"Snow White\" is a German fairy tale, first written down in the early 19th century. The Brothers Grimm published it in 1812 in the first edition of their collection Grimms' Fairy Tales, numbered as Tale 53. The original title was Sneewittchen, which is a partial translation from Low German. The modern spelling is Schneewittchen. The Grimms completed their final revision of the story in 1854, which can be found in the 1857 version of Grimms' Fairy Tales. The story was first published in English in 1823 under the title \"Snow-Drop\", which was also used in other early translations. Occasionally, the title \"Little Snow-White\" was also used. The fairy tale features elements such as the magic mirror, the poisoned apple, the glass coffin, and the characters of the Evil Queen and the seven Dwarfs. The seven dwarfs were first given individual names in the 1912 Broadway play Snow White and the Seven Dwarfs and then given different names in Walt Disney's 1937 film Snow White and the Seven Dwarfs. The Grimm story, which is commonly referred to as \"Snow White\", should not be confused with the story of \"Snow-White and Rose-Red\" (in German \"Schneeweißchen und Rosenrot\"), another fairy tale collected...",
-            "receptionExtract": "",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Official website — movies.disney.com",
-            "url": "https://movies.disney.com/snow-white-2025",
-            "extract": "“Disney’s Snow White” is a live-action musical reimagining of the classic 1937 film. The magical music adventure journeys back to... “Disney’s Snow White” is a live-action musical reimagining of the classic 1937 film. The magical music adventure journeys back to the timeless story with beloved characters Bashful, Doc, Dopey, Grumpy, Happy, Sleepy, and Sneezy. “Disney’s Snow White” is directed by Marc Webb, written by Erin Cressida Wilson, and produced by Marc Platt, p.g.a., and Jared LeBoff, p.g.a., with Callum McDougall serving as executive producer, and features all-new original songs from Benj Pasek and Justin Paul.",
-            "kind": "official"
-          },
-          {
-            "name": "OMDb",
-            "url": "https://www.omdbapi.com/",
-            "extract": "IMDb ID: tt6208148. External ratings: Internet Movie Database 2.2/10; Metacritic 50/100. Awards: 2 wins & 9 nominations total. Box office: $87,203,963. Content rating: PG",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "TMDB supplemental metadata",
-            "url": "https://www.themoviedb.org/movie/447273",
-            "extract": "Tagline: The classic tale comes to life.. Budget: 271600000. Revenue: 205679463. Keywords: princess, dwarf, fairy tale, poison, musical, remake, apple, based on movie, evil queen, based on fairy tale, live action remake, fantasy, romantic fantasy. Watch providers (US): Disney Plus, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "IndieWire",
-            "title": "Review & Round-Up: ‘Snow White and The Huntsman’ Wants To Be Everything It’s Not - IndieWire",
-            "url": "https://www.indiewire.com/criticism/culture/review-round-up-snow-white-and-the-huntsman-wants-to-be-everything-its-not-181355/",
-            "extract": "By providing your information, you agree to our Terms of Use and our Privacy Policy . We use vendors that may also process your information to help provide our services. This site is protected by reCAPTCHA Enterprise and the Google Privacy Policy and Terms of Service apply. Universal was brave choosing first-time feature director Rupert Sanders for “ Snow White and the Huntsman ,” and the result is a muddled riff that wants to be “Lord of the Rings,” “Braveheart,” Robin Hood,” “Willow” and “Alice in Wonderland” all at once. They beat the fairytale-revival ‪piñata‬ and this is what came out. With Charlize Theron as the evil queen and Kristen Stewart as Snow White, we hoped for something gritty (within the confines of a PG-13 studio film) that would help empower its tween and teen girl demographic, taking the fairy tale in a feminist direction. Basing an entire movie around the idea that Stewart is more beautiful and charismatic than Theron is problematic, and isn’t believable for a second. Stewart was woefully miscast and given an unfairly heavy load to carry; the talent she has won’t be highlighted in roles like this (or as Bella Swan in “Twilight”) which continue to bury the spark we saw in 2007’s “Into The Wild.” Were Theron’s Ravenna written with the depth it hints at in the beginning, audiences would likely find themselves rooting for her in the end over the lackluster Snow White, who is forced into saccharine CGI-settings with nothing to do but add some eye sparkle and would-be epic battle sequences that only highlight the narrative’s failure to make her a believable leader to “end the darkness.” Related Stories ‘Bunker’ Review: A Tech Billionaire Asks Javier Bardem to Build a Doomsday Ark in Florian Zeller’s Heavy-Handed Social Thriller ‘Ink’ Review: Danny Boyle’s Rupert Murdoch Pressure Cooker Is a Journalism Thriller Tabloid-Ready for Our Political Apocalypse This is not a feminist take on Snow White, no matter how badly it wants to be. It tells us beauty is power, and then never successfully subverts that message because Stewart’s Snow White is a stand-in for a heroine who could actually prove otherwise. A feminist retelling requires more than a girl riding a horse with pants and a sword and ending up with a crown on her head — here these token images read as the consolation prize for an audience that is assumed to be stupid. Chris Hemsworth as the Huntsman manages to bring what little soul there is ton the proceedings and the Seven Dwarfs provide a dash of diverting comic relief. The cast does what they can given the cut-and-paste script and beautiful but overly stylized settings, but “Snow White and the Huntsman” is still a rotten apple. THR : “This is a film of moments, of arresting visuals, marked seriousness, sometimes surprising imagination and with nothing on its mind, really, except to provide the conventional reassurance of installing a rightful royal on the throne. It’s also a film in which you can’t help but behold and compare the contrasting beauty of two of the most exceptional-looking women on the screen today, Stewart and Theron.” EW : “It’s also a world-class illustration of how, in the age of the global blockbuster, the lust for demographics — for coralling the largest possible audience — can determine aesthetics. The movie works so hard to transform a quintessential girl story into a girl-and-guy story that it’s like three movies in one. Theron, knowingly over-the-top, acts in a viciously charged and entertaining style…By the end, she’s supposed to be playing Snow White as Joan of Arc meets Braveheart meets Katniss Everdeen, and she’s less than authentic on all fronts.” Roger Ebert : “‘Snow White and the Huntsman’ reinvents the legendary story in a film of astonishing beauty and imagination. It’s the last thing you would expect from a picture with this title. It falters in its storytelling, because Snow White must be entirely good, the Queen must be entirely bad, and there’s no room for nuance. The end is therefore predetermined. But, oh, what a ride…There is a great film here somewhere, perhaps one that allowed greater complexity for the characters. But considering that I walked in expecting no complexity at all, let alone the visual wonderments, ‘Snow White and the Huntsman’ is a considerable experience.” Salon : “A lot of things go wrong in ‘Snow White and the Huntsman,’ so many that it’s surprising the film feels as exhilarating and entertaining as it finally does. The problems start with the central premise and the leading actress, but there are also the wobbly CGI effects, uncertain character arcs and unresolved subplots, not to mention the regional British Isles accents, which may be tough for American viewers to follow,..[Stewart] badly needs to get out of the business of playing storybook virginal princess types,..this Snow White — who is sometimes Bilbo Baggins (and sometimes his Ring), sometimes Luke Skywalker, sometimes Joan of Arc and sometimes Henry V — calls for both broad hambone instincts and a natural aristocratic bearing. Stewart possesses neither, looking and acting rather too much like a standoffish American girl faking a posh accent.” Boston Globe : “Charlize Theron gives a performance that fuses astonishing costumes (from multi-Oscar winner Colleen Atwood), alarming special effects, and overacting of a degree rarely seen these days. Theron can be an actress of wit and even subtlety, but it’s hard to bring nuance to a role that requires you to bellow ‘YOU CANNOT DEFEAT ME!’ a few scenes after emerging from an oil slick covered in crows,..After a while, you just sit back and let the thing wash over you, marveling and giggling as necessary,..[Sanders] has talent, conviction, and a knack for the arresting image; what he doesn’t have yet is any sense of how to craft a seamless two-hour narrative.” Miami Herald : “[Stewart] has a bum rap of being inexpressive and moribund as Bella in the Twilight movies. But at least she’s physically suited for that role. In Snow White and the Huntsman, this talented but woefully miscast actress is expected to rally an entire army of soldiers, even though she usually looks like she forgot the combination to her locker.” AV Club : “The greatest innovation Snow White And The Huntsman brings to its ‘dark retelling’ of the Snow White fairy tale is suggesting that its evil-queen antagonist (played by Charlize Theron) has a name, a past, and a purpose. And its biggest letdown comes when it abandons that idea entirely in order to turn her into yet another generic baddie, an impersonal wall of CGI special effects and grimaces for Snow White (Kristen Stewart) to throw herself against,..Huntsman feints at being the Snow White retelling no one has ever seen before, but ultimately becomes the ‘been there, done that’ of fairy-tale filmmaking.” Seattle Times : “In any reasonable Snow-White-vs.-the-Evil-Queen matchup, Kristen Stewart wouldn’t stand a chance against Charlize Theron. I mean, really. There’s Theron as the Queen, smiling in a way that would put frost on tomatoes, standing there with her regal bearing and fabulous feather-bedecked outfits and slightly contemptuous gaze (conveying “I might kill you, but I might be too bored. Let me decide”). And then there’s, well, Bella Swan in a corset. It’s not a fair fight, and I suspect the makers of ‘Snow White and the Huntsman’ know it, but apparently you can’t mess with the endings of fairy tales,..[It] left me wishing that Queen Ravenna would head off on a motorcycle with Lisbeth Salander and raise some hell — now that would be a movie. ThePlaylist : “When discussing how powerful males use women and then cast them aside when they reach a certain age, [Ravenna] might as well be describing Hollywood’s hiring process,..[It] is often a visually gorgeous movie, at times genuinely jaw-dropping, but the rest of the film is totally drab,..It’s a movie made for children that is often shockingly dark and violent, but at the same time probably too frivolous for adults.” Slant : “Much detail is lavished on the medieval setting, a mud-and-shit-everywhere nightmare that could have easily been imagined by the makers of Game of Thrones..is it destiny that truly empowers the girl or narrative convenience and expediency?…As feminist fantasy, the film is non-committal, and as a reimagining of the fairy tale, it’s at best expensive-looking without seeming wantonly so.” Variety : “Handsome but hollow,..The cast does what it can — especially Theron, whose frequent fits add ‘drama’ and ‘raging’ to her regal title — but can’t overcome a degree of flatness to the middle section or lack of consistent excitement at the end. Nor does Hemsworth’s roguish charm come across as effortlessly as it did in ‘Thor’…The movie and its villain share a common bond: Conjuring a touch of magic is one thing, but sustaining great helpings of it is something else entirely.”",
-            "publishedAt": "Thu, 31 May 2012 07:00:00 GMT",
-            "discoveryProvider": "Google News — indiewire.com",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Empire",
-            "title": "Snow White And The Huntsman Review - Empire",
-            "url": "https://www.empireonline.com/movies/reviews/snow-white-huntsman-review/",
-            "extract": "Once upon a time isn’t enough. Once, it would seem, restricts your potential audience far, far too much. Teen girls weaned on Twilight are valuable, but if you only tell Snow’s (Kristen Stewart) story, how will you draw in their boyfriends and brothers? Make sure ‘Prince Charming’ (actually Sam Claflin’s mini-duke William) is handy with a bow, and get Thor (Chris Hemsworth) to trade his hammer for a whopping great chopper. But what about the older female audience? Throw some weight (and a little sympathy) into the story of the wrinkle-dreading Evil Queen (Charlize Theron). And their husbands? Recast the dwarves as pugnacious inebriates you’d more expect to find slumped in Paddy Power than cheerfully toiling down a diamond mine. While eye-catching, and impressively (Middle-)earthy, this latest take on the Grimm fairy tale, closely following Tarsem Singh’s daffy, candy-caned Mirror Mirror, doesn’t so much aim high as aim broad, and it is at the cost of good, old-fashioned storytelling. Snow White & The Huntsman lacks strength of perspective and suffers an excess of superfluous characters. There’s a clue in the fact that this is the take with eight dwarves. The juggling of too many characters is a blockbuster weakness typically indulged in sequels, but this gets straight to it. Few earn their right to be here, as they did, say, in Avengers Assemble. The dwarves are so underwritten, it’s hard to make a case for even their presence in this version of Grimms’ tale, given Hemsworth’s moody, grimy and needlessly Scottish-accented Huntsman already has their job, with added rugged sexiness, too. Although that doesn’t mean you won’t wish for more dwarf action. Smart casting compensates, and it is a pleasure to see the likes of Ian McShane, Nick Frost, Toby Jones and Ray Winstone playing Terry Gilliam’s Time Bandits playing the ‘seven’ dwarves. Unsurprisingly, they supply the majority of lighter moments. “We’re promised gold and what do we get? Poo!” whines Frost’s big-lugged Nion as the crew wade through a sewer. “Wurgh! That looks like one of mine!” grunts Winstone’s Gort from under his bleached Mr. T hairdo. You get the idea. Another casting coup is Theron as Ravenna. Like an icy Hitchcock blonde seeking widespread payback for all the indignities once inflicted upon her, Theron makes the Queen a force of coiled, cold fury with an enforced, almost reptilian economy of movement. This is convincing body language for a woman who knows she is long past her best-before date. Even her vocal register feels a little too old, a little too low, a little too slowed. It’s absorbingly creepy, right down to the insinuation that all this ‘Man In The Mirror’ business, with its showy, flowy VFX, is just a fabrication of her own parchment-fragile mind. It’s a shame we can’t lavish such praise on her pure-hearted nemesis. Not that Kristen Stewart is inherently bad as Snow. Just that she needs to be directed away from all those little tics which five-or-six bouts of Bella have ingrained in her. Stewart won’t stop doing that thing where she looks like she’s just tasted something unpleasant then smiles like it hurts a little bit. It’s as if Snow White spends the whole movie having just taken a bite of that poisoned apple. It’s perhaps one symptom of the fact that this ambitious picture is carried in on the shoulders of a first-timer, Rupert Sanders. Yet his commercials background revealed a budding visual style which blooms impressively in this vast landscape. Gilliam, Guillermo Del Toro and, especially, that other one-time ad wunderkind, Ridley Scott, are evident inspirations. (Sanders even stages his climactic beach battle just an hour’s drive north of the extremely similar one in Scott’s Robin Hood.) There are deft touches, though. Snow White’s flight into the hate-blackened Dark Forest stands out, with the fugitive princess inhaling fungal spores and suffering the bad trip of a lifetime. The forest floor becomes a carpet of dead songbirds, shadowy forms lurch from the gloam, a bat-winged demon screeches down from the malformed canopy. Later, in one virtuoso flourish, we see a depleted Ravenna flailing on the ground having just metamorphosed back into human form from that of a flock of crows, her black-feathered mantle and cloak now a glistening oil slick, her avian offcuts flailing desperately like seabirds in an Exxon death-bath. So, for all its flaws, this remains a promising debut. We would like to see what Sanders can do next. Although, judging by all that dangling sequel bait, it will likely be Snow White & The Huntsman II. Because, clearly, Once Upon A Time is never enough.",
-            "publishedAt": "Sun, 27 Mar 2011 07:00:00 GMT",
-            "discoveryProvider": "Google News — empireonline.com",
-            "kind": "independent-review"
-          },
-          {
-            "name": "The Guardian",
-            "title": "Snow White by Keith Austin - review - The Guardian",
-            "url": "https://www.theguardian.com/childrens-books-site/2014/aug/21/review-keith-austin-snow-white",
-            "extract": "Snow White is an engrossing horror fantasy about 13 year old John Creed, and how his life is turned upside down, when he is tasked to save himself and his kindred from one murderous villain, the white wolf. Beginning with a dream about this ferocious animal, John's nightmare soon turns to reality. Is there a reason for the white wolf's brutal and savage behaviour, or is she attacking everyone viciously just for the fun of it? With the clock ticking fast will John, accompanied by Fyre King, a mysterious white-haired albino female, with an extraordinary family history, manage to capture the white wolf and put an end to its blood thirsty reign. Or will they be left with little choice but to surrender and accept defeat? I would have never described myself as a fan of horror fiction before picking up this book, but I have been converted. Austin's vivid and descriptive narrative sends the reader tumbling into a world of heroes, villains and blood-curdling horror. I was hooked from the first page through to the very last. Snow White is one book you won't ever regret picking up, and despite Austin's use of sophisticated language, this is a must read for both older readers of the horror or fantasy genre, or for those who just simply love to read a variety of fiction. Fans of Austin's Grymm will particularly enjoy his second horror novel. Just make sure the lights are turned on and the windows and doors are firmly locked! Want to tell the world about a book you've read? Join the site and send us your review!",
-            "publishedAt": "Thu, 21 Aug 2014 07:00:00 GMT",
-            "discoveryProvider": "Google News — theguardian.com",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Vulture",
-            "title": "Movie Review: Snow White and the Huntsman Is a Grim Fairy Tale - Vulture",
-            "url": "https://www.vulture.com/2012/05/movie-review-snow-white-and-the-huntsman.html",
-            "extract": "When a friend’s little daughter became upset recently watching the beauteous Butter­cup in the fun 1987 mock fairy tale The Princess Bride do little to help the hero slay the Rodent of Unusual Size, I realized we’d crossed a bridge: Damsels in distress can no longer be rescued by handsome men, at least until they’ve proved they can rescue themselves. Snow White and the Huntsman , the latest adaptation of one of the Brothers Grimm’s most beloved fairy tales, is not your father’s Snow White — and, more to the point, not your Uncle Walt’s. Nightmarishly brutal, set against wintry landscapes and medieval battlements, and rife with hopeless, starving peasants, it’s practically a full-bore horror picture, reminiscent of Game of Thrones , Joan of Arc, and Countess Dracula — the one where the title character, inspired by Elizabeth Bathory, stays youthful by bathing in the blood of young women. It’s also strongly influenced by a lot of smart, feminist thinking about why Snow White has so much staying power — and why the story is better when it’s the heroine who slays the monstrous matriarch. The theme is spelled out in the opening scenes, in which Queen Ravenna (Charlize Theron) slaughters her newest king in bed while hissing that for women, who have been historically subjugated, “beauty is power.” Everything Ravenna has depends on her looks, and the ultimate judgment is delivered in the male voice of a golden-molten mirror that takes near-human form. In the first Grimm version, the Queen was Snow White’s mother, rather than her stepmother — the brothers altered it when they realized it was too close to the bone for their audience. But the hatred here is still primal. Ravenna’s jealousy of Snow White (Kristen Stewart) isn’t presented as mere vanity. She wants literally to devour the girl’s heart, the corollary to putting an infant to the breast in the mind of a mother perverted by the world of men. Nature itself is sucked dry by the Queen’s thirst for beauty. Kristen Stewart is not an obvious choice for Snow White, given her habitual expression of discomfort while striking conventional feminine poses — both in movies and on red carpets. That’s why, of course, she’s right for this Snow White, imprisoned in a tower during puberty and with no regard for her looks: She has integrity, inner beauty. “How do I inspire? How do I lead men?” she asks the Huntsman (Chris Hemsworth), a grief-stricken drunk who teaches Snow White how to stab her opponents by using the weight of their onrushing bodies against them. She’s not a barrel of laughs, but then, unlike recent fractured fairy tales such as Tangled and the campy Mirror Mirror, Snow White and the Huntsman doesn’t have a single (intentional) laugh. The language is high-flown, the cast unsmiling. It’s a shock when the dwarves (there are eight and they don’t sing) debate killing Snow and the Huntsman (“Skewer him, leave her to rot!”), and a bigger shock when we recognize some of their faces: “What the hell, it’s Ian ­McShane, Ray Winstone, Eddie Marsan, Toby Jones, Nick Frost, and Bob Hoskins, on little bodies! How’d they do that?!” Director Rupert Sanders comes from the world of commercials and Xbox games: He’s good with images and not good at all at making them flow together, which means lots of choppy swordplay and tacky slow motion. But the movie’s revisionist tone is startlingly enough to carry you along. The goddessy Theron is a thrilling sight in designer Colleen Atwood’s raven cloak. The actress has no middle register, either declaiming mightily (in close-up) or turning quiet and desolate as wrinkles spread over her face — as they’re apt to do before her next infusion of youth. Stewart’s Snow knows Ravenna is more to be pitied than skewered. Maybe for that reason she’s the first Snow White not to end up in a clinch with her prince, happily indifferent to the verdicts of men or mirrors. You can almost hear her future mother-in-law: “She doesn’t cook, she doesn’t clean …”",
-            "publishedAt": "Fri, 01 Jun 2012 07:00:00 GMT",
-            "discoveryProvider": "Google News — vulture.com",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Collider",
-            "title": "SNOW WHITE AND THE HUNTSMAN Blu-ray Review - Collider",
-            "url": "https://collider.com/snow-white-and-the-huntsman-blu-ray-review/",
-            "extract": "Snow White and the Huntsman is part – and in some ways a culmination - of the worst instincts of big budgets Hollywood fantasies. It tries to combine the appeal of the Lord of the Rings films with a known property, Campbellian archetypes and a more dark and serious take on fantasy material. It’s garbage, easily one of the worst films of 2012. Kristen Stewart , Chris Hemsworth and Charlize Theron lead the cast in this botched adaptation of the children’s classic. Our review of the film on Blu-ray follows after the jump. The film opens by explaining how the evil queen came to power. Snow White’s mom died and so her father goes to battle and finds a pretty lady named Ravenna (Theron) who he weds. She’s a witch, so she kills him on their wedding night and takes over the kingdom, and locks up Snow White for her childhood. Cut to a decade later and Snow White (Stewart) is a lady. Ravenna talks to her mirror and is told that Snow is the only thing standing in her way in the future, but just then Miss White escapes and goes into the black forrest. The queen has no powers there, so she hires a Huntsman (Hemsworth) to go after Ms. White. Eventually they meet the dwarves (which include Ray Winstone , Ian McShane , Toby Jones , Bob Hoskins and Nick Frost ), but here it’s all about destiny, so Snow is the chosen one who can lead her people into battle against the queen and the only one who can win. Director Rupert Sanders seems to have drawn inspiration from the last twelve years of Ridley Scott films (I can’t believe they have a hand drifting across wheat in the film) but at the end of the day it has none of the poetry (bad though it may be) of Scott’s Legend . That was a storybook come to life, this has no fantasy in its fantasy. Yes, there are mythical creatures, but they all have the sheen of CGI and no poetry. Stewart is her usual glum self, but it’s not her fault. Ultimately, who is this for, and who wants this? I like my fantasy films to be fun and playful and maybe even a little winking, or straightforward as it’s about very simple ideas. The good and evil of those stories are black and white, and it’s that way here too, but treating this as a serious tale then points out the fact that there’s nothing going on beneath the surface except Star Wars dressed up in Snow White’s clothing. Hemsworth’s character is clearly modeled on Han Solo, but then also the major story beats from the original tale. So yes, Snow White bites an apple and goes into a coma. It all leads to a lot of empty spectacle. Removed from the rules of fantasy, you’re left wondering about the Queen’s rule, and her twenty lifetimes and what she really wants, and by blowing out the story and trying to give character motivations, it points out that the queen is just evil. And that would be fine if the film embraced that, but it refuses to. This is garbage, because it’s too serious to fun for children, and the seriousness works against what makes the story appealing in the first place. Just bad. Universal’s Blu-ray comes with the film on Blu-ray, DVD and with a digital copy. The film is presented in widescreen (2.35:1) and in DTS 7.1 HD Master Audio in both the theatrical cut (127 min.) and the extended version (132 min.). the film comes with a commentary by director Rupert Sanders , visual Effects Supervisor Cedric Nicolas-Troyan and co-editor Neil Smith , and there’s a U-control with has EPK interview intercut with the film. There are also a number of featurettes: “A New Legend is Born” (21 min.) and ‘Reinventing the Fairytale” (6 min.) walks through the making of the film. “Citizens of the Kingdom” offers four featurettes that give focus to Snow White (6 min.) the Queen (6 min.) The Huntsman (5 min.) and the Dwarves (7 min.). It’s followed by “The Magic of Snow White and the Huntsman” (13 min.) which goes into the effects, and then “Around the Kingdom” Which offer a 360 degree look at the kingdom set as an interactive feature with commentary from the director.",
-            "publishedAt": "Tue, 09 Oct 2012 07:00:00 GMT",
-            "discoveryProvider": "Google News — collider.com",
-            "kind": "independent-review"
-          },
-          {
-            "name": "BBC",
-            "title": "Snow White film is both 'bad' and 'captivating' say critics - BBC",
-            "url": "https://www.bbc.com/news/articles/cn0jvdg1y82o",
-            "extract": "British film critics have mostly panned Disney's live-action remake of Snow White, while US reviewers have been somewhat more positive. Chief film critic for The Times , Kevin Maher, said: \"Believe the anti-hype, it's that bad\", although Hollywood Reporter's David Rooney called the film \"mostly captivating\". Its release has faced several issues throughout its production , from alleged disagreements between cast members, to debates over representation of the seven dwarfs, and the casting of Rachel Zegler in the lead role. Reviews aggregator Rotten Tomatoes gave the film, which will be released globally on Friday, an initial critics' score of just 47%. US reviewer Rooney describes director Marc Webb's work a \"vibrant retelling\" with a \"smart script\" from Erin Cressida Wilson. The debate around the dwarves began in 2022, when Game of Thrones star Peter Dinklage, who has has a form of dwarfism called achondroplasia, described the decision to retell the story of \"seven dwarfs living in a cave\" as \"backward\". Disney used computer-generated characters in the remake to \"avoid reinforcing stereotypes from the original animated film\", but some other actors with dwarfism were concerned this decision would prevent them from getting work in the future. Rooney said: \"Although the talented voice cast gives the characters humour and distinctive personalities, their CGI renderings are a bit creepy, and less photorealistic than many of the cute woodland creatures that flock around Snow White.\" Pete Hammond wrote in Deadline that the film is \"just fine\", adding: \"It manages to make a thoroughly decent reboot from a genuine, never-out-of-circulation classic and make it fresh and relevant again for contemporary audiences.\" He added the musical film has \"dazzling dance numbers\" while the title character of Snow White \"is played to perfection by Rachel Zegler\". Variety's Owen Gleiberman called the film \"one of the better live-action adaptations of a Disney animated feature\". He felt that the CGI dwarfs \"bring the movie to life\", adding they have \"catchy personalities and comically expressive mottled-clay faces\". Gleiberman concluded the film is \"lighter, more frolicsome, less lead-footed than such clomping live-action Disney remakes as Alice in Wonderland and Beauty and the Beast\". Robbie Collin from The Telegraph gave the film a respectable three stars. \"Once Zegler scuttles off to the forest, where she teams up with two chirpy septets – the digitised dwarfs and a zany gaggle of bandits, who may have been dwarf replacements in an early draft – it really picks up,\" he said. He also described the performances of the songs Heigh-Ho and Whistle While You Work as \"stylishly choreographed and rousingly performed\". Most British publications haven't been so complimentary about the film, with the Daily Mail's Brian Viner giving the film two stars. \"Snow White the movie has its charms, and dozens of cute CGI forest animals, but on the whole it is a painfully muddle-headed affair,\" he says. He says Zegler \"has oodles of talent\" but \"Webb's film only intermittently allows her to sparkle\". Disney's decision to cast Zegler , a Latina actress, as a character deemed to have skin \"as white as snow\" prompted some controversy - it was part of a drive by Disney to cast a more diverse range of actors to play updated versions of some classic characters. Zegler also made headlines after she made critical comments about the original animated film. \"The original cartoon came out in 1937, and very evidently so,\" Zegler said in 2022. \"There's a big focus [in the original] on her love story with a guy who literally stalks her. Weird! So we didn't do that this time.\" Zegler also said the original film was \"extremely dated when it comes to the ideas of women being in roles of power\", adding: \"People are making these jokes about ours being the PC Snow White, where it's like, yeah, it is - because it needed that.\"",
-            "publishedAt": "Thu, 20 Mar 2025 07:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "YouTube — The Asylum - Official Trailers",
-            "url": "https://www.youtube.com/watch?v=UJuNWcnKFGY",
-            "extract": "Verified public, embeddable promotional trailer: SNOW WHITE | Official Trailer HD | The Asylum",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 6,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS"
-          ],
-          "feedsSearched": 17,
-          "feedItems": 1439,
-          "candidatesFound": 48,
-          "articlesFetched": 13,
-          "fetchDiagnostics": {
-            "attempted": 48,
-            "httpErrors": 14,
-            "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 15,
-            "fetchExceptions": 0,
-            "aggregatorResolved": 28,
-            "resolutionFailed": 6,
-            "finalHosts": [
-              "variety.com",
-              "hollywoodreporter.com",
-              "indiewire.com",
-              "empireonline.com",
-              "theguardian.com",
-              "vulture.com",
-              "collider.com",
-              "deadline.com",
-              "bbc.com"
-            ]
-          },
-          "independentReviewCount": 6,
-          "distinctReviewPublishers": [
-            "indiewire.com",
-            "empireonline.com",
-            "theguardian.com",
-            "vulture.com",
-            "collider.com",
-            "bbc.com"
-          ],
-          "officialSourceCollected": true,
-          "catalogSource": "TMDB",
-          "encyclopediaSource": "Wikipedia"
-        },
-        "reviewReadiness": "review",
-        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
-        "youtubeVideoId": "UJuNWcnKFGY",
-        "youtubeVideoTitle": "SNOW WHITE | Official Trailer HD | The Asylum",
-        "youtubeChannel": "The Asylum - Official Trailers",
-        "homepage": "https://movies.disney.com/snow-white-2025",
-        "tagline": "The classic tale comes to life.",
-        "budget": 271600000,
-        "revenue": 205679463,
-        "keywords": [
-          "princess",
-          "dwarf",
-          "fairy tale",
-          "poison",
-          "musical",
-          "remake",
-          "apple",
-          "based on movie",
-          "evil queen",
-          "based on fairy tale",
-          "live action remake",
-          "fantasy",
-          "romantic fantasy"
-        ],
-        "watchProviders": {
-          "country": "US",
-          "link": "https://www.themoviedb.org/movie/447273-snow-white/watch?locale=US",
-          "flatrate": [
-            "Disney Plus"
-          ],
-          "rent": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home"
-          ],
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Google Play Movies",
-            "YouTube",
-            "Fandango At Home"
-          ]
-        },
-        "externalIds": {
-          "id": 447273,
-          "imdb_id": "tt6208148",
-          "wikidata_id": "Q27660145",
-          "facebook_id": null,
-          "instagram_id": "",
-          "twitter_id": null
-        },
-        "releaseDate": "2025-03-19",
-        "genres": [
-          "Family",
-          "Fantasy"
-        ],
-        "platforms": [],
-        "cast": [
-          "Rachel Zegler",
-          "Gal Gadot",
-          "Andrew Burnap",
-          "Andrew Barth Feldman",
-          "Jeremy Swift",
-          "Martin Klebba",
-          "Jason Kravits",
-          "George Salazar",
-          "Tituss Burgess",
-          "Andy Grotelueschen"
-        ],
-        "crew": [
-          "Marc Webb"
-        ],
-        "productionCompanies": [
-          "Walt Disney Pictures",
-          "Marc Platt Productions"
-        ],
-        "networks": [],
-        "runtime": 109,
-        "episodeRuntime": [],
-        "seasons": null,
-        "episodes": null,
-        "status": "Released",
-        "originalLanguage": "en",
-        "productionCountries": [
-          "United States"
-        ],
-        "rating": 4.22,
-        "ratingScale": 10,
-        "votes": 1812,
-        "poster": "https://image.tmdb.org/t/p/w780/xWWg47tTfparvjK0WJNX4xL8lW2.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/tyfO9jHgkhypUFizRVYD0bytPjP.jpg",
-        "externalRatings": [
-          {
-            "source": "Internet Movie Database",
-            "value": "2.2/10"
-          },
-          {
-            "source": "Metacritic",
-            "value": "50/100"
-          }
-        ],
-        "omdbAwards": "2 wins & 9 nominations total",
-        "omdbBoxOffice": "$87,203,963",
-        "omdbRated": "PG"
-      },
+      "updatedAt": "2026-12-15T00:06:17.556Z",
+      "nextAttemptAt": null,
+      "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Quality lint failed: ذكر IMDb بينما مصدر التقييم TMDB",
-      "resumeStatus": "queued"
+      "lastError": "Editorial review rejected article (score 2.5/10): خلط جسيم بين فيلم ديزني (2025) وفيلم Snow White and the Huntsman (2012) واستعارة نقد الأخير وإسقاطه على العمل الجديد; توظيف مراجعات نقدية قديمة من إندي واير وإمباير تخص كرستين ستيوارت وتشارليز ثيرون ونسبتها لفيلم 2025; الاستشهاد بنقد مسرحي يعود لعام 2012 من الغارديان وإقحامه في تقييم فيلم سينمائي; إقحام إعلان ترويجي لشركة The Asylum والادعاء بوجود تداخل في حملة الفيلم الرقمية; تجاهل الآراء النقدية الفعلية المنشورة حول فيلم 2025 الواردة في تقرير BBC",
+      "resumeStatus": null
     }
   },
   "providers": {},
@@ -14009,6 +13759,11 @@
       "articles": 3,
       "requests": 15,
       "tokens": 41090
+    },
+    "2026-12-15": {
+      "articles": 0,
+      "requests": 3,
+      "tokens": 0
     }
   },
   "history": [],
