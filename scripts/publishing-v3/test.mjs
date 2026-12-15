@@ -57,7 +57,12 @@ assert.equal(matchesReviewIdentity({title:"The Walking Dead: Omega Review",descr
 assert.equal(matchesReviewIdentity({title:"Omega Review (2026)",description:"A film review of Omega"}, "Omega", "movie", "2026-03-01"),true);
 assert.equal(matchesReviewIdentity({title:"Omega Review (2025)",description:"A film review of Omega"}, "Omega", "movie", "2026-03-01"),false);
 assert.equal(matchesReviewIdentity({title:"Omega video game review",description:"Gameplay review"}, "Omega", "movie", "2026-03-01"),false);
-assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review"}, "Example Film", "movie", "2025-01-01"),true);
+// Ambiguous short titles must be tied to the release year, not merely title overlap.
+assert.equal(matchesReviewIdentity({title:"Snow White review — a new Disney film",description:"A film review",publishedAt:"2012-03-01"}, "Snow White", "movie", "2025-03-01"),false);
+assert.equal(matchesReviewIdentity({title:"Snow White review — a new Disney film",description:"A film review",publishedAt:"2025-03-01"}, "Snow White", "movie", "2025-03-01"),true);
+assert.equal(matchesReviewIdentity({title:"Snow White (2025) review",description:"A film review"}, "Snow White", "movie", "2025-03-01"),true);
+assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review"}, "Example Film", "movie", "2025-01-01"),false);
+assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review",publishedAt:"2025-01-02"}, "Example Film", "movie", "2025-01-01"),true);
 
 const editorialEvidence = [
   {kind:"independent-review",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
@@ -80,6 +85,9 @@ const oversizedEvidence = {
 const compactedEvidence = compactEvidenceForPrompt(oversizedEvidence);
 assert.ok(JSON.stringify(compactedEvidence).length < 14000);
 assert.equal(compactedEvidence.sources.filter(source=>source.kind==="independent-review").length,3);
+const datedReview = compactEvidenceForPrompt({...evidence,sources:[{kind:"independent-review",name:"Review",title:"Snow White review",publishedAt:"2012-03-01",url:"https://www.ign.com/review",extract:"A".repeat(600)}]});
+assert.equal(datedReview.sources[0].title,"Snow White review");
+assert.equal(datedReview.sources[0].publishedAt,"2012-03-01");
 assert.ok(compactedEvidence.sources.filter(source=>source.kind==="independent-review").every(source=>source.extract.length===1100));
 assert.equal(compactedEvidence.overview.length,800);
 assert.equal(compactedEvidence.researchSummary.fetchDiagnostics,undefined);
