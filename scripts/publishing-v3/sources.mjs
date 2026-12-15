@@ -217,7 +217,7 @@ export function matchesReviewIdentity(item,title,type,releaseDate = "") {
   const releaseYear = String(releaseDate || "").slice(0,4);
   const titleHasReleaseYear = Boolean(releaseYear) &&
     new RegExp("(^|[^0-9])" + releaseYear + "([^0-9]|$)").test(itemText);
-  const publishedYear = String(item?.publishedAt || "").match(/(?:^|\\D)(20\\d{2})(?:\\D|$)/)?.[1] || "";
+  const publishedYear = String(item?.publishedAt || "").match(/(?:^|\D)(20\d{2})(?:\D|$)/)?.[1] || "";
   const publishedYearIsCompatible = Boolean(releaseYear && publishedYear) &&
     Math.abs(Number(publishedYear) - Number(releaseYear)) <= 1;
   // Short/franchise-like titles are ambiguous (e.g. Snow White). Require either
