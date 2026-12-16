@@ -41,6 +41,29 @@ assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nملف ا
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nلا يمكن تأكيد ذلك. لا تثبت المعلومات هذا. لا يمكن الجزم."}),/Repeated uncertainty language/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\n"+valid.body.split("\n\n")[1]}),/Duplicate paragraph/);
 assert.throws(()=>validateEditorialCopy({...valid,headline:"عنوان",summary:"ملخص",verdict:"خلاصة",body:"## وصف العمل\\n\\nيقدم هذا النص وصفاً عاماً للعمل وسياقه ومعلومات الإنتاج المتاحة دون تفاصيل إضافية."}),/does not clearly help the reader decide/);
+
+const isolatedNaturalRecommendation = {
+  headline:"قراءة تحريرية للعمل",
+  summary:"تتناول هذه القراءة بنية العمل وسياقه والعناصر التي ناقشتها المصادر المستقلة، مع توضيح حدود المعلومات المتاحة للقارئ.",
+  verdict:"تقدم هذه الخلاصة صورة متوازنة عن طبيعة العمل واختلاف زوايا تناوله في المراجعات المنشورة، دون الادعاء بتجربة شخصية أو تعميم رأي مصدر واحد.",
+  body:[
+    "## ملامح العمل",
+    "يعتمد العمل على مجموعة من الشخصيات ومسار سردي تتضح ملامحه عبر المعلومات المنشورة والمراجعات النقدية المستقلة.",
+    "## عناصر التجربة",
+    "تتناول المصادر أسلوب السرد وتطور الشخصيات، وتختلف في تقدير بعض اختيارات الإيقاع والبناء الدرامي.",
+    "## الجمهور الذي قد يفضله",
+    "إذا كنت من محبي الدراما الهادئة والقصص التي تركز على الشخصيات، فقد يكون هذا العمل مناسباً لذوقك، بينما قد يفضل الباحثون عن إيقاع سريع خياراً آخر."
+  ].join("\n\n")
+};
+assert.doesNotThrow(()=>validateEditorialCopy(isolatedNaturalRecommendation));
+assert.throws(()=>validateEditorialCopy({
+  ...isolatedNaturalRecommendation,
+  body:isolatedNaturalRecommendation.body.replace(
+    "إذا كنت من محبي الدراما الهادئة والقصص التي تركز على الشخصيات، فقد يكون هذا العمل مناسباً لذوقك، بينما قد يفضل الباحثون عن إيقاع سريع خياراً آخر.",
+    "يتناول العمل مجموعة من الشخصيات ضمن سياق درامي متنوع، وتعرض المصادر آراء مختلفة حول إيقاعه وبنائه."
+  )
+}),/does not clearly help the reader decide/);
+
 const meta=buildMetaDescription("هذه جملة وصفية طويلة جداً ".repeat(20),160);
 assert.ok(meta.length<=160);
 assert.ok(meta.endsWith("…"));
