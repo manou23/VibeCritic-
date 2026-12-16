@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-16T18:00:59.676Z",
+  "updatedAt": "2026-12-16T19:17:37.265Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -15690,14 +15690,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-16T17:42:22.625Z",
-      "updatedAt": "2026-12-16T17:44:18.552Z",
-      "nextAttemptAt": "2026-12-16T18:44:18.552Z",
+      "updatedAt": "2026-12-16T19:17:37.265Z",
+      "nextAttemptAt": "2026-12-16T21:17:37.265Z",
       "evidence": {
         "title": "Mouthwashing",
         "type": "game",
-        "collectedAt": "2026-12-16T17:42:25.195Z",
+        "collectedAt": "2026-12-16T19:16:04.238Z",
         "sourceId": "game:989580",
         "sourceName": "RAWG",
         "sourceUrl": "https://rawg.io/games/mouthwashing",
@@ -15712,7 +15712,7 @@
           {
             "name": "Wikipedia",
             "url": "https://en.wikipedia.org/wiki/Mouthwashing",
-            "extract": "Mouthwashing may refer to:Rinsing the human mouth with mouthwash for purposes of oral hygiene Washing out the mouth with soap, a form of punishment Mouthwashing , a 2024 psychological horror game",
+            "extract": "Mouthwashing may refer to: Rinsing the human mouth with mouthwash for purposes of oral hygiene Washing out the mouth with soap, a form of punishment Mouthwashing (video game), a 2024 psychological horror game == See also == Mouthwash (disambiguation)",
             "receptionExtract": "",
             "kind": "encyclopedia"
           },
@@ -15762,13 +15762,22 @@
             "kind": "independent-review"
           },
           {
+            "name": "The Guardian",
+            "title": "Mouthwashing review – 2024’s most difficult game, but not in the way you might expect",
+            "url": "https://www.theguardian.com/games/2024/dec/17/mouthwashing-review-2024s-most-difficult-game-but-not-in-the-way-you-might-expect",
+            "extract": "PC; Creative Reflex/Wrong Organ The word ‘challenge’ has an accepted meaning in the world of video games, but in this engrossing sci-fi horror it’s the subject matter that’s confronting I t is perhaps poetic that throughout this year, the 30th anniversary of the PlayStation , developers have found such a rich vein of horror in early 3D visuals. Crow Country , Fear the Spotlight and now Mouthwashing all make terrifying use of low-poly characters, smeared textures and muted colour palettes to generate dread and abjection – and in this sci-fi odyssey from Wrong Organ they’re also brilliantly utilised to symbolise complete psychological breakdown. The setup to Mouthwashing is simple and familiar: when a hulking spacecraft crashes in a remote part of the galaxy, the small crew slowly goes insane waiting for a rescue that is never going to come. Not helping matters is their cargo: millions of gallons of high-alcohol mouthwash – which very quickly gets abused by the desperate and deeply flawed castaways. With the captain gravely injured, you play mostly as second in command Jimmy as he takes over the survival efforts. But you soon discover everyone has something to hide, from paranoid medic Anya to bullish mechanic Swansea. Everything on the ship is given a sinister edge from the disgusting food-processing equipment to the huge LED displays continually showing images of romantic sunsets and fluffy clouds. What sounds like a tense thriller, however, is in fact a surreal exploration of social and mental deterioration. Characters hallucinate wildly, the narrative chops from before the crash to after it, swapping between the two in a dizzying chronological dance; the ship itself seems to mutate in response to the paranoid delusions of its inhabitants; the weird vaporwave soundtrack hums and blasts in discordant rushes. There are elements of Event Horizon, Solaris and High Life in the interplay of human and technological breakdown; the way the ship’s U-boat-like corridors expand and contract like intestinal passageways; the way the crew’s psychoses are reflected back at them in smashed screens and ruined control panels. It is grim, fascinating stuff. There are puzzles to solve and items to collect and combine, but nothing works as it should and the game continually plays with and questions your assumptions. It may remind some players of the cult hit Clickolding in the way it asks questions about player culpability and complicity – the things it wants you to do with the only weapons on board, the way it makes you hold the Captain’s mouth open to feed him painkillers as he moans and cries – although the visuals are nostalgic, your connection with what is happening on that ship is very real and very alive. There are serious messages too about guilt, grief and alcoholism which may land heavily with people who have been affected by these things. Mouthwashing is a difficult but engrossing experience, a work of surreal horror invoking the cinema of David Lynch and Dario Argento, but also extremely functional as a game, or at least a study of what games are and what they want us to do. That titles like this are still being made and have global distribution is one of the few bright spots in a depressing year for the games business. Book yourself in for a flight as soon as possible, you will and won’t regret it.",
+            "publishedAt": "Tue, 17 Dec 2024 06:42:00 GMT",
+            "discoveryProvider": "Bing News",
+            "kind": "independent-review"
+          },
+          {
             "name": "YouTube — XBOX",
             "url": "https://www.youtube.com/watch?v=HKhCriqXPiE",
             "extract": "Verified public, embeddable promotional trailer: Mouthwashing | XBOX Launch Trailer",
             "kind": "promotional"
           }
         ],
-        "editorialReviewSources": 5,
+        "editorialReviewSources": 6,
         "researchSummary": {
           "discoveryProviders": [
             "Google News RSS",
@@ -15777,30 +15786,32 @@
           "feedsSearched": 16,
           "feedItems": 550,
           "candidatesFound": 32,
-          "articlesFetched": 9,
+          "articlesFetched": 10,
           "fetchDiagnostics": {
             "attempted": 32,
-            "httpErrors": 8,
-            "untrustedFinalUrl": 2,
+            "httpErrors": 11,
+            "untrustedFinalUrl": 3,
             "shortOrEmptyArticle": 0,
             "fetchExceptions": 0,
             "aggregatorResolved": 5,
-            "resolutionFailed": 13,
+            "resolutionFailed": 8,
             "finalHosts": [
-              "pcgamer.com",
               "techradar.com",
-              "gamesradar.com",
+              "pcgamer.com",
               "eurogamer.net",
-              "rockpapershotgun.com"
+              "gamesradar.com",
+              "rockpapershotgun.com",
+              "theguardian.com"
             ]
           },
-          "independentReviewCount": 5,
+          "independentReviewCount": 6,
           "distinctReviewPublishers": [
             "pcgamer.com",
             "techradar.com",
             "eurogamer.net",
             "gamesradar.com",
-            "rockpapershotgun.com"
+            "rockpapershotgun.com",
+            "theguardian.com"
           ],
           "officialSourceCollected": false,
           "catalogSource": "RAWG",
@@ -15850,7 +15861,7 @@
       },
       "sections": [],
       "article": null,
-      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
+      "lastError": "Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
       "resumeStatus": "queued"
     },
     "game:50739": {
@@ -16330,7 +16341,7 @@
     },
     "2026-12-16": {
       "articles": 0,
-      "requests": 13,
+      "requests": 16,
       "tokens": 0
     }
   },
