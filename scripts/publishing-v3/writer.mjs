@@ -151,6 +151,12 @@ export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWord
       + JSON.stringify(draft)
       + "\n\n" + repairGuidance;
   }
+  if (/does not clearly help the reader decide whether the work is suitable or worth their time/i.test(message)) {
+    return prompt
+      + "\n\nفشل فحص فائدة المقال للقارئ. أصلح المسودة السابقة بإضافة توصية عملية صريحة ومحددة في verdict وفي متن body: وضّح نوع الجمهور الذي يناسبه العمل، ومن قد لا يناسبه، وما السبب المستند إلى الأدلة. استخدم صياغة عربية طبيعية مثل «يناسب محبي…» أو «قد لا يكون الخيار الأفضل لمن…» أو «إذا كنت من محبي… فقد يناسبك». لا تكتف بعبارة عامة مثل «العمل جيد»، ولا تضف ادعاءً أو تفصيلاً غير موثق، ولا تغيّر الدرجة أو الحقائق دون سند. المسودة السابقة: "
+      + JSON.stringify(draft)
+      + "\n\n" + repairGuidance;
+  }
   const shortMatch = message.match(/Article is too short: (\d+) words/);
   if (shortMatch && draft && typeof draft === "object") {
     const actualWords = Number(shortMatch[1]);
