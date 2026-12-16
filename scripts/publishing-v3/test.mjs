@@ -96,6 +96,14 @@ assert.ok(compactedEvidence.sources.filter(source=>source.kind==="independent-re
 assert.equal(compactedEvidence.overview.length,800);
 assert.equal(compactedEvidence.researchSummary.fetchDiagnostics,undefined);
 assert.equal(compactedEvidence.sources.length,6);
+const videoLeadEvidence = compactEvidenceForPrompt({
+  ...evidence,
+  researchSummary:{videoReviewLeads:1},
+  sources:[{kind:"video-review-lead",name:"YouTube — Critic Channel",title:"Example Game Review",url:"https://www.youtube.com/watch?v=abcdefghijk",extract:"Metadata only, not a transcript.",transcriptStatus:"not-accessed"}]
+});
+assert.equal(videoLeadEvidence.sources[0].kind,"video-review-lead");
+assert.equal(videoLeadEvidence.sources[0].transcriptStatus,"not-accessed");
+assert.equal(videoLeadEvidence.researchSummary.videoReviewLeads,1);
 assert.equal(compactedEvidence.fetchDiagnostics,undefined);
 
 const gameFeeds = buildReviewSearchFeeds("Example Game","game");
