@@ -65,6 +65,7 @@ assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:
 assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review",publishedAt:"2025-01-02"}, "Example Film", "movie", "2025-01-01"),true);
 assert.equal(matchesReviewIdentity({title:"El ejemplo — crítica y reseña",description:"Análisis de la película",publishedAt:"2025-01-02"}, "El ejemplo", "movie", "2025-01-01"),true);
 assert.equal(matchesReviewIdentity({title:"Beispiel Film — Kritik Rezension",description:"Eine ausführliche Filmbesprechung",publishedAt:"2025-01-02"}, "Beispiel Film", "movie", "2025-01-01"),true);
+assert.equal(matchesReviewIdentity({title:"Le film exemple — critique",description:"Une critique détaillée",publishedAt:"2025-01-02"}, "Le film exemple", "movie", "2025-01-01"),true);
 assert.equal(matchesReviewIdentity({title:"فيلم النور — مراجعة نقدية",description:"تحليل سينمائي",publishedAt:"2025-01-02"}, "فيلم النور", "movie", "2025-01-01"),true);
 assert.equal(matchesReviewIdentity({title:"फिल्म उदाहरण समीक्षा",description:"विश्लेषण",publishedAt:"2025-01-02"}, "फिल्म उदाहरण", "movie", "2025-01-01"),true);
 
