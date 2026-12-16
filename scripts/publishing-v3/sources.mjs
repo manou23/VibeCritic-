@@ -8,7 +8,7 @@ const TRUSTED_REVIEW_DOMAINS = [
   "hollywoodreporter.com","indiewire.com","empireonline.com","rogerebert.com",
   "avclub.com","slantmagazine.com","vulture.com","bbc.com","nytimes.com",
   "deadline.com","time.com","videogameschronicle.com","destructoid.com","kotaku.com","theverge.com","techradar.com","digitaltrends.com","screenrant.com","collider.com","nintendolife.com","pushsquare.com","videogamer.com","gamesindustry.biz","venturebeat.com","arstechnica.com","cbr.com","tvguide.com","slate.com","washingtonpost.com","latimes.com",
-  "gamingbolt.com","wccftech.com","thegamer.com","gameinformer.com","gamepressure.com","dualshockers.com","videogames.si.com","rpgsite.net","hardcoregamer.com","noisypixel.net","adventuregamers.com","adweek.com","thefilmverdict.com","filmcomment.com","filmstage.com","screendaily.com","sightandsound.com","totalfilm.com","littlewhitelies.co.uk","filmfreakcentral.net","theplaylist.net","cinemablend.com","slashfilm.com","pasteMagazine.com","mubi.com","asianmoviepulse.com","bollywoodhungama.com","rediff.com","filmibeat.com","hindustantimes.com","timesofindia.indiatimes.com","espinof.com","fotogramas.es","sensacine.com","lesinrocks.com","ecranlarge.com","premiere.fr","allocine.fr","filmstarts.de","moviepilot.de","kinozeit.de"
+  "gamingbolt.com","wccftech.com","thegamer.com","gameinformer.com","gamepressure.com","dualshockers.com","videogames.si.com","rpgsite.net","hardcoregamer.com","noisypixel.net","adventuregamers.com","adweek.com","thefilmverdict.com","filmcomment.com","filmstage.com","screendaily.com","sightandsound.com","totalfilm.com","littlewhitelies.co.uk","filmfreakcentral.net","theplaylist.net","cinemablend.com","slashfilm.com","pastemagazine.com","mubi.com","asianmoviepulse.com","bollywoodhungama.com","rediff.com","filmibeat.com","hindustantimes.com","timesofindia.indiatimes.com","espinof.com","fotogramas.es","sensacine.com","lesinrocks.com","ecranlarge.com","premiere.fr","allocine.fr","filmstarts.de","moviepilot.de","kinozeit.de"
 ];
 export function isTrustedReviewUrl(value) {
   try {
@@ -240,7 +240,7 @@ export function matchesReviewIdentity(item,title,type,releaseDate = "") {
     : type === "series"
       ? /\b(video game|game review|gameplay|playstation|xbox|nintendo switch)\b/i.test(itemText)
       : /\b(film review|movie review|tv series|television series|episode review)\b/i.test(itemText);
-  const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(itemText);
+  const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)|reseña|resena|crítica|critica|kritik|rezension|مراجعة|نقدية|समीक्षा|recensione|recensione|評論|レビュー|影评|影評/i.test(itemText);
   return reviewSignal && overlap >= Math.min(2,titleTokens.length) && exactTitleMatch &&
     shortTitleHasYear && !mediumMismatch;
 }
@@ -792,14 +792,17 @@ export async function collectEvidence(candidate) {
     metadata = { homepage:data.homepage || "", tagline:data.tagline || "", budget:data.budget || null, revenue:data.revenue || null, keywords:keywordItems.slice(0,20).map(x=>x.name).filter(Boolean), watchProviders, externalIds, releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:[...new Set((credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).map(x=>String(x.name||"").trim()).filter(Boolean))].slice(0,10), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
-  const [independent, youtubeTrailer, reviewResearch, officialSource, youtubeReviewLeads] = await Promise.all([
+  const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
     wikiEvidence(candidate.name),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
     collectIndependentReviews(candidate.name,candidate.type,metadata.releaseDate),
-    fetchOfficialSource(metadata.homepage),
-    findYoutubeReviewLeads(candidate.name,candidate.type).catch(()=>[])
+    fetchOfficialSource(metadata.homepage)
   ]);
   const editorialReviews = reviewResearch.sources;
+  // Spend YouTube search quota only when written independent coverage is still below the current gate.
+  const youtubeReviewLeads = editorialReviews.length < 2
+    ? await findYoutubeReviewLeads(candidate.name,candidate.type).catch(()=>[])
+    : [];
   const supplementalSources = [];
   if (candidate.type !== "game" && metadata.externalIds?.imdb_id && env.OMDB_API_KEY) {
     const omdbSupplement = await fetchOmdbSupplement(metadata.externalIds.imdb_id, env.OMDB_API_KEY);
