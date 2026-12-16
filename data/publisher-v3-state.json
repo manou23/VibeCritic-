@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-16T17:22:25.280Z",
+  "updatedAt": "2026-12-16T17:44:18.552Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -15318,16 +15318,540 @@
         "popularity": 14.7495,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-16T17:10:51.716Z",
-      "updatedAt": "2026-12-16T17:10:51.716Z",
+      "updatedAt": "2026-12-16T17:42:15.751Z",
       "nextAttemptAt": null,
-      "evidence": null,
+      "evidence": {
+        "title": "Beast Games",
+        "type": "series",
+        "collectedAt": "2026-12-16T17:42:15.750Z",
+        "sourceId": "series:249522",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/249522",
+        "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/249522",
+            "extract": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Beast_Games",
+            "extract": "Beast Games is a reality competition television series created by YouTuber Jimmy \"MrBeast\" Donaldson, Tyler Conklin, Sean Klitzner, and Mack Hopkins. Hosted by Donaldson, Beast Games follows 1,000 contestants as they compete for $5 million, advertised as the largest single cash prize in reality television history. Inspired by the viral Netflix show Squid Game and Donaldson's viral video \"$456,000 Squid Game in Real Life!\", the first two episodes of Beast Games were released on Amazon Prime Video on December 19, 2024, with the first full season consisting of ten episodes released weekly on Thursdays. On the same day, Donaldson also released a video of tryouts for the game show on his YouTube channel titled \"2,000 People Fight for $5,000,000\", where he cut the number of people participating from 2,000 to 1,000 in a series of challenges. On January 25, 2025, Donaldson uploaded a video titled \"Each Minute One Person is Eliminated\", following 20 people previously eliminated from the Beast Games show to participate and compete again for a total prize of $500,000. Several contestants alleged they were mistreated during production, resulting in a lawsuit against Donaldson's company and several...",
+            "receptionExtract": "== Reception == The series became Prime Video's most watched unscripted series ever and its second largest series debut of 2024 behind ''[[Fallout (American TV series)|Fallout]]'', getting 50 million viewers over the course of 25 days. Amazon noted that half of the show's audience came from outside the United States. {{Cite web |last=Hailu |first=Selome |date=2025-01-16 |title=MrBeast's 'Beast Games' Hits 50 Million Viewers in 25 Days, Amazon's Biggest Unscripted Show Ever |url=https://variety.com/2025/tv/news/mrbeast-beast-games-ratings-viewers-amazon-1236276110/ |access-date=2025-01-16 |website=[[Variety (magazine)|Variety]] |language=en-US}} {{Cite web |last=Porter |first=Rick |date=2025-01-16 |title=Amazon Claims Big Worldwide Audience for 'Beast Games' |url=https://www.hollywoodreporter.com/tv/tv-news/beast-games-ratings-amazon-1236110827/ |access-date=2025-01-16 |website=[[The Hollywood Reporter]] |language=en-US}} ===Season 1=== {{Excerpt|Beast Games season 1|Reception}} ===Season 2=== {{Excerpt|Beast Games season 2|Reception}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Beast_Games#Reception",
+            "extract": "== Reception == The series became Prime Video's most watched unscripted series ever and its second largest series debut of 2024 behind ''[[Fallout (American TV series)|Fallout]]'', getting 50 million viewers over the course of 25 days. Amazon noted that half of the show's audience came from outside the United States. {{Cite web |last=Hailu |first=Selome |date=2025-01-16 |title=MrBeast's 'Beast Games' Hits 50 Million Viewers in 25 Days, Amazon's Biggest Unscripted Show Ever |url=https://variety.com/2025/tv/news/mrbeast-beast-games-ratings-viewers-amazon-1236276110/ |access-date=2025-01-16 |website=[[Variety (magazine)|Variety]] |language=en-US}} {{Cite web |last=Porter |first=Rick |date=2025-01-16 |title=Amazon Claims Big Worldwide Audience for 'Beast Games' |url=https://www.hollywoodreporter.com/tv/tv-news/beast-games-ratings-amazon-1236110827/ |access-date=2025-01-16 |website=[[The Hollywood Reporter]] |language=en-US}} ===Season 1=== {{Excerpt|Beast Games season 1|Reception}} ===Season 2=== {{Excerpt|Beast Games season 2|Reception}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — www.amazon.com",
+            "url": "https://www.amazon.com/dp/B0CZ7S3N9Y",
+            "extract": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We’re also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt31812476. External ratings: Internet Movie Database 5.9/10. Awards: 2 nominations total. Box office: . Content rating: TV-PG",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/249522",
+            "extract": "Tagline: 1,000 players. 5 million dollars. 1 winner.. Budget: not supplied. Revenue: not supplied. Keywords: competition, game show, hopeless, based on web series. Watch providers (DZ): Amazon Prime Video",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "IGN Pakistan",
+            "title": "Beast Games Review - IGN Pakistan",
+            "url": "https://pk.ign.com/beast-games/234274/review/beast-games-review",
+            "extract": "The first two episodes of Beast Games are streaming on Prime Video. Jimmy “MrBeast” Donaldson didn’t become the biggest YouTuber in the world because of charisma, cleverness, or creativity. The new Prime Video series Beast Games makes it abundantly clear he has none of these qualities. The creator is trying to translate the style, stunts, and back-patting generosity of his YouTube channel to a longer-form project, but the results – which involve him vamping along while 1,000 contestants compete in so-so games for a grand prize of $5 million – prove his near-ubiquity online is merely a triumph of spectacle. Beast Games resembles a MrBeast video in how it relies on constant reminders that what you’re watching is “wild” when, in reality, it’s almost entirely wearisome. The MrBeast formula involves frying attention spans by throwing plenty of annoyingly loud, yet empty, escalations at the viewer. The same is true of the way Beast Games hits you over the head with refreshers about what’s unfolding right in front of your eyes as contestants rally together to shoot a ball into a giant cup. The first two episodes are completely averse to the kind of tension that better reality competitions earn by, say, letting us get to know their contestants and/or not hopping from shot to shot and scene to scene with the energy of a teenager downing their first Red Bull. One of Donaldson’s YouTube breakthroughs involved a 17-hour marathon in which he recited the name “Logan Paul” 100,000 times, establishing a pattern that carries over to Beast Games: Doing the most in terms of volume while doing the least when it comes to actual entertainment value. It all feels eerily similar to when Donaldson recreated Netflix’s Squid Game for a 2021 video, missing the entire point of the dystopian series and instead positioning the prospect of desperate people pitted against each other as something aspirational. But, as he assures us ad nauseam, Beast Games takes that concept and blows it up to a tremendous scale, tastelessly allowing us to see greater numbers of real people crying about the millions of dollars they’re losing. It’s a shallow series best suited to existing MrBeast fans, reality show completionists, or people looking for background noise while they scroll on their phones. And yet something sinister lurks beneath the surface of this disposable distraction. While some of this, yes, has to do with the concerning allegations of sexual harassment, chronic mistreatment, and more that cast a shadow over the series (Donaldson has said this is “blown out of proportion” and claimed he has yet-unreleased footage to prove it ) it also has to do with what made it into the final cut. Donaldson frequently interjects to encourage his viewers to scan a QR code for a chance to win what he says is a $4.2 million dollar giveaway that critics and consumer advocates have already warned could trap participants into a payday loan-esque swindle. In addition to the ethical nightmare of someone with such a largely, predominantly young fanbase shilling for such a predatory enterprise, Beast Games’ partnership with MoneyLion grinds everything in the show to a halt. Ad reads are par for the course for MrBeast; they’re often dropped right into the middle of the action in his YouTube videos. But what’s awkward there is even more awkward on a show that’s ostensibly a bigger, more serious project from the creator. As is often the case with online celebrities operating in such scammy ways, it’s about getting the bag at all costs . It's a shallow series best suited to existing MrBeast fans, reality show completionists, or people looking for background noise while they scroll on their phones. But Beast Games isn’t just surprisingly dull. It's also almost entirely devoid of anything to get invested in. Though future episodes may delve deeper into competitors’ personalities and motivations – the bread and butter of any reality show – once their ranks are whittled down, the beginning of the series is so impatiently frenetic that we’re barely introduced to any of them. Some of this, again, carries over from YouTube, where MrBeast’s output often feels like a bunch of TikTok videos crammed together out of fear that you’ll get bored unless something new is thrown in your face right this second . But Beast Games is uniquely out of its depth. The spread of games is vast – they include contestants trying to convince their teammates to eliminate themselves and a block-stacking challenge – but they all prioritize breadth over depth. The ones that could be more psychologically tense have no weight, passing with breakneck speed so we can get to the next one then the next one and so on. They all feel like they were made up in five minutes, and there’s nothing memorable about them aside from how they steal the iconography and callousness of Squid Game. An ongoing TV series requires more than a YouTuber bludgeoning his audience with reminders of what’s at stake. Even when Beast Games stumbles into a potentially fun challenge – like a trivia game where we get to see the personalities of the players briefly shine through – each sequence is so edited to pieces that you don’t actually feel any of its impact. It’s headache-inducing rather than anything close to harrowing or humorous. When Donaldson jumps in to brag via voiceover how they have thousands of cameras on set (a weird flex if there ever was one), it made me wish he had fewer. An editor who could’ve built some breathing room into the proceedings would’ve been nice, too. This brings us back to Beast Games’ biggest problem: MrBeast himself. Donaldson’s entire persona and approach to creating “content” may have cracked the code for generating record-setting YouTube views, but that doesn’t translate to TV. He just isn’t funny enough to carry a show like this; everything he does and says sounds like he’s trying to sell you something rather than genuinely amuse you. If there were anyone else at the center of Beast Games then it might be more engaging. Instead, what we have is a strange, woefully overstretched re-creation of his YouTube videos and Donaldson chiming in with what he seems to think is witty commentary. In reality, it can largely be boiled down to endless variations of “Can you believe that just happened?” MrBeast, when it all comes down to it, is a hype man for himself, his brand, and his content. He just wants us to keep watching, and Beast Games is another part of that. The show, much like the man behind it, isn’t inventive, thoughtful, or even entertaining. But it's there, and there's a lot of it – seven more episodes are set to debut through February. It’s a show that’s the equivalent of the sketchy financial company Donaldson hawks throughout: corrosive to the culture, yet possibly too big to fail. Related reads: YouTube Star MrBeast Has Written a Book, Though There Are Conflicting Reports Of His Success The Verdict Beast Games is a reality show that tries and fails to translate the style of MrBeast’s popular YouTube videos to a longer-form reality show. It’s largely dull and without much of anything to get invested in, relying on constantly shouting at us about the stakes while frenetic editing slices everything to pieces. It’s about what you’d expect from an ever-hustling spectacle merchant like MrBeast, but that only makes it all the more exhausting to take in.",
+            "publishedAt": "Fri, 20 Dec 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Prime Video",
+            "url": "https://www.youtube.com/watch?v=MwTXyhfxnN0",
+            "extract": "Verified public, embeddable promotional trailer: Beast Games: World Champions - Official Trailer | Prime Video",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 1,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 796,
+          "candidatesFound": 22,
+          "articlesFetched": 1,
+          "fetchDiagnostics": {
+            "attempted": 22,
+            "httpErrors": 4,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 1,
+            "resolutionFailed": 17,
+            "finalHosts": [
+              "pk.ign.com"
+            ]
+          },
+          "independentReviewCount": 1,
+          "distinctReviewPublishers": [
+            "pk.ign.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 261 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "MwTXyhfxnN0",
+        "youtubeVideoTitle": "Beast Games: World Champions - Official Trailer | Prime Video",
+        "youtubeChannel": "Prime Video",
+        "homepage": "https://www.amazon.com/dp/B0CZ7S3N9Y",
+        "tagline": "1,000 players. 5 million dollars. 1 winner.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "competition",
+          "game show",
+          "hopeless",
+          "based on web series"
+        ],
+        "watchProviders": {
+          "country": "DZ",
+          "link": "https://www.themoviedb.org/tv/249522-beast-games/watch?locale=DZ",
+          "flatrate": [
+            "Amazon Prime Video"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 249522,
+          "imdb_id": "tt31812476",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 447806,
+          "tvrage_id": null,
+          "wikidata_id": "Q129171166",
+          "facebook_id": null,
+          "instagram_id": "beastgames",
+          "twitter_id": "beastgames"
+        },
+        "releaseDate": "2024-12-19",
+        "genres": [
+          "Reality"
+        ],
+        "platforms": [],
+        "cast": [
+          "Jimmy Donaldson",
+          "Chandler Hallow",
+          "Karl Jacobs",
+          "Nolan Hansen",
+          "Tareq Salameh",
+          "Mack Hopkins",
+          "Sean Klitzner"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "Amazon MGM Studios",
+          "MrBeast",
+          "Blink49 Studios"
+        ],
+        "networks": [
+          "Prime Video"
+        ],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": 3,
+        "episodes": 30,
+        "status": "Returning Series",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States",
+          "Canada",
+          "Italy",
+          "United Arab Emirates"
+        ],
+        "rating": 7.3,
+        "ratingScale": 10,
+        "votes": 261,
+        "poster": "https://image.tmdb.org/t/p/w780/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "5.9/10"
+          }
+        ],
+        "omdbAwards": "2 nominations total",
+        "omdbBoxOffice": "",
+        "omdbRated": "TV-PG"
+      },
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "series:230003": {
+      "key": "series:230003",
+      "type": "series",
+      "id": "230003",
+      "title": "The Cage",
+      "item": {
+        "type": "series",
+        "id": "230003",
+        "name": "The Cage",
+        "date": "2024-11-08",
+        "preview": false,
+        "popularity": 8.8321,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T17:42:16.957Z",
+      "updatedAt": "2026-12-16T17:42:19.939Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "The Cage",
+        "type": "series",
+        "collectedAt": "2026-12-16T17:42:19.938Z",
+        "sourceId": "series:230003",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/230003",
+        "overview": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/230003",
+            "extract": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Cage",
+            "extract": "The Cage may refer to: == Sports == West Fourth Street Courts, also known as \"The Cage\", as of 1978, a public venue for amateur basketball in New York City Al-Shorta Stadium (1990), 1990–2014, former football stadium of Al-Shorta SC, nicknamed \"The Cage\" Riccardo Silva Stadium, built 1995, Florida International University, nicknamed \"The Cage\" == Literature == The Cage (French: La cage; pièce en un acte.), a 1898 French play by Lucien Descaves The Cage, a 1907 novel by Charlotte Teller The Cage, a 1911 novel by Harold Begbie The Cage, a 1914 narrative poem by Arturo M. Giovannitti \"The Cage\", a short story by J. D. Beresford, featured in the 1921 collection Signs and Wonders The Cage (novel), a 1953 novel by Sydney Horler \"The Cage\" (Chandler story), a 1957 short story by A. Bertram Chandler \"The Cage\", a 1959 short story by Ray Russell \"The Cage\", a 1960 short story by Bryce Walton \"The Cage\", a 1961 short story by Miriam Allen deFord The Cage, a 1962 novel by Thomas Hinde \"The Cage\", a 1966 short story by Eileen Gunn The Cage, a 1966 novel by Andrea Newman The Cage, a 1977 novel by Reg Gadney \"The Cage\", a short story by Damon Knight, featured in the 1985 collection Late Knight Edition...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.netflix.com",
+            "url": "https://www.netflix.com/title/81522570",
+            "extract": "Rivalries ignite, injuries mount, and stakes turn personal as a renowned coach and his ambitious young fighters aspire to the highest levels of MMA. Just as he is about to give up on his dreams, a young MMA amateur makes unexpected waves when an enraged pro fighter bursts into his gym. As Taylor trains in Canada, Ibrahim comes under increasing pressure to accept his call out. Taylor's mother and her partner make a loaded request. In desperate need of money, Taylor signs up for an intense KSW tournament in Poland, facing much heavier opponents and putting his career on the line. Ignoring the warning signs, Taylor prepares for the ultimate rematch against a pumped-up Ibrahim, while Niko rides high on his friend's newfound fame. Desperate to avenge Boss, Taylor heads to Mexico to train but struggles to get back into the cage — until a fighting legend steps in to help.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt28288478. External ratings: Internet Movie Database 6.5/10. Awards: 1 nomination total. Box office: . Content rating: TV-MA",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/230003",
+            "extract": "Tagline: Fight for your dreams.. Budget: not supplied. Revenue: not supplied. Keywords: action, sport. Watch providers (DZ): Netflix",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — Netflix",
+            "url": "https://www.youtube.com/watch?v=UZGppd-3wps",
+            "extract": "Verified public, embeddable promotional trailer: The Cage: Season 2 | Official Trailer | Netflix",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 1037,
+          "candidatesFound": 4,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 4,
+            "httpErrors": 1,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 3,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 111 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "UZGppd-3wps",
+        "youtubeVideoTitle": "The Cage: Season 2 | Official Trailer | Netflix",
+        "youtubeChannel": "Netflix",
+        "homepage": "https://www.netflix.com/title/81522570",
+        "tagline": "Fight for your dreams.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "action",
+          "sport"
+        ],
+        "watchProviders": {
+          "country": "DZ",
+          "link": "https://www.themoviedb.org/tv/230003-la-cage/watch?locale=DZ",
+          "flatrate": [
+            "Netflix"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 230003,
+          "imdb_id": "tt28288478",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 436900,
+          "tvrage_id": null,
+          "wikidata_id": "Q125636937",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2024-11-08",
+        "genres": [
+          "Action & Adventure",
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [],
+        "crew": [],
+        "productionCompanies": [
+          "Autodidakte"
+        ],
+        "networks": [
+          "Netflix"
+        ],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": 2,
+        "episodes": 10,
+        "status": "Returning Series",
+        "originalLanguage": "fr",
+        "productionCountries": [
+          "France"
+        ],
+        "rating": 6.7,
+        "ratingScale": 10,
+        "votes": 111,
+        "poster": "https://image.tmdb.org/t/p/w780/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/wTVcYDdghQNroQLuBnae9cDp2va.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "6.5/10"
+          }
+        ],
+        "omdbAwards": "1 nomination total",
+        "omdbBoxOffice": "",
+        "omdbRated": "TV-MA"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:989580": {
+      "key": "game:989580",
+      "type": "game",
+      "id": "989580",
+      "title": "Mouthwashing",
+      "item": {
+        "type": "game",
+        "id": "989580",
+        "name": "Mouthwashing",
+        "date": "2024-09-26",
+        "popularity": 288,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-16T17:42:22.625Z",
+      "updatedAt": "2026-12-16T17:44:18.552Z",
+      "nextAttemptAt": "2026-12-16T18:44:18.552Z",
+      "evidence": {
+        "title": "Mouthwashing",
+        "type": "game",
+        "collectedAt": "2026-12-16T17:42:25.195Z",
+        "sourceId": "game:989580",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/mouthwashing",
+        "overview": "More from CR Channelhttps://store.steampowered.com/app/2601530/Regular_Home_Renovation_Simulator/ About the GameMouthwashing is a first-person horror game following the dying crew of a shipwrecked space freighter. Who could have known what good ol’ Captain Curly was capable of? Guess he thought his crew dying alongside him was only right. But some men can’t even kill themselves properly. Maimed, limbless and unable to speak, but alive, Curly is now at the mercy of the crew he has doomed to a slow death. Descend into Madness Follow the lives of the crew as they weather starvation, isolation, and each other. People were never your strong suit anyway. Zero Chance of Rescue The ship will run out of power within six months. Food rations long before that. Immersive Storytelling Pay attention to your surroundings. Psychological Scares Your eyes are lying. Unforgiving Narrative Hope to die, or for goodness sake, pray that everyone else did.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/mouthwashing",
+            "extract": "More from CR Channelhttps://store.steampowered.com/app/2601530/Regular_Home_Renovation_Simulator/ About the GameMouthwashing is a first-person horror game following the dying crew of a shipwrecked space freighter. Who could have known what good ol’ Captain Curly was capable of? Guess he thought his crew dying alongside him was only right. But some men can’t even kill themselves properly. Maimed, limbless and unable to speak, but alive, Curly is now at the mercy of the crew he has doomed to a slow death. Descend into Madness Follow the lives of the crew as they weather starvation, isolation, and each other. People were never your strong suit anyway. Zero Chance of Rescue The ship will run out of power within six months. Food rations long before that. Immersive Storytelling Pay attention to your surroundings. Psychological Scares Your eyes are lying. Unforgiving Narrative Hope to die, or for goodness sake, pray that everyone else did.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mouthwashing",
+            "extract": "Mouthwashing may refer to:Rinsing the human mouth with mouthwash for purposes of oral hygiene Washing out the mouth with soap, a form of punishment Mouthwashing , a 2024 psychological horror game",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "PC Gamer",
+            "title": "Mouthwashing review - PC Gamer",
+            "url": "https://www.pcgamer.com/games/horror/mouthwashing-review/",
+            "extract": "My favorite horror game of 2024, and one of the year's best narratives, period. PC Gamer's got your back Our experienced team dedicates many hours to every review, to really get to the heart of what matters most to you. Find out more about how we evaluate games and hardware. There were a few games last year that we didn't have time to review, so before 2025 gets too crazy we're playing review catch-up and rectifying some of these omissions. So if you're reading this and wondering if you've slipped through a wormhole back into 2024, don't worry, you've not become unfastened from time. We're just running late. I played Mouthwashing entirely in one sitting back in October and had to lie down for a while afterward to recover. I felt vile, unsettled at what I'd seen over the previous three hours. Mouthwashing is about as classic a \"walking simulator\" as you can get mechanically, and while its stabs at more intensive gameplay fell a little flat for me, its narrative, vision, and atmosphere made it one of 2024's standouts, a people's champion of indie horror for very good reason. Mouthwashing is one of those games where, if you're recommending it to a friend, you go all, \"No dude, don't look up anything about it, just play it, trust me, promise you'll play it? If Steam says you're playing Path of Exile instead I'll egg your house.\" That makes it hard to review without spoiling, but I'll leave the full plot recap and analysis to one of those three-hour YouTube video essays and try to drill into what makes Mouthwashing special, spoiler-free. The game begins with you playing as Captain Curly of the long haul delivery space ship Tulpar, purposefully setting the vessel on a collision course with an asteroid. After crash landing, the ship is compromised and flooded with emergency foam, sealing it against the vacuum of space. Curly is horrifically maimed and burned in the crash, leaving him unable to speak but still painfully aware of everything around him. The defining image of Mouthwashing is Curly's broken body laid out in the Tulpar's med bay, the ship's time of day/mood lighting screens glitched into an eternal sunset. What is it? An utterly gruesome narrative horror game about the worst workplace in history. Release date September 26, 2024 Expect to pay $13/£11 Developer Wrong Organ Publisher Critical Reflex Reviewed on: Core i5 12600K, RTX 3070, 32 GB RAM Steam Deck Verified Multiplayer? No Link Official Website Mouthwashing tells a nonlinear story, swapping between Curly's perspective before the crash and first mate/acting captain Jimmy's after. The Tulpar is an incredible little videogame environment, a pound-for-pound phenom compared to games with exponentially higher budgets. It's strangely homey before the crash, despite the omnipresent motivational/disciplining posters from Amazon-esque employer Pony Express. The Tulpar's full of great clutter and character details to make it feel lived-in by the crew, and swapping between its pre and post-crash state helps underline how drastically things are degrading in the present day. One of my favorite things might be how it has no windows, the aforementioned time of day screens failing to alleviate the close, stuffy feeling of the place⁠—it's like a submarine, and after the disaster, the crew has no way of knowing how bad things look outside. The claustrophobic horror with the specter of a cruel, uncaring corporation looming in the background reminded me of Alien, but there's nothing supernatural or mysterious about the horror in Mouthwashing⁠, just the brutal fallout of a human drama downstream from—sorry to be that guy ⁠—capitalism. Somebody should really sort that whole deal out. The aforementioned posters featuring Pony Express mascot Polle had me worried Mouthwashing's workplace angst might wind up being something blunt and played out at first. There are plenty of latter-day Vault Boys out there yucking it up over the black comedy contrast between their cartoony nature and the evil of their creators. But Mouthwashing is way smarter than that. The ugliness and inhumanity in the later stages of the story were always there, simmering and fermenting. It's a story about how a life without a future makes someone sour, the small joys and overwhelming horror to be found in shit work, and how even the worst circumstances don't necessarily make one's actions sympathetic or justified. The crew members of the Tulpar all came into their lot in different ways: A failed student, a rich kid pushed out of the nest, and a high achiever wondering if his success actually fulfilled him, to name a few. They've all been curdled by the lives they were funneled into, with the banal cruelty of their employer implied to be itself driven by the continued automation of their industry⁠—unmanned ships don't go crazy and crash themselves into asteroids, after all. When things go utterly tits up as rescue continues to be a no-show⁠—I guess that's kind of a spoiler, but come on, this isn't a happy story⁠—it feels like a scab being ripped off to let loose a firehose of pus. The ugliness and inhumanity in the later stages of the story were always there, simmering and fermenting, the logical conclusion of people forced to live as processes. The fact that the crew of the Tulpar is so lovingly sketched out, their characters believable and recognizable, serves a similar purpose to the sad, stepped-on coziness of the pre-disaster ship: It gives you a frame of reference for the horror. Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team. The actual gameplay of Mouthwashing is less consistent than the story. Most of it goes down smooth, and there are a few strokes of genius that continue to impress me. Then there are some stinker moments that really crapped in my soup⁠—and not like, \"This game is supposed to make me feel bad,\" more like, \"This feels like a mistake, or I am frustrated and missing something.\" For the most part, Mouthwashing has very straightforward problem solving: Finding various forms of key (numerical code, isopropyl alcohol, gun) to open various forms of lock (door, REDACTED, REDACTED). Optional hidden ID cards for each crew member make for a nice scavenger hunt throughout the game, and I dig how the mess hall food processor's recipe system can be monkeyed around with outside its big story beats. The way you have to click around to pry open Curly's jaw and feed him painkillers is a brilliant mechanic that's gruesomely echoed in various scenes throughout the game. Mouthwashing takes a few stabs at more hands-on gameplay where it mostly falters. There are two puzzles right at the end of the game that are, aesthetically and thematically, absolute heaters: Climactic, shocking moments that really socked me in the gut. But my horror and disgust were undermined by them being fiddly, obtuse little exercises that overstayed their welcome⁠—I'm not proud to say I googled to see what the hell I was supposed to be doing. There's also one stealth and one (sort of) action sequence. The action bit was actually quite good and tense, but the stealth section, yeesh . Under its layers of uncanny dread, it's basically a game of red light green light that goes on for way too long. Doubly so if you're thick as a sack of bricks like me and it takes some trial and error to figure out what's going on. But in terms of atmosphere and narrative⁠—the most important parts of a narrative adventure, I gotta figure⁠—Mouthwashing is a home run. Those crazy Swedes at Wrong Organ popped an absolute dinger and are being rightfully rewarded for it. This is a horror game whose narrative and aesthetics are going to be remembered, celebrated, and emulated moving forward, and it feels like Wrong Organ is just getting started. The future of the Tulpar may not be great, but the future of this group of game devs is bright. Ted has been thinking about PC games and bothering anyone who would listen with his thoughts on them ever since he booted up his sister's copy of Neverwinter Nights on the family computer. He is obsessed with all things CRPG and CRPG-adjacent, but has also covered esports, modding, and rare game collecting. When he's not playing or writing about games, you can find Ted lifting weights on his back porch. You can follow Ted on Bluesky .",
+            "publishedAt": "Thu, 16 Jan 2025 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "TechRadar",
+            "title": "Mouthwashing review: this low-poly horror masterpiece will haunt me for a long time - TechRadar",
+            "url": "https://www.techradar.com/gaming/mouthwashing-review",
+            "extract": "Mouthwashing is one of the shortest horror games I've played but it's going to stay with me for a very long time. Bleak, nasty, and downright scary, it has a lot to say and doesn't hold back. Why you can trust TechRadar We spend hours testing every product or service we review, so you can be sure you're buying the best. Find out more about how we test. Platform reviewed: PC Available on: PC Release date: September 26, 2024 Mouthwashing has made a statement in late 2024. I wouldn't be surprised if you've seen it all over social media, as more streamers and gaming fans are diving straight into the latest indie horror game. It's easy to see why, even just saying the name of the game makes people go \" Mouthwashing ? What kind of name is that?\". Well, nothing can quite prepare you for the next two hours or so worth of gameplay, I can tell you that much. A game with a title so strange deserves to be a wild ride and god, I'm going to be thinking about this for such a long time alongside many of the other best horror games out there. Indie game developers Wrong Organ are the ones to blame for the inevitable onslaught of nightmares I'll have over the coming days, as they've burned their horrifying imagery into my retinas and they're probably feeling pretty gleeful about that. In fact, it's so utterly disturbing I've had a hard time picking out images for this article for fear of scaring away half our audience. I've spared you the worst of it, whether or not you go and see the rest for yourself is up to you. Mouthwashing has a wonderfully sadistic premise. The five-person crew of the Tulpar, a freighter spacecraft owned by Pony Express, find their ship in a state of emergency. It was intentionally crashed, causing irreversible damage, and now its crew is stranded in space. We learn this in the first 30 seconds of the game where a little tagline in the captain's log reads I hope this hurts . It only gets darker from that moment on. Not only are they stranded, and they've had their personal credits docked due to navigational incompetence (you will quickly learn Pony Express likes to dock worker's pay), but food and supplies are rapidly running out. But, hey, they're transporting cargo! Surely there's something of value in there right? They'll be penalized if they take a little peek at what they're transporting, but surely it's worth the risk if you're literally stranded? Well, as the title foreshadows, their cargo is useless. It's just boxes and boxes of mouthwash. No food in sight, nothing useful. As if being stranded wasn't cruel enough. Sanity is in short supply too, and that soon begins to dwindle. We play as Jimmy, the co-pilot of the Tulpar. He's Curly's second in command, and the captain has seen better days. When we meet Curly, we learn he bore the brunt of the damage from the crash, rendering him mute, physically scarred, and without any hands or feet. He's in a terrible condition and has a frightening appearance, something the game does not shy away from. The rest is made up of Anya, the nurse and sole female member of the crew (yes, that is an uncomfortable experience), Daisuke the cheerful, naive intern whose parents forced him to get the job, and Swansea the gruff, recovering alcoholic mechanic. The game is non-linear and moves before and after the big crash, where we get to see the dynamics between the characters and Jimmy's worsening mental state. His inevitable breakdown is where the real horror comes in. During the height of Jimmy's frightening breakdown, he hallucinates a party scene. I'm not going to include an image from the real scary moment, that would be a spoiler, but Curly looking ominous next to a cake should do the trick. You will know the party scene when you get there, and then you'll end up wishing you were anywhere but. It's important to note that Mouthwashing is a very surreal game. You find yourself in impossible locations, you see things that don't exist, and much of the game is Jimmy hallucinating the most horrible stuff. There are a few jump scares here and there, especially the climactic vent scene near the end of the game, but much of the horror comes from the psychological aspects. Horrible visuals, sudden text popping up on-screen, and Jimmy's often deranged decisions are far scarier than things that go bump in the night. Or day. Frankly, it's hard to tell what time it is onboard the Tulpar and that's also pretty scary. One of the Steam tags does describe the game as a walking simulator, but don't be surprised if it's more of a \"frozen on the spot\" simulator because you're bracing yourself for whatever horrors await behind closed doors or hidden inside vents. The game is dialogue-heavy in a lot of places - you'll read a brilliant monologue from Swansea late in the game - but the scares are in abundance too. It's hard to wax lyrical about how great this game is without going into full spoilers, so you're just going to have to see for yourself. There's a limited amount of voice acting here but the sounds we do hear are crafted in such a way it'll make your skin crawl. Curly's wails and moans of pain, screaming sounds, and eerie corporate jingles are all this game needs to pack a very effective punch. It makes way for the haunting soundtrack to do most of the legwork, which only elevates the horror. The less said about this, the better, as it really is a game you should go in and experience for yourself. You'll learn so much about the characters for better and for worse, and it leaves a lasting impression. You play for a couple of hours, but it will stay with you for much, much longer. You like surrealism in games The game goes off the rails pretty quickly and you'll end up navigating some pretty baffling scenarios involving hallucinations, distortions, and strange landscapes. If you're put off by weird, unrealistic visuals, a different kind of sci-fi horror is better for you. You like reading There's an absence of voice acting here, so you'll be expected to read a lot to figure stuff out. If you like piecing together stuff via text-based clues instead of skipping dialogue, Mouthwashing is right for you. Take your time, explore properly, and absorb everything you're told. You're squeamish This game is incredibly grisly and dark. Expect scenes of violence, torture, references to sexual assault (note: this is subtle but still upsetting), as well as some really in-your-face imagery. Don't let the lack of high-fidelity graphics fool you, it's deeply unpleasant without a need for high definition. You want combat Although the game is visceral and violent in places, there is no traditional combat in Mouthwashing . Instead, you walk around and interact with things, which might be too slow a pace for some players. The thrills and chills don't come from fighting here. Mouthwashing is very easy to navigate. There are different language and subtitling options, and since 99% of the dialogue is not spoken and comes up as text, it's very clear and easy to understand. You can adjust your camera sensitivity too, but I played on the default settings and had no issues. There are also quite a lot of flashing images and things suddenly popping up that are unavoidable, and visually it can be jarring and distorted, but that is simply the nature of the game rather than a technical issue. If you do find yourself affected by these things, just be aware it's a very unforgiving game in that sense. I tested Mouthwashing for around two hours and finished the main game. I played the game using a Lenovo Legion 5-15ACH6H gaming laptop with Beats Flex wireless headphones and a PS5 DualSense Wireless Controller . I also did additional testing with the laptop’s built-in keyboard and Steelseries Aerox 9 wireless gaming mouse, to check that the game ran smoothly in both modes. Lucy is a long-time movie and television lover who is an approved critic on Rotten Tomatoes. She has written several reviews in her time, starting with a small self-ran blog called Lucy Goes to Hollywood before moving onto bigger websites such as What's on TV and What to Watch, with TechRadar being her most recent venture. Her interests primarily lie within horror and thriller, loving nothing more than a chilling story that keeps her thinking moments after the credits have rolled. Many of these creepy tales can be found on the streaming services she covers regularly. When she’s not scaring herself half to death with the various shows and movies she watches, she likes to unwind by playing video games on Easy Mode and has no shame in admitting she’s terrible at them. She also quotes The Simpsons religiously and has a Blinky the Fish tattoo, solidifying her position as a complete nerd.&nbsp;",
+            "publishedAt": "Sun, 01 Dec 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Eurogamer.net",
+            "title": "Mouthwashing review - brilliantly refreshing and unflinching horror - Eurogamer.net",
+            "url": "https://www.eurogamer.net/mouthwashing-review",
+            "extract": "Mouthwashing begins with a series of contradictions. \"I hope this hurts,\" your mission log reads after listing the number of days your space freighter has spent hauling cargo across the cosmos for your bosses back at Pony Express. \"Steer right,\" you decide, after your ship's computer tells you specifically to deviate left in order to avoid a collision with an unknown orbital body. Then it's time to use the emergency key to override the cockpit console and disengage the autopilot, sealing your fate along with those of your four other crew members in the process. You never have a say in any of these events - you must simply follow the instructions as the game presents them to you, even though every bone in your body (and the ship's blaring red warning siren) is crying out for you to do the opposite. It's unclear what's led you to this point, but over the course of the next three hours, Mouthwashing will lay it all out in stark and unrelenting detail, jumping through time before and after this horrific accident-slash-act of sabotage to paint a complete and desperate picture of your crew's descent into blinkered and unerring despair. It's certainly not the lightest way to spend an evening, but trust me when I say you'll want to strap in for everything Mouthwashing has to throw at you regardless. For despite the futility of your remaining crew's situation, Mouthwashing is a wildly inventive horror game that plays with the boundaries of time and space to exhilarating effect, and all with a gleeful glint in its large and unblinking eyeball. It's not so much a scary game as one that simultaneously delights in pulling the rug out from beneath your feet while also extending an eager hand to haul you back up so you can see what's coming next, leaving you utterly in thrall to its dark and absurdist humour as you're whisked through time from one vignette to the next. To say any more of its story would no doubt ruin many of the surprises that are best discovered for yourself. But as you ferry your crew between the days leading up to the crash, and the months spent desperately trying to survive afterwards, developer Wrong Organ makes wonderful use of its small and intimate setting. Your ship, the creaky and slightly dilapidated Tulpar, only ever consists of a handful of rooms and winding, scratched up corridors, but each of them proves surprisingly elastic in the before and after. As detritus builds up, tempers fray and everything starts to unravel, your route through them gets reconfigured, the focus of your next task shifting from room to room as others get blocked off or slammed shut after an argument. It's remarkable how much it feels like an active working environment while also being a kind of houseshare in space, with certain crew mates always retreating to their designated offices when things get tense. And when some chapters last barely a minute, every lap you take through these rooms always manages to feel different from the last. That's partly down to its non-linear time-hopping, of course, and the clear visual distinctions between each jump make it easy to see at a glance exactly where you've landed on the sliding scale of 'fine' to 'well and truly f*****'. As the colour palette drifts from cool and measured blues to manic, searing reds, sleeping bags become messier, food cans start to mount in the lounge, and yes, I think I know exactly what caused that enormous dent in the now flickering wall-to-ceiling TV screen there, too. As you might expect from such temporal trickery, knowledge you obtain in the past gains increasingly new significance in the present as you try and find a way forward, and as your understanding of the ship and its various tools grow, the more it begins to open up as its secrets bubble to the surface. It's very well done, but the thing Mouthwashing does best of all is how it remixes these spaces as potent reflections of your crew's internal mindstates. In the run-up to the crash, for example, you take control of Captain Curly, who's suspiciously eager to get through his imminent psych evaluation by repeating the same answers he gave for the last one. A little bit of a red flag, perhaps, but as he moves on to meet another crew member in the cockpit, he suddenly finds himself locked into going down a far too long staircase (which definitely wasn't there the last time you made this journey), until he arrives at an endless, cosmic pool where abstract parts of the ship start erupting from its surface accompanied by blaring red warning panels. Such psychological disconnects are a surprisingly frequent occurrence in Mouthwashing, but the speed and ease at which they slide into view is brilliantly unnerving, seamlessly blending into your everyday activities like it was nothing at all. It's not just Curly who's a little worse for wear. Later, as newly-appointed leader Jimmy, you'll also have to navigate a surreal foray into the ship's almost Tardis-like cargo hold, boxes stretching in every direction while an invisible, roaring beast rampages through a sea of ruffling cardboard. Your company's mascot, Polee the anthropomorphic horse, also takes on almost Robbie the Rabbit levels of creepiness, too, though without succumbing to the gore and squeamishness of Silent Hill more generally. Visually, these segments are always incredibly arresting, but their meaning is never so explicit that it gives the game away. You're afforded the space to come to your own conclusions about their wider significance and meaning, and when many contain abstract flashforwards of things to come, it only hooks you in deeper to see it through to the end. Mouthwashing also isn't afraid to have a laugh at its own expense. Its chunky, PS1-era visuals give everything a wonderful dollhouse-like quality, from the big tactile buttons of the Tulpar's consoles and code machines to the posable action figure-like bodies of your crewmates, as if the entire ship was just one big plaything to do with as you please. Nowhere is this more potent than the moments where, as new, post-crash captain Jimmy, you must lever open Curly's now mummified jaw to pop in some painkillers, all while his glaring, comically large eye watches you from beneath his bandages. It's a horrific, but bleakly funny kind of interaction, not least when you can stand there, opening and closing his jaw like some big toothy kitchen bin almost indefinitely. It doubles down on this playful, but subtle sense of self-awareness later on, too, both in its climatic set pieces (of which I will say no more for fear of spoilers) and in the physicality of its controls. A barcode scanner that was once used to reveal codes and open locked doors becomes a tool to follow ghastly blood splatters, while the exaggerated, almost cartoonish saws of your analogue stick to cut a birthday cake get repurposed into something altogether grislier right toward the end. The actions themselves may be simple, but the way they're recast in different lights only strengthens how thin the line is between past and present here, and what's real and imagined. Similarly, the way each scene ends with an audio and visual stutter before the next one loads into view almost pixel by pixel only serves to underline that not everything is as it seems. The crew members themselves tie it all together. They're beautifully drawn creations, their foibles, worries and flaws all teased out gradually over time and to regularly devastating effect. Just when you think you've got the measure of the cantankerous Swansea, green and gullible Daisuke, Jimmy's disgruntled sense of entitlement, nervous and anxious Anya, and the clearly not right Curly, its taut and confident plotting throws yet another curveball your way that sheds fresh light on everything that's come before it. The more you play Mouthwashing, the more you can feel the foundations of what you know constantly shifting beneath your feet, and it's always absolutely thrilling. There are a couple of occasions where its snappy pacing comes a little undone, admittedly - though thankfully only two, due to some hazily-communicated stealth rules and instant-death restarts - but on the whole, Mouthwashing is a visceral tour-de-force from start to finish. It takes a long, hard look at how quickly (and gently) a human mind can unravel under pressure, and how corporate structures can both support and destroy those holding them up, giving meaning and purpose (however ridiculous) to those who'd struggle to survive outside them. It's also not afraid to question what 'taking responsibility' really means, both from a personal point of view and more holistically. It's a command you're frequently tasked with as the game reaches its conclusion, but much like Mouthwashing's opening, the ways in which you're able to realise that objective probably aren't going to be what you pictured originally. Its dizzying and delicious contradictions remain, and they feel downright refreshing.",
+            "publishedAt": "Thu, 31 Oct 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "GamesRadar+",
+            "title": "After hitting 500,000 copies sold and nearly 24,000 reviews on Steam, viral $13 horror game Mouthwashing is coming to consoles this year - GamesRadar+",
+            "url": "https://www.gamesradar.com/games/horror/after-hitting-500-000-copies-sold-and-nearly-24-000-reviews-on-steam-viral-usd13-horror-game-mouthwashing-is-coming-to-consoles-this-year/",
+            "extract": "Mouthwashing, one of the most disturbing horror games I've ever played, is leaving Steam exclusivity and coming to consoles this year. In a Steam update , developer Wrong Organ reveals the game has sold 500,000 copies on Steam, paving the way for a digital and physical release on PS5 and Switch. If you haven't heard of Mouthwashing, I strongly urge you to check out my colleague Leon's wonderful analysis of its philosophical dissection of mortality and acceptance , and/or our comprehensive writeup on its breakout success last year . I'm just here to tell you it's coming to consoles in 2025. If you're still here, just know that Mouthwashing is a deeply upsetting game, and I mean that sincerely. It's a lean, grimy, low-poly existential crisis about the doomed crew of a lost spaceship. It deals in such heavy themes as suicide, cannibalism, and alcoholism. It is not very fun, but it is incredibly thought-provoking and rewarding in its own way if you manage to get through its three-hour campaign. Mouthwashing isn't for everyone, and honestly to this day I'm not really sure how I feel about it. In much the same way that I feel about A24 movies, Mouthwashing isn't a game I would willingly play more than once, and it's not one I even particularly enjoyed playing at all, but I'm glad I did. I would much rather play Resident Evil Village for the third time, just like I'd rather watch Scream for the hundredth time before re-watching Midsommar, but both games/movies have their place in their respective pantheons. Anyway, there's no release date yet for Mouthwashing on console. Just 2025. Until then, you can play it on PC and then stare into the void for a few hours afterward. Sign up to our Switch 2 Spotlight newsletter to make sure you get the very latest news on Nintendo's new console and its games every week After earning an English degree from ASU, I worked as a corporate copy editor while freelancing for places like SFX Magazine, Screen Rant, Game Revolution, and MMORPG on the side. I got my big break here in 2019 with a freelance news gig, and I was hired on as GamesRadar's west coast Staff Writer in 2021. That means I'm responsible for managing the site's western regional executive branch, AKA my home office, and writing about whatever horror game I'm too afraid to finish.",
+            "publishedAt": "Wed, 19 Feb 2025 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Rock Paper Shotgun",
+            "title": "Mouthwashing review: converging timelines make for an impressive and succinct descent into madness - Rock Paper Shotgun",
+            "url": "https://www.rockpapershotgun.com/mouthwashing-review",
+            "extract": "Mouthwashing 's greatest triumph is placing you at the scene. The first being the most obvious crime: a captain steering their space freighter into harm's way, entirely on purpose. You're there, staring through the eyes of the person in the cockpit. You open the locker and grab the key and insert it into the safety override panel with a satisfying click. You see the plastic casing spring open and the red button emerge. You press it and listen to the sirens whirr. You grab the steering wheel and yank it. Right from the start, you want to know why that's just happened and where, perhaps, did your character show signs of excess plaque and a disregard for flossing. But the scene's changed! And you're Jimmy, a bloke on a space freighter however many months before the crash. You learn that you were in the middle of hauling thousands of bottles of mouthwash for a company called Pony Express. After the captain's actions, you're now shipwrecked with very little hope of survival. And the mouthwash? Yeah, it's clogged up 90% of the ship, so only a few tunnels and areas are accessible. Still, you meet your crewmates who aren't overly happy with the situation but surviving nonetheless. Swansea is a grumpy veteran and engineer, Daisuke is his surf bro intern, there's the ever anxious nurse Anya, and&hellip; Captain Curly who lies on a stretcher in the medical room. Basked in the orange glow of a sunset scene projected over his bandaged shoulder, Curly is a horribly disfigured victim of the crash, and a brilliantly upsetting flash of blood-soaked bandages and red scar tissue: a beacon and a clever reminder that, yes, it might seem sort of fine at that very second, but it's only going to get a whole lot darker. To say any more about the story would be to spoil a horror game that only takes maybe a couple of hours to finish (perhaps a tad more or less). Still, it's how it presents you with scenes that grants the game a compelling cinematic shape. Where other games hit you with natural closing sequences, like bosses or fades to black, Mouthwashing is abrupt. You might latch a door closed and the game will freeze and the PSX visuals will bleed, a chugging noise in the background reminiscent of a tape spooling to a close. It's really quite something. Not only is it a clever visual, though, it's a way of converging timelines that let you piece together important context. Early on you bear witness to the crew's first foray into survival and how they cope with the crash. The Pony Express mascot in the lounge is pristine and people have provisions next to their sleeping bags. Then the scene might switch and it's weeks out from the crash. Here, you get an insight into a freighter before stress and pressure and despair filtered into everyone's psyche. As one timeline moves forwards, the other stays close behind. You might switch to that scene, where you're latching a door closed in a panic - but you don't know why. Oh don't worry, you'll learn, as the first flashback might start you in the lounge, where the Pony Express mascot lies splintered apart. And like I said earlier, you live through it all, and it really helps plant you in the ship as you both piece together how the story ends and everyone's inevitable descent into madness. Not only is it a brilliantly realised space, with the ship's narrow tunnels forever feeling a bit too quiet and twisty, or wall screens projecting calming night or day scenes - it's a pleasure (nightmare) on the ears. The hollow clunk of your steps, the sound of Curly's jaw creaking open as you plop a painkiller into his mouth, and the hum of your scanner really do envelop you in the ship's increasingly oppressive atmosphere. Sounds? Spot on. Stuff you do with your hands? Also great. The make-up of what you actually do on the ship is simple, but wonderfully tactile. Objectives are often curt and sometimes bizarre, where Curly might request a cake, so you turn to the retro-futurist food-making machine and engage in some immerse simmery. You flick through instructions pinned to a wall, then find the sachets and plop them into the machine in the correct order, the machine depositing the finished article with a ping. I like how Mouthwashing always involves you in everything, where even the simplest actions have this air of, \"I bet this'll affect the future timeline in some horrible way\". You never feel at ease. I wouldn't say, though, that Mouthwashing is all that scary; coming from a massive wimp like me. And I understand that scariness is subjective, but just know that this isn't a big, big jumpscare sort of experience. I'd say it's more upsetting and grisly, with only a couple of surreal sequences that are actually frightening from a threat standpoint (someone or something is out to get you). Otherwise, there's a lot of weirdness or yikes-ness, as you endure psychotic breaks spliced into scenes, where the ship contorts and eyes might spring from the walls. Sometimes I'd say it suffers from a bit of surrealist tunnel meandering that drags on for a little too long, or surrealist interpretations of your character's psyche that seem a bit too on the nose. Some scenes also suffer from a lack of direction, where it's like, \"Go here\", and you might run around the ship for ages bumping your nose into every interactable thing, hoping it's the interactable thing that'll help you progress. On a couple of occasions, I actually turned to a walkthrough because I was genuinely a bit stumped. One solution I may have figured out if I really put my two brain cells to work, but one other? Nah, not a chance. Mouthwashing's a hard one to review, namely because I have to dance around the story in fear of spoiling it for you. I hope I've at least got across how it tells the story and how it really is a well-told, succinct descent into a crew's deepest darkest secrets and struggles. Trust me, you'll want to play it in one or two sittings, mainly because you won't be able to peel yourself away from it. The only times you might, are when it doesn't signpost those solutions well enough. Go forth and swill your mouth out with this one, I say.",
+            "publishedAt": "Wed, 09 Oct 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — XBOX",
+            "url": "https://www.youtube.com/watch?v=HKhCriqXPiE",
+            "extract": "Verified public, embeddable promotional trailer: Mouthwashing | XBOX Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 5,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 550,
+          "candidatesFound": 32,
+          "articlesFetched": 9,
+          "fetchDiagnostics": {
+            "attempted": 32,
+            "httpErrors": 8,
+            "untrustedFinalUrl": 2,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 5,
+            "resolutionFailed": 13,
+            "finalHosts": [
+              "pcgamer.com",
+              "techradar.com",
+              "gamesradar.com",
+              "eurogamer.net",
+              "rockpapershotgun.com"
+            ]
+          },
+          "independentReviewCount": 5,
+          "distinctReviewPublishers": [
+            "pcgamer.com",
+            "techradar.com",
+            "eurogamer.net",
+            "gamesradar.com",
+            "rockpapershotgun.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence.",
+        "youtubeVideoId": "HKhCriqXPiE",
+        "youtubeVideoTitle": "Mouthwashing | XBOX Launch Trailer",
+        "youtubeChannel": "XBOX",
+        "homepage": "",
+        "releaseDate": "2024-09-26",
+        "genres": [
+          "Adventure",
+          "Indie"
+        ],
+        "platforms": [
+          "PC"
+        ],
+        "developers": [
+          "Wrong Organ"
+        ],
+        "publishers": [
+          "CRITICAL REFLEX"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Atmospheric",
+          "Story Rich",
+          "First-Person",
+          "Horror",
+          "Gore",
+          "Exploration",
+          "Dark",
+          "Retro",
+          "Space"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": 3,
+        "rating": 4.19,
+        "ratingScale": 5,
+        "votes": 94,
+        "poster": "https://media.rawg.io/media/games/ba1/ba1bf58929130f56be870b6217746aed.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -15469,7 +15993,7 @@
     },
     "2026-12-16": {
       "articles": 0,
-      "requests": 8,
+      "requests": 9,
       "tokens": 0
     }
   },
