@@ -221,7 +221,7 @@ const result = await withRunLock(async () => {
       const resumeStatus = ["researching","writing"].includes(job.status) ? "queued" : job.status === "reviewing" ? "ready" : job.status === "publishing" ? "ready" : job.status;
       job.attempts = (job.attempts||0)+1;
       job.lastError = message;
-      const retryDelay = Math.min(24,Math.pow(2,job.attempts-1))*60*60*1000;
+      const retryDelay = resumeStatus === "verifying" ? 10*60*1000 : Math.min(24,Math.pow(2,job.attempts-1))*60*60*1000;
       const retryAt = new Date(Date.now()+retryDelay).toISOString();
       transition(job,"waiting",{resumeStatus,nextAttemptAt:retryAt,lastError:message});
       await saveState(state);
@@ -229,7 +229,8 @@ const result = await withRunLock(async () => {
         return { action:"provider-deferred", newArticleCreated:false, key:job.key, reason:message, retryAt };
       }
     }
-
+    await saveState(state);
+    throw error;
   }
 });
 console.log("VibeCritic Publishing V3:",JSON.stringify(result));
