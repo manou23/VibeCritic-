@@ -7,6 +7,7 @@ import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import { writeArticle } from "./writer.mjs";
 import { reviewArticle } from "./editorial-reviewer.mjs";
 import { publishArticle, articleFilePath } from "./publisher.mjs";
+import { classifyPublishingFailure } from "./failure-policy.mjs";
 
 const result = await withRunLock(async () => {
   const state = await loadState();
@@ -189,33 +190,43 @@ const result = await withRunLock(async () => {
     return { action:job.status, key:job.key };
   } catch (error) {
     if (Number(error?.requests)>0) daily.requests += Number(error.requests);
+    const failure = classifyPublishingFailure(error);
     if (job && !["published","rejected"].includes(job.status)) {
-      const message = String(error.message||error).slice(0,800);
-      // A factual/editorial rejection is terminal for this candidate. Do not
-      // put the same ambiguous work back into the queue for another costly
-      // generation attempt; the next scheduled cycle will discover another.
-      if (/^Editorial review rejected article\b/.test(message)) {
+      const message = failure.message;
+      if (failure.kind === "candidate-quality" || failure.kind === "candidate-evidence") {
         const rejectedKey = job.key;
         transition(job,"rejected",{lastError:message,article:null,evidence:null,sections:[],nextAttemptAt:null,resumeStatus:null});
         await saveState(state);
-        // Keep the editorial threshold unchanged. Queue a different catalog identity
-        // so one rejected candidate does not end the publishing pipeline.
+        // A candidate that fails evidence or editorial gates is retired for this
+        // cycle. Queue a different identity without weakening any publication gate.
         const alternative = await discoverCandidate(state);
         if (alternative) {
           const queued = enqueue(state,alternative).job;
           await saveState(state);
-          return {action:"candidate-rejected-next-queued",newArticleCreated:false,key:rejectedKey,nextKey:queued.key,reason:message};
+          return {
+            action: failure.kind === "candidate-quality" ? "candidate-quality-rejected-next-queued" : "candidate-evidence-rejected-next-queued",
+            newArticleCreated:false,
+            key:rejectedKey,
+            nextKey:queued.key,
+            reason:message
+          };
         }
-        return {action:"candidate-rejected-no-alternative",newArticleCreated:false,key:rejectedKey,reason:message};
+        return {
+          action: failure.kind === "candidate-quality" ? "candidate-quality-rejected-no-alternative" : "candidate-evidence-rejected-no-alternative",
+          newArticleCreated:false,
+          key:rejectedKey,
+          reason:message
+        };
       }
-      if (/Candidate release date is still in the future|Primary catalog description is too thin|Independent source is too thin|No exact independent encyclopedia match|Independent source title mismatch|At least two independent HTTPS source domains|No verified official YouTube trailer found|Publishing blocked: evidence supports neither|Publishing blocked: limited-evidence article is not publishable|Publishing blocked: preview requires|Publishing blocked: audience rating requires/.test(message)) {
-        transition(job,"rejected",{lastError:message});
-      } else {
-        const resumeStatus = ["researching","writing"].includes(job.status) ? "queued" : job.status === "reviewing" ? "ready" : job.status === "publishing" ? "ready" : job.status;
-        job.attempts = (job.attempts||0)+1;
-        job.lastError = message;
-        const retryDelay = resumeStatus === "verifying" ? 10*60*1000 : Math.min(24,Math.pow(2,job.attempts-1))*60*60*1000;
-        transition(job,"waiting",{resumeStatus,nextAttemptAt:new Date(Date.now()+retryDelay).toISOString()});
+      const resumeStatus = ["researching","writing"].includes(job.status) ? "queued" : job.status === "reviewing" ? "ready" : job.status === "publishing" ? "ready" : job.status;
+      job.attempts = (job.attempts||0)+1;
+      job.lastError = message;
+      const retryDelay = resumeStatus === "verifying" ? 10*60*1000 : Math.min(24,Math.pow(2,job.attempts-1))*60*60*1000;
+      const retryAt = new Date(Date.now()+retryDelay).toISOString();
+      transition(job,"waiting",{resumeStatus,nextAttemptAt:retryAt,lastError:message});
+      await saveState(state);
+      if (failure.kind === "provider-deferred") {
+        return { action:"provider-deferred", newArticleCreated:false, key:job.key, reason:message, retryAt };
       }
     }
     await saveState(state);
