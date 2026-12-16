@@ -33,7 +33,7 @@ const PROVIDER_PATTERNS = [
   /quota|rate limit|temporarily unavailable|timeout|timed out|aborted|fetch failed|network error/i,
   /budget exhausted|capacity exhausted|insufficient capacity|output truncated/i,
   /returned an empty\\/incomplete response|returned invalid\\/incomplete JSON/i,
-  /request too large|model not found|provider .* unavailable/i,
+  /request too large|model not found|provider .* unavailable|All configured writing providers failed|blocked for this run after/i,
   /API key.*(?:missing|invalid)|unauthorized|forbidden/i
 ];
 
