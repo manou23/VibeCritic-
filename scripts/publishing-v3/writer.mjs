@@ -6,6 +6,16 @@ import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rub
 import { validateEditorialCopy, validateArabicFirst } from "./editorial-quality.mjs";
 import { lintArticle } from "./quality-lint.mjs";
 
+export function validateAnalysisHeadings(article) {
+  const headings = [...String(article?.body || "").matchAll(/^#{2,3}\s+(.+?)\s*$/gm)]
+    .map(match => match[1].normalize("NFKC").toLocaleLowerCase("ar").replace(/\s+/g, " ").trim());
+  const distinct = new Set(headings);
+  if (distinct.size < 3) {
+    throw new Error("Article needs at least three distinct analysis headings (found " + distinct.size + ")");
+  }
+  return { analysisHeadings: distinct.size };
+}
+
 export function normalizeFinalRating(text, score) {
   const canonical = Number(score).toFixed(1) + "/10";
   return String(text || "").replace(/(\d+(?:[.,]\d+)?)\s*(?:\/\s*10|من\s*10)/g, canonical);
@@ -101,7 +111,7 @@ export function buildPrompt(evidence) {
     "اكتب معاينة استباقية عربية احترافية لعمل لم يصدر بعد لموقع VibeCritic اعتماداً حصراً على الأدلة.",
     "اللغة إلزامية: اكتب متن body بالعربية الفصحى؛ لا تكتب فقرات إنجليزية. تبقى أسماء الأعمال والأشخاص والعلامات التجارية بلغتها الأصلية عند الحاجة فقط.",
     "هذه معاينة قبل الإصدار وليست مراجعة نهائية. اذكر موعد الإصدار المستقبلي، ولا تمنح درجة أو حكماً نهائياً ولا تدّع تجربة مباشرة. افصل الحقائق عن التوقعات.",
-    "اكتب 650 إلى 850 كلمة عربية مفيدة، مع عرض الفكرة والمعلومات الرسمية وما ننتظره عند الإصدار دون اختلاق تفاصيل أو جودة فنية.",
+    "اكتب 650 إلى 850 كلمة عربية مفيدة، مع ثلاثة عناوين تحليلية مستقلة على الأقل، واعرض الفكرة والمعلومات الرسمية وما ننتظره عند الإصدار دون اختلاق تفاصيل أو جودة فنية.",
     "أخرج JSON صالحاً فقط بالمفاتيح headline, summary, verdict, body, pros, cons. لا تضف scores أو score. يجب أن تكون pros مصفوفة من 3 نقاط إيجابية مؤكدة على الأقل، وcons مصفوفة من نقطتين على الأقل تصفان ما لا يمكن تأكيده بعد، لا عيوباً مختلقة. لا تترك المصفوفتين فارغتين ولا تستبدلهما بنص. summary وverdict لا يقل كل منهما عن 90 كلمة.",
     "ملف الأدلة: " + JSON.stringify(compactEvidenceForPrompt(evidence))
   ] : isAudience ? [
@@ -117,7 +127,7 @@ export function buildPrompt(evidence) {
     "اللغة إلزامية: اكتب متن body بالعربية الفصحى؛ لا تكتب فقرات إنجليزية. تبقى أسماء الأعمال والأشخاص والعلامات التجارية بلغتها الأصلية عند الحاجة فقط.",
     "المصادر المتاحة وصف قاعدة بيانات، ومادة موسوعية، وإعلان ترويجي. هذه المصادر تثبت بعض المعلومات الأساسية فقط، ولا تثبت جودة التنفيذ أو تجربة مشاهدة/لعب. لا تقدّم النص بوصفه مراجعة مشاهدة أو مراجعة نهائية، ولا تدّع تجربة شخصية.",
     "ممنوع وضع أي درجة رقمية أو تقييم من 10 أو ترتيب جودة. لا تملأ محاور الإخراج أو الصورة أو الصوت أو الإيقاع بتخمينات. اذكر بوضوح ما نعرفه وما لا تسمح الأدلة بحسمه.",
-    "اكتب متن body بين 650 و850 كلمة عربية فعلية، دون حشو أو تكرار. استخدم فقط أقساماً تناسب الأدلة: ## ما الذي نعرفه عن العمل؟؛ ## القصة أو الفكرة المعلنة؛ ## معلومات الإنتاج والطاقم؛ ## ما الذي يمكن تأكيده؟؛ ## ما الذي لا نعرفه بعد؟؛ ## لمن قد يهم هذا العمل؟؛ ## خلاصة حدود الأدلة. احذف أي قسم لا تتوفر له معلومات موثقة.",
+    "اكتب متن body بين 650 و850 كلمة عربية فعلية، دون حشو أو تكرار، وبثلاثة عناوين تحليلية مستقلة على الأقل. استخدم فقط أقساماً تناسب الأدلة: ## ما الذي نعرفه عن العمل؟؛ ## القصة أو الفكرة المعلنة؛ ## معلومات الإنتاج والطاقم؛ ## ما الذي يمكن تأكيده؟؛ ## ما الذي لا نعرفه بعد؟؛ ## لمن قد يهم هذا العمل؟؛ ## خلاصة حدود الأدلة. احذف أي قسم لا تتوفر له معلومات موثقة.",
     "لا تصف الإعلان كما لو أنك شاهدت كل مشاهده. لا تستنتج من الملصق جودة الصورة، ولا من أسماء الممثلين جودة الأداء، ولا من التصنيف جودة السرد. لا تخلط بين تقييم الجمهور أو وصف الناشر وبين حكم تحريري مستقل.",
     "اجعل pros ثلاث نقاط من المعلومات أو العناصر المؤكدة فقط، لا مديحاً لجودة غير مثبتة. واجعل cons نقطتين على الأقل من الأسئلة أو الجوانب غير المحسومة، لا عيوباً فنية مختلقة.",
     "verdict خلاصة صريحة من 90 كلمة على الأقل تقول إن هذه قراءة محدودة ولا تمنح حكماً نهائياً. summary لا يقل عن 90 كلمة ويصف العمل مع بيان حدود المعلومات.",
@@ -129,7 +139,7 @@ export function buildPrompt(evidence) {
     "اللغة إلزامية وليست تفضيلاً: يجب أن يكون متن body بالعربية الفصحى، وأن تتجاوز نسبة الحروف العربية 55% من جميع الحروف في المتن. لا تكتب فقرات إنجليزية؛ أبقِ أسماء الأعمال والأشخاص والعلامات التجارية بلغتها الأصلية فقط عند الحاجة.",
     "هذه مراجعة نهائية تحريرية للعمل بعد صدوره، وليست معاينة استباقية ولا مسودة ولا قراءة محدودة. يجب إصدار حكم نقدي واضح ودرجة نهائية مبررة. لا تدّع أنك لعبت اللعبة أو شاهدت الفيلم/المسلسل بنفسك؛ قدّمها بأمانة بوصفها مراجعة تحريرية نهائية مبنية على معلومات موثقة ومواد رسمية ومصادر مستقلة كافية، وافصل بوضوح بين الحقائق والاستنتاجات.",
     "اكتب مراجعة مكتملة ومتماسكة، لا حشواً ولا تكراراً. لا توسّع النص لمجرد بلوغ عدد كلمات؛ لكن لا تختزل التحليل إلى ملخص قصير أو إعادة سرد لبيانات الكتالوج.",
-    "نظّم body بعناوين تحليلية قصيرة تناسب نوع العمل: الفكرة والسياق؛ بناء القصة؛ عناصر التميز؛ اختلاف آراء النقاد؛ الأداء أو أسلوب اللعب؛ الصورة والصوت أو الجوانب التقنية عند توافر أدلة نقدية؛ الجمهور المناسب. اختر ما يلائم العمل فقط.",
+    "نظّم body بثلاثة عناوين تحليلية مستقلة على الأقل، قصيرة وتناسب نوع العمل: الفكرة والسياق؛ بناء القصة؛ عناصر التميز؛ اختلاف آراء النقاد؛ الأداء أو أسلوب اللعب؛ الصورة والصوت أو الجوانب التقنية عند توافر أدلة نقدية؛ الجمهور المناسب. اختر ما يلائم العمل فقط.",
     "لا تضع داخل body قسمي ## الحكم النهائي أو ## هل يستحق وقتك؟؛ فهما يعرضان في حقول verdict وsummary/مكونات الصفحة المنفصلة. لا تكرر pros وcons داخل body؛ اجعلها في مصفوفتَي JSON المخصصتين.",
     "قدّم تفاصيل محددة لا كلاماً إنشائياً عاماً. اربط كل معلومة أو استنتاج نقدي محدد بالمصدر المناسب بذكر اسم الناشر داخل الفقرة، وميّز بوضوح بين المعلومة الرسمية ورأي الناقد والاستنتاج التحريري. قارن بين المصادر النقدية المستقلة ولا تنسب رأي مصدر واحد إلى إجماع النقاد. لا تخترع أحداثاً أو مشاهد أو آليات لعب أو أداءً أو مشكلات تقنية أو انطباعات تجربة مباشرة. إذا لم تتوفر أدلة كافية على عنصر بعينه، لا تملأ الفراغ بالتخمين.",
     "استخدم المصادر النقدية المستقلة المتاحة واذكر أسماء ناشريها بوضوح. لخّص نقاط الاتفاق والاختلاف دون ادعاء إجماع غير موجود. يمكن الاستفادة من قسم Reception في ويكيبيديا كملخص ثانوي لاستقبال النقاد، مع نسبته صراحة إلى ويكيبيديا وعدم تقديمه كمصدر أولي. استخدم TMDB والبيانات الرسمية للحقائق التعريفية والإنتاجية، وOMDb لمؤشرات Rotten Tomatoes وMetacritic عند توفرها مع تاريخ الفحص. لا تخلط تقييمات المنصات بدرجة VibeCritic. لا تمنح أي محور درجة إلا إذا دعمه نقد منشور واضح.",
@@ -145,6 +155,12 @@ export function buildPrompt(evidence) {
 }
 export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWords, repairGuidance, retryGuidance) {
   const message = String(qualityError?.message || qualityError || "quality validation failed");
+  if (/Article needs at least three distinct analysis headings/i.test(message)) {
+    return prompt
+      + "\n\nفشل فحص بنية التحليل: يجب أن يحتوي body على ثلاثة عناوين تحليلية مستقلة على الأقل بصيغة Markdown (## أو ###). أعد بناء المتن مع 3 إلى 5 أقسام مختلفة فعلاً، ولكل قسم تحليل محدد مرتبط بالأدلة، لا تغيّر العناوين شكلياً ولا تكرر الفكرة نفسها. احتفظ بالمعلومات الصحيحة في المسودة، ولا تضف وقائع أو مصادر أو تجربة شخصية غير موثقة. أعد JSON كاملاً صالحاً مع الحفاظ على الحقول والدرجات الصحيحة. المسودة السابقة: "
+      + JSON.stringify(draft)
+      + "\n\n" + repairGuidance;
+  }
   if (/Arabic-first requirement failed|duplicate section headings|Final verdict and worth-your-time sections/i.test(message)) {
     return prompt
       + "\n\nفشلت المسودة في شرط اللغة أو تنظيم الأقسام. أعد كتابة body كاملاً بالعربية الفصحى من البداية، واجعل الحروف العربية أكثر من 55% من جميع حروف المتن. لا تكتف بترجمة العناوين؛ ترجم التحليل كله مع الحفاظ على أسماء الأعمال والأشخاص الأصلية عند الحاجة. احذف العناوين المكررة وقسمي الحكم النهائي وهل يستحق وقتك من body، ولا تكرر pros وcons داخله. لا تحذف الأدلة أو تختلق معلومات. المسودة السابقة: "
@@ -192,6 +208,7 @@ export async function writeArticle(evidence) {
   let generation = first;
   try {
     result = assemble(first.value,evidence);
+    validateAnalysisHeadings(result.article);
     if (isPreview) validateArabicFirst(result.article); else validateEditorialCopy(result.article);
     const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; "));
   } catch (qualityError) {
@@ -206,7 +223,7 @@ export async function writeArticle(evidence) {
     const listRepairGuidance = "شرط إلزامي مستقل: أخرج pros كمصفوفة JSON تحتوي 3 عناصر نصية غير فارغة على الأقل، وcons كمصفوفة JSON تحتوي عنصرين نصيين غير فارغين على الأقل. استخرجها من الأدلة والمتن فقط؛ في المعاينة أو مقال الجمهور أو القراءة المعلوماتية، عبّر في cons عن حدود ما تثبته المعلومات بدلاً من اختلاق عيوب. لا تحذف هذين المفتاحين ولا تضعهما كسلسلتين نصيتين. إذا تعذر إثبات نقطة إيجابية، لا تخترعها؛ أعد صياغة النقاط كحقائق محددة مدعومة بالمصادر. ";
     const retryPrompt = buildQualityRetryPrompt(prompt, first.value, qualityError, minimumWords, listRepairGuidance, retryGuidance);
     const retry = await generateJson(retryPrompt, { providerId:first.provider, fallbackOnProviderFailure:true, maxTokens:14000 });
-    try { result = assemble(retry.value,evidence); if (isPreview) validateArabicFirst(result.article); else validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; ")); }
+    try { result = assemble(retry.value,evidence); validateAnalysisHeadings(result.article); if (isPreview) validateArabicFirst(result.article); else validateEditorialCopy(result.article); const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; ")); }
     catch (error) { error.requests = (Number(first.requests)||1) + (Number(retry.requests)||1); throw error; }
     generation = { provider:retry.provider, tokens:(Number(first.tokens)||0)+(Number(retry.tokens)||0), requests:(Number(first.requests)||1)+(Number(retry.requests)||1) };
   }
