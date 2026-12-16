@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-16T20:32:57.294Z",
+  "updatedAt": "2026-12-16T21:16:41.174Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -16249,16 +16249,341 @@
         "popularity": 280,
         "source": "RAWG"
       },
-      "status": "queued",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-16T20:32:57.294Z",
-      "updatedAt": "2026-12-16T20:32:57.294Z",
+      "updatedAt": "2026-12-16T21:16:33.888Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Peglin",
+        "type": "game",
+        "collectedAt": "2026-12-16T21:16:33.888Z",
+        "sourceId": "game:724095",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/peglin",
+        "overview": "The dragons have been popping peglins and stealing all of your gold for as long as you can remember. Enough is enough. It's time to venture through the woods, conquer the fortress, and delve into the heart of the dragon's lair to take back what's yours and teach those dragons a lesson. Peglin plays like a combination of Peggle and Slay the Spire. The enemies are tough, and if you're defeated your run is over, but you've got powerful orbs with special effects and incredible relics that influence both your enemies and the physics you'll use to defeat them.Features: Collect and upgrade powerful orbs and relics to defeat the monsters and bosses that stand in your way. Fight enemies with Pachinko-like gameplay - hit more pegs to do more damage. Use crit potions, refresh potions, and bombs wisely. Explore a new forest every time, with different orbs, enemies, and surprises along the way.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/peglin",
+            "extract": "The dragons have been popping peglins and stealing all of your gold for as long as you can remember. Enough is enough. It's time to venture through the woods, conquer the fortress, and delve into the heart of the dragon's lair to take back what's yours and teach those dragons a lesson. Peglin plays like a combination of Peggle and Slay the Spire. The enemies are tough, and if you're defeated your run is over, but you've got powerful orbs with special effects and incredible relics that influence both your enemies and the physics you'll use to defeat them.Features: Collect and upgrade powerful orbs and relics to defeat the monsters and bosses that stand in your way. Fight enemies with Pachinko-like gameplay - hit more pegs to do more damage. Use crit potions, refresh potions, and bombs wisely. Explore a new forest every time, with different orbs, enemies, and surprises along the way.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Peglin",
+            "extract": "Peglin is a roguelike video game developed by Red Nexus Games and published by IndieArk and BlitWorks Games. It was released for PC on April 25th of 2022, on iOS and Android on April 11 of 2023, and Nintendo Switch on August 27th of 2024, once the full version became available. The game contains Pachinko-like gameplay that the player uses to progress through the game and defeat the final boss. Players must carefully balance their own attacks and health as the game uses turn-based RPG between the protagonist and monsters. == Gameplay == Users begin as a small, green goblin designed in pixel-art graphics who uses orbs to blast through different levels of bouncing pegs. There are four different goblin classes: Peglin, Balladin, Roundrel, and Spinventor. Peglin is the base class, and the other three are unlocked through gameplay. Each class has its own ability. Players fight through popping pegs by shooting orbs. Different orbs have various effects, and the game uses deck-building techniques as players strategically choose and discard which power-ups they would like. There is an element of luck as orbs bounce at varying angles on pegs. As pegs are hit, damage points add up and are distributed...",
+            "receptionExtract": "== Reception == ''Peglin'' won best design at the 2022 Taipei Game Show, an event where developers show off their games to attendees. ''TouchArcade'' gave ''Peglin's'' Early Access a 4.5/5 stars.",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Peglin#Reception",
+            "extract": "== Reception == ''Peglin'' won best design at the 2022 Taipei Game Show, an event where developers show off their games to attendees. ''TouchArcade'' gave ''Peglin's'' Early Access a 4.5/5 stars.",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — rednexus.games",
+            "url": "https://rednexus.games/",
+            "extract": "Peglin is a Pachinko Roguelike - Fight enemies by collecting special orbs and popping pegs to deal damage. Acquire special relics that radically change the game and ensure no two runs are the same. Aim carefully to survive in this unique turn-based RPG! Fowl Damage is an atmospheric puzzle platformer where your default jump provides enough fall damage to destroy you! Carefully manage your jumps and falls as you adventure through this chilling, beautiful, and occasionally cute world. Friday Night Bullet Arena is the first game published by Red Nexus Games. FNBA is a top-down local-multiplayer bullet-bouncin' shoot-a-thon with a twist (or twelve)! Red Nexus Games is a Canadian indie studio founded by Dylan Gedig . We focus on creating delightful indie games that we would like to play. From our first game release in 2016 our games have been enjoyed by hundreds of thousands of people and received accolades from all over the world.",
+            "kind": "official"
+          },
+          {
+            "name": "YouTube — ID@XBOX",
+            "url": "https://www.youtube.com/watch?v=JZr4G1qkyxo",
+            "extract": "Verified public, embeddable promotional trailer: Peglin Xbox Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 207,
+          "candidatesFound": 14,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 14,
+            "httpErrors": 4,
+            "untrustedFinalUrl": 2,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 8,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "JZr4G1qkyxo",
+        "youtubeVideoTitle": "Peglin Xbox Launch Trailer",
+        "youtubeChannel": "ID@XBOX",
+        "homepage": "https://rednexus.games/",
+        "releaseDate": "2024-08-27",
+        "genres": [
+          "RPG",
+          "Strategy",
+          "Casual",
+          "Indie"
+        ],
+        "platforms": [
+          "macOS",
+          "PC",
+          "Nintendo Switch",
+          "Web"
+        ],
+        "developers": [
+          "Red Nexus Games",
+          "Lucas Cardoso",
+          "Blumstengel",
+          "Gedig"
+        ],
+        "publishers": [
+          "IndieArk",
+          "Red Nexus Games"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Steam Achievements",
+          "Full controller support",
+          "Steam Cloud",
+          "RPG",
+          "2D",
+          "Fantasy",
+          "Pixel Graphics",
+          "Early Access",
+          "stats",
+          "Retro",
+          "Turn-Based"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": 3,
+        "rating": 3.57,
+        "ratingScale": 5,
+        "votes": 27,
+        "poster": "https://media.rawg.io/media/games/ab5/ab58f8d099d65779e353fa8889fff4e4.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:987121": {
+      "key": "game:987121",
+      "type": "game",
+      "id": "987121",
+      "title": "ANOMALOUS COFFEE MACHINE",
+      "item": {
+        "type": "game",
+        "id": "987121",
+        "name": "ANOMALOUS COFFEE MACHINE",
+        "date": "2024-08-11",
+        "popularity": 289,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T21:16:35.956Z",
+      "updatedAt": "2026-12-16T21:16:36.324Z",
       "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "No exact independent encyclopedia match for ANOMALOUS COFFEE MACHINE"
+    },
+    "game:987039": {
+      "key": "game:987039",
+      "type": "game",
+      "id": "987039",
+      "title": "Supermarket Together",
+      "item": {
+        "type": "game",
+        "id": "987039",
+        "name": "Supermarket Together",
+        "date": "2024-08-09",
+        "popularity": 317,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T21:16:36.864Z",
+      "updatedAt": "2026-12-16T21:16:37.247Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Supermarket Together"
+    },
+    "game:983925": {
+      "key": "game:983925",
+      "type": "game",
+      "id": "983925",
+      "title": "Chained Together",
+      "item": {
+        "type": "game",
+        "id": "983925",
+        "name": "Chained Together",
+        "date": "2024-07-19",
+        "popularity": 271,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T21:16:38.526Z",
+      "updatedAt": "2026-12-16T21:16:39.442Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Chained Together",
+        "type": "game",
+        "collectedAt": "2026-12-16T21:16:39.441Z",
+        "sourceId": "game:983925",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/chained-together-2",
+        "overview": "Dive into the epic adventure of \"Chained Together\"Begin your journey in the depths of hell, chained to your companions. Your mission is to escape hell by climbing as high as possible. Each jump requires perfect coordination to scale the platforms and escape the scorching heat. Traverse a multitude of worlds, each offering unique challenges. Diverse Worlds to ExploreEach world introduces new challenges.Solo or Multiplayer ModeWhether you're going it alone or teaming up with friends locally, the game adapts to fit the number of players, supporting local multiplayer for up to 4 players.Realistic Chain PhysicsThe chain is not just a visual element. It is governed by a physics simulation that allows it to wrap around platforms.3 Game ModesThe game features several difficulty modes: Beginner, Normal, and Lava mode. Beginner: An option in the pause menu allows you to teleport back to the highest point you reached before a significant fall. Normal: No specific help, you fall in case of failure and must start over. Lava: You must climb quickly before the lava engulfs you.The leaderboard and Steam achievements are only valid in Normal and Lava modes.Auto SaveIn Beginner and Normal modes, there is a regular autosave that will allow you to resume your game where you left off if you wish to play the game multiple times (provided you are in the same mode and with the same number of players).LeaderboardsTrack your escape speeds with leaderboards that compare completion times across different player configurations. Whether solo or in cooperation with up to 4 players in multiplayer mode, each step brings you closer to the summit!",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/chained-together-2",
+            "extract": "Dive into the epic adventure of \"Chained Together\"Begin your journey in the depths of hell, chained to your companions. Your mission is to escape hell by climbing as high as possible. Each jump requires perfect coordination to scale the platforms and escape the scorching heat. Traverse a multitude of worlds, each offering unique challenges. Diverse Worlds to ExploreEach world introduces new challenges.Solo or Multiplayer ModeWhether you're going it alone or teaming up with friends locally, the game adapts to fit the number of players, supporting local multiplayer for up to 4 players.Realistic Chain PhysicsThe chain is not just a visual element. It is governed by a physics simulation that allows it to wrap around platforms.3 Game ModesThe game features several difficulty modes: Beginner, Normal, and Lava mode. Beginner: An option in the pause menu allows you to teleport back to the highest point you reached before a significant fall. Normal: No specific help, you fall in case of failure and must start over. Lava: You must climb quickly before the lava engulfs you.The leaderboard and Steam achievements are only valid in Normal and Lava modes.Auto SaveIn Beginner and Normal modes, there is a regular autosave that will allow you to resume your game where you left off if you wish to play the game multiple times (provided you are in the same mode and with the same number of players).LeaderboardsTrack your escape speeds with leaderboards that compare completion times across different player configurations. Whether solo or in cooperation with up to 4 players in multiplayer mode, each step brings you closer to the summit!",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Chained_Together",
+            "extract": "Chained Together is a 2024 3D platformer game developed and published by Anegar Games. Connected by a chain, players must cooperate to escape hell. Released on June 19, 2024, the game has garnered a positive reception for its gameplay. == Gameplay == In Chained Together, up to four players are connected by a chain and must reach the top of the map to escape hell. Throughout the game, players can find ten power-ups called Wings that allow them to recover from falling. Players may choose a hard mode, where lava constantly rises, or an easy mode, where there are checkpoints. A single-player mode is available. The game was released on June 19, gaining 80,000 players within its first week of release. == Reception == Cass Marshall of Polygon compared the game to QWOP, Getting Over It, and Only Up!, adding that the multiplayer element built teamwork. GamesRadar's Kaan Serin commented that the chains made the game \"stand apart\". Brendan Caldwell, Edwin Evans-Thirlwell, and Nic Reuben of Rock Paper Shotgun praised the challenge of keeping a strong team. === Awards and nominations === == Film adaptation == In November 2025, Anton Studios was reported to be developing a film adaptation of the video...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "GamesRadar+",
+            "title": "10,000 reviews, 90% positive on Steam, and only $5 - viral hit Chained Together uses the power of co-op to ruin up to four friendships at once - GamesRadar+",
+            "url": "https://www.gamesradar.com/games/co-op/10000-reviews-90-positive-on-steam-and-only-dollar5-viral-hit-chained-together-uses-the-power-of-co-op-to-ruin-up-to-four-friendships-at-once/",
+            "extract": "For only five dollars, you can ruin up to four relationships at the same time in Chained Together, a platformer that's more or less exactly like viral hit Only Up but this time in co-op. You might remember Only Up as the third-person platformer that had players making ultra precise jumps across floating pieces of debris with hair-pulling difficulty that made it go viral on Twitch and TikTok. The game was eventually permanently removed from sale due to its use of copyrighted assets, but Chained Together is going for a similar vibe. \"Begin your journey in the depths of hell, chained to your companions. Your mission is to escape hell by climbing as high as possible,\" the game's Steam blurb reads. \"Each jump requires perfect coordination to scale the platforms and escape the scorching heat.\" Take one look at Chained Together and it won't seem too dissimilar: floating platforms thrown all over the place, deadly obstacles at every turn, and a frustratingly deep drop should you miss a step.&nbsp; Just two weeks after launch, Chained Together has already racked up almost 10,000 Steam user reviews with 90% of them giving the game a thumbs up. The only criticism I saw was that the game doesn't include a 'shove' button for when you're annoyed at one of your chain gang friends, though I suppose pushing your pals back to hell would lead to some self-induced pain too. You can hug them, though. What makes Chained Together stand apart is, well, the chains. \"The chain is not just a visual elements,\" developer Anegar Games writes, \"it is governed by a physics simulation that allows it to wrap around platforms.\" The trailer above also shows the ways in which you can have friends hang off platforms or swing around mid-air while latched to others. If you want to make things a teeny bit more frustrating, then a \"Lava Mode\" also has flames flooding the levels, giving you a deadly timer to race against.&nbsp; Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.",
+            "publishedAt": "Wed, 03 Jul 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — NexusGamingHQ",
+            "url": "https://www.youtube.com/watch?v=ibmKUQzYxb4",
+            "extract": "Verified public, embeddable promotional trailer: Chained Together | Official New Map Reveal Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 1,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 16,
+          "feedItems": 588,
+          "candidatesFound": 4,
+          "articlesFetched": 1,
+          "fetchDiagnostics": {
+            "attempted": 4,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 1,
+            "resolutionFailed": 3,
+            "finalHosts": [
+              "gamesradar.com"
+            ]
+          },
+          "independentReviewCount": 1,
+          "distinctReviewPublishers": [
+            "gamesradar.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "ibmKUQzYxb4",
+        "youtubeVideoTitle": "Chained Together | Official New Map Reveal Trailer",
+        "youtubeChannel": "NexusGamingHQ",
+        "homepage": "https://twitter.com/AnegarG",
+        "releaseDate": "2024-07-19",
+        "genres": [
+          "Adventure",
+          "Simulation",
+          "Casual",
+          "Indie"
+        ],
+        "platforms": [
+          "PC"
+        ],
+        "developers": [
+          "Anegar Games"
+        ],
+        "publishers": [
+          "Anegar Games"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Multiplayer",
+          "Co-op",
+          "Open World",
+          "cooperative",
+          "Third Person",
+          "Partial Controller Support",
+          "Online Co-Op",
+          "Funny",
+          "Exploration",
+          "Split Screen",
+          "Action-Adventure"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": 3,
+        "rating": 3.75,
+        "ratingScale": 5,
+        "votes": 56,
+        "poster": "https://media.rawg.io/media/screenshots/f39/f397f360cba0ff687173f8dfc6ed69c2.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:978865": {
+      "key": "game:978865",
+      "type": "game",
+      "id": "978865",
+      "title": "Nobody Wants to Die",
+      "item": {
+        "type": "game",
+        "id": "978865",
+        "name": "Nobody Wants to Die",
+        "date": "2024-07-16",
+        "popularity": 359,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-16T21:16:41.016Z",
+      "updatedAt": "2026-12-16T21:16:41.174Z",
+      "nextAttemptAt": "2026-12-16T22:16:41.173Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Source HTTP 429 (en.wikipedia.org)",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
