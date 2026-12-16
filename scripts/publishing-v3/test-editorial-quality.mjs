@@ -17,6 +17,22 @@ const valid = {
   ].join("\n\n")
 };
 assert.equal(validateEditorialCopy(valid).uncertaintyCount,0);
+const naturalRecommendation = {
+  ...valid,
+  body: valid.body.replace(
+    "يناسب محبي الدراما الهادئة، ومن يهتم بالشخصيات أكثر من الحركة. أما من يريد حبكة سريعة فقد لا يكون خياره الأول.",
+    "إذا كنت من محبي الدراما الهادئة وتهتم بالشخصيات أكثر من الحركة، فقد يكون هذا العمل خياراً مناسباً لك. أما من يريد حبكة سريعة فقد لا يكون خياره الأول."
+  )
+};
+assert.equal(validateEditorialCopy(naturalRecommendation).uncertaintyCount,0);
+const alternateRecommendation = {
+  ...valid,
+  body: valid.body.replace(
+    "يناسب محبي الدراما الهادئة، ومن يهتم بالشخصيات أكثر من الحركة. أما من يريد حبكة سريعة فقد لا يكون خياره الأول.",
+    "قد لا يكون الخيار الأفضل لمن يبحث عن حبكة سريعة، لكنه يظل مناسباً لمن يفضل الدراما الهادئة."
+  )
+};
+assert.equal(validateEditorialCopy(alternateRecommendation).uncertaintyCount,0);
 assert.ok(validateArabicFirst({...valid,body:valid.body+"\n\nيتناول الفيلم The Man with the Bag شخصية سانتا."}).arabicLetterRatio >= 0.55);
 assert.throws(()=>validateArabicFirst({...valid,body:"The film follows a group of characters through a Christmas heist. The pacing is slow and the jokes rarely work."}),/Arabic-first requirement failed/);
 assert.throws(()=>validateArabicFirst({...valid,body:valid.body+"\n\n## ما الذي يقدمه العمل؟\n\nفقرة إضافية عن العمل."}),/duplicate section headings/);
