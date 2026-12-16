@@ -7,7 +7,8 @@ const TRUSTED_REVIEW_DOMAINS = [
   "gamesradar.com","rockpapershotgun.com","theguardian.com","variety.com",
   "hollywoodreporter.com","indiewire.com","empireonline.com","rogerebert.com",
   "avclub.com","slantmagazine.com","vulture.com","bbc.com","nytimes.com",
-  "deadline.com","time.com","videogameschronicle.com","destructoid.com","kotaku.com","theverge.com","techradar.com","digitaltrends.com","screenrant.com","collider.com","nintendolife.com","pushsquare.com","videogamer.com","gamesindustry.biz","venturebeat.com","arstechnica.com","cbr.com","tvguide.com","slate.com","washingtonpost.com","latimes.com"
+  "deadline.com","time.com","videogameschronicle.com","destructoid.com","kotaku.com","theverge.com","techradar.com","digitaltrends.com","screenrant.com","collider.com","nintendolife.com","pushsquare.com","videogamer.com","gamesindustry.biz","venturebeat.com","arstechnica.com","cbr.com","tvguide.com","slate.com","washingtonpost.com","latimes.com",
+  "gamingbolt.com","wccftech.com","thegamer.com","gameinformer.com","gamepressure.com","dualshockers.com","videogames.si.com","rpgsite.net","hardcoregamer.com","noisypixel.net","adventuregamers.com","adweek.com","thefilmverdict.com","filmcomment.com","filmstage.com","screendaily.com","sightandsound.com","totalfilm.com","littlewhitelies.co.uk","filmfreakcentral.net","theplaylist.net","cinemablend.com","slashfilm.com","pastemagazine.com","mubi.com","asianmoviepulse.com","bollywoodhungama.com","rediff.com","filmibeat.com","hindustantimes.com","timesofindia.indiatimes.com","espinof.com","fotogramas.es","sensacine.com","lesinrocks.com","ecranlarge.com","premiere.fr","allocine.fr","filmstarts.de","moviepilot.de","kinozeit.de"
 ];
 export function isTrustedReviewUrl(value) {
   try {
@@ -188,14 +189,21 @@ export function hasIndependentReviewEvidence(sources, minimum = 2) {
 }
 export function buildReviewSearchFeeds(title,type) {
   const label = type === "game" ? "video game" : type === "series" ? "TV series" : "film";
+  const localized = [
+    {code:"es-ES",gl:"ES",ceid:"ES:es",query:'"'+title+'" crítica reseña'},
+    {code:"fr-FR",gl:"FR",ceid:"FR:fr",query:'"'+title+'" critique test'},
+    {code:"de-DE",gl:"DE",ceid:"DE:de",query:'"'+title+'" Kritik Rezension'},
+    {code:"ar",gl:"EG",ceid:"EG:ar",query:'"'+title+'" مراجعة نقدية'},
+    {code:"hi",gl:"IN",ceid:"IN:hi",query:'"'+title+'" फिल्म समीक्षा'}
+  ];
   const variants = [
-    '"' + title + '" ' + label + ' review',
-    '"' + title + '" ' + label + ' critic review',
-    '"' + title + '" ' + label + ' reviews analysis'
+    '"'+title+'" '+label+' review',
+    '"'+title+'" '+label+' critic review',
+    '"'+title+'" '+label+' reviews analysis'
   ];
   const trustedSites = type === "game"
-    ? ["ign.com","gamespot.com","eurogamer.net","pcgamer.com","polygon.com","gamesradar.com","rockpapershotgun.com","videogameschronicle.com","destructoid.com","nintendolife.com","pushsquare.com"]
-    : ["variety.com","hollywoodreporter.com","indiewire.com","empireonline.com","rogerebert.com","theguardian.com","avclub.com","slantmagazine.com","vulture.com","bbc.com","deadline.com","collider.com"];
+    ? ["ign.com","gamespot.com","eurogamer.net","pcgamer.com","polygon.com","gamesradar.com","rockpapershotgun.com","videogameschronicle.com","destructoid.com","nintendolife.com","pushsquare.com","gamingbolt.com","wccftech.com","thegamer.com","gameinformer.com","gamepressure.com","dualshockers.com","rpgsite.net","hardcoregamer.com","noisypixel.net","adventuregamers.com"]
+    : ["variety.com","hollywoodreporter.com","indiewire.com","empireonline.com","rogerebert.com","theguardian.com","avclub.com","slantmagazine.com","vulture.com","bbc.com","deadline.com","collider.com","screendaily.com","filmcomment.com","filmstage.com","sightandsound.com","totalfilm.com","littlewhitelies.co.uk","theplaylist.net","slashfilm.com","cinemablend.com","asianmoviepulse.com","bollywoodhungama.com","rediff.com","filmibeat.com","espinof.com","fotogramas.es","sensacine.com","lesinrocks.com","ecranlarge.com","premiere.fr","filmstarts.de","moviepilot.de"];
   const targeted = trustedSites.map(domain => ({
     provider:"Google News — "+domain,
     query:'"'+title+'" site:'+domain+' review',
@@ -204,9 +212,11 @@ export function buildReviewSearchFeeds(title,type) {
   return [
     ...variants.map(query=>({provider:"Google News",query,url:"https://news.google.com/rss/search?q="+encodeURIComponent(query)+"&hl=en-US&gl=US&ceid=US:en"})),
     ...variants.slice(0,2).map(query=>({provider:"Bing News",query,url:"https://www.bing.com/news/search?q="+encodeURIComponent(query)+"&format=rss&setlang=en-us"})),
+    ...localized.map(item=>({provider:"Google News — "+item.code,query:item.query,url:"https://news.google.com/rss/search?q="+encodeURIComponent(item.query)+"&hl="+item.code+"&gl="+item.gl+"&ceid="+item.ceid})),
     ...targeted
   ];
 }
+
 export function matchesReviewIdentity(item,title,type,releaseDate = "") {
   const itemText = String(item?.title || "") + " " + String(item?.description || "");
   const titleTokens = [...new Set(normalizeWords(title))];
@@ -230,7 +240,7 @@ export function matchesReviewIdentity(item,title,type,releaseDate = "") {
     : type === "series"
       ? /\b(video game|game review|gameplay|playstation|xbox|nintendo switch)\b/i.test(itemText)
       : /\b(film review|movie review|tv series|television series|episode review)\b/i.test(itemText);
-  const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)/i.test(itemText);
+  const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)|reseña|resena|crítica|critica|kritik|rezension|مراجعة|نقدية|समीक्षा|recensione|recensione|評論|レビュー|影评|影評/i.test(itemText);
   return reviewSignal && overlap >= Math.min(2,titleTokens.length) && exactTitleMatch &&
     shortTitleHasYear && !mediumMismatch;
 }
@@ -455,7 +465,7 @@ async function publishedTypeCounts() {
   return counts;
 }
 function normalizeWords(value) {
-  return clean(value).toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").split(/[^a-z0-9]+/).filter(word=>word.length>2);
+  return clean(value).toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").split(/[^\p{L}\p{N}]+/u).filter(word=>word.length>1);
 }
 async function findOfficialYoutubeTrailer(title,type) {
   const key = String(env.YOUTUBE_API_KEY || "").trim();
@@ -656,6 +666,7 @@ export function compactEvidenceForPrompt(evidence) {
     ...byKind("official").slice(0, 1),
     ...byKind("promotional").slice(0, 1),
     ...independent,
+    ...byKind("video-review-lead").slice(0, 2),
     ...sources.filter(source => ![
       "catalog-metadata","encyclopedia","encyclopedia-reception","official",
       "promotional","independent-review"
@@ -676,6 +687,7 @@ export function compactEvidenceForPrompt(evidence) {
     candidatesFound: evidence.researchSummary.candidatesFound,
     articlesFetched: evidence.researchSummary.articlesFetched,
     independentReviewCount: evidence.researchSummary.independentReviewCount,
+    videoReviewLeads: evidence.researchSummary.videoReviewLeads || 0,
     distinctReviewPublishers: (evidence.researchSummary.distinctReviewPublishers || []).slice(0, 3),
     officialSourceCollected: evidence.researchSummary.officialSourceCollected,
     catalogSource: evidence.researchSummary.catalogSource,
@@ -689,7 +701,7 @@ export function compactEvidenceForPrompt(evidence) {
     overview:String(evidence?.overview || "").slice(0, 800),
     sources:retained.map(source => ({
       name:source?.name, title:source?.title, publishedAt:source?.publishedAt,
-      url:source?.url, kind:source?.kind,
+      url:source?.url, kind:source?.kind, transcriptStatus:source?.transcriptStatus,
       extract:String(source?.extract || "").slice(0, sourceLimit(source))
     })),
     editorialReviewSources:evidence?.editorialReviewSources,
@@ -712,6 +724,45 @@ export function compactEvidenceForPrompt(evidence) {
     omdbBoxOffice:evidence?.omdbBoxOffice, omdbRated:evidence?.omdbRated
   };
   return compact;
+}
+
+async function findYoutubeReviewLeads(title,type) {
+  const key = String(env.YOUTUBE_API_KEY || "").trim();
+  if (!key) return [];
+  const label = type === "game" ? "game review" : type === "series" ? "TV series review" : "film review";
+  const params = new URLSearchParams({
+    part:"snippet",q:'"'+title+'" '+label,type:"video",maxResults:"12",
+    order:"relevance",videoEmbeddable:"true",videoSyndicated:"true",
+    videoDuration:"medium",regionCode:"US",relevanceLanguage:"en",key
+  });
+  const search = await get("https://www.googleapis.com/youtube/v3/search?"+params);
+  const candidates = (search.items||[]).filter(item=>item.id?.videoId && item.snippet?.title);
+  if (!candidates.length) return [];
+  const ids = candidates.map(item=>item.id.videoId).join(",");
+  const details = await get("https://www.googleapis.com/youtube/v3/videos?"+new URLSearchParams({part:"snippet,status,contentDetails",id:ids,key}));
+  const byId = new Map((details.items||[]).map(item=>[item.id,item]));
+  const titleTokens = [...new Set(normalizeWords(title))];
+  const excluded = /trailer|teaser|reaction|reacts|gameplay|walkthrough|let.?s play|ending explained|recap|news|announcement|fan.?made|concept/i;
+  return candidates.map(item=>{
+    const video = byId.get(item.id.videoId);
+    if (!video || video.status?.privacyStatus!=="public" || video.status?.embeddable!==true) return null;
+    const videoTitle = video.snippet?.title || "";
+    const description = String(video.snippet?.description||"");
+    if (excluded.test(videoTitle) || !/review|critique|analysis|impressions|first look|worth playing|worth watching/i.test(videoTitle+" "+description.slice(0,1200))) return null;
+    const words = normalizeWords(videoTitle+" "+description.slice(0,500));
+    const overlap = titleTokens.filter(token=>words.includes(token)).length;
+    if (overlap < Math.min(2,titleTokens.length)) return null;
+    return {
+      name:"YouTube — "+(video.snippet?.channelTitle||"review channel"),
+      title:videoTitle,
+      url:"https://www.youtube.com/watch?v="+item.id.videoId,
+      extract:clean("Video review lead. Channel: "+(video.snippet?.channelTitle||"unknown")+". Published: "+(video.snippet?.publishedAt||"unknown")+". Description: "+description).slice(0,1800),
+      publishedAt:video.snippet?.publishedAt||"",
+      videoId:item.id.videoId,
+      kind:"video-review-lead",
+      transcriptStatus:"not-accessed"
+    };
+  }).filter(Boolean).slice(0,6);
 }
 
 export async function collectEvidence(candidate) {
@@ -750,6 +801,10 @@ export async function collectEvidence(candidate) {
     fetchOfficialSource(metadata.homepage)
   ]);
   const editorialReviews = reviewResearch.sources;
+  // Spend YouTube search quota only when written independent coverage is still below the current gate.
+  const youtubeReviewLeads = editorialReviews.length < 2
+    ? await findYoutubeReviewLeads(candidate.name,candidate.type).catch(()=>[])
+    : [];
   const supplementalSources = [];
   if (candidate.type !== "game" && metadata.externalIds?.imdb_id && env.OMDB_API_KEY) {
     const omdbSupplement = await fetchOmdbSupplement(metadata.externalIds.imdb_id, env.OMDB_API_KEY);
@@ -788,6 +843,7 @@ export async function collectEvidence(candidate) {
     ...(officialSource ? [officialSource] : []),
     ...supplementalSources,
     ...editorialReviews,
+    ...youtubeReviewLeads,
     { name:"YouTube — "+youtubeTrailer.channel, url:"https://www.youtube.com/watch?v="+youtubeTrailer.id, extract:"Verified public, embeddable promotional trailer: "+youtubeTrailer.title, kind:"promotional" }
   ];
   const isPreview = candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10);
@@ -811,7 +867,7 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
-    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia"},
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS","Google News localized RSS","YouTube Data API video-review discovery"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,videoReviewLeads:youtubeReviewLeads.length,videoReviewLeadUrls:youtubeReviewLeads.map(source=>source.url),distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia",youtubeTranscriptPolicy:"YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
