@@ -792,11 +792,12 @@ export async function collectEvidence(candidate) {
     metadata = { homepage:data.homepage || "", tagline:data.tagline || "", budget:data.budget || null, revenue:data.revenue || null, keywords:keywordItems.slice(0,20).map(x=>x.name).filter(Boolean), watchProviders, externalIds, releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:[...new Set((credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).map(x=>String(x.name||"").trim()).filter(Boolean))].slice(0,10), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
-  const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
+  const [independent, youtubeTrailer, reviewResearch, officialSource, youtubeReviewLeads] = await Promise.all([
     wikiEvidence(candidate.name),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
     collectIndependentReviews(candidate.name,candidate.type,metadata.releaseDate),
-    fetchOfficialSource(metadata.homepage)
+    fetchOfficialSource(metadata.homepage),
+    findYoutubeReviewLeads(candidate.name,candidate.type).catch(()=>[])
   ]);
   const editorialReviews = reviewResearch.sources;
   const supplementalSources = [];
@@ -837,6 +838,7 @@ export async function collectEvidence(candidate) {
     ...(officialSource ? [officialSource] : []),
     ...supplementalSources,
     ...editorialReviews,
+    ...youtubeReviewLeads,
     { name:"YouTube — "+youtubeTrailer.channel, url:"https://www.youtube.com/watch?v="+youtubeTrailer.id, extract:"Verified public, embeddable promotional trailer: "+youtubeTrailer.title, kind:"promotional" }
   ];
   const isPreview = candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10);
