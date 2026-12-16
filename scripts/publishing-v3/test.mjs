@@ -63,6 +63,10 @@ assert.equal(matchesReviewIdentity({title:"Snow White review — a new Disney fi
 assert.equal(matchesReviewIdentity({title:"Snow White (2025) review",description:"A film review"}, "Snow White", "movie", "2025-03-01"),true);
 assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review"}, "Example Film", "movie", "2025-01-01"),false);
 assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review",publishedAt:"2025-01-02"}, "Example Film", "movie", "2025-01-01"),true);
+assert.equal(matchesReviewIdentity({title:"El ejemplo — crítica y reseña",description:"Análisis de la película",publishedAt:"2025-01-02"}, "El ejemplo", "movie", "2025-01-01"),true);
+assert.equal(matchesReviewIdentity({title:"Beispiel Film — Kritik Rezension",description:"Eine ausführliche Filmbesprechung",publishedAt:"2025-01-02"}, "Beispiel Film", "movie", "2025-01-01"),true);
+assert.equal(matchesReviewIdentity({title:"فيلم النور — مراجعة نقدية",description:"تحليل سينمائي",publishedAt:"2025-01-02"}, "فيلم النور", "movie", "2025-01-01"),true);
+assert.equal(matchesReviewIdentity({title:"फिल्म उदाहरण समीक्षा",description:"विश्लेषण",publishedAt:"2025-01-02"}, "फिल्म उदाहरण", "movie", "2025-01-01"),true);
 
 const editorialEvidence = [
   {kind:"independent-review",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
