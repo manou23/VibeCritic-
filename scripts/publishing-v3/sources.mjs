@@ -465,7 +465,7 @@ async function publishedTypeCounts() {
   return counts;
 }
 function normalizeWords(value) {
-  return clean(value).toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").split(/[^a-z0-9]+/).filter(word=>word.length>2);
+  return clean(value).toLowerCase().normalize("NFKD").replace(/\\p{M}/gu,"").split(/[^\\p{L}\\p{N}]+/u).filter(word=>word.length>1);
 }
 async function findOfficialYoutubeTrailer(title,type) {
   const key = String(env.YOUTUBE_API_KEY || "").trim();
