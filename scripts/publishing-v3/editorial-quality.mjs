@@ -67,11 +67,18 @@ export function validateEditorialCopy(article) {
     seen.add(paragraph);
   }
 
+  // Accept natural Arabic recommendation phrasing without weakening the gate:
+  // the article must still contain an explicit suitability or recommendation signal.
   const decisionSignals = [
-    /هل\s+(?:يستحق|أنصح|ننصح)/iu,
-    /لمن\s+يناسب/iu,
-    /يناسب\s+(?:محبي|عشاق|من)/iu,
-    /توصيتنا|توصيتي|الخلاصة\s+العملية/iu
+    /هل\\s+(?:يستحق|أنصح|ننصح)/iu,
+    /لمن\\s+(?:قد\\s+)?يناسب/iu,
+    /(?:يناسب|تلائم|يلائم|مناسب(?:ة)?)\\s+(?:محبي|عشاق|من|جمهور|المهتمين)/iu,
+    /(?:قد\\s+)?(?:يكون|يمثل)\\s+(?:خياراً|اختياراً)\\s+(?:مناسباً|جيداً)\\s+(?:لـ?محبي|لـ?عشاق|لمن)/iu,
+    /إذا\\s+كنت\\s+(?:من\\s+)?(?:محبي|عشاق|المهتمين)/iu,
+    /مناسب(?:اً|ا)?\\s+(?:لمن|لمحبي|لعشاق|للمهتمين)/iu,
+    /لا\\s+(?:يكون\\s+)?الخيار\\s+الأفضل\\s+(?:لمن|لمحبي|لعشاق)/iu,
+    /(?:يوصى|نوصي)\\s+به|لا\\s+يناسب\\s+(?:محبي|عشاق|من)/iu,
+    /توصيتنا|توصيتي|الخلاصة\\s+العملية/iu
   ];
   if (!decisionSignals.some(pattern => pattern.test(publicText))) {
     issues.push("Article does not clearly help the reader decide whether the work is suitable or worth their time");
