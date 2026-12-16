@@ -328,7 +328,7 @@ const conciseReviewPath = await publishArticle(conciseReview.article,conciseRevi
 assert.equal(conciseReviewPath,articleFilePath(conciseReview.article,conciseReviewRoot));
 assert.match(renderMarkdown(conciseReview.article),/قراءة نقدية للسرد والبناء/);
 assert.equal(createdPath,articleFilePath(article,reviewRoot));
-assert.throws(() => renderMarkdown({ ...article, body:"The film follows a group of characters through a Christmas heist. The pacing is slow and the jokes rarely work." }), /Arabic-first requirement failed/);
+assert.throws(() => renderMarkdown({ ...article, body:body.replace(/\p{Script=Arabic}/gu, "x") }), /Arabic-first requirement failed/);
 const renderedPreview = renderMarkdown({ ...article, verdict:"The final rating is 6/10.", body:body+"\n\n**التقييم النهائي: 6/10**" });
 assert.ok(renderedPreview.includes('verdict: "The final rating is 7.0/10."'));
 assert.ok(renderedPreview.includes("**التقييم النهائي: 7.0/10**"));
