@@ -29,17 +29,17 @@ const CANDIDATE_EVIDENCE_PATTERNS = [
 ];
 
 const PROVIDER_PATTERNS = [
-  /HTTP (?:408|413|425|429|5\\d\\d)\\b/i,
+  /HTTP (?:408|413|425|429|5\d\d)\b/i,
   /quota|rate limit|temporarily unavailable|timeout|timed out|aborted|fetch failed|network error/i,
   /budget exhausted|capacity exhausted|insufficient capacity|output truncated/i,
-  /returned an empty\\/incomplete response|returned invalid\\/incomplete JSON/i,
+  /returned an empty\/incomplete response|returned invalid\/incomplete JSON/i,
   /request too large|model not found|provider .* unavailable|All configured writing providers failed|blocked for this run after/i,
   /API key.*(?:missing|invalid)|unauthorized|forbidden/i
 ];
 
 export function classifyPublishingFailure(error) {
   const message = String(error?.message || error || "Unknown V3 publishing failure").slice(0, 1200);
-  if (/^Editorial review rejected article\\b/i.test(message)) {
+  if (/^Editorial review rejected article\b/i.test(message)) {
     return { kind: "candidate-quality", message, retryable: false };
   }
   if (CANDIDATE_QUALITY_PATTERNS.some(pattern => pattern.test(message))) {
