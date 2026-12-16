@@ -97,13 +97,22 @@ assert.equal(compactedEvidence.fetchDiagnostics,undefined);
 const gameFeeds = buildReviewSearchFeeds("Example Game","game");
 const movieFeeds = buildReviewSearchFeeds("Example Film","movie");
 const seriesFeeds = buildReviewSearchFeeds("Example Series","series");
-assert.equal(gameFeeds.length,16);
-assert.equal(movieFeeds.length,17);
-assert.equal(seriesFeeds.length,17);
-assert.equal(new Set(gameFeeds.map(feed=>feed.provider)).size,13);
+assert.equal(gameFeeds.length,31);
+assert.equal(movieFeeds.length,42);
+assert.equal(seriesFeeds.length,42);
+assert.equal(new Set(gameFeeds.map(feed=>feed.provider)).size,28);
 assert.ok(gameFeeds.slice(0,5).filter(feed=>feed.provider==="Google News").length===3);
 assert.ok(gameFeeds.slice(0,5).filter(feed=>feed.provider==="Bing News").length===2);
 assert.ok([...gameFeeds,...movieFeeds,...seriesFeeds].every(feed=>feed.url.startsWith("https://")));
+assert.ok([...gameFeeds,...movieFeeds,...seriesFeeds].some(feed=>feed.provider==="Google News — es-ES"));
+assert.ok([...gameFeeds,...movieFeeds,...seriesFeeds].some(feed=>feed.provider==="Google News — fr-FR"));
+assert.ok([...gameFeeds,...movieFeeds,...seriesFeeds].some(feed=>feed.provider==="Google News — de-DE"));
+assert.ok([...gameFeeds,...movieFeeds,...seriesFeeds].some(feed=>feed.provider==="Google News — ar"));
+assert.ok([...gameFeeds,...movieFeeds,...seriesFeeds].some(feed=>feed.provider==="Google News — hi"));
+assert.equal(hasIndependentReviewEvidence([
+  ...editorialEvidence,
+  {kind:"video-review-lead",url:"https://www.youtube.com/watch?v=abc",extract:"C".repeat(1200)}
+]),true,"YouTube metadata leads must not be counted as verified transcript-based critical reviews");
 assert.ok(gameFeeds.slice(0,5).some(feed=>feed.query.includes("video game critic review")));
 assert.ok(movieFeeds.slice(0,5).every(feed=>feed.query.includes("film")));
 assert.ok(seriesFeeds.slice(0,5).every(feed=>feed.query.includes("TV series")));
