@@ -31,7 +31,7 @@ export function validateArabicFirst(article, minimumRatio = 0.55) {
     issues.push("Article contains duplicate section headings");
   }
   const forbiddenHeadings = headings.filter(heading =>
-    /^(?:الحكم النهائي|هل يستحق وقتك)$/.test(heading)
+    new Set(["الحكم النهائي", "هل يستحق وقتك"].map(normalizeParagraph)).has(heading)
   );
   if (forbiddenHeadings.length) {
     issues.push("Final verdict and worth-your-time sections belong in structured article fields, not the body");
