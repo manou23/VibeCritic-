@@ -666,6 +666,7 @@ export function compactEvidenceForPrompt(evidence) {
     ...byKind("official").slice(0, 1),
     ...byKind("promotional").slice(0, 1),
     ...independent,
+    ...byKind("video-review-lead").slice(0, 2),
     ...sources.filter(source => ![
       "catalog-metadata","encyclopedia","encyclopedia-reception","official",
       "promotional","independent-review"
@@ -686,6 +687,7 @@ export function compactEvidenceForPrompt(evidence) {
     candidatesFound: evidence.researchSummary.candidatesFound,
     articlesFetched: evidence.researchSummary.articlesFetched,
     independentReviewCount: evidence.researchSummary.independentReviewCount,
+    videoReviewLeads: evidence.researchSummary.videoReviewLeads || 0,
     distinctReviewPublishers: (evidence.researchSummary.distinctReviewPublishers || []).slice(0, 3),
     officialSourceCollected: evidence.researchSummary.officialSourceCollected,
     catalogSource: evidence.researchSummary.catalogSource,
@@ -699,7 +701,7 @@ export function compactEvidenceForPrompt(evidence) {
     overview:String(evidence?.overview || "").slice(0, 800),
     sources:retained.map(source => ({
       name:source?.name, title:source?.title, publishedAt:source?.publishedAt,
-      url:source?.url, kind:source?.kind,
+      url:source?.url, kind:source?.kind, transcriptStatus:source?.transcriptStatus,
       extract:String(source?.extract || "").slice(0, sourceLimit(source))
     })),
     editorialReviewSources:evidence?.editorialReviewSources,
