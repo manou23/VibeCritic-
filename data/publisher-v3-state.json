@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-16T19:53:49.776Z",
+  "updatedAt": "2026-12-16T20:32:57.294Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -16210,6 +16210,55 @@
       "article": null,
       "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
       "resumeStatus": "queued"
+    },
+    "game:804851": {
+      "key": "game:804851",
+      "type": "game",
+      "id": "804851",
+      "title": "The Plucky Squire",
+      "item": {
+        "type": "game",
+        "id": "804851",
+        "name": "The Plucky Squire",
+        "date": "2024-09-17",
+        "popularity": 322,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T20:32:13.667Z",
+      "updatedAt": "2026-12-16T20:32:56.070Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "game:724095": {
+      "key": "game:724095",
+      "type": "game",
+      "id": "724095",
+      "title": "Peglin",
+      "item": {
+        "type": "game",
+        "id": "724095",
+        "name": "Peglin",
+        "date": "2024-08-27",
+        "popularity": 280,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T20:32:57.294Z",
+      "updatedAt": "2026-12-16T20:32:57.294Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -16351,7 +16400,7 @@
     },
     "2026-12-16": {
       "articles": 0,
-      "requests": 17,
+      "requests": 21,
       "tokens": 0
     }
   },
