@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-16T16:17:38.622Z",
+  "updatedAt": "2026-12-16T17:10:51.717Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -15020,6 +15020,292 @@
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-throne-and-liberty-989947/",
       "publishedAt": "2026-12-15T20:39:07.448Z",
       "resumeStatus": null
+    },
+    "series:284200": {
+      "key": "series:284200",
+      "type": "series",
+      "id": "284200",
+      "title": "Liao Zhai",
+      "item": {
+        "type": "series",
+        "id": "284200",
+        "name": "Liao Zhai",
+        "date": "2026-12-16",
+        "preview": false,
+        "popularity": 5.2487,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T17:10:36.889Z",
+      "updatedAt": "2026-12-16T17:10:37.229Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Liao Zhai"
+    },
+    "movie:1559982": {
+      "key": "movie:1559982",
+      "type": "movie",
+      "id": "1559982",
+      "title": "Give Me Some Sugah",
+      "item": {
+        "type": "movie",
+        "id": "1559982",
+        "name": "Give Me Some Sugah",
+        "date": "2026-12-16",
+        "preview": false,
+        "popularity": 2.915,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T17:10:38.359Z",
+      "updatedAt": "2026-12-16T17:10:40.661Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Give Me Some Sugah",
+        "type": "movie",
+        "collectedAt": "2026-12-16T17:10:40.660Z",
+        "sourceId": "movie:1559982",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1559982",
+        "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1559982",
+            "extract": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Give_Me_Some_Sugah",
+            "extract": "Give Me Some Sugah is an American drama film directed by Tasha Smith and written by Randy Brown. It is based on the true story of Chicago bakery owner Lenore Lindsey and produced by DeVon Franklin and Tyler Perry. It stars Taraji P. Henson, Joey Bada$$, Alexis Louder, Semaj Prather, Arischa Conner, Angela Davis, Russell Hornsby and Aunjanue Ellis-Taylor. Give Me Some Sugah was released on Netflix on December 16, 2026. == Cast == == Production == In October 2025, it was announced that Taraji P. Henson and Joey Bada$$ will star in the faith-based film about Chicago bakery owner Lenore Lindsey produced by DeVon Franklin and Tyler Perry and directed by Tasha Smith. On December 5, 2025, it was announced that Aunjanue Ellis-Taylor, Russell Hornsby, Alexis Louder, Semaj Prather, Arischa Conner, Angela Davis, Caroline Avery Granger, as well Tasha Smith and Franklin have joined the cast. Principal photography began in Atlanta, Georgia on November 17, 2025 to December 12, 2025 with additional footage captured on location in Chicago, Illinois. == References == == External links == Give Me Some Sugah at IMDb",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt38884617. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1559982",
+            "extract": "Tagline: Based on the inspiring true story.. Budget: not supplied. Revenue: not supplied. Keywords: chicago, illinois, bakery, christian faith. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — AfricaOnNetflix",
+            "url": "https://www.youtube.com/watch?v=kJpiArUp_9g",
+            "extract": "Verified public, embeddable promotional trailer: GIVE ME SOME SUGAH | Official Trailer | AfricaOnNetflix",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS"
+          ],
+          "feedsSearched": 17,
+          "feedItems": 556,
+          "candidatesFound": 17,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 17,
+            "httpErrors": 4,
+            "untrustedFinalUrl": 5,
+            "shortOrEmptyArticle": 2,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 2,
+            "resolutionFailed": 6,
+            "finalHosts": [
+              "variety.com",
+              "hollywoodreporter.com"
+            ]
+          },
+          "independentReviewCount": 0,
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia"
+        },
+        "reviewReadiness": "limited",
+        "reviewReadinessReason": "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.",
+        "youtubeVideoId": "kJpiArUp_9g",
+        "youtubeVideoTitle": "GIVE ME SOME SUGAH | Official Trailer | AfricaOnNetflix",
+        "youtubeChannel": "AfricaOnNetflix",
+        "homepage": "",
+        "tagline": "Based on the inspiring true story.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "chicago, illinois",
+          "bakery",
+          "christian faith"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1559982,
+          "imdb_id": "tt38884617",
+          "wikidata_id": "Q140736382",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-16",
+        "genres": [
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Taraji P. Henson",
+          "Joey Bada$$",
+          "Aunjanue Ellis-Taylor",
+          "Russell Hornsby",
+          "Alexis Louder",
+          "Arischa Conner",
+          "Caroline Avery Granger",
+          "Tasha Smith",
+          "DeVon Franklin",
+          "Angela Davis"
+        ],
+        "crew": [
+          "Tasha Smith",
+          "Randy Brown"
+        ],
+        "productionCompanies": [
+          "Tyler Perry Studios"
+        ],
+        "networks": [],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": null,
+        "ratingScale": 10,
+        "votes": 0,
+        "poster": "https://image.tmdb.org/t/p/w780/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "movie:1560520": {
+      "key": "movie:1560520",
+      "type": "movie",
+      "id": "1560520",
+      "title": "Batman: Knightfall Part 1: Knightfall",
+      "item": {
+        "type": "movie",
+        "id": "1560520",
+        "name": "Batman: Knightfall Part 1: Knightfall",
+        "date": "2026-06-23",
+        "preview": false,
+        "popularity": 31.94,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T17:10:41.861Z",
+      "updatedAt": "2026-12-16T17:10:42.093Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Batman: Knightfall Part 1: Knightfall"
+    },
+    "series:291369": {
+      "key": "series:291369",
+      "type": "series",
+      "id": "291369",
+      "title": "Saru",
+      "item": {
+        "type": "series",
+        "id": "291369",
+        "name": "Saru",
+        "date": "2025-05-12",
+        "preview": false,
+        "popularity": 38.6458,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T17:10:43.703Z",
+      "updatedAt": "2026-12-16T17:10:44.174Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No verified official YouTube trailer found for Saru"
+    },
+    "series:283123": {
+      "key": "series:283123",
+      "type": "series",
+      "id": "283123",
+      "title": "Eşref Rüya",
+      "item": {
+        "type": "series",
+        "id": "283123",
+        "name": "Eşref Rüya",
+        "date": "2025-03-19",
+        "preview": false,
+        "popularity": 38.5373,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T17:10:49.645Z",
+      "updatedAt": "2026-12-16T17:10:49.811Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No exact independent encyclopedia match for Eşref Rüya"
+    },
+    "series:249522": {
+      "key": "series:249522",
+      "type": "series",
+      "id": "249522",
+      "title": "Beast Games",
+      "item": {
+        "type": "series",
+        "id": "249522",
+        "name": "Beast Games",
+        "date": "2024-12-19",
+        "preview": false,
+        "popularity": 14.7495,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-16T17:10:51.716Z",
+      "updatedAt": "2026-12-16T17:10:51.716Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
