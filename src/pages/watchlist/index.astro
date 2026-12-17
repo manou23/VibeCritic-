@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="قائمتي" description="احفظ الألعاب والأفلام والمسلسلات التي تريد اكتشافها لاحقاً في قائمة شخصية على جهازك.">
+  <section class="wrap watchlist-page">
+    <header class="watchlist-hero">
+      <div>
+        <p class="catalog-eyebrow">YOUR PERSONAL COLLECTION</p>
+        <h1>قائمتي</h1>
+        <p>اجمع الأعمال التي تريد مشاهدتها أو لعبها لاحقاً. قائمتك خاصة ومحفوظة محلياً على هذا الجهاز دون الحاجة إلى إنشاء حساب.</p>
+      </div>
+      <div class="watchlist-total" aria-label="عدد الأعمال المحفوظة">
+        <strong id="watchlist-total">0</strong>
+        <span>عمل محفوظ</span>
+      </div>
+    </header>
+    <p id="watchlist-status" class="watchlist-status" role="status" aria-live="polite">جارٍ تجهيز قائمتك...</p>
+    <div id="watchlist-grid" class="watchlist-grid"></div>
+  </section>
+</Base>
