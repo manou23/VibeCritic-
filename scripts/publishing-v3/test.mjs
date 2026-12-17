@@ -4,7 +4,7 @@ import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, determineReviewReadiness, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
+import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, determineReviewReadiness, extractAmpHtmlUrl, articleStructuredText, selectArticleExtract, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -98,6 +98,18 @@ assert.equal(determineReviewReadiness({releaseDate:"2026-01-01",today:"2026-12-1
 assert.equal(determineReviewReadiness({votes:100,rating:7.2}).reviewReadiness,"audience");
 assert.equal(determineReviewReadiness({votes:99,rating:7.2}).reviewReadiness,"limited");
 assert.equal(determineReviewReadiness({preview:true,releaseDate:"2026-01-01",today:"2026-12-17"}).reviewReadiness,"limited");
+const reviewPageUrl="https://www.example.com/reviews/sample-review";
+assert.equal(extractAmpHtmlUrl('<link rel="amphtml" href="/amp/sample-review">',reviewPageUrl),"https://www.example.com/amp/sample-review");
+assert.equal(extractAmpHtmlUrl('<link rel="amphtml" href="https://attacker.example/amp">',reviewPageUrl),null,"AMP fallback must remain on the publisher host");
+assert.equal(extractAmpHtmlUrl('<link rel="canonical" href="/amp/sample-review">',reviewPageUrl),null);
+const shortReviewHtml="<article><p>Short teaser only.</p></article>";
+const longReviewText=("The review examines combat design, pacing, level structure, and the consequences of the game's central choices. ").repeat(9);
+const ampReviewHtml="<article><p>"+longReviewText+"</p></article>";
+const ampSelection=selectArticleExtract(shortReviewHtml,ampReviewHtml);
+assert.equal(ampSelection.usedAmp,true);
+assert.ok(ampSelection.extract.length>=500,"same-publisher AMP content should recover full review text");
+assert.equal(selectArticleExtract(ampReviewHtml,"").usedAmp,false);
+assert.ok(articleStructuredText(ampReviewHtml).length>=500);
 assert.equal(hasIndependentReviewEvidence([editorialEvidence[0],{...editorialEvidence[1],url:"https://ign.com/another-review"}]),false);
 assert.equal(hasIndependentReviewEvidence([{...editorialEvidence[0],extract:"too short"}]),false);
 const oversizedEvidence = {
