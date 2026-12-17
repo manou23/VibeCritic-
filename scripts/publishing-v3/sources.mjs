@@ -691,7 +691,8 @@ export function compactEvidenceForPrompt(evidence) {
     distinctReviewPublishers: (evidence.researchSummary.distinctReviewPublishers || []).slice(0, 3),
     officialSourceCollected: evidence.researchSummary.officialSourceCollected,
     catalogSource: evidence.researchSummary.catalogSource,
-    encyclopediaSource: evidence.researchSummary.encyclopediaSource
+    encyclopediaSource: evidence.researchSummary.encyclopediaSource,
+    encyclopediaUnavailableReason: String(evidence.researchSummary.encyclopediaUnavailableReason || "").slice(0, 240)
   } : undefined;
   // Explicit allowlist prevents large diagnostics, raw API payloads, and unrelated
   // catalog fields from silently inflating the writer/editorial prompts.
