@@ -20,6 +20,11 @@ assert.equal(deferredJob.attempts,1);
 assert.equal(Date.parse(evidenceRetryAt),Date.UTC(2026,11,20));
 assert.equal(chooseJob(deferredState,Date.UTC(2026,11,19,23,59)),null);
 assert.equal(chooseJob(deferredState,Date.UTC(2026,11,20)).key,deferredJob.key);
+const backoffState=createState();
+const backoffJob=enqueue(backoffState,{type:"series",id:"evidence-backoff-test",name:"Evidence Backoff Test"},Date.UTC(2026,11,17)).job;
+transition(backoffJob,"researching",{},Date.UTC(2026,11,17));
+assert.equal(Date.parse(deferEvidenceCandidate(backoffJob,"not enough evidence",{now:Date.UTC(2026,11,17)})),Date.UTC(2026,11,20));
+assert.equal(Date.parse(deferEvidenceCandidate(backoffJob,"still not enough evidence",{now:Date.UTC(2026,11,20)})),Date.UTC(2026,11,26));
 
 const expandedRetry = buildQualityRetryPrompt("base evidence prompt", {body:"first draft"}, new Error("Article is too short: 902 words"), 1000, "list repair", "generic retry");
 assert.ok(expandedRetry.includes('"body":"first draft"'));
