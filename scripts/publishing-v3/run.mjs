@@ -14,7 +14,7 @@ const result = await withRunLock(async () => {
   const historicalEvidenceMigration = requeueHistoricalEvidenceJobs(state);
   if(historicalEvidenceMigration.count) {
     await saveState(state);
-    const note="- Historical evidence candidates reopened: "+historicalEvidenceMigration.count+"; staggered recheck window: "+historicalEvidenceMigration.firstRetryAt+" to "+historicalEvidenceMigration.lastRetryAt+" (3-hour spacing).\n";
+    const note="- Historical evidence candidates reopened: "+historicalEvidenceMigration.count+" of "+historicalEvidenceMigration.eligibleCount+" eligible historical rejections; staggered recheck window: "+historicalEvidenceMigration.firstRetryAt+" to "+historicalEvidenceMigration.lastRetryAt+" (3-hour spacing).\n";
     console.log("[V3 migration] "+note.trim());
     if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,note);
   }
