@@ -140,11 +140,11 @@ function rssReviewItems(xml,provider="") {
 export function extractAmpHtmlUrl(html,baseUrl) {
   let base;
   try { base=new URL(baseUrl); } catch { return null; }
-  for(const match of String(html||"").matchAll(/<link\\b[^>]*>/gi)) {
+  for(const match of String(html||"").matchAll(/<link\b[^>]*>/gi)) {
     const tag=match[0];
-    const rel=tag.match(/\\brel=[\"']([^\"']+)[\"']/i)?.[1]||"";
-    const href=tag.match(/\\bhref=[\"']([^\"']+)[\"']/i)?.[1]||"";
-    if(!rel.toLowerCase().split(/\\s+/).includes("amphtml")||!href)continue;
+    const rel=tag.match(/\brel=[\"']([^\"']+)[\"']/i)?.[1]||"";
+    const href=tag.match(/\bhref=[\"']([^\"']+)[\"']/i)?.[1]||"";
+    if(!rel.toLowerCase().split(/\s+/).includes("amphtml")||!href)continue;
     try {
       const target=new URL(decodeHtml(href),base);
       if(target.protocol==="https:"&&target.hostname.toLowerCase()===base.hostname.toLowerCase())return target.href;
