@@ -4,7 +4,7 @@ import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
+import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, determineReviewReadiness, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
@@ -77,6 +77,11 @@ const editorialEvidence = [
   {kind:"independent-review",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(600)}
 ];
 assert.equal(hasIndependentReviewEvidence(editorialEvidence),true);
+assert.equal(determineReviewReadiness({preview:true,releaseDate:"2027-01-01",today:"2026-12-17"}).reviewReadiness,"preview");
+assert.equal(determineReviewReadiness({releaseDate:"2026-01-01",today:"2026-12-17",editorialReviews}).reviewReadiness,"review");
+assert.equal(determineReviewReadiness({votes:100,rating:7.2}).reviewReadiness,"audience");
+assert.equal(determineReviewReadiness({votes:99,rating:7.2}).reviewReadiness,"limited");
+assert.equal(determineReviewReadiness({preview:true,releaseDate:"2026-01-01",today:"2026-12-17"}).reviewReadiness,"limited");
 assert.equal(hasIndependentReviewEvidence([editorialEvidence[0],{...editorialEvidence[1],url:"https://ign.com/another-review"}]),false);
 assert.equal(hasIndependentReviewEvidence([{...editorialEvidence[0],extract:"too short"}]),false);
 const oversizedEvidence = {
