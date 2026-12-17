@@ -157,6 +157,7 @@ async function blockProvider(provider,error) {
   if(!/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim()))return;
   const usage=providerUsage(provider),message=String(error?.message||error||"");
   usage.blocked=true;
+  if(usage.blockedUntil>Date.now())return;
   let blockedUntil=0;
   if(isDailyQuotaMessage(message)) {
     const now=new Date();
