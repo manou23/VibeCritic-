@@ -8,13 +8,9 @@ verdict: "تمنح الفرضية المسلسل مساحة لربط الروم�
 reviewVersion: 1
 type: series
 date: 2026-12-17
-releaseDate: "2027-01-01"
 reviewMode: preview
-poster: "https://i.ytimg.com/vi/IZGIvZJuPsY/hqdefault.jpg"
-backdrop: "https://i.ytimg.com/vi/IZGIvZJuPsY/maxresdefault.jpg"
 youtubeVideoId: "IZGIvZJuPsY"
 youtubeVideoTitle: "2027 ENA Drama Lineup | ENA DRAMA"
-mediaVerified: true
 pros:
   - "خصومة سابقة بين البطلين تمنح العلاقة تاريخاً يتجاوز اللقاء الأول"
   - "العمل داخل برنامج تلفزيوني يتيح كوميديا مهنية ومواقف جماعية"
@@ -32,7 +28,7 @@ sourceUrl: "https://www.soompi.com/article/1896742wpp/watch-ena-reveals-2027-k-d
 aiGenerated: false
 editorialWorkflow: "manual-assisted"
 ---
-> **قراءة استباقية:** أُعدت في 17 ديسمبر 2026 استناداً إلى إعلان ENA عن قائمة 2027 والتغطية المنشورة في 13 ديسمبر. العمل مسلسل كوري جنوبي باللغة الكورية، ومن المقرر عرضه في يناير 2027 دون يوم عرض مؤكد في المادة التي راجعناها. لا ندّعي مشاهدة حلقات غير متاحة ولا نمنحه درجة رقمية.
+> **قراءة استباقية:** أُعدت في 17 ديسمبر 2026 استناداً إلى إعلان ENA عن قائمة 2027 والتغطية المنشورة في 13 ديسمبر. العمل مسلسل كوري جنوبي باللغة الكورية، ومن المقرر عرضه في يناير 2027 دون يوم عرض محدد في إعلان الشبكة في المادة التي راجعناها. لا ندّعي مشاهدة حلقات غير متاحة ولا نمنحه درجة رقمية.
 
 ## خصومة قديمة داخل غرفة تحرير
 
