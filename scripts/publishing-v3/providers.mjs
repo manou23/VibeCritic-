@@ -55,6 +55,17 @@ function providerUsage(provider) {
   if(usage.blockedUntil && usage.blockedUntil<=Date.now()) { usage.blocked=false; usage.blockedUntil=0; usage.blockedReason=""; }
   return usage;
 }
+export function restoreProviderBudget(saved,today,now=Date.now()) {
+  const sameDay=saved?.date===today;
+  const restored={};
+  if(!saved?.providers || typeof saved.providers!=="object")return restored;
+  for(const [id,value] of Object.entries(saved.providers)) {
+    const blockedUntil=Number(value.blockedUntil)||0;
+    restored[id]={reservedTokens:0,usedTokens:0,dailyUsedTokens:sameDay?(Number(value.usedTokens)||0)+(Number(value.reservedTokens)||0):0,requests:0,dailyRequests:sameDay?(Number(value.dailyRequests)||0):0,blocked:blockedUntil>now,blockedUntil,blockedReason:String(value.blockedReason||""),remainingTokens:null,remainingRequests:null};
+  }
+  return restored;
+}
+
 async function loadBudgetState() {
   if(budgetLoadPromise)return budgetLoadPromise;
   budgetLoadPromise=(async()=>{
@@ -62,12 +73,7 @@ async function loadBudgetState() {
     const file=String(env.PUBLISHER_V3_BUDGET_STATE_PATH||"data/publisher-v3-provider-budget.json");
     try {
       const saved=JSON.parse(await fs.readFile(file,"utf8"));
-      if(saved.date===today&&saved.providers&&typeof saved.providers==="object") {
-        for(const [id,value] of Object.entries(saved.providers)) {
-          const blockedUntil=Number(value.blockedUntil)||0;
-          providerBudgetState.set(id,{reservedTokens:0,usedTokens:0,dailyUsedTokens:(Number(value.usedTokens)||0)+(Number(value.reservedTokens)||0),requests:0,dailyRequests:Number(value.dailyRequests)||0,blocked:blockedUntil>Date.now(),blockedUntil,blockedReason:String(value.blockedReason||""),remainingTokens:null,remainingRequests:null});
-        }
-      }
+      for(const [id,value] of Object.entries(restoreProviderBudget(saved,today)))providerBudgetState.set(id,value);
     } catch {}
   })();
   return budgetLoadPromise;
