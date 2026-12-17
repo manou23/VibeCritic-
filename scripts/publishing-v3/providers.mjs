@@ -161,9 +161,9 @@ async function blockProvider(provider,error) {
   if(isDailyQuotaMessage(message)) {
     const now=new Date();
     blockedUntil=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()+1,0,5);
-  } else if(/HTTP 429\\b|rate[_ -]?limit|tokens per minute|\\bTPM\\b/i.test(message)) {
+  } else if(/HTTP 429|rate[_ -]?limit|tokens per minute|TPM/i.test(message)) {
     blockedUntil=retryHintTimestamp(message)||Date.now()+15*60*1000;
-  } else if(/HTTP 408\\b|HTTP 5\\d\\d\\b|timeout|timed out|aborted|fetch failed|network error/i.test(message)) {
+  } else if(/HTTP 408|HTTP 5[0-9][0-9]|timeout|timed out|aborted|fetch failed|network error/i.test(message)) {
     blockedUntil=Date.now()+5*60*1000;
   }
   if(blockedUntil>Date.now()) {
