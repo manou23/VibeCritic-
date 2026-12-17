@@ -137,7 +137,23 @@ function rssReviewItems(xml,provider="") {
     };
   }).filter(item=>item.title && item.link);
 }
-function articleStructuredText(html,{allowMeta=false} = {}) {
+export function extractAmpHtmlUrl(html,baseUrl) {
+  let base;
+  try { base=new URL(baseUrl); } catch { return null; }
+  for(const match of String(html||"").matchAll(/<link\\b[^>]*>/gi)) {
+    const tag=match[0];
+    const rel=tag.match(/\\brel=[\"']([^\"']+)[\"']/i)?.[1]||"";
+    const href=tag.match(/\\bhref=[\"']([^\"']+)[\"']/i)?.[1]||"";
+    if(!rel.toLowerCase().split(/\\s+/).includes("amphtml")||!href)continue;
+    try {
+      const target=new URL(decodeHtml(href),base);
+      if(target.protocol==="https:"&&target.hostname.toLowerCase()===base.hostname.toLowerCase())return target.href;
+    } catch {}
+  }
+  return null;
+}
+
+export function articleStructuredText(html,{allowMeta=false} = {}) {
   const values = [];
   const visit = value => {
     if (!value) return;
@@ -162,6 +178,13 @@ function articleStructuredText(html,{allowMeta=false} = {}) {
   const uniqueParagraphs = [...new Set(paragraphs)];
   const meta = allowMeta ? (String(html || "").match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]+content=["']([^"']+)["']/i)?.[1] || "") : "";
   return clean([meta,...uniqueParagraphs.slice(0,24)].join(" ")).slice(0,10000);
+}
+
+export function selectArticleExtract(primaryHtml,ampHtml="") {
+  const primary=articleStructuredText(primaryHtml);
+  if(primary.length>=500||!ampHtml)return {extract:primary,usedAmp:false};
+  const amp=articleStructuredText(ampHtml);
+  return amp.length>primary.length ? {extract:amp,usedAmp:amp.length>=500} : {extract:primary,usedAmp:false};
 }
 async function fetchOfficialSource(value) {
   let url;
@@ -293,7 +316,7 @@ async function collectIndependentReviews(title,type,releaseDate = "") {
   }).slice(0,48);
 
   const fetched = [];
-  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,finalHosts:[]};
+  const fetchDiagnostics = {attempted:0,httpErrors:0,untrustedFinalUrl:0,shortOrEmptyArticle:0,fetchExceptions:0,aggregatorResolved:0,resolutionFailed:0,ampFallbackAttempted:0,ampFallbackSucceeded:0,finalHosts:[]};
   for (let index=0; index<candidates.length; index+=8) {
     const batch = await Promise.all(candidates.slice(index,index+8).map(async item=>{
       fetchDiagnostics.attempted++;
@@ -327,7 +350,23 @@ async function collectIndependentReviews(title,type,releaseDate = "") {
         const finalHost = new URL(finalUrl).hostname.toLowerCase().replace(/^www\./,"");
         if (fetchDiagnostics.finalHosts.length < 12 && !fetchDiagnostics.finalHosts.includes(finalHost)) fetchDiagnostics.finalHosts.push(finalHost);
         const html = await response.text();
-        const extract = articleStructuredText(html);
+        let extract = articleStructuredText(html);
+        if(extract.length<500) {
+          const ampUrl=extractAmpHtmlUrl(html,finalUrl);
+          if(ampUrl && isTrustedReviewUrl(ampUrl)) {
+            fetchDiagnostics.ampFallbackAttempted++;
+            try {
+              const ampResponse=await fetch(ampUrl,{redirect:"follow",headers:{"user-agent":"Mozilla/5.0 (compatible; VibeCriticPublisher/3.0)","accept":"text/html,application/xhtml+xml"},signal:AbortSignal.timeout(12000)});
+              const ampFinalUrl=ampResponse.url||ampUrl;
+              if(ampResponse.ok && isTrustedReviewUrl(ampFinalUrl) && new URL(ampFinalUrl).hostname.toLowerCase().replace(/^www\\./,"")===finalHost) {
+                const selected=selectArticleExtract(html,await ampResponse.text());
+                extract=selected.extract;
+                if(selected.usedAmp)fetchDiagnostics.ampFallbackSucceeded++;
+              } else if(ampResponse.ok)fetchDiagnostics.untrustedFinalUrl++;
+              else fetchDiagnostics.httpErrors++;
+            } catch { fetchDiagnostics.fetchExceptions++; }
+          }
+        }
         if (extract.length < 500) { fetchDiagnostics.shortOrEmptyArticle++; return null; }
         return {name:item.publisher || finalHost,title:item.title,url:finalUrl,extract,publishedAt:item.publishedAt,discoveryProvider:item.discoveryProvider,kind:"independent-review"};
       } catch (error) {
