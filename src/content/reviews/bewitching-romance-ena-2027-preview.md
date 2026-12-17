@@ -11,6 +11,9 @@ date: 2026-12-17
 reviewMode: preview
 youtubeVideoId: "IZGIvZJuPsY"
 youtubeVideoTitle: "2027 ENA Drama Lineup | ENA DRAMA"
+poster: "https://pbs.twimg.com/media/HIQJFSsawAAlItF.jpg"
+backdrop: "https://thumb.mt.co.kr/cdn-cgi/image/w%3D1200%2Ch%3D1500%2Cfit%3Dcover%2Cbg%3Dwhilte%2Cf%3Dauto%2Cquality%3Dhigh%2Csharpen%3D2%2Cg%3Dface/21/2026/05/2026051508587228144_1.jpg"
+mediaVerified: true
 pros:
   - "خصومة سابقة بين البطلين تمنح العلاقة تاريخاً يتجاوز اللقاء الأول"
   - "العمل داخل برنامج تلفزيوني يتيح كوميديا مهنية ومواقف جماعية"
