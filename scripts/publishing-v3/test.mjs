@@ -89,7 +89,7 @@ const editorialEvidence = [
 ];
 assert.equal(hasIndependentReviewEvidence(editorialEvidence),true);
 assert.equal(determineReviewReadiness({preview:true,releaseDate:"2027-01-01",today:"2026-12-17"}).reviewReadiness,"preview");
-assert.equal(determineReviewReadiness({releaseDate:"2026-01-01",today:"2026-12-17",editorialReviews}).reviewReadiness,"review");
+assert.equal(determineReviewReadiness({releaseDate:"2026-01-01",today:"2026-12-17",editorialReviews:editorialEvidence}).reviewReadiness,"review");
 assert.equal(determineReviewReadiness({votes:100,rating:7.2}).reviewReadiness,"audience");
 assert.equal(determineReviewReadiness({votes:99,rating:7.2}).reviewReadiness,"limited");
 assert.equal(determineReviewReadiness({preview:true,releaseDate:"2026-01-01",today:"2026-12-17"}).reviewReadiness,"limited");
