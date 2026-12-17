@@ -33,6 +33,7 @@ const oldTrailer=enqueue(historicalState,{type:"series",id:"old-trailer",name:"O
 transition(oldTrailer,"researching",{},Date.UTC(2026,10,2));
 transition(oldTrailer,"rejected",{lastError:"No verified official YouTube trailer found for Old Trailer"},Date.UTC(2026,10,2));
 const oldQuality=enqueue(historicalState,{type:"game",id:"old-quality",name:"Old Quality"},Date.UTC(2026,10,3)).job;
+transition(oldQuality,"researching",{},Date.UTC(2026,10,3));
 transition(oldQuality,"writing",{},Date.UTC(2026,10,3));
 transition(oldQuality,"rejected",{lastError:"Editorial copy validation failed: weak analysis"},Date.UTC(2026,10,3));
 const migrationNow=Date.UTC(2026,11,17,14,0);
