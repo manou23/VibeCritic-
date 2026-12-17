@@ -245,5 +245,5 @@ const result = await withRunLock(async () => {
 });
 console.log("VibeCritic Publishing V3:",JSON.stringify(result));
 if (process.env.GITHUB_STEP_SUMMARY) {
-  await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,"## VibeCritic Publishing V3\n- Result: "+result.action+"\n- New article created in this run: "+(result.newArticleCreated ? "yes" : "no")+"\n- Article: "+(result.url||"—")+"\n");
+  await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,"## VibeCritic Publishing V3\n- Result: "+result.action+"\n- New article created in this run: "+(result.newArticleCreated ? "yes" : "no")+"\n- Article: "+(result.url||"—")+"\n- Next candidate: "+(result.nextKey||"—")+"\n- Evidence recheck: "+(result.retryAt||"—")+"\n");
 }
