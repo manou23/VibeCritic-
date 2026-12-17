@@ -29,7 +29,8 @@ const NEXT = Object.freeze({
   ready: new Set(["publishing","waiting","rejected"]),
   publishing: new Set(["ready","verifying","waiting","rejected"]),
   verifying: new Set(["published","ready","waiting","rejected"]),
-  waiting: new Set(["queued","researching","writing","reviewing","ready","publishing","verifying","rejected"])
+  waiting: new Set(["queued","researching","writing","reviewing","ready","publishing","verifying","rejected"]),
+  rejected: new Set(["waiting"])
 });
 export function transition(job, status, patch = {}, now = Date.now()) {
   if (!JOB_STATES.includes(status)) throw new Error("Unknown job state: " + status);
@@ -37,6 +38,30 @@ export function transition(job, status, patch = {}, now = Date.now()) {
   Object.assign(job, patch, { status, updatedAt: new Date(now).toISOString() });
   return job;
 }
+export function requeueHistoricalEvidenceJobs(state,{now=Date.now(),intervalMs=3*60*60*1000,maxJobs=10,migrationKey="v3-evidence-refresh-batch-2026-12"}={}) {
+  state.migrations ||= {};
+  if(state.migrations[migrationKey])return {count:0,eligibleCount:Number(state.migrations[migrationKey].eligibleCount)||0,alreadyApplied:true,firstRetryAt:null,lastRetryAt:null};
+  const priority=error=>{
+    const value=String(error||"");
+    if(/No exact independent encyclopedia match/.test(value))return 0;
+    if(/Independent source is too thin/.test(value))return 1;
+    if(/Publishing blocked: evidence supports neither/.test(value))return 2;
+    if(/No verified official YouTube trailer found/.test(value))return 3;
+    if(/Primary catalog description is too thin|At least two independent HTTPS source domains are required|A scored editorial review requires full-text evidence|Evidence overview is too thin/.test(value))return 4;
+    return 99;
+  };
+  const candidates=Object.values(state?.jobs||{}).filter(job=>job?.status==="rejected"&&priority(job.lastError)<99)
+    .sort((a,b)=>priority(a.lastError)-priority(b.lastError)||Date.parse(a.updatedAt||a.createdAt)-Date.parse(b.updatedAt||b.createdAt));
+  const selected=candidates.slice(0,Math.max(0,Math.floor(maxJobs)));
+  selected.forEach((job,index)=>{
+    const previousError=String(job.lastError||"");
+    const nextAttemptAt=new Date(now+index*intervalMs).toISOString();
+    transition(job,"waiting",{lastError:"Reopened for evidence refresh after V3 source-pipeline improvements: "+previousError,article:null,evidence:null,sections:[],nextAttemptAt,resumeStatus:"queued"},now);
+  });
+  state.migrations[migrationKey]={appliedAt:new Date(now).toISOString(),reopenedCount:selected.length,eligibleCount:candidates.length,firstRetryAt:selected.length?new Date(now).toISOString():null,lastRetryAt:selected.length?new Date(now+(selected.length-1)*intervalMs).toISOString():null};
+  return {count:selected.length,eligibleCount:candidates.length,alreadyApplied:false,firstRetryAt:state.migrations[migrationKey].firstRetryAt,lastRetryAt:state.migrations[migrationKey].lastRetryAt};
+}
+
 export function deferEvidenceCandidate(job,message,{now=Date.now(),retryDelayMs}={}) {
   job.attempts=(Number(job.attempts)||0)+1;
   const delay=Number.isFinite(retryDelayMs) ? retryDelayMs : Math.min(30,3*Math.pow(2,job.attempts-1))*24*60*60*1000;

@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import { withRunLock } from "./lock.mjs";
 import { loadState, saveState } from "./store.mjs";
-import { enqueue, transition, chooseJob, validateEvidence, redirectedToDifferentPath, deferEvidenceCandidate } from "./core.mjs";
+import { enqueue, transition, chooseJob, validateEvidence, redirectedToDifferentPath, deferEvidenceCandidate, requeueHistoricalEvidenceJobs } from "./core.mjs";
 import { discoverCandidate, collectEvidence, isPublishedCandidate } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import { writeArticle } from "./writer.mjs";
@@ -11,6 +11,13 @@ import { classifyPublishingFailure } from "./failure-policy.mjs";
 
 const result = await withRunLock(async () => {
   const state = await loadState();
+  const historicalEvidenceMigration = requeueHistoricalEvidenceJobs(state);
+  if(historicalEvidenceMigration.count) {
+    await saveState(state);
+    const note="- Historical evidence candidates reopened: "+historicalEvidenceMigration.count+" of "+historicalEvidenceMigration.eligibleCount+" eligible historical rejections; staggered recheck window: "+historicalEvidenceMigration.firstRetryAt+" to "+historicalEvidenceMigration.lastRetryAt+" (3-hour spacing).\n";
+    console.log("[V3 migration] "+note.trim());
+    if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,note);
+  }
   state.usage ||= {};
   const day = new Date().toISOString().slice(0,10);
   const daily = state.usage[day] ||= { articles:0, requests:0, tokens:0 };
