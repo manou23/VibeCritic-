@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import { withRunLock } from "./lock.mjs";
 import { loadState, saveState } from "./store.mjs";
-import { enqueue, transition, chooseJob, validateEvidence, redirectedToDifferentPath } from "./core.mjs";
+import { enqueue, transition, chooseJob, validateEvidence, redirectedToDifferentPath, deferEvidenceCandidate } from "./core.mjs";
 import { discoverCandidate, collectEvidence, isPublishedCandidate } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import { writeArticle } from "./writer.mjs";
@@ -194,27 +194,37 @@ const result = await withRunLock(async () => {
     if (job && !["published","rejected"].includes(job.status)) {
       const message = failure.message;
       if (failure.kind === "candidate-quality" || failure.kind === "candidate-evidence") {
-        const rejectedKey = job.key;
-        transition(job,"rejected",{lastError:message,article:null,evidence:null,sections:[],nextAttemptAt:null,resumeStatus:null});
+        const failedKey = job.key;
+        let retryAt = null;
+        if (failure.kind === "candidate-quality") {
+          // A draft that failed its editorial repair attempt is retired; do not
+          // spend more provider quota repeatedly rewriting the same weak draft.
+          transition(job,"rejected",{lastError:message,article:null,evidence:null,sections:[],nextAttemptAt:null,resumeStatus:null});
+        } else {
+          // Evidence availability changes over time. Recheck this identity in
+          // three days instead of permanently blacklisting a work that lacks
+          // reviews/trailer coverage today.
+          retryAt = deferEvidenceCandidate(job,message);
+        }
         await saveState(state);
-        // A candidate that fails evidence or editorial gates is retired for this
-        // cycle. Queue a different identity without weakening any publication gate.
         const alternative = await discoverCandidate(state);
         if (alternative) {
           const queued = enqueue(state,alternative).job;
           await saveState(state);
           return {
-            action: failure.kind === "candidate-quality" ? "candidate-quality-rejected-next-queued" : "candidate-evidence-rejected-next-queued",
+            action: failure.kind === "candidate-quality" ? "candidate-quality-rejected-next-queued" : "candidate-evidence-deferred-next-queued",
             newArticleCreated:false,
-            key:rejectedKey,
+            key:failedKey,
             nextKey:queued.key,
+            retryAt,
             reason:message
           };
         }
         return {
-          action: failure.kind === "candidate-quality" ? "candidate-quality-rejected-no-alternative" : "candidate-evidence-rejected-no-alternative",
+          action: failure.kind === "candidate-quality" ? "candidate-quality-rejected-no-alternative" : "candidate-evidence-deferred-no-alternative",
           newArticleCreated:false,
-          key:rejectedKey,
+          key:failedKey,
+          retryAt,
           reason:message
         };
       }
