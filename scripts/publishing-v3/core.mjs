@@ -75,12 +75,16 @@ export function chooseJob(state, now = Date.now()) {
     // A retrying timeout job therefore moves behind other work after each attempt.
     .sort((a,b) => Date.parse(a.updatedAt || a.createdAt) - Date.parse(b.updatedAt || b.createdAt) || Date.parse(a.createdAt) - Date.parse(b.createdAt))[0] || null;
 }
+function normalizePublisherDomain(hostname) {
+  return String(hostname || "").toLowerCase().replace(/^www\./, "");
+}
+
 export function validateEvidence(evidence) {
   if (!evidence || !evidence.title || !["game","movie","series"].includes(evidence.type)) throw new Error("Evidence identity missing");
   const sources = Array.isArray(evidence.sources) ? evidence.sources : [];
   const domains = new Set();
   for (const source of sources) {
-    try { const u = new URL(source.url); if (u.protocol === "https:") domains.add(u.hostname.replace(/^www\./,"")); } catch {}
+    try { const u = new URL(source.url); if (u.protocol === "https:") domains.add(normalizePublisherDomain(u.hostname)); } catch {}
   }
   if (domains.size < 2) throw new Error("At least two independent HTTPS source domains are required");
   if (!evidence.overview || String(evidence.overview).trim().length < 80) throw new Error("Evidence overview is too thin");
@@ -88,7 +92,7 @@ export function validateEvidence(evidence) {
     const reviewSources = sources.filter(source => source?.kind === "independent-review" && String(source.extract || "").trim().length >= 500);
     const reviewDomains = new Set();
     for (const source of reviewSources) {
-      try { reviewDomains.add(new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")); } catch {}
+      try { reviewDomains.add(normalizePublisherDomain(new URL(source.url).hostname)); } catch {}
     }
     if (reviewDomains.size < 2) throw new Error("A scored editorial review requires full-text evidence from at least two independent critical publishers");
   }
@@ -113,7 +117,7 @@ export function validateArticle(article, { minWords = 650, minCharacters = 3200 
     const sourceLabels = [];
     for (const source of criticalSources) {
       try {
-        const host = new URL(source.url).hostname.toLowerCase().replace(/^www\\./,"");
+        const host = normalizePublisherDomain(new URL(source.url).hostname);
         sourceDomains.add(host);
         sourceLabels.push(String(source.name || host.split(".")[0]).toLowerCase().replace(/[^a-z0-9]+/g,""));
         sourceLabels.push(host.split(".")[0].replace(/[^a-z0-9]+/g,""));
