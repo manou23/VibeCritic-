@@ -187,6 +187,14 @@ export function hasIndependentReviewEvidence(sources, minimum = 2) {
   }
   return domains.size >= minimum;
 }
+export function determineReviewReadiness({preview=false,releaseDate="",today=new Date().toISOString().slice(0,10),votes=0,rating=0,editorialReviews=[]}={}) {
+  const isPreview=preview===true && String(releaseDate)>String(today);
+  const hasCriticalEvidence=hasIndependentReviewEvidence(editorialReviews,2);
+  const hasAudienceEvidence=Number(votes)>=100 && Number(rating)>0;
+  const reviewReadiness=isPreview ? "preview" : hasCriticalEvidence ? "review" : hasAudienceEvidence ? "audience" : "limited";
+  return {isPreview,hasCriticalEvidence,hasAudienceEvidence,reviewReadiness};
+}
+
 export function buildReviewSearchFeeds(title,type) {
   const label = type === "game" ? "video game" : type === "series" ? "TV series" : "film";
   const localized = [
@@ -803,10 +811,7 @@ export async function collectEvidence(candidate) {
   const independent = encyclopediaResult.value;
   const encyclopediaUnavailableReason = encyclopediaResult.error;
   const editorialReviews = reviewResearch.sources;
-  const isPreview = candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10);
-  const hasCriticalEvidence = hasIndependentReviewEvidence(editorialReviews,2);
-  const hasAudienceEvidence = Number(metadata.votes) >= 100 && Number(metadata.rating) > 0;
-  const reviewReadiness = isPreview ? "preview" : hasCriticalEvidence ? "review" : hasAudienceEvidence ? "audience" : "limited";
+  const {isPreview,hasCriticalEvidence,hasAudienceEvidence,reviewReadiness} = determineReviewReadiness({preview:candidate.preview,releaseDate:metadata.releaseDate,votes:metadata.votes,rating:metadata.rating,editorialReviews});
   if(reviewReadiness === "limited") {
     throw new Error("Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews="+editorialReviews.length+", audienceVotes="+(Number(metadata.votes)||0));
   }
