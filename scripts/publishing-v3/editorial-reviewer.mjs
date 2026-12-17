@@ -64,7 +64,11 @@ export async function reviewArticle(article, evidence) {
     }
     return {skipped:false,provider:generated.provider,model:generated.model,review,tokens:generated.tokens||0,requests:generated.requests||1};
   } catch (error) {
-    if (String(error?.message||error).startsWith("Editorial review rejected article")) throw error;
+    if (String(error?.message||error).startsWith("Editorial review rejected article")) {
+      error.requests = Number(generated?.requests) || 1;
+      error.tokens = Number(generated?.tokens) || 0;
+      throw error;
+    }
     const timedOut = error?.name === "TimeoutError" || /timeout|timed out|aborted/i.test(String(error?.message||error));
     return {skipped:true,reason:"Editorial AI review "+(timedOut?"timed out":"unavailable")+"; local article validation remains required: "+String(error?.message||error).slice(0,280),provider:null,tokens:Number(error?.tokens ?? generated?.tokens)||0,requests:Number(error?.requests ?? generated?.requests)||0};
   }
