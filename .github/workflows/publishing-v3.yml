@@ -92,14 +92,18 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -f data/publisher-v3-state.json ]; then git add data/publisher-v3-state.json; fi
-          if [ -f data/publisher-v3-provider-budget.json ]; then git add data/publisher-v3-provider-budget.json; fi
           if [ "$BUILD_OUTCOME" = "success" ]; then
             git add src/content/reviews
+          elif [ "$BUILD_OUTCOME" = "failure" ]; then
+            git clean -f -- src/content/reviews
+            node scripts/publishing-v3/record-build-failure.mjs
+            echo "Article was not committed because build validation did not pass; V3 saved a bounded retry state."
           else
             git clean -f -- src/content/reviews
-            echo "Article was not committed because build validation did not pass."
+            echo "No validated article file was committed in this cycle."
           fi
+          if [ -f data/publisher-v3-state.json ]; then git add data/publisher-v3-state.json; fi
+          if [ -f data/publisher-v3-provider-budget.json ]; then git add data/publisher-v3-provider-budget.json; fi
           if git diff --cached --quiet; then
             echo "No V3 state changes to commit."
             exit 0

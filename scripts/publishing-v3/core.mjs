@@ -69,6 +69,29 @@ export function deferEvidenceCandidate(job,message,{now=Date.now(),retryDelayMs}
   transition(job,"waiting",{lastError:String(message||"Insufficient evidence at this time"),article:null,evidence:null,sections:[],nextAttemptAt,resumeStatus:"queued"},now);
   return nextAttemptAt;
 }
+export function deferBuildFailure(job,{now=Date.now(),retryDelayMs=6*60*60*1000,maxAttempts=5,message="Production build validation failed after article generation"}={}) {
+  if(job?.status!=="verifying")throw new Error("Build recovery requires a verifying publishing job");
+  const attempts=(Number(job.buildFailures)||0)+1;
+  const limit=Math.max(1,Math.floor(Number(maxAttempts)||5));
+  const detail=String(message||"Production build validation failed after article generation").slice(0,240);
+  if(attempts>=limit) {
+    transition(job,"rejected",{
+      buildFailures:attempts,
+      lastError:detail+"; article was not committed after "+attempts+" failed build attempts.",
+      article:null,evidence:null,sections:[],nextAttemptAt:null,resumeStatus:null
+    },now);
+    return {status:"rejected",attempts,nextAttemptAt:null};
+  }
+  const nextAttemptAt=new Date(now+Math.max(60*60*1000,Number(retryDelayMs)||6*60*60*1000)).toISOString();
+  transition(job,"waiting",{
+    buildFailures:attempts,
+    lastError:detail+"; the saved draft will be retried without another AI generation.",
+    resumeStatus:"ready",
+    nextAttemptAt
+  },now);
+  return {status:"waiting",attempts,nextAttemptAt};
+}
+
 export function chooseJob(state, now = Date.now()) {
   return Object.values(state.jobs).filter(j => ACTIVE.has(j.status) && (j.status !== "waiting" || !j.nextAttemptAt || Date.parse(j.nextAttemptAt) <= now))
     // Fairness: choose the least recently updated eligible job, not simply the oldest job.
