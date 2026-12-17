@@ -862,9 +862,12 @@ process.env.PUBLISHER_V3_GEMINI_MODEL = "gemini-review-rejection-test";
 globalThis.__vibecriticGeminiCalls = 0;
 globalThis.fetch = async () => ({
   ok:true,
-  json:async()=>({candidates:[{content:{parts:[{text:JSON.stringify({approved:false,score:5,factualRisk:"high",repetition:"low",exaggeration:"medium",issues:["ادعاء غير مدعوم"],notes:"مرفوض"})}]}}]})
+  json:async()=>({candidates:[{content:{parts:[{text:JSON.stringify({approved:false,score:5,factualRisk:"high",repetition:"low",exaggeration:"medium",issues:["ادعاء غير مدعوم"],notes:"مرفوض"})}]}}],usageMetadata:{promptTokenCount:20,candidatesTokenCount:5}})
 });
-await assert.rejects(geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]}),/Editorial review rejected article/);
+await assert.rejects(
+  geminiReviewer.reviewArticle({title:"Test",body:"مقال"}, {title:"Test",sources:[]}),
+  error => /Editorial review rejected article/.test(error.message) && error.requests === 1 && error.tokens === 25
+);
 
 // A malformed/truncated Gemini response gets exactly one fresh review attempt; it never bypasses approval.
 let repairCalls = 0;

@@ -197,6 +197,7 @@ const result = await withRunLock(async () => {
     return { action:job.status, key:job.key };
   } catch (error) {
     if (Number(error?.requests)>0) daily.requests += Number(error.requests);
+    if (Number(error?.tokens)>0) daily.tokens += Number(error.tokens);
     const failure = classifyPublishingFailure(error);
     if (job && !["published","rejected"].includes(job.status)) {
       const message = failure.message;
