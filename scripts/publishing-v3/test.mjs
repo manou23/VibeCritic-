@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { createState, enqueue, transition, chooseJob, deferEvidenceCandidate, validateEvidence, validateArticle, isDuplicate, redirectedToDifferentPath } from "./core.mjs";
+import { createState, enqueue, transition, chooseJob, deferEvidenceCandidate, requeueHistoricalEvidenceJobs, validateEvidence, validateArticle, isDuplicate, redirectedToDifferentPath } from "./core.mjs";
 import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
@@ -25,6 +25,26 @@ const backoffJob=enqueue(backoffState,{type:"series",id:"evidence-backoff-test",
 transition(backoffJob,"researching",{},Date.UTC(2026,11,17));
 assert.equal(Date.parse(deferEvidenceCandidate(backoffJob,"not enough evidence",{now:Date.UTC(2026,11,17)})),Date.UTC(2026,11,20));
 assert.equal(Date.parse(deferEvidenceCandidate(backoffJob,"still not enough evidence",{now:Date.UTC(2026,11,20)})),Date.UTC(2026,11,26));
+const historicalState=createState();
+const oldWiki=enqueue(historicalState,{type:"movie",id:"old-wiki",name:"Old Wiki"},Date.UTC(2026,10,1)).job;
+transition(oldWiki,"researching",{},Date.UTC(2026,10,1));
+transition(oldWiki,"rejected",{lastError:"No exact independent encyclopedia match for Old Wiki"},Date.UTC(2026,10,1));
+const oldTrailer=enqueue(historicalState,{type:"series",id:"old-trailer",name:"Old Trailer"},Date.UTC(2026,10,2)).job;
+transition(oldTrailer,"researching",{},Date.UTC(2026,10,2));
+transition(oldTrailer,"rejected",{lastError:"No verified official YouTube trailer found for Old Trailer"},Date.UTC(2026,10,2));
+const oldQuality=enqueue(historicalState,{type:"game",id:"old-quality",name:"Old Quality"},Date.UTC(2026,10,3)).job;
+transition(oldQuality,"writing",{},Date.UTC(2026,10,3));
+transition(oldQuality,"rejected",{lastError:"Editorial copy validation failed: weak analysis"},Date.UTC(2026,10,3));
+const migrationNow=Date.UTC(2026,11,17,14,0);
+const migration=requeueHistoricalEvidenceJobs(historicalState,{now:migrationNow,intervalMs:3*60*60*1000});
+assert.equal(migration.count,2);
+assert.equal(oldWiki.status,"waiting");
+assert.equal(oldTrailer.status,"waiting");
+assert.equal(oldQuality.status,"rejected","editorial failures must never be reopened by the evidence migration");
+assert.equal(Date.parse(oldWiki.nextAttemptAt),migrationNow);
+assert.equal(Date.parse(oldTrailer.nextAttemptAt),migrationNow+3*60*60*1000);
+assert.equal(oldWiki.resumeStatus,"queued");
+assert.equal(requeueHistoricalEvidenceJobs(historicalState,{now:migrationNow}).count,0,"migration must be idempotent");
 
 const expandedRetry = buildQualityRetryPrompt("base evidence prompt", {body:"first draft"}, new Error("Article is too short: 902 words"), 1000, "list repair", "generic retry");
 assert.ok(expandedRetry.includes('"body":"first draft"'));
