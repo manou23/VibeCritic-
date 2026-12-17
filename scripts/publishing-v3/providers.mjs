@@ -153,20 +153,23 @@ async function releaseCall(provider,reservation,error) {
   await persistBudgetState();
   console.log("[V3 resource budget] "+provider.id+": released failed-call reservation; "+(/timeout|timed out|aborted|fetch failed|network error/i.test(message)?"charged conservatively":"no tokens charged")+".");
 }
+export function providerCooldownUntil(message,now=Date.now()) {
+  const value=String(message||"");
+  if(isDailyQuotaMessage(value)) {
+    const date=new Date(now);
+    return Date.UTC(date.getUTCFullYear(),date.getUTCMonth(),date.getUTCDate()+1,0,5);
+  }
+  if(/HTTP 429|rate[_ -]?limit|tokens per minute|TPM/i.test(value)) return retryHintTimestamp(value,now)||now+15*60*1000;
+  if(/HTTP 408|HTTP 5[0-9][0-9]|timeout|timed out|aborted|fetch failed|network error/i.test(value)) return now+5*60*1000;
+  return 0;
+}
+
 async function blockProvider(provider,error) {
   if(!/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim()))return;
   const usage=providerUsage(provider),message=String(error?.message||error||"");
   usage.blocked=true;
   if(usage.blockedUntil>Date.now())return;
-  let blockedUntil=0;
-  if(isDailyQuotaMessage(message)) {
-    const now=new Date();
-    blockedUntil=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()+1,0,5);
-  } else if(/HTTP 429|rate[_ -]?limit|tokens per minute|TPM/i.test(message)) {
-    blockedUntil=retryHintTimestamp(message)||Date.now()+15*60*1000;
-  } else if(/HTTP 408|HTTP 5[0-9][0-9]|timeout|timed out|aborted|fetch failed|network error/i.test(message)) {
-    blockedUntil=Date.now()+5*60*1000;
-  }
+  const blockedUntil=providerCooldownUntil(message);
   if(blockedUntil>Date.now()) {
     usage.blockedUntil=blockedUntil;
     usage.blockedReason=message.slice(0,240);
