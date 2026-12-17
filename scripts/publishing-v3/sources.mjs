@@ -432,9 +432,9 @@ async function wikiEvidence(title) {
   const normalize = value => clean(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
   const target = normalize(title);
   const hit = (search.query?.search || []).find(x => normalize(x.title) === target);
-  if (!hit) throw new Error("No exact independent encyclopedia match for " + title);
+  if (!hit) return null;
   const page = await get("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(hit.title.replace(/ /g,"_")));
-  if (normalize(page.title) !== target) throw new Error("Independent source title mismatch");
+  if (normalize(page.title) !== target) return null;
   let extract = clean(page.extract);
   try {
     const full = await get("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exchars=6000&format=json&redirects=1&titles=" + encodeURIComponent(hit.title));
@@ -442,7 +442,7 @@ async function wikiEvidence(title) {
     const fullExtract = clean(pages[0]?.extract);
     if (fullExtract.length > extract.length) extract = fullExtract;
   } catch { /* Keep the verified summary extract when the full article endpoint is unavailable. */ }
-  if (extract.length < 100) throw new Error("Independent source is too thin after full lead-section fallback");
+  if (extract.length < 100) return null;
   let receptionExtract = "";
   try {
     const sections = await get("https://en.wikipedia.org/w/api.php?action=parse&prop=sections&format=json&page=" + encodeURIComponent(hit.title));
@@ -794,12 +794,14 @@ export async function collectEvidence(candidate) {
     metadata = { homepage:data.homepage || "", tagline:data.tagline || "", budget:data.budget || null, revenue:data.revenue || null, keywords:keywordItems.slice(0,20).map(x=>x.name).filter(Boolean), watchProviders, externalIds, releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:[...new Set((credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).map(x=>String(x.name||"").trim()).filter(Boolean))].slice(0,10), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
-  const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
-    wikiEvidence(candidate.name),
+  const [encyclopediaResult, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
+    wikiEvidence(candidate.name).then(value=>({value,error:null})).catch(error=>({value:null,error:String(error?.message||error).slice(0,240)})),
     findOfficialYoutubeTrailer(candidate.name,candidate.type),
     collectIndependentReviews(candidate.name,candidate.type,metadata.releaseDate),
     fetchOfficialSource(metadata.homepage)
   ]);
+  const independent = encyclopediaResult.value;
+  const encyclopediaUnavailableReason = encyclopediaResult.error;
   const editorialReviews = reviewResearch.sources;
   // Spend YouTube search quota only when written independent coverage is still below the current gate.
   const youtubeReviewLeads = editorialReviews.length < 2
@@ -833,8 +835,8 @@ export async function collectEvidence(candidate) {
   }
   const sources = [
     { ...primary, kind:"catalog-metadata" },
-    { ...independent, kind:"encyclopedia" },
-    ...(independent.receptionExtract ? [{
+    ...(independent?.extract ? [{ ...independent, kind:"encyclopedia" }] : []),
+    ...(independent?.receptionExtract ? [{
       name:"Wikipedia — Reception section",
       url:independent.url + "#Reception",
       extract:independent.receptionExtract.slice(0,9000),
@@ -867,7 +869,7 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
-    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS","Google News localized RSS","YouTube Data API video-review discovery"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,videoReviewLeads:youtubeReviewLeads.length,videoReviewLeadUrls:youtubeReviewLeads.map(source=>source.url),distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia",youtubeTranscriptPolicy:"YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."},
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS","Google News localized RSS","YouTube Data API video-review discovery"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,videoReviewLeads:youtubeReviewLeads.length,videoReviewLeadUrls:youtubeReviewLeads.map(source=>source.url),distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:independent?.extract ? "Wikipedia" : null,encyclopediaUnavailableReason:encyclopediaUnavailableReason || (!independent ? "No exact, sufficiently detailed English Wikipedia entry; other verified evidence sources remain eligible." : null),youtubeTranscriptPolicy:"YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
