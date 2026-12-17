@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { createState, enqueue, transition, chooseJob, validateEvidence, validateArticle, isDuplicate, redirectedToDifferentPath } from "./core.mjs";
+import { createState, enqueue, transition, chooseJob, deferEvidenceCandidate, validateEvidence, validateArticle, isDuplicate, redirectedToDifferentPath } from "./core.mjs";
 import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
@@ -9,6 +9,17 @@ import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+
+const deferredState=createState();
+const deferredJob=enqueue(deferredState,{type:"movie",id:"evidence-retry-test",name:"Evidence Retry Test"},Date.UTC(2026,11,17)).job;
+transition(deferredJob,"researching",{},Date.UTC(2026,11,17));
+const evidenceRetryAt=deferEvidenceCandidate(deferredJob,"insufficient reviews at this time",{now:Date.UTC(2026,11,17),retryDelayMs:72*60*60*1000});
+assert.equal(deferredJob.status,"waiting");
+assert.equal(deferredJob.resumeStatus,"queued");
+assert.equal(deferredJob.attempts,1);
+assert.equal(Date.parse(evidenceRetryAt),Date.UTC(2026,11,20));
+assert.equal(chooseJob(deferredState,Date.UTC(2026,11,19,23,59)),null);
+assert.equal(chooseJob(deferredState,Date.UTC(2026,11,20)).key,deferredJob.key);
 
 const expandedRetry = buildQualityRetryPrompt("base evidence prompt", {body:"first draft"}, new Error("Article is too short: 902 words"), 1000, "list repair", "generic retry");
 assert.ok(expandedRetry.includes('"body":"first draft"'));
