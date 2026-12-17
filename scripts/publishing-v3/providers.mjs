@@ -1,6 +1,7 @@
 import { parseJsonResponse } from "../review-json.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
+import { retryHintTimestamp, isDailyQuotaMessage } from "../provider-cooldown.mjs";
 
 const env = process.env;
 const MAX_CALLS_PER_PROVIDER_PER_RUN = 5;
@@ -49,9 +50,22 @@ function budgetConfig(provider) {
   return {runTokens:positive(prefix+"_RUN_TOKEN_BUDGET",36000),runRequests:positive(prefix+"_RUN_REQUEST_BUDGET",2),dailyTokens:positive(prefix+"_DAILY_TOKEN_BUDGET",null),dailyRequests:positive(prefix+"_DAILY_REQUEST_BUDGET",null)};
 }
 function providerUsage(provider) {
-  if(!providerBudgetState.has(provider.id))providerBudgetState.set(provider.id,{reservedTokens:0,usedTokens:0,dailyUsedTokens:0,requests:0,dailyRequests:0,blocked:false,remainingTokens:null,remainingRequests:null});
-  return providerBudgetState.get(provider.id);
+  if(!providerBudgetState.has(provider.id))providerBudgetState.set(provider.id,{reservedTokens:0,usedTokens:0,dailyUsedTokens:0,requests:0,dailyRequests:0,blocked:false,blockedUntil:0,blockedReason:"",remainingTokens:null,remainingRequests:null});
+  const usage=providerBudgetState.get(provider.id);
+  if(usage.blockedUntil && usage.blockedUntil<=Date.now()) { usage.blocked=false; usage.blockedUntil=0; usage.blockedReason=""; }
+  return usage;
 }
+export function restoreProviderBudget(saved,today,now=Date.now()) {
+  const sameDay=saved?.date===today;
+  const restored={};
+  if(!saved?.providers || typeof saved.providers!=="object")return restored;
+  for(const [id,value] of Object.entries(saved.providers)) {
+    const blockedUntil=Number(value.blockedUntil)||0;
+    restored[id]={reservedTokens:0,usedTokens:0,dailyUsedTokens:sameDay?(Number(value.usedTokens)||0)+(Number(value.reservedTokens)||0):0,requests:0,dailyRequests:sameDay?(Number(value.dailyRequests)||0):0,blocked:blockedUntil>now,blockedUntil,blockedReason:String(value.blockedReason||""),remainingTokens:null,remainingRequests:null};
+  }
+  return restored;
+}
+
 async function loadBudgetState() {
   if(budgetLoadPromise)return budgetLoadPromise;
   budgetLoadPromise=(async()=>{
@@ -59,11 +73,7 @@ async function loadBudgetState() {
     const file=String(env.PUBLISHER_V3_BUDGET_STATE_PATH||"data/publisher-v3-provider-budget.json");
     try {
       const saved=JSON.parse(await fs.readFile(file,"utf8"));
-      if(saved.date===today&&saved.providers&&typeof saved.providers==="object") {
-        for(const [id,value] of Object.entries(saved.providers)) {
-          providerBudgetState.set(id,{reservedTokens:0,usedTokens:0,dailyUsedTokens:(Number(value.usedTokens)||0)+(Number(value.reservedTokens)||0),requests:0,dailyRequests:Number(value.dailyRequests)||0,blocked:false,remainingTokens:null,remainingRequests:null});
-        }
-      }
+      for(const [id,value] of Object.entries(restoreProviderBudget(saved,today)))providerBudgetState.set(id,value);
     } catch {}
   })();
   return budgetLoadPromise;
@@ -72,7 +82,7 @@ async function persistBudgetState() {
   const today=new Date().toISOString().slice(0,10);
   const file=String(env.PUBLISHER_V3_BUDGET_STATE_PATH||"data/publisher-v3-provider-budget.json");
   const providers={};
-  for(const [id,value] of providerBudgetState.entries())providers[id]={usedTokens:Number(value.dailyUsedTokens??value.usedTokens)||0,reservedTokens:value.reservedTokens,dailyRequests:value.dailyRequests};
+  for(const [id,value] of providerBudgetState.entries())providers[id]={usedTokens:Number(value.dailyUsedTokens??value.usedTokens)||0,reservedTokens:value.reservedTokens,dailyRequests:value.dailyRequests,blockedUntil:Number(value.blockedUntil)||0,blockedReason:String(value.blockedReason||"").slice(0,240)};
   await fs.mkdir(path.dirname(file),{recursive:true});
   await fs.writeFile(file,JSON.stringify({version:1,date:today,updatedAt:new Date().toISOString(),providers},null,2)+"\n","utf8");
 }
@@ -149,8 +159,29 @@ async function releaseCall(provider,reservation,error) {
   await persistBudgetState();
   console.log("[V3 resource budget] "+provider.id+": released failed-call reservation; "+(/timeout|timed out|aborted|fetch failed|network error/i.test(message)?"charged conservatively":"no tokens charged")+".");
 }
-function blockProvider(provider) {
-  if(/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim()))providerUsage(provider).blocked=true;
+export function providerCooldownUntil(message,now=Date.now()) {
+  const value=String(message||"");
+  if(isDailyQuotaMessage(value)) {
+    const date=new Date(now);
+    return Date.UTC(date.getUTCFullYear(),date.getUTCMonth(),date.getUTCDate()+1,0,5);
+  }
+  if(/HTTP 429|rate[_ -]?limit|tokens per minute|TPM/i.test(value)) return retryHintTimestamp(value,now)||now+15*60*1000;
+  if(/HTTP 408|HTTP 5[0-9][0-9]|timeout|timed out|aborted|fetch failed|network error/i.test(value)) return now+5*60*1000;
+  return 0;
+}
+
+async function blockProvider(provider,error) {
+  if(!/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim()))return;
+  const usage=providerUsage(provider),message=String(error?.message||error||"");
+  usage.blocked=true;
+  if(usage.blockedUntil>Date.now())return;
+  const blockedUntil=providerCooldownUntil(message);
+  if(blockedUntil>Date.now()) {
+    usage.blockedUntil=blockedUntil;
+    usage.blockedReason=message.slice(0,240);
+    await persistBudgetState();
+    console.log("[V3 provider cooldown] "+provider.id+" paused until "+new Date(blockedUntil).toISOString()+".");
+  }
 }
 
 function readOpenAICompatibleContent(data,providerId) {
@@ -382,7 +413,7 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
       requests += providerRequests;
       tokens += Number(error?.tokens)||0;
       const message = String(error?.message||error);
-      if (/HTTP (?:401|402|403|404|408|413|429|5\d\d)|quota|rate limit|budget exhausted|temporarily unavailable|timeout|timed out|aborted|fetch failed|network error|insufficient|capacity exhausted/i.test(message)) blockProvider(provider);
+      if (/HTTP (?:401|402|403|404|408|413|429|5\d\d)|quota|rate limit|budget exhausted|temporarily unavailable|timeout|timed out|aborted|fetch failed|network error|insufficient|capacity exhausted/i.test(message)) await blockProvider(provider,error);
       const safeDiagnostic = message.replace(/(api[_-]?key|authorization|bearer)\s*[:=]?\s*[^\s,;]+/gi, "$1=[redacted]").slice(0,500);
       console.warn("[V3 provider fallback] " + provider.id + " failed: " + safeDiagnostic);
       failures.push(provider.id + ": " + message);

@@ -37,6 +37,13 @@ export function transition(job, status, patch = {}, now = Date.now()) {
   Object.assign(job, patch, { status, updatedAt: new Date(now).toISOString() });
   return job;
 }
+export function deferEvidenceCandidate(job,message,{now=Date.now(),retryDelayMs}={}) {
+  job.attempts=(Number(job.attempts)||0)+1;
+  const delay=Number.isFinite(retryDelayMs) ? retryDelayMs : Math.min(30,3*Math.pow(2,job.attempts-1))*24*60*60*1000;
+  const nextAttemptAt=new Date(now+delay).toISOString();
+  transition(job,"waiting",{lastError:String(message||"Insufficient evidence at this time"),article:null,evidence:null,sections:[],nextAttemptAt,resumeStatus:"queued"},now);
+  return nextAttemptAt;
+}
 export function chooseJob(state, now = Date.now()) {
   return Object.values(state.jobs).filter(j => ACTIVE.has(j.status) && (j.status !== "waiting" || !j.nextAttemptAt || Date.parse(j.nextAttemptAt) <= now))
     // Fairness: choose the least recently updated eligible job, not simply the oldest job.

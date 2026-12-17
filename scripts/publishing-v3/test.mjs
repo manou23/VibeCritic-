@@ -1,14 +1,30 @@
 import assert from "node:assert/strict";
-import { createState, enqueue, transition, chooseJob, validateEvidence, validateArticle, isDuplicate, redirectedToDifferentPath } from "./core.mjs";
+import { createState, enqueue, transition, chooseJob, deferEvidenceCandidate, validateEvidence, validateArticle, isDuplicate, redirectedToDifferentPath } from "./core.mjs";
 import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
-import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
+import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, determineReviewReadiness, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+
+const deferredState=createState();
+const deferredJob=enqueue(deferredState,{type:"movie",id:"evidence-retry-test",name:"Evidence Retry Test"},Date.UTC(2026,11,17)).job;
+transition(deferredJob,"researching",{},Date.UTC(2026,11,17));
+const evidenceRetryAt=deferEvidenceCandidate(deferredJob,"insufficient reviews at this time",{now:Date.UTC(2026,11,17),retryDelayMs:72*60*60*1000});
+assert.equal(deferredJob.status,"waiting");
+assert.equal(deferredJob.resumeStatus,"queued");
+assert.equal(deferredJob.attempts,1);
+assert.equal(Date.parse(evidenceRetryAt),Date.UTC(2026,11,20));
+assert.equal(chooseJob(deferredState,Date.UTC(2026,11,19,23,59)),null);
+assert.equal(chooseJob(deferredState,Date.UTC(2026,11,20)).key,deferredJob.key);
+const backoffState=createState();
+const backoffJob=enqueue(backoffState,{type:"series",id:"evidence-backoff-test",name:"Evidence Backoff Test"},Date.UTC(2026,11,17)).job;
+transition(backoffJob,"researching",{},Date.UTC(2026,11,17));
+assert.equal(Date.parse(deferEvidenceCandidate(backoffJob,"not enough evidence",{now:Date.UTC(2026,11,17)})),Date.UTC(2026,11,20));
+assert.equal(Date.parse(deferEvidenceCandidate(backoffJob,"still not enough evidence",{now:Date.UTC(2026,11,20)})),Date.UTC(2026,11,26));
 
 const expandedRetry = buildQualityRetryPrompt("base evidence prompt", {body:"first draft"}, new Error("Article is too short: 902 words"), 1000, "list repair", "generic retry");
 assert.ok(expandedRetry.includes('"body":"first draft"'));
@@ -51,6 +67,9 @@ assert.equal(chooseJob(state, 11000), null);
 assert.throws(() => validateEvidence({ title:"x", type:"game", overview:"short", sources:[] }), /two independent/);
 const evidence = { title:"x", type:"game", overview:"A".repeat(100), sources:[{url:"https://one.example/a"},{url:"https://two.example/b"}] };
 assert.equal(validateEvidence(evidence), true);
+const evidenceWithoutEncyclopedia = {...evidence, researchSummary:{encyclopediaSource:null,encyclopediaUnavailableReason:"No exact English encyclopedia entry"}};
+assert.equal(validateEvidence(evidenceWithoutEncyclopedia), true, "a missing optional encyclopedia entry must not invalidate otherwise sufficient independent evidence");
+assert.equal(compactEvidenceForPrompt(evidenceWithoutEncyclopedia).researchSummary.encyclopediaUnavailableReason, "No exact English encyclopedia entry");
 assert.equal(isTrustedReviewUrl("https://www.ign.com/articles/example-review"),true);
 assert.equal(isTrustedReviewUrl("https://unknown-review-blog.example/review"),false);
 assert.equal(matchesReviewIdentity({title:"The Walking Dead: Omega Review",description:"TV episode review"}, "Omega", "movie", "2026-03-01"),false);
@@ -74,6 +93,11 @@ const editorialEvidence = [
   {kind:"independent-review",url:"https://www.gamespot.com/reviews/a-review",extract:"B".repeat(600)}
 ];
 assert.equal(hasIndependentReviewEvidence(editorialEvidence),true);
+assert.equal(determineReviewReadiness({preview:true,releaseDate:"2027-01-01",today:"2026-12-17"}).reviewReadiness,"preview");
+assert.equal(determineReviewReadiness({releaseDate:"2026-01-01",today:"2026-12-17",editorialReviews:editorialEvidence}).reviewReadiness,"review");
+assert.equal(determineReviewReadiness({votes:100,rating:7.2}).reviewReadiness,"audience");
+assert.equal(determineReviewReadiness({votes:99,rating:7.2}).reviewReadiness,"limited");
+assert.equal(determineReviewReadiness({preview:true,releaseDate:"2026-01-01",today:"2026-12-17"}).reviewReadiness,"limited");
 assert.equal(hasIndependentReviewEvidence([editorialEvidence[0],{...editorialEvidence[1],url:"https://ign.com/another-review"}]),false);
 assert.equal(hasIndependentReviewEvidence([{...editorialEvidence[0],extract:"too short"}]),false);
 const oversizedEvidence = {

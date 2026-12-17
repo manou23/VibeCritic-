@@ -187,6 +187,14 @@ export function hasIndependentReviewEvidence(sources, minimum = 2) {
   }
   return domains.size >= minimum;
 }
+export function determineReviewReadiness({preview=false,releaseDate="",today=new Date().toISOString().slice(0,10),votes=0,rating=0,editorialReviews=[]}={}) {
+  const isPreview=preview===true && String(releaseDate)>String(today);
+  const hasCriticalEvidence=hasIndependentReviewEvidence(editorialReviews,2);
+  const hasAudienceEvidence=Number(votes)>=100 && Number(rating)>0;
+  const reviewReadiness=isPreview ? "preview" : hasCriticalEvidence ? "review" : hasAudienceEvidence ? "audience" : "limited";
+  return {isPreview,hasCriticalEvidence,hasAudienceEvidence,reviewReadiness};
+}
+
 export function buildReviewSearchFeeds(title,type) {
   const label = type === "game" ? "video game" : type === "series" ? "TV series" : "film";
   const localized = [
@@ -432,9 +440,9 @@ async function wikiEvidence(title) {
   const normalize = value => clean(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
   const target = normalize(title);
   const hit = (search.query?.search || []).find(x => normalize(x.title) === target);
-  if (!hit) throw new Error("No exact independent encyclopedia match for " + title);
+  if (!hit) return null;
   const page = await get("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(hit.title.replace(/ /g,"_")));
-  if (normalize(page.title) !== target) throw new Error("Independent source title mismatch");
+  if (normalize(page.title) !== target) return null;
   let extract = clean(page.extract);
   try {
     const full = await get("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exchars=6000&format=json&redirects=1&titles=" + encodeURIComponent(hit.title));
@@ -442,7 +450,7 @@ async function wikiEvidence(title) {
     const fullExtract = clean(pages[0]?.extract);
     if (fullExtract.length > extract.length) extract = fullExtract;
   } catch { /* Keep the verified summary extract when the full article endpoint is unavailable. */ }
-  if (extract.length < 100) throw new Error("Independent source is too thin after full lead-section fallback");
+  if (extract.length < 100) return null;
   let receptionExtract = "";
   try {
     const sections = await get("https://en.wikipedia.org/w/api.php?action=parse&prop=sections&format=json&page=" + encodeURIComponent(hit.title));
@@ -691,7 +699,8 @@ export function compactEvidenceForPrompt(evidence) {
     distinctReviewPublishers: (evidence.researchSummary.distinctReviewPublishers || []).slice(0, 3),
     officialSourceCollected: evidence.researchSummary.officialSourceCollected,
     catalogSource: evidence.researchSummary.catalogSource,
-    encyclopediaSource: evidence.researchSummary.encyclopediaSource
+    encyclopediaSource: evidence.researchSummary.encyclopediaSource,
+    encyclopediaUnavailableReason: String(evidence.researchSummary.encyclopediaUnavailableReason || "").slice(0, 240)
   } : undefined;
   // Explicit allowlist prevents large diagnostics, raw API payloads, and unrelated
   // catalog fields from silently inflating the writer/editorial prompts.
@@ -794,14 +803,21 @@ export async function collectEvidence(candidate) {
     metadata = { homepage:data.homepage || "", tagline:data.tagline || "", budget:data.budget || null, revenue:data.revenue || null, keywords:keywordItems.slice(0,20).map(x=>x.name).filter(Boolean), watchProviders, externalIds, releaseDate:data.release_date || data.first_air_date || "", genres:(data.genres||[]).map(x=>x.name), platforms:[], cast:(credits.cast||[]).slice(0,10).map(x=>x.name), crew:[...new Set((credits.crew||[]).filter(x=>["Director","Creator","Writer"].includes(x.job)).map(x=>String(x.name||"").trim()).filter(Boolean))].slice(0,10), productionCompanies:(data.production_companies||[]).map(x=>x.name), networks:(data.networks||[]).map(x=>x.name), runtime:data.runtime||null, episodeRuntime:data.episode_run_time||[], seasons:data.number_of_seasons||null, episodes:data.number_of_episodes||null, status:data.status||"", originalLanguage:data.original_language||"", productionCountries:(data.production_countries||[]).map(x=>x.name), rating:data.vote_average||null, ratingScale:10, votes:data.vote_count||0, poster:data.poster_path ? "https://image.tmdb.org/t/p/w780"+data.poster_path : "", backdrop:data.backdrop_path ? "https://image.tmdb.org/t/p/w1280"+data.backdrop_path : "" };
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
-  const [independent, youtubeTrailer, reviewResearch, officialSource] = await Promise.all([
-    wikiEvidence(candidate.name),
-    findOfficialYoutubeTrailer(candidate.name,candidate.type),
+  const [encyclopediaResult, reviewResearch, officialSource] = await Promise.all([
+    wikiEvidence(candidate.name).then(value=>({value,error:null})).catch(error=>({value:null,error:String(error?.message||error).slice(0,240)})),
     collectIndependentReviews(candidate.name,candidate.type,metadata.releaseDate),
     fetchOfficialSource(metadata.homepage)
   ]);
+  const independent = encyclopediaResult.value;
+  const encyclopediaUnavailableReason = encyclopediaResult.error;
   const editorialReviews = reviewResearch.sources;
-  // Spend YouTube search quota only when written independent coverage is still below the current gate.
+  const {isPreview,hasCriticalEvidence,hasAudienceEvidence,reviewReadiness} = determineReviewReadiness({preview:candidate.preview,releaseDate:metadata.releaseDate,votes:metadata.votes,rating:metadata.rating,editorialReviews});
+  if(reviewReadiness === "limited") {
+    throw new Error("Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews="+editorialReviews.length+", audienceVotes="+(Number(metadata.votes)||0));
+  }
+  // Spend YouTube quota only after the candidate has passed the evidence gate.
+  const youtubeTrailer = await findOfficialYoutubeTrailer(candidate.name,candidate.type);
+  // YouTube review metadata is supplemental only; it is never counted as a full-text critical review.
   const youtubeReviewLeads = editorialReviews.length < 2
     ? await findYoutubeReviewLeads(candidate.name,candidate.type).catch(()=>[])
     : [];
@@ -833,8 +849,8 @@ export async function collectEvidence(candidate) {
   }
   const sources = [
     { ...primary, kind:"catalog-metadata" },
-    { ...independent, kind:"encyclopedia" },
-    ...(independent.receptionExtract ? [{
+    ...(independent?.extract ? [{ ...independent, kind:"encyclopedia" }] : []),
+    ...(independent?.receptionExtract ? [{
       name:"Wikipedia — Reception section",
       url:independent.url + "#Reception",
       extract:independent.receptionExtract.slice(0,9000),
@@ -846,17 +862,11 @@ export async function collectEvidence(candidate) {
     ...youtubeReviewLeads,
     { name:"YouTube — "+youtubeTrailer.channel, url:"https://www.youtube.com/watch?v="+youtubeTrailer.id, extract:"Verified public, embeddable promotional trailer: "+youtubeTrailer.title, kind:"promotional" }
   ];
-  const isPreview = candidate.preview === true && metadata.releaseDate > new Date().toISOString().slice(0,10);
-  const hasCriticalEvidence = hasIndependentReviewEvidence(editorialReviews,2);
-  const hasAudienceEvidence = Number(metadata.votes) >= 100 && Number(metadata.rating) > 0;
-  const reviewReadiness = isPreview ? "preview" : hasCriticalEvidence ? "review" : hasAudienceEvidence ? "audience" : "limited";
   const reviewReadinessReason = isPreview
     ? "Verified pre-release item; preview only, no final rating."
     : hasCriticalEvidence
-      ? "At least two full-text independent critical reviews from distinct trusted publishers were collected, in addition to catalog and encyclopedia evidence."
-      : hasAudienceEvidence
-        ? "A source-backed audience average is available from " + primary.name + " with " + metadata.votes + " votes; independent critical coverage was insufficient for an editorial review."
-        : "Evidence collection found no two independent full-text critical reviews and no sufficiently supported audience rating.";
+      ? "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources."
+      : "A source-backed audience average is available from " + primary.name + " with " + metadata.votes + " votes; independent critical coverage was insufficient for an editorial review.";
   return {
     title:candidate.name,
     type:candidate.type,
@@ -867,7 +877,7 @@ export async function collectEvidence(candidate) {
     overview:primary.extract,
     sources,
     editorialReviewSources:editorialReviews.length,
-    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS","Google News localized RSS","YouTube Data API video-review discovery"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,videoReviewLeads:youtubeReviewLeads.length,videoReviewLeadUrls:youtubeReviewLeads.map(source=>source.url),distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:"Wikipedia",youtubeTranscriptPolicy:"YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."},
+    researchSummary:{discoveryProviders:["Google News RSS","Bing News RSS","Google News localized RSS","YouTube Data API video-review discovery"],feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics || null,independentReviewCount:editorialReviews.length,videoReviewLeads:youtubeReviewLeads.length,videoReviewLeadUrls:youtubeReviewLeads.map(source=>source.url),distinctReviewPublishers:editorialReviews.map(source=>new URL(source.url).hostname.toLowerCase().replace(/^www\./,"")),officialSourceCollected:Boolean(officialSource),catalogSource:primary.name,encyclopediaSource:independent?.extract ? "Wikipedia" : null,encyclopediaUnavailableReason:encyclopediaUnavailableReason || (!independent ? "No exact, sufficiently detailed English Wikipedia entry; other verified evidence sources remain eligible." : null),youtubeTranscriptPolicy:"YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."},
     reviewReadiness,
     reviewReadinessReason,
     youtubeVideoId:youtubeTrailer.id,
