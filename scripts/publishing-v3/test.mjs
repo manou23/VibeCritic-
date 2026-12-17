@@ -289,6 +289,20 @@ const criticalSources = [
 const article = { title:"x", sourceId:"game:42", type:"game", body, verdict:"حكم نقدي", pros:["a","b","c"], cons:["a","b"], scores:{story:7,visuals:7,sound:7,pacing:7}, score:7, sources:[...evidence.sources,...criticalSources], youtubeVideoId:"AbCdEfGhI_1", youtubeVideoTitle:"Official Test Trailer" };
 assert.ok(validateArticle(article).words >= 650);
 
+// www and apex URLs from the same publisher must not count as two independent critics.
+const duplicatePublisherArticle = {
+  ...article,
+  body: body + "\n\nIGN Reviews is the second page from the same publisher, not an independent critic.",
+  sources: [
+    {kind:"independent-review",name:"IGN",url:"https://www.ign.com/articles/a-review",extract:"A".repeat(600)},
+    {kind:"independent-review",name:"IGN Reviews",url:"https://ign.com/articles/another-review",extract:"B".repeat(600)}
+  ]
+};
+assert.throws(
+  () => validateArticle(duplicatePublisherArticle),
+  /Scored review must retain two full-text independent critical sources/
+);
+
 // A scored review can pass below 650 words when it is structurally complete;
 // editorial depth and evidence review, not a word-count threshold, decide acceptance.
 const conciseReviewBody = [
