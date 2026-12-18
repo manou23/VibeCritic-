@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="حسابك ومجتمع VibeCritic" description="أنشئ حسابك في VibeCritic وشارك في النقاشات واحفظ تفضيلاتك." noindex={true}>
+<section class="account-wrap wrap">
+  <header class="account-heading"><p class="eyebrow">VIBECRITIC / COMMUNITY</p><h1>مجتمع <span>VibeCritic</span></h1><p>حساب واحد لمناقشة الأعمال، ومشاركة رأيك، وبناء هويتك داخل مجتمع الترفيه.</p></header>
+  <div id="account-notice" class="account-notice" role="status" aria-live="polite"></div>
+  <div id="account-auth" class="account-grid">
+    <form id="login-form" class="account-panel">
+      <p class="panel-kicker">WELCOME BACK</p><h2>تسجيل الدخول</h2>
+      <label>البريد أو اسم المستخدم<input name="identity" autocomplete="username" required maxlength="254"></label>
+      <label>كلمة المرور<input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
+      <button type="submit">دخول إلى حسابي</button>
+    </form>
+    <form id="register-form" class="account-panel">
+      <p class="panel-kicker">JOIN THE COMMUNITY</p><h2>إنشاء حساب جديد</h2>
+      <label>اسم المستخدم<input name="username" autocomplete="username" pattern="[A-Za-z0-9_]{3,24}" minlength="3" maxlength="24" required><small>3–24 حرفاً إنجليزياً أو رقماً أو _</small></label>
+      <label>اسم العرض<input name="displayName" autocomplete="nickname" maxlength="40" required></label>
+      <label>البريد الإلكتروني<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label>كلمة المرور<input name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" required><small>10 أحرف على الأقل مع حرف ورقم.</small></label>
+      <input name="website" tabindex="-1" autocomplete="off" class="account-honeypot" aria-hidden="true">
+      <button type="submit">إنشاء الحساب</button>
+      <p class="account-legal">بإنشاء الحساب، توافق على <a href="/terms/">الشروط</a> و<a href="/privacy/">سياسة الخصوصية</a>.</p>
+    </form>
+  </div>
+  <section id="account-profile" class="account-panel" hidden>
+    <div class="profile-top"><div class="profile-avatar" id="profile-avatar">VC</div><div><p class="panel-kicker">YOUR COMMUNITY PROFILE</p><h2 id="profile-title"></h2><p id="profile-handle"></p></div></div>
+    <form id="profile-form"><label>اسم العرض<input name="displayName" maxlength="40" required></label><label>نبذة قصيرة<textarea name="bio" maxlength="240" rows="3"></textarea></label><button type="submit">حفظ الملف الشخصي</button></form>
+    <div class="profile-actions"><a data-profile-link href="/community/profile/">ملفي العام</a><a href="/watchlist/">قائمتي المحفوظة</a><a href="/admin/">لوحة الإشراف</a><button id="logout-button" type="button">تسجيل الخروج</button></div>
+  </section>
+</section>
+</Base>
+<script>
+const notice=document.getElementById('account-notice'),auth=document.getElementById('account-auth'),profile=document.getElementById('account-profile');
+const showNotice=(message,error=false)=>{notice.textContent=message;notice.dataset.error=String(error)};
+async function api(path,options={}){const response=await fetch('/api/community/'+path,{...options,credentials:'same-origin',headers:{'content-type':'application/json',...(options.headers||{})}});const data=await response.json().catch(()=>({error:'استجابة غير مفهومة'}));if(!response.ok)throw new Error(data.error||'تعذر إكمال الطلب.');return data}
+function showUser(user){auth.hidden=true;profile.hidden=false;document.querySelector('[data-profile-link]').href='/community/profile/?username='+encodeURIComponent(user.username);document.getElementById('profile-title').textContent=user.displayName;document.getElementById('profile-handle').textContent='@'+user.username+' · '+user.role;document.getElementById('profile-avatar').textContent=(user.displayName||'VC').slice(0,2);const form=document.getElementById('profile-form');form.elements.displayName.value=user.displayName;form.elements.bio.value=user.bio||'';document.querySelector('.profile-actions a[href="/admin/"]').hidden=!['admin','moderator'].includes(user.role)}
+document.getElementById('login-form').addEventListener('submit',async event=>{event.preventDefault();const form=event.currentTarget;try{await api('login',{method:'POST',body:JSON.stringify(Object.fromEntries(new FormData(form)))});location.reload()}catch(error){showNotice(error.message,true)}});
+document.getElementById('register-form').addEventListener('submit',async event=>{event.preventDefault();const form=event.currentTarget;try{const result=await api('register',{method:'POST',body:JSON.stringify(Object.fromEntries(new FormData(form)))});showNotice(result.message);form.reset()}catch(error){showNotice(error.message,true)}});
+document.getElementById('profile-form').addEventListener('submit',async event=>{event.preventDefault();const form=event.currentTarget;try{const result=await api('me',{method:'PATCH',body:JSON.stringify(Object.fromEntries(new FormData(form)))});showUser(result.user);showNotice('تم تحديث ملفك الشخصي.')}catch(error){showNotice(error.message,true)}});
+document.getElementById('logout-button').addEventListener('click',async()=>{try{await api('logout',{method:'POST',body:'{}'});location.reload()}catch(error){showNotice(error.message,true)}});
+(async()=>{if(new URLSearchParams(location.search).has('verified'))showNotice('تم تأكيد بريدك الإلكتروني. يمكنك تسجيل الدخول الآن.');try{const result=await api('me');if(result.user)showUser(result.user)}catch(error){showNotice(error.message,true)}})();
+</script>
+<style>
+.account-wrap{max-width:1080px;padding-top:68px;padding-bottom:90px;min-height:70vh}.account-heading{max-width:680px;margin-bottom:32px}.account-heading h1{font-size:clamp(38px,6vw,64px);font-weight:950;letter-spacing:-.05em;margin:8px 0}.account-heading h1 span{color:var(--vc-accent)}.account-heading>p:last-child{color:var(--vc-muted);line-height:1.9}.account-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.account-panel{padding:clamp(20px,3vw,32px);border:1px solid var(--vc-border);border-radius:20px;background:var(--vc-surface);min-width:0}.account-panel h2{font-size:24px;font-weight:900;margin:4px 0 22px}.panel-kicker{font-size:10px;letter-spacing:.14em;color:var(--vc-accent);font-weight:900;margin:0}.account-panel label{display:grid;gap:7px;margin:14px 0;font-size:13px;font-weight:750}.account-panel input,.account-panel textarea{width:100%;min-height:46px;border:1px solid var(--vc-border);border-radius:10px;padding:10px 12px;background:var(--vc-bg);color:var(--vc-text);font:inherit;outline-offset:2px}.account-panel textarea{resize:vertical}.account-panel label small,.account-legal{font-size:11px;color:var(--vc-muted);font-weight:400}.account-panel button{min-height:46px;padding:0 20px;border:0;border-radius:10px;background:var(--vc-accent);color:white;font:inherit;font-weight:900;cursor:pointer}.account-legal a,.profile-actions a{color:var(--vc-accent)}.account-notice{min-height:28px;margin:0 0 12px;color:var(--vc-accent);font-size:13px}.account-notice[data-error="true"]{color:#e47c79}.account-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0}.profile-top{display:flex;align-items:center;gap:16px;margin-bottom:24px}.profile-avatar{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:var(--vc-accent);color:white;font-size:23px;font-weight:950}.profile-top h2{margin:3px 0}.profile-top p:last-child{color:var(--vc-muted);font-size:12px}.profile-actions{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:24px;font-size:13px}.profile-actions button{background:transparent;color:var(--vc-text);border:1px solid var(--vc-border)}[hidden]{display:none!important}@media(max-width:720px){.account-wrap{padding-top:38px}.account-grid{grid-template-columns:1fr}}
+</style>

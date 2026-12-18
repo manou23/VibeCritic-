@@ -18,5 +18,25 @@
       "database_name": "entertainment-db",
       "database_id": "ec7b1c8f-c1e1-4f18-823c-de51ba468399"
     }
-  ]
+  ],
+  "env": {
+    "preview": {
+      "d1_databases": [
+        {
+          "binding": "ENTERTAINMENT_DB",
+          "database_name": "vibecritic-community-preview",
+          "database_id": "e7e1cedd-9061-4559-bcca-146c7ce8be24"
+        }
+      ],
+      "durable_objects": {
+        "bindings": [
+          {
+            "name": "AI_REVIEW_LIMITER",
+            "class_name": "AiReviewLimiter",
+            "script_name": "vibecritic-ai-review-limiter"
+          }
+        ]
+      }
+    }
+  }
 }

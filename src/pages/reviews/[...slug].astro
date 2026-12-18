@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import ScoreCard from '../../components/ScoreCard.astro';
 import ReviewShare from '../../components/ReviewShare.astro';
+import CommunityComments from '../../components/CommunityComments.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import ReadingProgress from '../../components/ReadingProgress.astro';
 import { getCollection, render } from 'astro:content';
@@ -243,6 +244,7 @@ const reviewStructuredData = {
     <span class="publisher-mark" aria-hidden="true">VC</span>
   </section>
   <a class="article-report-error" href={reportUrl}><span aria-hidden="true">!</span><span><strong>أبلغ عن خطأ</strong><small>لاحظت معلومة غير دقيقة؟ أرسل لنا رابط هذه المراجعة وتفاصيل التصحيح.</small></span><span aria-hidden="true">←</span></a>
+  <CommunityComments slug={review.id} type={d.type} title={d.title} />
   <ReviewShare title={d.title} shareUrl={canonicalUrl} />
 </article>
 </Base>
