@@ -1,34 +1,34 @@
 {
   "version": 1,
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17T23:16:12.258Z",
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T07:18:08.244Z",
   "providers": {
     "openai": {
-      "usedTokens": 5313,
+      "usedTokens": 0,
       "reservedTokens": 0,
-      "dailyRequests": 6,
+      "dailyRequests": 0,
       "blockedUntil": 1797598234387,
       "blockedReason": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 99664, Requested 3452. Please try "
     },
     "gemini": {
-      "usedTokens": 118237,
+      "usedTokens": 16166,
       "reservedTokens": 0,
-      "dailyRequests": 14,
-      "blockedUntil": 1797549668523,
+      "dailyRequests": 2,
+      "blockedUntil": 1797578538770,
       "blockedReason": "The operation was aborted due to timeout"
     },
     "groq": {
-      "usedTokens": 29636,
+      "usedTokens": 5255,
       "reservedTokens": 0,
-      "dailyRequests": 7,
+      "dailyRequests": 1,
       "blockedUntil": 0,
       "blockedReason": ""
     },
     "openrouter": {
-      "usedTokens": 56761,
+      "usedTokens": 14615,
       "reservedTokens": 0,
-      "dailyRequests": 5,
-      "blockedUntil": 1797524603237,
+      "dailyRequests": 1,
+      "blockedUntil": 1797578588244,
       "blockedReason": "The operation was aborted due to timeout"
     }
   }
