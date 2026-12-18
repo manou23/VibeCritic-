@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cleanText, validEmail, validUsername, validSlug, digest, passwordHash, sameOrigin } from '../functions/api/community/_shared.js';
+import { cleanText, validEmail, validUsername, validSlug, digest, passwordHash, sameOrigin } from '../src/lib/community.js';
 
 test('username validation is intentionally conservative', () => {
   assert.equal(validUsername('Mesut_23'), true);
