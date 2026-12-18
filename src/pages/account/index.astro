@@ -29,6 +29,7 @@ import Base from '../../layouts/Base.astro';
     <div class="profile-actions"><a href="/watchlist/">قائمتي المحفوظة</a><a href="/admin/">لوحة الإشراف</a><button id="logout-button" type="button">تسجيل الخروج</button></div>
   </section>
 </section>
+</Base>
 <script>
 const notice=document.getElementById('account-notice'),auth=document.getElementById('account-auth'),profile=document.getElementById('account-profile');
 const showNotice=(message,error=false)=>{notice.textContent=message;notice.dataset.error=String(error)};
