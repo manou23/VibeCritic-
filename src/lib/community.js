@@ -37,7 +37,8 @@ export const requireSameOrigin = request => sameOrigin(request) ? null : json({ 
 const cookieValue = (request, name) => {
   const header = request.headers.get('Cookie') || '';
   const item = header.split(';').map(part => part.trim()).find(part => part.startsWith(name + '='));
-  return item ? decodeURIComponent(item.slice(name.length + 1)) : '';
+  if (!item) return '';
+  try { return decodeURIComponent(item.slice(name.length + 1)); } catch { return ''; }
 };
 export const sessionCookie = (token, maxAge = SESSION_SECONDS) => `${SESSION_COOKIE}=${encodeURIComponent(token)}; Path=/; Max-Age=${maxAge}; HttpOnly; Secure; SameSite=Lax`;
 export const clearSessionCookie = () => `${SESSION_COOKIE}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax`;
