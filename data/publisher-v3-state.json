@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T10:14:40.098Z",
+  "updatedAt": "2026-12-18T10:16:18.810Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -466,14 +466,212 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-11-20T22:58:42.694Z",
-      "updatedAt": "2026-12-17T16:16:12.354Z",
-      "nextAttemptAt": "2026-12-17T19:16:12.354Z",
-      "evidence": null,
+      "updatedAt": "2026-12-18T10:16:18.809Z",
+      "nextAttemptAt": "2026-12-18T11:16:18.809Z",
+      "evidence": {
+        "title": "Yellowjackets",
+        "type": "series",
+        "collectedAt": "2026-12-18T10:16:14.876Z",
+        "sourceId": "series:117488",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/117488",
+        "overview": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/117488",
+            "extract": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt11041332. External ratings: Internet Movie Database 7.7/10. Awards: Nominated for 10 Primetime Emmys. 23 wins & 107 nominations total. Box office: . Content rating: TV-MA",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/117488",
+            "extract": "Tagline: We hear the wilderness and it hears us.. Budget: not supplied. Revenue: not supplied. Keywords: women's football (soccer), wilderness, stranded, flashback, survival, female protagonist, psychological thriller, lgbt, football (soccer) team, 1990s, plane crash, cannibalism, crazy, provocative, horror, intense, foreboding. Watch providers (DZ): TOD, STARZPLAY",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Empire",
+            "title": "Yellowjackets: Season 1 Review - Empire",
+            "url": "https://www.empireonline.com/tv/reviews/yellowjackets-season-1/",
+            "extract": "Are girls inherently more civilised than boys? Ashley Lyle and Bart Nickerson’s Yellowjackets , which begins with a terrified high schooler being impaled in a pit of sharpened stakes, would answer with an emphatic ‘no’. Gleefully carving strips off the carcass of civilised society, the show takes paradigms of the teenage social order and slow-roasts them, gradually regressing the (almost) all-girl survivors from Alanis-bopping teens to atavistic ferals with a taste for homo sapiens cuisine. We meet the Wiskayok Yellowjackets in 1996, as they prepare to fly to a state championship in Seattle. Team captain Jackie ( Ella Purnell ) is struggling to maintain morale after firebrand Taissa (Jasmin Savoy Brown) deliberately throws a brutal tackle during practice, crippling the team’s weakest link. Meanwhile, Jackie’s best friend Shauna (Sophie Nélisse) is sleeping with her boyfriend, class tearaway Natalie (Sophie Thatcher) lashes out at those around her, and oddball Misty (Samantha Hanratty) is derided by the entire squad. Hardship and depravation, it turns out, aren’t needed to feed these girls’ bestial sides, but once the crash (a brutal, extended sequence that ends in DIY amputation) leaves them stranded in the Canadian wilds, even the illusion of civility is dispelled. It’s to the series’ credit that, as gripping as the survival horror story is, it quickly becomes the lesser of the show’s twin narratives. In 2021 we rejoin Natalie ( Juliette Lewis ) fresh out of rehab, Taissa (Tawny Cypress) running for state senate, and Shauna (an outstanding Melanie Lynskey ), now a disaffected housewife. Mysterious postcards, an apparent suicide, and the threat of blackmail force them to team up with Misty ( Christina Ricci ) in order to discover who is on to their secret. Pitch-perfect casting makes the regular shifts between decades organic, the latter years filling in pieces of the earlier puzzle, while revelations of the girls’ ordeal sheds light on the fractured adults they all become. A girls-in-the-wild series that puts a modern, female spin on the fragility of social order. Yellowjackets draws much of its inspiration from Alive , The Donner Party , Heathers , and even It , but its mystery story and intertwining timelines most strongly conjure echoes of Lost . As with JJ Abrams’ show, the puzzle box cracks open just enough — an abandoned hut, a rusting plane, an ominous symbol carved into trees — to hint at something both deeper and darker lurking within. But unlike Lost ’s rudderless mythology, Yellowjackets gives the impression of a more concrete destination. The first episode teases a glimpse of the girls, clad in fur and antlers, faces obscured by masks, feasting on the flesh of a recently butchered classmate, providing a fairly grim assurance of where this particular field trip is headed. This is a show concerned less with the where and more with the how, savouring the gradual dissolution of the world before and the emergence of a new, more savage order that inverts established norms. Misty, once a pariah, thrives in the post-crash world (“I took the Red Cross babysitter training class. Twice!”), while homecoming queen Jackie flounders, weakness soon relegating her to the bottom of the pile. The pilot’s propulsive start does give way to a more sedate cruising speed for much of the show’s 10-episode run, divulging just enough to keep us captivated, without ever fully showing its hand. The lack of readily-available answers might have proved frustrating if the characters weren’t such excellent company. The women riff delightfully off each other as they chase down leads in the present, old wounds reopening and past traumas leaving their mark. Taissa is plagued by blackouts and bouts of sleepwalking, while Shauna’s simmering resentment at the banality of her existence threatens to boil over at any moment. Meanwhile, Ricci’s superbly sociopathic Misty is as coldly manipulative as she is desperate to be liked. Meanwhile, their younger selves are raw and real, making and breaking alliances while never falling into lazy teen stereotypes. The show makes excellent use of its timeframe, too, both with a selection of banging '90s needle drops (an a-capella performance of Seal’s 'Kiss From A Rose' deserves special mention) and some deliciously on-point writing that fondly pokes fun at the era (“She’s never gonna hear Wonderwall again,” someone laments over a freshly dug grave). Lopping the Y chromosome from Lord Of The Flies , Lyle and Nickerson have cooked up a girls-in-the-wild series that puts a modern, female spin on the fragility of social order. With a thumping finale that layers on both tragedy and greater intrigue, it now leaves an agonising wait until we return to the wilderness for Season 2.",
+            "publishedAt": "Thu, 20 Jan 2022 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "Yellowjackets: Why The Reviews Are So Positive - ScreenRant",
+            "url": "https://screenrant.com/yellowjackets-showtime-reviews-good-reasons-explained/",
+            "extract": "With its pilot episode debuting on November 14th, Yellowjackets has already had soundly positive reviews. Much of that stems from the core cast headlined by names like Melanie Lynskey, Tawny Cypress, Ella Purnell, Christina Ricci, and Juliette Lewis. The teen drama/mystery thriller created by Ashley Lyle and Bart Nickerson airs weekly on Sundays on Showtime and can also be streamed through Showtime partners like Amazon Prime. Yellowjackets capitalizes on a couple of tried and true TV trends from decades ago and more recently while also adding its own unique zest. The series follows the story of a high school girls' soccer team, the Yellowjackets, who get in a plane crash in the Canadian wilderness on their way to Nationals in 1996. Based on the scenes revealed in the pilot, the situation swiftly turns Lord of the Flies from there. This should sound familiar: it's nearly the same premise as ABC's megahit Lost , which ran from 2006 to 2010. A big difference is a cast being comprised almost exclusively of teenage girls, which Amazon's The Wilds did in 2020. However, what sets Yellowjackets apart from both Lost and The Wilds is its distinct dual setting of 1996 and 2021 and its exploration of how the main characters continue to be haunted by their experience almost 30 years later. That, and what looks to be an intense level of ritualistic cannibalism in Yellowjackets episode 1 . With a concept that evokes TV classics and a vibe that's contemporary and fresh, Yellowjackets season 1 seems to be setting itself up for success. Yellowjackets ' reviews have been primarily positive thus far, coming in at Certified Fresh on Rotten Tomatoes, with an aggregate critic score of 100%, though that's out of only 23 reviews so far. Yellowjackets ' positive reviews tend to point out many of the same characteristics. The show is wild and messy, full of different genres and storylines, yet most critics praise this boldness as a source of intrigue and fun. Yellowjackets is able to render both its teen drama and horror/thriller components convincingly by playing on the surprising similarity between the two genres and balancing its adult storyline as well by offering a thoughtful portrayal of how different characters are shaped by trauma. Here's what some of the good reviews have to say: \"[Yellowjackets] goes so hard that even when it stumbles, it plows ahead so relentlessly that you have to admire its gumption nonetheless.\" \"What makes this patchwork of styles, tones and time periods hang together is the thread of psychological realism that runs through every scene... Yellowjackets never stops digging through the particular baggage that teen girls bring into a state of nature.\" \"[Yellowjackets] blends teen tropes, horror, and psychological drama with a confidence that makes it hard to stop watching, even at its most gruesome.\" \"The metronome on this show ticks between character development on one side and plot twists/revelations on the other with such a fantastic rhythm that it becomes mesmerizing. Even at its most extreme (and it gets pretty extreme), it holds together.\" \"The beauty of \"Yellowjackets\" is how its portrayals of its characters as teens and grown women add up to a greater whole.\" Yellowjackets has a strong cast and goes all-in with the gruesomeness of its horror and the ambitiousness of its storytelling, which has garnered it good reviews. That said, some more mixed reviews cite this as a potential red flag. Here's what some of the negative reviews had to say: \"Yellowjackets seems increasingly in danger of becoming as lost as its own characters.\" \"[Yellowjackets] dabbles in too many genres when it could settle on its solid mystery thriller elements.\" \"With so many disparate threads being cast out, it’s still unknown whether everything will come to a satisfying conclusion.\" Thus, while its beginning seems promising, Yellowjackets ' story complexity and genre-blending, the very stunts that make it so strong, could also be its downfall. The series is simultaneously trying to be an exploration of teen angst, adult trauma, and the dark side of surviving 19 months in the wilderness. On top of that, it’s a shockingly gruesome horror story that may even contain supernatural elements, as Yellowjackets ' masked ritual seems to indicate. Even for a show that’s made a name for itself as being gutsy, that’s a lot to juggle. Only the rest of Yellowjackets season 1 will tell whether its mixed reviews are worrisome. For now, the pilot stands as a bold beginning to what will surely be a rollercoaster of a season. Yellowjackets may be the new Lost , for better or for worse, but its positive reviews so far seem promising. More: Yellowjackets Necklace Explained: Who Died In Episode 1's Opening Scene",
+            "publishedAt": "Wed, 17 Nov 2021 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Paramount Plus",
+            "url": "https://www.youtube.com/watch?v=zDFHivyECDU",
+            "extract": "Verified public, embeddable promotional trailer: Yellowjackets | Season 4 Official Trailer | Paramount+",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 2,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 1274,
+          "candidatesFound": 14,
+          "articlesFetched": 2,
+          "fetchDiagnostics": {
+            "attempted": 14,
+            "httpErrors": 6,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 2,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 4,
+            "resolutionFailed": 4,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": [
+              "empireonline.com",
+              "variety.com",
+              "hollywoodreporter.com",
+              "screenrant.com"
+            ]
+          },
+          "independentReviewCount": 2,
+          "videoReviewLeads": 0,
+          "videoReviewLeadUrls": [],
+          "distinctReviewPublishers": [
+            "empireonline.com",
+            "screenrant.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": null,
+          "encyclopediaUnavailableReason": "No exact, sufficiently detailed English Wikipedia entry; other verified evidence sources remain eligible.",
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
+        "youtubeVideoId": "zDFHivyECDU",
+        "youtubeVideoTitle": "Yellowjackets | Season 4 Official Trailer | Paramount+",
+        "youtubeChannel": "Paramount Plus",
+        "homepage": "https://www.paramountplus.com/shows/yellowjackets/",
+        "tagline": "We hear the wilderness and it hears us.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "women's football (soccer)",
+          "wilderness",
+          "stranded",
+          "flashback",
+          "survival",
+          "female protagonist",
+          "psychological thriller",
+          "lgbt",
+          "football (soccer) team",
+          "1990s",
+          "plane crash",
+          "cannibalism",
+          "crazy",
+          "provocative",
+          "horror",
+          "intense",
+          "foreboding"
+        ],
+        "watchProviders": {
+          "country": "DZ",
+          "link": "https://www.themoviedb.org/tv/117488-yellowjackets/watch?locale=DZ",
+          "flatrate": [
+            "TOD",
+            "STARZPLAY"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 117488,
+          "imdb_id": "tt11041332",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 399731,
+          "tvrage_id": null,
+          "wikidata_id": "Q106830311",
+          "facebook_id": null,
+          "instagram_id": "yellowjackets",
+          "twitter_id": "yellowjackets96"
+        },
+        "releaseDate": "2021-11-14",
+        "genres": [
+          "Drama",
+          "Mystery"
+        ],
+        "platforms": [],
+        "cast": [
+          "Melanie Lynskey",
+          "Tawny Cypress",
+          "Sophie Nélisse",
+          "Jasmin Savoy Brown",
+          "Sophie Thatcher",
+          "Sammi Hanratty",
+          "Warren Kole",
+          "Courtney Eaton",
+          "Liv Hewson",
+          "Kevin Alves"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "Entertainment One",
+          "Beer Christmas",
+          "Lock Jaw",
+          "Showtime Networks",
+          "Lionsgate Television"
+        ],
+        "networks": [
+          "Showtime",
+          "Paramount+ with Showtime"
+        ],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": 4,
+        "episodes": 39,
+        "status": "Returning Series",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "Canada",
+          "United States"
+        ],
+        "rating": 7.4,
+        "ratingScale": 10,
+        "votes": 1101,
+        "poster": "https://image.tmdb.org/t/p/w780/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.7/10"
+          }
+        ],
+        "omdbAwards": "Nominated for 10 Primetime Emmys. 23 wins & 107 nominations total",
+        "omdbBoxOffice": "",
+        "omdbRated": "TV-MA"
+      },
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Yellowjackets",
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter blocked for this run after a quota/rate-limit response",
       "resumeStatus": "queued"
     },
     "series:335981": {
@@ -17708,8 +17906,8 @@
     },
     "2026-12-18": {
       "articles": 0,
-      "requests": 8,
-      "tokens": 10363
+      "requests": 9,
+      "tokens": 14699
     }
   },
   "history": [],
