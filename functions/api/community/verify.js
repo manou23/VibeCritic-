@@ -1,4 +1,4 @@
-import { json, digest } from './_shared.js';
+import { json, digest } from '../../../src/lib/community.js';
 export async function onRequestGet({ request, env }) {
   const token = new URL(request.url).searchParams.get('token') || '';
   if (!/^[a-f0-9]{64}$/.test(token)) return new Response('رابط التفعيل غير صالح.', { status: 400, headers: { 'content-type': 'text/plain; charset=utf-8' } });
