@@ -4,6 +4,7 @@ import ScoreCard from '../../components/ScoreCard.astro';
 import ReviewShare from '../../components/ReviewShare.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import ReadingProgress from '../../components/ReadingProgress.astro';
+import ArticleComments from '../../components/ArticleComments.astro';
 import { getCollection, render } from 'astro:content';
 import { TYPE_LABEL, fmtDate, url, optimizeImage, SITE_NAME } from '../../consts';
 import { scoreBandFor } from '../../../scripts/scoring-rubric.mjs';
@@ -211,6 +212,7 @@ const reviewStructuredData = {
         </div>
         <p class="review-feedback-status" data-review-feedback-status role="status" aria-live="polite">لن نعرض أرقاماً مضللة؛ هذا التصويت محلي ولا يمثل مجموع آراء الزوار.</p>
       </section>
+      <ArticleComments articleSlug={review.id} />
       <a href={url('')} class="article-return">اكتشف مراجعات أخرى <span>←</span></a>
     </div>
     <aside class="article-aside" aria-label="ملخص ومعلومات العمل">
