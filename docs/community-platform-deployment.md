@@ -5,9 +5,9 @@ This branch adds the first community layer without changing the production D1 da
 ## Included
 
 - Email-verified member accounts; PBKDF2-SHA256 password hashing (210,000 iterations), random per-user salts, hashed opaque session tokens, HttpOnly/Secure/SameSite cookies.
-- Profile display name and short bio.
+- Editable member profiles plus public profile pages and recent public activity.
 - Review-page comments with threaded replies, community ratings, and user reports.
-- Moderator queue, admin-only member management (suspend/reactivate and member/moderator roles), and an audit log.
+- Admin dashboard statistics, moderator queue, admin-only member management (suspend/reactivate and member/moderator roles), and an audit log.
 - Per-IP/per-user rate limits stored in D1. User roles are never accepted from public registration.
 
 ## Required Pages environment
