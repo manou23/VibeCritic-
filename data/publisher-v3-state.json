@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T13:57:28.587Z",
+  "updatedAt": "2026-12-18T16:18:33.590Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -737,16 +737,16 @@
         "popularity": 483.0522,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-20T22:58:46.893Z",
-      "updatedAt": "2026-12-17T16:16:12.354Z",
+      "updatedAt": "2026-12-18T16:16:32.274Z",
       "nextAttemptAt": "2026-12-18T04:16:12.354Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Odyssey",
+      "lastError": "Candidate already has a published review (matched by catalog ID, original title or release date); skipped without another AI attempt.",
       "resumeStatus": "queued"
     },
     "movie:1263337": {
@@ -18201,6 +18201,211 @@
       "article": null,
       "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
       "resumeStatus": "queued"
+    },
+    "movie:1417487": {
+      "key": "movie:1417487",
+      "type": "movie",
+      "id": "1417487",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "item": {
+        "type": "movie",
+        "id": "1417487",
+        "name": "Chor Nikal Ke Bhaga 2",
+        "date": "2026-12-16",
+        "preview": false,
+        "popularity": 24.2901,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-18T16:16:34.350Z",
+      "updatedAt": "2026-12-18T16:18:33.589Z",
+      "nextAttemptAt": "2026-12-18T17:18:33.589Z",
+      "evidence": {
+        "title": "Chor Nikal Ke Bhaga 2",
+        "type": "movie",
+        "collectedAt": "2026-12-18T16:16:43.724Z",
+        "sourceId": "movie:1417487",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1417487",
+        "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1417487",
+            "extract": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Official website — www.netflix.com",
+            "url": "https://www.netflix.com/title/81786740",
+            "extract": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+            "kind": "official"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1417487",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: hijacking, con game, action thriller, suspenseful, bollywood, fast-paced, slick. Watch providers (DZ): Netflix",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Bollywood Hungama",
+            "title": "Movie Review: CHOR NIKAL KE BHAGA 2 has fine acts but an unnecessarily complicated narrative - Bollywood Hungama",
+            "url": "https://www.bollywoodhungama.com/movie/chor-nikal-ke-bhaga-2/critic-review/chor-nikal-ke-bhaga-2-movie-review/chor-nikal-ke-bhaga-2-has-an-unnecessarily-complicated-narrative/",
+            "extract": "Star Cast: Yami Gautam Dhar, Sunny Kaushal, Sharad Kelkar, Shreyaa Chaudhry Chor Nikal Ke Bhaga 2 Movie Review Synopsis: CHOR NIKAL KE BHAGA 2 is the story of a former air hostess who finds herself in trouble yet again. After the events of the first part, Neha Grover ( Yami Gautam Dhar ) has relocated to Bangkok to be with her brother Sudhanshu ( Indraneil Sen Gupta ), his wife Sreeja (Shruti Pandey) and daughter Nupur (Dhanisha Bhavsar). They still possess the diamonds they stole last time and danger lurks around the corner, thanks to Ankit Sethi ( Sunny Kaushal ), who's desperately hunting for Neha. Sudhanshu tries to sell the diamonds, but it turns out to be a setup, and he's killed. A few months later, Neha meets Farah Bin Rosnah (Shreyaa Chaudhry) of Rababa Gems to sell the diamonds. Farah examines the diamonds and realizes that they belong to her. She threatens to kill Neha but agrees to spare her life if she helps her accomplish a mission. Neha is asked to board the Empressa cruise ship and steal the Ashraf-E-Taj, a crown belonging to the Humaira dynasty. The crown originally belonged to Farah's family and was stolen by the British. The British Museum plans to auction it aboard the Empressa. Neha is thus tasked with pulling off a heist in the middle of the sea to steal a crown worth $20 million. What happens next forms the rest of the film. Chor Nikal Ke Bhaga 2 Movie Story Review: Ajay Singh, Amar Kaushik and Siraj Ahmed's story is clever but also complicated. Ajay Singh, Amar Kaushik and Siraj Ahmed's screenplay is fast-paced. At the same time, there are far too many twists and turns, coupled with several cinematic liberties. Ajay Singh, Amar Kaushik and Siraj Ahmed's dialogues are witty in places. Ajay Singh's direction is engaging. He smartly begins the film with a recap of the events of CHOR NIKAL KE BHAGA [2023]. This proves to be quite helpful since the first part was released more than three and a half years ago. Like last time, there's a heist that goes wrong and plenty of twists and turns that keep viewers guessing. Things get better once ICB Deputy Shaikh (Sharad Kelkar) enters the picture and Neha's attempts to hoodwink him raise some laughs. The suspense in the third act is unexpected. On the flipside, in the first part, Ajay Singh kept the narrative simple despite constantly moving back and forth in time. But here, he falters. The backstory is revealed in bits and pieces and not in one go. Hence, it takes a while to understand where certain events fit into the timeline. It won't be surprising if some viewers feel the need to rewind to better understand the proceedings. Secondly, the basic premise of the film defies logic. It's difficult to digest that a museum can auction a precious historical artefact for millions of dollars. It's equally difficult to believe that a handful of pirates can take control of a cruise ship with so many armed guards on board. Lastly, the final scene makes matters even more convoluted. Ideally, the film should have ended at a certain point, but the need to take the franchise forward seems to have prompted such a finale. Chor Nikal Ke Bhaga 2 Movie Review Performances: Yami Gautam Dhar delivers yet another impactful performance. What's remarkable is that she also infuses a lot of humour into her act, especially in the middle portions of the film. Sunny Kaushal impresses with his new, dashing look and fine performance. Sharad Kelkar gets more screen time in the sequel and is first-rate. Shreyaa Chaudhry is superb as the menacing heiress and proves her worth yet again. Indraneil Sen Gupta, Dhanisha Bhavsar and Shruti Pandey are fair. Edward Apeagyei (Idris; pirate), Mark Bennington (ICB Chief Ridlock) and Sagar Tugnait (Usmaan; Farah's henchman) leave a mark. Gobind Singh Mehta (Hunar), Umar Sharif (John), Samvedna Suwalka (Indra), Nilesh Lalwani (Paras) and Nirisha Basnett (Baani) hardly get any screen time. One expected more from Samvedna, especially after her memorable act in the recently released DRISHYAM THE CONCLUSION. Mariia Reznichenko (Luna; Miss Universe) is okay. Chor Nikal Ke Bhaga 2 movie music and other technical aspects: Vishal Mishra's music doesn't get much scope. John Stewart Eduri's background score adds to the mystery and thrill. Siddharth Bharat Vasani's cinematography is appropriate. Ashraf Khan's action is realistic. Mayur Sharma's production design and Shivank Vikram Kapoor's costumes are classy. Labyrinth Studios' VFX is satisfactory. Hemanti Sarkar's editing is sharp. Chor Nikal Ke Bhaga 2 Movie Review Conclusion: On the whole, though CHOR NIKAL KE BHAGA 2 has fine performances, some thrilling moments and unexpected twists, it suffers on account of its unnecessarily complicated narrative and excessive cinematic liberties.",
+            "publishedAt": "Thu, 17 Dec 2026 12:06:28 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Rediff.com",
+            "title": "Chor Nikal Ke Bhaga 2 Review: Predictable Thriller - Rediff.com",
+            "url": "https://www.rediff.com/movies/review/chor-nikal-ke-bhaga-2-review-predictable-thriller/20261218.htm",
+            "extract": "Chor Nikal Ke Bhaga 2 trades genuine suspense for outrageous twists and improbable coincidences, delivering a predictable and formulaic heist thriller, notes Sukanya Verma.IMAGE: Yami Gautam, Sharad Kelkar, Sunny Kaushal and Shreya Chaudhry in Chor Nikal Ke Bhaga 2.Key PointsChor Nikal Ke Bhaga 2 is a predictable thriller that relies heavily on outrageous twists and logical liberties.The sequel brings back Yami Gautam Dhar and Sunny Kaushal alongside Shreya Chaudhry in a high-stakes cruise ship heist.The screenplay is weighed down by excessive flashbacks, implausible coincidences, and a lack of genuine surprises.&nbsp;Once bitten, twice shy is not a mantra for characters in Bollywood thrillers.Its all about dont fix whats not broken in its sequel-oriented machinery churning out the same lazy formula without any surprise.After pulling the wool over our eyes in Chor Nikal Ke Bhaga -- a one-time watch thriller keeping the illusion of deception on the strength of its charismatic leads Yami Gautam Dhar and Sunny Kaushal -- arrives its sequel demonstrating what it would be like if Abbas Mastan was treated as a genre.The Plot And PremiseThe director duos propensity for outrageous twists and contorting reality as per convenience by taking unlimited logical liberties has a fan in Ajay Singhs Chor Nikal Ke Bhaga 2 co-scripted by him, Amar Kaushik and Siraj Ahmed.In the 2023 movie, a sharp cookie of a flight attendant Neha Oberoi (Yami Gautam Dhar) avenges her smarmy boyfriend Ankit Sethis (Sunny Kaushal) betrayal by staging an elaborate plane hijack, hoodwinking the authorities (Sharad Kelkar) and taking off with his precious diamonds.Three years later, Ankit is hot on her trail, her friends-like-family are gunned down and she is coerced into another heist by a blue-blooded heiress Farah Bin Rosnah (Shreya Chaudhry) that involves stealing the latters family crown, now protected by the British museum, amidst its auctioning on a cruise ship.Chaos On The High SeasThat Ankit is part of this dealing in some capacity goes without saying.That the same official from the first movie happens to be holidaying on the cruise and commanded to investigate the heist once the poor mans Oceans Eleven gets underway is just as inevitable.Throw in a hilariously random, mystery crown chor support team, gun-toting Somalian pirates on troubled Thai-Singaporean waters along with a bunch of gora guards on board until the jumbled screenplay fully resembles the Spider-Man pointing meme where Neha, Ankit, Farah engage in a never-ending game of he did it, she did it.Pray, what do you have? A tooth extraction of a thriller.Performances And VerdictCoincidences follow as wildly as its twists in the course of its mind-numbing experience.Everything you see in Chor Nikal Ke Bhaga 2 is everything the writers want you to see except the sneaky eraser next to their reckless pen with which they wipe off previous events and scribble down new ones for the sake of throwing us off balance.Trying to pass off improbable as clever is not the only problem plaguing Chor Nikal Ke Bhaga 2. Its a landmine of flashbacks out there, one more ludicrous than another, designed to shock at any cost. Knee-high kids are tossed out of the balcony, crashed onto car windshields, slipped into intensive care where theyre conscious enough to eavesdrop on their aunts conversations and give the clear chit to her object of hate.The camera will, of course, pan to someone outside the frame as part of its big reveal in the pre, post and mid climax.Despite its scarcity of smarts, the actors have a good time playing gotcha.Shreya adds a touch of screwy to her vibe, leaving Yami and Sunny to their game of one upmanship. Theyd have genuine reason to smirk if only Chor Nikal Ke Bhaga 2 had even one real surprise up its sleeve and if its title was treated like a theme, not a spoiler.Chor Nikal Ke Bhaga 2 is streaming on Netflix.Chor Nikal Ke Bhaga 2&nbsp;Review Rediff Rating:MOVIE REVIEWS",
+            "publishedAt": "Fri, 18 Dec 2026 06:11:34 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "The Times of India",
+            "title": "Chor Nikal Ke Bhaga 2 Review: A Rocking Sequel That Takes You on a Twisted, Fun Ride! - The Times of India",
+            "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/chor-nikal-ke-bhaga-2/ottmoviereview/136812654.cms",
+            "extract": "We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page. We won't sell or share your personal information to inform the ads you see. You may still see interest-based ads if your information is sold or shared by other companies or was sold or shared previously. If you enjoy a good twist-filled thriller, this cruise is well worth boarding. Just when you think you've cracked the case, there's another surprise waiting around the corner! Chor Nikal Ke Bhaga 2 Trailer​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​ : Yami Gautam Dhar and Sunny Kaushal Starrer Chor Nikal Ke Bhaga 2 Official Trailer​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​",
+            "publishedAt": "Thu, 17 Dec 2026 08:10:33 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — NETFLIX. 16",
+            "url": "https://www.youtube.com/watch?v=K2jdBZqvR5I",
+            "extract": "Verified public, embeddable promotional trailer: CHOR NIKAL KE BHAGA 2 OFFICIAL TRAILER ",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 3,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 561,
+          "candidatesFound": 48,
+          "articlesFetched": 4,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 5,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 4,
+            "resolutionFailed": 39,
+            "ampFallbackAttempted": 2,
+            "ampFallbackSucceeded": 2,
+            "finalHosts": [
+              "bollywoodhungama.com",
+              "timesofindia.indiatimes.com",
+              "rediff.com"
+            ]
+          },
+          "independentReviewCount": 3,
+          "videoReviewLeads": 0,
+          "videoReviewLeadUrls": [],
+          "distinctReviewPublishers": [
+            "bollywoodhungama.com",
+            "rediff.com",
+            "timesofindia.indiatimes.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": null,
+          "encyclopediaUnavailableReason": "No exact, sufficiently detailed English Wikipedia entry; other verified evidence sources remain eligible.",
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
+        "youtubeVideoId": "K2jdBZqvR5I",
+        "youtubeVideoTitle": "CHOR NIKAL KE BHAGA 2 OFFICIAL TRAILER ",
+        "youtubeChannel": "NETFLIX. 16",
+        "homepage": "https://www.netflix.com/title/81786740",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "hijacking",
+          "con game",
+          "action thriller",
+          "suspenseful",
+          "bollywood",
+          "fast-paced",
+          "slick"
+        ],
+        "watchProviders": {
+          "country": "DZ",
+          "link": "https://www.themoviedb.org/movie/1417487-cor-nikl-ke-bhaga/watch?locale=DZ",
+          "flatrate": [
+            "Netflix"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 1417487,
+          "imdb_id": "tt38354266",
+          "wikidata_id": "Q142711387",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-16",
+        "genres": [
+          "Action",
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Yami Gautam Dhar",
+          "Sunny Kaushal",
+          "Shreyaa Chaudhry",
+          "Sharad Kelkar",
+          "Indraneil Sengupta",
+          "Shruti Pandey",
+          "Mark Bennington",
+          "Dhanisha Bhavsar",
+          "Alex Reece"
+        ],
+        "crew": [
+          "Ajay Singh",
+          "Siraj Ahmed",
+          "Aditya Suhas Jambhale",
+          "Amar Kaushik"
+        ],
+        "productionCompanies": [
+          "Maddock Films"
+        ],
+        "networks": [],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "hi",
+        "productionCountries": [
+          "India"
+        ],
+        "rating": 2.1,
+        "ratingScale": 10,
+        "votes": 4,
+        "poster": "https://image.tmdb.org/t/p/w780/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -18352,8 +18557,8 @@
     },
     "2026-12-18": {
       "articles": 0,
-      "requests": 16,
-      "tokens": 30387
+      "requests": 19,
+      "tokens": 35486
     }
   },
   "history": [],
