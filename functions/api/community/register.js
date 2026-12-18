@@ -18,12 +18,24 @@ export async function onRequestPost({ request, env }) {
   if (!env.RESEND_API_KEY || !fromEmail) return json({ error: 'التسجيل متوقف مؤقتاً حتى تهيئة خدمة إرسال رسائل التحقق.' }, 503);
   const id = randomToken(16), salt = randomToken(16), hash = await passwordHash(password, salt);
   const token = randomToken(), tokenHash = await digest(token);
-  await db.prepare("INSERT INTO community_users(id,username,email,password_hash,password_salt,display_name,status) VALUES(?,?,?,?,?,?,'pending')").bind(id, username, email, hash, salt, displayName || username).run();
-  await db.prepare("INSERT INTO community_email_tokens(token_hash,user_id,purpose,expires_at) VALUES(?,?,'verify_email',datetime('now','+24 hours'))").bind(tokenHash, id).run();
+  try {
+    await db.batch([
+      db.prepare("INSERT INTO community_users(id,username,email,password_hash,password_salt,display_name,status) VALUES(?,?,?,?,?,?,'pending')").bind(id, username, email, hash, salt, displayName || username),
+      db.prepare("INSERT INTO community_email_tokens(token_hash,user_id,purpose,expires_at) VALUES(?,?,'verify_email',datetime('now','+24 hours'))").bind(tokenHash, id)
+    ]);
+  } catch {
+    return json({ error: 'البريد الإلكتروني أو اسم المستخدم مستخدم بالفعل. تحقق من البيانات وحاول مجدداً.' }, 409);
+  }
   const base = env.SITE_URL || env.CF_PAGES_URL || 'https://vibecritic.pages.dev';
   const verifyUrl = base.replace(/\/$/, '') + '/api/community/verify?token=' + token;
   const html = '<div dir="rtl" style="font-family:Arial,sans-serif;line-height:1.9;color:#17131f"><h1>أهلاً بك في VibeCritic</h1><p>أكد بريدك الإلكتروني لتفعيل حسابك.</p><p><a href="' + verifyUrl + '" style="display:inline-block;background:#8d67f5;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px">تأكيد البريد الإلكتروني</a></p><p>ينتهي الرابط خلال 24 ساعة.</p></div>';
-  const sent = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { authorization: 'Bearer ' + env.RESEND_API_KEY, 'content-type': 'application/json' }, body: JSON.stringify({ from: fromEmail, to: [email], subject: 'أكد بريدك الإلكتروني في VibeCritic', html }) });
+  let sent;
+  try {
+    sent = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { authorization: 'Bearer ' + env.RESEND_API_KEY, 'content-type': 'application/json' }, body: JSON.stringify({ from: fromEmail, to: [email], subject: 'أكد بريدك الإلكتروني في VibeCritic', html }) });
+  } catch {
+    await db.prepare('DELETE FROM community_users WHERE id=?').bind(id).run();
+    return json({ error: 'تعذر الاتصال بخدمة البريد حالياً. حاول لاحقاً.' }, 503);
+  }
   if (!sent.ok) {
     await db.prepare('DELETE FROM community_users WHERE id=?').bind(id).run();
     return json({ error: 'تعذر إرسال رسالة التحقق. حاول لاحقاً.' }, 503);
