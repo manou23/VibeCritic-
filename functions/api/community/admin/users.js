@@ -1,4 +1,4 @@
-import { json, readJson, cleanText, getUser, requireSameOrigin, audit } from '../_shared.js';
+import { json, readJson, cleanText, getUser, requireSameOrigin, audit } from '../../../../src/lib/community.js';
 
 export async function onRequestGet({ request, env }) {
   const actor = await getUser(request, env);
