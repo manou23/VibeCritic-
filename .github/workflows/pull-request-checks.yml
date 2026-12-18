@@ -32,6 +32,7 @@ jobs:
       - name: Run deterministic validation tests
         run: |
           npm run test:provider-cooldown
+          npm run test:community
           npm run test:review-json
           npm run test:review-validation
           npm run test:knowledge-graph
