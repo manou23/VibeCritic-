@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T21:53:54.759Z",
+  "updatedAt": "2026-12-18T23:25:39.308Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -17480,250 +17480,17 @@
         "popularity": 4.1953,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-12-17T16:16:21.216Z",
-      "updatedAt": "2026-12-17T16:18:23.239Z",
-      "nextAttemptAt": "2026-12-17T17:18:23.239Z",
-      "evidence": {
-        "title": "Unaccustomed Earth",
-        "type": "series",
-        "collectedAt": "2026-12-17T16:16:27.509Z",
-        "sourceId": "series:289729",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/tv/289729",
-        "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/tv/289729",
-            "extract": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth",
-            "extract": "Unaccustomed Earth is a collection of short stories from American author Jhumpa Lahiri. It is her second collection of stories, following Interpreter of Maladies (which won the Pulitzer Prize for Fiction). As with much of Lahiri's work, Unaccustomed Earth considers the lives of second and third generation Indian American characters and how they deal with their mixed cultural environment. The book was Lahiri's first to top The New York Times Best Seller list, where it debuted at #1. == Title and contents == The title of the collection is taken from a passage in \"The Custom-House,\" the preface to The Scarlet Letter by Nathaniel Hawthorne. Four of the eight stories (\"Hell-Heaven\", \"Nobody's Business\", \"Once in a Lifetime\", and \"Year's End\") were previously published in The New Yorker. == Part One == === \"Unaccustomed Earth\" === The title story of the book is about the family relationships between three generations: the father, his daughter, Ruma, and her son, Akash. The father, a retiree and recent widower, visits his daughter's new home in the suburbs of Seattle. Ruma has left her successful legal career to raise children, and her husband works hard to support the family. Although more...",
-            "receptionExtract": "==Reception== Writing in ''[[The New York Times]]'', Liesl Schillinger says, \"Reading her stories is like watching time-lapse nature videos of different plants, each with its own inherent growth cycle, breaking through the soil, spreading into bloom or collapsing back to earth.\" {{Cite news|url=https://www.nytimes.com/2008/04/06/books/review/Schillinger3-t.html|title=American Children|last=Schillinger|first=Liesl|date=2008-04-06|work=The New York Times|access-date=2017-09-24|language=en-US}} Hirsh Sawhney, writing for ''[[The Guardian]]'', believes that Lahiri \"is at core an old-guard New England writer. Her new book begins with a quote from Hawthorne, and this stirringly existential anthology recalls the New Englander [[JD Salinger]]'s pessimistic vision of human relationships.\" {{Cite news|url=https://www.theguardian.com/books/2008/jun/07/fiction1|title=Review: Unaccustomed Earth|last=Sawhney|first=Hirsh|date=2008-06-06|work=The Guardian|access-date=2017-09-24|language=en-US}} It made number one on the ''New York Times Book Review'' list of \"10 Best Books of 2008\" as chosen by the paper's editors. {{cite web| title = The 10 Best Books of 2008 | url = https://www.nytimes.com/2008/12/14/books/review/10Best-t.html| work = [[New York Times]]| date = 3 December 2008}} It also won the 2008 [[Frank O'Connor International Short Story Award]]; there was no shortlist as the judges believe \"no other title was a serious contender.\" {{cite web|title=2008 Winner - Jhumpa Lahiri|url=http://www.frankoconnor-shortstory-award.net/2008%20Past%20Winner.html|website=The Frank O'Connor International Short Story Award|access-date=11 September 2015|archive-date=March 4, 2016|archive-url=https://web.archive.org/web/20160304130701/http://www.frankoconnor-shortstory-award.net/2008%20Past%20Winner.html|url-status=dead}} {{cite news|date=5 July 2008|title=Jhumpa Lahiri jumps the shortlist to world's richest short story prize|url=https://www.theguardian.com/books/2008/jul/05/frankoconnoraward|first=Lindesay|last=Irvine|work=[[The Guardian]]|access-date=14 September 2011}}",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Wikipedia — Reception section",
-            "url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth#Reception",
-            "extract": "==Reception== Writing in ''[[The New York Times]]'', Liesl Schillinger says, \"Reading her stories is like watching time-lapse nature videos of different plants, each with its own inherent growth cycle, breaking through the soil, spreading into bloom or collapsing back to earth.\" {{Cite news|url=https://www.nytimes.com/2008/04/06/books/review/Schillinger3-t.html|title=American Children|last=Schillinger|first=Liesl|date=2008-04-06|work=The New York Times|access-date=2017-09-24|language=en-US}} Hirsh Sawhney, writing for ''[[The Guardian]]'', believes that Lahiri \"is at core an old-guard New England writer. Her new book begins with a quote from Hawthorne, and this stirringly existential anthology recalls the New Englander [[JD Salinger]]'s pessimistic vision of human relationships.\" {{Cite news|url=https://www.theguardian.com/books/2008/jun/07/fiction1|title=Review: Unaccustomed Earth|last=Sawhney|first=Hirsh|date=2008-06-06|work=The Guardian|access-date=2017-09-24|language=en-US}} It made number one on the ''New York Times Book Review'' list of \"10 Best Books of 2008\" as chosen by the paper's editors. {{cite web| title = The 10 Best Books of 2008 | url = https://www.nytimes.com/2008/12/14/books/review/10Best-t.html| work = [[New York Times]]| date = 3 December 2008}} It also won the 2008 [[Frank O'Connor International Short Story Award]]; there was no shortlist as the judges believe \"no other title was a serious contender.\" {{cite web|title=2008 Winner - Jhumpa Lahiri|url=http://www.frankoconnor-shortstory-award.net/2008%20Past%20Winner.html|website=The Frank O'Connor International Short Story Award|access-date=11 September 2015|archive-date=March 4, 2016|archive-url=https://web.archive.org/web/20160304130701/http://www.frankoconnor-shortstory-award.net/2008%20Past%20Winner.html|url-status=dead}} {{cite news|date=5 July 2008|title=Jhumpa Lahiri jumps the shortlist to world's richest short story prize|url=https://www.theguardian.com/books/2008/jul/05/frankoconnoraward|first=Lindesay|last=Irvine|work=[[The Guardian]]|access-date=14 September 2011}}",
-            "kind": "encyclopedia-reception"
-          },
-          {
-            "name": "Official website — www.netflix.com",
-            "url": "https://www.netflix.com/title/81594947",
-            "extract": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community. Parul Chaudhury brings her family from Mumbai to the US after learning she has cancer, moving in with friends in a close-knit Indian American community. Surprises and hang-ups complicate Hema and Kaushik's budding romance. Jai grows frustrated over Amit's renewed presence in his and Parul's lives. Jai and Ruma each suspect Parul is hiding something. Amit accepts a lucrative offer. A reluctant Hema finds unexpected support during a doctor's visit. The Chaudhury and Mukherjee families converge at the Cambridge community's garba, where burgeoning relationships and simmering tensions collide. As cracks grow in Amit and Nina's relationship, Jai moves the family into a new home to separate Kaushik from Hema — and Parul reveals a painful truth. Nina uncovers signs of betrayal after Amit disappears. Parul and Jai confront bitter truths within their marriage. A trip helps Ruma and Adam reconnect. As the relationship between the Chaudhury and Mukherjee families starts fracturing, Jai considers a new path forward and Amit faces his feelings. Frustration and heartache rule over a contentious Thanksgiving dinner as the families must confront their past choices and uncertain futures.",
-            "kind": "official"
-          },
-          {
-            "name": "OMDb",
-            "url": "https://www.omdbapi.com/",
-            "extract": "IMDb ID: tt36634761. External ratings: . Awards: N/A. Box office: . Content rating: N/A",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "TMDB supplemental metadata",
-            "url": "https://www.themoviedb.org/tv/289729",
-            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: romance, family drama, based on short story, cambridge massachusetts, indian american. Watch providers (unavailable):",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Time Magazine",
-            "title": "'Unaccustomed Earth' Review: A Frustratingly Flat Adaptation - Time Magazine",
-            "url": "https://time.com/article/2026/12/17/unaccustomed-earth-review-netflix/",
-            "extract": "Unaccustomed Earth is an unwieldy title for a family drama described in its publicity materials as “ epic, soapy, and culturally rich .” There’s a simple explanation for this mismatch. The eight-episode Netflix series set within the Indian American community of Cambridge, Mass., loosely adapts Jhumpa Lahiri ’s beloved 2008 short-story collection of the same name, which opens with a poetic epigraph from Nathaniel Hawthorne: \"Human nature will not flourish, any more than a potato, if it be planted and replanted, for too long a series of generations, in the same worn-out soil. My children have had other birthplaces, and, so far as their fortunes may be within my control, shall strike their roots into unaccustomed earth.\" It’s an intriguingly optimistic frame—or an ironic one, or both—to put around a portrait of immigrants in a country that rarely lives up to its melting-pot rhetoric. But don’t expect the show to spend much time reflecting on this idea. To say that it doesn’t have the same thematic ambitions as the book would be an understatement. And so its title becomes a constant reminder of the gulf between source and adaptation. The operative descriptor turns out to be soapy , though that oversells how fun it is to watch this melodramatic yet strangely unmoving story of two families in intertwined crises. Despite Lahiri’s participation as an executive producer and several strong performances, the characters are too roughly sketched, their motivations and even their personalities inscrutable until they explain themselves in conspicuously expository monologues. A series that claims to want to immerse viewers in the culture it inhabits ends up distancing us instead, with emotionally manipulative plotting and overwrought aesthetic choices. (If you’re ever unsure how to feel about any scene, just let the score be your hyperemotive guide.) I suspect that the enormous challenge of fusing eight standalone stories, only a few of which focus on the same main characters, into a single narrative overwhelmed the project. Whatever happened, it’s a shame to see such promising source material mostly squandered, especially considering how scarce stories of immigration have become—and those of South Asian communities in the U.S. have always been—on TV. At the center of Unaccustomed Earth —in the sense that she’s its star, but also because her graceful presence does so much to hold a fragmented story together—is Freida Pinto as Parul Chaudhury, a woman facing a daunting breast cancer diagnosis at a relatively young age. After five years in India, she returns to Cambridge, a place she fell in love with as a college student and never wanted to leave, with her husband Jai (Indraneil Sengupta) and teenage son Kaushik (Adi Roy). Neither wants to live in America, but they acquiesce in hopes of getting Parul the best possible treatment. Is that really all that’s drawing her back to this particular place, though? Spoiler (but not really): It isn’t. While they look for a home of their own, the Chaudhurys move in with Parul’s old best friend Ruma Mukherjee-Weiss ( Sarayu Blue ), her husband Adam ( Justin Bartha ), and their daughter Hema (Iyla Sundarsingh Mckaig, terrific as a wide-eyed misfit), who was Kaushik’s childhood friend and will now be his schoolmate. Drama ensues immediately, and not because space is especially tight. This is a wealthy, professionally successful milieu; the Mukherjee-Weisses live in capacious yet tasteful suburban-New-England splendor. But Kaushik and Hema are propelled into each other’s arms like horny adolescent magnets. Sex happens sans hesitation or protection, transforming Hema’s life into one of those ’90s afterschool specials where losing one’s virginity unleashes just about every imaginable adverse outcome: a quest for Plan B, which inevitably causes dramatic side effects, followed by the terrifying possibility of an STI, not to mention the familial fallout should either set of parents find out. In Lahiri’s book, Hema and Kaushik are the most prominent recurring characters. That may still be showrunner Madhuri Shekar’s ( 3 Body Problem ) intention in the event that Unaccustomed Earth gets another season. If so, I’d look forward to seeing Sundarsingh Mckaig take on a lead role. For now, however, the teen soap that the kids’ hookup sets in motion is a tonally dissonant B-plot and, in an underexplored way, an echo of a more destructive romance. Before Parul agreed to an arranged marriage with Jai, for reasons that are clarified too late in the season, she and Ruma’s brother Amit (Indian movie star Siddharth) were in love. Their mutual obsession never faded. Which helps to explain why Parul might want to spend what could be the end of her life in Cambridge. It was an affair, five years ago, that led Jai to move the Chaudhurys to Mumbai. Of course, the secret liaisons resume when Amit throws a party for his fiancée Nina (Parveen Kaur), a young woman from a prominent local family, at the Mukherjee-Weiss home. Like any soap, Unaccustomed Earth hinges on secrets. If only they all made sense, and we didn’t have to keep hearing characters give each other information viewers already know. It’s easy to understand why teens wouldn’t tell their parents they were having sex, or why Parul and Amit would sneak around. But Parul’s insistence on hiding her cancer from everyone outside her family, including her closest friend and the love of her life, reads as a contrivance more than a character insight, even after she explains herself. (The depiction of her treatment rings false, too. So careful is the show to preserve Pinto’s beauty and effervescence that Parul’s complaints about the physical toll of chemotherapy are often contradicted by what we see on screen.) Character development is a problem across the board. People make choices that drive the plot in the desired direction, rather than behave in ways that seem authentic to who they are. Intriguing glimpses into characters’ psychology, like a confession Kaushik makes that he feels numb about his mother’s illness, are left to hang. Storylines about Ruma’s job and Amit’s hesitancy to commit to the kind of career his future father-in-law expects fall flat because they lack context. For husbands who get so much screen time, Jai and Adam are too opaque; a potentially fun detour that has Ruma accompanying Adam to a sci-fi convention where he’s surrounded by worshipful fans suffers from how little we know about their marriage. There are scenes where characters who are, I think, supposed to come off as decent people treat Parul monstrously despite knowing she has poison in her veins battling a disease that could kill her. Against a backdrop of blandly tasteful upper-middle-class interiors, love scenes that lack specificity or sensuality, and family and community gatherings whose sensory details we’re told about more than shown, this saga of the Chaudhurys and the Mukherjee-Weisses is the opposite of immersive. It’s superficial, and never more so than when it should be making us weep. Its interest in the immigrant experience, and particularly the complexity of the discrete experiences of many first- and second-generation Indian Americans, is intermittent at best. Which is to say that it may have Lahiri’s imprimatur, but it is Unaccustomed Earth in name only.",
-            "publishedAt": "Thu, 17 Dec 2026 08:01:04 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "ScreenRant",
-            "title": "Unaccustomed Earth: Netflix's Family Drama Based On Best-Seller Wastes Its Potential | Review - ScreenRant",
-            "url": "https://screenrant.com/unaccustomed-earth-netflix-review/",
-            "extract": "Dani Kessel Odom (they/them) is an autistic lead writer and TV critic who covers sci-fi shows like Doctor Who and Pluribus , fantasy shows like The Magicians and Percy Jackson , and horror of all kinds . They also cover Marvel and DC TV shows and movies, with a robust knowledge of comic books. Their TV reviews can be found on Rotten Tomatoes. Dani is also part of ScreenRant's books team, using their fiction writing and literature studies as the backbone for their book analyses. They have covered events, such as the Denver Fan Expo. Professionals in the field, such as Damien Leone and Lucy Hale, have shared their articles. Their review of Ponies was quoted in the show's TV trailer. In university, they majored in English Writing with a minor in psychology. They have always had a passion for analyzing TV and movies, even taking filmography and scriptwriting classes in university. They also studied and participated in onstage and onscreen acting extensively from the ages of 7 to 18. Aside from working at Screen Rant, Dani has worked as a freelance editor and writer over the past decade, often in a ghostwriting capacity. Unaccustomed Earth was one of the most promising Netflix shows, but the first season completely drops the ball, never living up to expectations. From the moment I saw the trailer, I was excited about Unaccustomed Earth. Based on the short story collection by Pulitzer Prize-winning author Jhumpa Lahiri, Netflix’s Indian-American drama was supposed to be a big deal. The series is one of the first prestige series centered on a South Asian-American community. The show starts with Parul Chaudhury (Freida Pinto) getting a stage 3 breast cancer diagnosis and moving her husband, Jai (Indraneil Sengupta), and her son, Kausik (Adi Roy), back to Boston for treatment. When they return, they stay with Ruma Mukherjee-Weiss ( Sarayu Blue ), Parul’s college roommate, Ruma’s daughter, Hema (Iyla Sundarsingh McKaig), and her husband, Adam (Justin Bartha). While processing her cancer and getting treatment, she starts back up her love affair with Ruma’s engaged brother, Amit (Siddharth), which tests the entire Bengali-American community. The Netflix Original series has a massive ensemble cast and multiple moving parts to juggle. Viewers have to keep track of four main families across three generations, and it can be difficult to follow everyone's relationships. These characters are messy. However, the show successfully weaves the stories together. It can get a bit jumbly at points, but every relationship gets time and feels equally important. That, in and of itself, is a feat. Unfortunately, not every part of Unaccustomed Earth lives up to expectations. A few elements really shine, but the overall series is lackluster and disappointing, at best. Before anything else, I immediately noticed Unaccustomed Earth ’s unique approach to the sound and camerawork. The Netflix drama doesn’t muffle or try to silence natural sounds, using them to add realism to the story. Rather than using songs with lyrics to guide the story, the TV show uses beautiful, cinematic scoring by Siddhartha Khosla as its only non-diegetic music. Similarly, the camerawork feels more like that of a feature-length film in the theater than a show on Netflix. Unaccustomed Earth uses a mix of single-camera and multi-camera setups, depending on the scene. The cinematographer used movement and wide shots much more often than in traditional TV shows, and the framing always feels deliberate. The costuming also feels really thought out. Each character has a different wardrobe and jewelry that reflect their connection to Western versus Bengali culture. The textiles in the Indian fashion are gorgeous and detailed, and the sarees are mostly atpoure, a style specific to the Bengal region. The clothes worn also reflect the characters' lives. For instance, Ruma wears more traditional Indian clothes during parties, but she wears sweats while cleaning or Western professional clothes while working. It’s clear that the individuals behind the scenes put a lot of thought and intention into their decisions. The biggest strength of Unaccustomed Earth is, inarguably, its beautiful depiction of Bengali culture and the Indian diaspora. Before anything else, I want to make it clear that I am not Indian, so I cannot speak to the accuracy of Unaccustomed Earth from a personal perspective. However, I did a lot of research into Bengali culture before watching this show to make sure I understood the story's nuances. As such, I recognized many of the beautiful customs and fashion in Unaccustomed Earth. Characters in Unaccustomed Earth shift between English and Bangla naturally and realistically, flowing smoothly and switching at natural points in the conversation. The costume designers did a fantastic job mixing Indian styles like kurtas and casual sarees with Indo-Western fusions and Western styles. The story features a Garba dance and a puja. Small elements, like the food they cook and Parul and Ruma doing adda, made the story feel authentic. Unaccustomed Earth is less than the sum of its parts, wasting meaningful representation and beautiful scoring on a jumbled story with uneven acting and unsympathetic characters. I also appreciate that Unaccustomed Earth didn’t show Indian-Americans as a monolith. The Chaudhurys and the Mukherjees are part of a large Indian, mostly Bengali, community in Boston, and the story shows plenty of variety in relationship dynamics and connections to Bengali culture. Characters like Parul connect deeply with their Bengali roots, while Hema, Kaushik, and Sudha have a very different relationship with that culture. Romantic partnerships don’t look the same. Adam and Ruma are in an interfaith and interethnic marriage, and they’re more egalitarian. Nina and Amit have very different career paths and relationships with their parents. Parul mostly defers to Jai, allowing him to make the decisions. He wants to go back to Mumbai, while she feels at home in Boston. Ultimately, Unaccustomed Earth shows the beauty and diversity within the Bengali-American community, and it will allow outsiders to connect deeply with the culture. Despite its strong technical elements and nuanced portrayal of Indian-American culture, Unaccustomed Earth is riddled with issues that drag the show down, the biggest of which is the acting. In ensemble shows , one or two bad actors can drag down the quality, and unfortunately, half the cast floundered. All the younger actors gave juvenile performances, except Adi Roy, which would be fine, since they’re playing teenagers. However, they weren’t the only ones struggling. Siddharth and Frieda Pinto gave extremely inconsistent performances when acting together, which is a problem for the couple who are supposed to drive the plot. Their chemistry wasn’t there more than half the time, and they felt wooden together. Ironically, both actors did better when acting opposite others, and Pinto was phenomenal in scenes without Siddharth. The imbalance was especially noticeable because other ensemble members in Unaccustomed Earth gave extremely compelling performances. Indraneil Sengupta made Jai, an extremely complex and sometimes unlikable character, one of the most sympathetic characters, and Parveen Kaur thrived as Nina. Justin Bartha made Adam feel lovable and warm, which is good since Unaccustomed Earth doesn’t have many likable characters. What's more, he and Sarayu Blue had the best chemistry of any pairing. The real standout performances came from Sarayu Blue and Adi Roy. Blue is nothing short of incredible. She didn’t have a single bad scene, so Ruma served as the adult anchor in the Netflix drama. Meanwhile, Roy gave the best performance of the entire show, which is a little surprising considering he had only one acting credit before Unaccustomed Earth . He uses microexpressions to convey Kaushik’s struggle with his mother’s cancer and his discomfort in the United States. He conveys a deeper emotion beneath the obvious one, a skill many more accomplished actors struggle to master. Unfortunately, the acting wasn’t helped by the plot and character development, which was the other major problem with Unaccustomed Earth. I don’t mind unlikable characters in a TV show, which is a good thing because this Netflix drama was filled with them. However, shows in this category need two things to work. Firstly, they need to acknowledge that the characters are doing bad things. Additionally, they need to give their unsympathetic characters redeemable qualities. Despite its best efforts, Unaccustomed Earth doesn’t do either of these well. Unaccustomed Earth doesn’t really fix the problems and hit its stride until episode 6, and the best-written, most interesting parts of the story happen in the final episode. The series can’t seem to decide whether we’re supposed to see Parul and Amit as awful for having an affair or as star-crossed lovers. While both can be true, Unaccustomed Earth never fully resolves this friction, making it hard to know how to feel. There’s also a lot of contradiction between the characters' motivations, what they say, and their actions. People are messy, so I’m willing to forgive some of this. After a while, it starts to feel less like an intentional choice and more like shoddy writing. On top of that, Parul only has two sympathetic qualities: she’s a loving mom, and she has cancer. The show leans too heavily on both. Being in an arranged marriage and not wanting to lose her child can only take me so far with the sympathy. Similarly, having cancer doesn’t justify any of Parul’s behavior, even though the show tries more than once to use it as justification through character dialogue.",
-            "publishedAt": "Thu, 17 Dec 2026 08:01:19 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Collider",
-            "title": "Netflix’s ‘Unaccustomed Earth’ Quietly Reworks a Bestseller Into a Compelling Adaptation | Review - Collider",
-            "url": "https://collider.com/unaccustomed-earth-netflix-review-freida-pinto/",
-            "extract": "Unaccustomed Earth, released in 2026, explores the upheaval in an Indian American community when a devoted mother, returning to the US due to a health crisis, confronts her hidden desires. This narrative delves into the complexities of cultural identity and personal longing within a familial framework. The literary world has become a goldmine for the streaming giants, particularly Netflix . Some of its biggest hits, including Bridgerton , One Hundred Years of Solitude , and the new adaptation of Pride and Prejudice , have been born from the pages of bestsellers. Now, they hope to add to that list of successes with Unaccustomed Earth , a new drama based on the New York Times bestseller, with star Freida Pinto at the center of a tangled web of family intrigue . Pinto stars as Parul, a woman living in Mumbai with her husband Jai ( Indraneil Sengupta ) and their son Kaushik ( Adi Roy ). She receives a life-threatening diagnosis and decides to return to Massachusetts, where she had previously lived. Once in the U.S., the family moves in with Parul’s best friend Ruma ( Sarayu Blue ) and her husband Adam ( Justin Bartha ). However, their arrival dredges up a buried secret from the past – Parul had an affair with Ruma’s brother, Amit ( Siddharth ), which partly prompted her move to India. As she crosses paths with Amit again, old feelings and revelations swirl around the group, threatening to derail everything. Unaccustomed Earth adapts Jhumpa Lahiri 's collection of short stories into a set of interweaving narratives. Among the show’s directors is Ritesh Batra , who helmed the 2013 hit Indian drama The Lunchbox . Readers may be surprised that the show deviates somewhat from the source material , combining the eight short stories into a single narrative and setting it in the present day. It’s a rare opportunity to experience a story centered on the Indian-American community, led by a star who has become a household name over the past two decades. Each episode of Unaccustomed Earth moves at a steady, unhurried pace, mainly consisting of heart-to-heart conversations in kitchens, bedrooms, and parties. Themes of love, belonging, and duty are all present in the storytelling, but the series resists anything too melodramatic or salacious . Romantic desire is often conveyed between the lines, love scenes are tastefully handled, and Parul’s medical treatment is portrayed in a way that doesn’t feel exploitative. In short, Unaccustomed Earth is a grown-up show that encourages you to see its characters as people, not vehicles for binge-watching. It’s a refreshing change from the current TV climate, where the temptation would otherwise be to make this story as gasp-inducing as possible. Instead, Unaccustomed Earth delivers a well-written, well-acted story that keeps you engrossed until the end. Not everything’s perfect, and some flaws wear more visibly over time. Chiefly, it can be quite a serious show, and while it never tips into melodrama, certain moments are begging for a bit of levity to break the tension. On the whole, however, everything from the elegant visuals to the heartfelt performances speaks to a series made with the utmost care. It’s been a few years since Pinto’s Hollywood breakthrough in Danny Boyle 's Oscar-winning Slumdog Millionaire . In that time, she has consistently appeared in major blockbusters, independent dramas, and TV hits . It’s rare for her to be cast in a leading role of this size, but here, as Parul, Pinto creates a compelling conflict . Her character is faced with her own mortality, forced to reflect on her life and the duty she chose over happiness. While her love for Amit could blow apart the lives of almost everyone in the story, Pinto’s performance elicits sympathy thanks to its humanity. Meanwhile, Siddharth's Amit isn’t quite as complex as the object of Parul's affections. He’s a man on the cusp of marrying his perfectly lovely and devoted fiancée Nina ( Parveen Kaur ), whose father is keen to set him up for life with a job at his company. However, the heart wants what it wants, and while his arc is a little more straightforward than Parul’s, Pinto and Siddharth share excellent chemistry as their characters try to fight the inevitable. Not everything that happens in Unaccustomed Earth is as seismic as Parul’s illness. The characters' everyday issues occasionally feel like filler, but the strength of the performances infuses these storylines with more importance. Iyla Sundarsingh McKaig in particular stands out as Hema, Ruma and Adam’s daughter, who falls for Parul’s son and has to grow up pretty fast. It’s a tough job to play a teenager on screen and avoid the pitfalls of being obnoxious, but the British-born actor portrays her character as flawed-yet-relatable, navigating a world of grown-up secrets when she herself is still a child. Blue and Bartha provide a wholesome base for the interweaving storylines, serving as sounding boards for the leads while ensuring that the happily married couple they portray isn’t boring. As Kaushik, Roy is a vulnerable presence, reacting to the huge changes he faces despite being ill-equipped to handle them. While the secrets can linger a little too long at times (perhaps to sustain an eight-episode run), the show's ensemble does their best to make you care about the story's conclusion. Unaccustomed Earth resists the worst temptations of relationship dramas to offer up a grounded slice-of-life story that avoids too much escalation. Whether the conclusion is satisfying may depend on your own sensibilities, but there’s enough in the journey itself to make Netflix's newest adaptation something fans of well-made drama will devour .",
-            "publishedAt": "Thu, 17 Dec 2026 08:01:12 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Rediff.com",
-            "title": "Unaccustomed Earth Review: Lust And Lies - Rediff.com",
-            "url": "https://www.rediff.com/movies/review/unaccustomed-earth-review-lust-and-lies/20261217.htm",
-            "extract": "Freida Pinto, Siddharth and Indraneil Sengupta anchor Netflixs Unaccustomed Earth, a soapy yet engaging drama about infidelity, mortality and the emotional cost of starting over, observes Sreeju Sudhakaran.IMAGE: Freida Pinto and Siddharth in Unaccustomed Earth.Key PointsUnaccustomed Earth is a loose adaptation of Jhumpa Lahiris short-story anthology, following a continuous narrative with separate subplots.The plot centers on Parul, diagnosed with cancer, who returns to Boston and rekindles her past relationship with Amit.Performances by Freida Pinto, Indraneil Sengupta, and Siddharth anchor the emotional turmoil of mortality and infidelity.Netflixs Unaccustomed Earth, developed by Madhuri Shekar, is based on Jhumpa Lahiris anthology of short stories of the same name. The operative word here is based.If youve read the book and expect a faithful adaptation, this isnt it. The trailer probably gave you that idea already.Unlike the short story format of the book, the show follows one continuous narrative with separate subplots, with only a handful of characters whose names are borrowed from Lahiris work. Their arcs, meanwhile, are loosely inspired by the original source.In fact, I found more similarities between Freida Pintos Parul and the female protagonists Gauri and Bela from Lahiris novel The Lowland. I dont remember if there was a character named Parul in the anthology.&nbsp;Whats The Show About?Parul is married to Jai (Indraneil Sengupta), and they have a teenage son, Kaushik (Adi Roy). The family is settled in Mumbai when Parul is diagnosed with stage 3 breast cancer.For advanced treatment, she suggests moving to Boston, a proposal that Jai initially receives with hesitation but agrees to for her sake.You see, five years earlier, they had lived in Boston, close to Paruls best friend Ruma (Sarayu Blue) and her writer husband Adam (Justin Bartha). Parul had also been involved with Rumas brother Amit (Siddharth).On their return to Boston, Parul and Jai stay with Ruma and Adam until they find their own accommodation. Parul insists that she keep her medical condition a secret.She also learns that Amit is engaged to Nina (Parveen Kaur), a medical student from an affluent family. But it is clear that neither Parul nor Amit has got over their past relationship.Meanwhile, Kaushik strikes up a rapport with Ruma and Adams daughter Hema (Iyla Sundarsingh McKaig), who is immediately smitten with him. The two have sex, but while Hema struggles with the awkwardness of their first sexual encounter, Kaushik is dealing with his own feelings of displacement and the emotional strain of his mothers cancer treatment.The Themes Of Unaccustomed EarthRitesh Batra (The Lunchbox, Photograph) has directed a couple of episodes, while Nisha Ganatra, Tinge and Amit Gupta have helmed the rest.While Unaccustomed Earth is only loosely adapted from Lahiris book, the title is not entirely out of place. The anthologys central idea of unfamiliar territory reflects the experiences of people who uproot their lives and move somewhere new, forced to build an existence all over again.In the series, this struggle is most apparent in Kaushik, who has to leave behind his friends and school. His mothers illness only deepens his sense of displacement. He understands why the family has to be in Boston, but he doesnt want to be there, even with a childhood friend trying to grab his attention.In a heartfelt conversation in the car, Jai reveals to his son that he, too, hates the city and wants to move back to Mumbai. But he has stayed on for his wife, who is increasingly resentful of him. Parul, for her part, blames Jai for forcing her to leave Boston five years ago, separating her from her friends and her lover. Can you blame him, though?Beyond the theme of displacement, the more compelling concerns of the series are mortality and infidelity, and the way it intertwines the two.Parul, played with a certain provocation by Pinto, and Amit, with Siddharth bringing a believable conflict to the role, are deeply in love. Their commitments to other people do little to keep them apart, either in the past or the present. Even their daytime fantasies of each other seem to be in sync, as they recall the same intimate encounter they once shared.Parul and Amit make some pretty selfish choices to find reasons to be together. Parul even uses her cancer diagnosis to justify pursuing what she wants.At such moments, the series veers into Kabhi Alvida Naa Kehna and Gehraiyaan territory, with characters seeking forbidden bliss behind the backs of partners who remain blissfully unaware. Its a tricky idea to pull off and expect the viewers to be on board, particularly when the partners being betrayed are shown to be understanding, nice or both.Performances And Production QualityJai, played with a wonderful restraint by Indraneil particularly in the final episodes, is patient and considerate, doing everything he can to keep his wife comfortable even as she grows increasingly resentful.We later learn that he knew about Paruls past affair with Amit, but chose to carry on as though nothing had happened. The only hint of his discomfort comes through the cold glances he exchanges with Amit whenever they cross paths.Nina, meanwhile, is oblivious to the affair and is trying to ensure that her fianc&eacute; isnt being undermined by her wealthy parents. There is a constant sense of anticipation about what will happen when the dam finally bursts.The plot is certainly soap-operatic, even without the cancer storyline. What makes it work, though, is the writing and the performances. The characters are compelling even when you dont necessarily root for them.You find yourself wondering when Jai will reach the limit of his patience, when Nina will realise that her fianc&eacute; isnt quite the wonderful man she thinks he is, and when Ruma will discover the real reason her best friend has returned to Boston. Or whether Parul or Amit themselves would find that courage to bring their love out in the open, particularly with her condition dangling over her like the proverbial Damocles sword.Ruma and Adams relationship, on the other hand, feels almost too perfect, a lighthouse amid all the chaos. Adam, in particular, is one of the greenest flags on television. Their interactions with their less-than-patient daughter, especially when navigating awkward subjects like sex, are endearing.Sarayu Blue, whom I most remember as the woman charmed by Sheldon Coopers Princess Panchali stories in The Big Bang Theory, is quite the show-stealer. So is Justin Bartha as the understanding husband, who is quite a nerd himself.Hemas teenage travails and her awkwardness around Kaushik are also quite disarming. You find yourself wanting to see more of her interactions with her best friend Sudha (Swayam Bhatia). But then Netflix has already made a show about that, and its called Never Have I Ever.No Proper ConclusionKaushik, the Indian metal fan who constantly wears Sennheiser headphones, has his own identity crisis to contend with. It is nowhere near the same level as that of Gogol Ganguli, the protagonist of the best screen adaptation of a Jhumpa Lahiri novel, The Namesake.Still, a scene in which Kaushik steps away from his friends to video-call his mother during her first chemotherapy session quietly hits an emotional nerve, particularly if youve had a loved one go through a similar ordeal.It is these small moments that elevate the show where the characters try to find a common ground to connect with each other. Theres a light-hearted scene in which Amit teaches Nina how to skip a stone across a lake, that feels a much needed break from the drama they have in their lives otherwise, and another in which Nina and Hema find a reason to bond over an uncomfortable situation.Mark Grahams score has a restrained, trance-like quality, the kind of music you might want to play when settling in for a blissful sleep. Christopher LaVasseurs cinematography, meanwhile, lends the series the intimacy it needs.Unaccustomed Earth reaches some of its dramatic highs when characters, each grappling with their own demons, are brought together under the same roof. A garba night that begins with a hilariously botched skit eventually turns into an aggressive showdown, with a few eye-opening revelations for those in attendance.A Thanksgiving luncheon in the final episode brings even more tension to the group.And since were talking about the finale, heres a warning: Unaccustomed Earth isnt a miniseries. Its storylines dont receive proper closure, so youll have to wait for another season to wrap things up. That is, if one is on the way.Unaccustomed Earth is streaming on Netflix.Unaccustomed Earth Review Rediff Rating:MOVIE REVIEWS",
-            "publishedAt": "Thu, 17 Dec 2026 11:58:55 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "The Times of India",
-            "title": "Unaccustomed Earth Season 1 Review: A moving tale of lost love and the courage to choose yourself - The Times of India",
-            "url": "https://timesofindia.indiatimes.com/web-series/reviews/english/unaccustomed-earth/unaccustomed-earth-season-1/seasonreview/136751061.cms",
-            "extract": "You can change your city from here. We serve personalized stories based on the selected city Board of Peace was 'bored of peace': SNL mocks Trump in cold open on Iran attacks Our overall critic&rsquo;s rating is not an average of the sub scores below. Refrain from posting comments that are obscene, defamatory or inflammatory, and do not indulge in personal attacks, name calling or inciting hatred against any community. Help us delete comments that do not follow these guidelines by marking them offensive . Let's work together to keep the conversation civil. 5 beautiful relationship lessons we can learn from Taylor Swift and Travis Kelce's love story Kate Middleton to Kate Hudson: Standout red carpet looks from BAFTA Awards 2026 Parineeti Chopra says her comeback &lsquo;better be in a saree&rsquo;&mdash;and she definitely delivered Arjun Kapoor to Kareena Kapoor Khan: Who wore what to Sonam Kapoor's baby shower 9 traits of people who appear cold but are highly self-protective, as per psychology 7 benefits of roasted makhana for boosting energy, digestion and balance Nutrition fact of the day: Spinach doesn&rsquo;t supply usable iron unless paired with vitamin C &lsquo;A Day Turns Daark&rsquo; director Sunil Sihaag on the challenges faced during the filming of the series; says &ldquo;I had to reschedule the shooting multiple times&rdquo; - Exclusive Sunil Sihaag&rsquo;s &lsquo;A Day Turns Daark&rsquo; is to be released soon on MX Player",
-            "publishedAt": "Thu, 17 Dec 2026 09:07:20 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Hindustan Times",
-            "title": "Unaccustomed Earth review: Freida Pinto and Siddharth's show about love, infidelity and identity is an exhausting watch | Web Series - Hindustan Times",
-            "url": "https://www.hindustantimes.com/entertainment/web-series/unaccustomed-earth-review-freida-pinto-and-siddharths-show-about-love-infidelity-and-identity-is-an-exhausting-watch-101797487593928.html",
-            "extract": "Unaccustomed EarthDirector: Ritesh Batra, Tinge Krishnan, and Amit GuptaCast: Freida Pinto, Siddharth, Indraneil Sengupta, Sarayu Blue, Justin Bartha, Adi Roy, Iyla Sundarsingh Mckaig, Parveen KaurRating: ★★.5\"Live like it's your last day\" is easy advice to give. We hear it in road-trip films, where three friends blow a fortune travelling across Europe, and we tell ourselves the same after a few drinks. Then morning arrives, and we're back to planning lunches and the rest of our lives.But what happens when that line stops being a slogan, when someone who is confronted with their own mortality has no choice but to live each day as if it were the last? That is the question at the heart of Netflix's new series Unaccustomed Earth, based on Jhumpa Lahiri's short story collection of the same name.The premiseParul (Freida Pinto) has a comfortable life in Mumbai with her hugely successful husband, Jai (Indraneil Sengupta), and their son, Kaushik (Adi Roy). Then she learns she has stage-three breast cancer. \"I want to live,\" she tells Jai, and for her that means returning to Boston, barely five years after leaving it.Boston, however, is also where Amit (Siddharth) is. He is Parul's former lover and the reason the family moved away. To complicate matters, they move in with his sister Ruma (Saraya Blue), Parul's old best friend. Jai knows about the affair, yet agrees to return for his wife's sake. Faced with a life-threatening illness, Parul throws caution to the wind and rekindles her romance with Amit on the very day he proposes to his girlfriend.The damage spreads to everyone around them. Ruma resents Parul, seeing her affair with Amit as a betrayal of their friendship. Meanwhile, Kaushik gets involved with Ruma's daughter, Hema. Their teenage romance captures the awkwardness, confusion and turbulence of growing up, especially while trying to work out who you are and where you belong.What worksThe series gives its characters room to grow. None feels half-drawn, and their relationships, conflicts and motives are patiently explored. It also looks beyond the rekindled romance to ask what becomes of identity when a life is split across borders, and how an old love can trail people from one country to another.Some of the cultural touches can feel jarring, and a few even border on stereotype. But the show draws a clear distinction: this is a portrait not of Indians but of Indian Americans, whose relationship with the culture is shaped by distance, memory and inheritance.Saraya Blue's Ruma is the most human character of all, and she plays her with disarming honesty. When she discovers that Kaushik and Hema are involved, she doesn't hesitate to remind Parul, who is battling cancer, whose roof she is living under. It is a cruel moment, but a painfully believable one. Indraneil Sengupta, as a man trying to hold his family together, brings a much-needed stillness and gravity to the show.Hangover star Justin Bartha slips comfortably into the role of Ruma's supportive husband, while Parveen Kaur, a natural as Amit's fiancee Nina Singh, makes her presence felt. However, Iyla Sundarsingh McKaig and Adi Roy deserve a special mention. They bring such freshness as Hema and Kaushik, making their story arc the most engaging one. Where it falls shortDespite some sincere performances, Unaccustomed Earth makes for an exhausting watch. With eight episodes, each close to 50 minutes, it often feels stretched, and the melodrama often undercuts the seriousness of its subject. Swap the English dialogue for Hindi, and parts of it wouldn't be out of place in a television soap.The show's leads, Freida Pinto and Siddharth, don't fare much better. Both remain largely one-note, making it difficult to connect with their characters. You understand Parul's desperation to live life on her own terms, but Freida's performance doesn't quite convey the emotional turmoil behind her choices. Infidelity is tricky to portray on screen, especially when the makers want the audience to understand, if not root for, the people involved. But neither actor manages to make their affair emotionally compelling. Siddharth, in particular, seems to rely on the same guilty expression throughout, which loses its impact after a point. Also, the cycle of people hurting one another and then trying to make amends grows tiring very quickly. Final thoughtsUnaccustomed Earth has all the ingredients of an affecting drama: love, betrayal, fractured friendships, family tensions and the search for a place to call home. Yet, despite its big emotions and eight episodes of relationship turmoil, it rarely manages to make you feel deeply for any of the characters. Jai finally standing up for himself is one of the show's more satisfying moments, while the idea that one person's homecoming can become another's exile is perhaps its most lasting thought. However, the lack of emotional depth doesn't make the journey feel worthwhile.",
-            "publishedAt": "Thu, 17 Dec 2026 09:13:30 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "YouTube — Netflix",
-            "url": "https://www.youtube.com/watch?v=2UUB54kGsKM",
-            "extract": "Verified public, embeddable promotional trailer: Unaccustomed Earth | Official Trailer | Netflix",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 6,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS",
-            "Google News localized RSS",
-            "YouTube Data API video-review discovery"
-          ],
-          "feedsSearched": 43,
-          "feedItems": 1082,
-          "candidatesFound": 48,
-          "articlesFetched": 8,
-          "fetchDiagnostics": {
-            "attempted": 48,
-            "httpErrors": 6,
-            "untrustedFinalUrl": 4,
-            "shortOrEmptyArticle": 8,
-            "fetchExceptions": 0,
-            "aggregatorResolved": 10,
-            "resolutionFailed": 22,
-            "ampFallbackAttempted": 0,
-            "ampFallbackSucceeded": 0,
-            "finalHosts": [
-              "hollywoodreporter.com",
-              "variety.com",
-              "time.com",
-              "screenrant.com",
-              "collider.com",
-              "rediff.com",
-              "indiewire.com",
-              "hindustantimes.com",
-              "timesofindia.indiatimes.com"
-            ]
-          },
-          "independentReviewCount": 6,
-          "videoReviewLeads": 0,
-          "videoReviewLeadUrls": [],
-          "distinctReviewPublishers": [
-            "time.com",
-            "screenrant.com",
-            "collider.com",
-            "rediff.com",
-            "timesofindia.indiatimes.com",
-            "hindustantimes.com"
-          ],
-          "officialSourceCollected": true,
-          "catalogSource": "TMDB",
-          "encyclopediaSource": "Wikipedia",
-          "encyclopediaUnavailableReason": null,
-          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
-        },
-        "reviewReadiness": "review",
-        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
-        "youtubeVideoId": "2UUB54kGsKM",
-        "youtubeVideoTitle": "Unaccustomed Earth | Official Trailer | Netflix",
-        "youtubeChannel": "Netflix",
-        "homepage": "https://www.netflix.com/title/81594947",
-        "tagline": "",
-        "budget": null,
-        "revenue": null,
-        "keywords": [
-          "romance",
-          "family drama",
-          "based on short story",
-          "cambridge massachusetts",
-          "indian american"
-        ],
-        "watchProviders": null,
-        "externalIds": {
-          "id": 289729,
-          "imdb_id": "tt36634761",
-          "freebase_mid": null,
-          "freebase_id": null,
-          "tvdb_id": 462914,
-          "tvrage_id": null,
-          "wikidata_id": null,
-          "facebook_id": null,
-          "instagram_id": null,
-          "twitter_id": null
-        },
-        "releaseDate": "2026-12-17",
-        "genres": [
-          "Drama"
-        ],
-        "platforms": [],
-        "cast": [
-          "Freida Pinto",
-          "Siddharth",
-          "Indraneil Sengupta",
-          "Parveen Kaur",
-          "Sarayu Blue",
-          "Justin Bartha",
-          "Adi Roy",
-          "Iyla Sundarsingh McKaig",
-          "Jayant Kripalani",
-          "Ishita Bansal"
-        ],
-        "crew": [
-          "Madhuri Shekar",
-          "Ritesh Batra"
-        ],
-        "productionCompanies": [
-          "John Wells Productions",
-          "Warner Bros. Television"
-        ],
-        "networks": [
-          "Netflix"
-        ],
-        "runtime": null,
-        "episodeRuntime": [],
-        "seasons": 1,
-        "episodes": 8,
-        "status": "Returning Series",
-        "originalLanguage": "en",
-        "productionCountries": [
-          "United States"
-        ],
-        "rating": null,
-        "ratingScale": 10,
-        "votes": 0,
-        "poster": "https://image.tmdb.org/t/p/w780/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/2cCTiVmwziEEenFFm4nVEN0zKDi.jpg",
-        "externalRatings": [],
-        "omdbAwards": "N/A",
-        "omdbBoxOffice": "",
-        "omdbRated": "N/A"
-      },
+      "updatedAt": "2026-12-18T23:25:37.297Z",
+      "nextAttemptAt": null,
+      "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
-      "resumeStatus": "queued"
+      "lastError": "Editorial review rejected article (score 3/10): ادعاء أن العمل حاز على جائزة بوليتزر; تعميم أن القصة الفلسفية عميقة دون دليل; تكرار مفرط للعبارات والمعلومات; نقص في الأدلة التقنية (التصوير، الموسيقى) غير مذكورة; تقييم TMDB محدود (5.8/10 من 5 أصوات) لا يعكس القبول الفعلي",
+      "resumeStatus": null
     },
     "series:320759": {
       "key": "series:320759",
@@ -20066,6 +19833,31 @@
       "article": null,
       "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter output truncated at token limit (finish_reason=length)",
       "resumeStatus": "queued"
+    },
+    "series:251005": {
+      "key": "series:251005",
+      "type": "series",
+      "id": "251005",
+      "title": "WWE Speed",
+      "item": {
+        "type": "series",
+        "id": "251005",
+        "name": "WWE Speed",
+        "date": "2024-04-03",
+        "preview": false,
+        "popularity": 53.3091,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-18T23:25:39.308Z",
+      "updatedAt": "2026-12-18T23:25:39.308Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -20217,8 +20009,8 @@
     },
     "2026-12-18": {
       "articles": 0,
-      "requests": 33,
-      "tokens": 60831
+      "requests": 37,
+      "tokens": 92380
     }
   },
   "history": [],
