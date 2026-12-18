@@ -8,6 +8,7 @@ import Base from '../../layouts/Base.astro';
 <div id="admin-content" hidden><div class="admin-toolbar"><strong>البلاغات المفتوحة</strong><button id="refresh-reports">تحديث</button></div><div id="report-list"></div></div>
 <div id="admin-denied" class="admin-empty">هذه الصفحة مخصصة للمشرفين. <a href="/account/">تسجيل الدخول</a></div>
 </section>
+</Base>
 <script>
 const message=document.getElementById('admin-message'),content=document.getElementById('admin-content'),denied=document.getElementById('admin-denied'),list=document.getElementById('report-list');
 async function call(url,options={}){const r=await fetch(url,{credentials:'same-origin',...options,headers:{'content-type':'application/json',...(options.headers||{})}});const d=await r.json().catch(()=>({}));if(!r.ok)throw Error(d.error||'تعذر تنفيذ الطلب');return d}
