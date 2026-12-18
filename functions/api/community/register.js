@@ -1,4 +1,4 @@
-import { json, readJson, cleanText, validEmail, validUsername, randomToken, digest, passwordHash, requireSameOrigin, rateLimit, clientKey } from './_shared.js';
+import { json, readJson, cleanText, validEmail, validUsername, randomToken, digest, passwordHash, requireSameOrigin, rateLimit, clientKey } from '../../../src/lib/community.js';
 
 export async function onRequestPost({ request, env }) {
   const denied = requireSameOrigin(request); if (denied) return denied;
