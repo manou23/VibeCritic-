@@ -212,6 +212,7 @@ export async function writeArticle(evidence) {
     if (isPreview) validateArabicFirst(result.article); else validateEditorialCopy(result.article);
     const lint = lintArticle(result.article, { maxCaveatsPer1000: isAudience ? 8 : 6 }); if (!lint.ok) throw new Error("Quality lint failed: " + lint.issues.join("; "));
   } catch (qualityError) {
+    console.warn("[V3 quality gate] Initial draft rejected: " + String(qualityError?.message || qualityError).slice(0, 500));
     const minimumWords = isLimited || isPreview || isAudience ? 650 : 0;
     const retryGuidance = isPreview
         ? "أعد كتابة المعاينة كاملة من البداية، لا تلخصها. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
@@ -226,6 +227,7 @@ export async function writeArticle(evidence) {
     try {
       retry = await generateJson(retryPrompt, { providerId:first.provider, fallbackOnProviderFailure:true, maxTokens:14000 });
     } catch (error) {
+      error.message = String(error?.message || error) + "; initial draft failed local quality validation: " + String(qualityError?.message || qualityError).slice(0, 500);
       error.requests = (Number(first.requests) || 1) + (Number(error.requests) || 0);
       error.tokens = (Number(first.tokens) || 0) + (Number(error.tokens) || 0);
       throw error;
