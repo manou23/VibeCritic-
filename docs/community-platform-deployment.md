@@ -15,15 +15,17 @@ This branch adds the first community layer without changing the production D1 da
 Configure these in Cloudflare Pages **Preview** first, then Production only after acceptance:
 
 - `ENTERTAINMENT_DB`: existing D1 binding.
-- `RESEND_API_KEY`: Resend API key used only to send account verification.
-- `COMMUNITY_FROM_EMAIL`: verified sender, e.g. `VibeCritic <accounts@your-domain.example>`.
-- `SITE_URL`: canonical site origin; use the preview origin for a dedicated preview environment if applicable.
+- `RESEND_API_KEY`: Resend API key used only to send account verification. It is not currently configured in the Pages project.
+- `COMMUNITY_FROM_EMAIL` or existing `NEWSLETTER_FROM_EMAIL`: verified sender, e.g. `VibeCritic <accounts@your-domain.example>`. Configure this only after the provider sender is verified.
+- `SITE_URL`: optional; verification links default to the request origin, so preview links stay on the preview deployment.
 
 No secrets are committed. Do not reuse the newsletter unsubscribe secret as an authentication secret.
 
-## Migration — not applied by this PR
+## Isolated preview database
 
-Review and apply `migrations/0008_community_platform.sql` to a **preview/staging D1 database first**. Do not apply it to production until the preview build, registration, verification, login, comments, ratings and moderation checks pass.
+A dedicated D1 database named `vibecritic-community-preview` was created in the EU region. The Cloudflare Pages **preview-only** `ENTERTAINMENT_DB` binding now points to that database; the production binding remains on the existing `entertainment-db` database.
+
+The migration `migrations/0008_community_platform.sql` has been applied to the isolated preview database and the eight `community_*` tables were verified. It has **not** been applied to production.
 
 The migration is additive and creates only `community_*` tables and indexes. It does not alter the existing catalog, editorial cache, newsletter, or V3 publishing tables.
 
