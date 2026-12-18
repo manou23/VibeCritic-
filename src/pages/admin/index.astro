@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="لوحة إشراف المجتمع" description="إدارة بلاغات وتعليقات مجتمع VibeCritic.">
+<section class="admin-wrap wrap">
+<header><p class="eyebrow">VIBECRITIC / TRUST & SAFETY</p><h1>مركز <span>الإشراف</span></h1><p>راجع البلاغات واتخذ إجراءات واضحة للحفاظ على نقاش محترم.</p></header>
+<div id="admin-message" role="status" aria-live="polite"></div>
+<div id="admin-content" hidden><div class="admin-toolbar"><strong>البلاغات المفتوحة</strong><button id="refresh-reports">تحديث</button></div><div id="report-list"></div></div>
+<div id="admin-denied" class="admin-empty">هذه الصفحة مخصصة للمشرفين. <a href="/account/">تسجيل الدخول</a></div>
+</section>
+<script>
+const message=document.getElementById('admin-message'),content=document.getElementById('admin-content'),denied=document.getElementById('admin-denied'),list=document.getElementById('report-list');
+async function call(url,options={}){const r=await fetch(url,{credentials:'same-origin',...options,headers:{'content-type':'application/json',...(options.headers||{})}});const d=await r.json().catch(()=>({}));if(!r.ok)throw Error(d.error||'تعذر تنفيذ الطلب');return d}
+function element(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
+async function load(){try{const me=await call('/api/community/me');if(!me.user||!['admin','moderator'].includes(me.user.role)){denied.hidden=false;content.hidden=true;return}denied.hidden=true;content.hidden=false;const data=await call('/api/community/admin/moderation');list.replaceChildren();if(!data.reports.length){list.append(element('p','admin-empty','لا توجد بلاغات مفتوحة حالياً.'));return}for(const report of data.reports){const card=element('article','report-card');const head=element('div','report-head');head.append(element('strong','',report.reason),element('small','',new Date(report.created_at+'Z').toLocaleString('ar')));const body=element('p','report-body',report.body);const meta=element('p','report-meta','المبلّغ: @'+report.reporter+' · صاحب التعليق: @'+report.author+' · '+report.content_slug);const actions=element('div','report-actions');for(const [action,label] of [['hide','إخفاء التعليق'],['dismiss','إغلاق البلاغ']]){const button=element('button','',label);button.addEventListener('click',async()=>{try{await call('/api/community/admin/moderation',{method:'PATCH',body:JSON.stringify({action,reportId:report.id,commentId:report.comment_id})});await load()}catch(e){message.textContent=e.message}});actions.append(button)}card.append(head,body,meta,actions);list.append(card)}}catch(error){message.textContent=error.message;denied.hidden=false}}
+document.getElementById('refresh-reports').addEventListener('click',load);load();
+</script>
+</section>
+<style>
+.admin-wrap{max-width:1050px;min-height:70vh;padding-top:60px;padding-bottom:80px}.admin-wrap header h1{font-size:clamp(36px,6vw,60px);font-weight:950;margin:8px 0}.admin-wrap header h1 span{color:var(--vc-accent)}.admin-wrap header p:last-child{color:var(--vc-muted)}.admin-toolbar,.report-head,.report-actions{display:flex;align-items:center;justify-content:space-between;gap:12px}.admin-toolbar{margin:30px 0 15px}.admin-toolbar button,.report-actions button{border:1px solid var(--vc-border);background:var(--vc-surface);color:var(--vc-text);border-radius:9px;padding:9px 13px;cursor:pointer}.report-card{padding:20px;margin:12px 0;border:1px solid var(--vc-border);border-radius:16px;background:var(--vc-surface)}.report-head small,.report-meta{color:var(--vc-muted);font-size:11px}.report-body{line-height:1.9}.report-actions{justify-content:flex-start}.report-actions button:first-child{color:#d77b79}.admin-empty{padding:25px;border:1px dashed var(--vc-border);border-radius:14px;color:var(--vc-muted)}.admin-empty a{color:var(--vc-accent)}
+</style>
