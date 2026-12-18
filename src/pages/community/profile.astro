@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="ملف عضو المجتمع" description="استكشف الملف العام ونشاط عضو مجتمع VibeCritic.">
+<section class="public-profile wrap">
+  <a href="/account/" class="profile-back">← العودة إلى حسابي</a>
+  <div id="public-profile-state" role="status" aria-live="polite">جارٍ تحميل الملف الشخصي...</div>
+  <article id="public-profile-card" hidden>
+    <header class="public-profile-head">
+      <div class="public-profile-avatar" id="public-avatar">VC</div>
+      <div><p class="eyebrow">VIBECRITIC / MEMBER PROFILE</p><h1 id="public-name"></h1><p id="public-handle"></p><p id="public-bio"></p></div>
+    </header>
+    <div class="public-profile-stats"><div><strong id="public-comments">0</strong><span>تعليق</span></div><div><strong id="public-ratings">0</strong><span>تقييم</span></div><div><strong id="public-joined">—</strong><span>عضو منذ</span></div></div>
+    <section><h2>آخر المشاركات</h2><div id="public-activity" class="public-activity"></div></section>
+  </article>
+</section>
+</Base>
+<script>
+const state=document.getElementById('public-profile-state'),card=document.getElementById('public-profile-card'),activity=document.getElementById('public-activity');
+const node=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
+(async()=>{const username=new URLSearchParams(location.search).get('username')||'';if(!username){state.textContent='لم يتم تحديد اسم المستخدم.';return}try{const r=await fetch('/api/community/profile?username='+encodeURIComponent(username),{headers:{accept:'application/json'}});const data=await r.json();if(!r.ok)throw Error(data.error||'تعذر تحميل الملف.');const p=data.profile;state.hidden=true;card.hidden=false;document.title=p.displayName+' (@'+p.username+') — VibeCritic';document.getElementById('public-name').textContent=p.displayName;document.getElementById('public-handle').textContent='@'+p.username;document.getElementById('public-bio').textContent=p.bio||'لم يضف هذا العضو نبذة بعد.';document.getElementById('public-avatar').textContent=(p.displayName||'VC').slice(0,2);document.getElementById('public-comments').textContent=String(p.commentCount);document.getElementById('public-ratings').textContent=String(p.ratingCount);document.getElementById('public-joined').textContent=new Date(p.joinedAt+'Z').toLocaleDateString('ar',{year:'numeric',month:'short'});if(!p.recentComments.length){activity.append(node('p','profile-empty','لا توجد مشاركات عامة بعد.'));return}for(const item of p.recentComments){const article=node('article','profile-activity-item');const link=node('a','',item.body);link.href='/reviews/'+encodeURIComponent(item.content_slug)+'/';const meta=node('small','',new Date(item.created_at+'Z').toLocaleDateString('ar'));article.append(link,meta);activity.append(article)}}catch(error){state.textContent=error.message}})();
+</script>
+<style>
+.public-profile{max-width:920px;min-height:70vh;padding-top:50px;padding-bottom:85px}.profile-back{display:inline-block;margin-bottom:25px;color:var(--vc-accent);font-size:12px;font-weight:800}.public-profile-head{display:flex;align-items:center;gap:20px;padding:clamp(20px,4vw,34px);border:1px solid var(--vc-border);border-radius:20px;background:var(--vc-surface)}.public-profile-avatar{flex:0 0 82px;width:82px;height:82px;border-radius:22px;display:grid;place-items:center;background:var(--vc-accent);color:white;font-size:28px;font-weight:950}.public-profile-head h1{margin:6px 0;font-size:clamp(28px,5vw,42px);font-weight:950}.public-profile-head p:not(.eyebrow){margin:4px 0;color:var(--vc-muted);font-size:13px;line-height:1.8}.public-profile-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 35px}.public-profile-stats div{display:grid;gap:5px;padding:16px;border:1px solid var(--vc-border);border-radius:13px;background:var(--vc-surface)}.public-profile-stats strong{font-size:24px;color:var(--vc-accent)}.public-profile-stats span{font-size:11px;color:var(--vc-muted)}.public-profile h2{font-size:22px;font-weight:900}.public-activity{display:grid;gap:10px}.profile-activity-item{display:flex;justify-content:space-between;gap:14px;padding:15px;border:1px solid var(--vc-border);border-radius:12px;background:var(--vc-surface)}.profile-activity-item a{color:var(--vc-text);font-size:13px;line-height:1.8}.profile-activity-item small{flex-shrink:0;color:var(--vc-muted);font-size:10px}.profile-empty{color:var(--vc-muted);font-size:12px}#public-profile-state{padding:25px;color:var(--vc-muted)}[hidden]{display:none!important}@media(max-width:560px){.public-profile-head{align-items:flex-start;gap:14px}.public-profile-avatar{flex-basis:58px;width:58px;height:58px;border-radius:16px;font-size:20px}.public-profile-stats{gap:7px}.public-profile-stats div{padding:12px}.profile-activity-item{flex-direction:column;gap:6px}}
+</style>
