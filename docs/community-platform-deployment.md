@@ -6,8 +6,8 @@ This branch adds the first community layer without changing the production D1 da
 
 - Email-verified member accounts; PBKDF2-SHA256 password hashing (210,000 iterations), random per-user salts, hashed opaque session tokens, HttpOnly/Secure/SameSite cookies.
 - Profile display name and short bio.
-- Review-page comments, one-level reply-ready data model, community ratings, and user reports.
-- Moderator queue and audit log.
+- Review-page comments with threaded replies, community ratings, and user reports.
+- Moderator queue, admin-only member management (suspend/reactivate and member/moderator roles), and an audit log.
 - Per-IP/per-user rate limits stored in D1. User roles are never accepted from public registration.
 
 ## Required Pages environment
@@ -53,7 +53,9 @@ Verify exactly one row changed. Keep the admin account protected by a unique str
 7. A member can edit only their own display name and bio.
 8. A member cannot assign themselves a role or moderate content.
 9. Moderator can hide a reported comment; hidden comments disappear from the public API.
-10. Verify the audit log records moderation actions.
+10. Admin can list members, suspend/reactivate accounts, and change member/moderator roles; moderators cannot access member management.
+11. Last active admin cannot be suspended or demoted through the UI.
+12. Verify the audit log records moderation and account-management actions.
 
 ## Known v1 boundaries
 
