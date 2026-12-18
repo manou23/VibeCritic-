@@ -23,8 +23,13 @@ export async function onRequestPost({ request, env }) {
       db.prepare("INSERT INTO community_users(id,username,email,password_hash,password_salt,display_name,status) VALUES(?,?,?,?,?,?,'pending')").bind(id, username, email, hash, salt, displayName || username),
       db.prepare("INSERT INTO community_email_tokens(token_hash,user_id,purpose,expires_at) VALUES(?,?,'verify_email',datetime('now','+24 hours'))").bind(tokenHash, id)
     ]);
-  } catch {
-    return json({ error: 'البريد الإلكتروني أو اسم المستخدم مستخدم بالفعل. تحقق من البيانات وحاول مجدداً.' }, 409);
+  } catch (error) {
+    try {
+      const duplicate = await db.prepare('SELECT id FROM community_users WHERE email=? OR username=? COLLATE NOCASE LIMIT 1').bind(email, username).first();
+      if (duplicate) return json({ error: 'البريد الإلكتروني أو اسم المستخدم مستخدم بالفعل. تحقق من البيانات وحاول مجدداً.' }, 409);
+    } catch {}
+    console.error('Community account creation failed', error);
+    return json({ error: 'تعذر إنشاء الحساب حالياً. حاول لاحقاً.' }, 503);
   }
   const base = env.SITE_URL || env.CF_PAGES_URL || 'https://vibecritic.pages.dev';
   const verifyUrl = base.replace(/\/$/, '') + '/api/community/verify?token=' + token;
