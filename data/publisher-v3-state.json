@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T21:35:18.721Z",
+  "updatedAt": "2026-12-18T21:53:54.759Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -1886,17 +1886,214 @@
         "popularity": 184.1006,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-23T10:16:13.447Z",
-      "updatedAt": "2026-12-17T16:16:12.354Z",
-      "nextAttemptAt": "2026-12-18T19:16:12.354Z",
-      "evidence": null,
+      "updatedAt": "2026-12-18T21:52:23.465Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Apocalypse Z: New World",
+        "type": "movie",
+        "collectedAt": "2026-12-18T21:52:23.464Z",
+        "sourceId": "movie:1507696",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1507696",
+        "overview": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1507696",
+            "extract": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Official website — www.primevideo.com",
+            "url": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
+            "extract": "Following the outbreak of the TSJ virus, the Canary Islands have become Europe&#x27;s last refuge. When a mission travels to Madrid in search of supplies, Roberto joins the team with questionable intentions. Surrounded by the infected and divided loyalties, they must fight to survive while facing a moral dilemma: save themselves or risk everything for what remains of humanity.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt37522541. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1507696",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: police state, based on novel or book, rescue mission, martial law, sequel, zombie, vaccine, rescue team, corrupt politician, political corruption, lockdown, totalitarian society, dystopian, military corruption, corrupt military. Watch providers (DZ): Amazon Prime Video",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "The Times of India",
+            "title": "Apocalypse Z: New World Movie | Review, Cast, Trailer, Posters, Watch Online at Prime Video, News & Videos | eTimes - The Times of India",
+            "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-details/apocalypse-z-new-world/movieshow/134411738.cms",
+            "extract": "Apocalypse Z: New World is a English movie. The movie is directed by Carles Torrens and featured Carlos Alcaide, Mario Mayo, Lucia Moreno and Derrick Alvarez as lead characters. 'Apocalypse Z: New World' Teaser : Carlos Alcaide and Mario Mayo starrer '​Apocalypse Z: New World​' Official Teaser We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page. We won't sell or share your personal information to inform the ads you see. You may still see interest-based ads if your information is sold or shared by other companies or was sold or shared previously.",
+            "publishedAt": "Tue, 22 Sep 2026 11:59:29 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — The Movie Hunter",
+            "title": "Apocalypse Z: New World 2026 Honest Review – Better Zombies, Worse Characters?",
+            "url": "https://www.youtube.com/watch?v=G4xD2QnjT4c",
+            "extract": "Video review lead. Channel: The Movie Hunter. Published: 2026-10-30T16:34:16Z. Description: Apocalypse Z: New World (2026) is the direct sequel to the 2024 hit. The Canary Islands are the last safe haven in Europe, and a dangerous supply mission back to zombie-ravaged mainland Spain quickly turns into chaos, betrayal, and massive hordes. The action and scale are clearly bigger this time, with improved effects and a standout sequence inside a Spanish bullring. But the characters and emotional core feel weaker than the first film. In this honest review I break down what improved, what got worse, and why I gave it a 6.5/10. If you loved the first Apocalypse Z and mainly want more zombies and bigger action, this sequel delivers. If character drama mattered more to you, it may disappoint. ► Like + Subscribe for more honest horror reviews! Apocalypse Z: New World (2026) Director: Carles Torrens Runtime: 1h 38m Platform: Amazon Prime Video #ApocalypseZ #ApocalypseZNewWorld #ZombieMovie #HorrorMovie #MovieReview #PrimeVideo #SpanishHorror #ZombieSequel #ApocalipsisZ #ActionHorror #HonestReview #2026Movies #Sitges",
+            "publishedAt": "2026-10-30T16:34:16Z",
+            "videoId": "G4xD2QnjT4c",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — A Savvy Web",
+            "title": "Apocalypse Z New World Review – Is This the Zombie Movie Worth Watching?",
+            "url": "https://www.youtube.com/watch?v=_z4O4SMFmlc",
+            "extract": "Video review lead. Channel: A Savvy Web. Published: 2026-10-30T22:15:15Z. Description: Apocalypse Z: New World Review – Is this the zombie movie worth watching? The sequel to Apocalypse Z: The Beginning of the End has finally arrived on Amazon Prime Video, bringing a new survival story, terrifying infected creatures, and a dangerous mission into the post-apocalyptic world. Set in the Canary Islands, now considered Europe's last refuge after the TSJ virus outbreak, the movie follows Roberto and a team sent to mainland Spain in search of vital supplies. But their mission quickly becomes a desperate fight for survival as they encounter hordes of infected and growing conflicts within their own group. In this Apocalypse Z: New World review, we look at the story, performances, zombie action, atmosphere, characters, and whether the sequel improves on the original movie. Does the film deliver the intense zombie horror fans expect? Are the new characters interesting? And is this sequel worth adding to your Halloween watchlist? We also discuss what works, what doesn't, and how Apocalypse Z: New World compares with The Beginning of the End. Is Apocalypse Z: New World worth watching on Prime Video? Watch our full review to find out. #ApocalypseZ #ApocalypseZNewWorld #ZombieMovie #MovieReview #PrimeVideo",
+            "publishedAt": "2026-10-30T22:15:15Z",
+            "videoId": "_z4O4SMFmlc",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — Prime Video Singapore",
+            "url": "https://www.youtube.com/watch?v=6OgMu_dI2io",
+            "extract": "Verified public, embeddable promotional trailer: Apocalypse Z: New World | Official Trailer | Amazon Prime",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 1,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 147,
+          "candidatesFound": 9,
+          "articlesFetched": 1,
+          "fetchDiagnostics": {
+            "attempted": 9,
+            "httpErrors": 1,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 1,
+            "resolutionFailed": 7,
+            "ampFallbackAttempted": 1,
+            "ampFallbackSucceeded": 1,
+            "finalHosts": [
+              "timesofindia.indiatimes.com"
+            ]
+          },
+          "independentReviewCount": 1,
+          "videoReviewLeads": 2,
+          "videoReviewLeadUrls": [
+            "https://www.youtube.com/watch?v=G4xD2QnjT4c",
+            "https://www.youtube.com/watch?v=_z4O4SMFmlc"
+          ],
+          "distinctReviewPublishers": [
+            "timesofindia.indiatimes.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": null,
+          "encyclopediaUnavailableReason": "No exact, sufficiently detailed English Wikipedia entry; other verified evidence sources remain eligible.",
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 294 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "6OgMu_dI2io",
+        "youtubeVideoTitle": "Apocalypse Z: New World | Official Trailer | Amazon Prime",
+        "youtubeChannel": "Prime Video Singapore",
+        "homepage": "https://www.primevideo.com/detail/0NBVXAJ6EQW7OTHPOIWASZ9313",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "police state",
+          "based on novel or book",
+          "rescue mission",
+          "martial law",
+          "sequel",
+          "zombie",
+          "vaccine",
+          "rescue team",
+          "corrupt politician",
+          "political corruption",
+          "lockdown",
+          "totalitarian society",
+          "dystopian",
+          "military corruption",
+          "corrupt military"
+        ],
+        "watchProviders": {
+          "country": "DZ",
+          "link": "https://www.themoviedb.org/movie/1507696-apocalipsis-z-nuevo-mundo/watch?locale=DZ",
+          "flatrate": [
+            "Amazon Prime Video"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 1507696,
+          "imdb_id": "tt37522541",
+          "wikidata_id": "Q142091368",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-10-09",
+        "genres": [
+          "Action",
+          "Thriller",
+          "Horror"
+        ],
+        "platforms": [],
+        "cast": [
+          "Carlos Alcaide",
+          "Julia Martínez",
+          "José María Yázpik",
+          "Mónica López",
+          "Tamara Casellas",
+          "Berta Vázquez",
+          "Santiago Vaca Narvaja",
+          "Mario Mayo",
+          "Javier Godino",
+          "Pedro Hernández"
+        ],
+        "crew": [
+          "Carles Torrens"
+        ],
+        "productionCompanies": [
+          "Nostromo Pictures"
+        ],
+        "networks": [],
+        "runtime": 96,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "es",
+        "productionCountries": [
+          "Spain"
+        ],
+        "rating": 6.155,
+        "ratingScale": 10,
+        "votes": 294,
+        "poster": "https://image.tmdb.org/t/p/w780/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Apocalypse Z: New World",
-      "resumeStatus": "queued"
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview",
+      "resumeStatus": null
     },
     "movie:1244523": {
       "key": "movie:1244523",
@@ -19589,6 +19786,286 @@
       "article": null,
       "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter blocked for this run after a quota/rate-limit response",
       "resumeStatus": "queued"
+    },
+    "game:428046": {
+      "key": "game:428046",
+      "type": "game",
+      "id": "428046",
+      "title": "SLAPSHOT Rebound",
+      "item": {
+        "type": "game",
+        "id": "428046",
+        "name": "SLAPSHOT Rebound",
+        "date": "2024-04-11",
+        "popularity": 392,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-18T21:52:25.783Z",
+      "updatedAt": "2026-12-18T21:52:26.340Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=14"
+    },
+    "series:223500": {
+      "key": "series:223500",
+      "type": "series",
+      "id": "223500",
+      "title": "WIND BREAKER",
+      "item": {
+        "type": "series",
+        "id": "223500",
+        "name": "WIND BREAKER",
+        "date": "2024-04-05",
+        "preview": false,
+        "popularity": 40.8658,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-18T21:52:27.370Z",
+      "updatedAt": "2026-12-18T21:53:54.758Z",
+      "nextAttemptAt": "2026-12-18T22:53:54.758Z",
+      "evidence": {
+        "title": "WIND BREAKER",
+        "type": "series",
+        "collectedAt": "2026-12-18T21:52:29.804Z",
+        "sourceId": "series:223500",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/223500",
+        "overview": "Furin High School's delinquents get bad grades, but they excel at protecting their town. Then a victory-obsessed newcomer threatens the balance of power.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/223500",
+            "extract": "Furin High School's delinquents get bad grades, but they excel at protecting their town. Then a victory-obsessed newcomer threatens the balance of power.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wind_Breaker",
+            "extract": "Wind Breaker may refer to: Wind Breaker (manhwa), a 2013 South Korean manhwa series author and illustrated by Yongseok Jo Wind Breaker (manga), a 2021 Japanese manga series written by Satoru Nii == See also == Windbreaker, a jacket Windbreaker (disambiguation)",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt29605391. External ratings: Internet Movie Database 7.4/10. Awards: 1 win & 7 nominations total. Box office: . Content rating: TV-14",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/223500",
+            "extract": "Tagline: Don't underestimate Bofurin.. Budget: not supplied. Revenue: not supplied. Keywords: delinquent, high school, based on comic, school, teen comedy, school life, teen drama, anime, furyo, japanese high school, compassionate. Watch providers (US): Netflix, Crunchyroll, Crunchyroll Amazon Channel, Adult Swim, Netflix Standard with Ads, Amazon Video, Apple TV Store, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "IGN France",
+            "title": "Critique Wind Breaker : Simple démo technique ou véritable fable de la bagarre ? - IGN France",
+            "url": "https://fr.ign.com/wind-breaker/70745/review/critique-wind-breaker-simple-demo-technique-ou-veritable-fable-de-la-bagarre",
+            "extract": "Dans le rayon des séries bagarreuses, Wind Breaker a le charme des beaux jours. L’adaptation du manga de Satoru Nii a eu droit à un traitement particulièrement soigné de la part du studio Cloverworks. Une belle prouesse visuelle (et de planning aussi, sûrement) qui ne semble toutefois pas régler certains problèmes du matériau de base. Plus doué sur la forme que sur le fond donc ? Pas exactement. La base de l’histoire de Wind Breaker est simple. Haruka Sakura, fraîchement lycéen, fait ses débuts à l’école Furin, réputée comme infestée de délinquants et dominée par la violence. Son objectif est par conséquent d’y aller pour se battre avec ses membres les plus forts et de monter à son sommet. Bref, être le plus fort des mecs forts, histoire de visiblement prendre sa revanche sur la vie et des années de mépris et de maltraitance dû à un physique atypique (le jeune garçon a une hétérochromie des yeux et des cheveux). La perspective de cette (littérale) lutte des classes va cependant être prise de court par la réalisation de la véritable nature du lycée Furin. Plutôt qu’un établissement dans lequel règne la violence, ses élèves forment au contraire les « Wind Breaker », un groupe au service et à la protection du quartier. Au lieu d’être craints, ses élèves sont largement appréciés par le voisinage. Heureusement, il reste les bandes rivales pour assurer des échauffourées (c’est tout de même pour ça que Sakura – et nous – sommes là). Autant dire que la promesse est bien tenue. La série impressionne dès son premier épisode avec une bagarre de rue joliment mise en scène, faisant déjà étale de belles idées de chorégraphies d’échauffourées. Il faut ensuite attendre quelques épisodes pour retrouver de la baston digne de ce nom, mais là encore l’attente en valait la peine. On se délecte des acrobaties dépeintes avec une impressionnante fluidité et d'impressionnants jeux de caméra pour accompagner les coups des protagonistes. Le titre remplit en cela parfaitement son objectif de divertissement d’action avec une belle constance. Cette clarté visuelle profite aux séquences d’action, particulièrement lisibles. L’anime de Wind Breaker est assez beau dans l’ensemble. Ses décors sont ainsi étonnamment soignés malgré des environnements souvent délabrés, mais ponctués de détails qui font le taf pour l’immersion. La colorisation profite également de ce minutieux travail sur la direction artistique du titre, avec une palette de couleurs légèrement délavée et donnant un cachet plutôt élégant à l’anime. Cette clarté visuelle profite aussi aux séquences d’action évoquées plus haut, rendant l’ensemble particulièrement lisible. Clairement, Wind Breaker est un véritable bonbon pour les yeux. ©Satoru Nii,KODANSHA/ WIND BREAKER Project Autre versant de la bastonnade, la série régale avec ses personnages. Ne serait-ce que son personnage principal, Haruka, dont la personnalité conflictuelle le rend attachant d’emblée. Avec aussi une amusante habitude d’en faire un vrai tsundere de service, rougissant à la moindre attention amicale de ses camarades. Et, vu l’environnement purement wholesome que veut être Furin, cela arrive très régulirement. Un contexte permis par le meneur de Wind Breaker, Hajime Umemiya, l’autre bonne idée du titre. Sa sympathie naturelle et son charisme inné font de lui un véritable protagoniste ayant atteint son but, et il sera interessant de voir ce que va faire la série d’une figure si intouchable. Sur ces 13 premiers épisodes, on a le droit à un long et intense affrontement avec une bande rivale. Ce qui entraine un bel arc introductif pour étaler les compétences de plusieurs protagonistes, tout en profitant des intrigues sur leurs adversaires. Et il y a un véritable plaisir à voir se dévoiler, couche après couche – ou plutôt coup après coup –, les tourments de ces personnages. Une attention sensible qui fait bien tout le cœur du titre, rarement la baston n’a semblé avoir aussi bon fond. ©Satoru Nii,KODANSHA/ WIND BREAKER Project Autant de qualités qui font presque oublier la quasi-absence de fil rouge dans le récit. S’il y a bien l’objectif de Sakura d’atteindre le sommet des Wind Breaker, il manque des éléments liants à court terme. Cela peut amener à l’étrange sensation d’être dans le flou en suivant la série, particulièrement après la fin d’un arc où l’on ne sait littéralement pas quoi attendre pour la suite. Mais ce n’est pas si grave, le reste de l’histoire a suffisamment de profondeur pour tenir en haleine et la simple présence de ses personnages est plaisante à suivre. Verdict Il ne faut donc pas avoir avoir peur de la gourmandise en se mettant à Wind Breaker. Ses protagonistes sont diablement attachants, Sakura et ses réactions gênées en tête. Son écriture est généreuse en bons sentiments et attentionnée dans le traitement de ses personnages, des héros à leurs adversaires. Ainsi, l'annonce d’emblée d’une suite pour 2025 est une excellente nouvelle pour être assurée d’en découvrir davantage et s’éviter l’effet de simple démo technique qu’aurait pu avoir le seul arc de cette première saison.",
+            "publishedAt": "Thu, 04 Jul 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News — fr-FR",
+            "kind": "independent-review"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "Wind Breaker Season 1 Review: A Delinquent Anime Carried by Its Protagonist - ScreenRant",
+            "url": "https://screenrant.com/wind-breaker-season-1-review-delinquent-anime/",
+            "extract": "Mallory is an internet personality and multi-faceted creative with over a decade of experience in the entertainment industry. Currently, she serves as a Script Writer and Video Host for ScreenRant's official YouTube, and was recently onboarded as a Senior Journalist for their TV division. Finally, Mallory has maintained a social media presence on platforms such as Twitch, TikTok, and YouTube, where she shares her journey as a cosplayer/gamer promoting family-friendly content to an audience of over 100K. The first episode of Crunchyroll’s newest delinquent anime, Wind Breaker , aired on April 5. Fans were initially unsure how many episodes the anime’s first season would receive, but on June 27, its finale finally premiered, leaving fans waiting expectantly for the show’s second season. While delinquent anime are declining aside from fan favorites like Tokyo Revengers, Wind Breaker earned a shocking 4.9-star rating on Crunchyroll with over 46K user reviews. Satoru Nii’s 16-volume Shōnen manga series, Wind Breaker, was first serialized on Kodansha’s Magazine Pocket manga website in January 2021. While the series is lesser known than Shōnen giants such as One Piece or Jujutsu Kaisen, it has proven to be one of the most enticing series on Crunchyroll in the first half of 2024. Delinquent anime commonly follow a school-aged protagonist who struggles with following the crowd. They often reject social standards and the authority of their superiors. Furthermore, the main character joins a larger cast with similar rule-bending tendencies. The audience then tags along with these groups' misadventures, which are frequently sparked by their attitudes and foolhardy actions. Wind Breaker is a solid addition to the delinquent genre, following iconic anime such as Tokyo Revengers . However, while the story has some outstanding redeeming qualities, it peaks early in the season, leaving the protagonist to carry the show to its end. From CloverWorkers Studios, Wind Breaker follows the story of Haruka Sakura , a hot-headed first year, interested only in being the strongest of the strong. Sakura dreams of enrolling in Furin High School, an institute of degenerates known primarily for their strength. Once there, he plans to reach the top of the food chain. However, the pessimistic protagonist’s expectations are quickly shattered when he learns that Bofurin, a gang of Furin students, serves as the town’s protectors. While wandering near the border of a rival gang’s territory, Sakura and his gang rescue a middle schooler from the Shishitoren. He picks a fight, inciting a challenge from the enemy gang’s second-in-command, Jo Togame. Soon, the Shishitoren’s leader declares a full-on battle between the two groups. “That’s why I’m going to take all of Furin…and you for myself!” – Choji Tomiyama Gathering in an abandoned auditorium used for Shishitoren duels, the gangs battle it out in a one-on-one showdown. After several grueling matches, the Bofurin reigns victorious, leaving Tomiyama in surrender. He then offers up his team to the Bofurin’s leader, Umemiya. He declines and, instead, proposes a truce between the two enemy gangs: In the final few episodes of Season 1, new classmates are introduced, Sakura gets promoted to the first-year grade captain, the Four Heavenly Kings make an appearance, and a new rival gang emerges, spelling trouble for the Bofurin team. Haruka Sakura’s eye-catching design, both inside and out, immediately captivates viewers’ attention. However, his strikingly memorable appearance isn’t just for looks. The main character’s half-black, half-white hair, and heterochromia are a key part of his story, as they attract judging comments from those around him. In the series’ first scene, Sakura precariously balances on a tightrope. He stumbles, allowing snide remarks echoing in the distance to affect him. Nevertheless, the bull-headed high schooler manages to remain true to himself. Not only does he fully expect criticism when helping others, he is more comfortable with it than compliments and praise. Another subtle aspect of Sakura’s character design is his tendency to blush whenever he receives thanks. After successfully protecting a friendly barista, Kotoha Tachibana, she thanks him. Taken aback, Sakura blushes a bright pink, but claims he has no interest in saving others, only beating weaklings. However, Sakura’s blushing isn’t limited to pretty girls’ compliments. Throughout the series, the protagonist is uncomfortable with any sort of positive reinforcement, making his cherry blossom-inspired name the perfect fit. Haruka Sakura’s character design is visually enticing , and his humorously blunt personality and quirks make him stand out from his co-stars. Furthermore, the characters surrounding Sakura are resemblant to anime stock characters. Akihiko Nirei, Sakura’s closest friend, has mirroring qualities of Zenitsu from Demon Slayer, both in appearance and demeanor: easily startled, panicky, and often fainthearted. Nevertheless, his first appearance in Episode 1 was an unexpected surprise, introducing him as a cool, casual, stylish classmate. Together, the short-tempered Sakura and notebook-scribbling Neiri make an entertainingly contrasting duo comparable to My Hero Academia’s Deku and Bakugo or Haikyuu's Hinata and Kageyama. Similarly, Hajime Umemiya, while likable in personality, is almost a carbon copy of Rengoku from Demon Slayer . He is first mentioned in Wind Breaker as the untouchable, intimidating leader of the Bofurin. However, in the following episode, it is quickly revealed that he is a warm, charismatic, foodie like the Flame Hashira, whose skills are also shown off in select battles for shock value. In addition, the “nice guy exterior” but “intimidating fight skills” trope is used many times in Wind Breaker in characters such as Umemiya, Mitsuki Kiryu, Choji Tomiyama, and Jo Togame, making their personalities increasingly predictable after the first few introductions. Wind Breaker is undeniably entertaining throughout the entire first season. However, the anime peaks within its first few episodes. As Haruka Sakura is introduced and maintains his rigid exterior, it appears that his walls could take some time to knock down. However, while he is still as hot-tempered as ever in the following episodes, his character arc seems relatively cut short and neglected in the rest of the season. Instead of battling internally with his preconceived notions of the world, he is bombarded with seemingly random “enlightenment” moments throughout the show. However, in the second to last episode, Tachibana comments on Sakura’s inability to foster deep relationships, leaving the door open for a Season 2 character arc. Furthermore, the miniature duel arc between the Bofurin and the Shishitoren feels like one big exposition dump, with little payoff in the end, as a white flag is raised. However, while the series’ best episodes occur within the season’s first half, fantastic scenes are still sprinkled throughout the anime. For example, in Episode 7, “ Fight to Win,” Sakura faces Togame, the Shishitoren’s second-in-command. From Sakura’s far-from-desirable win to Togame’s display of justice after finding out about his gang member’s attack on a middle schooler, Episode 7 marks another point of proof of how entertaining Wind Breaker can actually be. Wind Breaker’s final episodes leave plenty of new content to be explored in the show’s confirmed second season. The Four Heavenly Kings, the revered leaders of the Bofurin, are finally introduced, but only for a brief time. In addition, the Bofurin become wrapped up in a personal battle with the terrifying new gang, the KEEL, who have wronged one of their fellow members. As Season 1 comes to a close, the Bofurin head to the KEEL’s headquarters at the abandoned Senkan Shipyard. Wind Breaker, Season 1, is a fun, short watch for any delinquent fan. While its side characters seem to be cut from the same mold as other popular protagonists, it doesn’t mean that they aren’t enjoyable to watch. The 1st Season locks in viewers within the preliminary episodes, slows down a bit in the middle, and then hooks audiences for Season 2 at the last minute. Wind Breaker Season 1 is a delinquent anime carried primarily by its protagonist, but fans have made their feelings about the series clear through glowing reviews on Crunchyroll, leading to the confirmation of a second season, which will likely air in 2025. Wind Breaker focuses on the troubled delinquents of Furin High School, who despite poor academic performances, passionately defend their town. The arrival of a competitive newcomer disrupts the existing power dynamics, challenging the students' resolve and unity.",
+            "publishedAt": "Tue, 02 Jul 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Sauanime ",
+            "url": "https://www.youtube.com/watch?v=p3r7eOCPHm4",
+            "extract": "Verified public, embeddable promotional trailer: Wind Breaker Live Action Movie | Official Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 2,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 217,
+          "candidatesFound": 46,
+          "articlesFetched": 2,
+          "fetchDiagnostics": {
+            "attempted": 46,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 2,
+            "resolutionFailed": 44,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": [
+              "fr.ign.com",
+              "screenrant.com"
+            ]
+          },
+          "independentReviewCount": 2,
+          "videoReviewLeads": 0,
+          "videoReviewLeadUrls": [],
+          "distinctReviewPublishers": [
+            "fr.ign.com",
+            "screenrant.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia",
+          "encyclopediaUnavailableReason": null,
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
+        "youtubeVideoId": "p3r7eOCPHm4",
+        "youtubeVideoTitle": "Wind Breaker Live Action Movie | Official Trailer",
+        "youtubeChannel": "Sauanime ",
+        "homepage": "https://wb-anime.net",
+        "tagline": "Don't underestimate Bofurin.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "delinquent",
+          "high school",
+          "based on comic",
+          "school",
+          "teen comedy",
+          "school life",
+          "teen drama",
+          "anime",
+          "furyo",
+          "japanese high school",
+          "compassionate"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/tv/223500-wind-breaker/watch?locale=US",
+          "flatrate": [
+            "Netflix",
+            "Crunchyroll",
+            "Crunchyroll Amazon Channel",
+            "Adult Swim",
+            "Netflix Standard with Ads"
+          ],
+          "rent": [],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 223500,
+          "imdb_id": "tt29605391",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 433088,
+          "tvrage_id": null,
+          "wikidata_id": "Q117336999",
+          "facebook_id": "animewindbreaker",
+          "instagram_id": null,
+          "twitter_id": "winbre_sakura"
+        },
+        "releaseDate": "2024-04-05",
+        "genres": [
+          "Animation",
+          "Action & Adventure"
+        ],
+        "platforms": [],
+        "cast": [
+          "Yuma Uchida",
+          "Shoya Chiba",
+          "Koki Uchiyama",
+          "Nobunaga Shimazaki",
+          "Ryota Suzuki",
+          "Yuichi Nakamura",
+          "Chiaki Kobayashi",
+          "Yohei Matsuoka"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "CloverWorks",
+          "Kodansha",
+          "Aniplex",
+          "MBS",
+          "Tohan",
+          "Aiming"
+        ],
+        "networks": [
+          "MBS",
+          "TBS",
+          "CBC",
+          "Tulip Television",
+          "SBC",
+          "BSN",
+          "tys",
+          "NBC",
+          "HBC",
+          "RKK",
+          "i-Television",
+          "SBS",
+          "IBC",
+          "BSS",
+          "MRO",
+          "OBS",
+          "TUF",
+          "RSK",
+          "TUY",
+          "tbc",
+          "RKB",
+          "KUTV",
+          "RBC",
+          "UTY",
+          "RCC",
+          "MRT",
+          "ATV",
+          "MBC"
+        ],
+        "runtime": null,
+        "episodeRuntime": [
+          24
+        ],
+        "seasons": 1,
+        "episodes": 25,
+        "status": "Ended",
+        "originalLanguage": "ja",
+        "productionCountries": [
+          "Japan"
+        ],
+        "rating": 8.1,
+        "ratingScale": 10,
+        "votes": 207,
+        "poster": "https://image.tmdb.org/t/p/w780/h9IHHVR6piicaaWOgNLSsvRSC3r.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/czrAvoN103RYYX8lhkZPs2zgnkl.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.4/10"
+          }
+        ],
+        "omdbAwards": "1 win & 7 nominations total",
+        "omdbBoxOffice": "",
+        "omdbRated": "TV-14"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter output truncated at token limit (finish_reason=length)",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -19740,8 +20217,8 @@
     },
     "2026-12-18": {
       "articles": 0,
-      "requests": 30,
-      "tokens": 56410
+      "requests": 33,
+      "tokens": 60831
     }
   },
   "history": [],
