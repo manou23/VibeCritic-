@@ -1,4 +1,4 @@
-import { json, readJson, getUser, isModerator, requireSameOrigin, audit } from '../_shared.js';
+import { json, readJson, getUser, isModerator, requireSameOrigin, audit } from '../../../../src/lib/community.js';
 export async function onRequestGet({ request, env }) {
   const user = await getUser(request, env); if (!isModerator(user)) return json({ error: 'غير مصرح.' }, 403);
   const status = new URL(request.url).searchParams.get('status') === 'reviewed' ? 'reviewed' : 'open';
