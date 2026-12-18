@@ -1,4 +1,4 @@
-import { json, digest, requireSameOrigin, clearSessionCookie } from './_shared.js';
+import { json, digest, requireSameOrigin, clearSessionCookie } from '../../../src/lib/community.js';
 export async function onRequestPost({ request, env }) {
   const denied = requireSameOrigin(request); if (denied) return denied;
   const token = (request.headers.get('Cookie') || '').split(';').map(x => x.trim()).find(x => x.startsWith('vc_session='))?.slice(11);
