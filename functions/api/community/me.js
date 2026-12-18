@@ -1,4 +1,4 @@
-import { json, readJson, getUser, cleanText, requireSameOrigin, audit } from './_shared.js';
+import { json, readJson, getUser, cleanText, requireSameOrigin, audit } from '../../../src/lib/community.js';
 export async function onRequestGet({ request, env }) {
   const user = await getUser(request, env);
   if (!user) return json({ user: null }, 200);
