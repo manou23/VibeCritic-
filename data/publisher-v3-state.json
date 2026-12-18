@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T13:17:50.148Z",
+  "updatedAt": "2026-12-18T13:57:28.587Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -712,17 +712,17 @@
         "popularity": 6.3761,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-20T22:58:44.247Z",
-      "updatedAt": "2026-12-17T16:16:12.354Z",
-      "nextAttemptAt": "2026-12-18T01:16:12.354Z",
+      "updatedAt": "2026-12-18T13:55:21.791Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Blue Road",
-      "resumeStatus": "queued"
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=35",
+      "resumeStatus": null
     },
     "movie:1368337": {
       "key": "movie:1368337",
@@ -17779,6 +17779,428 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:250670": {
+      "key": "series:250670",
+      "type": "series",
+      "id": "250670",
+      "title": "Maxton Hall – The World Between Us",
+      "item": {
+        "type": "series",
+        "id": "250670",
+        "name": "Maxton Hall – The World Between Us",
+        "date": "2024-05-09",
+        "preview": false,
+        "popularity": 41.4662,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-18T13:55:24.063Z",
+      "updatedAt": "2026-12-18T13:55:31.182Z",
+      "nextAttemptAt": null,
+      "evidence": {
+        "title": "Maxton Hall – The World Between Us",
+        "type": "series",
+        "collectedAt": "2026-12-18T13:55:31.181Z",
+        "sourceId": "series:250670",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/250670",
+        "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/250670",
+            "extract": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Maxton_Hall%E2%80%94The_World_Between_Us",
+            "extract": "Maxton Hall—The World Between Us (German: Maxton Hall — Die Welt zwischen uns) is a German television series on Amazon Prime Video. It is based on the 2018 novel Save Me by Mona Kasten. It stars Damian Hardung as James Beaufort and Harriet Herbig-Matten as Ruby Bell. The series premiered on May 9, 2024, and had the most successful series launch of any non-American Prime Original ever, becoming the most popular series on Prime Video worldwide shortly after its release by ranking #1 in the charts in over 120 regions. In June 2025, the series was renewed for a third and final season, which premiered on December 9, 2026. == Plot == === Season 1 === Ruby Bell, a brilliant and determined young woman, enters the opulent world of Maxton Hall on a scholarship. Her singular focus is securing a place at Oxford University, a stark contrast to the carefree extravagance of her wealthy classmates. Among them is James Beaufort, an arrogant heir, whose life revolves around privilege. After forgetting to submit a document for her referral letter to Mr Sutton, a teacher at the school, she stumbles upon Lydia Beaufort having a secret affair with Mr. Sutton. Lydia thinks Ruby will expose her relationship...",
+            "receptionExtract": "==Reception== For the first season, the [[review aggregator]] website [[Rotten Tomatoes]] reported a 70% critics rating based on 10 reviews, with an average rating of 4.5/10. {{Cite Rotten Tomatoes|id=maxton_hall_the_world_between_us|title=Maxton Hall - The World Between Us|type=tv|season=1|access-date=June 11, 2024|publisher_hide=y}}{{cbignore}} The first two series had reported viewing figures of over 60 million worldwide, placing it as Prime Video‘s most successful non-English-language original series. {{cite web|website=Deadline Hollywood|accessdate=17 December 2026|url=https://deadline.com/2026/12/maxton-hall-the-world-between-us-60m-viewers-prime-record-1237253009/|title=‘Maxton Hall’ Tops 60M Viewers & Is Prime Video’s Most-Watched Non-English Original Series Ever|first=Stewart|last=Clarke|date=December 17, 2026}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Maxton_Hall%E2%80%94The_World_Between_Us#Reception",
+            "extract": "==Reception== For the first season, the [[review aggregator]] website [[Rotten Tomatoes]] reported a 70% critics rating based on 10 reviews, with an average rating of 4.5/10. {{Cite Rotten Tomatoes|id=maxton_hall_the_world_between_us|title=Maxton Hall - The World Between Us|type=tv|season=1|access-date=June 11, 2024|publisher_hide=y}}{{cbignore}} The first two series had reported viewing figures of over 60 million worldwide, placing it as Prime Video‘s most successful non-English-language original series. {{cite web|website=Deadline Hollywood|accessdate=17 December 2026|url=https://deadline.com/2026/12/maxton-hall-the-world-between-us-60m-viewers-prime-record-1237253009/|title=‘Maxton Hall’ Tops 60M Viewers & Is Prime Video’s Most-Watched Non-English Original Series Ever|first=Stewart|last=Clarke|date=December 17, 2026}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt27792190. External ratings: Internet Movie Database 7.5/10. Awards: 3 wins & 5 nominations total. Box office: . Content rating: TV-MA",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/250670",
+            "extract": "Tagline: At this school, class is everything.. Budget: not supplied. Revenue: not supplied. Keywords: romance, millionaire, bookworm, drama. Watch providers (DZ): Amazon Prime Video",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "Maxton Hall - The World Between Us Season 3: The Final Season's Chaotic 2-Episode Premiere Packs An Emotional Punch | Review - ScreenRant",
+            "url": "https://screenrant.com/maxton-hall-season-3-episodes-1-2-review/",
+            "extract": "Prime Video's biggest international series returns for one last wild and romantic ride. Maxton Hall - The World Between Us season 3 picks up right where season 2 left off, with Ruby (Harriet Herbig-Matten) understandably distraught over her unfair suspension. Things kick off in the school courtyard, as James (Damian Hardung) valiantly tries to get his father to admit the truth but fails when the powerful, disgustingly evil Mortimer Beaufort (Fedja van Huêt) flees the scene. Ruby's dream of attending Oxford is left in tatters — for now, at least. The first two episodes of Maxton Hall season 3 set up a dramatic final outing for James and Ruby, but they're not the only ones with problems. James' sister, Lydia (Sonja Weißer), is pregnant with twins by her teacher, Mr. Sutton (Eidin Jalali), while Cyril (Ben Felipe) self-destructs; unrequited love is never fun. That's not all, either. The show has a lot to deal with in the season's four remaining episodes, but the romantic drama 's first two pack an emotional punch. With so many storylines and drama to handle, the cuts between locations and characters can sometimes be jarring. I'm not convinced every narrative thread is necessary, even if they were part of Mona Kasten's third Maxton Hall novel, Save Us . For instance, the two-episode premiere introduces a new chance at lacrosse glory for James and his teammates, but given everything else that's going on, it feels like an afterthought. So much has happened since Ruby flipped James off on the playing field in season 1. Aren't there more important things to focus on? After two seasons, Maxton Hall has developed its own visual and aesthetic identity, and fans will be pleased to know the show's final outing is filled with glowing, sun-kissed scenes, cute montages, dreamy English villages and countryside, and plenty of pop needle drops. Those choices make the show's darker, most intense moments feel all the more dramatic and impactful, especially the confrontation between Mortimer, James, and Lydia in episode 1 and Ruby's emotional outburst in episode 2. All in all, despite the many storylines and characters it has to juggle, Maxton Hall - The World Between Us season 3's two-episode premiere feels more balanced than season 2. Mortimer Beaufort is still a cartoonishly evil villain, and he seems to be winning the war, having Maxton Hall's wealthy parents (and its lame duck headmaster) wrapped around his finger. Still, there's more hope on the horizon than last time, largely thanks to Ruby and James' enduring relationship. In most realities, Ruby's suspension would threaten to tear her and James apart. After all, he's indirectly responsible for the \"evidence\" of her alleged affair with Mr. Sutton (he really should have been more careful with his phone). Ruby could have easily blamed him and never looked back. James, in turn, could have let his guilt consume him, hiding away from her and from the rest of the world. Thankfully, though, James' season 2 character development has made him better in season 3, at least in the first two episodes. Everything he said in his love-declaring speech seems to be true. He's actively fighting for her and standing by her side, no matter the cost. Hardung's face and performance are particularly expressive. It's what makes him so compelling as a romantic lead. It's refreshing, a nice counterbalance to Mortimer's evil, scheming ways. One of my biggest gripes with season 2's story was that Mortimer's role as a villain completely overwhelmed Ruby and James' relationship. There was never any room for them or the audience to breathe because he was already putting his next plan into motion, his unjustified hatred of Ruby overshadowing any shred of joy. Mortimer's character certainly hasn't been toned down this season — one scene where he confronts Ruby in front of the school's parents' council is particularly anger-inducing — but the cracks are starting to show. Despite my hatred of his character, van Huêt's villainous performance is fascinating to watch. His violent outbursts make Mortimer's calm, calculating moments all the more painful. He's got that smug, self-satisfied look down pat. When he's in the room, the show revolves around him; he really commands attention. Thankfully, though, both Herbig-Matten and Hardung can hold their own against him. Hardung's face and performance are particularly expressive. It's what makes him so compelling as a romantic lead, and, now, as his father's enemy. With so much at stake for Ruby and James, it's easy to forget about the teen drama's other characters. Some, like the ever-sympathetic Lydia, have their own hero moments in season 3's premiere. Her desire to prove Ruby's innocence is commendable, especially after facing her father's wrath. While I'm decidedly not sold on her romance with Sutton, given the foundation of their relationship (this might be the one thing James, Mortimer, and I can all agree on), she's still one of Maxton Hall 's best characters. Episode 1 really highlights her sibling bond with James. At least they have each other to lean on. In all the commotion, I'm glad to see the show hasn't forgotten that. Other secondary characters, like James' friends Alistair (Justus Reisner) and Keshav (Govinda Gabriel Cholleti), feel somewhat superfluous in the show's grand scheme. While they have solid chemistry and I like the idea of exploring their relationship further, especially as Keshav openly acknowledges his sexuality, the way the season has included their storyline so far doesn't really work. A sudden, unnecessary bar fight in episode 2 doesn't help. They deserve more, and I hope the rest of the season makes their arc feel more organic. At this point, mean-girl Elaine's (Eli Riccardi) continued jealousy of Ruby is becoming tiresome. She's very one-dimensional, and her tirades don't really add anything to the story. The same is sadly true of Ruby's friends, Lin (Andrea Guo) and Keiran (Frederic Balonier). Despite Ruby's turmoil, they only offer a few hollow words of comfort. Instead, Ruby spends more time with James' friends. That's understandable to a certain extent, but Ruby deserves to have her own inner circle. The show should give them a more active role in Ruby's life in the rest of the season (one that doesn't involve party planning). One undeniable bright spot is the developing romance between Ruby's sister Ember (Runa Greiner) and James' friend, Wren (Esmael Agostinho). Maxton Hall set this up last season, but they're genuinely adorable. It isn't merely attraction or flirtation, either. They understand each other on a deeper level. The writing really works in their favor. Their chemistry is both sweet and steamy, and I'm excited to see where their story heads next. Given Maxton Hall' s penchant for drama, I'm guessing Wren's secret might throw a wrench in their developing relationship, but hopefully, they'll stick together. All in all, Maxton Hall - The World Between Us season 3's double premiere offers enough intrigue, drama, and romance to keep viewers invested. Ruby and James' happily-ever-after may seem far away now, and they have a lot of obstacles to overcome, but there's light at the end of the tunnel. Maxton Hall - The World Between Us season 3 premieres with two episodes on Wednesday, December 9, only on Prime Video.",
+            "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Bingewatch",
+            "title": "Maxton Hall (Season 3, Amazon Prime Video, 2026)",
+            "url": "https://www.youtube.com/watch?v=80i_s0ViNRk",
+            "extract": "Video review lead. Channel: Bingewatch. Published: 2026-12-11T03:50:36Z. Description: Ruby and James return for one final season of shenanigans and non-stop drama in the third instalment of Maxton Hall - The World Between Us on Amazon Prime Video. If you like this review, why not check out the full podcast. Search for Bingewatch wherever you get your podcasts and listen, subscribe and share now! If you're a brand interested in sponsorship or collabs, email matt@mercurypodcasts.com and chat to us now! Learn more about your ad choices. Visit megaphone.fm/adchoices (https://megaphone.fm/adchoices)",
+            "publishedAt": "2026-12-11T03:50:36Z",
+            "videoId": "80i_s0ViNRk",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — Robert Hofmann",
+            "title": "MAXTON HALL Kritik Review (Serie 2024)",
+            "url": "https://www.youtube.com/watch?v=gihTx00Mw7U",
+            "extract": "Video review lead. Channel: Robert Hofmann. Published: 2024-05-30T15:00:41Z. Description: \"Maxton Hall - Die Welt zwischen uns\" Staffel 1 Kritik Review 2024 Amazon Prime Video | Abonnieren ➢ http://bit.ly/DVDKritik | (OT: Maxton Hall - Die Welt zwischen uns) Serienritik & Review 2024 ➝ Das Buch zur Serie: https://amzn.to/3VvSEaJ INFOS ZUM FILM Mit Harriet Herbig-Matten, Damian Hardung, Sonja Weißer Inhalt: Als Ruby an der Maxton Hall Privatschule unfreiwillig Zeugin eines brisanten Geheimnisses wird, muss sich der arrogante Millionärserbe James Beaufort wohl oder übel mit der schlagfertigen Stipendiatin auseinandersetzen: Er will Ruby unbedingt zum Schweigen bringen. Aus ihrem leidenschaftlichen Schlagabtausch entbrennt überraschend ein Funke. Die Serie nach dem Bestseller „Save Me“ von Mona Kasten. ➝ auf IMDb: https://www.imdb.com/title/tt27792190/ Titel: Maxton Hall - Die Welt zwischen uns Originaltitel: Maxton Hall - Die Welt zwischen uns Erscheinungsdatum: seit 09. Mai auf Amazon Prime Video Lauflänge: 6 Episoden zwischen 45 und 53 Minuten Altersfreigabe: FSK 12 Genre: Drama, Romanze Im Verleih von Amazon Prime Video ÜBER MICH Schaut doch auch mal hier vorbei: ➝ Unser Podcast: https://open.spotify.com/show/22pGOX5N9KjeJajq1aH7Nt ➝ Twitch: https://www.twitch.tv/ginaundroberthofmann ➝ Facebook: https://www.facebook.com/DVDKritik/ ➝ Twitter: https://twitter.com/DVDKritik ➝ Instagram: https://www.instagram.com/robert_hofmann/ ENDCARD Social Media Icons: https://de.freepik.com/vektoren/logo\" erstellt von myriammira Musik: Lift Motif von Kevin MacLeod ist unter der Lizenz \"Creative Commons Attribution\" (https://creativecommons.org/licenses/by/4.0/) lizenziert. Quelle: http://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100176 Künstler: http://incompetech.com/ ",
+            "publishedAt": "2024-05-30T15:00:41Z",
+            "videoId": "gihTx00Mw7U",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — Triangle Gallery",
+            "url": "https://www.youtube.com/watch?v=9BEalX-Js3M",
+            "extract": "Verified public, embeddable promotional trailer: Maxton Hall - The World Between Us (Season 1) |  Official Hindi Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 1,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 396,
+          "candidatesFound": 16,
+          "articlesFetched": 2,
+          "fetchDiagnostics": {
+            "attempted": 16,
+            "httpErrors": 0,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 2,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 4,
+            "resolutionFailed": 12,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": [
+              "screenrant.com",
+              "timesofindia.indiatimes.com"
+            ]
+          },
+          "independentReviewCount": 1,
+          "videoReviewLeads": 2,
+          "videoReviewLeadUrls": [
+            "https://www.youtube.com/watch?v=80i_s0ViNRk",
+            "https://www.youtube.com/watch?v=gihTx00Mw7U"
+          ],
+          "distinctReviewPublishers": [
+            "screenrant.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia",
+          "encyclopediaUnavailableReason": null,
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 702 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "9BEalX-Js3M",
+        "youtubeVideoTitle": "Maxton Hall - The World Between Us (Season 1) |  Official Hindi Trailer",
+        "youtubeChannel": "Triangle Gallery",
+        "homepage": "https://www.amazon.de/dp/B0CVYLJFD3",
+        "tagline": "At this school, class is everything.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "romance",
+          "millionaire",
+          "bookworm",
+          "drama"
+        ],
+        "watchProviders": {
+          "country": "DZ",
+          "link": "https://www.themoviedb.org/tv/250670-maxton-hall-die-welt-zwischen-uns/watch?locale=DZ",
+          "flatrate": [
+            "Amazon Prime Video"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 250670,
+          "imdb_id": "tt27792190",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 443586,
+          "tvrage_id": null,
+          "wikidata_id": "Q125566339",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2024-05-09",
+        "genres": [
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Damian Hardung",
+          "Harriet Herbig-Matten",
+          "Sonja Weißer",
+          "Fedja van Huêt"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "UFA Fiction"
+        ],
+        "networks": [
+          "Prime Video"
+        ],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": 3,
+        "episodes": 18,
+        "status": "Returning Series",
+        "originalLanguage": "de",
+        "productionCountries": [
+          "Germany"
+        ],
+        "rating": 8.265,
+        "ratingScale": 10,
+        "votes": 702,
+        "poster": "https://image.tmdb.org/t/p/w780/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.5/10"
+          }
+        ],
+        "omdbAwards": "3 wins & 5 nominations total",
+        "omdbBoxOffice": "",
+        "omdbRated": "TV-MA"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: limited-evidence article is not publishable; V3 requires a scored review or a verified pre-release preview"
+    },
+    "game:496652": {
+      "key": "game:496652",
+      "type": "game",
+      "id": "496652",
+      "title": "Manor Lords",
+      "item": {
+        "type": "game",
+        "id": "496652",
+        "name": "Manor Lords",
+        "date": "2024-04-26",
+        "popularity": 355,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-18T13:55:33.745Z",
+      "updatedAt": "2026-12-18T13:57:28.587Z",
+      "nextAttemptAt": "2026-12-18T14:57:28.587Z",
+      "evidence": {
+        "title": "Manor Lords",
+        "type": "game",
+        "collectedAt": "2026-12-18T13:55:36.845Z",
+        "sourceId": "game:496652",
+        "sourceName": "RAWG",
+        "sourceUrl": "https://rawg.io/games/manor-lords",
+        "overview": "An upcoming strategy game for PC that combines deep, organic and realistic city building with large scale, tactical battles. Hand crafted by a solo developer, it utilizes the power of Unreal Engine to give the RTS/Builder genre a fresh spin.",
+        "sources": [
+          {
+            "name": "RAWG",
+            "url": "https://rawg.io/games/manor-lords",
+            "extract": "An upcoming strategy game for PC that combines deep, organic and realistic city building with large scale, tactical battles. Hand crafted by a solo developer, it utilizes the power of Unreal Engine to give the RTS/Builder genre a fresh spin.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Manor_Lords",
+            "extract": "Manor Lords is a medieval city-builder and real-time tactics video game developed by Grzegorz \"Greg\" Styczeń from Slavic Magic and published by Hooded Horse. The game was released into early access on April 26, 2024, and was the most-wishlisted game on Steam prior to its release, with over two million wishlists. == Gameplay == Inspired by late 14th-century Franconia, Manor Lords is a city-building game which includes real-time tactical warfare. The game can also be considered a colony simulation. There are five different modes in Manor Lords, titled Rise to prosperity, Restoring the peace, On the edge, A duel and Fractured Realm. Rise to prosperity is a combat-free mode, while the other modes include a varying amount of combat and enemies. The game offers a degree of customizability; players are able to adjust in-game values such as starting position, maps, threats. Additionally, players can also edit their character, name, and coat of arms from a wide variety of provided options. Manor Lords is normally viewed from a birds-eye perspective but it includes a third-person camera mode that allows players to roam their streets. === City-building === According to the developer, the game aims...",
+            "receptionExtract": "==Reception== Reception to initial [[game demo|demos]], such as one showcased at the [[Xbox Game Studios|Xbox]] Partner Preview in late October 2023, was very positive, with praise directed especially at the game's complex nature. Matt Jarvis of ''[[Rock Paper Shotgun]]'' compared its various aspects to the established franchises of ''Total War'', ''[[Crusader Kings (video game)|Crusader Kings]]'', and ''[[Age of Empires]]'', calling it \"hugely ambitious\" and \"filled with potential\". The game has been noted for its relatively high degree of historical accuracy. {{cite web | url=https://www.polygon.com/24140347/manor-lords-early-access-impressions-pc | title=Is Manor Lords' authenticity a blessing or a curse? | website=[[Polygon (website)|Polygon]] | date=26 April 2024 | access-date=27 April 2024 | archive-date=27 April 2024 | archive-url=https://web.archive.org/web/20240427193921/https://www.polygon.com/24140347/manor-lords-early-access-impressions-pc | url-status=live }} However, Styczeń has stated in interviews that in some cases considerations of gameplay superseded concerns of historical exactness. {{Cite web|url=https://www.unrealengine.com/en-US/developer-interviews/solo-dev-makes-sophisticated-sim-manor-lords-using-unreal-engine|title=Solo dev makes sophisticated sim Manor Lords using Unreal Engine|access-date=27 April 2024|archive-date=2 May 2024|archive-url=https://archive.today/20240502103403/https://www.unrealengine.com/en-US/developer-interviews/solo-dev-makes-sophisticated-sim-manor-lords-using-unreal-engine|url-status=live}} Manor Lords has received criticism for its quickly consumable content and there being no proper objective in the game. Leana Hafer from ''[[IGN]]'' states that the game is unfinished – she points out the lack of endgame challenge and ways to test its RTS battles definitively. {{Cite web |last=Hafer |first=Leana |date=2024-04-24 |title=Manor Lords Early Access Review |url=https://www.ign.com/articles/manor-lords-review-early-access |access-date=2024-10-10 |website=[[IGN]] |language=en}} Robert Purchese from ''[[Eurogamer]]'' states that one of the biggest missing pieces for him is any kind of story, or stories coming from the people he's responsible for in the game. {{Cite news |date=2024-04-24 |title=Manor Lords early access review - beautiful foundations but missing important pieces |url=https://www.eurogamer.net/manor-lords-early-access-review-beautiful-foundations-but-missing-important-pieces |access-date=2024-10-10 |work=[[Eurogamer]] |language=en}} Aleksa Stojković says that the combat is the thing he likes doing the least in Manor Lords. {{Cite web |last=Stojković |first=Aleksa |date=2024-04-25 |title=Manor Lords Early Access Review - Strategy Game of The Year Candidate... In a Few Years |url=https://twinfinite.net/reviews/manor-lords-review/ |access-date=2024-10-10 |website=Twinfinite |language=en-US}} Mitch Gassner points out that with too many unfinished components, Manor Lords does not have the power to keep people playing for weeks. {{Cite web |last=Gassner |first=Mitch |title=Strategy Session: Manor Lords Early Access Review |url=https://www.mmorpg.com/reviews/strategy-session-manor-lords-early-access-review-2000131390 |website=MMORPG}} Ravi Sinha says that the policies should be expanded; suggests adding random events and the like to the game to reduce some of the boredom of long waits. {{Cite web |title=Manor Lords Early Access Review – Royal Treatment |url=https://gamingbolt.com/manor-lords-early-access-review-royal-treatment |access-date=2024-10-10 |website=GamingBolt |language=en-US}} ===Sales=== ''Manor Lords'' has been a commercial success, selling over one million copies during its launch weekend and surpassing three million sales by February 2025. {{Cite web |title=Manor Lords Has Sold Over 3 Million Units |url=https://gamingbolt.com/manor-lords-has-sold-over-3-million-units |access-date=2025-02-11 |website=GamingBolt |language=en-US}} ===Accolades=== {| class=\"wikitable plainrowheaders sortable\" width=\"auto\" ! scope=\"col\"| Year ! scope=\"col\"| Ceremony ! scope=\"col\"| Category ! scope=\"col\"| Result ! scope=\"col\" class=\"unsortable\"| {{Abbr|Ref.|References}} |- | style=\"text-align:center;\" rowspan=\"3\" | 2024 | [[Golden Joystick Awards]] | Best Early Access Game | {{Nominated}} | style=\"text-align:center;\" | {{Cite web |url=https://www.gamesradar.com/games/golden-joystick-awards-2024-shortlist-categories-revealed-vote-now/ |title=Astro Bot and Final Fantasy 7 Rebirth lead the shortlist for the Golden Joystick Awards 2024, nudging out Helldivers 2 and Balatro for the most nominations |date=2024-10-04 |website=[[GamesRadar+]] |last=West |first=Josh |archive-url=https://web.archive.org/web/20241004163943/https://www.gamesradar.com/games/golden-joystick-awards-2024-shortlist-categories-revealed-vote-now/ |archive-date=2024-10-04 |url-status=live}} |- | rowspan=\"2\" | [[The Game Awards 2024]] | Best Debut Indie Game | {{Nominated}} | rowspan=\"2\" style=\"text-align:center;\" | {{Cite web |title=Game Awards Nominations 2024: 'Astro Bot,' 'Final Fantasy VII Rebirth' Lead With 7 Nods Each |url=https://variety.com/2024/gaming/news/game-awards-nominations-list-2024-1236213137/ |last=Maas |first=Jennifer |date=2024-11-18 |website=[[Variety (magazine)|Variety]]}} |- | Best Sim/Strategy Game | {{Nominated}} |- | rowspan=\"2\" style=\"text-align:center;\" | 2025 | [[25th Game Developers Choice Awards]] | Best Debut | {{sho|Honorable mention}} | style=\"text-align:center;\" | {{Cite web |title=Game Developers Choice Awards 2025 Nominees Revealed |url=https://www.gamespot.com/gallery/game-developers-choice-awards-2025-nominees-revealed/2900-6173/ |last=Yang |first=George |date=2025-01-28 |url-status=live |archive-url=https://web.archive.org/web/20250128200304/https://www.gamespot.com/gallery/game-developers-choice-awards-2025-nominees-revealed/2900-6173/ |archive-date=2025-01-28 |website=[[GameSpot]]}} |- | 6th [[Pégases]] Awards | Best Foreign Independent Video Game | {{nom}} | style=\"text-align:center;\"| {{Cite web| first1 = Cécile| last1 = Darrivère| first2 = Graziella| last2 = Le Norcy| date = March 7, 2025| title = Pegasus 2025: discover the winners of the 6th César's-of-video-games ceremony | url = https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/272367-pegasus-2025-discover-the-winners-of-the-6th-cesar-du-jeu-video-ceremony| access-date = March 17, 2025| website = Sortir à Paris}} |}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Manor_Lords#Reception",
+            "extract": "==Reception== Reception to initial [[game demo|demos]], such as one showcased at the [[Xbox Game Studios|Xbox]] Partner Preview in late October 2023, was very positive, with praise directed especially at the game's complex nature. Matt Jarvis of ''[[Rock Paper Shotgun]]'' compared its various aspects to the established franchises of ''Total War'', ''[[Crusader Kings (video game)|Crusader Kings]]'', and ''[[Age of Empires]]'', calling it \"hugely ambitious\" and \"filled with potential\". The game has been noted for its relatively high degree of historical accuracy. {{cite web | url=https://www.polygon.com/24140347/manor-lords-early-access-impressions-pc | title=Is Manor Lords' authenticity a blessing or a curse? | website=[[Polygon (website)|Polygon]] | date=26 April 2024 | access-date=27 April 2024 | archive-date=27 April 2024 | archive-url=https://web.archive.org/web/20240427193921/https://www.polygon.com/24140347/manor-lords-early-access-impressions-pc | url-status=live }} However, Styczeń has stated in interviews that in some cases considerations of gameplay superseded concerns of historical exactness. {{Cite web|url=https://www.unrealengine.com/en-US/developer-interviews/solo-dev-makes-sophisticated-sim-manor-lords-using-unreal-engine|title=Solo dev makes sophisticated sim Manor Lords using Unreal Engine|access-date=27 April 2024|archive-date=2 May 2024|archive-url=https://archive.today/20240502103403/https://www.unrealengine.com/en-US/developer-interviews/solo-dev-makes-sophisticated-sim-manor-lords-using-unreal-engine|url-status=live}} Manor Lords has received criticism for its quickly consumable content and there being no proper objective in the game. Leana Hafer from ''[[IGN]]'' states that the game is unfinished – she points out the lack of endgame challenge and ways to test its RTS battles definitively. {{Cite web |last=Hafer |first=Leana |date=2024-04-24 |title=Manor Lords Early Access Review |url=https://www.ign.com/articles/manor-lords-review-early-access |access-date=2024-10-10 |website=[[IGN]] |language=en}} Robert Purchese from ''[[Eurogamer]]'' states that one of the biggest missing pieces for him is any kind of story, or stories coming from the people he's responsible for in the game. {{Cite news |date=2024-04-24 |title=Manor Lords early access review - beautiful foundations but missing important pieces |url=https://www.eurogamer.net/manor-lords-early-access-review-beautiful-foundations-but-missing-important-pieces |access-date=2024-10-10 |work=[[Eurogamer]] |language=en}} Aleksa Stojković says that the combat is the thing he likes doing the least in Manor Lords. {{Cite web |last=Stojković |first=Aleksa |date=2024-04-25 |title=Manor Lords Early Access Review - Strategy Game of The Year Candidate... In a Few Years |url=https://twinfinite.net/reviews/manor-lords-review/ |access-date=2024-10-10 |website=Twinfinite |language=en-US}} Mitch Gassner points out that with too many unfinished components, Manor Lords does not have the power to keep people playing for weeks. {{Cite web |last=Gassner |first=Mitch |title=Strategy Session: Manor Lords Early Access Review |url=https://www.mmorpg.com/reviews/strategy-session-manor-lords-early-access-review-2000131390 |website=MMORPG}} Ravi Sinha says that the policies should be expanded; suggests adding random events and the like to the game to reduce some of the boredom of long waits. {{Cite web |title=Manor Lords Early Access Review – Royal Treatment |url=https://gamingbolt.com/manor-lords-early-access-review-royal-treatment |access-date=2024-10-10 |website=GamingBolt |language=en-US}} ===Sales=== ''Manor Lords'' has been a commercial success, selling over one million copies during its launch weekend and surpassing three million sales by February 2025. {{Cite web |title=Manor Lords Has Sold Over 3 Million Units |url=https://gamingbolt.com/manor-lords-has-sold-over-3-million-units |access-date=2025-02-11 |website=GamingBolt |language=en-US}} ===Accolades=== {| class=\"wikitable plainrowheaders sortable\" width=\"auto\" ! scope=\"col\"| Year ! scope=\"col\"| Ceremony ! scope=\"col\"| Category ! scope=\"col\"| Result ! scope=\"col\" class=\"unsortable\"| {{Abbr|Ref.|References}} |- | style=\"text-align:center;\" rowspan=\"3\" | 2024 | [[Golden Joystick Awards]] | Best Early Access Game | {{Nominated}} | style=\"text-align:center;\" | {{Cite web |url=https://www.gamesradar.com/games/golden-joystick-awards-2024-shortlist-categories-revealed-vote-now/ |title=Astro Bot and Final Fantasy 7 Rebirth lead the shortlist for the Golden Joystick Awards 2024, nudging out Helldivers 2 and Balatro for the most nominations |date=2024-10-04 |website=[[GamesRadar+]] |last=West |first=Josh |archive-url=https://web.archive.org/web/20241004163943/https://www.gamesradar.com/games/golden-joystick-awards-2024-shortlist-categories-revealed-vote-now/ |archive-date=2024-10-04 |url-status=live}} |- | rowspan=\"2\" | [[The Game Awards 2024]] | Best Debut Indie Game | {{Nominated}} | rowspan=\"2\" style=\"text-align:center;\" | {{Cite web |title=Game Awards Nominations 2024: 'Astro Bot,' 'Final Fantasy VII Rebirth' Lead With 7 Nods Each |url=https://variety.com/2024/gaming/news/game-awards-nominations-list-2024-1236213137/ |last=Maas |first=Jennifer |date=2024-11-18 |website=[[Variety (magazine)|Variety]]}} |- | Best Sim/Strategy Game | {{Nominated}} |- | rowspan=\"2\" style=\"text-align:center;\" | 2025 | [[25th Game Developers Choice Awards]] | Best Debut | {{sho|Honorable mention}} | style=\"text-align:center;\" | {{Cite web |title=Game Developers Choice Awards 2025 Nominees Revealed |url=https://www.gamespot.com/gallery/game-developers-choice-awards-2025-nominees-revealed/2900-6173/ |last=Yang |first=George |date=2025-01-28 |url-status=live |archive-url=https://web.archive.org/web/20250128200304/https://www.gamespot.com/gallery/game-developers-choice-awards-2025-nominees-revealed/2900-6173/ |archive-date=2025-01-28 |website=[[GameSpot]]}} |- | 6th [[Pégases]] Awards | Best Foreign Independent Video Game | {{nom}} | style=\"text-align:center;\"| {{Cite web| first1 = Cécile| last1 = Darrivère| first2 = Graziella| last2 = Le Norcy| date = March 7, 2025| title = Pegasus 2025: discover the winners of the 6th César's-of-video-games ceremony | url = https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/272367-pegasus-2025-discover-the-winners-of-the-6th-cesar-du-jeu-video-ceremony| access-date = March 17, 2025| website = Sortir à Paris}} |}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — manorlords.com",
+            "url": "https://manorlords.com/",
+            "extract": "An upcoming strategy game for PC that combines deep, organic and&nbsp;realistic city building with large scale, tactical battles. Hand crafted by a solo developer , it utilizes the power of Unreal Engine to give the RTS/Builder genre a fresh spin. Manor Lords aims to provide a gridless, organic city-building experience with full freedom of placement and rotation , but utilizing snapping tools to make the planning more comfortable. The building mechanic is motivated by the growth of real medieval towns and villages, where major trade routes and landscape often influenced how the settlement shaped and developed. While the game is not set in a particular century, every building is inspired by historical references from XI-XV century Europe. Fields must be plowed by a team of oxen, iron bloomed in a bloomery, the sheep herded on the open pastures governed by the Lord of the Manor… This combined with an attention to detail is the key to immersing yourself fully in the medieval fiefdom you rule. The seasons pass, the weather changes , towns can rise and fall to war, disease or famine. It wouldn’t be a true medieval experience without armoured soldiers duking it out on the battlefield! Manor Lords aims to portray battles that feel real , with large scale unit formations, morale, flanking, fatigue , weather and equipment all coming into play. Position your troops wisely. Even a smaller force can beat a large one, if commanded well, Cavalry, fortifications, units on walls, gunpowder and siege engines (trebuchets!) are a work in progress and will certainly be present in the final game. Mocap goes well in pair with 3d scanning to make the art direction of the game more shifted towards realism and immersion . It especially helps to give the battles a more natural and authentic feel. Utilizing Quixel Megascans as well as hand-made photogrammetry has sped up the development greatly, but also increased the visual fidelity. Destruction simulations are pre-calculated in Houdini to allow the most detailed visuals , with possible use of real time cutting-edge Chaos Physics in the future. The pre-fractured structures are used for construction process as well.",
+            "kind": "official"
+          },
+          {
+            "name": "GamesRadar+",
+            "title": "The Long Dark creator apologizes to Manor Lords team after criticism of the hit city builder's early access cadence draws comparisons with his cult survival game - GamesRadar+",
+            "url": "https://www.gamesradar.com/games/city-builder/the-long-dark-creator-apologizes-to-manor-lords-team-after-criticism-of-the-hit-city-builders-early-access-cadence-draws-comparisons-with-his-cult-survival-game/",
+            "extract": "The creator of cult survival game The Long Dark has apologized to the team behind smash-hit city builder Manor Lords after criticizing its update cadence. Last week, Hinterland CEO and The Long Dark director and writer Raphael van Lierop hit out at Manor Lords, prompting a response from its publisher's CEO, Tim Bender. At the time, van Lierop argued that \"Manor Lords is a pretty interesting case-study in the pitfalls of Early Access development,\" due to its relatively slow update cadence thanks to its very small development team. In response, Bender stated that \"not every game\" should be a live service-style conveyor belt of updates . \"Manor Lords just sold 250,000 copies in the last month — after selling over two million copies in its first three weeks — and has a Very Positive review rating of 88% with a median playtime of eight hours 48 minutes per player (very long for any game, especially a recently released one),\" Bender argued. \"Players are happy, the developer is happy, and we as publisher are thrilled beyond belief.\" Since Bender's comments, van Lierop has edited his original LinkedIn post to apologize for his comments. An updated version reads that \"I should have found a better way to frame my original feedback, without referencing a specific game.\" The Long Dark director apologizes to Hooded Horse as well as Manor Lords developer Greg Styczeń \"for any negativity\" his original message may have spawned. He goes on to \"reassure everyone reading this that I am firmly pro-developer and anti-crunch,\" and asks that any negative feedback towards him is not inadvertently directed toward his colleagues at Hinterland. Some of the criticism van Lierop faced has stemmed from The Long Dark's own particularly sedate journey through development. Despite gaining a large following, The Long Dark spent three years in early access before its full release in 2017, but since then it's been making very slow progress through its story mode. The first episode of its narrative was due to release in 2014, but ended up arriving with the full launch. Seven years after that, fans are still waiting for the fifth episode of that story, which is due to arrive later this year. Manor Lords is still \"moving forward,\" even as the city builder's creator takes a well-deserved minibreak amid its Unreal Engine 5 move . I'm GamesRadar's Managing Editor for news, shaping the news strategy across the team. I started my journalistic career while getting my degree in English Literature at the University of Warwick, where I also worked as Games Editor on the student newspaper, The Boar. Since then, I've run the news sections at PCGamesN and Kotaku UK, and also regularly contributed to PC Gamer. As you might be able to tell, PC is my platform of choice, so you can regularly find me playing League of Legends or Steam's latest indie hit.",
+            "publishedAt": "Wed, 10 Jul 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News — gamesradar.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Rock Paper Shotgun",
+            "title": "Long Dark dev criticises Manor Lords for lack of updates, Hooded Horse CEO replies that not every game needs to be \"some live-service boom or bust\" - Rock Paper Shotgun",
+            "url": "https://www.rockpapershotgun.com/long-dark-dev-criticises-manor-lords-for-lack-of-updates-hooded-horse-ceo-replies-that-not-every-game-needs-to-be-some-live-service-boom-or-bust",
+            "extract": "The publishers of recent city builder sensation Manor Lords and elder survival sim juggernaut The Long Dark are having a mostly gentlepersonly skirmish about how many significant updates a game should have in early access, and the potential consequences in terms of both developer overwork and players losing interest. Yesterday, Hinterlands CEO Raphael van Lierop published a LinkedIn post describing Manor Lords as &ldquo;a pretty interesting case-study in the pitfalls of Early Access development when a game with a small team (and heavily marketed as such) hits the reality of a hungry audience&rdquo;. Much like RPS&rsquo;s in-house bourgeois serf-botherer Nic Reuben, Van Lierop is keen on Manor Lords, describing it as &ldquo;of very high quality&rdquo;, but has a bone to pick with the shortage of major additions since release. &ldquo;It launched with a pretty strong base game but without much content,&rdquo; van Lierop writes. &ldquo;A heavily systems-centric game needs either a range of maps, game modes, or some amount of proc-gen dynamism to keep it fresh. &ldquo;Manor Lords has none of those things. So once you played 5-10 rounds of the game, there's nothing more to do. The fixed maps and resourcing simplicity mean there are not many different permutations of the early game because the starting conditions are almost always the same. This is not great for an RTS/city-builder.&rdquo; Van Lierop claims that Manor Lords developers Slavic Magic are unable to meet the need for expansion because the studio is essentially one person, Grzegorz Stycze&nacute; (he&rsquo;s had some help with the sheepgut-based soundtrack ), but feels nonetheless that Hooded Horse should have worked with Stycze&nacute; to roll out some juicy changes closer to launch. &ldquo;As a result of the lack of updates, the CCUs [concurrent users worldwide] have plummeted since launch (which isn't that unusual - it's the current trend for a lot of Early Access titles that blow up these days),&rdquo; he writes. &ldquo;But given the huge number of wishlists and hype around it leading up to launch, this is something the developer and publisher should have been better prepared for, IMO.&rdquo; &ldquo;Early Access is a marathon, and when you launch you need to have your next major content expansion pretty much in the queue,&rdquo; the post continues. &ldquo;The game has been out for 2.5 months and there have been three fairly small patches with no new features or content. &ldquo;As such, I've put the game aside and don't expect to look at it again for another 6 months, at which point I'll probably be focused on playing something else. It's really hard to get people's attention back once you've lost it.&rdquo; Van Lierop concludes with the advice that early access game developers plan &ldquo;2-3 major updates with new content and features (in addition to whatever hotfixes you need to roll out)&rdquo; within three months of release. That&rsquo;s not how Tim Bender, CEO of Manor Lords publisher Hooded Horse, sees the situation. He describes van Lierop&rsquo;s post as &ldquo;exactly the kind of distorted endless growth/burden of expectations/line must go up perspective that causes so much trouble in the games industry&rdquo;. He&rsquo;s also unconcerned by Manor Lords falling behind its initial vast popularity , poking fun at &ldquo;the apparently dark reality that some people, after enjoying their purchase of a premium, single-player title, might decide to go on and play another game (The horror! The horror!).&rdquo; Bender says that he has cautioned Stycze&nacute; not to pay attention to comments about players drifting away from Manor Lords. &ldquo;Before the release, I had a chat with Manor Lords&rsquo; dev. I told him that after release, he was going to hear from all sorts of commenters talking about missed opportunities because he failed to grow as fast as they wanted, and judging the game a failure by some kind of expectation they formed. &ldquo;I told him to ignore all that &mdash; to focus on his core vision for the game, and to keep in mind that the Early Access road is long and that he should not feel any sense of pressure from the expectations of others &mdash; for both his own health and stress levels over the coming years and for preserving the state of calm and peaceful mind that supports his creative vision. &ldquo;If this industry is to find a more sustainable path forward, we need to move away from takes like [van Lierop&rsquo;s post],&rdquo; Bender concludes. &ldquo;Success should not create an ever raising bar of new growth expectations. Not every game should be aimed at becoming some live-service boom or bust. And a release should not begin an ever-accelerating treadmill on which devs are forced to run until their mental or physical health breaks down.&rdquo; Missing from the discussion is a sense of how much cash Slavic Magic and Hooded Horse need right now to sustain on-going Manor Lords development. I think Bender is in the right of things, but in van Lierop&rsquo;s defence, he&rsquo;s calling for a specific rate of new expansions to keep players coming back, not crunching for \"endless\" growth. Hinterland themselves aren&rsquo;t big on overwork in the name of fattening the roadmap &ndash; The Long Dark&rsquo;s opening screen includes the words \"made without crunch by people who care about their players at a studio that cares about its people\". We spoke to Bender ourselves earlier in the year about how Manor Lords will change during early access . He described Stycze&nacute;&rsquo;s approach as &ldquo;collaborative&rdquo; and &ldquo;community-engaged&rdquo;. If you&rsquo;re fond of the game and struggling for things to do within it, maybe take a leaf from the Reubensday Tome and stalk the livestock .",
+            "publishedAt": "Mon, 08 Jul 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News — rockpapershotgun.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "GamingBolt",
+            "title": "Manor Lords Early Access Review – Royal Treatment - GamingBolt",
+            "url": "https://gamingbolt.com/manor-lords-early-access-review-royal-treatment",
+            "extract": "B etween seven years of development and three million wishlists, Manor Lords by Slavic Magic has its fair share of expectations. Your mileage may vary, as it caters more to the quaint city-builder – it’s evenly paced, at times feeling a bit slow, but also meditative and deceptively challenging. Even with some rough corners, seemingly unwinnable situations and the potential to go more in-depth, the early access release draws you in, making you care about your village throughout its three unique scenarios. \"Your village will slowly expand and attract other villagers, requiring more housing, a proper marketplace to distribute different types of food and necessities, clothing and even amusement.\" Though set during the 14th century and even sports some real-world locations, Manor Lords doesn’t conform to any period of history or dive too deep into historical conflicts. Dirt and a single camp of settlers is your inheritance; that customized coat of arms represents no standing army (forget the non-existent coffers and treasury). Upon this humble rock, you must build your settlement, construct housing for your people, and secure food and fuel supplies. Other lords tend to their business, and you can either engage in trade, declare war or ignore them completely. Manor Lords eases you into the role of would-be ruler pretty decently, explaining the benefits of connecting roads and cattle (like how they assist in faster transport of materials and construction) or how to set up gathering, hunting and storage facilities. I could have used a better explanation for growing crops – leaving the soil fallow and restoring some of its fertility made sense, but waiting several months and not seeing a shred of wheat harvested didn’t. Your village will slowly expand and attract other villagers, requiring more housing, a proper marketplace to distribute different types of food and necessities, clothing and even amusement. More nuanced options also become available, like adding backyard facilities to specific houses, enabling a surplus of eggs or hides. However, simply constructing houses left and right isn’t the best solution if there aren’t enough supplies. Pushing your gatherers and hunters may also seem like the best solution, but so is being careful to not overload the storage, since excess resources can become spoiled from rain and other environmental conditions or cause animals to migrate, thus wiping out a stable source of food. Then again, worrying about the variety of foods available is also important to fulfill your citizens’ needs (which trade can mitigate to an extent). Approval is surprisingly lenient initially, though not catering to the people means you can’t upgrade their housing and thus receive passive income. It’s much easier than it seems to railroad yourself, stagnating the growth of the village and any available forces. Occupying another territory to avail its resources is easier said than done since you need to build up influence, which feels a little too high at present, or utilize the King’s Favor. Choosing your starting region isn’t much of a hassle since they each have the same resources, but you can’t select the position of your starting camp. It could be near essential food sources or not, which became annoying when the animals migrated and I suddenly needed to gather berries from across the map. \"Progress can seem slow at times, but it affords more opportunities to appreciate the little things. The mild hustle and bustle as your villagers go about their daily activities and the lilting soundtrack bring the medieval village to life.\" Progress can seem slow at times, but it affords more opportunities to appreciate the little things. The mild hustle and bustle as your villagers go about their daily activities and the lilting soundtrack bring the medieval village to life. An experimental third-person camera further increases immersion, allowing you to roam among the citizenry on the ground level. Despite being a work-in-progress, it works surprisingly well (outside of that one building being a black void), offering a new perspective as you watch villagers clean clothes, drop off supplies in the marketplace, and so on. Unfortunately, keeping closer tabs on them from a bird’s eye is slightly more challenging. While hitting Tab showcases which buildings have people in them, so you know if facilities like the forge or mining pits are currently running, no list showcases what everyone is doing at a single glance. Since you need to unassign citizens from tasks to aid in construction or even have them tackle different jobs to curry up materials for trading, there’s some furtive clicking involved. A singular list to assign and unassign individuals would be an excellent quality-of-life feature. Tracking the progress of resources gained and lost with some graphs would also be helpful. As your village grows, you can invest in different developments, unlocking benefits that make ploughing fields faster or provide passive incomes of bread and firewood. You can also enact policies for some double-edged benefits, but Policies are underdeveloped right now, so it should be interesting to see what other options emerge during early access. As for combat, it’s a spectacle, as you deploy your troops and can either have them engage the enemy full force, bait them in or stand their ground. It’s easy to manage, and there was at least one opportunity where a unit kept some raiders distracted while another picked their flank apart. Of course, there’s not much to do against sheer numbers, and it felt somewhat unfair to see a raiding party roughly three times the size of my army beeline from across the map to destroy it. Since the villagers constitute your standing army, losing even a few can be rough; having them wiped out so decisively means a quick restart and pondering what I could have done differently (like having the means to bring on Mercenaries earlier). \"As for combat, it’s a spectacle, as you deploy your troops and can either have them engage the enemy full force, bait them in or stand their ground.\" \"Whether or not it caters to others’ expectations and offers this sweeping medieval playground or a peaceful city-builder that makes you ponder each decision carefully, Manor Lords is an all-around solid title.\" Don’t get me wrong – I like that aspect of citizens turning warriors since it makes the people feel much more important rather than just passive resource income. It’s just that the negatives – like potentially losing my workforce – far outweigh the positives, namely some influence and bandits’ corpses. There are other areas where Manor Lords could stand to improve, like adding random events and occurrences to assuage some of the boredom between long waits. While there’s still a lot to be done, be it in terms of promised features, inherent systems or overall polish, Slavic Magic has something special. It runs great, and I experienced very few technical issues like the camera occasionally slingshotting to a different part of the map or some placeholder text. For what early access has to offer, it’s worth trying, especially with its different scenario objectives, ranging from peaceful to outright domination and difficulty sliders to customize your experience. Whether or not it caters to others’ expectations and offers this sweeping medieval playground or a peaceful city-builder that makes you ponder each decision carefully, Manor Lords is an all-around solid title. Albeit one that needs more time to grow, yet equipped with its own charm and engaging gameplay loop right out of the gate. Strong attention to detail and visual fidelity with excellent performance, even on lower-end system. Slower pace allows for methodical decision-making. The concept of your villagers turning into the defending army is cool. Easy to manage and visually impressive combat. Several ways to railroad yourself and face defeat. Villagers as soldiers can be a double-edged sword when they die, affecting production. Developments and policies require further expansion. World map can feel a bit lackluster in terms of happenings. It's been quite a year for gaming on Sony's current-gen consoles, and we're shining a spotlight on our persona... The massive rise in employee headcount comes down to the fact that CD Projekt RED is working on three games si...",
+            "publishedAt": "Mon, 29 Apr 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News — gamingbolt.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Eurogamer.net",
+            "title": "Manor Lords early access review - beautiful foundations but missing important pieces - Eurogamer.net",
+            "url": "https://www.eurogamer.net/manor-lords-early-access-review-beautiful-foundations-but-missing-important-pieces",
+            "extract": "Yesterday, in between bouts of Manor Lords , I popped down the road to do some food shopping, and bought bread, milk, vegetables, and some other things, then walked home. It took me about 30 minutes all in all, and the whole time I never questioned whether there'd actually be food in the shop when I got there. I didn't think about whether they'd had a good enough harvest to keep their stores full during the winter. I just popped in and popped out, squeezing a fundamental part of my daily subsistence into a lunch break. How much we now take for granted. Manor Lords has made me think about this because it's a game that pulls just getting by sharply into focus. It's a settlement-building game about the daily toil of living off the land and slowly, gradually, bending it to your will. It's a game about establishing something from nothing, and living in small villages alongside, and very much in view of, the other families who reside there. It's a game about crop rotation and people coming together for harvest time, to feed each other, or to help clothe each other - and eventually, to arm and protect each other. Manor Lords is a window into what life was like in the mediaeval era. It's also, famously, a game made by only one person over seven years, not that it feels like a solo effort in any way to play. Usually, there's an air of jankiness to solo projects like this, but that's not the case here. Manor Lords, in so many ways, is a remarkable achievement. Visually, it's a pastoral idyll of mist collecting on rolling hills in the morning as birds pass by, or sun throwing long shadows across the meadows by evening. It's the forests turning your horizon from green into shades of orange as the autumn comes, and then white as the snow carpets it all. Then in your village, there's the intricate beauty of seeing your people at work, tending the fields or working the market stalls. Some walk with oxen as they pull logs needed for construction, while the workers bark things like, \"Need to house this timber to the gable!\" In your ear, choral music and sweeping pastoral scores play out, reminding me more than once of composer Ralph Vaughan Williams' work, which is a very good thing. In the way it plays, there's beauty too. Simply placing a road and watching it dynamically curve around obstacles is a pleasure, as is watching a building you've placed being constructed. There's a confidence here I did not expect. Note, however, that it's not finished yet. This is an Early Access release, and that's an important thing for anyone tempted to dive in to understand. Not only do things still need work in the game, there's a great deal still to implement. The final third of the game - or maybe even the second half of the game - isn't there yet, so after a dozen or so hours, you'll probably run out of things to do, or you'll lose your sense of purpose. But I'll come back to those points in a moment. The game begins with you taking control of settlers living in tents and building a village from there, and it plays out on a very small scale. You control a few families who will need to collectively share the basic duties of day-to-day survival, of gathering food, chopping down trees for construction and firewood, and building homes. What you can do depends on the buildings you have, and how quickly you do those things depends on if you have people working specifically in those buildings. But if you put people to work in the buildings - I call them buildings, but they're little more than shacks - then they're not available to help with construction, and considering you have roughly one available worker per family (I think), you'll soon find you have more jobs than you have available pairs of hands. How to juggle labour, then, is a constant puzzle. I find I move people around according to seasonal need - in the autumn, I need more help farming; in the summer, more help fruit picking; in the winter, more help with firewood, and so on - and I like the natural rhythm that comes from this. It's the rhythm of the land, and it's slow and pleasing, and I know it sounds overly romantic but there's a sense of being out in the elements with the villagers too, and feeling the cold and rain and sun - feeling their lives. Having said that, it can also be a faff moving people around, especially when your settlement grows and you have more people to track and juggle. Manor Lords could do with some high-level menus showing, at a glance, what people are doing and where. Unlike other settlement building games, though, growth won't come quickly here - in fact, growth hardly happens much at all. Even a dozen hours in, my village is still very much a village, with 55 homes and 166 families - that's the scope the game plays out at. The pace the game plays out at, meanwhile, is 'walking pace'. Everything takes a significant amount of time, as if to reinforce how much time it actually took when people lived like this (there was no popping to the shops on a lunch break then). Whatever you construct needs to be built, and building involves people - as I mentioned - collecting the materials and then transporting them to the building site, then using them to build, which all plays out in detail and takes time. Progress, therefore, comes slowly, which I like - too many games speed past these idyllic early phases, whereas this game revels in them. However, when things aren't running smoothly, a purposefully slow pace of life can be exacerbated to annoying levels. Sometimes, you'll hit inexplicable bumps in the games and get storage errors despite having adequate storage available, for example, and villagers won't do the jobs you want them to despite all available conditions apparently being met. You can raise construction priorities, directing the flow of labour somewhat, but there's still an element of villagers behaving however they please, and of you not quite having control over them. And in a game that takes its time, any further hold-ups can feel excruciating. Bit by bit, you'll make headway, and with more homes will come more families to fill them, in turn providing more workers for your village, though also more mouths to feed - hunger and heating never fade entirely into the background. But as you solidify some basic survival processes, you'll afford yourself time to look up and around and begin thinking about other vital functions such as trading, and importing the things you cannot produce, and exporting the things you have an abundance of. But again, trading takes time. To enable the trading of an item, you have to pay to open an available route, and then someone has to physically walk that route with the respective goods. Trading, though, is crucial for earning one of the game's two types of currency - a kind of wealth relative to the goods you produce. It's this you'll use to pay for almost everything in the game - upgrades, most importantly - but it's a slow process acquiring it. It's an interesting idea because, like other things in the game, it speaks to a sort of trading we no longer use in the world. But it's confusing when used alongside a second currency system (and with little explanation), and the way things are priced seems exorbitantly high. I've no idea why simply unlocking some trade routes needs to cost as much as it does, because it can hold you back from shifting a surplus of goods and earning vital income you need to, say, feed your population. And the upshot is that it takes yet more time to save up for and be able to access. When you finally do have enough income, you can begin to explore upgrades. To begin with you can do things like create vegetable farms or chicken/goat farms at the back of houses with enough space, but when you upgrade buildings, you can pursue more specialised industries, like brewing or blacksmithing or tailoring, which in turn make use of a broader variety of gathered and refined goods, and then can be traded - if not used by you - for a very high price. I had no idea that homes once had workshops like these attached, so I find it a fascinating historical detail in the game. Indeed, workshops are the only way you can do some of these things. Maybe more importantly, upgrading individual buildings counts towards your progress upgrading the settlement level of your village, which in turn unlocks progress on a development tree and the vital new technologies that come with it, like a heavy plough for my farm, which speeds up my farming greatly. These are individually powerful developments, but the points to unlock them are so scarce it means you'll miss out on many of them, and it doesn't feel great from a gameplay perspective to see buildings with possible developments you can't get to. It doesn't feel great to be reminded of what you can't do. I mentioned blacksmithing there - the game does have weaponry, and the game does have combat. It's a significant side of the game that moves Manor Lords away from being a settlement building game only, and towards an experience like Total War. I say \"towards\" because it's nowhere near that in depth, but there are similarities there. However, combat in the game is not particularly well represented in the game yet, partly because it's not fully implemented. You can fight, but a lot of the systems related to it, that give it depth and a sense of progression, are not there. You recruit an army two ways. You can raise from your population militia to fight for you, providing you have enough people to recruit from and enough equipment to fit them out with - swords and shields, spears and shields, polearms, bows, etc. There are varying types of units. But again, because populations grow slowly and because weapons are complex things to make, raising your own militia will be out of your reach for a while. The other way to raise an army is by hiring mercenaries, though you won't have the kind of currency - the coin kind, the second kind - until you build a manor and tax your population, s",
+            "publishedAt": "Wed, 24 Apr 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "TheGamer",
+            "title": "Manor Lords Early Access Review - The Road Ahead Is Bright - TheGamer",
+            "url": "https://www.thegamer.com/manor-lords-early-access-review/",
+            "extract": "After my 20th hour of playing Manor Lords, three save files deep, I googled the medieval layout of my hometown, a market town in Kent, UK, and tried to recreate it. No citybuilder I’ve ever played - and I’ve played dozens at this point - has ever made me pore over real-life maps. It’s a testament to the attention to detail that developer Greg Styczeń, also known as Slavic Magic, has put into this game—it’s an attention to detail that demands reciprocation on your behalf. Manor Lords isn’t finished yet. I can’t give the game a proper score, and it’d be unfair to do so anyway. But you should still buy it. Not only will you be getting your hands on a beautiful medieval city-builder, complete with robust real-time battles, you’ll also be supporting a developer, and more recently, a publisher, which have shown complete transparency ahead of their launch—about player expectations, about price point, and about the future of the game. It began with Styczeń tempering player expectations ahead of the early access launch in a Steam post that stated Manor Lords is not a Total War-killer , and you shouldn’t view it as such. It’s a city management game at heart, and as the most-liked comment in the Steam thread states, “Don’t worry, that’s what we all wanted anyway.” This was followed up by another post. Manor Lords will not have a roadmap. Styczeń has been very transparent about the development progress so far, so we’re not expecting radio silence, but there’ll be no set updates or anything like that. It will be ready when it’s ready. Lastly, publisher Hooded Horse posted a Discord announcement about the price point for the game, stating that they haven’t released it yet because of Steam’s regional pricing—but they ended on an excellent note that all publishers should listen to. “Now the most important thing I’d like to stress: I don't think people should be worried about price. As a publisher, Hooded Horse has never done AAA pricing on a game. We have no current plans to do so, no matter how popular a game is. And for Early Access release we’ve always previously done launch discounts in the range of 10-25% that last for the first couple of weeks. We're not trying to squeeze every last dollar out of people, we won't be putting up 5 editions with a spreadsheet needed to understand them or locking up content into Day 1 DLC or any of that crap. There's going to be a fair price there at launch with a fair discount.” I’ve watched the development of Manor Lords eagerly since 2020, when it was first announced. Styczeń is a regular Tweeter (X’er?), and over the past four years has shared concept art, game design quandaries, and sneak peeks behind the curtain as Manor Lords slowly took shape. After finally playing the game, all those sneak peeks and design questions won’t stop with the early access launch. Manor Lords is nowhere near finished. However, unlike other early access titles, this doesn’t fill me with dread. It makes me immeasurably excited. By this point I’m sure you’ve watched dozens of hours of Manor Lords content on YouTube. Handing over the keys to content creators early on is always a risky move, but it has paid off massively for Slavic Magic and Hooded Horse. People love this game. Manor Lords has now hit 3 million total wishlists, smashing its previous record of 2 million within the space of a couple of weeks. If the game goes on to sell even a third of that wishlist number, Manor Lords will be a massive success. What that means for the future of the game is still uncertain, but the early access version acts as its own roadmap in many ways—a lot of the tech tree is missing, so too are policies, the taxation building attached to your Manor is defunct, and shrines currently serve no purpose other than as a neat little cosmetic for your town square. Manor Lords ripples with potential. As my town expanded past the 1,000 citizens mark (another 15 hours of gameplay), I couldn’t help but let my mind wander to the things missing in the game—more farm animals, rivers and trade, town walls, merchants and workshops, dedicated market buildings, the list goes on and on. The developer and publisher have been excellent so far, and the game is already a roaring success with content creators, but what exactly is it that makes Manor Lords so great? Firstly, the game looks outstanding and the performance at even 500-600 citizens in your town is excellent. The game does start to slow down and deal with some pathfinding issues when your town gets very large, but Manor Lords isn’t necessarily about building the biggest town. Manor Lords is about slowing down, just a little. It asks you to position yourself as a duke or baron or local ruler of a small, burgeoning market town. Progress should be slow. Families move in at a predetermined rate, so it doesn’t matter how many houses you build, only so many people will turn up month-by-month. Resources are distributed between regions, and to grow a very large town you’ll need to spread out. Go and establish a farming village over there, or use this region to generate copious amounts of iron to fuel your militia. Once you’ve got the population, you can raise quite a sizable army—they’re not on the scale of Total War, but they’re close to Mount And Blade: Bannerlord. What’s striking is that beside your personal retinue of heavily armoured troops and any mercenaries you bring in, your milita is composed of your current villagers. If they die, your town will have no one left to pull its wagons or tend its fields. War is brutal in this game, as it should be. Zoning new buildings is a pleasure in Manor Lords - significantly better than Cities Skylines 2, somehow - and watching your citizens drag the logs over, build the foundations, and set up the support beams, is completely immersive. You can wander around your town in third-person, your great red cloak billowing behind you, and exploring the streets at a walking pace brings the whole package together. “I built this,” you think.",
+            "publishedAt": "Wed, 24 Apr 2024 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — XBOX",
+            "url": "https://www.youtube.com/watch?v=hhk4HAxLhq8",
+            "extract": "Verified public, embeddable promotional trailer: Manor Lords - Launch Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 5,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 31,
+          "feedItems": 971,
+          "candidatesFound": 17,
+          "articlesFetched": 8,
+          "fetchDiagnostics": {
+            "attempted": 17,
+            "httpErrors": 2,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 2,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 10,
+            "resolutionFailed": 5,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": [
+              "gamesradar.com",
+              "rockpapershotgun.com",
+              "gamingbolt.com",
+              "thegamer.com",
+              "eurogamer.net",
+              "pt.ign.com",
+              "es.ign.com"
+            ]
+          },
+          "independentReviewCount": 5,
+          "videoReviewLeads": 0,
+          "videoReviewLeadUrls": [],
+          "distinctReviewPublishers": [
+            "gamesradar.com",
+            "rockpapershotgun.com",
+            "gamingbolt.com",
+            "eurogamer.net",
+            "thegamer.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "RAWG",
+          "encyclopediaSource": "Wikipedia",
+          "encyclopediaUnavailableReason": null,
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
+        "youtubeVideoId": "hhk4HAxLhq8",
+        "youtubeVideoTitle": "Manor Lords - Launch Trailer",
+        "youtubeChannel": "XBOX",
+        "homepage": "https://manorlords.com",
+        "releaseDate": "2024-04-26",
+        "genres": [
+          "Strategy",
+          "Simulation",
+          "Indie"
+        ],
+        "platforms": [
+          "PC"
+        ],
+        "developers": [
+          "Slavic Magic"
+        ],
+        "publishers": [
+          "Hooded Horse",
+          "Slavic Magic"
+        ],
+        "tags": [
+          "Singleplayer",
+          "Steam Achievements",
+          "Steam Cloud",
+          "Open World",
+          "Sandbox",
+          "Survival",
+          "Early Access",
+          "Moddable",
+          "Replay Value",
+          "Realistic",
+          "Historical",
+          "Medieval"
+        ],
+        "metacritic": null,
+        "esrbRating": "",
+        "playtime": 5,
+        "rating": 4.02,
+        "ratingScale": 5,
+        "votes": 43,
+        "poster": "https://media.rawg.io/media/screenshots/885/8853972ba3d2baa7270cda2fed3ddc06.jpg"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -17930,8 +18352,8 @@
     },
     "2026-12-18": {
       "articles": 0,
-      "requests": 12,
-      "tokens": 24790
+      "requests": 16,
+      "tokens": 30387
     }
   },
   "history": [],
