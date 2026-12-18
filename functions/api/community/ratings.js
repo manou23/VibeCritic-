@@ -1,4 +1,4 @@
-import { json, readJson, cleanText, validSlug, getUser, requireSameOrigin, randomToken, audit, rateLimit } from './_shared.js';
+import { json, readJson, cleanText, validSlug, getUser, requireSameOrigin, randomToken, audit, rateLimit } from '../../../src/lib/community.js';
 const TYPES = new Set(['game','movie','series']);
 export async function onRequestGet({ request, env }) {
   const slug = new URL(request.url).searchParams.get('slug') || '';
