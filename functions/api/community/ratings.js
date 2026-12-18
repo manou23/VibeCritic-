@@ -1,4 +1,4 @@
-import { json, readJson, cleanText, validSlug, getUser, requireSameOrigin, randomToken, audit } from './_shared.js';
+import { json, readJson, cleanText, validSlug, getUser, requireSameOrigin, randomToken, audit, rateLimit } from './_shared.js';
 const TYPES = new Set(['game','movie','series']);
 export async function onRequestGet({ request, env }) {
   const slug = new URL(request.url).searchParams.get('slug') || '';
@@ -11,6 +11,7 @@ export async function onRequestGet({ request, env }) {
 export async function onRequestPost({ request, env }) {
   const denied = requireSameOrigin(request); if (denied) return denied;
   const user = await getUser(request, env); if (!user) return json({ error: 'سجّل الدخول لتقييم هذا العمل.' }, 401);
+  if (!await rateLimit(env, 'rating:' + user.id, 20, 60)) return json({ error: 'وصلت إلى حد التقييمات المؤقت. حاول لاحقاً.' }, 429);
   const data = await readJson(request); if (!data) return json({ error: 'بيانات غير صالحة.' }, 400);
   const slug = cleanText(data.slug, 180), type = cleanText(data.type, 10), score = Number(data.score);
   if (!validSlug(slug) || !TYPES.has(type) || !Number.isInteger(score) || score < 1 || score > 10) return json({ error: 'اختر تقييماً من 1 إلى 10.' }, 400);
