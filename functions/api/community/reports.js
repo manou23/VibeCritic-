@@ -1,7 +1,8 @@
-import { json, readJson, cleanText, getUser, requireSameOrigin, randomToken, audit } from './_shared.js';
+import { json, readJson, cleanText, getUser, requireSameOrigin, randomToken, audit, rateLimit } from './_shared.js';
 export async function onRequestPost({ request, env }) {
   const denied = requireSameOrigin(request); if (denied) return denied;
   const user = await getUser(request, env); if (!user) return json({ error: 'سجّل الدخول للإبلاغ.' }, 401);
+  if (!await rateLimit(env, 'report:' + user.id, 10, 60)) return json({ error: 'وصلت إلى حد البلاغات المؤقت. حاول لاحقاً.' }, 429);
   const data = await readJson(request); if (!data) return json({ error: 'بيانات غير صالحة.' }, 400);
   const commentId = cleanText(data.commentId, 64), reason = cleanText(data.reason, 24), details = cleanText(data.details, 500);
   if (!['spam','abuse','spoiler','misinformation','other'].includes(reason) || !commentId) return json({ error: 'سبب الإبلاغ غير صالح.' }, 400);
