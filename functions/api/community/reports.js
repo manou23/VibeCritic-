@@ -1,4 +1,4 @@
-import { json, readJson, cleanText, getUser, requireSameOrigin, randomToken, audit, rateLimit } from './_shared.js';
+import { json, readJson, cleanText, getUser, requireSameOrigin, randomToken, audit, rateLimit } from '../../../src/lib/community.js';
 export async function onRequestPost({ request, env }) {
   const denied = requireSameOrigin(request); if (denied) return denied;
   const user = await getUser(request, env); if (!user) return json({ error: 'سجّل الدخول للإبلاغ.' }, 401);
