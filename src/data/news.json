@@ -1,24 +1,365 @@
 [
   {
-    "id": "https://deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184/",
-    "title": "Kevin Connolly Leads Horror Film ‘Break’",
-    "url": "https://deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184/",
-    "publishedAt": "2026-12-18T11:58:02.000Z",
-    "summary": "The film is produced by Randall Emmett for Convergence Entertainment.",
-    "image": "https://deadline.com/wp-content/uploads/2026/12/Copy-of-DSC05718.jpeg",
+    "id": "https://www.hollywoodreporter.com/movies/movie-news/peter-hoffman-dead-carolco-seven-arts-financier-1236780388/",
+    "title": "Peter Hoffman, Movie Financier and Carolco Films President, Dies at 77",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/peter-hoffman-dead-carolco-seven-arts-financier-1236780388/",
+    "publishedAt": "2026-12-18T21:37:44.000Z",
+    "summary": "He also did work for Dolly Parton, helped fund pictures for Cannon Films and produced the Ryan Gosling-starring ‘The Believer’ before running into legal trouble.",
+    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Peter-Hoffman-Obit-Template-Headshot-Getty-H-2026.jpg?w=1296&h=730&crop=1",
+    "source": "The Hollywood Reporter",
+    "category": "movies",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://variety.com/2026/gaming/news/bafta-game-awards-gta-6-british-gaming-charu-desodt-1236978788/",
+    "title": "New BAFTA Game Awards Chair on ‘GTA 6’ Launch’s ‘Hugely Pivotal’ Impact on British Gaming Industry, Plans for Anniversary Show",
+    "url": "https://variety.com/2026/gaming/news/bafta-game-awards-gta-6-british-gaming-charu-desodt-1236978788/",
+    "publishedAt": "2026-12-18T21:15:00.000Z",
+    "summary": "The Game Awards may be over, but the video-game industry award season is just beginning and next up are the BAFTA Game Awards.",
+    "image": "https://variety.com/wp-content/uploads/2026/11/GTA-6-3.jpg",
+    "source": "Variety — Gaming",
+    "category": "games",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862/",
+    "title": "‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes",
+    "url": "https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862/",
+    "publishedAt": "2026-12-18T21:15:00.000Z",
+    "summary": "Deadline’s Read the Screenplay series continues with The Debut, from writer-director Jesse Eisenberg and starring Julianne Moore and Paul Giamatti.",
+    "image": "https://deadline.com/wp-content/uploads/2026/12/The-Debut.jpg",
     "source": "Deadline",
     "category": "industry",
     "sourceType": "publisher"
   },
   {
-    "id": "https://deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180/",
-    "title": "Shiver Vertical Locks Licensing Deal With ‘Sharknado’ Studio The Asylum",
-    "url": "https://deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180/",
-    "publishedAt": "2026-12-18T11:51:19.000Z",
-    "summary": "The agreement will see Shiver adapt films into serialized 9:16 vertical programming for release on its horror and thriller streaming app.",
-    "image": "https://deadline.com/wp-content/uploads/2026/05/TCDSHAR_EC039.jpg",
+    "id": "https://variety.com/2026/film/global/goteborg-festival-opener-weird-elliot-johannes-nyholm-1236979224/",
+    "title": "Göteborg Festival to Open With the Awaited ‘Weird Elliot,’ from Sundance-Selected ‘Koko-di Koko-da’ Director Johannes Nyholm",
+    "url": "https://variety.com/2026/film/global/goteborg-festival-opener-weird-elliot-johannes-nyholm-1236979224/",
+    "publishedAt": "2026-12-18T21:10:02.000Z",
+    "summary": "Göteborg Fest to Open With ‘Weird Elliot’ from Johannes Nyholm, the next from the Sundance-Selected ‘Koko-di Koko-da’ director Johannes Nyholm.",
+    "image": "https://variety.com/wp-content/uploads/2026/12/Weird-Elliot-jpg.jpg",
+    "source": "Variety — Film",
+    "category": "movies",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241/",
+    "title": "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone",
+    "url": "https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241/",
+    "publishedAt": "2026-12-18T21:03:39.000Z",
+    "summary": "Kendrick Lamar and Dave Free have exited as producers of Paramount's upcoming movie from \"South Park\" creators Trey Parker and Matt Stone.",
+    "image": "https://variety.com/wp-content/uploads/2026/12/2197338578.jpg",
+    "source": "Variety — Film",
+    "category": "movies",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+    "title": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start – Box Office Update",
+    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+    "publishedAt": "2026-12-18T21:01:00.000Z",
+    "summary": "'Avengers: Doomsday' has unseated 'Spider-Man: Brand New Day' with the best previews ever at $72M+, with 'Dune: Part Three' up to $19M+",
+    "image": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday-and-Dune-Part-Three.jpg",
     "source": "Deadline",
     "category": "industry",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://deadline.com/2026/12/college-football-tv-ratings-cfp-schedule-1237254272/",
+    "title": "College Football Playoff Kicks Off After A 10% Regular-Season TV Ratings Slide",
+    "url": "https://deadline.com/2026/12/college-football-tv-ratings-cfp-schedule-1237254272/",
+    "publishedAt": "2026-12-18T20:52:58.000Z",
+    "summary": "College football starts its 12-team playoff Friday with popularity intact, but its regular season TV viewing fell 10% from 2025 levels for a few reasons.",
+    "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2295994904.jpg",
+    "source": "Deadline",
+    "category": "industry",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://deadline.com/2026/12/emily-in-paris-lily-collins-dropped-out-jd-vance-1237254628/",
+    "title": "‘Emily In Paris’ Star Lily Collins Dropped Out Of Event Over JD Vance Attendance, Report",
+    "url": "https://deadline.com/2026/12/emily-in-paris-lily-collins-dropped-out-jd-vance-1237254628/",
+    "publishedAt": "2026-12-18T20:50:45.000Z",
+    "summary": "Lily Collins dropped out of an Emily in Paris event after learning U.S. Vice President JD Vance would attend.",
+    "image": "https://deadline.com/wp-content/uploads/2026/12/lily-collins-jd-vance.jpg",
+    "source": "Deadline",
+    "category": "industry",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
+    "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
+    "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
+    "publishedAt": "2026-12-18T20:30:00.000Z",
+    "summary": "Welcome to your new favorite arcade extravaganza! I’m Julia Wolbach, and today I’m going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X|S and XBOX Play Anywhere today. If you read on, you may even learn some gameplay tips and secrets to start your adventure off with a bang. Old meets new […] The post Take on the Horde in Arc",
+    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/OVScreenshot1-491b49d8e2d21cb82765-1024x576.jpg",
+    "source": "Xbox Wire",
+    "category": "games",
+    "sourceType": "official"
+  },
+  {
+    "id": "https://variety.com/2026/film/awards/kate-oflynn-tender-loving-care-mike-leigh-bond-villain-1236978966/",
+    "title": "Kate O’Flynn on the Terror of Getting a Mike Leigh Phone Call, ‘Tender Loving Care’ and Why She’s Game to Play a Bond Villain: ‘Put a Wig on Me. I’ll Do It All’",
+    "url": "https://variety.com/2026/film/awards/kate-oflynn-tender-loving-care-mike-leigh-bond-villain-1236978966/",
+    "publishedAt": "2026-12-18T20:16:41.000Z",
+    "summary": "Kate O'Flynn on 'Tender Loving Care,' the terror of a Mike Leigh phone call and her Bond villain potential saying, 'Put a wig on me. I'll do it all.'",
+    "image": "https://variety.com/wp-content/uploads/2026/12/P108O6O4.jpg",
+    "source": "Variety — Film",
+    "category": "movies",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://deadline.com/2026/12/gossip-goblin-ai-film-gods-dont-give-gifts-screenings-1237254240/",
+    "title": "Gossip Goblin AI Film ‘Gods Don’t Give Gifts’ Preps For Historic Theatrical Bow With Fan Site, Foreign Pre-Sales, Early Screenings",
+    "url": "https://deadline.com/2026/12/gossip-goblin-ai-film-gods-dont-give-gifts-screenings-1237254240/",
+    "publishedAt": "2026-12-18T20:12:26.000Z",
+    "summary": "\"Gods Don't Give Gifts,\" the first full-AI theatrical release, is preparing for its January bow with early screenings, a fan website and foreign pre-sales.",
+    "image": "https://deadline.com/wp-content/uploads/2026/12/Gods-Screening-LA.jpg",
+    "source": "Deadline",
+    "category": "industry",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://deadline.com/2026/12/matlock-trailer-season-3-1237254542/",
+    "title": "‘Matlock’ Trailer Reveals New Beginnings For Matty & Olympia In Season 3",
+    "url": "https://deadline.com/2026/12/matlock-trailer-season-3-1237254542/",
+    "publishedAt": "2026-12-18T20:11:22.000Z",
+    "summary": "CBS' hit series Matlock is premiering on January 21 with a reboot of sorts following the conclusion of the Wellbrexa case. Watch the trailer.",
+    "image": "https://deadline.com/wp-content/uploads/2026/12/3255466_MATLK_S3_1965b.jpg",
+    "source": "Deadline",
+    "category": "industry",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://www.hollywoodreporter.com/tv/tv-features/the-altruists-caroline-ellison-v-sbf-who-to-blame-ftx-1236778885/",
+    "title": "How ‘The Altruists’ Showrunner Divided Blame Between Sam Bankman-Fried and Caroline Ellison",
+    "url": "https://www.hollywoodreporter.com/tv/tv-features/the-altruists-caroline-ellison-v-sbf-who-to-blame-ftx-1236778885/",
+    "publishedAt": "2026-12-18T20:10:30.000Z",
+    "summary": "Graham Moore tells The Hollywood Reporter the (extremely detailed) story behind star Julia Garner perfecting her character's unique voice — and laugh.",
+    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/The_Altruists_n_S1_E4_00_27_21_14_R-H-2026.jpg?w=1296&h=730&crop=1",
+    "source": "The Hollywood Reporter",
+    "category": "series",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://deadline.com/2026/12/pglang-park-county-untitled-matt-stone-and-trey-parker-film-1237254368/",
+    "title": "Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount",
+    "url": "https://deadline.com/2026/12/pglang-park-county-untitled-matt-stone-and-trey-parker-film-1237254368/",
+    "publishedAt": "2026-12-18T20:00:00.000Z",
+    "summary": "Kendrick Lamar and David Free's production banner pgLang is no longer involved in the development of the project.",
+    "image": "https://deadline.com/wp-content/uploads/2026/12/Trey-Parker-Matt-stone-and-Kendrick-Lamar-and-Dave-Free.jpg",
+    "source": "Deadline",
+    "category": "industry",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/",
+    "title": "Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
+    "url": "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/",
+    "publishedAt": "2026-12-18T19:33:31.000Z",
+    "summary": "Scarlett Johansson on why singing in \"Ray Gunn\" was daunting, and why she related to her character, Venus Nova.",
+    "image": "https://variety.com/wp-content/uploads/2026/09/0105__VHR_0400__main__compositing__v004.0060adjusted-1.jpg",
+    "source": "Variety — Film",
+    "category": "movies",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+    "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
+    "url": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+    "publishedAt": "2026-12-18T19:32:21.000Z",
+    "summary": "This week the podcast crew discusses PlayStation Blog GOTY winners and personal favorite games of 2026.",
+    "image": "https://traffic.libsyn.com/playstation/Episode_555.mp3",
+    "source": "PlayStation Blog",
+    "category": "games",
+    "sourceType": "official"
+  },
+  {
+    "id": "https://variety.com/2026/film/awards/edward-norton-the-invite-olivia-wilde-rounders-fight-club-1236978897/",
+    "title": "’Would You Say This to Ben Affleck?’: Edward Norton on the Financiers Who Didn’t Want Olivia Wilde to Direct and Star in ‘The Invite’",
+    "url": "https://variety.com/2026/film/awards/edward-norton-the-invite-olivia-wilde-rounders-fight-club-1236978897/",
+    "publishedAt": "2026-12-18T19:12:07.000Z",
+    "summary": "Edward Norton on the pushback Olivia Wilde faced on 'The Invite,' his secret monologue and why he'd bet on \"Rounders\" over \"Fight Club.\"",
+    "image": "https://variety.com/wp-content/uploads/2026/12/MCDINVI-EC195-1000.jpg",
+    "source": "Variety — Film",
+    "category": "movies",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://deadline.com/2026/12/genevieve-bujold-dead-1237254512/",
+    "title": "Geneviève Bujold Dies: ‘Anne Of The Thousand Days’, David Cronenberg’s ‘Dead Ringers’ Actor Was 84",
+    "url": "https://deadline.com/2026/12/genevieve-bujold-dead-1237254512/",
+    "publishedAt": "2026-12-18T18:53:21.000Z",
+    "summary": "Geneviève Bujold, the actress who served as colleague and muse to top directors including Louis Malle and David Cronenberg, died December 18 at 84.",
+    "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-600671851.jpg",
+    "source": "Deadline",
+    "category": "industry",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://variety.com/lists/marvel-movies-best-worst/",
+    "title": "Ranking the MCU: Every Marvel Studios Movie and Show, From Worst to Best",
+    "url": "https://variety.com/lists/marvel-movies-best-worst/",
+    "publishedAt": "2026-12-18T18:32:23.000Z",
+    "summary": "Every Marvel movie and TV show ranked from worst to best.",
+    "image": "https://variety.com/wp-content/uploads/2025/07/Marvel-MCU-Ranking.jpg",
+    "source": "Variety — Film",
+    "category": "movies",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://variety.com/2026/film/news/genevieve-bujold-dead-coma-dead-ringers-1236978982/",
+    "title": "Genevieve Bujold, Star of ‘Dead Ringers,’ ‘Coma,’ Dies at 84",
+    "url": "https://variety.com/2026/film/news/genevieve-bujold-dead-coma-dead-ringers-1236978982/",
+    "publishedAt": "2026-12-18T18:27:34.000Z",
+    "summary": "Genevieve Bujold, who was Oscar-nommed for 'Anne of a Thousand Days' and starred in 'Coma' and 'Dead Ringers,' died Dec. 18 at 84.",
+    "image": "https://variety.com/wp-content/uploads/2026/12/genevieve-bujold.jpg",
+    "source": "Variety — Film",
+    "category": "movies",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://variety.com/2026/tv/news/broadcast-tv-2026-ratings-high-potential-marshals-dwts-1236978571/",
+    "title": "‘High Potential,’ ‘Dancing With the Stars,’ ‘Marshals’ Lead Broadcast TV 2026 Rankers (EXCLUSIVE)",
+    "url": "https://variety.com/2026/tv/news/broadcast-tv-2026-ratings-high-potential-marshals-dwts-1236978571/",
+    "publishedAt": "2026-12-18T18:00:00.000Z",
+    "summary": "",
+    "image": "https://variety.com/wp-content/uploads/2026/12/High-Potential-DWTS-Marshals.jpg",
+    "source": "Variety — TV",
+    "category": "series",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+    "title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+    "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+    "publishedAt": "2026-12-18T17:45:00.000Z",
+    "summary": "Steady climbing. Aggro Crab and Landfall's delightful co-op climber, Peak , has just been updated on Switch 2, and it includes a welcome feature for smoother gameplay. The ver. 3.2.0 patch is now available, complete with an FPS Lock option on Switch 2. This should keep things running smoothly at a capped frame rate when summiting dangerous peaks with your pa",
+    "image": "https://images.nintendolife.com/d4aeec5501c14/small.jpg",
+    "source": "Nintendo Life",
+    "category": "games",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://variety.com/2026/tv/news/the-masked-singer-season-15-reveals-baywatch-night-costumes-1236978169/",
+    "title": "‘The Masked Singer’ Reveals ‘Baywatch’ Night, New Season 15 Costumes and First Celebrity Clue (EXCLUSIVE)",
+    "url": "https://variety.com/2026/tv/news/the-masked-singer-season-15-reveals-baywatch-night-costumes-1236978169/",
+    "publishedAt": "2026-12-18T17:45:00.000Z",
+    "summary": "",
+    "image": "https://variety.com/wp-content/uploads/2026/12/MS-S15_E1502-Show-MB_00326.jpg",
+    "source": "Variety — TV",
+    "category": "series",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://variety.com/2026/tv/news/leanne-canceled-netflix-move-to-cbs-1236978872/",
+    "title": "‘Leanne’ Canceled After Two Seasons at Netflix, Series Eyes Move to CBS",
+    "url": "https://variety.com/2026/tv/news/leanne-canceled-netflix-move-to-cbs-1236978872/",
+    "publishedAt": "2026-12-18T17:12:54.000Z",
+    "summary": "",
+    "image": "https://variety.com/wp-content/uploads/2025/09/LEANNE_101_241014_PM_00070_RC2.jpg",
+    "source": "Variety — TV",
+    "category": "series",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
+    "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
+    "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
+    "publishedAt": "2026-12-18T17:00:00.000Z",
+    "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. It’s not every day that the designer of a new piece of technology explains its appeal by telling you how… adorable people find it. “When we’ve shown models internally, the first thing […] The post 3.5 Ounces of Fun: The Ma",
+    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Famly-Render-fcfbc5735e8835fe0bd5-1024x576.png",
+    "source": "Xbox Wire",
+    "category": "games",
+    "sourceType": "official"
+  },
+  {
+    "id": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
+    "title": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)",
+    "url": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
+    "publishedAt": "2026-12-18T17:00:00.000Z",
+    "summary": "The best of the best. Nintendo is celebrating the holidays in the most festive way it knows how: with a big old eShop sale. The ' Holiday Deals ' sale is now live, bringing discounts to all manner of titles until 10th January . What's more, a batch of new titles will be subbed in on 31st December , so you can expect to find even more in the coming weeks. Rea",
+    "image": "https://images.nintendolife.com/ca53cb0d6b530/small.jpg",
+    "source": "Nintendo Life",
+    "category": "games",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
+    "title": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
+    "url": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
+    "publishedAt": "2026-12-18T15:15:00.000Z",
+    "summary": "It's been a busy one. 2026 has been an incredibly busy year for video games across the industry and, now in its second year, it feels like the Switch 2 has hit its stride. Nintendo has shared a five-minute video celebrating many of the major games that released on the console throughout the year. And it's a great reminder of just how stacked it's been. Read ",
+    "image": "https://images.nintendolife.com/916d26fb06108/small.jpg",
+    "source": "Nintendo Life",
+    "category": "games",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://variety.com/2026/gaming/news/007-first-light-sequel-storyline-details-1236978766/",
+    "title": "‘007 First Light’ Sequel Announced: Next Bond Video Game Will Have a Storyline ‘Completely Different’ from Robert Pattinson Movie",
+    "url": "https://variety.com/2026/gaming/news/007-first-light-sequel-storyline-details-1236978766/",
+    "publishedAt": "2026-12-18T15:02:15.000Z",
+    "summary": "",
+    "image": "https://variety.com/wp-content/uploads/2026/06/007-First-Light-James-Bond.png",
+    "source": "Variety — Gaming",
+    "category": "games",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+    "title": "Next Week on XBOX: New Games for December 21 to 25",
+    "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+    "publishedAt": "2026-12-18T15:00:00.000Z",
+    "summary": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Cast n Chill […] The post Next Week on XBOX: New Games for December 21 to 25",
+    "image": "https://store-images.s-microsoft.com/image/apps.27984.14099750867669652.829cb2e2-3fbb-4ecf-a530-e795712939c5.49c06d10-0361-4088-ba71-a476a8071c6a?w=400&h=600",
+    "source": "Xbox Wire",
+    "category": "games",
+    "sourceType": "official"
+  },
+  {
+    "id": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive",
+    "title": "007 First Light Sequel Is Now In Development At IO Interactive",
+    "url": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive",
+    "publishedAt": "2026-12-18T14:45:00.000Z",
+    "summary": "The name's Bond 2.0. IO Interactive and Amazon MGM Studios have confirmed that a sequel to 007 First Light is now in development. While the first game has yet to hit Switch 2 (look out for it on 18th March 2027 ), its success elsewhere has lead to over 5 million units sold, prompting Amazon to give the green light to produce a direct follow-up. Read the full",
+    "image": "https://images.nintendolife.com/b5a86dc9598a8/small.jpg",
+    "source": "Nintendo Life",
+    "category": "games",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december",
+    "title": "The Legend Of Zelda Movie Gets A Nintendo Direct Next Week, 22nd December",
+    "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december",
+    "publishedAt": "2026-12-18T14:14:00.000Z",
+    "summary": "Hey, watch! If you thought Nintendo was done in 2026, think again: we're getting a Nintendo Direct next week focusing entirely on The Legend of Zelda movie. Tune in on 22nd December 2026 at 6am PT / 9am ET / 2pm GMT / 11pm JST where we'll be getting \"a first look at the world of The Legend of Zelda, brought to life in a live-action film\". Read the full artic",
+    "image": "https://images.nintendolife.com/c1ede070a3ddf/small.jpg",
+    "source": "Nintendo Life",
+    "category": "games",
+    "sourceType": "publisher"
+  },
+  {
+    "id": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+    "title": "PS Blog Game of the Year 2026: The Winners",
+    "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+    "publishedAt": "2026-12-18T13:01:49.000Z",
+    "summary": "",
+    "image": "https://blog.playstation.com/tachyon/2026/12/f6ff0d87efac0c1b9fc54b684f0fe915525a00e7.jpg",
+    "source": "PlayStation Blog",
+    "category": "games",
+    "sourceType": "official"
+  },
+  {
+    "id": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
+    "title": "Rayman Legends Retold's Second Update Brings Another 250+ Fixes, Here Are The Patch Notes",
+    "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retolds-second-update-brings-another-250plus-fixes-here-are-the-patch-notes",
+    "publishedAt": "2026-12-18T13:00:00.000Z",
+    "summary": "All hands on deck. It hasn't even been two weeks, but Rayman Legends Retold is already getting a second patch. Squeaking in the update before the Holiday season, Ubisoft reconfirmed that Rayman \"will continue to be around in 2027\". Read the full article on nintendolife.com ]]>",
+    "image": "https://images.nintendolife.com/4aa29a68b324a/small.jpg",
+    "source": "Nintendo Life",
+    "category": "games",
     "sourceType": "publisher"
   },
   {
@@ -33,50 +374,6 @@
     "sourceType": "publisher"
   },
   {
-    "id": "https://deadline.com/2026/12/working-title-hire-ruby-kaye-talent-development-executive-1237254147/",
-    "title": "Working Title Films Appoints Ruby Kaye Senior Talent & Development Executive",
-    "url": "https://deadline.com/2026/12/working-title-hire-ruby-kaye-talent-development-executive-1237254147/",
-    "publishedAt": "2026-12-18T11:26:16.000Z",
-    "summary": "Working Title Films Appoints Ruby Kaye Senior Talent & Development Executive",
-    "image": "https://deadline.com/wp-content/uploads/2026/12/Ruby-Kaye-Working-Title.jpg",
-    "source": "Deadline",
-    "category": "industry",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693/",
-    "title": "‘Foundation’ Star Cassian Bilton Sets Directorial Debut ‘The Missing Piece,’ Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)",
-    "url": "https://variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693/",
-    "publishedAt": "2026-12-18T11:03:43.000Z",
-    "summary": "Honor Swinton Byrne and Mila Jankovic will star in The Missing Piece, the directorial debut of Foundation star Cassian Bilton",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Bilton-Byrne-Jankovic.jpg",
-    "source": "Variety — Film",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://variety.com/2026/film/news/yamada-yoji-tokyo-taxi-record-uk-tour-japanese-films-1236977944/",
-    "title": "Yamada Yoji’s ‘Tokyo Taxi,’ Ken Watanabe’s ‘Samurai Vengeance’ Set for Record Japan Foundation U.K. Film Tour (EXCLUSIVE)",
-    "url": "https://variety.com/2026/film/news/yamada-yoji-tokyo-taxi-record-uk-tour-japanese-films-1236977944/",
-    "publishedAt": "2026-12-18T11:00:00.000Z",
-    "summary": "Yamada Yoji's 'Tokyo Taxi' and Ken Watanabe's 'Samurai Vengeance' head to 37 U.K. venues as the Japan Foundation tour hits record size.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Tokyo-Taxi.jpg",
-    "source": "Variety — Film",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/",
-    "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/",
-    "publishedAt": "2026-12-18T10:56:15.000Z",
-    "summary": "'Doomsday' received the lowest ratings ever for an 'Avengers' film in China, but has also landed with a thud with critics in the U.K., France, Mexico and South Korea.",
-    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDAVDO_WD051.jpg?w=1440&h=810&crop=1",
-    "source": "The Hollywood Reporter",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
     "id": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
     "title": "Dispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update",
     "url": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
@@ -85,17 +382,6 @@
     "image": "https://images.nintendolife.com/e10e6f26a6f9b/small.jpg",
     "source": "Nintendo Life",
     "category": "games",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://www.hollywoodreporter.com/movies/movie-news/palestine-film-showcase-copenhagen-cphdox-docs-conference-1236779993/",
-    "title": "Palestine Film Showcase Set for Copenhagen’s CPH:DOX Festival Program",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/palestine-film-showcase-copenhagen-cphdox-docs-conference-1236779993/",
-    "publishedAt": "2026-12-18T09:59:00.000Z",
-    "summary": "A new curated program, which will \"spotlight three different countries/regions,\" has been unveiled for the CPH:INDUSTRY event in 2027.",
-    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ea0a1cb0-0a1f-5043-e4f4-adbfd034420e.jpg?w=1440&h=810&crop=1",
-    "source": "The Hollywood Reporter",
-    "category": "movies",
     "sourceType": "publisher"
   },
   {
@@ -110,50 +396,6 @@
     "sourceType": "publisher"
   },
   {
-    "id": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
-    "title": "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
-    "url": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
-    "publishedAt": "2026-12-18T09:00:00.000Z",
-    "summary": "Gower Street projects $34.9 billion in 2027 global box office, down under 2% on 2026, as China rebounds 19% and other markets dip.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Wandering-Earth-3-poster.jpg",
-    "source": "Variety — Film",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/",
-    "title": "No ‘Dunesday,’ No Problem: 2027 Box Office Forecast to Hit $35B",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/",
-    "publishedAt": "2026-12-18T09:00:00.000Z",
-    "summary": "Gower Street Analytics predicts the second-biggest year for the global box office since the pandemic, with 'Frozen 3' and a 'Lord of the Rings'-'Avengers' holiday showdown leading the charge.",
-    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers-Secret-WarsThe-Lord-of-the-Rings-The-Hunt-for-GollumFrozen-3-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
-    "source": "The Hollywood Reporter",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663/",
-    "title": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
-    "url": "https://variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663/",
-    "publishedAt": "2026-12-18T07:38:13.000Z",
-    "summary": "Japanese anime was worth an estimated $5.04 billion to Netflix in 2025, equal to 37% of its revenue growth, per Parrot Analytics research for AJA.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Sakamoto-Days1.jpg",
-    "source": "Variety — TV",
-    "category": "series",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://variety.com/2026/tv/news/asian-streamer-viu-2000-hours-microdramas-2027-1236978658/",
-    "title": "Asian Streamer Viu Lines Up 2,000-Plus Hours of Microdramas and Mid-Form Series for 2027",
-    "url": "https://variety.com/2026/tv/news/asian-streamer-viu-2000-hours-microdramas-2027-1236978658/",
-    "publishedAt": "2026-12-18T06:58:19.000Z",
-    "summary": "Viu targets 2,000-plus hours of micro and mid-form drama in 2027, including 20 originals from studios Judian Group and Hongzhou.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Trial-Marriage-Maid.jpg",
-    "source": "Variety — TV",
-    "category": "series",
-    "sourceType": "publisher"
-  },
-  {
     "id": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
     "title": "Injustice 3 \"First Broadcast\" Teased For January 2027",
     "url": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
@@ -162,17 +404,6 @@
     "image": "https://images.nintendolife.com/e543e375c12ca/small.jpg",
     "source": "Nintendo Life",
     "category": "games",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-    "title": "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update",
-    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-    "publishedAt": "2026-12-18T04:48:24.000Z",
-    "summary": "'Avengers: Doomsday' has unseated 'Spider-Man: Brand New Day' with the best previews ever at $72M+, with 'Dune: Part Three' up to $19M+",
-    "image": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday.jpg",
-    "source": "Deadline",
-    "category": "industry",
     "sourceType": "publisher"
   },
   {
@@ -187,17 +418,6 @@
     "sourceType": "publisher"
   },
   {
-    "id": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
-    "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-    "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
-    "publishedAt": "2026-12-18T03:30:00.000Z",
-    "summary": "The 'Avengers: Doomsday' deaths include Thor, Ant-Man, Loki, Cyclops and Beast dead. See who else survives.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD064.jpg",
-    "source": "Variety — Film",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
     "id": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
     "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
     "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
@@ -209,17 +429,6 @@
     "sourceType": "publisher"
   },
   {
-    "id": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
-    "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
-    "url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
-    "publishedAt": "2026-12-18T01:59:44.000Z",
-    "summary": "Robert Pattinson and Matt Reeves are set to produce a remake of the 1987 sci-fi horror film 'The Hidden.'",
-    "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-17-Dec-2026-05-36-PM-330.jpg",
-    "source": "Variety — Film",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
     "id": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
     "title": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
     "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
@@ -228,72 +437,6 @@
     "image": "https://images.nintendolife.com/4abac94ebffbc/small.jpg",
     "source": "Nintendo Life",
     "category": "games",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
-    "title": "Matt Damon Jokes He’s a Better Actor Than Ben Affleck Because His ‘The Rip’ Character Scored Higher With Netflix Data Team",
-    "url": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
-    "publishedAt": "2026-12-18T01:19:09.000Z",
-    "summary": "Matt Damon joked that he's a better actor than Ben Affleck because the Netflix data team said his character in 'The Rip' scored four points higher.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Z9R_0661_E6i1t2ow-e1797555531227.jpg",
-    "source": "Variety — Film",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://variety.com/2026/artisans/news/drag-race-philippines-all-stars-edition-2027-1236978356/",
-    "title": "‘Drag Race Philippines All Stars’ Edition to Premiere on WOW Presents Plus in 2027 (EXCLUSIVE)",
-    "url": "https://variety.com/2026/artisans/news/drag-race-philippines-all-stars-edition-2027-1236978356/",
-    "publishedAt": "2026-12-18T01:00:00.000Z",
-    "summary": "\"Drag Race: Philippines All Stars\" edition set to premiere on WOW Presents Plus in 2027.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Philippines-All-Stars-logo-announcement-3x4-1-e1797541250556.jpg",
-    "source": "Variety — Film",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/",
-    "title": "Robert Pattinson, Matt Reeves to Produce ‘The Hidden’ Remake at New Line (Exclusive)",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/",
-    "publishedAt": "2026-12-18T00:17:34.000Z",
-    "summary": "Pattinson reteams with 'Primetime' writer Ajon Singh, who is penning the script with Tyler Falbo of the cult sci-fi classic.",
-    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Robert-Pattinson-and-Matt-Reeves-Split-Getty-H-2026.jpg?w=1296&h=730&crop=1",
-    "source": "The Hollywood Reporter",
-    "category": "movies",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/",
-    "title": "‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode",
-    "url": "https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/",
-    "publishedAt": "2026-12-17T22:44:23.000Z",
-    "summary": "In what is almost becoming a cliche at this point, \"The Gilded Age\" has once again hit a new series high in viewership.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Gilded-Age-season-4.jpg",
-    "source": "Variety — TV",
-    "category": "series",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/",
-    "title": "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
-    "url": "https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/",
-    "publishedAt": "2026-12-17T22:30:00.000Z",
-    "summary": "",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Eddie-Murphy-Guy-Ritchie-Chairman-Peacock.jpg",
-    "source": "Variety — TV",
-    "category": "series",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://variety.com/2026/tv/news/australia-1-7-billion-drama-spend-second-highest-record-1236977963/",
-    "title": "Australia’s $1.7 Billion Drama Production Spend Is Second-Highest on Record as International Shoots Climb",
-    "url": "https://variety.com/2026/tv/news/australia-1-7-billion-drama-spend-second-highest-record-1236977963/",
-    "publishedAt": "2026-12-17T22:00:00.000Z",
-    "summary": "Screen Australia's Drama Report counts $1.7 billion spent across 146 titles in 2025-26 as international shoots rise and local spending falls 18%.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/The-Airport-Chaplain.jpg",
-    "source": "Variety — TV",
-    "category": "series",
     "sourceType": "publisher"
   },
   {
@@ -495,83 +638,6 @@
     "sourceType": "publisher"
   },
   {
-    "id": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
-    "title": "The Next Two 'Trails' Remakes Have Been Announced",
-    "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
-    "publishedAt": "2026-12-17T10:15:00.000Z",
-    "summary": "Falcom punch. At its recent shareholder meeting, Falcom president Toshihiro Kondo confirmed that the studio's 'Trails' remake series is being treated to another two entries (thanks, Gematsu ). The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero are the next two titles getting the remake treatment. We still don't have an",
-    "image": "https://images.nintendolife.com/6d3dbaecebae9/small.jpg",
-    "source": "Nintendo Life",
-    "category": "games",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
-    "title": "Your Switch 'Year In Review' For 2026 Will Arrive Next Month",
-    "url": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
-    "publishedAt": "2026-12-17T05:45:00.000Z",
-    "summary": "\"Ready to relive your gaming year?\". If you're eager to see the amount of time you've played your Switch 1 & 2 this year, Nintendo has now shared an update. Read the full article on nintendolife.com ]]>",
-    "image": "https://images.nintendolife.com/3e61520fcef36/small.jpg",
-    "source": "Nintendo Life",
-    "category": "games",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
-    "title": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
-    "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
-    "publishedAt": "2026-12-17T02:05:00.000Z",
-    "summary": "Here's what's included. Konami has announced a new update for Castlevania: Belmont's Curse on the Switch and other platforms. It will be available soon for Switch users. Read the full article on nintendolife.com ]]>",
-    "image": "https://images.nintendolife.com/6ff39087bc4c4/small.jpg",
-    "source": "Nintendo Life",
-    "category": "games",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
-    "title": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
-    "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
-    "publishedAt": "2026-12-17T01:15:00.000Z",
-    "summary": "Includes some handy fixes. Following the release of the Switch 2 Edition of Pikmin 4 last month, Nintendo has now released a new game update for the title. This bumps it up to Version 2.0.1 . While it's not a big update, it does include a handful of fixes. This includes resolving one issue on Switch 2 when travelling to areas on the surface. The Switch versi",
-    "image": "https://images.nintendolife.com/53c2bb6e7e88c/small.jpg",
-    "source": "Nintendo Life",
-    "category": "games",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
-    "title": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
-    "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
-    "publishedAt": "2026-12-17T00:55:00.000Z",
-    "summary": "Can you predict the remaining six? Alongside the new Robot Masters in Mega Man: Dual Override , eight Robot Masters from past entries in the series will also be making their return. Read the full article on nintendolife.com ]]>",
-    "image": "https://images.nintendolife.com/fcd0f4a942a32/small.jpg",
-    "source": "Nintendo Life",
-    "category": "games",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
-    "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
-    "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
-    "publishedAt": "2026-12-17T00:30:00.000Z",
-    "summary": "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Information introduced in this blog can also be seen in the latest trailer. Please watch to discover the game’s new features and highlights! Mega Man: Dual Override is latest title in the […] The post Mega Man: Dual Override Launches ",
-    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/v2-5ca1b20cd6a21693a717-1024x576.jpg",
-    "source": "Xbox Wire",
-    "category": "games",
-    "sourceType": "official"
-  },
-  {
-    "id": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
-    "title": "Mega Man: Dual Override English Voice Actors Officially Revealed",
-    "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
-    "publishedAt": "2026-12-17T00:00:00.000Z",
-    "summary": "Meet the cast. Capcom just aired Mega Man's anniversary special and apart from a release date for Mega Man: Dual Override , it's also revealed the English voice cast in the game. Read the full article on nintendolife.com ]]>",
-    "image": "https://images.nintendolife.com/ab8fabe7a83fb/small.jpg",
-    "source": "Nintendo Life",
-    "category": "games",
-    "sourceType": "publisher"
-  },
-  {
     "id": "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/",
     "title": "Xbox’s Halo Studios Boss Pierre Hintze to Exit, Bungie Vet CJ Cowan Joins New ‘Halo’ Game Studio Methodical as Narrative Lead (EXCLUSIVE)",
     "url": "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/",
@@ -594,50 +660,6 @@
     "sourceType": "publisher"
   },
   {
-    "id": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/",
-    "title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
-    "url": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/",
-    "publishedAt": "2026-12-16T17:30:00.000Z",
-    "summary": "Somewhere in Roumen, a small harbor town in the world of Isya, a Slime is bouncing around the same patch of grass it has been bouncing around since day one. Over the years, it has greeted millions of new adventurers. Almost everyone clicked on it. Starting today, some of them will press a button instead. […] The post Achievement Unlocked: The Story Behind Fi",
-    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FiestaUnicorn_1920x1080-37537a957c36855fc95c-1024x576.jpg",
-    "source": "Xbox Wire",
-    "category": "games",
-    "sourceType": "official"
-  },
-  {
-    "id": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
-    "title": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
-    "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
-    "publishedAt": "2026-12-16T17:00:00.000Z",
-    "summary": "Whether your holiday plans are all ship-shape or you’re still trying to untangle the decorations, be sure to slot Sea of Thieves into your seasonal schedule this week, as its annual Festival of Giving begins tomorrow, December 17, and brings a surge of good tidings to the waves. The celebration includes daily Voyages, where the […] The post It’s the Most Plu",
-    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SailorScrap_ModeImage_1080p-63a495bd87609ee7aed3-1024x576.jpg",
-    "source": "Xbox Wire",
-    "category": "games",
-    "sourceType": "official"
-  },
-  {
-    "id": "https://variety.com/2026/gaming/news/myst-creator-rand-miller-retires-cyan-worlds-new-ceo-1236975857/",
-    "title": "‘Myst’ Creator Rand Miller Retires From Cyan; Game Studio Sets Hannah Gamiel as New CEO, Eric A. Anderson as Chief Creative Officer (EXCLUSIVE)",
-    "url": "https://variety.com/2026/gaming/news/myst-creator-rand-miller-retires-cyan-worlds-new-ceo-1236975857/",
-    "publishedAt": "2026-12-16T16:00:00.000Z",
-    "summary": "\"Myst\" co-creator Rand Miller is retiring as CEO of game studio Cyan Worlds, the indie developer behind the award-winning puzzle adventure franchise.",
-    "image": "https://variety.com/wp-content/uploads/2026/12/Cyan-Worlds-Leadsership-Headshot.jpg",
-    "source": "Variety — Gaming",
-    "category": "games",
-    "sourceType": "publisher"
-  },
-  {
-    "id": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
-    "title": "How to Build an XBOX Controller With XBOX Design Lab",
-    "url": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
-    "publishedAt": "2026-12-16T15:00:00.000Z",
-    "summary": "XBOX Design Lab is a one-stop shop that allows you to create your very own controller. From the controller itself to every external component, XBOX Design Lab is a hugely customizable platform that lets you create controllers for yourself, or as a truly personal gift for the XBOX player in your life.  But before you […] The post How to Build an XBOX Controll",
-    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/GoW-Controller-1-fb0e8207190d6a098bba-1024x576.jpg",
-    "source": "Xbox Wire",
-    "category": "games",
-    "sourceType": "official"
-  },
-  {
     "id": "https://blog.playstation.com/2026/12/15/20261216-sale/",
     "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
     "url": "https://blog.playstation.com/2026/12/15/20261216-sale/",
@@ -655,39 +677,6 @@
     "publishedAt": "2026-12-15T17:00:24.000Z",
     "summary": "Happy holidays from over 100 developers and studios.",
     "image": "https://blog.playstation.com/uploads/2026/12/e247f836f89e4f92c2c6fae734bd6b05e24aaaa9.mp4",
-    "source": "PlayStation Blog",
-    "category": "games",
-    "sourceType": "official"
-  },
-  {
-    "id": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
-    "title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
-    "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
-    "publishedAt": "2026-12-15T13:00:10.000Z",
-    "summary": "The art of slowing down.",
-    "image": "https://blog.playstation.com/uploads/2026/12/b693b1720978c155d46a2b4165d4a2b3c448369e.mp4",
-    "source": "PlayStation Blog",
-    "category": "games",
-    "sourceType": "official"
-  },
-  {
-    "id": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
-    "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
-    "url": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
-    "publishedAt": "2026-12-15T12:00:35.000Z",
-    "summary": "From Helldivers 2 to Big Walk, these are the games and moments that stood out on PlayStation Plus this year.",
-    "image": "https://blog.playstation.com/tachyon/2086/12/022b2493913ce664f1640982fb38b46da79d06da.jpeg",
-    "source": "PlayStation Blog",
-    "category": "games",
-    "sourceType": "official"
-  },
-  {
-    "id": "https://blog.playstation.com/2026/12/14/7-independent-games-from-2026-that-delighted-the-playstation-indies-team/",
-    "title": "7 independent games from 2026 that delighted the PlayStation Indies team",
-    "url": "https://blog.playstation.com/2026/12/14/7-independent-games-from-2026-that-delighted-the-playstation-indies-team/",
-    "publishedAt": "2026-12-14T14:01:03.000Z",
-    "summary": "",
-    "image": "https://i.ytimg.com/vi/D-IR3CNzEfs/hqdefault.jpg",
     "source": "PlayStation Blog",
     "category": "games",
     "sourceType": "official"
