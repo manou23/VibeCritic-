@@ -1,4 +1,4 @@
-import { json, cleanText, validUsername } from './_shared.js';
+import { json, cleanText, validUsername } from '../../../src/lib/community.js';
 export async function onRequestGet({ request, env }) {
   const username = cleanText(new URL(request.url).searchParams.get('username'), 24);
   if (!validUsername(username)) return json({ error: 'اسم المستخدم غير صالح.' }, 400);
