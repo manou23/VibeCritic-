@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T19:17:55.244Z",
+  "updatedAt": "2026-12-18T20:35:17.382Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -1366,17 +1366,17 @@
         "popularity": 42.6723,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-22T16:16:08.251Z",
-      "updatedAt": "2026-12-17T16:16:12.354Z",
-      "nextAttemptAt": "2026-12-18T10:16:12.354Z",
+      "updatedAt": "2026-12-18T20:33:16.045Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Fights Break Sphere",
-      "resumeStatus": "queued"
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=67",
+      "resumeStatus": null
     },
     "series:332839": {
       "key": "series:332839",
@@ -18733,6 +18733,303 @@
       "article": null,
       "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter output truncated at token limit (finish_reason=length)",
       "resumeStatus": "queued"
+    },
+    "series:310708": {
+      "key": "series:310708",
+      "type": "series",
+      "id": "310708",
+      "title": "AI Girl",
+      "item": {
+        "type": "series",
+        "id": "310708",
+        "name": "AI Girl",
+        "date": "2026-07-01",
+        "preview": false,
+        "popularity": 38.5081,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-18T20:33:18.146Z",
+      "updatedAt": "2026-12-18T20:33:18.571Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=7"
+    },
+    "series:231003": {
+      "key": "series:231003",
+      "type": "series",
+      "id": "231003",
+      "title": "Lazarus",
+      "item": {
+        "type": "series",
+        "id": "231003",
+        "name": "Lazarus",
+        "date": "2025-04-06",
+        "preview": false,
+        "popularity": 41.2076,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-18T20:33:20.024Z",
+      "updatedAt": "2026-12-18T20:35:17.381Z",
+      "nextAttemptAt": "2026-12-18T21:35:17.381Z",
+      "evidence": {
+        "title": "Lazarus",
+        "type": "series",
+        "collectedAt": "2026-12-18T20:33:27.747Z",
+        "sourceId": "series:231003",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/231003",
+        "overview": "In 2052, a Nobel Prize-winning neuroscientist develops a drug called Hapna — a cure-all that has the unexpected side-effect of causing death three years later. In response to this threat, a special force of agents—nicknamed \"Lazarus\"— is assembled to take on the malevolent Skinner.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/231003",
+            "extract": "In 2052, a Nobel Prize-winning neuroscientist develops a drug called Hapna — a cure-all that has the unexpected side-effect of causing death three years later. In response to this threat, a special force of agents—nicknamed \"Lazarus\"— is assembled to take on the malevolent Skinner.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Lazarus",
+            "extract": "Lazarus may refer to: == People == === Biblical figures === Lazarus of Bethany, in the New Testament, purportedly raised from the dead by Jesus Lazarus, from the parable of the rich man and Lazarus === Other people === Lazarus (name), a surname and a given name Lazarus of Persia (died 326), a martyr Lazarus of Aix (died 441), bishop of Aix-en-Provence Lazarus (bishop of Milan), from 438 to 449 Lazarus Zographos (died 867), Byzantine Christian saint Lazarus (rapper), American rapper Kamran Rashid Khan Lazarus Chigwandali, Malawian musician commonly known as just 'Lazarus' == Arts and entertainment == === Film and television === Lazarus (1902 film), an Australian religious film Lazarus, a 2015 film also known as The Lazarus Effect Lazarus (Japanese TV series), a 2025 anime television series Lazarus (British TV series), a 2025 crime drama television series \"Lazarus\" (The X-Files), a television episode, released on February 4, 1994 \"Lazarus\" (Smallville), a television episode, released on September 24, 2010 \"Lazarus\" (Shameless), an episode of the American TV series Shameless \"Lazarus\", episode 18 of Designated Survivor, released on April 26, 2017 === Gaming === Project Lazarus, a plot element...",
+            "receptionExtract": "",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Official website — www.adultswim.com",
+            "url": "https://www.adultswim.com/videos/lazarus",
+            "extract": "2052 -- A miracle drug turns lethal, and humanity faces extinction. It&#x27;s up to a team of outlaws known as LAZARUS to save the world. They have 30 days! The miracle drug, Hapna, now threatens to wipe out humanity. A chronic jail-breaker named Axel is asked to find the only man with a cure: Dr. Skinner. Genius hacker Eleina finds a potential lead to Skinner. The Lazarus team splits into two groups to investigate it, but both end up getting shot at. Searching Skinner's house and interviewing his old colleague reveals a new lead. Axel and Leland go to Istanbul but have trouble with local thugs. The team investigates a club owned by a stockbroker who got rich off Hapna. One of his associates is the hacker Dr. 909, who may be helping Skinner. The team tries to lure Skinner out of hiding with a fake cure staged by the president of Delta Medicinal, but a hacker named Popcorn Wizard butts in. A secluded commune where Eleina once lived is identified as a potential hiding spot for Skinner. She and Leland infiltrate it to find out for sure. Coordinates from an AI lead to islands that Skinner bought just before they sunk under rising sea levels. The team visit them hoping to learn more. Chris is held captive on an arctic oil rig by Russian operatives. The team unites to save her, despite learning Chris was once a Russian spy herself. An inquiry is held at the Pentagon to determine the future of Lazarus where information emerges that prompts Schneider of INSCOM to hire an assassin. Skinner's medical history provides a lead but requires entry to a private clinic. Leland takes Axel and Doug to his home to secure them an invite. Doug and Eleina go to Islamabad seeking the elusive hacker but are pursued by INSCOM. Meanwhile, Axel gets into a chaotic fight with the assassin. Eleina gets a lead to Skinner from Popcorn Wizard, but with Hersch, Axel, and Doug out of commission, it's up to Chris and Leland to crack the case. Abel conducts a raid to free Hersch, while Axel sneaks off to face his nemesis. The rest of the team pursues Skinner in a final bid to save humanity.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt28454008. External ratings: Internet Movie Database 7.0/10. Awards: Nominated for 1 Primetime Emmy. 1 win & 2 nominations total. Box office: . Content rating: TV-MA",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/231003",
+            "extract": "Tagline: Getting out of prison was easy. Now he has to save the world.. Budget: not supplied. Revenue: not supplied. Keywords: conspiracy, fugitive, criminal underworld, task force, miracle drug, neuroscientist, global threat, anime, wonder, near future, action thriller, team up. Watch providers (US): HBO Max Amazon Channel, Adult Swim, HBO Max, Amazon Video, Apple TV Store, Google Play Movies, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Collider",
+            "title": "'Lazarus' Review: An Exciting, High-Octane Anime Vision From the Minds Behind 'Cowboy Bebop' and 'John Wick' - Collider",
+            "url": "https://collider.com/lazarus-anime-review/",
+            "extract": "Shinichirō Watanabe is widely known for modern anime classics like Cowboy Bebop and Samurai Champloo , which include unique and engaging characters, excellent world-building, clever action sequences, and an extremely stylish approach to music and visuals. He's back with the original anime Lazarus , about a mad scientist holding the world hostage with a drug-induced apocalypse as well as the team sent to find him before it's too late for humanity. If the series' combat feels particularly top-shelf, it's because John Wick creator/director Chad Stahelski was brought in to design the action sequences. Lazarus has a charming, jazzy energy (indeed, all of Watanabe's shows are intended to be set in the same universe , so that's hardly surprising), and there's a true fluidity to the combat that reflects Stahelski's influence. While Lazarus starts somewhat slowly and takes a while to explore the different characters' unique attributes and personalities, overall, it's a brilliant anime with high-octane action and a worthy outing in the wake of Watanabe's other TV successes. Lazarus , set in 2052, sees the world changed when the Nobel Prize-winning Doctor Skinner (voiced by David Matranga in the English cast) creates \"Hapna,\" a miracle painkiller whose lack of side effects makes it a world-changing drug. One day, Dr. Skinner disappears from the face of the Earth after releasing a message across the world's social media channels: he engineered the drug to stay in the body and mutate three years after use, killing anyone who took it. He has the only cure, he says, and if someone finds him in 30 days, then humanity will survive. Lazarus chronicles the small team on the hunt for the mad doctor , which includes acrobatic lead Axel ( Jack Stansbury ), Christin ( Luci Christian ), Leland ( Bryson Baugus ), Doug ( Jovan Jackson ), and Elaina ( Annie Wild ). The Lazarus world may be decades away from our own timeline, but its proximity in feel to our own adds a grounded layer to it that serves the narrative well. One of its biggest strengths is a clear commitment to worldbuilding . Each episode begins with an introductory interlude before the opening credits roll, providing slices of insight that develop the story world and reasons for the universal use of Hapna. The globe-trotting nature of the team's investigation allows for the easy smuggling of exposition around the crisis. The persistent presence of energetic jazz gives a frantic feel, and the characters themselves are colorful and distinct (though it would be useful to give them greater interior life earlier, so there's a stronger feeling of their uniqueness and depth). It's an engaging world that viewers enter into, but it also happens to be right at the moment of universal crisis, creating a high-stakes situation early on. The screeners under review only featured the cast of the English-language dub, but they gave strong performances. Jack Stansbury is a charismatic rogue as Axel , good-natured despite his 888-year prison sentence (it was initially three years, but doubled every time he attempted escape). Jackson's Doug exudes tough, talented field smarts, while Christian's Christin has a sultry vocal tone that regularly gives off measured, badass spy when needed (which is often). Lazarus ' biggest high point, however, is its action, which should come as no surprise to fans of the John Wick franchise. Watanabe's shows often boast strong action sequences and clever set pieces, and Stahelski's involvement pushes the envelope further. Acrobatic kicks, elegant melee combat, and clever gunplay permeate the world for a memorable anime entry. The show's biggest weakness, perhaps, is that it takes a few episodes to get into the thick of the journey, both concerning its cast and its central mystery. Even five episodes in, it's hard to say one really knows the characters in any degree of depth. That always takes time, but the story could benefit from a higher degree of attention to that dramatic need. Similarly, the plot doesn't immediately click into the search for Dr. Skinner, though once that begins in earnest, Lazarus finds inspired ways to propel the narrative forward. It's still an engaging tale that makes sure the viewer feels humanity's ever-ticking doomsday clock, following a strong team of protagonists that play off each other well . Watanabe already has a string of anime successes under his belt, from the aforementioned Cowboy Bebop and Samurai Champloo to Space Dandy , his entries in The Animatrix , and other memorable and stylish outings. Thanks to well-designed situations and action choreography , gorgeous animation, a thrilling premise, and a strong voice cast, he has another winner on his hands with Lazarus . After just five episodes, it's hard to have a sense of what may be in store going forward, but the journey so far is worth taking — at least, once the chase for the mad doctor starts moving. Lazarus is a breezy, tense, excellent original anime series , and it'll be intriguing to see where it goes from here. Lazarus is an engaging, ticking-clock anime thriller that follows a strong cast of characters. ​In 2052, humanity celebrates unprecedented peace, thanks to Hapuna&mdash;a miracle drug eradicating pain and illness. Three years later, its creator, Dr. Skinner, resurfaces with a grim revelation: Hapuna is a delayed toxin, and death looms for all who took it. With just 30 days to avert catastrophe, a global task force called Lazarus assembles to locate Skinner and develop a cure.",
+            "publishedAt": "Mon, 31 Mar 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News — collider.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "Lazarus Review: Prime Video's Harlan Coben Thriller Is A Slick But Excessively Plotted Ride - ScreenRant",
+            "url": "https://screenrant.com/harlan-coben-lazarus-tv-review/",
+            "extract": "Though his work has lived on shelves for over 30 years, the past decade has seen Harlan Coben really explode in popularity thanks to various screen adaptations of his works. Beginning with the critically acclaimed The Stranger , there have since been eight other titles with the author's name involved, including the viral viewership hit Fool Me Once and miniseries , Safe , almost all of which have been produced by Netflix. Now, Prime Video is looking to build on its prior critical success with 2023's Shelter with Lazarus . Much like the aforementioned Safe , the new series is not an adaptation of one of his three dozen novels, but an original work created by the author and BAFTA winner Danny Brocklehurst, who previously worked on five other Coben shows and is attached to two other future series. Led by Golden Globe nominee Sam Claflin, Lazarus centers on Joel \"Laz\" Lazarus , a forensic psychologist who works in a Severe Psychiatric Unit, but has his world rocked when his father, another psychiatrist, dies by suicide. As he works to process his death along with his sister, Jenna, Laz finds himself pulled into a string of cold murder cases with an unidentified connection, particularly as he begins seeing the spirits of the victims. The setup for Lazarus ' plot is interesting enough to kick off a Stir of Echoes -like formula , with each new vision and conversation leading to a new revelation of the show's big mystery and descent into a new layer of madness for our protagonist. But unlike the Kevin Bacon film, the series only gets so much mileage out of its premise and finds itself buried under too many twists. One thing Coben is inarguably known for is his ability to spin a mysterious yarn, and Lazarus certainly doesn't break this streak. Laz's interactions with the spirits of his father's former patients come with the added hook of their also being connected to a series of unsolved murders, each of which efficiently threw me off of the actual culprit was behind the killings. With six episodes totaling a little under six hours, Coben, Brocklehurst and their writing team keep things moving. The show's oscillation between an old-school cold case formula and a psychological horror drama kept me engaged enough to see where the mystery was going. ...it's clear Coben and Brocklehurst are hoping for a second season with one final big twist that leaves us with an unanswered question. But despite its smooth pace, Lazarus does start to go downhill in the final couple of episodes, which are more or less one rug pull after another to the point that you might have a hard time embracing any of the reveals. Despite promises and clues of a singular killer behind the cold cases, there becomes so many misdirects and red herrings that when we finally learn the killer's identity, it's not all that effective. Even worse is how this leads into the ending. Without getting into spoilers, it's clear Coben and Brocklehurst are hoping for a second season with one final big twist that leaves us with an unanswered question. However, we can see it coming a mile away, and it's also so uninteresting that I'm not all that convinced watching it play out, particularly as it will lead to an entirely different kind of show. Apart from its sequel setup making the dream world feel increasingly obvious, and therefore robbing viewers of some suspense, Wes Craven's A Nightmare on Elm Street remains one of the prime examples for how to deftly keep us on our toes as to what's real and what isn't. The decades since have seen some success, with one of my personal favorites being James Wan's Malignant . And that's one major area where Lazarus is a fun and nicely thrilling time. Even in scenes in which Laz is in the room with other people, his interactions with the apparent ghostly figures there are not only intriguingly abstract, but also increasingly more unpredictable when the spirits get more violent with each other and with Laz. As intriguing as the show's mystery may be, one thing that Lazarus unfortunately has working against it is that its characters don't necessarily bring the same sense of interest. That's not to say the performances of the cast are bad, as some are actually quite compelling to watch, particularly Sam Claflin as the deeply troubled Laz, Edward Hogg as the ever-shifty Olsen and David Fynn as the humorous-yet-sharply-intelligent Seth. But the writing for some of the characters is a little too surface level, to the point that it lacks thematic heft. Laz, for instance, starts off the show on a very shaky note mentally that it's not only hard to believe he's a forensic psychologist, but that his devolution toward the verge of insanity wasn't something that was already going to happen before the events of the series. All in all, Lazarus is a series that feels like it only scratched the surface of the potential it had. I can't say I'm keen on seeing a second season of the show, as it doesn't feel like there's much room for the plot to evolve or grow, and with the first set of episodes also not having any really great characters, I'm afraid it's probably a one-off that lands right in the middle of thrilling and disappointing. All six episodes of Lazarus begin streaming on Prime Video on October 22. Lazarus follows a man's return home after his father's suicide, where he encounters unexplainable disturbances. As he delves into the mystery of his father's death and his sister's murder from 25 years ago, he becomes entangled in a series of cold-case murders.",
+            "publishedAt": "Tue, 21 Oct 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Comic Book Resources",
+            "title": "Lazarus Review: Prime Video’s New Gothic Mystery Proves Harlan Coben Is Still Untouchable - Comic Book Resources",
+            "url": "https://www.cbr.com/harlan-coben-lazarus-review/",
+            "extract": "Katie Doll is a Tomatometer-approved critic, host, and MTV Movies & TV Writer for CBR. She covers film and television through reviews, features, and interviews, drawing on her love for strong storytelling. Since joining CBR in 2021, Katie has interviewed talent such as Pedro Pascal, Danai Gurira, and Christina Ricci (among others). Known for her passion for apocalyptic and genre media, Katie is a local Walking Dead expert and also dives deep into Game of Thrones , A Song of Ice and Fire , and The Last of Us . In the storytelling community, Harlan Coben is better known as the unofficial king of twists and turns. Having written dozens of books, many of which have been adapted for film or television, his signature formula never gets old. Past events are resurfaced when a new truth rises, often involving murders or accidents. It's not that Coben is writing the same thing in every story. It's that he knows what he's good at: making the narrative windmill spin in a different way than his past stories. In Prime Video 's Lazarus , Coben takes a chance on an original idea and heads straight for the screen, rather than writing it on the page first. Coben co-created the limited series with longtime collaborator Danny Brocklehurst for another round at a genre series with everything people love about Coben's works. Set in what feels like a timeless space in England, Lazarus follows forensic psychologist Joel \"Laz\" Lazarus (played by a fantastic Sam Claflin) as he becomes increasingly obsessed with uncovering the truth about his father's sudden death, and how it possibly connects to a past death in the family. It's bone-chilling, dark in nature and aesthetic, possibly supernatural and sprinkles in a bit of playful relationship drama to lighten the load. It's an easily consumable watch, indulging itself in ideas about grief's psychological impact on the mind and the power mental health professionals have over vulnerable patients, if not regulated. Lazarus ' first scene alone tells the audience what kind of show they're getting themselves into. The series opens with a version of \"The Windmills of Your Mind\" — a bold choice following the exceptional use of the song in the Season 2 finale of Severance this year. As the song plays, a young Laz discovers his twin sister's dead body in a blurry flashback. As the bloodstained boy rushes to tell his father what he's discovered, the series flashes forward to an adult Laz in a psychiatric facility, as if the building triggered a memory that is beginning to fade away with time. After a session with a taunting and sinister patient, Laz learns that his father, Dr. L, has died by suicide. What follows in the next five episodes isn't just a whodunit , but an investigation into how a death rewires the brains of those who were in the victim's orbit. Aside from Laz, Dr. L is survived by his living daughter, Jenna (Alexandra Roach), a spiritual woman who isn't technically the middle child but inhabits the characteristics of one. Laz is supported by his childhood best friend Seth (David Fynn), who happens to be a police officer, his ex-wife Bella (Karla Crome) and Bella's son Aidan (Curtis Tennant). The inclusion of these characters keeps Laz grounded as much as they can, but doctors are often the worst kinds of patients. Laz only accepts help when it has to do with the tangible investigation into his father's death, and not for the clear signs of his mental health declining. The irony of Laz's ignorance isn't lost on the series, and it's what makes him a gripping, yet complicated protagonist to follow. Bill Nighy makes several appearances as Dr. L following his death, in a form that the show never quite confirms. In addition to his father, Laz begins to see and interact with deceased patients of Dr. L in his father's office. He uses these interactions to piece together the puzzle of his father and sister's deaths, but that's not even the most interesting part. The condition of these ghosts is the mystery that's worth following, but it strangely only takes up a small fraction of the series. Are they real? Are they all in Laz's head? Whatever the case is, they serve an instrumental part in filling out the plot as an excellent plot device that better serves the darker themes of the series that transpire in real life. Lazarus sets these patients and various other suspects up as people who were failed by the mental health system. This story could've easily fallen into the trap of demonizing those with mental health issues as inherently violent. But the series debunks this by spotlighting the faults and purposeful oversights of institutions meant to help these people. Psychiatrists, detectives and police officers have exceptional power over people whose issues are stigmatized in the world. Several plot threads throughout the series show how easily they're taken advantage of and discarded when they don't fit the \"perfect victim\" mold, nor take the easiest route to self-improvement. In Lazarus , society's prejudice against the mentally ill comes back to haunt these same institutions through its victims' ghosts. In turn, it puts up a mirror to Laz's own practices and presumptions as he goes through the motion of accusing several people after another for past crimes. Lazarus follows Harlan Coben's expected habits of his stories in these moments. One minute, Laz thinks he's cracked the case, but then we remember that the series is only in its third episode. This cycle rinses and repeats a few times, until the part where literally every person is presumed guilty and then proven innocent. The thorough purge makes it easy to guess who the culprit(s) are by the end, because only so few prominent characters actually avoid time under Laz's microscope. The elimination tactic becomes the show's worst enemy. No matter how predictable they are, Lazarus does make the twists emotionally devastating punches to the guts. This, in part, is due to the superb writing that humanizes each and every character. Laz's relationships are his guide on this snaky journey, so when things get too heavy in an impromptu therapy session, he returns to his companions to bring himself back to Earth. Roach is strong as Jenna, seeing the fragility of her character but balancing it with the robustness of having to carry so much trauma without falling apart. Seth and Bella, too, help with seeing the humanity of Laz and bring out his lighter side. Though Laz's subplot with Bella and Aidan can feel like an afterthought. It's not fully fleshed out enough to earn its bigger moments that are meant to support the entire story. Lazarus wants its protagonist to be a better man than his father, a classic conflict for a man with daddy issues. Laz has to do this by stepping into his father's shoes. When Laz does something that makes him a more intelligent, empathetic person than Dr. L, the audience will cannot help but cheer for him. There's a mutual understanding between Lazarus and the audience, that people of any gender struggle with living in the shadows of those who came before them, and failing to live up to the expectations of their guardians. These types of scenes form a promise that while this story can get upside down and mystifying, it will also exist on a levelheaded spectrum. Adding to the grandeur of the series is its gothic atmosphere that has an aura of timelessness. Though it's obvious Lazarus takes place in the current world with its inclusion of modern technology, the show feels like it's transported back into an unspecified time when Laz steps into his father's baroque office. On the streets at nighttime, England is like a more refreshed Gotham with a heart of darkness within. It's almost like a place where vampires would exist, if this were the type of horror show to fully embrace the supernatural world. Looking back on its ginormous landscape of television shows, Prime Video has had a few wins among a lot of losses . The streaming services take big swings but only rarely hits anything outside the ballpark, often limiting shows with a lot of potential to bite-sized stories with inconclusive endings. Lazarus is supposedly a miniseries with a strict beginning, middle and end. In being restrictive with its story, the writing soars beyond the small problems that hardly hold the series back. It says everything that needs to be said in a short time, leaving itself on a cliffhanger that doesn't necessarily need to be continued, but keeps itself on everyone's minds long after it's been buried. That's the sign of a miniseries that knows not to get lost in its own selfishness. Based on an original story idea and written by the New York Times best-selling author Harlan Coben and BAFTA-winner Danny Brocklehurst. Lazarus follows a man (Sam Claflin) who returns home after his father's (Bill Nighy) suicide and begins to have disturbing experiences that can't be explained. He quickly becomes entangled in a series of cold-case murders as he grapples with the mystery of his father's death and his sister's murder 25 years ago.",
+            "publishedAt": "Tue, 21 Oct 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "The Times of India",
+            "title": "Lazarus Season 1 Review: Wrestling with grief and mystery, this Harlan Coben thriller struggles to deliver - The Times of India",
+            "url": "https://timesofindia.indiatimes.com/web-series/reviews/english/lazarus/season-1/seasonreview/124715698.cms",
+            "extract": "You can change your city from here. We serve personalized stories based on the selected city Board of Peace was 'bored of peace': SNL mocks Trump in cold open on Iran attacks Refrain from posting comments that are obscene, defamatory or inflammatory, and do not indulge in personal attacks, name calling or inciting hatred against any community. Help us delete comments that do not follow these guidelines by marking them offensive . Let's work together to keep the conversation civil. 5 beautiful relationship lessons we can learn from Taylor Swift and Travis Kelce's love story Kate Middleton to Kate Hudson: Standout red carpet looks from BAFTA Awards 2026 Parineeti Chopra says her comeback &lsquo;better be in a saree&rsquo;&mdash;and she definitely delivered Arjun Kapoor to Kareena Kapoor Khan: Who wore what to Sonam Kapoor's baby shower 9 traits of people who appear cold but are highly self-protective, as per psychology 7 benefits of roasted makhana for boosting energy, digestion and balance Nutrition fact of the day: Spinach doesn&rsquo;t supply usable iron unless paired with vitamin C &lsquo;A Day Turns Daark&rsquo; director Sunil Sihaag on the challenges faced during the filming of the series; says &ldquo;I had to reschedule the shooting multiple times&rdquo; - Exclusive Sunil Sihaag&rsquo;s &lsquo;A Day Turns Daark&rsquo; is to be released soon on MX Player",
+            "publishedAt": "Fri, 24 Oct 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "GamesRadar+",
+            "title": "Lazarus review: \"Unfortunately Cowboy Bebop director's new sci-fi anime never quite melds into a harmonious whole\" - GamesRadar+",
+            "url": "https://www.gamesradar.com/entertainment/anime-shows/lazarus-review/",
+            "extract": "The captivating sci-fi world of Lazarus and the impressive creatives involved isn't quite enough to dull the pain of action sequences that don't land as intended and a sometimes-flat English dub, but the raw elements do sometimes spark in a way that makes me want to take a leap of faith nonetheless. Why you can trust GamesRadar+ Our experts review games, movies and tech over countless hours, so you can choose the best for you. Find out more about our reviews policy. With only 30 days left to save all of humanity after a miracle drug turns into a nightmare, sci-fi anime Lazarus follows a team of bad apples as they hunt for a vaccine in the year 2055. There's action, intrigue, comedy, and – as expected – some incredible music. That's no shock given Lazarus is the latest project from the legendary Shinichirō Watanabe, best known for directing Cowboy Bebop and Samurai Champloo. But despite being filled with ambitious ingredients, it unfortunately never quite melds into a harmonious whole. Release date: April 5, 2025 Available on: Adult Swim, followed by Max Showrunner: Shinichirō Watanabe Episodes: 13 (5 seen for review) The basic premise is that an incredible drug called Hapna was introduced three years ago by \"lauded neuroscientist\" Dr. Skinner – a wildly effective painkiller with no known side effects that became widely adopted worldwide and used for all sorts of applications. Dr. Skinner then disappeared, only to resurface years later to say: there's a secondary effect where it mutates three years after use, and it's fatal. Even just one dose is enough to trigger it. Cue the entire world, including but not limited to our protagonists, trying to develop a vaccine, find Skinner and get one from him, or both. While it takes a moment to set this status quo, the vast majority of Lazarus is spent with the team investigating potential leads in various parts of the world from homeless encampments to massive parties to major corporations in order to track down the missing doctor or anyone that might lead them to him. This narrative conceit allows the animators to show off a number of vibrant locales while also teaming up narratively interesting pairings for more character-oriented scenes, both of which work well overall. A major marketing beat for Lazarus has for some time been that John Wick director Chad Stahelski designed action sequences for the anime. What, exactly, that means in terms of hands-on work is unclear, but Stahelski is credited as \"Action Supervisor\" and a number of action setpieces are absolutely distinct. If you're aware of Stahelski's previous work, you can certainly see the pedigree even if it's been interpreted through the skilled hands of animators from MAPPA. The John Wick franchise is known for nothing if not its action, and bringing that sensibility to a project helmed by Watanabe, who has his own fair share of experience directing stunning action, seems like a no-brainer win. On paper, anyway. But the execution often leaves something to be desired. Maybe John Wick-style action simply doesn't translate well to animation. There's something raw and real about the way Keanu Reeves handles himself and all of his enemies in the franchise. It's a grounded-yet-stylized ballet of fists, blood, and bullets. Trying to duplicate that effort into animated action in Lazarus clearly seems to have been the goal, and the vision is absolutely apparent, but it regularly comes across as messy, brief, and generally lacking clarity. And the scenes where it does actually come together, while nice in their own right, make the others look worse by comparison. It's unfair to directly compare Lazarus with Watanabe's previous projects, given the explicit differences in animation studios, talent involved, and so on. And yet, it's impossible not to; there's nothing I've seen yet in the series that even comes close to, just to name one example, the hallway broom fight scene from Cowboy Bebop: The Movie, despite it being two decades old . The underlying issue with Lazarus's action – technically accurate and novel, but clumsy in effect – is fairly representative of the other problems the series has. We've not yet reached a point where CGI looks totally natural when used in tandem with traditional animation, and so it's often distracting or uncanny rather than additive. As another example, the English dub is frequently stilted and dull despite the experienced cast, though I can't speak to the Japanese version. Maybe John Wick-style action simply doesn't translate well to animation. But when it does work, it all feels a bit effortless. There's a small segment ahead of every episode I've seen where characters provide some emotional voiceover about their prior experience with the fictional drug Hapna. It's brief, no frills, and the animation and music seems to be reused for each sequence. It's not flashy, and there's no extended parkour sequence, but it both stands out and resonates. What I've seen of Lazarus so far isn't great. It's fine – good, even. But it's ambitious as hell, featuring a killer soundtrack and creatives working on it with major bona fides that have earned the benefit of the doubt in my book. Of those I've seen, there's at least one episode where all of it comes together to be more than the sum of its parts, and there's every possibility that this happens more often than not in the second half of the season. I certainly hope so. Lazarus is set to premiere on April 5, 2025, on Adult Swim in English. New episodes will then debut in English every Thursday starting April 10, 2025. Those English episodes will debut on Max the day after airing while Japanese-language episodes with English subtitles will debut 30 days after premiere on Max. For more, check out our guides to the best anime to watch now and all the new anime on the way in 2025 and beyond. Rollin is the US Managing Editor at GamesRadar+. With over 16 years of online journalism experience, Rollin has helped provide coverage of gaming and entertainment for brands like IGN, Inverse, ComicBook.com, and more. While he has approximate knowledge of many things, his work often has a focus on RPGs and animation in addition to franchises like Pokemon and Dragon Age. In his spare time, Rollin likes to import Valkyria Chronicles merch and watch anime. Please logout and then login again, you will then be prompted to enter your display name.",
+            "publishedAt": "Mon, 31 Mar 2025 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Samuel Goldwyn Films",
+            "url": "https://www.youtube.com/watch?v=3Dyd0KrFcaw",
+            "extract": "Verified public, embeddable promotional trailer: Lazarus: The Awakening | Official Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 5,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 1625,
+          "candidatesFound": 48,
+          "articlesFetched": 7,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 4,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 1,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 7,
+            "resolutionFailed": 36,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": [
+              "collider.com",
+              "variety.com",
+              "screenrant.com",
+              "cbr.com",
+              "timesofindia.indiatimes.com",
+              "gamesradar.com"
+            ]
+          },
+          "independentReviewCount": 5,
+          "videoReviewLeads": 0,
+          "videoReviewLeadUrls": [],
+          "distinctReviewPublishers": [
+            "collider.com",
+            "screenrant.com",
+            "cbr.com",
+            "timesofindia.indiatimes.com",
+            "gamesradar.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia",
+          "encyclopediaUnavailableReason": null,
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
+        "youtubeVideoId": "3Dyd0KrFcaw",
+        "youtubeVideoTitle": "Lazarus: The Awakening | Official Trailer",
+        "youtubeChannel": "Samuel Goldwyn Films",
+        "homepage": "https://www.adultswim.com/videos/lazarus",
+        "tagline": "Getting out of prison was easy. Now he has to save the world.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "conspiracy",
+          "fugitive",
+          "criminal underworld",
+          "task force",
+          "miracle drug",
+          "neuroscientist",
+          "global threat",
+          "anime",
+          "wonder",
+          "near future",
+          "action thriller",
+          "team up"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/tv/231003-lazarus/watch?locale=US",
+          "flatrate": [
+            "HBO Max Amazon Channel",
+            "Adult Swim",
+            "HBO Max"
+          ],
+          "rent": [],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 231003,
+          "imdb_id": "tt28454008",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 437408,
+          "tvrage_id": null,
+          "wikidata_id": "Q121095142",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": "lazarus_jp"
+        },
+        "releaseDate": "2025-04-06",
+        "genres": [
+          "Sci-Fi & Fantasy",
+          "Action & Adventure",
+          "Animation"
+        ],
+        "platforms": [],
+        "cast": [
+          "Mamoru Miyano",
+          "Makoto Furukawa",
+          "Maaya Uchida",
+          "Yuma Uchida",
+          "Manaka Iwami",
+          "Megumi Hayashibara"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "Sola Entertainment",
+          "MAPPA",
+          "Williams Street"
+        ],
+        "networks": [
+          "Adult Swim",
+          "TV Tokyo",
+          "TV Aichi",
+          "TVQ",
+          "TV Osaka",
+          "TVh",
+          "TSC"
+        ],
+        "runtime": null,
+        "episodeRuntime": [
+          25
+        ],
+        "seasons": 1,
+        "episodes": 13,
+        "status": "Ended",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "Japan",
+          "United States"
+        ],
+        "rating": 7.5,
+        "ratingScale": 10,
+        "votes": 148,
+        "poster": "https://image.tmdb.org/t/p/w780/8ViqUWPWh6aPZGQA57FMRVmaXZ1.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/fgcSUbheJ2nml1g7y5QNvR4s16d.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.0/10"
+          }
+        ],
+        "omdbAwards": "Nominated for 1 Primetime Emmy. 1 win & 2 nominations total",
+        "omdbBoxOffice": "",
+        "omdbRated": "TV-MA"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -18884,8 +19181,8 @@
     },
     "2026-12-18": {
       "articles": 0,
-      "requests": 22,
-      "tokens": 40266
+      "requests": 25,
+      "tokens": 45731
     }
   },
   "history": [],
