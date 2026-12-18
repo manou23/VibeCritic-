@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T10:16:18.810Z",
+  "updatedAt": "2026-12-18T13:17:50.148Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -687,17 +687,17 @@
         "popularity": 29.1434,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-20T22:58:43.632Z",
-      "updatedAt": "2026-12-17T16:16:12.354Z",
-      "nextAttemptAt": "2026-12-17T22:16:12.354Z",
+      "updatedAt": "2026-12-18T13:17:48.658Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Cunk on Cinema",
-      "resumeStatus": "queued"
+      "lastError": "Article needs at least three distinct analysis headings",
+      "resumeStatus": null
     },
     "series:300523": {
       "key": "series:300523",
@@ -17755,6 +17755,30 @@
       "article": null,
       "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
       "resumeStatus": "queued"
+    },
+    "game:906504": {
+      "key": "game:906504",
+      "type": "game",
+      "id": "906504",
+      "title": "Nine Sols",
+      "item": {
+        "type": "game",
+        "id": "906504",
+        "name": "Nine Sols",
+        "date": "2024-05-29",
+        "popularity": 394,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-18T13:17:50.147Z",
+      "updatedAt": "2026-12-18T13:17:50.147Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -17906,8 +17930,8 @@
     },
     "2026-12-18": {
       "articles": 0,
-      "requests": 9,
-      "tokens": 14699
+      "requests": 12,
+      "tokens": 24790
     }
   },
   "history": [],
