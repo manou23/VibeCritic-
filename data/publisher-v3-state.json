@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-18T23:25:39.308Z",
+  "updatedAt": "2026-12-19T07:18:34.551Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -17506,16 +17506,16 @@
         "popularity": 3.8762,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-17T19:17:15.938Z",
-      "updatedAt": "2026-12-17T19:17:15.938Z",
+      "updatedAt": "2026-12-19T07:16:14.274Z",
       "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4"
     },
     "series:296244": {
       "key": "series:296244",
@@ -19858,6 +19858,81 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1884240": {
+      "key": "movie:1884240",
+      "type": "movie",
+      "id": "1884240",
+      "title": "Doomsday Avengers",
+      "item": {
+        "type": "movie",
+        "id": "1884240",
+        "name": "Doomsday Avengers",
+        "date": "2026-12-04",
+        "preview": false,
+        "popularity": 33.4746,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-19T07:16:16.293Z",
+      "updatedAt": "2026-12-19T07:16:16.848Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0"
+    },
+    "game:850708": {
+      "key": "game:850708",
+      "type": "game",
+      "id": "850708",
+      "title": "Rise of the Ronin",
+      "item": {
+        "type": "game",
+        "id": "850708",
+        "name": "Rise of the Ronin",
+        "date": "2024-03-22",
+        "popularity": 285,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-19T07:16:18.048Z",
+      "updatedAt": "2026-12-19T07:18:32.693Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter output truncated at token limit (finish_reason=length); initial draft failed local quality validation: Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "series:207668": {
+      "key": "series:207668",
+      "type": "series",
+      "id": "207668",
+      "title": "The Legend of ShenLi",
+      "item": {
+        "type": "series",
+        "id": "207668",
+        "name": "The Legend of ShenLi",
+        "date": "2024-03-18",
+        "preview": false,
+        "popularity": 30.6962,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-19T07:18:34.550Z",
+      "updatedAt": "2026-12-19T07:18:34.550Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -20011,6 +20086,11 @@
       "articles": 0,
       "requests": 37,
       "tokens": 92380
+    },
+    "2026-12-19": {
+      "articles": 0,
+      "requests": 4,
+      "tokens": 5013
     }
   },
   "history": [],
