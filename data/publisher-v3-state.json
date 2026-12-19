@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-19T19:18:13.067Z",
+  "updatedAt": "2026-12-19T19:53:38.391Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -16912,16 +16912,17 @@
         "popularity": 394,
         "source": "RAWG"
       },
-      "status": "queued",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-18T13:17:50.147Z",
-      "updatedAt": "2026-12-18T13:17:50.147Z",
+      "updatedAt": "2026-12-19T19:53:36.109Z",
       "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter output truncated at token limit (finish_reason=length); initial draft failed local quality validation: Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
     },
     "series:250670": {
       "key": "series:250670",
@@ -19162,6 +19163,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:333101": {
+      "key": "series:333101",
+      "type": "series",
+      "id": "333101",
+      "title": "Treasure Island",
+      "item": {
+        "type": "series",
+        "id": "333101",
+        "name": "Treasure Island",
+        "date": "2026-10-11",
+        "preview": false,
+        "popularity": 8.3823,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-19T19:53:38.390Z",
+      "updatedAt": "2026-12-19T19:53:38.390Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19318,8 +19344,8 @@
     },
     "2026-12-19": {
       "articles": 1,
-      "requests": 14,
-      "tokens": 29916
+      "requests": 17,
+      "tokens": 35312
     }
   },
   "history": [],
