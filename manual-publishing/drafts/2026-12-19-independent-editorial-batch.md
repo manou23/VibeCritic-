@@ -217,26 +217,26 @@ Les premières images, le synopsis officiel complet et les déclarations de l’
 
 ---
 
-## 10 — Dune: Part Three: ¿puede el cierre convertir la escala épica en conflicto íntimo?
-**Idioma:** español | **Tipo:** película | **Estado:** borrador
+## 10 — Gatto: ¿puede una historia felina renovar la animación de Pixar?
+**Idioma:** español | **Tipo:** película de animación | **Estado:** borrador
 
-**Título SEO:** Dune: Part Three: el desafío de cerrar una saga sin perder su dimensión humana
-**Descripción SEO:** Una lectura anticipada de Dune: Part Three a partir de su presencia en el calendario de estrenos, centrada en las expectativas narrativas y los límites de lo confirmado.
+**Título SEO:** Gatto: lo que sabemos de la próxima película de Pixar para 2027
+**Descripción SEO:** Pixar prepara Gatto, una película de animación dirigida por Enrico Casarosa y prevista en el calendario español para marzo de 2027. Una lectura de sus expectativas y límites informativos.
 
-### Lo verificable
-El calendario de la Film Distributors’ Association incluye Dune: Part Three entre los estrenos previstos para el viernes 18 de diciembre de 2026 en el Reino Unido. La ficha identifica a Warner Bros. como distribuidora. Esta referencia confirma la programación británica recogida por la asociación, pero no debe confundirse automáticamente con fechas de estreno de otros territorios.
+### Lo confirmado
+El calendario de estrenos de The Walt Disney Company Spain, actualizado el 26 de noviembre de 2026, incluye Gatto para el 5 de marzo de 2027. La ficha la clasifica como animación y aventura, e identifica a Enrico Casarosa como director. El documento advierte que las fechas pueden cambiar. No ofrece en esa entrada una sinopsis ni un reparto, por lo que no debemos inventar detalles de personajes o argumento.
 
-### El problema de la escala
-Una saga de ciencia ficción puede crecer en geografía, política y espectáculo hasta el punto de que sus personajes parezcan piezas de un tablero. El cierre tiene la tarea inversa: devolver peso emocional a las decisiones individuales sin reducir la complejidad del mundo. En una historia asociada a profecías, poder y consecuencias colectivas, el desenlace debe mostrar qué significa ganar y qué se ha perdido en el proceso.
+### La oportunidad creativa
+Una película cuyo título remite a un gato puede invitar a imaginar una historia pequeña, íntima o urbana, pero eso sería especulación. Lo que sí puede analizarse es el desafío de la animación original dentro de una industria en la que las franquicias conocidas ocupan buena parte del calendario. Una propuesta nueva necesita una premisa visual y emocional que pueda explicarse sin depender de referencias previas.
 
-La expectativa visual es inevitable, pero no debería ser el único criterio. La escala funciona cuando expresa una idea: una multitud, un paisaje o una batalla importan porque cambian la vida de alguien o revelan el coste de una decisión. Si la película se limita a aumentar el tamaño de las imágenes, el impacto puede ser inmediato y, a la vez, pasajero.
+La animación permite construir espacios y movimientos que una película de acción real no podría reproducir del mismo modo. Sin embargo, la libertad visual no garantiza una narración memorable. La clave estará en que el diseño del mundo, el ritmo y los personajes trabajen juntos, en lugar de convertir la película en una sucesión de imágenes llamativas.
 
-### Qué conviene observar
-La adaptación tendrá que equilibrar la resolución de los conflictos con la ambigüedad moral que hace interesante a la ciencia ficción política. También deberá ofrecer un cierre emocional satisfactorio sin fingir que todas las consecuencias pueden desaparecer con una victoria.
+### Qué falta por conocer
+La ficha pública consultada no permite afirmar dónde transcurre la historia, quiénes son sus protagonistas ni qué tono tendrá. Tampoco permite anticipar si será una comedia, una aventura familiar o una mezcla de géneros. Esas preguntas deberán esperar a una sinopsis oficial, un tráiler o materiales de prensa más completos.
 
-**Pronóstico crítico:** el desenlace será más convincente si privilegia las consecuencias humanas del poder sobre la mera acumulación de espectáculo. Es una expectativa de análisis, no una afirmación sobre escenas o decisiones argumentales aún no verificadas en la fuente citada.
+**Lectura editorial:** Gatto merece seguimiento precisamente porque la información pública aún es limitada. La mejor cobertura ahora consiste en explicar qué está confirmado y reservar el juicio sobre su identidad narrativa hasta que Pixar muestre la película con mayor claridad.
 
-**Fuente:** [Film Distributors’ Association — All Future Releases](https://filmdistributorsassociation.com/release-schedule/all-future-releases/)
+**Fuente:** [The Walt Disney Company Spain — Calendario previsto de estrenos (actualizado 26/11/2026)](https://lumiere-a.akamaihd.net/v1/documents/calendario_de_estrenos_disney_espana_26_f695c5e0.pdf)
 
 ---
 
