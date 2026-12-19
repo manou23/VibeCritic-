@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-19T13:17:29.550Z",
+  "updatedAt": "2026-12-19T16:19:05.698Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -17085,194 +17085,17 @@
         "popularity": 10.6401,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-12-18T10:12:44.505Z",
-      "updatedAt": "2026-12-18T10:14:40.097Z",
-      "nextAttemptAt": "2026-12-18T11:14:40.097Z",
-      "evidence": {
-        "title": "Frisco King",
-        "type": "series",
-        "collectedAt": "2026-12-18T10:12:48.775Z",
-        "sourceId": "series:296244",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/tv/296244",
-        "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/tv/296244",
-            "extract": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Frisco_King",
-            "extract": "Frisco King is an upcoming American crime comedy drama television series created by Taylor Sheridan for Paramount+. A spin-off of the series Tulsa King, it stars Samuel L. Jackson as Russell Lee Washington Jr. The series is scheduled to stream exclusively on Paramount+ on December 18, 2026. == Premise == The series follows Russell Lee Washington Jr, a New Orleans gangster and mob hitman who, after refusing an order to kill Dwight \"The General\" Manfredi, relocates to the Dallas–Fort Worth suburb of Frisco, Texas, to build his own criminal enterprise. He discovers a hustler's playground hidden beneath the polished surface of American suburbia, and recruits an ambitious protégé, a loyal driver, and a growing network of eccentric partners. == Cast and characters == === Main === Samuel L. Jackson as Russell Lee Washington Jr., an ex-con and former New York mob hitman who defies an order to kill Dwight Manfredi and relocates to Frisco, Texas, to start his own criminal operation. Asa Germann as Teddy, a \"sharp, savvy, entrepreneurial\" college dropout who draws Washington's attention and becomes entwined in his schemes. Kai Caster as Keith, a polite valet at the Sandman Hotel who becomes involved...",
-            "receptionExtract": "== Reception == On the [[review aggregator]] website [[Rotten Tomatoes]], 55% of 11 critics' reviews are positive, with an average rating of 6.6/10. {{Cite Rotten Tomatoes |id=frisco_king |type=tv |season=1 |access-date=2026-12-17 |publisher_hide=y}}{{cbignore}} [[Metacritic]], which uses a [[weighted arithmetic mean|weighted average]], assigned the series a score of 55 out of 100, based on 6 critics, indicating \"mixed or average\" reviews. {{Cite Metacritic |id=frisco-king |type=tv |access-date=2026-12-17 |publisher_hide=y}}{{cbignore}}",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Wikipedia — Reception section",
-            "url": "https://en.wikipedia.org/wiki/Frisco_King#Reception",
-            "extract": "== Reception == On the [[review aggregator]] website [[Rotten Tomatoes]], 55% of 11 critics' reviews are positive, with an average rating of 6.6/10. {{Cite Rotten Tomatoes |id=frisco_king |type=tv |season=1 |access-date=2026-12-17 |publisher_hide=y}}{{cbignore}} [[Metacritic]], which uses a [[weighted arithmetic mean|weighted average]], assigned the series a score of 55 out of 100, based on 6 critics, indicating \"mixed or average\" reviews. {{Cite Metacritic |id=frisco-king |type=tv |access-date=2026-12-17 |publisher_hide=y}}{{cbignore}}",
-            "kind": "encyclopedia-reception"
-          },
-          {
-            "name": "OMDb",
-            "url": "https://www.omdbapi.com/",
-            "extract": "IMDb ID: tt37196475. External ratings: . Awards: N/A. Box office: . Content rating: N/A",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "TMDB supplemental metadata",
-            "url": "https://www.themoviedb.org/tv/296244",
-            "extract": "Tagline: All hail the new king.. Budget: not supplied. Revenue: not supplied. Keywords: texas, hitman, spin off, ex-con. Watch providers (unavailable):",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "ScreenRant",
-            "title": "Taylor Sheridan's Return Makes Frisco King Even Better Than The Original | Review - ScreenRant",
-            "url": "https://screenrant.com/frisco-king-season-1-review/",
-            "extract": "Thanks in large part to the return of Taylor Sheridan to the writers' room and the arrival of Samuel L. Jackson, the first three episodes of Frisco King signal that this is a rare spinoff show that manages to surpass its original series. Originally titled NOLA King before trading the bayous and bourbon of Louisiana for the sunshine and suburbs of Texas, Frisco King follows Jackson as Russell Lee Washington Jr., a former hitman following in the footsteps of Sylvester Stallone's Dwight Manfredi. After briefly appearing at the end of Tulsa King season 3 , Lee is back to establish his own criminal empire in Frisco, a large suburb of Dallas. Lee brings his old-school gangster ways and charms to a very unfamiliar new environment and, as the trailers for Frisco King have already teased, leans on a much younger crowd to get his new enterprise up and running. With a winning formula borrowed from Tulsa King , some major star power in Jackson, and the ever-impressive writing of Taylor Sheridan, Frisco King always had potential. While the entire season was not available for review, the first three episodes of Frisco King seem to live up to that potential and even find a way to surpass Tulsa King . It may not have reinvented the wheel, and it has a handful of issues, but Frisco King is a worthy new entry in Sheridan's long list of shows . Frisco King isn't exactly a groundbreaking show. Anyone who has seen Tulsa King will immediately recognize the same formula being used in Frisco King . Like Dwight before him, Lee is a talkative, old-school gangster living in a world that has passed him by. It features a familiar sense of humor, moneymaking schemes, a fish-out-of-water story, and it often feels like \"dad TV.\" Frisco King is basically Tulsa King season 4.5, and it doesn't do a lot to differentiate itself from its original show. Frisco King 's similarities to Tulsa King can, at times, hold it back. Aside from a unique pilot episode that saw Lee briefly return to New Orleans, the first three episodes end up being rather predictable. In being so similar to Dwight, Lee has also inherited some of the older character's problems. Both are prone to long-winded rants about the good old days before oat milk made its way into coffee, both follow the same blueprint for taking over their respective cities, and both encounter the same culture shock moments. They even both have young and ambitious locals who serve as their second-in-command. While Frisco King doesn't reinvent the Tulsa King formula, Jackson and Sheridan execute parts of that formula better than the original show did. Most notably, Samuel L. Jackson's personal brand of charisma is far better suited to this kind of story than Sylvester Stallone's was. Stallone is undoubtedly a fine actor, but he's known as an action star first and foremost. Jackson's carefree, amiable disposition and expletive-laden bouts of fury work better for the kind of story Frisco King tries to tell. Frisco King is neither revolutionary nor must-watch television, but there are far worse ways to pass the time. Jackson is able to play the part of a smooth-talking conman so well that I never questioned him the way I sometimes questioned Stallone as Dwight Manfredi. Whether he's goading a frat bro into placing a risky sports bet or greasing the palms of a car sales agent, Jackson's charisma oozes through every pore of Lee. Taylor Sheridan's writing and a stellar funk and jazz soundtrack also help maintain the momentum of Lee's longer tangents and rants. Together, Jackson and Sheridan manage to make even the most inane conversations witty and entertaining. One of the few departures Frisco King takes from the Tulsa King formula works tremendously well in Lee's favor. Unlike Dwight, who is constantly painted as a caring and ultimately good anti-hero, Lee is allowed to be outright villainous. He steals from children, takes advantage of very young women, and has no great remorse about the people he hurts. It's a great decision that makes Frisco King feel more like a proper gangster drama, a feeling Tulsa King often lacks. Like Tulsa King , Frisco King is not prestige television. It is, however, entertaining, and its first three episodes are far better than the start of Tulsa King season 1. Jackson is perfectly cast and has a script that is strong enough to support him while also giving him enough freedom to put his own mark on the role. Frisco King even manages to overcome its boring setting and inject it with a unique take on the crime genre. Frisco King is neither revolutionary nor must-watch television, but there are far worse ways to pass the time. For all the ways Frisco King improves upon the Tulsa King formula, the spinoff show also has some problems that are uniquely its own. Frisco King has a fundamental problem stemming from its setting: the suburbs of Frisco, Texas, aren't that interesting, and Lee isn't enough of an outsider to make it more interesting. The fish-out-of-water storyline in Frisco King doesn't work as well as it does in Tulsa King , with an old-world New York mafioso encountering the American South. Sheridan also seems to be running out of ideas for interesting new criminal endeavors. Lee's main sources of income could have been dreamt up by the average horny college student, a rare point where it loses to Tulsa King . It doesn't help that most of these scam ideas seem to conveniently fall directly into Lee's lap thanks to just finding Asa Germann's Teddy in a coffee shop. Lee is a very passive and reactive protagonist; it wasn't even his idea to go to Frisco. The most creative and original idea Lee comes up with in the first three episodes boils down to using marketing. Frisco King also hints at a big departure from Tulsa King that I worry won't see through to the end. Most notably, Frisco King moves the franchise to the suburbs. Lee tailors his scams and schemes to his setting, and the idea of an old-school gangster invading suburbia has a lot of promise. As a Black man, Lee is also perfectly primed to explore white privilege and other social issues. Frisco King starts to say something meaningful about these topics, but in its first three episodes, it quickly pivots away from them before fully engaging in that conversation. Hopefully, the rest of the show will keep on these threads. Some of Sheridan's more recent shortcomings as a writer have also appeared in Frisco King . His newest show, like Landman before it, is prone to depicting female characters as unintelligent and frequently uses them for their bodies, both within the story of the show and in several prolonged and grotesque shots of their cleavage and posteriors. Sheridan also makes sure to emphasize that Savannah Gann and Lilah Pate's characters are barely 18, which only makes their scenes more uncomfortable. With any luck, most of these issues are simply growing pains that the second half of Frisco King will be able to sort out. Jackson and Sheridan are a great duo that has more than earned the benefit of the doubt, but there are some early flaws in this show that are impossible to ignore. On the whole, Frisco King won't blow you away, but it will give you everything you've come to expect from Samuel L. Jackson and Taylor Sheridan. Namely, a fun time. The first two episodes of Frisco King arrive Friday, December 18, on Paramount+, followed by weekly episode releases through January 29, 2027.",
-            "publishedAt": "Wed, 16 Dec 2026 15:00:19 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Collider",
-            "title": "Taylor Sheridan’s ‘Frisco King’ Is Sharp, Funny, and a Breath of Fresh Air for the Crime Genre | Review - Collider",
-            "url": "https://collider.com/frisco-king-review-samuel-l-jackson-taylor-sheridan/",
-            "extract": "Of all the shows in Taylor Sheridan 's vast TV empire, Tulsa King is arguably the most approachable and easiest to follow. The Sylvester Stallone -starring series is rooted in a simple premise executed to flawless effect: a recently incarcerated gangster is sent to Tulsa, Oklahoma, to kickstart his own crime empire. It's a setup that's stood the test of time, with the smash-hit Paramount+ series running for four seasons so far and a fifth on the way , but now Sheridan is taking his biggest swing yet with Tulsa King by turning it into its own franchise. Tulsa King Season 3 introduced fans to Russell Lee Washington Jr. — a highly skilled mob assassin with a history with Dwight \"The General\" Manfredi — played by none other than Samuel L. Jackson . After helping Dwight take down one of his most ruthless foes to date, Lee said goodbye to the Tulsa crew and headed back to his hometown of New Orleans. That set the stage perfectly for NOLA King , the franchise's first spin-off, but after some creative retooling, it became Frisco King , a ludicrously entertaining and particularly witty chapter in Sheridan's repertoire. Picking up shortly after Lee's adventures with Dwight and the gang in Tulsa King , the franchise's new hero heads back to his old stomping grounds of New Orleans, Louisiana. Lee may have retired from contract killing, but that doesn't mean he's said goodbye to his life of crime, but his attempt to stake a claim in his hometown doesn't go according to plan. Deciding it's time for a change and getting some help from his old friend Dwight, Lee relocates to the suburbs of Frisco, Texas, where he begins to establish himself in the untapped market of white-collar crime . Lee has no problem delivering vengeance upon Dwight's foes in Tulsa King , but those expecting Frisco King to be an action-packed spectacle with rampant gunfights and MobLand -style violence may want to temper their expectations. The first three episodes of Frisco King contain none of that. Instead, Sheridan focuses on smaller-scale crime capers, with not even local lemonade stands safe from Lee's get-rich-quick schemes. It's a nice change of pace from the more dire world of Tulsa King , and tonally it fits, as Frisco King is perhaps the funniest show Sheridan has made to date , with Jackson's razor-sharp wit and Lee's genuine bewilderment of suburban life making for a hysterical combination. As those who have been following the show closely already know, Frisco King was originally supposed to take place in NOLA before the big creative overhaul. It's a shame that a vibrant city like New Orleans didn't get to take center stage here, with the show instead opting for more familiar territory for Sheridan in a state where Landman and Dutton Ranch take place. Still, about half of the first episode offers a consolation prize by taking full advantage of NOLA. Once the show makes the big move to Texas, though, it doesn't feel like a copy of those aforementioned Sheridan series and has its own distinct visual style and identity. While Tulsa King has a grayer, more washed-out color palette (appropriate for its darker tone), Frisco King is bright, vibrant, and colorful to match its carefree suburbia. Give Samuel L. Jackson the right script, and he'll sprint to charismatic glory. In Frisco King , Sheridan does just that for his leading man , and the Oscar-nominated actor seems to be having the time of his life playing Lee while still making him a very different version of the gunslinging assassin we met in Tulsa King . A large part of that is the more white-collar crime work, but another is how different he feels from Dwight. While Dwight tends to brute-force his way through problems when things don't go his way, Lee is more of a clever con artist, favoring more calculated solutions. Fans of Jackson will also be delighted that his signature catchphrase, which includes the letters M and F, is also a character in its own right. Speaking of Dwight, Stallone and a couple of other familiar faces from Tulsa King stop by for a quick cameo , and they're used appropriately without overstaying their welcome, making for some very fun interactions with Lee. Surprisingly, especially compared with the flagship series, Frisco King has a pretty small supporting cast, at least so far. The closest thing to a supporting player is Gen V 's Asa Germann , who is a perfect fit in the role of Lee's con man in training. With Frisco King premiering the same day Tulsa King Season 4 ends , some fans may expect Frisco King to chase that same adrenaline rush, but that's not the kind of show it's trying to be. It takes a much slower, more methodical, and more light-hearted approach to crime in the least crime-ridden place possible. If anything, the spin-off has more in common with Tulsa King Season 1 than with the later entries, and that's perfectly okay. Frisco King successfully stands on its own by refusing to be a carbon copy of Tulsa King set in a different state. Instead, much like Lee in the show, the series chooses to chart its own destiny and is all the better for it — consistently charming, funny, and endearing thanks to sharp writing and a fantastic lead performance from Jackson. Taylor Sheridan making a hit show is as obvious as water being wet at this point, but Frisco King is destined to be another shiny jewel in his TV crown.",
-            "publishedAt": "Wed, 16 Dec 2026 15:00:12 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "YouTube — FilmSelect",
-            "url": "https://www.youtube.com/watch?v=6RWaaX-R25Y",
-            "extract": "Verified public, embeddable promotional trailer: FRISCO KING Official Trailer 2 (2026) Sylvester Stallone, Samuel L. Jackson, Tulsa King Spin-Off",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 2,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS",
-            "Google News localized RSS",
-            "YouTube Data API video-review discovery"
-          ],
-          "feedsSearched": 43,
-          "feedItems": 1237,
-          "candidatesFound": 42,
-          "articlesFetched": 2,
-          "fetchDiagnostics": {
-            "attempted": 42,
-            "httpErrors": 8,
-            "untrustedFinalUrl": 6,
-            "shortOrEmptyArticle": 4,
-            "fetchExceptions": 0,
-            "aggregatorResolved": 4,
-            "resolutionFailed": 22,
-            "ampFallbackAttempted": 0,
-            "ampFallbackSucceeded": 0,
-            "finalHosts": [
-              "hollywoodreporter.com",
-              "variety.com",
-              "collider.com",
-              "screenrant.com"
-            ]
-          },
-          "independentReviewCount": 2,
-          "videoReviewLeads": 0,
-          "videoReviewLeadUrls": [],
-          "distinctReviewPublishers": [
-            "screenrant.com",
-            "collider.com"
-          ],
-          "officialSourceCollected": false,
-          "catalogSource": "TMDB",
-          "encyclopediaSource": "Wikipedia",
-          "encyclopediaUnavailableReason": null,
-          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
-        },
-        "reviewReadiness": "review",
-        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
-        "youtubeVideoId": "6RWaaX-R25Y",
-        "youtubeVideoTitle": "FRISCO KING Official Trailer 2 (2026) Sylvester Stallone, Samuel L. Jackson, Tulsa King Spin-Off",
-        "youtubeChannel": "FilmSelect",
-        "homepage": "https://www.paramountplus.com/shows/frisco-king",
-        "tagline": "All hail the new king.",
-        "budget": null,
-        "revenue": null,
-        "keywords": [
-          "texas",
-          "hitman",
-          "spin off",
-          "ex-con"
-        ],
-        "watchProviders": null,
-        "externalIds": {
-          "id": 296244,
-          "imdb_id": "tt37196475",
-          "freebase_mid": null,
-          "freebase_id": null,
-          "tvdb_id": 464494,
-          "tvrage_id": null,
-          "wikidata_id": "Q139592499",
-          "facebook_id": null,
-          "instagram_id": null,
-          "twitter_id": null
-        },
-        "releaseDate": "2026-12-18",
-        "genres": [
-          "Crime",
-          "Drama",
-          "Comedy"
-        ],
-        "platforms": [],
-        "cast": [
-          "Samuel L. Jackson",
-          "Asa Germann",
-          "Kai Caster",
-          "Lilah Pate",
-          "Savanna Gann"
-        ],
-        "crew": [],
-        "productionCompanies": [
-          "101 Studios",
-          "Bosque Ranch Productions",
-          "Balboa Productions",
-          "Paramount Television Studios"
-        ],
-        "networks": [
-          "Paramount+"
-        ],
-        "runtime": null,
-        "episodeRuntime": [],
-        "seasons": 1,
-        "episodes": 8,
-        "status": "Returning Series",
-        "originalLanguage": "en",
-        "productionCountries": [
-          "United States"
-        ],
-        "rating": 10,
-        "ratingScale": 10,
-        "votes": 1,
-        "poster": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-        "externalRatings": [],
-        "omdbAwards": "N/A",
-        "omdbBoxOffice": "",
-        "omdbRated": "N/A"
-      },
+      "updatedAt": "2026-12-19T16:18:52.995Z",
+      "nextAttemptAt": null,
+      "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout",
-      "resumeStatus": "queued"
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
     },
     "game:906504": {
       "key": "game:906504",
@@ -19487,6 +19310,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1384528": {
+      "key": "movie:1384528",
+      "type": "movie",
+      "id": "1384528",
+      "title": "O.M: Operation Mole",
+      "item": {
+        "type": "movie",
+        "id": "1384528",
+        "name": "O.M: Operation Mole",
+        "date": "2026-11-19",
+        "preview": false,
+        "popularity": 32.7927,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-19T16:19:05.697Z",
+      "updatedAt": "2026-12-19T16:19:05.697Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19643,8 +19491,8 @@
     },
     "2026-12-19": {
       "articles": 1,
-      "requests": 7,
-      "tokens": 20204
+      "requests": 11,
+      "tokens": 25216
     }
   },
   "history": [],
