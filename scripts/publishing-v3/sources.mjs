@@ -254,7 +254,16 @@ export function matchesReviewIdentity(item,title,type,releaseDate = "") {
   const words = normalizeWords(itemText);
   const overlap = titleTokens.filter(token=>words.includes(token)).length;
   const normalizedItem = normalizeWorkTitle(itemText);
-  const exactTitleMatch = Boolean(normalizeWorkTitle(title)) && normalizedItem.includes(normalizeWorkTitle(title));
+  const normalizedTitle = normalizeWorkTitle(title);
+  const exactTitleMatch = Boolean(normalizedTitle) && normalizedItem.includes(normalizedTitle);
+  // A one-word catalog title is highly ambiguous when it appears inside a
+  // longer franchise/work title (e.g. "Banana" inside "Super Monkey Ball
+  // Banana Rumble"). For these titles, accept only reviews whose headline
+  // begins with the catalog title; description-only substring matches are
+  // not sufficient evidence of work identity.
+  const headlineWords = normalizeWords(item?.title || "");
+  const singleWordTitleMatchesHeadline = titleTokens.length !== 1 ||
+    headlineWords[0] === titleTokens[0];
   const releaseYear = String(releaseDate || "").slice(0,4);
   const titleHasReleaseYear = Boolean(releaseYear) &&
     new RegExp("(^|[^0-9])" + releaseYear + "([^0-9]|$)").test(itemText);
@@ -273,7 +282,7 @@ export function matchesReviewIdentity(item,title,type,releaseDate = "") {
       : /\b(film review|movie review|tv series|television series|episode review)\b/i.test(itemText);
   const reviewSignal = /review|reviews|critic|critique|verdict|worth (?:playing|watching)|reseña|resena|crítica|critica|kritik|rezension|مراجعة|نقدية|समीक्षा|recensione|recensione|評論|レビュー|影评|影評/i.test(itemText);
   return reviewSignal && overlap >= Math.min(2,titleTokens.length) && exactTitleMatch &&
-    shortTitleHasYear && !mediumMismatch;
+    singleWordTitleMatchesHeadline && shortTitleHasYear && !mediumMismatch;
 }
 
 async function collectIndependentReviews(title,type,releaseDate = "") {
