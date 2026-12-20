@@ -3,12 +3,18 @@ import { createState, enqueue, transition, chooseJob, deferEvidenceCandidate, re
 import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
-import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
+import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle, requireEditorialApproval } from "./writer.mjs";
 import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, determineReviewReadiness, extractAmpHtmlUrl, articleStructuredText, selectArticleExtract, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+
+assert.deepEqual(requireEditorialApproval({skipped:false,review:{approved:true,score:8,factualRisk:"low",repetition:"low",exaggeration:"low"}}),{approved:true,score:8,factualRisk:"low",repetition:"low",exaggeration:"low"});
+assert.throws(()=>requireEditorialApproval({skipped:true,reason:"Gemini editorial review timed out"}),/Editorial AI review unavailable; publishing deferred/);
+assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:false,score:8,factualRisk:"low",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
+assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:6.9,factualRisk:"low",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
+assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:8,factualRisk:"high",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
 
 const deferredState=createState();
 const deferredJob=enqueue(deferredState,{type:"movie",id:"evidence-retry-test",name:"Evidence Retry Test"},Date.UTC(2026,11,17)).job;
