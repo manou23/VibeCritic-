@@ -487,6 +487,8 @@ await saveState(createState(),stateFile);
 assert.equal((await loadState(stateFile)).version,3);
 
 // OpenAI is primary; Gemini remains available for explicitly pinned retries and fallback tests.
+// Keep provider-order contract tests independent from persistent quota state.
+process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "false";
 process.env.GEMINI_API_KEY = "test-gemini-writer-key";
 process.env.PUBLISHER_V3_GEMINI_ENABLED = "true";
 delete process.env.PUBLISHER_V3_GEMINI_MODEL;
