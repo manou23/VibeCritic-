@@ -123,7 +123,7 @@ También falta saber qué significa aquí «remasterización»: resolución y re
 La pregunta decisiva será si el humor visual y la conducción conservan su ritmo. Si la ciudad vuelve a sentirse como un lugar vivo y no como una lista de tareas, la vuelta tendrá sentido más allá del recuerdo. Es una valoración prospectiva, no una afirmación sobre el resultado final.
 
 **Fuente:** [Xbox Wire — From Springfield to Okinawa, 10 diciembre 2026](https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/)
-**Vídeo oficial:** [Tráiler de anuncio enlazado por Xbox Wire](https://www.youtube.com/watch?v=)
+**Vídeo oficial:** Xbox Wire enlaza el tráiler de anuncio en su artículo; no se añadió una URL directa porque no se verificó su identificador. Usar el enlace de la fuente y abrir el reproductor oficial antes de insertar.
 
 ---
 
