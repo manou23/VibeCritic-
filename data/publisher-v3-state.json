@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-20T19:19:55.522Z",
+  "updatedAt": "2026-12-20T20:09:30.421Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18086,247 +18086,17 @@
         "popularity": 40.8658,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-12-18T21:52:27.370Z",
-      "updatedAt": "2026-12-18T21:53:54.758Z",
-      "nextAttemptAt": "2026-12-18T22:53:54.758Z",
-      "evidence": {
-        "title": "WIND BREAKER",
-        "type": "series",
-        "collectedAt": "2026-12-18T21:52:29.804Z",
-        "sourceId": "series:223500",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/tv/223500",
-        "overview": "Furin High School's delinquents get bad grades, but they excel at protecting their town. Then a victory-obsessed newcomer threatens the balance of power.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/tv/223500",
-            "extract": "Furin High School's delinquents get bad grades, but they excel at protecting their town. Then a victory-obsessed newcomer threatens the balance of power.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Wind_Breaker",
-            "extract": "Wind Breaker may refer to: Wind Breaker (manhwa), a 2013 South Korean manhwa series author and illustrated by Yongseok Jo Wind Breaker (manga), a 2021 Japanese manga series written by Satoru Nii == See also == Windbreaker, a jacket Windbreaker (disambiguation)",
-            "receptionExtract": "",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "OMDb",
-            "url": "https://www.omdbapi.com/",
-            "extract": "IMDb ID: tt29605391. External ratings: Internet Movie Database 7.4/10. Awards: 1 win & 7 nominations total. Box office: . Content rating: TV-14",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "TMDB supplemental metadata",
-            "url": "https://www.themoviedb.org/tv/223500",
-            "extract": "Tagline: Don't underestimate Bofurin.. Budget: not supplied. Revenue: not supplied. Keywords: delinquent, high school, based on comic, school, teen comedy, school life, teen drama, anime, furyo, japanese high school, compassionate. Watch providers (US): Netflix, Crunchyroll, Crunchyroll Amazon Channel, Adult Swim, Netflix Standard with Ads, Amazon Video, Apple TV Store, Fandango At Home",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "IGN France",
-            "title": "Critique Wind Breaker : Simple démo technique ou véritable fable de la bagarre ? - IGN France",
-            "url": "https://fr.ign.com/wind-breaker/70745/review/critique-wind-breaker-simple-demo-technique-ou-veritable-fable-de-la-bagarre",
-            "extract": "Dans le rayon des séries bagarreuses, Wind Breaker a le charme des beaux jours. L’adaptation du manga de Satoru Nii a eu droit à un traitement particulièrement soigné de la part du studio Cloverworks. Une belle prouesse visuelle (et de planning aussi, sûrement) qui ne semble toutefois pas régler certains problèmes du matériau de base. Plus doué sur la forme que sur le fond donc ? Pas exactement. La base de l’histoire de Wind Breaker est simple. Haruka Sakura, fraîchement lycéen, fait ses débuts à l’école Furin, réputée comme infestée de délinquants et dominée par la violence. Son objectif est par conséquent d’y aller pour se battre avec ses membres les plus forts et de monter à son sommet. Bref, être le plus fort des mecs forts, histoire de visiblement prendre sa revanche sur la vie et des années de mépris et de maltraitance dû à un physique atypique (le jeune garçon a une hétérochromie des yeux et des cheveux). La perspective de cette (littérale) lutte des classes va cependant être prise de court par la réalisation de la véritable nature du lycée Furin. Plutôt qu’un établissement dans lequel règne la violence, ses élèves forment au contraire les « Wind Breaker », un groupe au service et à la protection du quartier. Au lieu d’être craints, ses élèves sont largement appréciés par le voisinage. Heureusement, il reste les bandes rivales pour assurer des échauffourées (c’est tout de même pour ça que Sakura – et nous – sommes là). Autant dire que la promesse est bien tenue. La série impressionne dès son premier épisode avec une bagarre de rue joliment mise en scène, faisant déjà étale de belles idées de chorégraphies d’échauffourées. Il faut ensuite attendre quelques épisodes pour retrouver de la baston digne de ce nom, mais là encore l’attente en valait la peine. On se délecte des acrobaties dépeintes avec une impressionnante fluidité et d'impressionnants jeux de caméra pour accompagner les coups des protagonistes. Le titre remplit en cela parfaitement son objectif de divertissement d’action avec une belle constance. Cette clarté visuelle profite aux séquences d’action, particulièrement lisibles. L’anime de Wind Breaker est assez beau dans l’ensemble. Ses décors sont ainsi étonnamment soignés malgré des environnements souvent délabrés, mais ponctués de détails qui font le taf pour l’immersion. La colorisation profite également de ce minutieux travail sur la direction artistique du titre, avec une palette de couleurs légèrement délavée et donnant un cachet plutôt élégant à l’anime. Cette clarté visuelle profite aussi aux séquences d’action évoquées plus haut, rendant l’ensemble particulièrement lisible. Clairement, Wind Breaker est un véritable bonbon pour les yeux. ©Satoru Nii,KODANSHA/ WIND BREAKER Project Autre versant de la bastonnade, la série régale avec ses personnages. Ne serait-ce que son personnage principal, Haruka, dont la personnalité conflictuelle le rend attachant d’emblée. Avec aussi une amusante habitude d’en faire un vrai tsundere de service, rougissant à la moindre attention amicale de ses camarades. Et, vu l’environnement purement wholesome que veut être Furin, cela arrive très régulirement. Un contexte permis par le meneur de Wind Breaker, Hajime Umemiya, l’autre bonne idée du titre. Sa sympathie naturelle et son charisme inné font de lui un véritable protagoniste ayant atteint son but, et il sera interessant de voir ce que va faire la série d’une figure si intouchable. Sur ces 13 premiers épisodes, on a le droit à un long et intense affrontement avec une bande rivale. Ce qui entraine un bel arc introductif pour étaler les compétences de plusieurs protagonistes, tout en profitant des intrigues sur leurs adversaires. Et il y a un véritable plaisir à voir se dévoiler, couche après couche – ou plutôt coup après coup –, les tourments de ces personnages. Une attention sensible qui fait bien tout le cœur du titre, rarement la baston n’a semblé avoir aussi bon fond. ©Satoru Nii,KODANSHA/ WIND BREAKER Project Autant de qualités qui font presque oublier la quasi-absence de fil rouge dans le récit. S’il y a bien l’objectif de Sakura d’atteindre le sommet des Wind Breaker, il manque des éléments liants à court terme. Cela peut amener à l’étrange sensation d’être dans le flou en suivant la série, particulièrement après la fin d’un arc où l’on ne sait littéralement pas quoi attendre pour la suite. Mais ce n’est pas si grave, le reste de l’histoire a suffisamment de profondeur pour tenir en haleine et la simple présence de ses personnages est plaisante à suivre. Verdict Il ne faut donc pas avoir avoir peur de la gourmandise en se mettant à Wind Breaker. Ses protagonistes sont diablement attachants, Sakura et ses réactions gênées en tête. Son écriture est généreuse en bons sentiments et attentionnée dans le traitement de ses personnages, des héros à leurs adversaires. Ainsi, l'annonce d’emblée d’une suite pour 2025 est une excellente nouvelle pour être assurée d’en découvrir davantage et s’éviter l’effet de simple démo technique qu’aurait pu avoir le seul arc de cette première saison.",
-            "publishedAt": "Thu, 04 Jul 2024 07:00:00 GMT",
-            "discoveryProvider": "Google News — fr-FR",
-            "kind": "independent-review"
-          },
-          {
-            "name": "ScreenRant",
-            "title": "Wind Breaker Season 1 Review: A Delinquent Anime Carried by Its Protagonist - ScreenRant",
-            "url": "https://screenrant.com/wind-breaker-season-1-review-delinquent-anime/",
-            "extract": "Mallory is an internet personality and multi-faceted creative with over a decade of experience in the entertainment industry. Currently, she serves as a Script Writer and Video Host for ScreenRant's official YouTube, and was recently onboarded as a Senior Journalist for their TV division. Finally, Mallory has maintained a social media presence on platforms such as Twitch, TikTok, and YouTube, where she shares her journey as a cosplayer/gamer promoting family-friendly content to an audience of over 100K. The first episode of Crunchyroll’s newest delinquent anime, Wind Breaker , aired on April 5. Fans were initially unsure how many episodes the anime’s first season would receive, but on June 27, its finale finally premiered, leaving fans waiting expectantly for the show’s second season. While delinquent anime are declining aside from fan favorites like Tokyo Revengers, Wind Breaker earned a shocking 4.9-star rating on Crunchyroll with over 46K user reviews. Satoru Nii’s 16-volume Shōnen manga series, Wind Breaker, was first serialized on Kodansha’s Magazine Pocket manga website in January 2021. While the series is lesser known than Shōnen giants such as One Piece or Jujutsu Kaisen, it has proven to be one of the most enticing series on Crunchyroll in the first half of 2024. Delinquent anime commonly follow a school-aged protagonist who struggles with following the crowd. They often reject social standards and the authority of their superiors. Furthermore, the main character joins a larger cast with similar rule-bending tendencies. The audience then tags along with these groups' misadventures, which are frequently sparked by their attitudes and foolhardy actions. Wind Breaker is a solid addition to the delinquent genre, following iconic anime such as Tokyo Revengers . However, while the story has some outstanding redeeming qualities, it peaks early in the season, leaving the protagonist to carry the show to its end. From CloverWorkers Studios, Wind Breaker follows the story of Haruka Sakura , a hot-headed first year, interested only in being the strongest of the strong. Sakura dreams of enrolling in Furin High School, an institute of degenerates known primarily for their strength. Once there, he plans to reach the top of the food chain. However, the pessimistic protagonist’s expectations are quickly shattered when he learns that Bofurin, a gang of Furin students, serves as the town’s protectors. While wandering near the border of a rival gang’s territory, Sakura and his gang rescue a middle schooler from the Shishitoren. He picks a fight, inciting a challenge from the enemy gang’s second-in-command, Jo Togame. Soon, the Shishitoren’s leader declares a full-on battle between the two groups. “That’s why I’m going to take all of Furin…and you for myself!” – Choji Tomiyama Gathering in an abandoned auditorium used for Shishitoren duels, the gangs battle it out in a one-on-one showdown. After several grueling matches, the Bofurin reigns victorious, leaving Tomiyama in surrender. He then offers up his team to the Bofurin’s leader, Umemiya. He declines and, instead, proposes a truce between the two enemy gangs: In the final few episodes of Season 1, new classmates are introduced, Sakura gets promoted to the first-year grade captain, the Four Heavenly Kings make an appearance, and a new rival gang emerges, spelling trouble for the Bofurin team. Haruka Sakura’s eye-catching design, both inside and out, immediately captivates viewers’ attention. However, his strikingly memorable appearance isn’t just for looks. The main character’s half-black, half-white hair, and heterochromia are a key part of his story, as they attract judging comments from those around him. In the series’ first scene, Sakura precariously balances on a tightrope. He stumbles, allowing snide remarks echoing in the distance to affect him. Nevertheless, the bull-headed high schooler manages to remain true to himself. Not only does he fully expect criticism when helping others, he is more comfortable with it than compliments and praise. Another subtle aspect of Sakura’s character design is his tendency to blush whenever he receives thanks. After successfully protecting a friendly barista, Kotoha Tachibana, she thanks him. Taken aback, Sakura blushes a bright pink, but claims he has no interest in saving others, only beating weaklings. However, Sakura’s blushing isn’t limited to pretty girls’ compliments. Throughout the series, the protagonist is uncomfortable with any sort of positive reinforcement, making his cherry blossom-inspired name the perfect fit. Haruka Sakura’s character design is visually enticing , and his humorously blunt personality and quirks make him stand out from his co-stars. Furthermore, the characters surrounding Sakura are resemblant to anime stock characters. Akihiko Nirei, Sakura’s closest friend, has mirroring qualities of Zenitsu from Demon Slayer, both in appearance and demeanor: easily startled, panicky, and often fainthearted. Nevertheless, his first appearance in Episode 1 was an unexpected surprise, introducing him as a cool, casual, stylish classmate. Together, the short-tempered Sakura and notebook-scribbling Neiri make an entertainingly contrasting duo comparable to My Hero Academia’s Deku and Bakugo or Haikyuu's Hinata and Kageyama. Similarly, Hajime Umemiya, while likable in personality, is almost a carbon copy of Rengoku from Demon Slayer . He is first mentioned in Wind Breaker as the untouchable, intimidating leader of the Bofurin. However, in the following episode, it is quickly revealed that he is a warm, charismatic, foodie like the Flame Hashira, whose skills are also shown off in select battles for shock value. In addition, the “nice guy exterior” but “intimidating fight skills” trope is used many times in Wind Breaker in characters such as Umemiya, Mitsuki Kiryu, Choji Tomiyama, and Jo Togame, making their personalities increasingly predictable after the first few introductions. Wind Breaker is undeniably entertaining throughout the entire first season. However, the anime peaks within its first few episodes. As Haruka Sakura is introduced and maintains his rigid exterior, it appears that his walls could take some time to knock down. However, while he is still as hot-tempered as ever in the following episodes, his character arc seems relatively cut short and neglected in the rest of the season. Instead of battling internally with his preconceived notions of the world, he is bombarded with seemingly random “enlightenment” moments throughout the show. However, in the second to last episode, Tachibana comments on Sakura’s inability to foster deep relationships, leaving the door open for a Season 2 character arc. Furthermore, the miniature duel arc between the Bofurin and the Shishitoren feels like one big exposition dump, with little payoff in the end, as a white flag is raised. However, while the series’ best episodes occur within the season’s first half, fantastic scenes are still sprinkled throughout the anime. For example, in Episode 7, “ Fight to Win,” Sakura faces Togame, the Shishitoren’s second-in-command. From Sakura’s far-from-desirable win to Togame’s display of justice after finding out about his gang member’s attack on a middle schooler, Episode 7 marks another point of proof of how entertaining Wind Breaker can actually be. Wind Breaker’s final episodes leave plenty of new content to be explored in the show’s confirmed second season. The Four Heavenly Kings, the revered leaders of the Bofurin, are finally introduced, but only for a brief time. In addition, the Bofurin become wrapped up in a personal battle with the terrifying new gang, the KEEL, who have wronged one of their fellow members. As Season 1 comes to a close, the Bofurin head to the KEEL’s headquarters at the abandoned Senkan Shipyard. Wind Breaker, Season 1, is a fun, short watch for any delinquent fan. While its side characters seem to be cut from the same mold as other popular protagonists, it doesn’t mean that they aren’t enjoyable to watch. The 1st Season locks in viewers within the preliminary episodes, slows down a bit in the middle, and then hooks audiences for Season 2 at the last minute. Wind Breaker Season 1 is a delinquent anime carried primarily by its protagonist, but fans have made their feelings about the series clear through glowing reviews on Crunchyroll, leading to the confirmation of a second season, which will likely air in 2025. Wind Breaker focuses on the troubled delinquents of Furin High School, who despite poor academic performances, passionately defend their town. The arrival of a competitive newcomer disrupts the existing power dynamics, challenging the students' resolve and unity.",
-            "publishedAt": "Tue, 02 Jul 2024 07:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "YouTube — Sauanime ",
-            "url": "https://www.youtube.com/watch?v=p3r7eOCPHm4",
-            "extract": "Verified public, embeddable promotional trailer: Wind Breaker Live Action Movie | Official Trailer",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 2,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS",
-            "Google News localized RSS",
-            "YouTube Data API video-review discovery"
-          ],
-          "feedsSearched": 43,
-          "feedItems": 217,
-          "candidatesFound": 46,
-          "articlesFetched": 2,
-          "fetchDiagnostics": {
-            "attempted": 46,
-            "httpErrors": 0,
-            "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 0,
-            "fetchExceptions": 0,
-            "aggregatorResolved": 2,
-            "resolutionFailed": 44,
-            "ampFallbackAttempted": 0,
-            "ampFallbackSucceeded": 0,
-            "finalHosts": [
-              "fr.ign.com",
-              "screenrant.com"
-            ]
-          },
-          "independentReviewCount": 2,
-          "videoReviewLeads": 0,
-          "videoReviewLeadUrls": [],
-          "distinctReviewPublishers": [
-            "fr.ign.com",
-            "screenrant.com"
-          ],
-          "officialSourceCollected": false,
-          "catalogSource": "TMDB",
-          "encyclopediaSource": "Wikipedia",
-          "encyclopediaUnavailableReason": null,
-          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
-        },
-        "reviewReadiness": "review",
-        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
-        "youtubeVideoId": "p3r7eOCPHm4",
-        "youtubeVideoTitle": "Wind Breaker Live Action Movie | Official Trailer",
-        "youtubeChannel": "Sauanime ",
-        "homepage": "https://wb-anime.net",
-        "tagline": "Don't underestimate Bofurin.",
-        "budget": null,
-        "revenue": null,
-        "keywords": [
-          "delinquent",
-          "high school",
-          "based on comic",
-          "school",
-          "teen comedy",
-          "school life",
-          "teen drama",
-          "anime",
-          "furyo",
-          "japanese high school",
-          "compassionate"
-        ],
-        "watchProviders": {
-          "country": "US",
-          "link": "https://www.themoviedb.org/tv/223500-wind-breaker/watch?locale=US",
-          "flatrate": [
-            "Netflix",
-            "Crunchyroll",
-            "Crunchyroll Amazon Channel",
-            "Adult Swim",
-            "Netflix Standard with Ads"
-          ],
-          "rent": [],
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ]
-        },
-        "externalIds": {
-          "id": 223500,
-          "imdb_id": "tt29605391",
-          "freebase_mid": null,
-          "freebase_id": null,
-          "tvdb_id": 433088,
-          "tvrage_id": null,
-          "wikidata_id": "Q117336999",
-          "facebook_id": "animewindbreaker",
-          "instagram_id": null,
-          "twitter_id": "winbre_sakura"
-        },
-        "releaseDate": "2024-04-05",
-        "genres": [
-          "Animation",
-          "Action & Adventure"
-        ],
-        "platforms": [],
-        "cast": [
-          "Yuma Uchida",
-          "Shoya Chiba",
-          "Koki Uchiyama",
-          "Nobunaga Shimazaki",
-          "Ryota Suzuki",
-          "Yuichi Nakamura",
-          "Chiaki Kobayashi",
-          "Yohei Matsuoka"
-        ],
-        "crew": [],
-        "productionCompanies": [
-          "CloverWorks",
-          "Kodansha",
-          "Aniplex",
-          "MBS",
-          "Tohan",
-          "Aiming"
-        ],
-        "networks": [
-          "MBS",
-          "TBS",
-          "CBC",
-          "Tulip Television",
-          "SBC",
-          "BSN",
-          "tys",
-          "NBC",
-          "HBC",
-          "RKK",
-          "i-Television",
-          "SBS",
-          "IBC",
-          "BSS",
-          "MRO",
-          "OBS",
-          "TUF",
-          "RSK",
-          "TUY",
-          "tbc",
-          "RKB",
-          "KUTV",
-          "RBC",
-          "UTY",
-          "RCC",
-          "MRT",
-          "ATV",
-          "MBC"
-        ],
-        "runtime": null,
-        "episodeRuntime": [
-          24
-        ],
-        "seasons": 1,
-        "episodes": 25,
-        "status": "Ended",
-        "originalLanguage": "ja",
-        "productionCountries": [
-          "Japan"
-        ],
-        "rating": 8.1,
-        "ratingScale": 10,
-        "votes": 207,
-        "poster": "https://image.tmdb.org/t/p/w780/h9IHHVR6piicaaWOgNLSsvRSC3r.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/czrAvoN103RYYX8lhkZPs2zgnkl.jpg",
-        "externalRatings": [
-          {
-            "source": "Internet Movie Database",
-            "value": "7.4/10"
-          }
-        ],
-        "omdbAwards": "1 win & 7 nominations total",
-        "omdbBoxOffice": "",
-        "omdbRated": "TV-14"
-      },
+      "updatedAt": "2026-12-20T20:09:28.850Z",
+      "nextAttemptAt": null,
+      "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter output truncated at token limit (finish_reason=length)",
-      "resumeStatus": "queued"
+      "lastError": "Quality lint failed: نسبة تقييم إلى IMDb بينما مصدر التقييم TMDB",
+      "resumeStatus": null
     },
     "series:251005": {
       "key": "series:251005",
@@ -18600,6 +18370,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:305245": {
+      "key": "series:305245",
+      "type": "series",
+      "id": "305245",
+      "title": "Silent Night",
+      "item": {
+        "type": "series",
+        "id": "305245",
+        "name": "Silent Night",
+        "date": "2026-11-13",
+        "preview": false,
+        "popularity": 15.0943,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-20T20:09:30.421Z",
+      "updatedAt": "2026-12-20T20:09:30.421Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -18761,8 +18556,8 @@
     },
     "2026-12-20": {
       "articles": 2,
-      "requests": 21,
-      "tokens": 63371
+      "requests": 23,
+      "tokens": 77386
     }
   },
   "history": [],
