@@ -134,6 +134,8 @@ assert.equal(matchesReviewIdentity({title:"Omega video game review",description:
 assert.equal(matchesReviewIdentity({title:"Snow White review — a new Disney film",description:"A film review",publishedAt:"2012-03-01"}, "Snow White", "movie", "2025-03-01"),false);
 assert.equal(matchesReviewIdentity({title:"Snow White review — a new Disney film",description:"A film review",publishedAt:"2025-03-01"}, "Snow White", "movie", "2025-03-01"),true);
 assert.equal(matchesReviewIdentity({title:"Snow White (2025) review",description:"A film review"}, "Snow White", "movie", "2025-03-01"),true);
+assert.equal(matchesReviewIdentity({title:"Super Monkey Ball Banana Rumble Review",description:"A review of Banana Rumble released in 2024",publishedAt:"2024-06-25"}, "Banana", "game", "2024-06-25"),false,"a one-word catalog title must not match a different work that merely contains the word");
+assert.equal(matchesReviewIdentity({title:"Banana Review (2024)",description:"A review of the game Banana",publishedAt:"2024-06-25"}, "Banana", "game", "2024-06-25"),true,"a standalone one-word work title remains eligible");
 assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review"}, "Example Film", "movie", "2025-01-01"),false);
 assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review",publishedAt:"2025-01-02"}, "Example Film", "movie", "2025-01-01"),true);
 assert.equal(matchesReviewIdentity({title:"El ejemplo — crítica y reseña",description:"Análisis de la película",publishedAt:"2025-01-02"}, "El ejemplo", "movie", "2025-01-01"),true);
