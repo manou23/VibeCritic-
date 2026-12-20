@@ -12,6 +12,8 @@ const cases = [
   ["provider-deferred", "groq output truncated at token limit (finish_reason=length)"],
   ["provider-deferred", "openrouter free quota unavailable"],
   ["provider-deferred", "All configured writing providers failed (available: openai, gemini, groq, openrouter)"],
+  ["provider-deferred", "Editorial AI review unavailable; publishing deferred: Gemini editorial review timed out"],
+  ["provider-deferred", "Editorial AI review did not return an explicit approval; publishing deferred"],
   ["system-failure", "TypeError: Cannot read properties of undefined"]
 ];
 
