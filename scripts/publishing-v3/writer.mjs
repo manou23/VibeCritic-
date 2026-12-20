@@ -261,6 +261,11 @@ export async function writeArticle(evidence) {
   } catch (error) {
     error.requests = (Number(generation.requests)||1) + Math.max(1,Number(error.requests)||0);
     error.tokens = (Number(generation.tokens)||0) + (Number(error.tokens)||0);
+    if (editorial?.skipped) {
+      error.article = result.article;
+      error.provider = generation.provider;
+      error.editorialReview = { skipped:true, reason:editorial.reason };
+    }
     throw error;
   }
   return {
