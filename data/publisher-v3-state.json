@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-20T10:18:08.269Z",
+  "updatedAt": "2026-12-20T13:19:11.626Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -17580,268 +17580,17 @@
         "popularity": 27.5529,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-12-18T19:16:21.814Z",
-      "updatedAt": "2026-12-18T19:17:55.243Z",
-      "nextAttemptAt": "2026-12-18T20:17:55.243Z",
-      "evidence": {
-        "title": "Runner",
-        "type": "movie",
-        "collectedAt": "2026-12-18T19:16:29.754Z",
-        "sourceId": "movie:1377237",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/1377237",
-        "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/1377237",
-            "extract": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Official website — www.angel.com",
-            "url": "https://www.angel.com/movies/runner",
-            "extract": "A former soldier (Alan Ritchson) and his unlikely partner (Owen Wilson) become the targets of a ruthless cartel while racing to complete a critical medical d... A former soldier (Alan Ritchson) is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner (Owen Wilson) the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl. Our press kit has resources designed to provide journalists and media outlets with all the necessary materials for Runner. Contains strong action violence, bloodshed, intense peril, and some language, including 4 uses of sh*t, 2 d*mn, 5 h*ll, 2 a*s, and a crude threat.",
-            "kind": "official"
-          },
-          {
-            "name": "OMDb",
-            "url": "https://www.omdbapi.com/",
-            "extract": "IMDb ID: tt31349844. External ratings: Internet Movie Database 6.6/10; Metacritic 55/100. Awards: N/A. Box office: N/A. Content rating: PG-13",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "TMDB supplemental metadata",
-            "url": "https://www.themoviedb.org/movie/1377237",
-            "extract": "Tagline: Next-day delivery isn't an option.. Budget: 45000000. Revenue: 18869463. Keywords: race against time, black market, drug cartel, organ transplant, brisbane, grand, assertive. Watch providers (US): Hulu, Angel Studios, Amazon Video, Fandango At Home, Amazon Video, Apple TV Store, Fandango At Home",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Filmstarts",
-            "title": "Kritik zu Runner: Darauf haben actionbegeisterte Kinofans seit Jahren gewartet! - Filmstarts",
-            "url": "https://www.filmstarts.de/kritiken/1000014093/kritik.html",
-            "extract": "Angefangen hat es 2004 mit einer Teilnahme bei „American Idol“, der US-Variante von „Deutschland sucht den Superstar“. Aber von dem Auftritt blieb allein der spontane Striptease für Moderatorin Paula Abdul hängen, und das ein Jahr später veröffentlichte Hip-Hop-Album „This Is Next Time“ erfuhr ebenfalls kaum Beachtung. Statt Gesangsauftritten folgten kleinere Filmrollen – und 2010 schließlich der Durchbruch in der Football-Serie „ Blue Mountain State “. Nur interessierte diese Sportart damals in Deutschland kaum niemanden. Weshalb es hierzulande noch einmal zwölf Jahre bis zum Serien-Start des Amazon-Superhits „ Reacher “ dauerte. Doch jetzt ist es so weit: Alan Ritchson gilt – wie sollte es bei diesem Körperbau auch anders sein – endlich als ernstzunehmender Name im Actionfach. Die Frage ist nur: Wie geht es nun weiter? Schließlich braucht das Kino dringend legitime Nachfolger für die Muskelmänner Arnold Schwarzenegger und Sylvester Stallone . Jason Momoa hat sich bereits mit seinem ersten Stehversuch in „Conan“ für die Rolle disqualifiziert – und Jason Statham kann das auch nicht bis in alle Ewigkeit allein wuppen. Bisher sah es allerdings gar nicht gut aus, was die Leinwandambitionen angeht: Nach der Amazon-Actionkomödie „ Playdate “, quasi Ritchsons Antwort auf „Kindergarten Cop“, setzte er auch bei Netflix‘ Sci-Fi-Spektakel „ War Machine “ aufs Streaming. Erst jetzt folgt nach dem dialogfreien Action-Experiment „ Motor City “ endlich das überfällige Debüt als Mainstream-Kinostar. Und „ Runner “ liefert genau das, was wir uns erhofft haben: geradlinig-unterhaltsame Action ohne viel Brimborium, bei der schon das testosterontriefende Charisma des Hauptdarstellers ausreicht, um die knackigen 97 Minuten angenehm kurzweilig zu gestalten. Der Titel ist zugleich generisch und mysteriös, aber am Ende ist ein „Runner“ eigentlich nichts anderes als ein besser bezahlter Paketbote, der gegebenenfalls nicht ganz so genau drauf achtet, ob das alles legal ist, was er da ausliefert. Deshalb ist es schon ein wenig affig, dass der Film mit einer an einen Dudeneintrag erinnernden Worterklärung beginnt (Quentin Tarantino hat es zwar in „ Pulp Fiction “ ganz ähnlich gemacht, aber 1994 wusste eben tatsächlich kaum jemand, was „pulp“ eigentlich bedeutet). Dafür ist das Setup in der australischen Millionenmetropole Brisbane allerdings auf den Punkt: Der seit exakt einem Jahr trockene Alkoholiker Hank Malone (Alan Ritchson) soll eine Lieferung am Privatflughafen abholen, muss dort jedoch feststellen … … dass der aus Hawaii eingetroffene medizinische Kurier Ben Bishop ( Owen Wilson ) die Spenderleber nicht einfach herausrückt, sondern mit ins etwa 80 Kilometer entfernte Krankenhaus an der Gold Coast fahren will. Allerdings ist der ungebetene und extrem redselige Gast auf der Rückbank schon bald Hanks kleinstes Problem. Denn offenbar wartet nicht nur die siebenjährige Ellie (Scarlett Crabtree) mit einer seltenen Blutgruppe auf das kostbare Organ, auch Kartell-Boss Damián Zaldívar (schön teuflisch: Rodrigo Santoro ) scheint ein ganz besonderes, persönlich motiviertes Interesse an der Leber zu haben. Er hat sogar die versammelte lokale Bikergang angeheuert, um den titelgebenden Runner noch vor dem Erreichen des Krankenhauses aufzuhalten – und zwar mit absolut allen Mitteln, die dazu notwendig sind … Wenn die blonde Ellie mit Schläuchen in der Nase im Krankenbett liegt und ihrer zunehmend verzweifelten Mutter Kate ( Leila George ) trotz totaler Erschöpfung ein Rätsel präsentiert, bei dem die Antwort ausgerechnet „Engel“ lautet, grenzt das schon an emotionale Erpressung des Publikums. Aber es erfüllt seinen Zweck – ebenso wie die Anonyme-Alkoholiker-Münze zur einjährigen Trockenheit, die als Symbol der tragischen Vergangenheit des Titelhelden völlig ausreicht. Der actionerprobte Regisseur Scott Waugh („ Act Of Valor “, „ Need For Speed “) weiß, worauf es ankommt, und hält sich mit Nebensächlichkeiten gar nicht erst auf. Das gilt überraschenderweise nicht für die Beziehung der unfreiwilligen Reisegenossen – zumal dauerbrabbelnde Sidekick-Rollen wie Ben schon viele Actionkomödien zur Geduldsprobe gemacht haben. Aber die Chemie stimmt einfach! Owen Wilson („ Meine Frau, unsere Schwiegertochter und ich “) hält sich zumindest so weit zurück, dass man seinen gutgelaunten Charmeur schnell ins Herz schließt, während Alan Ritchson („ The Ministry Of Ungentlemanly Warfare “) trotz seiner abgeklärten No-Nonsense-Attitüde ebenfalls ein beachtliches Maß an Empathie durchscheinen lässt. So ist „Runner“ einer der wenigen Filme mit Buddy-Konstrukt, bei denen man den gegensätzlichen Protagonisten am Ende tatsächlich abnimmt, dass sie beste Freunde sind, obwohl sie sich ja eigentlich erst vor wenigen Stunden das erste Mal getroffen haben (und sich selbst dann die meiste Zeit über gar nicht grün waren). Das zweite zentrale Element ist selbstredend die Action – und schon bei einem ersten Angriff der Biker entwickelt „Runner“ inmitten eines gut besuchten Marktplatzes direkt eine überzeugende Körperlichkeit (die er anschließend auch in den Oldschool-Auto-Action-Sequenzen inklusive eines in der Mitte „durchgebrochenen“ SUV beibehält). Alan Ritchson nimmt man den Part dabei ohnehin ab – und Scott Waugh hat ihm hier fähige Stuntleute zur Seite gestellt. Anders als bei „ John Wick “ oder sonstigen Einsätzen des 87Eleven-Stuntteams wird man atemberaubende Actionakrobatik oder ausufernd-choreografierte Plansequenzen hier zwar vergeblich suchen, aber gerade diese selbstbewusste Bodenständigkeit macht „Runner“ so sympathisch. Nichts ist bahnbrechend, aber alles ist grundsolide – und dank der zwei Hauptdarsteller angenehm kurzweilig. Das gilt auch für den Härtegrad, der zwar gut reinknallt und bei dem auch keine Gefangenen gemacht werden, der aber trotzdem keine so übertriebenen Gewaltspitzen einstreut, dass er mit dem komödiantischen Ton anderer Szenen völlig brechen würde. Also: Alan Ritchson hat sich für sein Mainstream-Kino-Hauptrollen-Debüt eigentlich genau den passenden Stoff ausgesucht. Jetzt muss sich nur noch herausstellen, ob es an solchen geradlinigen Actionfilmen alter Schule tatsächlich noch breiteren Bedarf gibt – oder ob es womöglich doch seine (ökonomischen) Gründe hat, dass man solche klassischen Midbudget-Produktionen ohne übertriebene High-Concept-Gimmicks heutzutage kaum noch auf der großen Leinwand zu sehen bekommt. Fazit: Wenn man ganz ehrlich ist, wären drei Sterne wahrscheinlich die passendere Wertung für „Runner“. Aber wir haben so sehr auf einen Kinostar wie Alan Ritchson gewartet, der mit antrainierten Muskeln und natürlichem Charisma einen simplen Actionstoff sicher über die Runden bringt, dass wir diesen halben Extrastern einfach als kleines Dankeschön drauflegen. Jetzt bleibt nur zu hoffen, dass Alan Ritchson trotz frisch unterzeichnetem First-Look-Deal mit Netflix noch den einen oder anderen Ausflug auf die große Leinwand unternehmen wird.",
-            "publishedAt": "Wed, 02 Sep 2026 14:21:48 GMT",
-            "discoveryProvider": "Google News — de-DE",
-            "kind": "independent-review"
-          },
-          {
-            "name": "IndieWire",
-            "title": "Fall TV Preview: Our 28 Most Anticipated Shows, from ‘East of Eden’ to ‘Blade Runner: 2099’ - IndieWire",
-            "url": "https://www.indiewire.com/lists/best-new-shows-fall-2026-tv-preview-east-of-eden-carrie/",
-            "extract": "Release Date: Tuesday, September 8 Network: FX Executive Producers: Malcolm Spellman, Dave Andron, Thomas Schlamme, Julie DeJoie, Michael London, Trevor Engelson, Paul Garnes Cast: Gail Bean, Isaiah John, Asante Blackk, Peyton Alex Smith, Simmie “Buddy” Sims III, Mykelti Williamson, Nicki Micheaux, Brandon Mychal Smith, Isidora Goreshter, Eric Balfour, Zaire Adams, Demetrius Grosse, Quincy Chad Synopsis: “’The Drop: A Snowfall Saga’ follows ‘Snowfall’ characters Wanda Bell and Leon Simmons as they fight to reinvent themselves in ’90s Los Angeles, where the fallout from the crack epidemic is fueling a new game: the rise of West Coast rap. Wanda starts the series driven by the clear belief that West Coast rap has the power to reshape American culture. She will work to put together a ragtag group of geniuses and lead them to the realization of all their dreams. […] As ambition, loyalty and survival collide, how much is everyone willing to risk in order to build something lasting in a world that threatens to pull them down?” Why Should I be Excited? “Snowfall” was a low-key hit for FX, running for six seasons and helping to make Damson Idris into a star (while somehow avoiding major awards attention). For those of you smart enough to seek it out, “The Drop” is your reward: a spinoff centering Gail Bean’s Wanda Bell that hopes to continue the “Saga” while expanding its audience.",
-            "publishedAt": "Thu, 20 Aug 2026 07:00:00 GMT",
-            "discoveryProvider": "Google News — indiewire.com",
-            "kind": "independent-review"
-          },
-          {
-            "name": "SlashFilm",
-            "title": "Blade Runner 2099 Review: Hunter Schafer And Michelle Yeoh Star In The Best Sci-Fi Show In Years - SlashFilm",
-            "url": "https://www.slashfilm.com/2322930/blade-runner-2099-review-hunter-schafer-michelle-yeoh-series/",
-            "extract": "In the case of the \"Blade Runner\" franchise, the future seems to arrive right on time. It's no coincidence that both films in the series were made during periods of severe social and political anxiety in America, with their dystopias not just predicting our future but reflecting our present. Although Ridley Scott's 1982 masterpiece is still generally well regarded , it also feels a little underrated in terms of how massively influential it was. It not only still casts a shadow over the science fiction genre, but began a trend within Hollywood of more filmmakers utilizing the works of author Philip K. Dick, whose novel \"Do Androids Dream of Electric Sheep?\" served as the source material. It was instrumental in kicking off the cyberpunk subgenre , with so many tech-centric dystopias following in its wake. Meanwhile, Denis Villeneuve's decades-later sequel \"Blade Runner 2049\" is a masterwork in its own right , a sequel which has itself inspired pop culture. As we endure this latest period of anxiety, along comes a new \"Blade Runner\" to mirror our malaise. We're in a particularly fertile period for dark sci-fi to emerge, with everything from the rise of AI to the failure of governmental and technical systems occurring around us. As such, it feels fitting that this new \"Blade Runner\" isn't another movie, but an 8-episode series: \"Blade Runner 2099.\" As the title suggests, this isn't some lazy continuation , but is instead a leap forward within the series' parallel universe in which artificial humans known as Replicants exist. Showrunner Silka Luisa has put together something that's as unique and bold as it is in conversation with its franchise's past, making it a proud new addition to the saga. In many ways, \"Blade Runner 2099\" is the best sci-fi show in years. \"Blade Runner 2099\" introduces us to the surprisingly sunny but still noir-ish Los Angeles of 2099, a city which feels like Ridley Scott's overcrowded metropolis and Denis Villeneuve's stark landscapes have been merged. More than just paying homage to the past, this provides a fitting backdrop to an LA which exists after the Replicant uprising (which was hinted at toward the end of \"2049\"). Now the script has been flipped: Replicants are the dominant species on Earth, having subjugated the remaining humans. Those humans who cannot go (or are not sent) off-world occupy menial jobs, and any who exhibit resistance are retired by Replicant Blade Runners. After the human Cora (Hunter Schafer) gets caught in a Blade Runner raid at her job where she's forced to run, she tries to use a human sympathizer, Bebeto (Dimitri Abold) to help her and her disabled brother Elias (Lewis Gribben) get to Mexico City, the last city on Earth where humanity has true freedom. Bebeto needs Cora to do something for him in exchange, which is to pose as a Replicant (and a Blade Runner) in order to obtain an object from LAPD lockup. Upon attempting this, Cora is suddenly assigned to work with Olwen (Michelle Yeoh), a veteran Blade Runner whose predetermined Replicant death time is coming up shortly. With that, the series is off on its own unique sci-fi/noir trip. While there are several callbacks to prior elements of the franchise (things like the Voight-Kampff test and the JOI device make an appearance), these are part of its worldbuilding more than any fan service. \"2099\" is unquestionably a part of \"Blade Runner,\" yet its reconfiguring of the world allows it to stand alone, too. Right away, the franchise's themes of identity, existentialism, and morality come to the fore in the series, all of which showrunner Silka Luisa and company explore with aplomb. A big part of why it feels so fresh lies in the show's female leads, a development which feels natural rather than belabored. Though the themes of \"Blade Runner\" have always been universal, the first two films do have notably masculine viewpoints. Here, Hunter Schafer and Michelle Yeoh bring a new feminine energy to the franchise which feels distinct from the men in the franchise but also from the previous films' women. Yeoh's extensive history with the action genre makes Olwen's strength almost second nature, while Schafer builds upon her excellent work in \"Cuckoo\" by making Cora a woman who is also slowly getting more and more in over her head. These layered characterizations are helped by the series' scripts, which are of a idiosyncratic, sci-fi-forward quality worthy of the franchise. As great as the performances and writing are, the folks behind \"Blade Runner 2099\" are well aware that a large part of the series' fame is due to its visual design, and as such the series has not skimped in that department. \"2099\" utilizes its status as a series to take us to many more places in the \"Blade Runner\" universe than just LA and the surrounding areas, and the production design goes beyond Scott and Villeneuve as influences. In fact, one sequence feels worthy of mentioning in the same breath as Andrei Tarkovsky . Meanwhile, the series' cinematographers (led by Rob Hardy) maintain a consistently strong level of quality over the episodes, while composer Leopold Ross builds a hypnotically strange sonic tapestry that never reuses old themes. \"Blade Runner 2099\" is one of those shows that leaves you awed at how they managed to accomplish so much with it. If there is a flaw within, it's the usual issue with so many streaming series these days, which is that some story beats (and a few whole scenes) feel unnecessarily lengthened and padded out. It's also a shame that Prime Video is releasing the show all at once, as it feels like the series was produced to foster a week-to-week audience ( similar to \"Crystal Lake\" from last month ), and, given its rich material, could've likely grown one. That aside, \"Blade Runner 2099\" is a show that has a lot going for it, not the least of which is its intelligence and imagination. It carries on the concepts and themes of Philip K. Dick while adding some wild new ideas. Its closest cousin in this way may be another Ridley Scott-backed series, the underseen \"Raised By Wolves.\" Given its boldness, one wonders if the 8 episodes of \"2099\" are intended as the final word, both for itself and for \"Blade Runner\" in general. Whatever the future holds, I believe the show is the best sci-fi IP revival since Ronald D. Moore's \"Battlestar Galactica.\" It's that intriguing, that layered, and that vibrant. In keeping with the original film's reputation, the various interpretations that the series' ending invites are enough to keep the show worth talking about for years to come. It may have been almost a decade since \"2049,\" but \"Blade Runner 2099\" has arrived right on time.",
-            "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-            "discoveryProvider": "Google News — slashfilm.com",
-            "kind": "independent-review"
-          },
-          {
-            "name": "ScreenRant",
-            "title": "Runner Review: Alan Ritchson Action Thriller Is Surprisingly Unhinged (Complimentary) - ScreenRant",
-            "url": "https://screenrant.com/runner-movie-2026-review/",
-            "extract": "When Runner begins, it doesn't seem like it'll be an unusual action movie. The script by Miles Hubley and Tommy White cobbles together a variety of genre tropes to form what seem like pretty solid, familiar bones, which, handled right, could make for a fun story. But there's something about the way this movie is executed that sets it apart. A slightly unhinged quality that's a little hard to put your finger on, but that shapes how everything feels. It's as if the action-movie borders that usually keep everything contained just don't exist. There are elements that don't work as well as they could – the comedy, for example, doesn't really pull its weight – but whatever director Scott Waugh has done to this tonal cocktail ensures that his film is alive where it matters. While being more emotionally grounded than your average chase thriller gives it some welcome color, Runner successfully delivers on the two things required to make it worth watching: keeping the tension high, and letting star Alan Ritchson lower the boom. That it's capable of layering in some surprising detailing is a nice bonus. The titular runner is Ritchson's Hank, an American living and working in Brisbane, Australia. The details of his personal life are delivered with enough patience that I'm loath to reveal much, aside from the pieces we get at the very beginning: He's got an Australian ex-wife, already remarried; He has a picture of a little girl kept in his car's sun visor; and today is his one-year sober birthday. Aside from spending his free time on an app learning French, there doesn't seem to be much to Hank's life beyond his work, which certainly keeps him busy. A high-end courier of sorts, his boss calls each day with the slate of odd jobs someone's paying a lot of money for. Runner gives us a taste of the range of tasks, one of which amusingly ends with a rare, valuable bird remaining in his possession, before zeroing in on the one that matters. There's a medical shipment coming in via private jet from Honolulu. All he has to do is meet it right when it lands, and bring it to another location just a few minutes away. Runner puts an impressive degree of well-choreographed carnage in Hank and Ben's path... Only, when he gets there, it seems like some wires must've been crossed. The shipment, a liver in a temperature-controlled container, is being carried by Ben Bishop ( Owen Wilson ), who does this for a living. It's destined for a little girl named Ellie (Scarlett Crabtree) in a hospital on the Gold Coast, an hour or more away. Unfortunately for Hank, who doesn't seem like the social type, there are strict rules for organ deliveries like this. Wherever the liver goes, Ben goes, and Hank will have to drive them both. The minor annoyance turns dangerous when, after Hank makes for his new destination, he gets a panicked call from his boss. Then, he notices they're being followed. It turns out, a criminal outfit led by the erratic Damian Zaldívar (Rodrigo Santoro) are the ones that hired him; they intend on hijacking this organ, uniquely valuable for being a match for the rarest blood type. But they didn't count on the courier being an especially large ex-Navy SEAL with a moral compass. Hank decides pretty quickly that a bit of violence is worth saving the life of a little girl. This is, as I said, a pretty good setup, and each little wrinkle in it is well-handled. There is the matter of how the criminals were informed of this delivery, which creates some solid intrigue for Ellie's mother Kate (Leila George) to untangle at the hospital. There's Damian's motive, which is more compelling than it initially seems. And there's the fact that what follows is not a little violence. Runner puts an impressive degree of well-choreographed carnage in Hank and Ben's path, and there's seemingly no limit to its ability to fan out and impact anyone around them. Perhaps what I'm responding to is that, while Ritchson, Wilson, Santoro, and the goons are living in action world, most characters in Runner could believably be part of a more grounded drama. This goes for key supporting roles, like Kate, as well as people Hank and Ben just happen to interact with on their journey. So, when action world suddenly comes crashing into their lives, it does feel like a boundary is being crossed somehow. It may be a result of Waugh having less of a grip on the tone than the best-directed films in this genre, but it also really works for what this movie is. Sometimes, that looseness shows in less-successful ways. Runner is occasionally funny, and Wilson's line delivery is the source of some of those laughs, but his character isn't properly calibrated to this story. Ritchson is giving the right action-hero performance to sell the combat and the drama, but the odd-couple sparks that should've fueled the comedy aren't flying between Hank and Ben. More of that energy actually comes from the interplay between Hank and Damian, who Santoro plays as a fun, cartoonish, wounded villain who almost seems to relish the unexpected challenge. On the other end of the spectrum, Leila George, who leaves a strong impression in Alfonso Cuarón's miniseries Disclaimer , really leans into the emotion of an understandably heavy situation. Those notes seem at odds with the rest of the film until the final act, when her performance enters the action world in a way I found especially satisfying. That Runner finds notes like that is one reason to seek it out, especially if you're already inclined to enjoy it. It's not groundbreaking, nor does it consistently punch above its weight, but its tendency to resonate in unexpected ways makes it quite enjoyable to watch.",
-            "publishedAt": "Tue, 08 Sep 2026 07:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Empire",
-            "title": "Runner review: Owen Wilson and Alan Ritchson team-up brings effectively-delivered mayhem - Empire",
-            "url": "https://www.empireonline.com/movies/reviews/runner/",
-            "extract": "When the universe closes a season of Reacher , it opens a window — with Runner . This enjoyable slice of mindless high-concept action nonsense allows star Alan Ritchson to once again brood, punch and blow things up. Ritchson has considerably more range than is on display here, but what this lacks in originality it makes up for in pace and effectively delivered mayhem. Our hero is delivery man Hank Malone, a US immigrant to Brisbane who’s rebuilding his life after war, trauma and tragedy. One day, he’s tasked with transporting a human organ, newly arrived by private jet, to its recipient — but it turns out that the organ and its courier, Ben Bishop (Owen Wilson), are the target of ne’er-do-wells who are determined to get hold of it at any cost. Hank, who unsurprisingly has a military background, must keep Bishop and the package safe. Cue carnage up and down the Gold Coast as Rodrigo Santoro’s vaguely defined cartel boss Dámian Zaldívar and his interchangeable army of biker-gang minions attempt to get their hands on the precious liver. There’s a surprisingly high body-count, and some wince-inducingly crunchy kills. It’s honestly an inspired MacGuffin for a big, dumb action movie, and the movie regularly reminds us of the stakes by cutting away to Leila George’s instantly sympathetic Kate, mother to a very sick little girl. Director Scott Waugh also takes just enough time to establish some broad-strokes character for Hank and Ben. The former, naturally, is taciturn, determined and hiding pain beneath gruff loneliness; the latter is all charm and chat and ill-equipped to deal with near-death experiences. It’s an (overly) familiar dynamic, but one that is still dependable, and Ritchson gives Hank enough wounded charm that he doesn’t get too formulaic — even if he does make the Reacher-ish claim that, “I am not someone people successfully fuck with.” Much of the action involves car chases weaving in and out of suspiciously disciplined civilian traffic, Waugh’s camera (and VFX) swooshing around them, but there’s a surprisingly high body-count for a film ostensibly about saving a life and some wince-inducingly crunchy kills. Still, that’s what we came for, and who cares when they’re faceless goons trying to kill a small child? It’s all just grist for the mill — and hopefully the desperately ill people of Brisbane will have a few more organs available after all of this.",
-            "publishedAt": "Fri, 11 Sep 2026 07:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Cinemablend",
-            "title": "I Knew Blade Runner 2099 Reviews Would Praise The Visuals, But I’m Surprised By Critics’ Big Critique - Cinemablend",
-            "url": "https://www.cinemablend.com/streaming-news/blade-runner-2099-reviews-praise-visuals-critics-have-critique",
-            "extract": "Blade Runner 2099 has arguably been one of the most anticipated titles on the 2026 TV schedule , and there’s a good reason for that. Not only does it expand upon the classic science-fiction franchise, but it also has two capable leads in Michelle Yeoh and Hunter Schafer (who do plenty of stunt work) . The show debuts later this week, and reviews are finally starting to roll in. Having seen the show in its entirety for myself, I figured there would be high praise for the visuals, but I am surprised by one particular critique amongst critics. If there’s anything to know about the Blade Runner universe, it’s that it has major dystopian vibes, and that particular aura is definitely present in 2099. The series continues to highlight a version of Los Angeles in the distant future that’s far from pristine. Surprisingly enough, though, it seems that the show is proving to be a little too dark for some pundits’ liking. Scott Collura of IGN praises the visual style of the series, though he takes issue with just how bleak the proceedings get: Blade Runner 2099 is a disappointing continuation of the iconic series which leans too heavily into the dark and downbeat side of its future dystopia rather than finding ways to elevate its lead characters in that world. Michelle Yeoh and Hunter Schafer are both miscast as a buddy-cop team that subsist on fear and mistrust and angst, while the more interesting characters don’t get nearly enough to do. While the production design, visual effects and overall look of the show are a wonder to behold, 2099 also leans so heavily into its creators’ own fandom at times that it can be distracting. 2099 – which, of course, takes place 50 years after 2017’s Blade Runner 2049 – sees Replicants having become the ruling class, while humans are treated like vermin. At the center of the story is Cora ( Hunter Schafer ), a human trying to escape her circumstances by posing as a Replicant Blade Runner. In the process of doing that, she is partnered with Olwen (Yeoh), a dying Replicant Runner. The story does indeed get dark, but I didn’t have much of an issue with it. As for The Guardian’s Rhik Samadder, though, he says: If you’re a cyberpunk who mainlines ennui and likes watching actors you can’t see, speaking words you can’t hear, this show may well knock your fishnet socks off. But why spend this much time immersed in a doomed world, when you could open up a window and watch the real one? It’s live! Samadder also notably calls the visuals both “impressive” and “oppressive” in a way. However, also mentioning that the series also “plunges us into a far darker world” than the Blade Runner movies ( which don’t directly tie into 2099 ). Likewise, Aaron Pruner of CNET isn’t really a fan of the overly dark setting and aesthetic. In his somewhat mixed review, Pruner praises the show’s execution while also posing this question regarding the bleak vibe: Could a little bit of levity help break up the monotony? Possibly. But, again, that would go against the grain of the Blade Runner franchise. And not for nothing, the original wasn’t at all funny, yet nuanced characters like Roy Batty (Rutger Hauer) and Pris (Daryl Hannah) brought life and color to the dreary, rain-slick streets of Ridley Scott’s original. The darkness doesn’t seem to be deterring everyone, though, as Alison Herman of Variety has glowing thoughts on the show. Aside from praising Hunter Schafer, Herman also admires series creator Silka Luisa’s adherence to this storied continuity birthed by Philip K. Dick: ‘Blade Runner 2099’ dutifully incorporates the franchise’s visual and thematic touchstones. Despite the passage of time, computer screens still have the blocky, vintage look of early PCs; a psychotically violent replicant named Clotilde (Amy Lennox), an early convert to a cult of personality that promises her and Olwen’s kind eternal life, is a clear echo of Daryl Hannah’s cartwheeling Pris from the original film. ‘Blade Runner’ has always hewn to the beats of a detective noir, and over time, has acquired mainstays of its own that ‘2099’ dutifully nods to. That’s definitely a big compliment, considering how beloved Ridley Scott ’s original 1982 film is and how much critical praise Denis Villeneuve’s 2049 received . Still, not everyone is impressed. TVLine’s Dave Nemetz finds the sci-fi show to be overly bleak as well. Not only that, but he also isn’t too taken with the visuals like a number of others are: We get it: The L.A. of the future is a rough scene. But there's no spark of joy or hope here to offset the bleakness... just more bleakness. ‘2099’ should at least provide some sci-fi eye candy, but the visuals are a disappointing rehash of the sleek, neon-soaked aesthetic of the original ‘Blade Runner.’ Although I can’t say I saw these critiques about the show’s vibe coming, I can’t blame others for not caring for its dark nature. To me, this kind of style is just baked into the DNA of the franchise, though I can admit that Blade Runner 2099 does delve into murkier territory at times. I’m curious as to how fans will feel when all eight episodes of the show become available for Prime Video subscription holders on November 25. Erik Swann is a Senior Content Producer at CinemaBlend. He began working with the publication in 2020 when he was hired as Weekend Editor. Today, he continues to write, edit and handle social media responsibilities over the weekend. On weekdays, he also writes TV and movie-related news and helps out with editing and social media as needed. He graduated from the University of Maryland, where he received a degree in Broadcast Journalism. After shifting into multi-platform journalism, he started working as a freelance writer and editor before joining CB. Covers superheroes, sci-fi, comedy, and almost anything else in film and TV. He eats more pizza than the Teenage Mutant Ninja Turtles. Please logout and then login again, you will then be prompted to enter your display name.",
-            "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "YouTube — Prime Video",
-            "url": "https://www.youtube.com/watch?v=o_gmHpa0_iw",
-            "extract": "Verified public, embeddable promotional trailer: The Runner - Official Trailer | Prime Video",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 6,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS",
-            "Google News localized RSS",
-            "YouTube Data API video-review discovery"
-          ],
-          "feedsSearched": 43,
-          "feedItems": 2241,
-          "candidatesFound": 48,
-          "articlesFetched": 9,
-          "fetchDiagnostics": {
-            "attempted": 48,
-            "httpErrors": 14,
-            "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 1,
-            "fetchExceptions": 0,
-            "aggregatorResolved": 10,
-            "resolutionFailed": 24,
-            "ampFallbackAttempted": 0,
-            "ampFallbackSucceeded": 0,
-            "finalHosts": [
-              "filmstarts.de",
-              "slashfilm.com",
-              "indiewire.com",
-              "hollywoodreporter.com",
-              "screenrant.com",
-              "empireonline.com",
-              "cinemablend.com"
-            ]
-          },
-          "independentReviewCount": 6,
-          "videoReviewLeads": 0,
-          "videoReviewLeadUrls": [],
-          "distinctReviewPublishers": [
-            "filmstarts.de",
-            "indiewire.com",
-            "slashfilm.com",
-            "screenrant.com",
-            "empireonline.com",
-            "cinemablend.com"
-          ],
-          "officialSourceCollected": true,
-          "catalogSource": "TMDB",
-          "encyclopediaSource": null,
-          "encyclopediaUnavailableReason": "No exact, sufficiently detailed English Wikipedia entry; other verified evidence sources remain eligible.",
-          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
-        },
-        "reviewReadiness": "review",
-        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
-        "youtubeVideoId": "o_gmHpa0_iw",
-        "youtubeVideoTitle": "The Runner - Official Trailer | Prime Video",
-        "youtubeChannel": "Prime Video",
-        "homepage": "https://www.angel.com/movies/runner",
-        "tagline": "Next-day delivery isn't an option.",
-        "budget": 45000000,
-        "revenue": 18869463,
-        "keywords": [
-          "race against time",
-          "black market",
-          "drug cartel",
-          "organ transplant",
-          "brisbane",
-          "grand",
-          "assertive"
-        ],
-        "watchProviders": {
-          "country": "US",
-          "link": "https://www.themoviedb.org/movie/1377237-runner/watch?locale=US",
-          "flatrate": [
-            "Hulu",
-            "Angel Studios"
-          ],
-          "rent": [
-            "Amazon Video",
-            "Fandango At Home"
-          ],
-          "buy": [
-            "Amazon Video",
-            "Apple TV Store",
-            "Fandango At Home"
-          ]
-        },
-        "externalIds": {
-          "id": 1377237,
-          "imdb_id": "tt31349844",
-          "wikidata_id": "Q133809675",
-          "facebook_id": null,
-          "instagram_id": null,
-          "twitter_id": null
-        },
-        "releaseDate": "2026-09-07",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Thriller"
-        ],
-        "platforms": [],
-        "cast": [
-          "Alan Ritchson",
-          "Owen Wilson",
-          "Rodrigo Santoro",
-          "Leila George",
-          "Kate Box",
-          "Peta Sergeant",
-          "Cecilia Toussaint",
-          "Geraldine Hakewill",
-          "Goran D. Kleut",
-          "Scarlett Crabtree"
-        ],
-        "crew": [
-          "Scott Waugh",
-          "Tommy White",
-          "Miles Hubley"
-        ],
-        "productionCompanies": [
-          "Broken Road Productions",
-          "AllyCat Entertainment",
-          "Nickel City Pictures",
-          "A Higher Standard",
-          "G2 Dispatch",
-          "International Media Funds Management",
-          "Bright White Light",
-          "2521 Entertainment",
-          "Angel Studios"
-        ],
-        "networks": [],
-        "runtime": 98,
-        "episodeRuntime": [],
-        "seasons": null,
-        "episodes": null,
-        "status": "Released",
-        "originalLanguage": "en",
-        "productionCountries": [
-          "United States",
-          "Australia",
-          "United Kingdom"
-        ],
-        "rating": 8.1,
-        "ratingScale": 10,
-        "votes": 961,
-        "poster": "https://image.tmdb.org/t/p/w780/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-        "externalRatings": [
-          {
-            "source": "Internet Movie Database",
-            "value": "6.6/10"
-          },
-          {
-            "source": "Metacritic",
-            "value": "55/100"
-          }
-        ],
-        "omdbAwards": "N/A",
-        "omdbBoxOffice": "N/A",
-        "omdbRated": "PG-13"
-      },
+      "updatedAt": "2026-12-20T13:19:10.007Z",
+      "nextAttemptAt": null,
+      "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter output truncated at token limit (finish_reason=length)",
-      "resumeStatus": "queued"
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
     },
     "series:310708": {
       "key": "series:310708",
@@ -19177,6 +18926,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:297921": {
+      "key": "series:297921",
+      "type": "series",
+      "id": "297921",
+      "title": "Warriors Brisk in Snow",
+      "item": {
+        "type": "series",
+        "id": "297921",
+        "name": "Warriors Brisk in Snow",
+        "date": "2026-12-17",
+        "preview": false,
+        "popularity": 36.4374,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-20T13:19:11.625Z",
+      "updatedAt": "2026-12-20T13:19:11.625Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19338,8 +19112,8 @@
     },
     "2026-12-20": {
       "articles": 1,
-      "requests": 8,
-      "tokens": 18204
+      "requests": 12,
+      "tokens": 30680
     }
   },
   "history": [],
