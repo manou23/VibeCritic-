@@ -15,6 +15,9 @@ assert.throws(()=>requireEditorialApproval({skipped:true,reason:"Gemini editoria
 assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:false,score:8,factualRisk:"low",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
 assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:6.9,factualRisk:"low",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
 assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:8,factualRisk:"high",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
+assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:10.1,factualRisk:"low",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
+assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:8,repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
+assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:8,factualRisk:"medium",repetition:"unknown",exaggeration:"low"}}),/did not return an explicit approval/);
 
 const deferredState=createState();
 const deferredJob=enqueue(deferredState,{type:"movie",id:"evidence-retry-test",name:"Evidence Retry Test"},Date.UTC(2026,11,17)).job;
