@@ -38,7 +38,7 @@ assert.throws(()=>validateArabicFirst({...valid,body:"The film follows a group o
 assert.throws(()=>validateArabicFirst({...valid,body:valid.body+"\n\n## ما الذي يقدمه العمل؟\n\nفقرة إضافية عن العمل."}),/duplicate section headings/);
 assert.throws(()=>validateArabicFirst({...valid,body:valid.body+"\n\n## الحكم النهائي\n\nخلاصة مكررة."}),/belong in structured article fields/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nملف الأدلة: مدخلات النموذج"}),/Internal research wording leaked/);
-assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nلا يمكن تأكيد ذلك. لا تثبت المعلومات هذا. لا يمكن الجزم."}),/Repeated uncertainty language/);
+assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\nلا يمكن تأكيد ذلك. لا تثبت المعلومات هذا. لا يمكن الجزم."}),/Uncertainty language density too high/);
 assert.throws(()=>validateEditorialCopy({...valid,body:valid.body+"\n\n"+valid.body.split("\n\n")[1]}),/Duplicate paragraph/);
 assert.throws(()=>validateEditorialCopy({...valid,headline:"عنوان",summary:"ملخص",verdict:"خلاصة",body:"## وصف العمل\\n\\nيقدم هذا النص وصفاً عاماً للعمل وسياقه ومعلومات الإنتاج المتاحة دون تفاصيل إضافية."}),/does not clearly help the reader decide/);
 
