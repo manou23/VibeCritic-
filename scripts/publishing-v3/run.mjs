@@ -163,6 +163,9 @@ const result = await withRunLock(async () => {
         requireEditorialApproval(editorial);
         await saveState(state);
       }
+      // Revalidate persisted approvals on every publishing attempt. A previously
+      // saved "approved" flag alone is not sufficient to bypass the full gate.
+      requireEditorialApproval({ skipped:false, review:job.editorialReview });
       // Final safety net: never create a second URL if a generated draft resolves
       // to a work already present in the published review library.
       if (await isPublishedCandidate({
