@@ -10,10 +10,15 @@ export function requireEditorialApproval(editorial) {
   if (editorial?.skipped) {
     throw new Error("Editorial AI review unavailable; publishing deferred: " + String(editorial.reason || "review was skipped").slice(0, 400));
   }
-  if (!editorial?.review || editorial.review.approved !== true ||
-      !Number.isFinite(Number(editorial.review.score)) || Number(editorial.review.score) < 7 ||
-      editorial.review.factualRisk === "high" || editorial.review.repetition === "high" ||
-      editorial.review.exaggeration === "high") {
+  const review = editorial?.review;
+  const allowedRisk = ["low","medium","high"];
+  if (!review || review.approved !== true ||
+      !Number.isFinite(Number(review.score)) || Number(review.score) < 7 || Number(review.score) > 10 ||
+      !allowedRisk.includes(review.factualRisk) ||
+      !allowedRisk.includes(review.repetition) ||
+      !allowedRisk.includes(review.exaggeration) ||
+      review.factualRisk === "high" || review.repetition === "high" ||
+      review.exaggeration === "high") {
     throw new Error("Editorial AI review did not return an explicit approval; publishing deferred");
   }
   return editorial.review;
