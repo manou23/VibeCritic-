@@ -6,6 +6,7 @@ import { loadState, saveState } from "./store.mjs";
 import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle, requireEditorialApproval } from "./writer.mjs";
 import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, determineReviewReadiness, extractAmpHtmlUrl, articleStructuredText, selectArticleExtract, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
+import { validateEditorialCopy } from "./editorial-quality.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -18,6 +19,25 @@ assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,
 assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:10.1,factualRisk:"low",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
 assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:8,repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
 assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:8,factualRisk:"medium",repetition:"unknown",exaggeration:"low"}}),/did not return an explicit approval/);
+
+
+const qualifiedLongCopy = {
+  headline:"مراجعة اختبارية",
+  summary:"هذا ملخص عربي واضح يقدم للقارئ معلومات مفيدة عن العمل ويشرح طبيعة التجربة ومجالات الاهتمام دون مبالغة.",
+  verdict:"يناسب هذا العمل محبي هذا النوع ممن يبحثون عن تجربة تستحق وقتهم، مع مراعاة اختلاف التفضيلات الفردية.",
+  body:[
+    "## الفكرة والسياق",
+    "يعرض هذا القسم معلومات موثقة عن الفكرة والسياق، ويشرح للقارئ العناصر الأساسية التي تساعده على فهم العمل وموقعه ضمن نوعه الفني. لا يمكن الجزم بكل تفاصيل التجربة من المعلومات المتاحة وحدها، لذلك يظل التحليل مرتبطاً بما تثبته المصادر المنشورة.",
+    "## البناء والتقديم",
+    "يتناول هذا القسم طريقة تقديم العمل والعناصر التي تميزه، مع الفصل بين الوقائع المنشورة والاستنتاجات التحريرية. لا تسمح المعلومات المتاحة بحسم جميع الجوانب التقنية، لكن يمكن توضيح ما أعلنته الجهات المنتجة وما ناقشته المصادر المستقلة.",
+    "## الجمهور المناسب",
+    "تساعد المقارنة بين المعلومات المنشورة وآراء المصادر على تحديد الجمهور الذي قد يجد قيمة في العمل. لا توجد أدلة كافية لتعميم حكم واحد على جميع المشاهدين، ولذلك ينبغي ربط التوصية بالاهتمامات والتوقعات الفردية."
+    ,...Array.from({length:45},(_,index)=>"يقدم هذا المقطع قراءة إضافية لسياق العمل ومكوناته وتفاصيله المنشورة، ويربط المعلومات المتاحة باهتمامات الجمهور وتوقعاته دون إضافة وقائع غير موثقة رقم "+index)] .join("\\n\\n")
+};
+assert.equal(validateEditorialCopy(qualifiedLongCopy).uncertaintyCount,3,
+  "three well-spaced caveats in a long review must not trigger an expensive full rewrite");
+const denseQualifiedCopy = {...qualifiedLongCopy,body:"## قسم أول\\n"+"لا يمكن حسم ذلك. لا تثبت البيانات ذلك. لا تسمح المعلومات بذلك. لا توجد تفاصيل كافية. ".repeat(12)};
+assert.throws(()=>validateEditorialCopy(denseQualifiedCopy),/Uncertainty language density too high/);
 
 const deferredState=createState();
 const deferredJob=enqueue(deferredState,{type:"movie",id:"evidence-retry-test",name:"Evidence Retry Test"},Date.UTC(2026,11,17)).job;
