@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-20T20:09:30.421Z",
+  "updatedAt": "2026-12-21T07:17:39.363Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18112,16 +18112,16 @@
         "popularity": 53.3091,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-18T23:25:39.308Z",
-      "updatedAt": "2026-12-18T23:25:39.308Z",
+      "updatedAt": "2026-12-21T07:16:09.443Z",
       "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=2"
     },
     "movie:1884240": {
       "key": "movie:1884240",
@@ -18395,6 +18395,79 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "game:29239": {
+      "key": "game:29239",
+      "type": "game",
+      "id": "29239",
+      "title": "Skull & Bones",
+      "item": {
+        "type": "game",
+        "id": "29239",
+        "name": "Skull & Bones",
+        "date": "2024-02-16",
+        "popularity": 288,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-21T07:16:14.106Z",
+      "updatedAt": "2026-12-21T07:16:15.759Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=1, audienceVotes=45"
+    },
+    "game:973786": {
+      "key": "game:973786",
+      "type": "game",
+      "id": "973786",
+      "title": "Deep Rock Galactic: Survivor",
+      "item": {
+        "type": "game",
+        "id": "973786",
+        "name": "Deep Rock Galactic: Survivor",
+        "date": "2024-02-14",
+        "popularity": 356,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-21T07:16:18.197Z",
+      "updatedAt": "2026-12-21T07:17:31.959Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "game:966221": {
+      "key": "game:966221",
+      "type": "game",
+      "id": "966221",
+      "title": "Tomb Raider I•II•III Remastered",
+      "item": {
+        "type": "game",
+        "id": "966221",
+        "name": "Tomb Raider I•II•III Remastered",
+        "date": "2024-02-13",
+        "popularity": 370,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-21T07:17:39.361Z",
+      "updatedAt": "2026-12-21T07:17:39.361Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -18558,6 +18631,11 @@
       "articles": 2,
       "requests": 23,
       "tokens": 77386
+    },
+    "2026-12-21": {
+      "articles": 0,
+      "requests": 4,
+      "tokens": 5752
     }
   },
   "history": [],
