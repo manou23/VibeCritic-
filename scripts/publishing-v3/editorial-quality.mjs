@@ -54,7 +54,14 @@ export function validateEditorialCopy(article) {
   }
 
   const uncertaintyCount = [...publicText.matchAll(UNCERTAINTY)].length;
-  if (uncertaintyCount > 2) issues.push("Repeated uncertainty language (" + uncertaintyCount + " occurrences; maximum 2)");
+  const publicWordCount = (publicText.match(/[\\p{L}\\p{N}]+/gu) || []).length;
+  const uncertaintyPer1000 = uncertaintyCount / Math.max(1, publicWordCount) * 1000;
+  // Apply a density threshold rather than a brittle absolute count: longer,
+  // carefully qualified reviews naturally need more caveats than short copy.
+  // Keep this aligned with quality-lint's default ceiling of 6 per 1,000 words.
+  if (uncertaintyPer1000 > 6) {
+    issues.push("Uncertainty language density too high (" + uncertaintyPer1000.toFixed(1) + " per 1000 words; maximum 6)");
+  }
 
   const paragraphs = String(article?.body || "").split(/\n\s*\n/)
     .map(normalizeParagraph).filter(value => value.length >= 90);
@@ -85,7 +92,7 @@ export function validateEditorialCopy(article) {
   }
 
   if (issues.length) throw new Error("Editorial copy validation failed: " + issues.join("; "));
-  return { uncertaintyCount, uniqueParagraphs: seen.size };
+  return { uncertaintyCount, uncertaintyPer1000: Math.round(uncertaintyPer1000 * 10) / 10, uniqueParagraphs: seen.size };
 }
 
 export function buildMetaDescription(value, maxLength = 160) {
