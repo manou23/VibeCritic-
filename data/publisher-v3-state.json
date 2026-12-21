@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-21T14:24:06.863Z",
+  "updatedAt": "2026-12-21T14:45:05.270Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18067,16 +18067,266 @@
         "popularity": 22.1608,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-19T19:18:13.066Z",
-      "updatedAt": "2026-12-19T19:18:13.066Z",
-      "nextAttemptAt": null,
-      "evidence": null,
+      "updatedAt": "2026-12-21T14:45:05.269Z",
+      "nextAttemptAt": "2026-12-21T15:45:05.269Z",
+      "evidence": {
+        "title": "The Cat in the Hat",
+        "type": "movie",
+        "collectedAt": "2026-12-21T14:43:56.241Z",
+        "sourceId": "movie:1117898",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1117898",
+        "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1117898",
+            "extract": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Cat_in_the_Hat",
+            "extract": "The Cat in the Hat is a 1957 children's book written and illustrated by American author Theodor \"Dr. Seuss\" Geisel. The story centers on a tall anthropomorphic cat who wears a red and white-striped top hat and a red bow tie. The Cat shows up at the house of Sally and her brother one rainy day when their mother is away. Despite the repeated objections of the children's fish, the Cat shows the children a few of his tricks in an attempt to entertain them. In the process, he and his companions, Thing One and Thing Two, take over the house. Geisel created the book in response to a debate in the United States about literacy in early childhood and the ineffectiveness of traditional primers such as those featuring Dick and Jane. Geisel was asked to write a more entertaining primer by William Spaulding, whom he had met during World War II and who was then director of the education division at Houghton Mifflin. However, because Geisel was already under contract with Random House, the two publishers agreed to a deal: Houghton Mifflin published the education edition, which was sold to schools, and Random House published the trade edition, which was sold in bookstores. Geisel gave varying accounts...",
+            "receptionExtract": "==Reception== [[File:Ted Geisel NYWTS 2 crop.jpg|left|thumb|Geisel in 1957, holding a copy of ''The Cat in the Hat'']] The book was published to immediate critical acclaim. Some reviewers praised the book as an exciting way to learn to read, particularly compared to the primers that it supplanted. Ellen Lewis Buell, in her review for ''[[The New York Times Book Review]]'', noted the book's heavy use of one-syllable words and lively illustrations. {{cite news|last=Buell|first=Ellen Lewis|title=High Jinks at Home|newspaper=[[The New York Times Book Review]]|date=17 March 1957 |postscript=,}} as quoted in Fensch 2001, pp.&nbsp;124–125. She wrote, \"Beginning readers and parents who have been helping them through the dreary activities of Dick and Jane and other primer characters are due for a happy surprise.\" {{cite news|last=Buell|first=Ellen Lewis|title=High Jinks at Home|newspaper=[[The New York Times Book Review]]|date=17 March 1957 |postscript=,}} as quoted in Nel 2007, pp.&nbsp;9–10. Helen Adams Masten of the ''[[Saturday Review (U.S. magazine)|Saturday Review]]'' called the book Geisel's ''tour de force'' and wrote, \"Parents and teachers will bless Mr. Geisel for this amusing reader with its ridiculous and lively drawings, for their children are going to have the exciting experience of learning that they ''can'' read after all.\" {{cite news|last=Masten|first=Helen Adams|title=The Cat in the Hat|newspaper=[[Saturday Review (U.S. magazine)|Saturday Review]]|date=11 May 1957 |postscript=,}} as quoted in Nel 2007, pp.&nbsp;9–10. Polly Goodwin of the ''[[Chicago Tribune|Chicago Sunday Tribune]]'' predicted that ''The Cat in the Hat'' would cause seven- and eight-year-olds to \"look with distinct distaste on the drab adventures of standard primer characters\". {{cite news|last=Goodwin|first=Polly|title=Hurray for Dr. Seuss!|newspaper=Chicago Sunday Tribune|date=12 May 1957|location=Chicago IL |postscript=,}} as quoted in Nel 2007, pp.&nbsp;9–10. Both Helen E. Walker of ''[[Library Journal]]'' and Emily Maxwell of ''[[The New Yorker]]'' felt that the book would appeal to older children as well as to its target audience of first- and second-graders. Nel 2007, pp.&nbsp;9–10 The reviewer for ''The Bookmark'' concurred, writing, \"Recommended enthusiastically as a picture book as well as a reader\". {{cite news|title=Some Early Spring Books for Children and Young People|newspaper=The Bookmark|date=April 1957 |postscript=,}} as quoted in Fensch 2001, pp.&nbsp;124–125 In contrast, Heloise P. Mailloux wrote in ''[[The Horn Book Magazine]]'', \"This is a fine book for remedial purposes, but self-conscious children often refuse material if it seems meant for younger children.\" {{cite news|last=Mailloux|first=Heloise P.|title=Late Spring Book List|newspaper=[[The Horn Book Magazine]]|date=June 1957 |postscript=,}} as quoted in Nel 2007, pp.&nbsp;9–10. She felt that the book's limited vocabulary kept it from reaching \"the absurd excellence of early Seuss books\". Based on a 2007 online poll, the [[National Education Association]] listed ''The Cat in the Hat'' as one of its \"Teachers' Top 100 Books for Children\". {{cite web |url= http://www.nea.org/grants/13154.htm/ |title= Teachers' Top 100 Books for Children |author= National Education Association |year= 2007|access-date=August 19, 2012|url-status=dead|archive-url=https://web.archive.org/web/20090205185239/https://www.nea.org/grants/13154.htm/|archive-date=February 5, 2009}} In 2012, it was ranked number 36 among the \"Top 100 Picture Books\" in a survey published by ''[[School Library Journal]]'' – the third of five Dr. Seuss books on the list. {{cite web |url= http://blog.schoollibraryjournal.com/afuse8production/2012/07/06/top-100-picture-books-poll-results |title= Top 100 Picture Books Poll Results |author= Bird, Elizabeth |publisher= A Fuse #8 Production. Blog. [[School Library Journal]] (blog.schoollibraryjournal.com) |date= July 6, 2012 |access-date= August 19, 2012 |archive-date= December 4, 2012 |archive-url= https://web.archive.org/web/20121204030956/http://blog.schoollibraryjournal.com/afuse8production/2012/07/06/top-100-picture-books-poll-results |url-status= dead }} It was awarded the Early Readers [[BILBY Award]] in 2004 and 2012. {{cite web |url=http://www.cbcaqld.org/uploads/2/6/2/2/26224528/previous_bilby_to_2014.pdf |title=Previous Winners of the BILBY Awards: 2001 to date |website=www.cbcaqld.org |publisher=The Children's Book Council of Australia Queensland Branch |access-date=4 November 2015 |url-status=usurped |archive-url=https://web.archive.org/web/20151119061148/http://www.cbcaqld.org/uploads/2/6/2/2/26224528/previous_bilby_to_2014.pdf |archive-date=19 November 2015 }} The book's 50th anniversary in 2007 prompted a re-evaluation of the book from some critics. Yvonne Coppard, reviewing the 50th anniversary edition in ''Carousel'' magazine, wondered if the popularity of the Cat and his \"delicious naughty behavior\" will endure another fifty years. Coppard wrote, \"The innocent ignorance of bygone days has given way to an all-embracing, almost paranoid awareness of child protection issues. And here we have the mysterious stranger who comes in, uninvited, while your mother is out.\" {{cite magazine |last=Coppard |first=Yvonne |title=''The Cat in the Hat'' Review |magazine=Carousel: The Guide to Children's Books |date=Autumn 2007 |issue=37}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/The_Cat_in_the_Hat#Reception",
+            "extract": "==Reception== [[File:Ted Geisel NYWTS 2 crop.jpg|left|thumb|Geisel in 1957, holding a copy of ''The Cat in the Hat'']] The book was published to immediate critical acclaim. Some reviewers praised the book as an exciting way to learn to read, particularly compared to the primers that it supplanted. Ellen Lewis Buell, in her review for ''[[The New York Times Book Review]]'', noted the book's heavy use of one-syllable words and lively illustrations. {{cite news|last=Buell|first=Ellen Lewis|title=High Jinks at Home|newspaper=[[The New York Times Book Review]]|date=17 March 1957 |postscript=,}} as quoted in Fensch 2001, pp.&nbsp;124–125. She wrote, \"Beginning readers and parents who have been helping them through the dreary activities of Dick and Jane and other primer characters are due for a happy surprise.\" {{cite news|last=Buell|first=Ellen Lewis|title=High Jinks at Home|newspaper=[[The New York Times Book Review]]|date=17 March 1957 |postscript=,}} as quoted in Nel 2007, pp.&nbsp;9–10. Helen Adams Masten of the ''[[Saturday Review (U.S. magazine)|Saturday Review]]'' called the book Geisel's ''tour de force'' and wrote, \"Parents and teachers will bless Mr. Geisel for this amusing reader with its ridiculous and lively drawings, for their children are going to have the exciting experience of learning that they ''can'' read after all.\" {{cite news|last=Masten|first=Helen Adams|title=The Cat in the Hat|newspaper=[[Saturday Review (U.S. magazine)|Saturday Review]]|date=11 May 1957 |postscript=,}} as quoted in Nel 2007, pp.&nbsp;9–10. Polly Goodwin of the ''[[Chicago Tribune|Chicago Sunday Tribune]]'' predicted that ''The Cat in the Hat'' would cause seven- and eight-year-olds to \"look with distinct distaste on the drab adventures of standard primer characters\". {{cite news|last=Goodwin|first=Polly|title=Hurray for Dr. Seuss!|newspaper=Chicago Sunday Tribune|date=12 May 1957|location=Chicago IL |postscript=,}} as quoted in Nel 2007, pp.&nbsp;9–10. Both Helen E. Walker of ''[[Library Journal]]'' and Emily Maxwell of ''[[The New Yorker]]'' felt that the book would appeal to older children as well as to its target audience of first- and second-graders. Nel 2007, pp.&nbsp;9–10 The reviewer for ''The Bookmark'' concurred, writing, \"Recommended enthusiastically as a picture book as well as a reader\". {{cite news|title=Some Early Spring Books for Children and Young People|newspaper=The Bookmark|date=April 1957 |postscript=,}} as quoted in Fensch 2001, pp.&nbsp;124–125 In contrast, Heloise P. Mailloux wrote in ''[[The Horn Book Magazine]]'', \"This is a fine book for remedial purposes, but self-conscious children often refuse material if it seems meant for younger children.\" {{cite news|last=Mailloux|first=Heloise P.|title=Late Spring Book List|newspaper=[[The Horn Book Magazine]]|date=June 1957 |postscript=,}} as quoted in Nel 2007, pp.&nbsp;9–10. She felt that the book's limited vocabulary kept it from reaching \"the absurd excellence of early Seuss books\". Based on a 2007 online poll, the [[National Education Association]] listed ''The Cat in the Hat'' as one of its \"Teachers' Top 100 Books for Children\". {{cite web |url= http://www.nea.org/grants/13154.htm/ |title= Teachers' Top 100 Books for Children |author= National Education Association |year= 2007|access-date=August 19, 2012|url-status=dead|archive-url=https://web.archive.org/web/20090205185239/https://www.nea.org/grants/13154.htm/|archive-date=February 5, 2009}} In 2012, it was ranked number 36 among the \"Top 100 Picture Books\" in a survey published by ''[[School Library Journal]]'' – the third of five Dr. Seuss books on the list. {{cite web |url= http://blog.schoollibraryjournal.com/afuse8production/2012/07/06/top-100-picture-books-poll-results |title= Top 100 Picture Books Poll Results |author= Bird, Elizabeth |publisher= A Fuse #8 Production. Blog. [[School Library Journal]] (blog.schoollibraryjournal.com) |date= July 6, 2012 |access-date= August 19, 2012 |archive-date= December 4, 2012 |archive-url= https://web.archive.org/web/20121204030956/http://blog.schoollibraryjournal.com/afuse8production/2012/07/06/top-100-picture-books-poll-results |url-status= dead }} It was awarded the Early Readers [[BILBY Award]] in 2004 and 2012. {{cite web |url=http://www.cbcaqld.org/uploads/2/6/2/2/26224528/previous_bilby_to_2014.pdf |title=Previous Winners of the BILBY Awards: 2001 to date |website=www.cbcaqld.org |publisher=The Children's Book Council of Australia Queensland Branch |access-date=4 November 2015 |url-status=usurped |archive-url=https://web.archive.org/web/20151119061148/http://www.cbcaqld.org/uploads/2/6/2/2/26224528/previous_bilby_to_2014.pdf |archive-date=19 November 2015 }} The book's 50th anniversary in 2007 prompted a re-evaluation of the book from some critics. Yvonne Coppard, reviewing the 50th anniversary edition in ''Carousel'' magazine, wondered if the popularity of the Cat and his \"delicious naughty behavior\" will endure another fifty years. Coppard wrote, \"The innocent ignorance of bygone days has given way to an all-embracing, almost paranoid awareness of child protection issues. And here we have the mysterious stranger who comes in, uninvited, while your mother is out.\" {{cite magazine |last=Coppard |first=Yvonne |title=''The Cat in the Hat'' Review |magazine=Carousel: The Guide to Children's Books |date=Autumn 2007 |issue=37}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — www.catinthehatfilm.com",
+            "url": "https://www.catinthehatfilm.com/",
+            "extract": "Meet the Cat in the Hat in an all-new animated adventure filled with mischief, magic and mayhem. Watch official trailers, get tickets. Now Playing only in Theaters and Available on Digital and 4K UHD 12/22. Meet the Cat in the Hat you don’t know! In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic and mayhem reign supreme. Doing what he does best, the Cat—voiced by Bill Hader—spreads joy to kids in his hilarious, signature and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I. (Institute for the Institution of Imagination and Inspiration, LLC): to cheer Gabby and Sebastian, a pair of siblings struggling with their move to a new town. Known for taking things too far, this could be this agent of chaos’s last chance to prove himself...or lose his magical hat! Starring alongside Hader are Matt Berry, Quinta Brunson, Xochitl Gomez, with Giancarlo Esposito, and America Ferrera. Tituss Burgess, Bowen Yang, Paula Pell and Tiago Martinez also star. The Cat in the Hat is directed by Erica Rivinoja and Alessandro Carloni from their own screenplay, screen story by Caroline Williams, based on the book by Dr. Seuss. It is produced by Daniela Mazzucato and Jared Stern. The executive producers are Bill Hader, Susan Brandt, Bill Damaschke, Kelly Marcel and Steve Zissis, Tim Story and Alex Timbers. It is edited by Dan Molina, with music by Lorne Balfe. Warner Bros. Pictures Animation’s first full-length feature film, The Cat in the Hat , comes to theaters and IMAX® across North America on November 6, 2026, and internationally beginning 4 November 2026. It will be distributed worldwide by Warner Bros. Pictures.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt2321555. External ratings: Internet Movie Database 6.5/10; Rotten Tomatoes 50%; Metacritic 45/100. Awards: 1 nomination total. Box office: $59,974,381. Content rating: PG",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1117898",
+            "extract": "Tagline: The cat's out of the bag.. Budget: 86000000. Revenue: 93174801. Keywords: sibling relationship, based on novel or book, hat, cat, based on children's book, goldfish, new town, talking cat, talking fish, fiction, lighthearted, absurd, cheer up, hilarious, whimsical, enthusiastic, ridiculous, dr. seuss. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "empireonline.com",
+            "title": "The Cat In The Hat Game Review | Gaming - empireonline.com",
+            "url": "https://www.empireonline.com/gaming/reviews/cat-hat-review-2/",
+            "extract": "Dr. Seuss' Cat In The Hat books may have enough surreal imagery and offbeat humour to entertain even the most bleary-eyed parent, but the gaming tie-in of Bo Welch's beleagured movie is aimed exclusively at the under-tens. The shallow platform adventure finds the eponymous feline trapped in a garish house where items such as plant pots and refrigerators have become gateways to themed worlds where Cat collects bottles of magic and dodges well-known Seuss characters such as Thing 1 and Thing 2. Naturally the in-game graphics take their inspiration from Seuss' books, but the rough, poorly drawn characters and uninspiring backgrounds fail to capture the flair and imagination of the good doctor's work, making the adventure feel like nothing more than a cheap rush-job to cash-in on the Hollywood movie. The banal bonus games and repetitive enemies make The Cat In The Hat one of the most disappointing kids' games in recent memory.",
+            "publishedAt": "Thu, 14 Oct 2004 07:00:00 GMT",
+            "discoveryProvider": "Google News — empireonline.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Variety",
+            "title": "'The Cat in the Hat' Review: Like an Overstuffed Marvel Movie for Tots - Variety",
+            "url": "https://variety.com/2026/film/reviews/the-cat-in-the-hat-review-bill-hader-1236937564/",
+            "extract": "The new \"Cat in the Hat,\" it goes without saying at this point, makes no attempt to be a faithful adaptation of Dr. Seuss’s most fabled books. That would simply be too quaint for our buzzy, mercurial, attention-crashing, video-games-on-Ritalin era. Yet even as the movie departs all too eagerly from the innocent wildness of the Seuss books, it devotes itself, with a corporate diligence that’s the opposite of free-spirited, to mimicking the scale and spirit and plot setups of too many familiar blockbusters. It’s a mish-mosh of pop recycling.",
+            "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Los Angeles Times",
+            "title": "Review: Not as bad as the last one, 'The Cat in the Hat' is still missing some feline friskiness - Los Angeles Times",
+            "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-11-06/cat-in-hat-review-bill-hader-alessandro-carloni-erica-rivinoja-america-ferrera",
+            "extract": "In 1957, Theodore Geisel, better known as Dr. Seuss, wrote “The Cat in the Hat” as an educational reading primer for children — something with a little more spirit and pizzazz than “Fun With Dick and Jane.” In doing so, he created one of the most iconic American characters of fiction: a chaos-loving kitty in a tall striped top hat who loves rhyming wordplay and creating fun for children, no matter the consequences. Existing somewhere between Amelia Bedelia and Harold Hill of “The Music Man,” the Cat in the Hat is an insouciant charmer who is now woven into the fabric of American culture. But the new animated feature (with Bill Hader voicing the title role) is only the second film adaptation of the popular book. After the disaster of the 2003 live-action “The Cat in the Hat” starring Mike Myers, Geisel’s widow Audrey decided she would no longer allow any more live-action adaptations of her husband’s work. Animation seems more suited to the style and imagination of Dr. Seuss anyway, which is delightfully absurd and surreal. A pity, then, that this long-awaited film feels so limited in its storytelling, which is highly formulaic and bogged down with mawkish and overstated lessons about appreciating family and accepting the circumstances in which we find ourselves. The Cat in the Hat is first and foremost a fun-loving imp, and unfortunately, this film — far more maudlin than mischievous — doesn’t reflect that character. It’s strange, because the right elements are all there to make it work. Hader’s elastic voice rides in a higher range than usual, but he also mixes it up, expressing the many multifaceted aspects of the Cat’s erratic personality. The world-building of the Cat’s unique workplace is fantastically colorful and wild, and the voice cast, from Matt Berry to Bowen Yang, delivers fresh and funny performances. So why does this feel like such a slog? Perhaps co-writers and co-directors Alessandro Carloni and Erica Rivinoja tried to do too much. The plot is somewhat faithful to the book, with the Cat tasked with cheering up a pair of siblings, Gabby (Xochitl Gomez) and Sebastian (Tiago Martinez), left alone at home on a rainy day. They’ve just moved to a new part of town, and preteen Gabby is beyond distraught, furious with her well-meaning mother (America Ferrera). Meanwhile, the Cat is on his last life at work, with his boss (Giancarlo Esposito) frustrated that \"mess-o-meter\" ratings are so high, even if he scores well on the \"emot-o-scope.\" He sets the Cat up to fail, threatening to fire him if there’s even one mess, then tempting the Cat with a dangerously devious device, the Go-Backer, to clean up his mess. Even with the assistance of his friend Sherri (Quinta Brunson) and Gary the intern (Yang), a hilariously snooty nepo hire, the Cat is in an impossible position — can his adventure with Gabby and Sebastian work in his favor? The Cat and the kids dive into their cardboard boxes to find the misplaced Go-Backer and discover vast, amazing worlds informed by their interests and imaginations. But if the Go-Backer is misused, it threatens to tear reality apart, and hot on their heels is a Thing, who has evolved into a terrifying monster with Gollum-like tendencies, obsessed with the Go-Backer. If they don’t figure it all out, it’s going to be much more than just a mess. There’s a bit of a stakes problem here, but everything that happens in this imagination world is metaphorical, of course, in service of Gabby’s thunderous revelation that her mother was once a creative person too. There are too many sappy life lessons in a film that should just be silly, simple fun. They’re nice sentiments, but is the Cat in the Hat really going to be the conduit for this? He's merely a feline purveyor of trouble and witticisms. For all the talent on display here, from Hader to Yang to Berry, who voices the kid’s goldfish, Waffles — no longer an antagonist but, rather, an ally to the Cat — the film misses the mark when it comes to Seussian whimsy. There are some mixed animation styles that lend to the visual appeal, but the “real world” we spend the most time in is gray and bland, despite the Cat’s presence. Some moments are appealingly weird, especially those with the gang of Things (who are clearly being set up for a sequel), but with the exception of one or two bits, most of the humor feels forced, the cloying emotional themes overriding everything else, even Hader’s exceptional gifts. Even though it started out as an educational text, “The Cat in the Hat” should be fun. This adaptation? Not fun (enough). Katie Walsh is a Tribune News Service film critic.",
+            "publishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "The Film Verdict",
+            "title": "The Cat in the Hat - The Film Verdict",
+            "url": "https://thefilmverdict.com/the-cat-in-the-hat-film-review-2026/",
+            "extract": "Viewers get a glimpse of the otherworldly bureaucratic agency where the Cat in the Hat (voiced by Bill Hader) toils alongside peers like Pig in a Wig and Giraffe with a Carafe, but the focus is on the central adventure, in which our hero brings both rainy-day fun and a sense of understanding to mopey tween Gabby (Xochitl Gomez, Doctor Strange in the Multiverse of Madness ) and her younger brother Sebastian (Tiago Martinez, Michael ). And if the Cat has to unleash a box of Things, annoy the siblings’ pet goldfish (a hilariously stentorian Matt Berry), and unpack Seussian free verse that rhymes “sonatas,” “ricottas,” and “piñatas,” well, that’s just in a day’s work. Writers-directors Alessandro Carloni ( Kung Fu Panda 3 ) and Erica Rivinoja ( Cloudy with a Chance of Meatballs 2 ) go out of their way to avoid the pitfalls that plague so many movies aimed at kids. At least as far back as Hook , it’s become a cliché for films to villainize parents for missing a recital or a little-league game, never mind the fact that the current economy means that the heads of single-parent and even two-parent households are having to work harder than ever to keep their kids fed, clothed, and sheltered. In The Cat in the Hat , part of Gabby and Sebastian’s journey is to learn to appreciate that their mom, Carmen (America Ferrera), isn’t just a hard-working bore who cares only about paperwork; under the tutelage of the Cat, the kids realize that their mother has her own sense of fun and creativity, much of which she had to put aside to take on the gargantuan task of parenthood. On a more comedic note, Carloni and Rivinioja’s screenplay also scores a comic highlight out of a slow and silent moment that strrrrrretches out in an extravagant, limits-testing manner that Andy Kaufman might appreciate. It may not seem like a big deal, but given how many kids-movie directors underestimate their audience’s attention span, cramming sound and action and sensation into every moment, this deliberately deliberate gag deserves its praise. While the cast is full of recognizable names, their voice performances never indicate that anyone is coasting on their fame. Hader’s Cat juggles the manic mirth of the storybook character with occasional moments that suggest that his seat-of-the-pants confidence might be hiding some insecurities. Gomez and Martinez, with the help of what’s on the page, create some of the most recognizably human pre-teen animated characters in recent memory, and Bowen Yang and Paula Perl find all the laughs in their smaller roles as, respectively, a blasé bureaucrat and a suspicious landlady. Art directors Scott Seeto and Amos Sussigan, along with production designer Aidan Sugano, craft distinct visual personalities for the “real” world of Gabby and Sebastian, the vividly bizarre workplace of the Cat, and the various dimensions through which our heroes travel in pursuit of the film’s McGuffin, a device that turns time backward. (Even that doodad carries relevance for the plot, as Gabby is hesitant to move forward and build a new life in the family’s new neighborhood.) Legend has it that Theodore Geisel, Dr. Seuss himself, never wanted to make movies out of his books after his experiences making The 5,000 Fingers of Dr. T ; the posthumous big-screen adaptations of his work often bear out his reluctance to turn his odd little tales into feature films. But the makers of The Cat in the Hat have cracked the code, hewing to the spirit of the work if not the letter, and the results are both charming and resonant. Preceding The Cat in the Hat in theaters is a new Looney Tunes short, Daffy Season , in which the titular duck (the recently-deceased Eric Bauza) tries to figure out what’s distracting his nemeses Elmer Fudd and Bugs Bunny (both Jeff Bergman) from giving chase. If the recent Looney Tunes efforts have attuned your eyes to the characters’ newfound three-dimensionality, this zippy featurette also boasts a visual style — an abstract forest set against a red sky, for example — that calls to mind the animation style of the UPA studio more than it does vintage Warner Bros. Its sport-centricity suggests a soft launch of a Space Jam spin-off franchise, but there are more laughs in these few minutes than in the entirety of Space Jam 2 . Directors: Erica Rivinoja and Alessandro Carloni Screenwriters: Erica Rivinoja and Alessandro Carloni; story by Caroline Williams, based on the book by Dr. Seuss Cast: Bill Hader, Quinta Brunson, Xochitl Gomez, Giancarlo Esposito, America Ferrera. Tituss Burgess, Bowen Yang, Paula Pell, Tiago Martinez Executive producers: Bill Hader, Susan Brandt, Bill Damaschke, Kelly Marcel, Steve Zissis, Tim Story, Alex Timbers Producers: Daniela Mazzucato, Jared Stern Production design: Aidan Sugano Editing: Dan Molina Music: Lorne Balfe Sound design: Ethan Van Der Ryn, Erik Aadahl, supervising sound editors, sound designers; Production companies: Warner Bros. Animation, Domain Entertainment In English 107 minutes",
+            "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "The Cat In The Hat Review: New Dr. Seuss Movie Has More Dips Than Delights - ScreenRant",
+            "url": "https://screenrant.com/the-cat-in-the-hat-2026-movie-review/",
+            "extract": "Dr. Seuss adaptations will seemingly never stop being made, and Warner Bros. went bravely into that previously very tumultuous territory with one fan-favorite character in the new adaptation of The Cat in the Hat . This film's predecessor, 2003's live-action The Cat in the Hat , meant they had a steep hill to climb; in addition to that movie's dismal reputation, it has a painful 11% Rotten Tomatoes score that leaves no question about how critics felt. The studio made various moves to set this new iteration up for success. For one, the movie is animated, which is already a step in the right direction – as an added bonus, the animation style is delightful. Moreover, The Cat in the Hat is heavy on recognizable names, with Bill Hader as the titular lead, Xochitl Gomez starring as older sister Gabby, and names like Quinta Brunson, America Ferrera, Giancarlo Esposito, and Bowen Yang making up the supporting cast. The Cat in the Hat 's basic plot sticks to the original story's beats, with siblings Gabby and Sebastian (Tiago Martinez) stuck inside on a dreary day and the Cat coming to 'help' them with his odd manner of entertaining children. Fleshing out this familiar tale, however, is a deeper issue within Gabby and Sebastian's family, as well as a predicament for the Cat himself, complete with a terrifying villain on his heels. Unfortunately, this interwoven narrative turned out to be more than The Cat in the Hat could handle, leading to a jumbled plot that is high on the mess-o-meter. There are some unquestionable bright spots in The Cat in the Hat , and Bill Hader's portrayal of the Cat is one of them. Of all the iterations of this character that have been brought to the screen, his is the best. He is endlessly charming, and Hader's voice work throughout, particularly when he's throwing his voice or donning an accent, contributed to some of the best laugh lines in the movie. What The Cat in the Hat suffers from is a narrative as chaotic as the objects the Cat constantly pulls out of his hat. Among the movie's greatest strengths is also its ability to be truly funny, even for the adults in the audience. It's rare that I say anything out loud while watching a film, but The Cat in the Hat got an actual, audible, \"Oh, my God\" out of me, for a joke that unexpectedly took a mature turn. Intermixed with the occasional, more adult humor, however, is also good-natured, kid-oriented Dr. Seuss fun. What The Cat in the Hat suffers from is a narrative as chaotic as the objects the Cat constantly pulls out of his hat. At multiple points, I was left wondering whether there had been anything at all on the cutting room floor, as it felt like room was made for any story idea that was tossed around. The jumbled narrative isn't too glaring a problem at first; it feels befitting of the character. The conclusion toes the line of downright ridiculous, however. Children's movies may frequently be tied up a little too neatly, but The Cat in the Hat 's bow is one of absurdist Seussian proportions. Perhaps the greatest offender is the Cat in the Hat's boss, Mr. Hoogeboom (despite being portrayed brilliantly by Giancarlo Esposito). This character's motivations, particularly the extremes to which he takes them, make absolutely no sense. The resolution of this story arc is likewise completely illogical, and there's no real effort to explain how that conclusion was reached. Unfortunately, this is perhaps the most pervasive issue of the entire movie: The Cat in the Hat does not trust children to understand nuance, or make sense of any particular plot detail or deeper meaning on their own. It's wrong not to do so. Children are, as my experience of this very movie made clear, capable of deep and, honestly, really touching understanding. At one point, two hero characters and one villain all take a tumble off a cliff. The little girl seated behind me, who could not have been older than seven, said, \"Save all three of them!\" – one of the few times I teared up watching this movie. Sadly, The Cat in the Hat didn't consider that kids can think for themselves. It beats every audience member over the head with each message it hopes to impart. In the end, The Cat in the Hat undercuts its own wit, charm, and humor with a narrative that refuses any sort of cleaning up or streamlining, and that's really a shame. It's far from a completely miserable experience – it's actually plenty of fun to watch, and kids will likely love it. Yet, what could have been a playful yet meaningful take on this classic character, with touches of The Grinch and emotional explorations as deep as Inside Out , falls apart with a whiplash-inducing plot and an ending that tells audiences, \"Just trust us, it all worked out.\" The Cat in the Hat releases in theaters nationwide on Friday, November 6.",
+            "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Warner Bros.",
+            "url": "https://www.youtube.com/watch?v=HT5JAp5z0-o",
+            "extract": "Verified public, embeddable promotional trailer: The Cat in the Hat | Official Trailer 3",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 5,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 1544,
+          "candidatesFound": 48,
+          "articlesFetched": 7,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 9,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 3,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 10,
+            "resolutionFailed": 29,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": [
+              "empireonline.com",
+              "hollywoodreporter.com",
+              "variety.com",
+              "latimes.com",
+              "deadline.com",
+              "thefilmverdict.com",
+              "screenrant.com"
+            ]
+          },
+          "independentReviewCount": 5,
+          "videoReviewLeads": 0,
+          "videoReviewLeadUrls": [],
+          "distinctReviewPublishers": [
+            "empireonline.com",
+            "variety.com",
+            "latimes.com",
+            "thefilmverdict.com",
+            "screenrant.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia",
+          "encyclopediaUnavailableReason": null,
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
+        "youtubeVideoId": "HT5JAp5z0-o",
+        "youtubeVideoTitle": "The Cat in the Hat | Official Trailer 3",
+        "youtubeChannel": "Warner Bros.",
+        "homepage": "https://www.catinthehatfilm.com",
+        "tagline": "The cat's out of the bag.",
+        "budget": 86000000,
+        "revenue": 93174801,
+        "keywords": [
+          "sibling relationship",
+          "based on novel or book",
+          "hat",
+          "cat",
+          "based on children's book",
+          "goldfish",
+          "new town",
+          "talking cat",
+          "talking fish",
+          "fiction",
+          "lighthearted",
+          "absurd",
+          "cheer up",
+          "hilarious",
+          "whimsical",
+          "enthusiastic",
+          "ridiculous",
+          "dr. seuss"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1117898,
+          "imdb_id": "tt2321555",
+          "wikidata_id": "Q122932991",
+          "facebook_id": "Catinthehatmovie",
+          "instagram_id": "catinthehatmovie",
+          "twitter_id": "CatInTheHat"
+        },
+        "releaseDate": "2026-10-31",
+        "genres": [
+          "Animation",
+          "Fantasy",
+          "Adventure",
+          "Family",
+          "Comedy"
+        ],
+        "platforms": [],
+        "cast": [
+          "Bill Hader",
+          "Xochitl Gomez",
+          "Tiago Martinez",
+          "Matt Berry",
+          "Quinta Brunson",
+          "Bowen Yang",
+          "America Ferrera",
+          "Paula Pell",
+          "Tituss Burgess",
+          "Giancarlo Esposito"
+        ],
+        "crew": [
+          "Erica Rivinoja",
+          "Alessandro Carloni"
+        ],
+        "productionCompanies": [
+          "DNEG",
+          "Dr. Seuss Enterprises",
+          "Warner Bros. Pictures Animation",
+          "A Stern Talking To",
+          "Domain Entertainment"
+        ],
+        "networks": [],
+        "runtime": 108,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United Kingdom",
+          "United States"
+        ],
+        "rating": 7,
+        "ratingScale": 10,
+        "votes": 62,
+        "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "6.5/10"
+          },
+          {
+            "source": "Rotten Tomatoes",
+            "value": "50%"
+          },
+          {
+            "source": "Metacritic",
+            "value": "45/100"
+          }
+        ],
+        "omdbAwards": "1 nomination total",
+        "omdbBoxOffice": "$59,974,381",
+        "omdbRated": "PG"
+      },
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Editorial copy validation failed: Repeated uncertainty language (3 occurrences; maximum 2)",
+      "resumeStatus": "queued"
     },
     "series:333101": {
       "key": "series:333101",
@@ -18915,8 +19165,8 @@
     },
     "2026-12-21": {
       "articles": 1,
-      "requests": 12,
-      "tokens": 16935
+      "requests": 16,
+      "tokens": 22491
     }
   },
   "history": [],
