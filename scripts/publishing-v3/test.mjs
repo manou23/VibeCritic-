@@ -3,12 +3,18 @@ import { createState, enqueue, transition, chooseJob, deferEvidenceCandidate, re
 import { withRunLock } from "./lock.mjs";
 import { publishArticle, articleFilePath, renderMarkdown } from "./publisher.mjs";
 import { loadState, saveState } from "./store.mjs";
-import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle } from "./writer.mjs";
+import { normalizeFinalRating, normalizeBodyFinalRating, assemble, buildPrompt, buildQualityRetryPrompt, writeArticle, requireEditorialApproval } from "./writer.mjs";
 import { publishedIdentityKeys, hasPublishedIdentity, readFrontmatterField, isEligibleReleaseDate, selectEligibleCandidate, isTrustedReviewUrl, hasIndependentReviewEvidence, determineReviewReadiness, extractAmpHtmlUrl, articleStructuredText, selectArticleExtract, buildReviewSearchFeeds, compactEvidenceForPrompt, matchesReviewIdentity } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+
+assert.deepEqual(requireEditorialApproval({skipped:false,review:{approved:true,score:8,factualRisk:"low",repetition:"low",exaggeration:"low"}}),{approved:true,score:8,factualRisk:"low",repetition:"low",exaggeration:"low"});
+assert.throws(()=>requireEditorialApproval({skipped:true,reason:"Gemini editorial review timed out"}),/Editorial AI review unavailable; publishing deferred/);
+assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:false,score:8,factualRisk:"low",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
+assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:6.9,factualRisk:"low",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
+assert.throws(()=>requireEditorialApproval({skipped:false,review:{approved:true,score:8,factualRisk:"high",repetition:"low",exaggeration:"low"}}),/did not return an explicit approval/);
 
 const deferredState=createState();
 const deferredJob=enqueue(deferredState,{type:"movie",id:"evidence-retry-test",name:"Evidence Retry Test"},Date.UTC(2026,11,17)).job;
@@ -134,6 +140,8 @@ assert.equal(matchesReviewIdentity({title:"Omega video game review",description:
 assert.equal(matchesReviewIdentity({title:"Snow White review — a new Disney film",description:"A film review",publishedAt:"2012-03-01"}, "Snow White", "movie", "2025-03-01"),false);
 assert.equal(matchesReviewIdentity({title:"Snow White review — a new Disney film",description:"A film review",publishedAt:"2025-03-01"}, "Snow White", "movie", "2025-03-01"),true);
 assert.equal(matchesReviewIdentity({title:"Snow White (2025) review",description:"A film review"}, "Snow White", "movie", "2025-03-01"),true);
+assert.equal(matchesReviewIdentity({title:"Super Monkey Ball Banana Rumble Review",description:"A review of Banana Rumble released in 2024",publishedAt:"2024-06-25"}, "Banana", "game", "2024-06-25"),false,"a one-word catalog title must not match a different work that merely contains the word");
+assert.equal(matchesReviewIdentity({title:"Banana Review (2024)",description:"A review of the game Banana",publishedAt:"2024-06-25"}, "Banana", "game", "2024-06-25"),true,"a standalone one-word work title remains eligible");
 assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review"}, "Example Film", "movie", "2025-01-01"),false);
 assert.equal(matchesReviewIdentity({title:"The Example Film Review",description:"A detailed review",publishedAt:"2025-01-02"}, "Example Film", "movie", "2025-01-01"),true);
 assert.equal(matchesReviewIdentity({title:"El ejemplo — crítica y reseña",description:"Análisis de la película",publishedAt:"2025-01-02"}, "El ejemplo", "movie", "2025-01-01"),true);
@@ -479,6 +487,8 @@ await saveState(createState(),stateFile);
 assert.equal((await loadState(stateFile)).version,3);
 
 // OpenAI is primary; Gemini remains available for explicitly pinned retries and fallback tests.
+// Keep provider-order contract tests independent from persistent quota state.
+process.env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED = "false";
 process.env.GEMINI_API_KEY = "test-gemini-writer-key";
 process.env.PUBLISHER_V3_GEMINI_ENABLED = "true";
 delete process.env.PUBLISHER_V3_GEMINI_MODEL;

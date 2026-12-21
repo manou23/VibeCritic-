@@ -17,6 +17,11 @@ const OPENAI_REQUEST_TIMEOUT_MS = Math.min(90000,Math.max(20000,Number(env.PUBLI
 const GEMINI_REQUEST_TIMEOUT_MS = Math.min(90000,Math.max(20000,Number(env.PUBLISHER_V3_GEMINI_TIMEOUT_MS)||60000));
 const GROQ_REQUEST_TIMEOUT_MS = Math.min(60000,Math.max(15000,Number(env.PUBLISHER_V3_GROQ_TIMEOUT_MS)||45000));
 const OPENROUTER_REQUEST_TIMEOUT_MS = Math.min(60000,Math.max(15000,Number(env.PUBLISHER_V3_OPENROUTER_TIMEOUT_MS)||45000));
+const CLOUDFLARE_REQUEST_TIMEOUT_MS = Math.min(60000,Math.max(15000,Number(env.PUBLISHER_V3_CLOUDFLARE_TIMEOUT_MS)||45000));
+function resourceBudgetEnabled() {
+  // Persistent token/request budgets are the safe default; operators may opt out explicitly.
+  return !/^(false|0|no)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED ?? "true").trim());
+}
 
 export function availableProviders() {
   const providers = [];
@@ -101,7 +106,7 @@ async function refreshOpenRouterQuota() {
   return openRouterQuotaSnapshot;
 }
 async function reserveCall(provider,prompt,maxTokens) {
-  const enabled=/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim());
+  const enabled=resourceBudgetEnabled();
   if(!enabled) {
     const key="__vibecritic"+provider.id[0].toUpperCase()+provider.id.slice(1).replace(/-([a-z])/g,(_,x)=>x.toUpperCase())+"Calls";
     const calls=Number(globalThis[key]||0);
@@ -171,7 +176,7 @@ export function providerCooldownUntil(message,now=Date.now()) {
 }
 
 async function blockProvider(provider,error) {
-  if(!/^(true|1|yes)$/i.test(String(env.PUBLISHER_V3_RESOURCE_BUDGET_ENABLED||"").trim()))return;
+  if(!resourceBudgetEnabled())return;
   const usage=providerUsage(provider),message=String(error?.message||error||"");
   usage.blocked=true;
   if(usage.blockedUntil>Date.now())return;
@@ -207,7 +212,7 @@ async function generateWithGroq(prompt,provider,maxTokens) {
 }
 async function generateWithCloudflareWorkersAI(prompt,provider,maxTokens) {
   const account=String(env.CF_AI_GATEWAY_ACCOUNT_ID||"").trim();
-  const response=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(account)+"/ai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.CF_WORKERS_AI_API_TOKEN},body:JSON.stringify({model:provider.model,temperature:.35,max_tokens:Math.min(maxTokens,CLOUDFLARE_MAX_OUTPUT_TOKENS),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(120000)});
+  const response=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(account)+"/ai/v1/chat/completions",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+env.CF_WORKERS_AI_API_TOKEN},body:JSON.stringify({model:provider.model,temperature:.35,max_tokens:Math.min(maxTokens,CLOUDFLARE_MAX_OUTPUT_TOKENS),response_format:{type:"json_object"},messages:[{role:"system",content:"أنت ناقد ومحرر عربي دقيق لموقع VibeCritic. أعد JSON صالحاً فقط ولا تختلق معلومات."},{role:"user",content:prompt}]}),signal:AbortSignal.timeout(CLOUDFLARE_REQUEST_TIMEOUT_MS)});
   if(!response.ok)throw new Error("cloudflare-workers-ai HTTP "+response.status+": "+(await response.text()).slice(0,500));
   const data=await response.json(),raw=readOpenAICompatibleContent(data,"cloudflare-workers-ai");
   return {value:parseJsonResponse(raw),provider:"cloudflare-workers-ai",model:provider.model,tokens:Number(data.usage?.total_tokens)||0,requests:1,response};
