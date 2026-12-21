@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-21T14:45:05.270Z",
+  "updatedAt": "2026-12-21T19:17:47.779Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18342,16 +18342,17 @@
         "popularity": 8.3823,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-19T19:53:38.390Z",
-      "updatedAt": "2026-12-19T19:53:38.390Z",
+      "updatedAt": "2026-12-21T19:17:46.787Z",
       "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
     },
     "game:485138": {
       "key": "game:485138",
@@ -18999,6 +19000,31 @@
       },
       "articlePath": "src/content/reviews/game-granblue-fantasy-relink-357246.md",
       "verifiedUrl": "https://vibecritic.pages.dev/reviews/game-granblue-fantasy-relink-357246/"
+    },
+    "series:300388": {
+      "key": "series:300388",
+      "type": "series",
+      "id": "300388",
+      "title": "Sins and Roses",
+      "item": {
+        "type": "series",
+        "id": "300388",
+        "name": "Sins and Roses",
+        "date": "2025-10-11",
+        "preview": false,
+        "popularity": 33.364,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-21T19:17:47.779Z",
+      "updatedAt": "2026-12-21T19:17:47.779Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19165,8 +19191,8 @@
     },
     "2026-12-21": {
       "articles": 1,
-      "requests": 16,
-      "tokens": 22491
+      "requests": 20,
+      "tokens": 26887
     }
   },
   "history": [],
