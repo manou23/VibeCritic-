@@ -54,7 +54,7 @@ export function validateEditorialCopy(article) {
   }
 
   const uncertaintyCount = [...publicText.matchAll(UNCERTAINTY)].length;
-  const publicWordCount = (publicText.match(/[\\p{L}\\p{N}]+/gu) || []).length;
+  const publicWordCount = (publicText.match(/[\p{L}\p{N}]+/gu) || []).length;
   const uncertaintyPer1000 = uncertaintyCount / Math.max(1, publicWordCount) * 1000;
   // Apply a density threshold rather than a brittle absolute count: longer,
   // carefully qualified reviews naturally need more caveats than short copy.
