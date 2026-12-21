@@ -152,7 +152,13 @@ const result = await withRunLock(async () => {
       // Every saved draft must carry an explicit editorial approval before publication.
       // If the previous review was unavailable, re-audit this saved draft without
       // spending another writing request or regenerating its content.
-      if (!job.editorialReview || job.editorialReview.skipped || job.editorialReview.approved !== true) {
+      let savedApprovalIsValid = true;
+      try {
+        requireEditorialApproval({ skipped:false, review:job.editorialReview });
+      } catch {
+        savedApprovalIsValid = false;
+      }
+      if (!savedApprovalIsValid) {
         if (!job.evidence) throw new Error("Cannot audit the saved article: evidence is missing");
         const editorial = await reviewArticle(job.article,job.evidence);
         job.editorialReview = editorial.skipped
