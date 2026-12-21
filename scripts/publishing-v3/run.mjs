@@ -4,7 +4,7 @@ import { loadState, saveState } from "./store.mjs";
 import { enqueue, transition, chooseJob, validateEvidence, redirectedToDifferentPath, deferEvidenceCandidate, requeueHistoricalEvidenceJobs } from "./core.mjs";
 import { discoverCandidate, collectEvidence, isPublishedCandidate } from "./sources.mjs";
 import { DAILY_ARTICLE_LIMIT } from "./policy.mjs";
-import { writeArticle } from "./writer.mjs";
+import { writeArticle, requireEditorialApproval } from "./writer.mjs";
 import { reviewArticle } from "./editorial-reviewer.mjs";
 import { publishArticle, articleFilePath } from "./publisher.mjs";
 import { classifyPublishingFailure } from "./failure-policy.mjs";
@@ -149,18 +149,29 @@ const result = await withRunLock(async () => {
         await saveState(state);
         return { action:"rejected", key:job.key, reason:job.lastError };
       }
-      // Re-audit a previously generated audience draft without regenerating it or spending
-      // another OpenAI writing request. Its source score remains an audience score.
-      if (job.article?.reviewMode === "audience" && !job.editorialReview) {
-        if (!job.evidence) throw new Error("Cannot audit the saved audience article: evidence is missing");
+      // Every saved draft must carry an explicit editorial approval before publication.
+      // If the previous review was unavailable, re-audit this saved draft without
+      // spending another writing request or regenerating its content.
+      let savedApprovalIsValid = true;
+      try {
+        requireEditorialApproval({ skipped:false, review:job.editorialReview });
+      } catch {
+        savedApprovalIsValid = false;
+      }
+      if (!savedApprovalIsValid) {
+        if (!job.evidence) throw new Error("Cannot audit the saved article: evidence is missing");
         const editorial = await reviewArticle(job.article,job.evidence);
         job.editorialReview = editorial.skipped
           ? { skipped:true, reason:editorial.reason }
           : editorial.review;
         daily.requests += Number(editorial.requests)||0;
         daily.tokens += Number(editorial.tokens)||0;
+        requireEditorialApproval(editorial);
         await saveState(state);
       }
+      // Revalidate persisted approvals on every publishing attempt. A previously
+      // saved "approved" flag alone is not sufficient to bypass the full gate.
+      requireEditorialApproval({ skipped:false, review:job.editorialReview });
       // Final safety net: never create a second URL if a generated draft resolves
       // to a work already present in the published review library.
       if (await isPublishedCandidate({
@@ -236,7 +247,14 @@ const result = await withRunLock(async () => {
           reason:message
         };
       }
-      const resumeStatus = ["researching","writing"].includes(job.status) ? "queued" : job.status === "reviewing" ? "ready" : job.status === "publishing" ? "ready" : job.status;
+      const hasValidatedDraft = failure.kind === "provider-deferred" && error.article && error.editorialReview?.skipped;
+      if (hasValidatedDraft) {
+        job.article = error.article;
+        job.provider = error.provider || null;
+        job.tokens = Number(error.tokens)||0;
+        job.editorialReview = error.editorialReview;
+      }
+      const resumeStatus = hasValidatedDraft ? "ready" : ["researching","writing"].includes(job.status) ? "queued" : job.status === "reviewing" ? "ready" : job.status === "publishing" ? "ready" : job.status;
       job.attempts = (job.attempts||0)+1;
       job.lastError = message;
       const retryDelay = resumeStatus === "verifying" ? 10*60*1000 : Math.min(24,Math.pow(2,job.attempts-1))*60*60*1000;

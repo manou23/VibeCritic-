@@ -6,6 +6,24 @@ import { calculateWeightedReviewScore, SCORE_SCALE_PROMPT } from "../scoring-rub
 import { validateEditorialCopy, validateArabicFirst } from "./editorial-quality.mjs";
 import { lintArticle } from "./quality-lint.mjs";
 
+export function requireEditorialApproval(editorial) {
+  if (editorial?.skipped) {
+    throw new Error("Editorial AI review unavailable; publishing deferred: " + String(editorial.reason || "review was skipped").slice(0, 400));
+  }
+  const review = editorial?.review;
+  const allowedRisk = ["low","medium","high"];
+  if (!review || review.approved !== true ||
+      !Number.isFinite(Number(review.score)) || Number(review.score) < 7 || Number(review.score) > 10 ||
+      !allowedRisk.includes(review.factualRisk) ||
+      !allowedRisk.includes(review.repetition) ||
+      !allowedRisk.includes(review.exaggeration) ||
+      review.factualRisk === "high" || review.repetition === "high" ||
+      review.exaggeration === "high") {
+    throw new Error("Editorial AI review did not return an explicit approval; publishing deferred");
+  }
+  return editorial.review;
+}
+
 export function validateAnalysisHeadings(article) {
   const headings = [...String(article?.body || "").matchAll(/^#{2,3}\s+(.+?)\s*$/gm)]
     .map(match => match[1].normalize("NFKC").toLocaleLowerCase("ar").replace(/\s+/g, " ").trim());
@@ -244,9 +262,15 @@ export async function writeArticle(evidence) {
   let editorial;
   try {
     editorial = await reviewArticle(result.article,evidence);
+    requireEditorialApproval(editorial);
   } catch (error) {
     error.requests = (Number(generation.requests)||1) + Math.max(1,Number(error.requests)||0);
     error.tokens = (Number(generation.tokens)||0) + (Number(error.tokens)||0);
+    if (editorial?.skipped) {
+      error.article = result.article;
+      error.provider = generation.provider;
+      error.editorialReview = { skipped:true, reason:editorial.reason };
+    }
     throw error;
   }
   return {
