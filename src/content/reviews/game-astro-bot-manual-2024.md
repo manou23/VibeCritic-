@@ -6,6 +6,9 @@ hook: "لا يحتاج Team Asobi إلى عالم مفتوح أو أنظمة م�
 summary: "لعبة منصات ثلاثية الأبعاد من Team Asobi، تنطلق في رحلة عبر مجرات وكواكب لإنقاذ طاقم Astro، وتستثمر قدرات DualSense وتاريخ PlayStation في مراحل مليئة بالأفكار."
 verdict: "من أكثر ألعاب المنصات إحكاماً وبهجة في جيلها، بفضل تنوع المراحل والاستجابة الممتازة والتوظيف الذكي لـDualSense. اعتمادها على نوستالجيا PlayStation وبعض التكرار في المواجهات يمنعها من الكمال، لكنها تتجاوز الاحتفاء بالماضي إلى لعبة قوية بذاتها. تقييم VibeCritic التحريري: 8.8/10."
 reviewVersion: 1
+poster: "https://retronorthgames.com/cdn/shop/files/Astro_Bot_PS5.jpg?v=1753126053"
+youtubeVideoId: "unYFdcEjV9k"
+youtubeVideoTitle: "Astro Bot — Launch Trailer | PlayStation"
 type: game
 date: 2026-12-22
 releaseDate: "2024-09-06"
