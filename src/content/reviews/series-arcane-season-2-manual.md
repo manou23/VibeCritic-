@@ -6,7 +6,9 @@ hook: "الموسم الأخير لا يحاول تكرار مفاجأة الب�
 summary: "تعود سلسلة Arcane لتكمل صراع Vi وJinx بين بيلتوفر وزاون، في موسم ختامي يوسع المواجهة السياسية والعائلية ويجمع الخيال العلمي بالفانتازيا والدراما."
 verdict: "خاتمة طموحة ومبهرة بصرياً، تحمل بعض أقوى لحظات السلسلة وتستثمر العلاقة بين Vi وJinx بذكاء، لكنها تحشر خطوطاً وشخصيات كثيرة في مساحة محدودة. تقييم VibeCritic التحريري: 8.7/10."
 reviewVersion: 1
-poster: "https://images.ctfassets.net/4cd45et68cgf/3KGPW0vkOlROsUT1cAqjcD/0091ea8bd50bd57296354118cbf7172e/ja_jp_arcane2_main_act_1_4_x_5__v__1080px1350p_rgb_pre_1.jpg"
+mediaVerified: true
+backdrop: "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQZwcS3VvgNz-uJulNsfqH7oUmx6b2nclrVVQ1CvqgmZyK7zVqWWRuqFCKaqQ1PheLP53RoqbBRa3UWwODraz6-xobj8Ap0tRpWQTKhc1BG5BYY_CJsx-GumuzMyBJEY99TIgItQL9TjebKh44tihPUqOvbQ.jpg?r=7c7"
+poster: "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQQI16y0GiewGEe1-eGSygn-SKjJSWZIyGZwSsHp_bDB_33MuAMEVIEyLDEIzWBUW_n1oy-I8W2wNj15043PsZjnMRB9jp30bEoTfezoPaFJDEAm3onrrpXC07WNLCEOsf7MKiFS8ulTP-LivjC355seKEoE.jpg?r=b70"
 youtubeVideoId: "ysqiEC6bLUI"
 youtubeVideoTitle: "Arcane: Season 2 — Official Trailer | Netflix"
 type: series
