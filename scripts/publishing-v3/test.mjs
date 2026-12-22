@@ -80,6 +80,12 @@ assert.equal(Date.parse(oldWiki.nextAttemptAt),migrationNow);
 assert.equal(Date.parse(oldLimited.nextAttemptAt),migrationNow+3*60*60*1000);
 assert.equal(oldWiki.resumeStatus,"queued");
 assert.equal(requeueHistoricalEvidenceJobs(historicalState,{now:migrationNow}).count,0,"migration must be idempotent");
+const followupMigration=requeueHistoricalEvidenceJobs(historicalState,{
+  now:migrationNow+1,intervalMs:6*60*60*1000,maxJobs:1,migrationKey:"v3-evidence-refresh-followup-test"
+});
+assert.equal(followupMigration.count,1,"a separately keyed follow-up migration can reopen another bounded evidence batch");
+assert.equal(oldTrailer.status,"waiting");
+assert.equal(Date.parse(oldTrailer.nextAttemptAt),migrationNow+1);
 
 const buildRecoveryState=createState();
 const buildRecoveryJob=enqueue(buildRecoveryState,{type:"movie",id:"build-recovery-test",name:"Build Recovery Test"},migrationNow).job;

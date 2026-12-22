@@ -261,9 +261,8 @@ export function matchesReviewIdentity(item,title,type,releaseDate = "") {
   // Banana Rumble"). For these titles, accept only reviews whose headline
   // begins with the catalog title; description-only substring matches are
   // not sufficient evidence of work identity.
-  const headlineWords = normalizeWords(item?.title || "");
   const singleWordTitleMatchesHeadline = titleTokens.length !== 1 ||
-    headlineWords[0] === titleTokens[0];
+    matchesShortTitleHeadline(item?.title || "",title,{kind:"review"});
   const releaseYear = String(releaseDate || "").slice(0,4);
   const titleHasReleaseYear = Boolean(releaseYear) &&
     new RegExp("(^|[^0-9])" + releaseYear + "([^0-9]|$)").test(itemText);
@@ -483,7 +482,14 @@ export async function isPublishedCandidate(candidate, { excludeFile = "" } = {})
   const used = await publishedKeys(excludeFile);
   return hasPublishedIdentity(candidate,used);
 }
-async function wikiEvidence(title) {
+export function isWikipediaWorkIdentity(type,summary) {
+  const text=String(summary||"").toLowerCase();
+  if(type==="game")return /\b(video game|computer game|mobile game|game developed|game published|action-adventure game|role-playing game)\b/i.test(text);
+  if(type==="movie")return /\b(film|movie|feature film|short film|cinema)\b/i.test(text);
+  if(type==="series")return /\b(television series|tv series|web series|animated series|anime series|miniseries)\b/i.test(text);
+  return false;
+}
+async function wikiEvidence(title,type) {
   const search = await get("https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srsearch=" + encodeURIComponent(title) + "&srlimit=5");
   const normalize = value => clean(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
   const target = normalize(title);
@@ -491,6 +497,7 @@ async function wikiEvidence(title) {
   if (!hit) return null;
   const page = await get("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(hit.title.replace(/ /g,"_")));
   if (normalize(page.title) !== target) return null;
+  if (!isWikipediaWorkIdentity(type,[page.description,page.extract].filter(Boolean).join(" "))) return null;
   let extract = clean(page.extract);
   try {
     const full = await get("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exchars=6000&format=json&redirects=1&titles=" + encodeURIComponent(hit.title));
@@ -523,6 +530,25 @@ async function publishedTypeCounts() {
 function normalizeWords(value) {
   return clean(value).toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").split(/[^\p{L}\p{N}]+/u).filter(word=>word.length>1);
 }
+
+// A one-word work title is not a safe substring key: "Banana Rumble" is not
+// the same work as "Banana". For short titles, require the headline to move
+// directly from the exact title into a review/trailer descriptor (optionally
+// after a year or a harmless article). This guards RSS and YouTube matches.
+export function matchesShortTitleHeadline(headline,title,{kind="review"}={}) {
+  const titleTokens=[...new Set(normalizeWords(title))];
+  if(titleTokens.length!==1)return true;
+  const words=normalizeWords(headline);
+  if(words[0]!==titleTokens[0])return false;
+  let tail=words.slice(1);
+  if(/^20\d{2}$/.test(tail[0]||""))tail=tail.slice(1);
+  while(["a","an","the"].includes(tail[0]))tail=tail.slice(1);
+  if(!tail.length)return true;
+  const reviewDescriptors=new Set(["review","reviews","critique","critic","critics","analysis","verdict","impressions","test","reseña","resena","crítica","critica","kritik","rezension","مراجعة","نقدية"]);
+  const trailerDescriptors=new Set(["official","trailer","teaser"]);
+  if(kind==="trailer")return trailerDescriptors.has(tail[0]) && tail.slice(0,2).every(word=>trailerDescriptors.has(word));
+  return reviewDescriptors.has(tail[0]) || (["game","film","movie","tv","series","video"].includes(tail[0]) && reviewDescriptors.has(tail[1]));
+}
 async function findOfficialYoutubeTrailer(title,type) {
   const key = String(env.YOUTUBE_API_KEY || "").trim();
   if (!key) throw new Error("YOUTUBE_API_KEY is not configured; refusing to publish a final review without a verified video");
@@ -551,6 +577,7 @@ async function findOfficialYoutubeTrailer(title,type) {
     const words = normalizeWords(videoTitle);
     const overlap = tokens.filter(token=>words.includes(token)).length;
     if (!overlap || overlap < Math.min(2,tokens.length)) return null;
+    if (tokens.length===1 && !matchesShortTitleHeadline(videoTitle,title,{kind:"trailer"})) return null;
     return {
       id:candidate.id.videoId,
       title:videoTitle,
@@ -809,6 +836,7 @@ async function findYoutubeReviewLeads(title,type) {
     const words = normalizeWords(videoTitle+" "+description.slice(0,500));
     const overlap = titleTokens.filter(token=>words.includes(token)).length;
     if (overlap < Math.min(2,titleTokens.length)) return null;
+    if (titleTokens.length===1 && !matchesShortTitleHeadline(videoTitle,title,{kind:"review"})) return null;
     return {
       name:"YouTube — "+(video.snippet?.channelTitle||"review channel"),
       title:videoTitle,
@@ -827,6 +855,9 @@ export async function collectEvidence(candidate) {
   let metadata = {};
   if (candidate.type === "game") {
     const data = await get("https://api.rawg.io/api/games/" + encodeURIComponent(candidate.id) + "?key=" + encodeURIComponent(env.RAWG_API_KEY));
+    if (String(data.id||"")!==String(candidate.id) || normalizeWorkTitle(data.name)!==normalizeWorkTitle(candidate.name)) {
+      throw new Error("Catalog identity mismatch: RAWG returned a different game than the discovered candidate");
+    }
     primary = { name:"RAWG", url:data.slug ? "https://rawg.io/games/" + data.slug : "https://rawg.io", extract:clean(data.description_raw || data.description) };
     metadata = { homepage:data.website || "", releaseDate:data.released || "", genres:(data.genres||[]).map(x=>x.name), platforms:(data.platforms||[]).map(x=>x.platform?.name).filter(Boolean), developers:(data.developers||[]).map(x=>x.name), publishers:(data.publishers||[]).map(x=>x.name), tags:(data.tags||[]).slice(0,12).map(x=>x.name), metacritic:data.metacritic||null, esrbRating:data.esrb_rating?.name||"", playtime:data.playtime||null, rating:data.rating||null, ratingScale:5, votes:data.ratings_count||0, poster:data.background_image||"" };
   } else {
@@ -838,6 +869,10 @@ export async function collectEvidence(candidate) {
       get(tmdb(kind + "/" + candidate.id + "/keywords")).catch(()=>({keywords:[],results:[]})),
       get(tmdb(kind + "/" + candidate.id + "/watch/providers")).catch(()=>({results:{}}))
     ]);
+    const returnedTitle = candidate.type==="series" ? data.name : data.title;
+    if (String(data.id||"")!==String(candidate.id) || normalizeWorkTitle(returnedTitle)!==normalizeWorkTitle(candidate.name)) {
+      throw new Error("Catalog identity mismatch: TMDB returned a different work than the discovered candidate");
+    }
     const keywordItems = keywordData.keywords || keywordData.results || [];
     const watchCountry = watchData.results?.DZ || watchData.results?.US || null;
     const watchProviders = watchCountry ? {
@@ -852,7 +887,7 @@ export async function collectEvidence(candidate) {
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [encyclopediaResult, reviewResearch, officialSource] = await Promise.all([
-    wikiEvidence(candidate.name).then(value=>({value,error:null})).catch(error=>({value:null,error:String(error?.message||error).slice(0,240)})),
+    wikiEvidence(candidate.name,candidate.type).then(value=>({value,error:null})).catch(error=>({value:null,error:String(error?.message||error).slice(0,240)})),
     collectIndependentReviews(candidate.name,candidate.type,metadata.releaseDate),
     fetchOfficialSource(metadata.homepage)
   ]);
