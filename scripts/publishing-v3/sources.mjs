@@ -541,7 +541,8 @@ export function matchesShortTitleHeadline(headline,title,{kind="review",releaseD
   // remake collisions. Require the headline to start with the complete
   // catalog title and then move directly into a year/format/review descriptor.
   if(titleTokens.length>2)return true;
-  const words=normalizeWords(headline);
+  let words=normalizeWords(headline);
+  if(!["a","an","the"].includes(titleTokens[0]) && ["a","an","the"].includes(words[0]))words=words.slice(1);
   if(titleTokens.some((token,index)=>words[index]!==token))return false;
   let tail=words.slice(titleTokens.length);
   const releaseYear=String(releaseDate||"").slice(0,4);
