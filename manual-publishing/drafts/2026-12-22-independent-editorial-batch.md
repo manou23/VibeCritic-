@@ -129,7 +129,7 @@ Cette place dans la programmation lui donne une visibilité particulière, sans 
 
 Le nom de Yann Gonzalez invite à attendre une proposition de mise en scène singulière, mais l'attente ne doit pas devenir une description anticipée du film. La présence de Vanessa Paradis est un élément de distribution confirmé; le rôle, le récit et les choix esthétiques ne doivent pas être inventés.
 
-À mesure que la Berlinale publiera synopsis, images et informations de production, une analyse plus précise pourra porter sur la relation entre forme, mémoire et désir. Pour l'instant, la promesse tient dans la rencontre entre un titre évocateur, une cinéaste? Non : un réalisateur identifié, et une place de premier plan dans Panorama. Le film doit encore parler par lui-même.
+À mesure que la Berlinale publiera synopsis, images et informations de production, une analyse plus précise pourra porter sur la relation entre forme, mémoire et désir. Pour l'instant, la promesse tient dans la rencontre entre un titre évocateur, un réalisateur identifié et une place de premier plan dans Panorama. Le film doit encore parler par lui-même.
 
 ---
 
