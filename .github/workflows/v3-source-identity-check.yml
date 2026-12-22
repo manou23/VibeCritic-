@@ -1,6 +1,9 @@
 name: V3 source identity regression
 
 on:
+  push:
+    branches:
+      - fix/v3-source-identity-guard-2026-12-22
   pull_request:
     paths:
       - "scripts/publishing-v3/**"
