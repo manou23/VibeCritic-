@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-22T10:17:15.917Z",
+  "updatedAt": "2026-12-22T13:17:29.106Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18492,16 +18492,16 @@
         "popularity": 34.9831,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-20T13:22:31.050Z",
-      "updatedAt": "2026-12-20T13:22:31.050Z",
+      "updatedAt": "2026-12-22T13:16:08.655Z",
       "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=27"
     },
     "game:934643": {
       "key": "game:934643",
@@ -19151,6 +19151,80 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:259559": {
+      "key": "series:259559",
+      "type": "series",
+      "id": "259559",
+      "title": "Headhunted to Another World: From Salaryman to Big Four!",
+      "item": {
+        "type": "series",
+        "id": "259559",
+        "name": "Headhunted to Another World: From Salaryman to Big Four!",
+        "date": "2025-01-06",
+        "preview": false,
+        "popularity": 24.3427,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:16:09.709Z",
+      "updatedAt": "2026-12-22T13:16:10.584Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=37"
+    },
+    "game:962025": {
+      "key": "game:962025",
+      "type": "game",
+      "id": "962025",
+      "title": "Like a Dragon: Infinite Wealth",
+      "item": {
+        "type": "game",
+        "id": "962025",
+        "name": "Like a Dragon: Infinite Wealth",
+        "date": "2024-01-26",
+        "popularity": 310,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:16:11.525Z",
+      "updatedAt": "2026-12-22T13:17:28.155Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: openai, gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "game:850705": {
+      "key": "game:850705",
+      "type": "game",
+      "id": "850705",
+      "title": "Tekken 8",
+      "item": {
+        "type": "game",
+        "id": "850705",
+        "name": "Tekken 8",
+        "date": "2024-01-25",
+        "popularity": 391,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-22T13:17:29.105Z",
+      "updatedAt": "2026-12-22T13:17:29.105Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19322,8 +19396,8 @@
     },
     "2026-12-22": {
       "articles": 0,
-      "requests": 6,
-      "tokens": 27730
+      "requests": 11,
+      "tokens": 32871
     }
   },
   "history": [],
