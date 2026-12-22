@@ -21,7 +21,7 @@ audienceApproval: 81
 audienceReviewCountLabel: "أكثر من 5,000 تقييم"
 ratingSource: "Rotten Tomatoes"
 ratingCheckedAt: "2026-12-22"
-sourceName: "Netflix Tudum / Netflix Media Center / Rotten Tomatoes"
+sourceName: "Netflix Tudum / Netflix Media Center / IGN / Radio Times / RogerEbert.com / Paste Magazine / Rotten Tomatoes"
 sourceId: "manual-series-arcane-season-2-2024"
 sourceUrl: "https://www.netflix.com/tudum/articles/arcane-season-2-release-date-photos"
 cast:
@@ -80,7 +80,7 @@ editorialWorkflow: "manual-assisted"
 
 ## الإيقاع والنهاية: مكسب الطموح وثمنه
 
-تتحرك الحلقات نحو نهاية محددة، وهو أمر ينسجم مع إعلان Netflix أن الموسم الثاني هو الفصل الختامي لقصة Arcane. وجود نهاية مقصودة يمنح الأحداث اتجاهاً، ويمنع العمل من التحول إلى تمديد مفتوح لا يعرف متى يتوقف. غير أن هذا الوضوح البنيوي لا يحل مشكلة ضغط الوقت: بعض التحولات الكبيرة تتطلب مساحة أكبر، وبعض الشخصيات كان يمكن أن تستفيد من مشهد إضافي يربط القرار بنتيجته.
+تتحرك الحلقات نحو نهاية محددة، وهو أمر ينسجم مع إعلان Netflix أن الموسم الثاني هو الفصل الختامي لقصة Arcane. وجود نهاية مقصودة يمنح الأحداث اتجاهاً، ويمنع العمل من التحول إلى تمديد مفتوح لا يعرف متى يتوقف. غير أن هذا الوضوح البنيوي لا يحل مشكلة ضغط الوقت: بعض التحولات الكبيرة تتطلب مساحة أكبر، وبعض الشخصيات كان يمكن أن تستفيد من مشهد إضافي يربط القرار بنتيجته. وهذا ليس انطباعاً معزولاً؛ فمراجعات IGN وRadio Times أشارت أيضاً إلى أن اتساع الحكاية وضغط الخطوط والشخصيات يضعفان أحياناً توازن الإيقاع، حتى مع الإشادة بالرسوم والأداء.
 
 مع ذلك، لا يبدو الموسم مجرد تجميع لمعارك أكبر. إنه يحاول أن يختبر معنى الإرث، والهوية، وما إذا كان إنهاء الصراع ممكناً من دون إعادة إنتاج أسبابه. وعندما يعود إلى العلاقة بين الأختين، يتذكر ما جعل السلسلة مؤثرة منذ البداية: أن الحرب ليست خريطة نفوذ فقط، بل تاريخ عائلة لم تعرف كيف تحمي نفسها من المدينة التي صنعتها.
 
@@ -93,4 +93,4 @@ editorialWorkflow: "manual-assisted"
 - [Netflix Tudum — تفاصيل الموسم الثاني وتاريخ عرضه](https://www.netflix.com/tudum/articles/arcane-season-2-release-date-photos)
 - [Netflix Media Center — فريق العمل والملخص الرسمي](https://media.netflix.com/en/only-on-netflix/81435684)
 - [Netflix Tudum — كواليس صناعة الموسم الثاني](https://www.netflix.com/tudum/features/arcane-season-two-behind-the-scenes)
-- [Rotten Tomatoes — تقييمات الموسم الثاني](https://www.rottentomatoes.com/tv/arcane_league_of_legends/s02)
+- [IGN — مراجعة الموسم الثاني، الفصل الثالث](https://www.youtube.com/watch?v=AkLCkRU43HM)\n- [Radio Times — مراجعة الموسم الثاني](https://www.radiotimes.com/tv/fantasy/arcane-season-2-review/)\n- [RogerEbert.com — قراءة نقدية للموسم](https://www.rogerebert.com/streaming/arcane-tv-review)\n- [Paste Magazine — مراجعة الموسم الثاني](https://www.pastemagazine.com/tv/netflix/arcane-season-2-review)\n- [Rotten Tomatoes — تقييمات الموسم الثاني](https://www.rottentomatoes.com/tv/arcane_league_of_legends/s02)
