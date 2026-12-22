@@ -482,7 +482,14 @@ export async function isPublishedCandidate(candidate, { excludeFile = "" } = {})
   const used = await publishedKeys(excludeFile);
   return hasPublishedIdentity(candidate,used);
 }
-async function wikiEvidence(title) {
+export function isWikipediaWorkIdentity(type,summary) {
+  const text=String(summary||"").toLowerCase();
+  if(type==="game")return /\\b(video game|computer game|mobile game|game developed|game published|action-adventure game|role-playing game)\\b/i.test(text);
+  if(type==="movie")return /\\b(film|movie|feature film|short film|cinema)\\b/i.test(text);
+  if(type==="series")return /\\b(television series|tv series|web series|animated series|anime series|miniseries)\\b/i.test(text);
+  return false;
+}
+async function wikiEvidence(title,type) {
   const search = await get("https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srsearch=" + encodeURIComponent(title) + "&srlimit=5");
   const normalize = value => clean(value).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");
   const target = normalize(title);
@@ -490,6 +497,7 @@ async function wikiEvidence(title) {
   if (!hit) return null;
   const page = await get("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(hit.title.replace(/ /g,"_")));
   if (normalize(page.title) !== target) return null;
+  if (!isWikipediaWorkIdentity(type,[page.description,page.extract].filter(Boolean).join(" "))) return null;
   let extract = clean(page.extract);
   try {
     const full = await get("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exchars=6000&format=json&redirects=1&titles=" + encodeURIComponent(hit.title));
@@ -879,7 +887,7 @@ export async function collectEvidence(candidate) {
   }
   if (primary.extract.length < 80) throw new Error("Primary catalog description is too thin");
   const [encyclopediaResult, reviewResearch, officialSource] = await Promise.all([
-    wikiEvidence(candidate.name).then(value=>({value,error:null})).catch(error=>({value:null,error:String(error?.message||error).slice(0,240)})),
+    wikiEvidence(candidate.name,candidate.type).then(value=>({value,error:null})).catch(error=>({value:null,error:String(error?.message||error).slice(0,240)})),
     collectIndependentReviews(candidate.name,candidate.type,metadata.releaseDate),
     fetchOfficialSource(metadata.homepage)
   ]);
