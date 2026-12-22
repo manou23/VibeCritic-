@@ -552,7 +552,7 @@ export function matchesShortTitleHeadline(headline,title,{kind="review",releaseD
   }
   while(["a","an","the"].includes(tail[0]))tail=tail.slice(1);
   if(!tail.length)return true;
-  const reviewDescriptors=new Set(["review","reviews","critique","critic","critics","analysis","verdict","impressions","test","reseña","resena","crítica","critica","kritik","rezension","مراجعة","نقدية"]);
+  const reviewDescriptors=new Set(["review","reviews","critique","critic","critics","analysis","verdict","impressions","test","reseña","resena","crítica","critica","kritik","rezension","مراجعة","نقدية","समीक्षा","recensione","評論","レビュー","影评","影評"]);
   const trailerDescriptors=new Set(["official","trailer","teaser"]);
   if(kind==="trailer")return trailerDescriptors.has(tail[0]) && tail.slice(0,2).every(word=>trailerDescriptors.has(word));
   return reviewDescriptors.has(tail[0]) || (["game","film","movie","tv","series","video"].includes(tail[0]) && reviewDescriptors.has(tail[1]));
