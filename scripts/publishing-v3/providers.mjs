@@ -333,7 +333,8 @@ export async function generateJson(prompt, { providerId, skipProviderId, fallbac
       if (provider.id === "gemini") {
         const isCapacityError = error => /gemini HTTP 503\b/.test(String(error?.message||error));
         const isQuotaError = error => /gemini HTTP 429\b/.test(String(error?.message||error));
-        const canFailOver = error => isCapacityError(error) || isQuotaError(error);
+        const isTransientError = error => /gemini HTTP 5\d\d\b|timeout|timed out|aborted|fetch failed|network error/i.test(String(error?.message||error));
+        const canFailOver = error => isCapacityError(error) || isQuotaError(error) || isTransientError(error);
         const fallbackModels = String(
           env.PUBLISHER_V3_GEMINI_FALLBACK_MODELS ||
           env.PUBLISHER_V3_GEMINI_FALLBACK_MODEL ||
