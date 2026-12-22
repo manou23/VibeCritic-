@@ -6,6 +6,9 @@ hook: "قوة الفيلم ليست في أن روبوتاً يتعلم العا
 summary: "فيلم رسوم متحركة من DreamWorks، يتتبع Roz، روبوتاً تقطعت به السبل على جزيرة، ويتحول تدريجياً من آلة تبحث عن مهمة إلى أم تتعلم معنى الرعاية والانتماء."
 verdict: "عمل دافئ بصرياً وفكرياً، يوازن بين الدعابة وخطر الطبيعة وأسئلة الرعاية والاختلاف. قد تبدو بعض محطاته مألوفة، لكن الإخراج والأداء الصوتي والموسيقى تمنح الحكاية خصوصيتها. تقييم VibeCritic التحريري: 8.8/10."
 reviewVersion: 1
+poster: "https://resizing.flixster.com/c7fcjCvkHP4wiDlEdVRusMXCOws%3D/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzAzOWI1YzkwLTNiODAtNDNmYy05MTA1LTViZjg4ZTgyYTc1MC5qcGc="
+youtubeVideoId: "67vbA5ZJdKQ"
+youtubeVideoTitle: "The Wild Robot — Official Trailer | Universal Pictures"
 type: movie
 date: 2026-12-22
 releaseDate: "2024-09-27"
