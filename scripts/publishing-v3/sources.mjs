@@ -533,7 +533,7 @@ export function matchesShortTitleHeadline(headline,title,{kind="review"}={}) {
   const words=normalizeWords(headline);
   if(words[0]!==titleTokens[0])return false;
   let tail=words.slice(1);
-  if(/^20\\d{2}$/.test(tail[0]||""))tail=tail.slice(1);
+  if(/^20\d{2}$/.test(tail[0]||""))tail=tail.slice(1);
   while(["a","an","the"].includes(tail[0]))tail=tail.slice(1);
   if(!tail.length)return true;
   const reviewDescriptors=new Set(["review","reviews","critique","critic","critics","analysis","verdict","impressions","test","reseña","resena","crítica","critica","kritik","rezension","مراجعة","نقدية"]);
