@@ -484,9 +484,9 @@ export async function isPublishedCandidate(candidate, { excludeFile = "" } = {})
 }
 export function isWikipediaWorkIdentity(type,summary) {
   const text=String(summary||"").toLowerCase();
-  if(type==="game")return /\\b(video game|computer game|mobile game|game developed|game published|action-adventure game|role-playing game)\\b/i.test(text);
-  if(type==="movie")return /\\b(film|movie|feature film|short film|cinema)\\b/i.test(text);
-  if(type==="series")return /\\b(television series|tv series|web series|animated series|anime series|miniseries)\\b/i.test(text);
+  if(type==="game")return /\b(video game|computer game|mobile game|game developed|game published|action-adventure game|role-playing game)\b/i.test(text);
+  if(type==="movie")return /\b(film|movie|feature film|short film|cinema)\b/i.test(text);
+  if(type==="series")return /\b(television series|tv series|web series|animated series|anime series|miniseries)\b/i.test(text);
   return false;
 }
 async function wikiEvidence(title,type) {
