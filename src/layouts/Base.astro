@@ -102,7 +102,7 @@ const searchReviews = await getCollection('reviews');
 <link rel="preconnect" href="https://image.tmdb.org" crossorigin />
 <link rel="preconnect" href="https://images.igdb.com" crossorigin />
 <link rel="preconnect" href="https://media.rawg.io" crossorigin />
-<script is:inline>try{const savedTheme=localStorage.getItem("vc-theme");document.documentElement.classList.toggle("dark-mode",savedTheme!=="light")}catch{document.documentElement.classList.add("dark-mode")}</script>
+<script is:inline>try{localStorage.removeItem("vc-watchlist-v1");const savedTheme=localStorage.getItem("vc-theme");document.documentElement.classList.toggle("dark-mode",savedTheme!=="light")}catch{document.documentElement.classList.add("dark-mode")}</script>
 <meta name="description" content={metaDescription} />
 <meta name="application-name" content="VibeCritic" />
 {metaKeywords && <meta name="keywords" content={metaKeywords} />}
