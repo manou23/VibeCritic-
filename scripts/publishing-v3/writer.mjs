@@ -171,22 +171,58 @@ export function buildPrompt(evidence) {
   ]).join("\n\n");
   return prompt;
 }
-export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWords, repairGuidance, retryGuidance) {
+function buildCompactQualityRetryContext(evidence,draft) {
+  const packed=compactEvidenceForPrompt(evidence);
+  const sources=(packed.sources||[])
+    .filter(source=>["catalog-metadata","official","independent-review","promotional"].includes(source.kind))
+    .slice(0,5)
+    .map(source=>({
+      name:source.name,title:source.title,publishedAt:source.publishedAt,
+      url:source.url,kind:source.kind,
+      extract:String(source.extract||"").slice(0,source.kind==="independent-review"?320:180)
+    }));
+  const compactEvidence={
+    title:packed.title,type:packed.type,sourceId:packed.sourceId,
+    releaseDate:packed.releaseDate,reviewReadiness:packed.reviewReadiness,
+    overview:String(packed.overview||"").slice(0,350),
+    sources,
+    rating:packed.rating,ratingScale:packed.ratingScale,votes:packed.votes,
+    youtubeVideoId:packed.youtubeVideoId,youtubeVideoTitle:packed.youtubeVideoTitle,
+    genres:(packed.genres||[]).slice(0,5),platforms:(packed.platforms||[]).slice(0,5)
+  };
+  const compactDraft={
+    headline:draft?.headline,
+    summary:String(draft?.summary||"").slice(0,650),
+    verdict:String(draft?.verdict||"").slice(0,850),
+    body:String(draft?.body||"").slice(0,4600),
+    scores:draft?.scores,
+    pros:Array.isArray(draft?.pros)?draft.pros.slice(0,4):draft?.pros,
+    cons:Array.isArray(draft?.cons)?draft.cons.slice(0,4):draft?.cons
+  };
+  return [
+    "أصلح المسودة السابقة اعتماداً على الأدلة المختصرة أدناه. حافظ على هوية العمل وحقائقه، ولا تخترع مصادر أو تجربة شخصية.",
+    "بيانات العمل والأدلة المستقلة: "+JSON.stringify(compactEvidence),
+    "المسودة السابقة (مقتطف كافٍ للإصلاح): "+JSON.stringify(compactDraft)
+  ].join("\n\n");
+}
+
+export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWords, repairGuidance, retryGuidance, evidence) {
   const message = String(qualityError?.message || qualityError || "quality validation failed");
+  const context = evidence ? buildCompactQualityRetryContext(evidence,draft) : prompt;
   if (/Article needs at least three distinct analysis headings/i.test(message)) {
-    return prompt
+    return context
       + "\n\nفشل فحص بنية التحليل: يجب أن يحتوي body على ثلاثة عناوين تحليلية مستقلة على الأقل بصيغة Markdown (## أو ###). أعد بناء المتن مع 3 إلى 5 أقسام مختلفة فعلاً، ولكل قسم تحليل محدد مرتبط بالأدلة، لا تغيّر العناوين شكلياً ولا تكرر الفكرة نفسها. احتفظ بالمعلومات الصحيحة في المسودة، ولا تضف وقائع أو مصادر أو تجربة شخصية غير موثقة. أعد JSON كاملاً صالحاً مع الحفاظ على الحقول والدرجات الصحيحة. المسودة السابقة: "
       + JSON.stringify(draft)
       + "\n\n" + repairGuidance;
   }
   if (/Arabic-first requirement failed|duplicate section headings|Final verdict and worth-your-time sections/i.test(message)) {
-    return prompt
+    return context
       + "\n\nفشلت المسودة في شرط اللغة أو تنظيم الأقسام. أعد كتابة body كاملاً بالعربية الفصحى من البداية، واجعل الحروف العربية أكثر من 55% من جميع حروف المتن. لا تكتف بترجمة العناوين؛ ترجم التحليل كله مع الحفاظ على أسماء الأعمال والأشخاص الأصلية عند الحاجة. احذف العناوين المكررة وقسمي الحكم النهائي وهل يستحق وقتك من body، ولا تكرر pros وcons داخله. لا تحذف الأدلة أو تختلق معلومات. المسودة السابقة: "
       + JSON.stringify(draft)
       + "\n\n" + repairGuidance;
   }
   if (/does not clearly help the reader decide whether the work is suitable or worth their time/i.test(message)) {
-    return prompt
+    return context
       + "\n\nفشل فحص فائدة المقال للقارئ. أصلح المسودة السابقة بإضافة توصية عملية صريحة ومحددة في verdict وفي متن body: وضّح نوع الجمهور الذي يناسبه العمل، ومن قد لا يناسبه، وما السبب المستند إلى الأدلة. استخدم صياغة عربية طبيعية مثل «يناسب محبي…» أو «قد لا يكون الخيار الأفضل لمن…» أو «إذا كنت من محبي… فقد يناسبك». لا تكتف بعبارة عامة مثل «العمل جيد»، ولا تضف ادعاءً أو تفصيلاً غير موثق، ولا تغيّر الدرجة أو الحقائق دون سند. المسودة السابقة: "
       + JSON.stringify(draft)
       + "\n\n" + repairGuidance;
@@ -195,7 +231,7 @@ export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWord
   if (shortMatch && draft && typeof draft === "object") {
     const actualWords = Number(shortMatch[1]);
     const deficit = Math.max(150, minimumWords - actualWords + 250);
-    return prompt
+    return context
       + "\n\nالمسودة الأولى التي فشلت في شرط الطول (احتفظ بمعلوماتها الصحيحة ولا تبدأ من الصفر): "
       + JSON.stringify(draft)
       + "\n\nفشل فحص الطول: المتن يحتوي " + actualWords + " كلمة فقط، والحد الأدنى " + minimumWords
@@ -206,7 +242,7 @@ export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWord
   const lengthGuidance = minimumWords > 0
     ? "الحد الأدنى الإلزامي للمتن هو " + minimumWords + " كلمة. "
     : "لا يوجد حد أدنى للكلمات في المراجعة النقدية؛ عالج الخلل التحريري المحدد دون توسيع النص لمجرد زيادة الطول. ";
-  return prompt + "\n\nفشلت المسودة السابقة في فحص الجودة: " + message.slice(0,300)
+  return context + "\n\nفشلت المسودة السابقة في فحص الجودة: " + message.slice(0,300)
     + ". " + lengthGuidance
     + repairGuidance + retryGuidance
     + " أخرج JSON كاملاً صالحاً فقط، ولا تحذف أقسام المقال أو تستبدلها بملخص.";
@@ -240,10 +276,10 @@ export async function writeArticle(evidence) {
             ? "أعد كتابة النص كاملاً من البداية، لا تلخصه. يجب أن يحتوي body وحده على 800 إلى 950 كلمة عربية فعلية، مع ثلاثة عناوين تحليلية على الأقل، ومن دون درجة أو حكم نهائي."
              : "أصلح أوجه القصور النقدية المحددة فقط. اجعل المراجعة مكتملة ومتماسكة، وأضف تحليلاً أو أدلة عند الحاجة لا لمجرد زيادة الطول. لا تحذف عناصر مهمة، ولا تكرر الأفكار، ولا تستهدف عدد كلمات معيناً. يجب أن تكون كل درجة مدعومة بأدلة واضحة.";
     const listRepairGuidance = "شرط إلزامي مستقل: أخرج pros كمصفوفة JSON تحتوي 3 عناصر نصية غير فارغة على الأقل، وcons كمصفوفة JSON تحتوي عنصرين نصيين غير فارغين على الأقل. استخرجها من الأدلة والمتن فقط؛ في المعاينة أو مقال الجمهور أو القراءة المعلوماتية، عبّر في cons عن حدود ما تثبته المعلومات بدلاً من اختلاق عيوب. لا تحذف هذين المفتاحين ولا تضعهما كسلسلتين نصيتين. إذا تعذر إثبات نقطة إيجابية، لا تخترعها؛ أعد صياغة النقاط كحقائق محددة مدعومة بالمصادر. ";
-    const retryPrompt = buildQualityRetryPrompt(prompt, first.value, qualityError, minimumWords, listRepairGuidance, retryGuidance);
+    const retryPrompt = buildQualityRetryPrompt(prompt, first.value, qualityError, minimumWords, listRepairGuidance, retryGuidance, evidence);
     let retry;
     try {
-      retry = await generateJson(retryPrompt, { providerId:first.provider, fallbackOnProviderFailure:true, maxTokens:14000 });
+      retry = await generateJson(retryPrompt, { providerId:first.provider, fallbackOnProviderFailure:true, maxTokens:3500 });
     } catch (error) {
       error.message = String(error?.message || error) + "; initial draft failed local quality validation: " + String(qualityError?.message || qualityError).slice(0, 500);
       error.requests = (Number(first.requests) || 1) + (Number(error.requests) || 0);
