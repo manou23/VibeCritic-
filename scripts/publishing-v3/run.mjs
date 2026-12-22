@@ -120,10 +120,13 @@ const result = await withRunLock(async () => {
           const message = String(error?.message || error);
           const candidateSpecific = /(Candidate release date is still in the future|Primary catalog description is too thin|Independent source is too thin|No exact independent encyclopedia match|Independent source title mismatch|At least two independent HTTPS source domains (?:are )?required|A scored editorial review requires full-text evidence from at least two independent critical publishers|Evidence overview is too thin|No verified official YouTube trailer found|Publishing blocked: evidence supports neither|Publishing blocked: limited-evidence article is not publishable|Publishing blocked: preview requires|Publishing blocked: audience rating requires)/.test(message);
           if (!candidateSpecific) throw error;
-          transition(job,"rejected",{lastError:message});
+          // Evidence coverage can improve (new reviews, a verified trailer, or
+          // richer catalog metadata). Do not permanently blacklist a work for a
+          // temporary evidence gap; defer it and keep the queue moving.
+          const retryAt = deferEvidenceCandidate(job,message);
           await saveState(state);
           const next = await discoverCandidate(state);
-          if (!next) return { action:"candidate-rejected-no-alternative", key:job.key, reason:message };
+          if (!next) return { action:"candidate-evidence-deferred-no-alternative", key:job.key, reason:message, retryAt };
           job = enqueue(state,next).job;
           await saveState(state);
         }
