@@ -261,8 +261,8 @@ export function matchesReviewIdentity(item,title,type,releaseDate = "") {
   // Banana Rumble"). For these titles, accept only reviews whose headline
   // begins with the catalog title; description-only substring matches are
   // not sufficient evidence of work identity.
-  const singleWordTitleMatchesHeadline = titleTokens.length !== 1 ||
-    matchesShortTitleHeadline(item?.title || "",title,{kind:"review"});
+  const singleWordTitleMatchesHeadline = titleTokens.length > 2 ||
+    matchesShortTitleHeadline(item?.title || "",title,{kind:"review",releaseDate});
   const releaseYear = String(releaseDate || "").slice(0,4);
   const titleHasReleaseYear = Boolean(releaseYear) &&
     new RegExp("(^|[^0-9])" + releaseYear + "([^0-9]|$)").test(itemText);
@@ -535,13 +535,20 @@ function normalizeWords(value) {
 // the same work as "Banana". For short titles, require the headline to move
 // directly from the exact title into a review/trailer descriptor (optionally
 // after a year or a harmless article). This guards RSS and YouTube matches.
-export function matchesShortTitleHeadline(headline,title,{kind="review"}={}) {
+export function matchesShortTitleHeadline(headline,title,{kind="review",releaseDate=""}={}) {
   const titleTokens=[...new Set(normalizeWords(title))];
-  if(titleTokens.length!==1)return true;
+  // Short titles (one or two words) are especially prone to franchise and
+  // remake collisions. Require the headline to start with the complete
+  // catalog title and then move directly into a year/format/review descriptor.
+  if(titleTokens.length>2)return true;
   const words=normalizeWords(headline);
-  if(words[0]!==titleTokens[0])return false;
-  let tail=words.slice(1);
-  if(/^20\d{2}$/.test(tail[0]||""))tail=tail.slice(1);
+  if(titleTokens.some((token,index)=>words[index]!==token))return false;
+  let tail=words.slice(titleTokens.length);
+  const releaseYear=String(releaseDate||"").slice(0,4);
+  if(/^20\d{2}$/.test(tail[0]||"")) {
+    if(releaseYear && tail[0]!==releaseYear)return false;
+    tail=tail.slice(1);
+  }
   while(["a","an","the"].includes(tail[0]))tail=tail.slice(1);
   if(!tail.length)return true;
   const reviewDescriptors=new Set(["review","reviews","critique","critic","critics","analysis","verdict","impressions","test","reseña","resena","crítica","critica","kritik","rezension","مراجعة","نقدية"]);
@@ -577,7 +584,7 @@ async function findOfficialYoutubeTrailer(title,type) {
     const words = normalizeWords(videoTitle);
     const overlap = tokens.filter(token=>words.includes(token)).length;
     if (!overlap || overlap < Math.min(2,tokens.length)) return null;
-    if (tokens.length===1 && !matchesShortTitleHeadline(videoTitle,title,{kind:"trailer"})) return null;
+    if (tokens.length<=2 && !matchesShortTitleHeadline(videoTitle,title,{kind:"trailer",releaseDate:candidate.releaseDate||candidate.date||""})) return null;
     return {
       id:candidate.id.videoId,
       title:videoTitle,
