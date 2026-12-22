@@ -12,9 +12,19 @@ import { classifyPublishingFailure } from "./failure-policy.mjs";
 const result = await withRunLock(async () => {
   const state = await loadState();
   const historicalEvidenceMigration = requeueHistoricalEvidenceJobs(state);
-  if(historicalEvidenceMigration.count) {
+  // Revisit a bounded second batch of older evidence-only rejections. This
+  // migration is one-time and staggered to avoid a burst of free API requests.
+  const backlogEvidenceMigration = requeueHistoricalEvidenceJobs(state,{
+    maxJobs:20,
+    intervalMs:6*60*60*1000,
+    migrationKey:"v3-evidence-refresh-batch-2026-12b"
+  });
+  if(historicalEvidenceMigration.count || backlogEvidenceMigration.count) {
     await saveState(state);
-    const note="- Historical evidence candidates reopened: "+historicalEvidenceMigration.count+" of "+historicalEvidenceMigration.eligibleCount+" eligible historical rejections; staggered recheck window: "+historicalEvidenceMigration.firstRetryAt+" to "+historicalEvidenceMigration.lastRetryAt+" (3-hour spacing).\n";
+    const notes=[];
+    if(historicalEvidenceMigration.count)notes.push("- Historical evidence candidates reopened: "+historicalEvidenceMigration.count+" of "+historicalEvidenceMigration.eligibleCount+"; staggered every 3 hours.");
+    if(backlogEvidenceMigration.count)notes.push("- Additional historical evidence candidates reopened: "+backlogEvidenceMigration.count+" of "+backlogEvidenceMigration.eligibleCount+"; staggered every 6 hours.");
+    const note=notes.join("\n")+"\n";
     console.log("[V3 migration] "+note.trim());
     if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,note);
   }
