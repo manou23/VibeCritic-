@@ -1,0 +1,27 @@
+name: V3 source identity regression
+
+on:
+  pull_request:
+    paths:
+      - "scripts/publishing-v3/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/v3-source-identity-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  v3-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Run V3 reliability and source identity tests
+        run: npm run test:publishing-v3
