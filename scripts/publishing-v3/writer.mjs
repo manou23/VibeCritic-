@@ -281,7 +281,7 @@ export async function writeArticle(evidence) {
     const retryPrompt = buildQualityRetryPrompt(prompt, first.value, qualityError, minimumWords, listRepairGuidance, retryGuidance, evidence);
     let retry;
     try {
-      retry = await generateJson(retryPrompt, { providerId:first.provider, fallbackOnProviderFailure:true, maxTokens:3500 });
+      retry = await generateJson(retryPrompt, { providerId:first.provider, fallbackOnProviderFailure:true, maxTokens:6000 });
     } catch (error) {
       error.message = String(error?.message || error) + "; initial draft failed local quality validation: " + String(qualityError?.message || qualityError).slice(0, 500);
       error.requests = (Number(first.requests) || 1) + (Number(error.requests) || 0);
