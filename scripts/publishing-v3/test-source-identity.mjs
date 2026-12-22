@@ -29,5 +29,26 @@ assert.equal(isWikipediaWorkIdentity("game","Banana is a 2024 incremental video 
   "A matching video game encyclopedia summary remains eligible");
 assert.equal(isWikipediaWorkIdentity("movie","Banana is a 2024 comedy film."),true,
   "A film encyclopedia summary remains eligible");
+const silentNightRelease = "2025-11-13";
+assert.equal(matchesReviewIdentity({
+  title:"Silent Night, Deadly Night Review: Killer Santa Reboot",
+  description:"A 2025 horror movie review.",
+  publishedAt:"2025-12-11"
+},"Silent Night","series",silentNightRelease),false,
+  "A two-word series title must not match a longer film-franchise review headline");
+assert.equal(matchesReviewIdentity({
+  title:"Silent Night Review: A Chilling Polish Mystery",
+  description:"A review of the 2025 television series Silent Night.",
+  publishedAt:"2025-11-20"
+},"Silent Night","series",silentNightRelease),true,
+  "An exact two-word work review should remain eligible");
+assert.equal(matchesShortTitleHeadline("Silent Night, Deadly Night Official Trailer","Silent Night",{kind:"trailer",releaseDate:silentNightRelease}),false,
+  "A longer franchise trailer must not match a two-word title");
+assert.equal(matchesShortTitleHeadline("Silent Night (2023) Official Trailer","Silent Night",{kind:"trailer",releaseDate:silentNightRelease}),false,
+  "A trailer from a different release year must not match the candidate");
+assert.equal(matchesShortTitleHeadline("Silent Night (2025) Official Trailer","Silent Night",{kind:"trailer",releaseDate:silentNightRelease}),true,
+  "A matching-year official trailer should remain eligible");
+assert.equal(matchesShortTitleHeadline("Silent Night Official Trailer","Silent Night",{kind:"trailer",releaseDate:silentNightRelease}),true,
+  "An exact official trailer headline should remain eligible");
 
 console.log("V3 short-title identity tests passed.");
