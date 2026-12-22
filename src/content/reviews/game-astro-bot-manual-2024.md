@@ -25,6 +25,7 @@ platforms: ["PlayStation 5"]
 gameStores:
   - name: "PlayStation Store"
     url: "https://store.playstation.com/en-us/product/UP9000-PPSA21564_00-0000000000000000/"
+youtubeVideoId: "unYFdcEjV9k"
 youtubeVideoTitle: "Astro Bot — Official Launch Trailer"
 pros:
   - "تنوع كبير في أفكار المراحل وقدرات Astro"
