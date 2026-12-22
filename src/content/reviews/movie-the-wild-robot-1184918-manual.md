@@ -29,8 +29,6 @@ ratingCheckedAt: "2026-12-22"
 sourceName: "Universal Pictures / DreamWorks Animation / RogerEbert.com / Rotten Tomatoes"
 sourceId: "manual-movie-the-wild-robot-2024"
 sourceUrl: "https://www.universalpicturesathome.com/press-release/the-wild-robot-press-release"
-youtubeVideoId: "67vbA5ZJdKQ"
-youtubeVideoTitle: "The Wild Robot — Official Trailer"
 cast:
   - "Lupita Nyong’o"
   - "Pedro Pascal"
