@@ -7,7 +7,7 @@ summary: "لعبة منصات ثلاثية الأبعاد من Team Asobi، تن
 verdict: "من أكثر ألعاب المنصات إحكاماً وبهجة في جيلها، بفضل تنوع المراحل والاستجابة الممتازة والتوظيف الذكي لـDualSense. اعتمادها على نوستالجيا PlayStation وبعض التكرار في المواجهات يمنعها من الكمال، لكنها تتجاوز الاحتفاء بالماضي إلى لعبة قوية بذاتها. تقييم VibeCritic التحريري: 8.8/10."
 reviewVersion: 1
 mediaVerified: true
-backdrop: "https://image.api.playstation.com/pr/bam-art/179/741/acd823c7-aedf-41a6-ab02-c159d6d94fa7.jpg"
+backdrop: "https://gmedia.playstation.com/is/image/SIEPDC/Astro-Bot-key-features-screenshot-02-en-24may24"
 poster: "https://image.api.playstation.com/pr/bam-art/179/741/acd823c7-aedf-41a6-ab02-c159d6d94fa7.jpg"
 youtubeVideoId: "unYFdcEjV9k"
 youtubeVideoTitle: "Astro Bot — Launch Trailer | PlayStation"
@@ -30,8 +30,6 @@ platforms: ["PlayStation 5"]
 gameStores:
   - name: "PlayStation Store"
     url: "https://store.playstation.com/en-us/product/UP9000-PPSA21564_00-0000000000000000/"
-youtubeVideoId: "unYFdcEjV9k"
-youtubeVideoTitle: "Astro Bot — Official Launch Trailer"
 pros:
   - "تنوع كبير في أفكار المراحل وقدرات Astro"
   - "استجابة دقيقة تجعل القفز والحركة ممتعين حتى في التحديات الصعبة"
