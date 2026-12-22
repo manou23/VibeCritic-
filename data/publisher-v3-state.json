@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-22T19:17:41.543Z",
+  "updatedAt": "2026-12-22T21:32:04.222Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -1995,16 +1995,17 @@
         "popularity": 171.4059,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-23T10:16:15.927Z",
-      "updatedAt": "2026-11-23T10:16:16.253Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-22T21:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for A Story of Derry"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for A Story of Derry",
+      "resumeStatus": "queued"
     },
     "movie:1562642": {
       "key": "movie:1562642",
@@ -2103,16 +2104,17 @@
         "popularity": 127.0293,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-23T10:16:18.331Z",
-      "updatedAt": "2026-11-23T12:23:22.311Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-23T03:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Ramayana: Rise of a Legend"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Ramayana: Rise of a Legend",
+      "resumeStatus": "queued"
     },
     "movie:1422041": {
       "key": "movie:1422041",
@@ -2158,16 +2160,17 @@
         "popularity": 80.5808,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-23T13:16:10.848Z",
-      "updatedAt": "2026-11-23T13:16:11.124Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-23T09:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Marshals"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Marshals",
+      "resumeStatus": "queued"
     },
     "series:307853": {
       "key": "series:307853",
@@ -2696,16 +2699,17 @@
         "popularity": 2.2905,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-23T19:16:06.121Z",
-      "updatedAt": "2026-11-23T19:16:06.519Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-23T15:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for The Trials of Karen Read"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Trials of Karen Read",
+      "resumeStatus": "queued"
     },
     "movie:1599184": {
       "key": "movie:1599184",
@@ -2721,16 +2725,17 @@
         "popularity": 148.1282,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-23T19:16:08.570Z",
-      "updatedAt": "2026-11-23T19:16:09.100Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-23T21:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Battle Through the Heavens: The Battle of Two Emperors"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Battle Through the Heavens: The Battle of Two Emperors",
+      "resumeStatus": "queued"
     },
     "movie:1153576": {
       "key": "movie:1153576",
@@ -2776,16 +2781,17 @@
         "popularity": 130.7612,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-24T00:53:24.181Z",
-      "updatedAt": "2026-11-24T00:53:25.121Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-24T03:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Hansel & Gretel's Halloween"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Hansel & Gretel's Halloween",
+      "resumeStatus": "queued"
     },
     "movie:1101412": {
       "key": "movie:1101412",
@@ -3394,16 +3400,17 @@
         "popularity": 50.6634,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-24T10:39:12.029Z",
-      "updatedAt": "2026-11-24T10:39:12.461Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-24T09:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Dreams of Freedom"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Dreams of Freedom",
+      "resumeStatus": "queued"
     },
     "series:243875": {
       "key": "series:243875",
@@ -3628,16 +3635,17 @@
         "popularity": 114.9483,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-24T19:16:07.230Z",
-      "updatedAt": "2026-11-24T19:16:07.681Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-24T15:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for As Beautiful As You"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for As Beautiful As You",
+      "resumeStatus": "queued"
     },
     "series:257161": {
       "key": "series:257161",
@@ -3653,16 +3661,17 @@
         "popularity": 44.4099,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-24T19:16:09.020Z",
-      "updatedAt": "2026-11-24T19:16:09.313Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-24T21:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Amazing Night"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Amazing Night",
+      "resumeStatus": "queued"
     },
     "series:200875": {
       "key": "series:200875",
@@ -3821,16 +3830,17 @@
         "popularity": 44.8658,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-25T19:16:04.747Z",
-      "updatedAt": "2026-11-25T19:16:04.916Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-25T03:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Fallout"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Fallout",
+      "resumeStatus": "queued"
     },
     "series:276161": {
       "key": "series:276161",
@@ -3961,16 +3971,17 @@
         "popularity": 102.2341,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-26T13:16:05.418Z",
-      "updatedAt": "2026-11-26T13:16:05.798Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-25T09:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Dracula Eternal"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Dracula Eternal",
+      "resumeStatus": "queued"
     },
     "movie:1228834": {
       "key": "movie:1228834",
@@ -4268,16 +4279,17 @@
         "popularity": 41.3127,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-27T13:34:38.034Z",
-      "updatedAt": "2026-11-27T13:34:38.463Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-25T15:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Lanterns"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Lanterns",
+      "resumeStatus": "queued"
     },
     "series:259140": {
       "key": "series:259140",
@@ -4293,16 +4305,17 @@
         "popularity": 40.2343,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-27T13:34:43.884Z",
-      "updatedAt": "2026-11-27T13:34:44.204Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-25T21:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Ranma1/2"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Ranma1/2",
+      "resumeStatus": "queued"
     },
     "series:222766": {
       "key": "series:222766",
@@ -4491,16 +4504,17 @@
         "popularity": 75.8758,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-28T08:36:49.250Z",
-      "updatedAt": "2026-11-28T08:36:49.868Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-26T03:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for War of the Worlds"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for War of the Worlds",
+      "resumeStatus": "queued"
     },
     "movie:1615596": {
       "key": "movie:1615596",
@@ -4823,16 +4837,17 @@
         "popularity": 40.3932,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-28T13:16:07.414Z",
-      "updatedAt": "2026-11-28T13:16:07.825Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-26T09:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for The Gentlemen"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Gentlemen",
+      "resumeStatus": "queued"
     },
     "series:273240": {
       "key": "series:273240",
@@ -5396,16 +5411,17 @@
         "popularity": 47.902,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-30T07:16:15.034Z",
-      "updatedAt": "2026-11-30T07:16:15.400Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-26T15:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for The Lonely Snow Widow and the Cursed Ring"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Lonely Snow Widow and the Cursed Ring",
+      "resumeStatus": "queued"
     },
     "movie:1101383": {
       "key": "movie:1101383",
@@ -5618,16 +5634,17 @@
         "popularity": 41.1109,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-30T14:59:25.883Z",
-      "updatedAt": "2026-11-30T14:59:26.301Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-26T21:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Broken Promise"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Broken Promise",
+      "resumeStatus": "queued"
     },
     "series:204024": {
       "key": "series:204024",
@@ -5749,16 +5766,17 @@
         "popularity": 72.2368,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-30T16:16:10.654Z",
-      "updatedAt": "2026-11-30T16:16:10.898Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-27T03:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Recep Ivedik 8: On Tab"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Recep Ivedik 8: On Tab",
+      "resumeStatus": "queued"
     },
     "movie:617126": {
       "key": "movie:617126",
@@ -5774,16 +5792,17 @@
         "popularity": 44.3978,
         "source": "TMDB"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-30T16:16:12.237Z",
-      "updatedAt": "2026-11-30T16:16:12.589Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-27T09:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for The Fantastic 4: First Steps"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Fantastic 4: First Steps",
+      "resumeStatus": "queued"
     },
     "movie:1283515": {
       "key": "movie:1283515",
@@ -6021,16 +6040,17 @@
         "popularity": 785,
         "source": "RAWG"
       },
-      "status": "rejected",
+      "status": "waiting",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-01T17:00:13.840Z",
-      "updatedAt": "2026-12-01T17:00:14.601Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:14.977Z",
+      "nextAttemptAt": "2026-12-27T15:29:14.977Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "No exact independent encyclopedia match for Replaced"
+      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Replaced",
+      "resumeStatus": "queued"
     },
     "game:398405": {
       "key": "game:398405",
@@ -18691,16 +18711,17 @@
         "popularity": 370,
         "source": "RAWG"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-21T07:17:39.361Z",
-      "updatedAt": "2026-12-21T07:17:39.361Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-22T21:29:16.541Z",
+      "nextAttemptAt": "2026-12-25T21:29:16.541Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=38",
+      "resumeStatus": "queued"
     },
     "game:962135": {
       "key": "game:962135",
@@ -19351,6 +19372,58 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:228414": {
+      "key": "series:228414",
+      "type": "series",
+      "id": "228414",
+      "title": "In Between",
+      "item": {
+        "type": "series",
+        "id": "228414",
+        "name": "In Between",
+        "date": "2024-09-19",
+        "preview": false,
+        "popularity": 32.5588,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-22T21:29:20.924Z",
+      "updatedAt": "2026-12-22T21:29:23.975Z",
+      "nextAttemptAt": "2026-12-25T21:29:23.975Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=5",
+      "resumeStatus": "queued"
+    },
+    "movie:1300926": {
+      "key": "movie:1300926",
+      "type": "movie",
+      "id": "1300926",
+      "title": "The Angry Birds Movie 3",
+      "item": {
+        "type": "movie",
+        "id": "1300926",
+        "name": "The Angry Birds Movie 3",
+        "date": "2026-12-23",
+        "preview": true,
+        "popularity": 31.5231,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-22T21:29:25.010Z",
+      "updatedAt": "2026-12-22T21:32:04.222Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article is too short: 422 words",
+      "resumeStatus": null
     }
   },
   "providers": {},
@@ -19522,8 +19595,8 @@
     },
     "2026-12-22": {
       "articles": 1,
-      "requests": 22,
-      "tokens": 74808
+      "requests": 25,
+      "tokens": 79029
     }
   },
   "history": [],
@@ -19539,6 +19612,13 @@
       "eligibleCount": 119,
       "firstRetryAt": "2026-12-17T16:16:12.354Z",
       "lastRetryAt": "2026-12-18T19:16:12.354Z"
+    },
+    "v3-evidence-refresh-batch-2026-12b": {
+      "appliedAt": "2026-12-22T21:29:14.977Z",
+      "reopenedCount": 20,
+      "eligibleCount": 132,
+      "firstRetryAt": "2026-12-22T21:29:14.977Z",
+      "lastRetryAt": "2026-12-27T15:29:14.977Z"
     }
   }
 }
