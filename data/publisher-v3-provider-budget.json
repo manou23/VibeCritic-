@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T15:03:13.855Z",
+  "updatedAt": "2026-12-22T16:17:06.266Z",
   "providers": {
     "openai": {
       "usedTokens": 5949,
@@ -13,23 +13,23 @@
     "gemini": {
       "usedTokens": 37903,
       "reservedTokens": 0,
-      "dailyRequests": 7,
-      "blockedUntil": 1797952029677,
-      "blockedReason": "The operation was aborted due to timeout"
+      "dailyRequests": 9,
+      "blockedUntil": 0,
+      "blockedReason": ""
     },
     "groq": {
       "usedTokens": 10295,
       "reservedTokens": 0,
-      "dailyRequests": 2,
-      "blockedUntil": 0,
-      "blockedReason": ""
+      "dailyRequests": 3,
+      "blockedUntil": 1797957090724,
+      "blockedReason": "groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m76evad9esbb0jxtwwzsa4tt` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14630, please reduce your mess"
     },
     "openrouter": {
-      "usedTokens": 28160,
+      "usedTokens": 44492,
       "reservedTokens": 0,
-      "dailyRequests": 2,
-      "blockedUntil": 1797952093855,
-      "blockedReason": "The operation was aborted due to timeout"
+      "dailyRequests": 3,
+      "blockedUntil": 0,
+      "blockedReason": ""
     }
   }
 }
