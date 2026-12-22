@@ -8,6 +8,11 @@ function parseReview(raw) {
   return value;
 }
 
+export function hasCriticalSourceMismatchIssue(issues = []) {
+  const criticalMismatch = /(?:unrelated|not related|irrelevant|wrong (?:work|title|film|movie|series|game|trailer)|different (?:work|film|movie|series|game)|mismatch(?:ed)? (?:source|review|trailer)|does not (?:match|belong to)|غير متعلق(?:ة)?|غير ذات صلة|لا تخص|لا تتعلق|أعمال أخرى|عمل آخر|خلط بين الأعمال|مصادر غير مطابقة)/i;
+  return Array.isArray(issues) && issues.some(issue => criticalMismatch.test(String(issue || "")));
+}
+
 function validateReview(review) {
   const allowed = ["low","medium","high"];
   if (typeof review.approved !== "boolean" || !Number.isFinite(Number(review.score)) ||
@@ -56,8 +61,10 @@ export async function reviewArticle(article, evidence) {
     generated = await generateJson(prompt,{maxTokens:2400});
     const review = generated.value;
     validateReview(review);
+    const criticalSourceMismatch = hasCriticalSourceMismatchIssue(review.issues);
     const rejected = !review.approved || Number(review.score) < 7 ||
-      review.factualRisk === "high" || review.repetition === "high" || review.exaggeration === "high";
+      review.factualRisk === "high" || review.repetition === "high" || review.exaggeration === "high" ||
+      criticalSourceMismatch;
     if (rejected) {
       const reasons = (review.issues || []).slice(0,5).join("; ") || review.notes || "Editorial quality gate rejected the article";
       throw new Error("Editorial review rejected article (score " + review.score + "/10): " + reasons);
