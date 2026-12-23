@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T14:55:14.912Z",
+  "updatedAt": "2026-12-23T16:16:12.207Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18419,16 +18419,17 @@
         "popularity": 362,
         "source": "RAWG"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-22T15:03:15.550Z",
-      "updatedAt": "2026-12-22T15:03:15.550Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-23T16:16:07.978Z",
+      "nextAttemptAt": "2026-12-26T16:16:07.978Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=42",
+      "resumeStatus": "queued"
     },
     "series:224377": {
       "key": "series:224377",
@@ -18531,6 +18532,32 @@
       "sections": [],
       "article": null,
       "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=16",
+      "resumeStatus": "queued"
+    },
+    "series:236356": {
+      "key": "series:236356",
+      "type": "series",
+      "id": "236356",
+      "title": "Family Matters",
+      "item": {
+        "type": "series",
+        "id": "236356",
+        "name": "Family Matters",
+        "date": "2024-11-29",
+        "preview": false,
+        "popularity": 24.4357,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-23T16:16:09.258Z",
+      "updatedAt": "2026-12-23T16:16:12.207Z",
+      "nextAttemptAt": "2026-12-26T16:16:12.207Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=42",
       "resumeStatus": "queued"
     }
   },
