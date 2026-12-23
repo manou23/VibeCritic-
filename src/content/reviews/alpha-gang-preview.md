@@ -9,6 +9,8 @@ date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-alpha-gang-20261223"
 sourceUrl: "https://www.berlinale.de/en/2027/programme/202716003.html"
+backdrop: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202716003_1_RWD_1200.jpg"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
