@@ -2,12 +2,15 @@
 title: "Hamburg Days"
 headline: "قبل الشهرة العالمية، كيف تشكل صوت Beatles؟"
 summary: "قراءة استباقية لمسلسل ألماني بريطاني يعود إلى هامبورغ في أوائل الستينيات، حيث بدأت ملامح فرقة ستصبح ظاهرة عالمية."
+verdict: "مرحلة هامبورغ تقدم زاوية أقل استهلاكاً من سرد قصة شهرة Beatles بعد اكتمالها. التحدي هو تحويل التكوين الفني والعلاقات والمدينة إلى دراما متماسكة، مع احترام الأشخاص والأحداث الحقيقية بدلاً من اختزالها إلى أسطورة جاهزة."
 hook: "الأكثر إثارة في قصة النجاح قد يكون ما حدث قبل أن يعرف العالم أسماء أبطالها."
 type: series
 date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-hamburg-days-20261223"
 sourceUrl: "https://www.berlinale.de/en/2027/programme/202715947.html"
+backdrop: "https://www.leoninestudios.com/fileadmin/_processed_/b/7/csm_Hamburg_Days_-_First_en_-_DSCF6072-1_ddefe43f38.jpg"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
