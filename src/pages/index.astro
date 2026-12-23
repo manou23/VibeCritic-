@@ -99,6 +99,16 @@ const latestReviews=reviews
   {trendReviews.map(item=><i data-title={item.title} data-summary={item.summary||''} data-backdrop={item.backdrop||item.poster||''} data-backdrop-srcset={responsiveImageSrcSet(item.backdrop||item.poster)} data-poster={item.poster||''} data-type={item.type} data-source={item.source||''} data-href={item.href} data-external={String(item.external)} data-review={String(Boolean(item.review))} data-preview={String(item.preview||false)}></i>)}
  </div>
 </section>
+<section class="wrap gta-community-promo" aria-labelledby="gta-community-title">
+ <div class="gta-community-promo__art" aria-hidden="true"><span class="gta-community-promo__sun"></span><span class="gta-community-promo__palm gta-community-promo__palm--one">♠</span><span class="gta-community-promo__palm gta-community-promo__palm--two">♠</span><span class="gta-community-promo__VI">VI</span></div>
+ <div class="gta-community-promo__content">
+  <p class="gta-community-promo__eyebrow">VIBECRITIC COMMUNITY SPOTLIGHT · GTA VI</p>
+  <h2 id="gta-community-title">فايس سيتي تنتظرك… ومجتمع اللاعبين هنا!</h2>
+  <p>انضم إلى مجتمع GTA VI العربي: ناقش اللعبة، شارك اكتشافاتك، وتابع الأدلة والمواضيع مع بقية اللاعبين.</p>
+  <a href="https://gta-vi-guide.pages.dev/" class="gta-community-promo__button" target="_blank" rel="noopener noreferrer">اكتشف منتدى GTA VI <span aria-hidden="true">↗</span></a>
+ </div>
+ <span class="gta-community-promo__label">COMMUNITY FEATURE</span>
+</section>
 <AdSlot placement="home" label="مساحة إعلانية مميزة" />
 <section class="wrap catalog-section home-latest-section" id="latest-reviews">
  <div class="catalog-heading">
@@ -205,6 +215,25 @@ if(hero){
 .home-latest-section .catalog-eyebrow{color:var(--vc-accent-deep)}
 .home-latest-section .catalog-more{white-space:nowrap}
 @media(max-width:480px){.home-latest-section .catalog-heading{gap:10px}.home-latest-section .catalog-heading>div>p:last-child{max-width:260px;line-height:1.8}.home-latest-section .catalog-more{font-size:10px}}
+.gta-community-promo{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(210px,.85fr);align-items:center;gap:clamp(18px,4vw,48px);min-height:250px;margin:34px auto;padding:clamp(24px,4vw,42px);overflow:hidden;border:1px solid rgba(255,116,157,.34);border-radius:22px;background:radial-gradient(ellipse at 18% 20%,rgba(255,104,142,.2),transparent 44%),linear-gradient(112deg,#17121e 0%,#241322 54%,#11111a 100%);color:#fff;box-shadow:0 18px 55px rgba(0,0,0,.22)}
+.gta-community-promo:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,transparent 45%,rgba(255,255,255,.035));pointer-events:none}
+.gta-community-promo__content{position:relative;z-index:2;max-width:680px}
+.gta-community-promo__eyebrow{margin:0 0 10px;color:#ff91b2;font:800 9px/1.6 ui-monospace,monospace;letter-spacing:.14em}
+.gta-community-promo h2{margin:0 0 10px;color:#fff;font-size:clamp(22px,3.3vw,34px);font-weight:950;line-height:1.45}
+.gta-community-promo__content>p:not(.gta-community-promo__eyebrow){margin:0 0 20px;color:rgba(255,255,255,.76);font-size:14px;line-height:1.9}
+.gta-community-promo__button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:47px;padding:0 22px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:linear-gradient(110deg,#ff6f9e,#f34b79);color:#fff;font-size:13px;font-weight:900;box-shadow:0 8px 24px rgba(243,75,121,.24);transition:transform .2s,filter .2s}
+.gta-community-promo__button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.gta-community-promo__button:focus-visible{outline:3px solid #ff9fbb;outline-offset:4px}
+.gta-community-promo__art{position:relative;display:grid;place-items:center;min-height:180px;overflow:hidden}
+.gta-community-promo__sun{position:absolute;width:165px;aspect-ratio:1;border-radius:50%;background:linear-gradient(180deg,#ffb078,#f45b8b 65%,#8e3d83);box-shadow:0 0 55px rgba(255,104,142,.2)}
+.gta-community-promo__sun:after{content:"";position:absolute;inset:52% 0 0;background:repeating-linear-gradient(to bottom,transparent 0 8px,rgba(35,18,39,.75) 9px 13px);border-radius:0 0 100px 100px}
+.gta-community-promo__VI{position:relative;z-index:1;color:#fff;font:italic 900 clamp(80px,12vw,132px)/1 Georgia,serif;letter-spacing:-.1em;text-shadow:0 4px 0 rgba(80,24,70,.3),0 0 28px rgba(255,255,255,.3);transform:translateX(-5px)}
+.gta-community-promo__palm{position:absolute;z-index:2;color:#211522;font-size:92px;line-height:1;opacity:.9;transform:rotate(-18deg)}
+.gta-community-promo__palm--one{right:7%;bottom:-13px}
+.gta-community-promo__palm--two{left:5%;bottom:-20px;transform:scaleX(-1) rotate(-22deg);opacity:.7}
+.gta-community-promo__label{position:absolute;top:15px;inset-inline-end:18px;color:rgba(255,255,255,.43);font:800 8px/1.4 ui-monospace,monospace;letter-spacing:.14em}
+@media(max-width:650px){.gta-community-promo{grid-template-columns:1fr;gap:8px;margin:26px auto;padding:25px 20px 22px}.gta-community-promo__art{grid-row:1;min-height:130px}.gta-community-promo__sun{width:122px}.gta-community-promo__VI{font-size:92px}.gta-community-promo__palm{font-size:70px}.gta-community-promo__content{text-align:center}.gta-community-promo__content>p:not(.gta-community-promo__eyebrow){font-size:13px}.gta-community-promo__button{width:100%}.gta-community-promo__label{top:11px;inset-inline-end:12px;font-size:7px}}
+@media(prefers-reduced-motion:reduce){.gta-community-promo__button{transition:none}}
 </style>
 
 
