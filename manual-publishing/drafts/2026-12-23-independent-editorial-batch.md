@@ -91,17 +91,18 @@
 - **Médias :** la page officielle de la Berlinale publie une image de presse; conditions de réutilisation à contrôler.
 - **Source :** https://www.berlinale.de/en/press/press-releases/detail_279369.html
 
-## 8. Cliff Booth kembali ke Hollywood 1977: sekuel macam apa yang dijanjikan dunia Fincher?
-- **Language:** English
-- **Type:** movie / streaming premiere analysis
-- **Slug proposal:** `further-misadventures-cliff-booth-netflix-2026-preview`
-- **SEO title:** The Further Mis-Adventures of Cliff Booth: A Different Hollywood Story
-- **Meta description:** Netflix lists David Fincher’s Cliff Booth film for December 23, with Brad Pitt returning in 1977 Los Angeles. What is confirmed—and what is not.
-- **Confirmed:** Netflix’s December 2026 slate lists THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH for December 23. Netflix describes Brad Pitt as the stuntman in 1977 Los Angeles; David Fincher directs and Quentin Tarantino wrote the script.
-- **Analysis:** Returning to a character is not automatically the same as continuing the emotional argument of the earlier film. Moving Cliff into 1977 offers a chance to examine a Hollywood industry in transition, where stunt work, celebrity and behind-the-scenes labour can carry as much story weight as the stars. Fincher’s involvement invites attention to control, tension and process, but the director’s reputation should not be mistaken for evidence about the finished film. The most useful question is whether Cliff remains a character with his own contradictions rather than a nostalgic guide through period references.
-- **Unknown:** full plot, final runtime, regional streaming availability and audience response.
-- **Media:** Netflix Tudum page provides official listing/artwork; do not download/rehost without permission.
-- **Source:** https://www.netflix.com/tudum/articles/new-on-netflix?lv=true
+## 8. Emily in Paris: la dernière saison doit-elle changer les règles du jeu ?
+- **Language:** Español
+- **Type:** series / final-season preview
+- **Slug proposal:** `emily-in-paris-season-6-final-season-preview-2026-es`
+- **Título SEO:** Emily in Paris temporada 6: el reto de cerrar una historia sin repetirse
+- **Meta description:** Netflix programa la sexta y última temporada para el 24 de diciembre de 2026. Analizamos el desafío de dar cierre a Emily, sus ambiciones y sus vínculos.
+- **Confirmado:** Netflix incluye la temporada 6 de Emily in Paris en su calendario del 24 de diciembre de 2026 y la describe como el cierre de las aventuras europeas de Emily.
+- **Análisis:** Una temporada final no necesita convertir cada conflicto en una gran despedida; necesita demostrar que el personaje ha cambiado. La serie ha construido su identidad alrededor del choque entre aspiraciones profesionales, vida afectiva y la imagen idealizada de París. El cierre tendrá que decidir qué tensiones merecen una resolución y cuáles forman parte del carácter de Emily. Si todo termina en una sucesión de guiños y regresos, el final puede sentirse como una campaña turística; si las decisiones tienen consecuencias, la comedia romántica puede ofrecer una conclusión más satisfactoria.
+- **Desconocido:** el desenlace, la recepción de la audiencia y las diferencias de disponibilidad por territorio.
+- **Medios:** Netflix Tudum publica material promocional oficial; confirmar condiciones de uso de imágenes antes de alojarlas fuera de Netflix.
+- **Fuente:** https://www.netflix.com/tudum/articles/new-on-netflix?lv=true
+
 
 ## 9. The Housekeeper: Rebecca neu denken, ohne Daphne du Maurier zu vereinnahmen
 - **Language:** Deutsch
