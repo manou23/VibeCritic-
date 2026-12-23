@@ -10,8 +10,8 @@ reviewMode: preview
 sourceId: "vibecritic-preview-tomb-raider-catalyst-20261223"
 sourceUrl: "https://news.xbox.com/en-us/2025/12/11/tomb-raider-catalyst-and-legacy-of-atlantis-reveal/"
 backdrop: "https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/TR_ATL_KEYART_EARNED_PLACEMENTS_169_3840x2160_CT-000023923-d8ecfde324a2de01650d.jpg"
-youtubeVideoId: "CyLyhpsR068"
-youtubeVideoTitle: "العرض الرسمي للكشف عن لعبتي Tomb Raider الجديدتين"
+youtubeVideoId: "gOSMx7ZUiDY"
+youtubeVideoTitle: "Tomb Raider: Catalyst — Announcement Trailer"
 mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
