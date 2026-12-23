@@ -2,12 +2,15 @@
 title: "L’uomo che poteva cambiare il mondo"
 headline: "حين يصبح الصمت موقفاً سياسياً."
 summary: "قراءة في هجاء تاريخي إيطالي يضع مؤرخ فنون داخل زيارة سياسية عام 1938، ويختبر حدود النزاهة تحت الضغط."
+verdict: "الموقف التاريخي المحدد يمنح الفيلم مادة قوية عن النزاهة تحت ضغط السلطة، لكن السخرية التاريخية تحتاج إلى توازن بين الخيال والمسؤولية تجاه الوقائع. ترقبنا يتوقف على دقة البناء وعلى جعل المعضلة الأخلاقية درامية لا مجرد استعارة."
 hook: "ماذا يحدث حين تتحول معرفة الرموز والصور إلى جزء من مشهد تصنعه السلطة؟"
 type: movie
 date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-luomo-mondo-20261223"
 sourceUrl: "https://www.berlinale.de/en/2027/news-press-releases/279369.html"
+poster: "https://www.fff-bayern.de/imgs/The-Man-Who-Could-Have-Changed-The-World-©-Francesca-Ardau-Piperfilm-1366x911.jpg"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
