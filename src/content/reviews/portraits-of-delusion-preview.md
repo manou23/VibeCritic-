@@ -9,8 +9,10 @@ date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-portraits-of-delusion-20261223"
 sourceUrl: "https://www.disneyplus.com/browse/entity-7b13be11-573f-4704-81ea-645c91c6ccae"
-backdrop: "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/C17497FEB6E396BC29C6A790A01C34FEAC1E56F78A0AEAD93D6390B42C95C05E/compose?format=webp&width=2560"
+backdrop: "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1edda-4596-79f6-8b7c-b8a9caeca062/compose?aspectRatio=1.78&format=webp&width=1200"
 mediaVerified: true
+youtubeVideoId: "VzxMhU5Cx0k"
+youtubeVideoTitle: "Portraits of Delusion | Official Trailer | Disney+ Hulu"
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
