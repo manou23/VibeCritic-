@@ -11,6 +11,9 @@ sourceId: "vibecritic-preview-luomo-mondo-20261223"
 sourceUrl: "https://www.berlinale.de/en/2027/news-press-releases/279369.html"
 poster: "https://www.fff-bayern.de/imgs/The-Man-Who-Could-Have-Changed-The-World-©-Francesca-Ardau-Piperfilm-1366x911.jpg"
 mediaVerified: true
+backdrop: "https://www.berlinale.de/media/filmstills/2027/panorama-2027/202701844_1_RWD_1200.jpg"
+youtubeVideoId: "6o5WO-7TJyg"
+youtubeVideoTitle: "L’uomo che poteva cambiare il mondo | Trailer ufficiale"
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
