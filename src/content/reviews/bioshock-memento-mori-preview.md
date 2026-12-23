@@ -2,12 +2,15 @@
 title: "BioShock Memento Mori"
 headline: "هل تستطيع السلسلة أن تعود إلى سؤالها الأخلاقي لا إلى زينتها؟"
 summary: "قراءة استباقية في الفصل الجديد من BioShock، وما الذي يجب أن يقدمه كي يكون أكثر من استعادة جمالية لعالم مألوف."
+verdict: "حتى الآن، يثبت الإعلان وجود فصل جديد واتجاهاً موضوعياً عاماً، لكنه لا يكشف ما يكفي للحكم على طريقة اللعب أو بنية العالم. ترقبنا مشروط بأن تتحول أسئلة الحياة والموت والطموح إلى قرارات وأنظمة ملموسة، لا أن تبقى عناوين تسويقية."
 hook: "أصعب ما يواجه لعبة جديدة من BioShock ليس بناء مدينة غريبة؛ بل جعل المكان والأنظمة جزءاً من سؤال أخلاقي حقيقي."
 type: game
 date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-bioshock-memento-mori-20261223"
 sourceUrl: "https://newsroom.2k.com/news/a-new-era-of-bioshock-begins-now"
+poster: "https://cdn.prgloo.com/media/097a82d16c8842e8ada2999f2fb0abf5.png?width=1200&height=1800"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
