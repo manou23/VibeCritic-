@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T10:16:08.385Z",
+  "updatedAt": "2026-12-23T13:16:13.955Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18319,16 +18319,17 @@
         "popularity": 26.8035,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-22T10:17:15.917Z",
-      "updatedAt": "2026-12-22T10:17:15.917Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-23T13:16:13.954Z",
+      "nextAttemptAt": "2026-12-26T13:16:13.954Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=2",
+      "resumeStatus": "queued"
     },
     "series:259559": {
       "key": "series:259559",
