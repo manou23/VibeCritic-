@@ -7,6 +7,10 @@ hook: "في صباح عيد الميلاد، يدخل رجل إلى مركز ا�
 type: movie
 date: 2026-12-23
 score: 7.8
+storyScore: 7.5
+visualsScore: 8.2
+soundScore: 7.8
+pacingScore: 7.7
 reviewMode: review
 sourceId: "tmdb-1623160"
 sourceUrl: "https://about.netflix.com/en/news/netflix-drops-the-trailer-and-new-images-for-this-christmas-thriller-proxies"
