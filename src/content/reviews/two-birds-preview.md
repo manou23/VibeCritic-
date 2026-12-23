@@ -2,12 +2,15 @@
 title: "Two Birds"
 headline: "دراما شرطية عن بداية جديدة قد تتحول إلى قرار لا رجعة فيه."
 summary: "قراءة استباقية لمسلسل ITV الجديد من بطولة Sheridan Smith، وفق تفاصيل القصة التي كشفتها القناة."
+verdict: "تملك Two Birds نقطة انطلاق بوليسية واضحة ومكاناً يمنحها خصوصية، لكن جودة العمل ستتحدد بمدى تعقيد التحقيق وعواقب القرار الأول، لا بكثافة الأسرار وحدها. الإعلان يبرر المتابعة ولا يكفي لإصدار حكم نهائي."
 hook: "بداية جديدة في بلدة تعدين أسترالية تنقلب قبل أول يوم عمل؛ نقطة الانطلاق هي ما سيحدد ثقل العواقب."
 type: series
 date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-two-birds-20261223"
 sourceUrl: "https://www.itv.com/presscentre/media-packs/itvs-winter-highlights-2027"
+backdrop: "https://www.itv.com/presscentre/system/files/styles/max_width/private/2026-09/screenshot_2026-09-17_at_11.17.22.png?itok=OaCa4ZmA"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
