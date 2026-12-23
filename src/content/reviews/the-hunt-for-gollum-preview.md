@@ -9,7 +9,7 @@ date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-hunt-for-gollum-20261223"
 sourceUrl: "https://www.lordoftheringsmovie.com/"
-backdrop: "https://i.ytimg.com/vi/xzusELQ8lJU/maxresdefault.jpg"
+backdrop: "https://www.lordoftheringsmovie.com/assets/images/share.jpg"
 youtubeVideoId: "xzusELQ8lJU"
 youtubeVideoTitle: "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer"
 mediaVerified: true
