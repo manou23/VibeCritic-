@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T13:16:13.955Z",
+  "updatedAt": "2026-12-23T14:55:14.912Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18394,16 +18394,17 @@
         "popularity": 391,
         "source": "RAWG"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-22T13:17:29.105Z",
-      "updatedAt": "2026-12-22T13:17:29.105Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-23T14:55:06.789Z",
+      "nextAttemptAt": "2026-12-26T14:55:06.789Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "No verified official YouTube trailer found for Tekken 8",
+      "resumeStatus": "queued"
     },
     "game:9794": {
       "key": "game:9794",
@@ -18505,6 +18506,32 @@
       "article": null,
       "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article is too short: 422 words",
       "resumeStatus": null
+    },
+    "series:317883": {
+      "key": "series:317883",
+      "type": "series",
+      "id": "317883",
+      "title": "Torn Apart",
+      "item": {
+        "type": "series",
+        "id": "317883",
+        "name": "Torn Apart",
+        "date": "2026-05-31",
+        "preview": false,
+        "popularity": 31.4202,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-23T14:55:12.661Z",
+      "updatedAt": "2026-12-23T14:55:14.911Z",
+      "nextAttemptAt": "2026-12-26T14:55:14.911Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=16",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
