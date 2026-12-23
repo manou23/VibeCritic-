@@ -2,12 +2,17 @@
 title: "The Lord of the Rings: The Hunt for Gollum"
 headline: "فيلم عن المطاردة أم عن استحالة الخلاص؟"
 summary: "قراءة استباقية في عودة عالم تولكين إلى السينما عبر شخصية غولوم، وما يفرضه ذلك من تحديات نفسية وسردية."
+verdict: "يمتلك الفيلم فرصة لتقديم دراسة شخصية مختلفة داخل عالم مألوف، لكن عودته لن تكون مبررة بالحنين وحده. نجاحه المحتمل يتوقف على جعل صراع غولوم الداخلي قلب الحكاية، ومنح المطاردة معنى درامياً مستقلاً."
 hook: "اختيار غولوم بطلاً يفتح باباً إلى التناقض الداخلي، لا إلى مطاردة تقليدية فحسب."
 type: movie
 date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-hunt-for-gollum-20261223"
 sourceUrl: "https://www.lordoftheringsmovie.com/"
+backdrop: "https://i.ytimg.com/vi/xzusELQ8lJU/maxresdefault.jpg"
+youtubeVideoId: "xzusELQ8lJU"
+youtubeVideoTitle: "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
