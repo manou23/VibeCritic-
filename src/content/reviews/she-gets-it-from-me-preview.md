@@ -9,6 +9,8 @@ date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-she-gets-it-from-me-20261223"
 sourceUrl: "https://www.berlinale.de/en/2027/programme/202704768.html"
+backdrop: "https://www.berlinale.de/media/filmstills/2027/panorama-2027/202704768_1_RWD_1200.jpg"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
