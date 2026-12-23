@@ -9,7 +9,7 @@ date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-hamburg-days-20261223"
 sourceUrl: "https://www.berlinale.de/en/2027/programme/202715947.html"
-backdrop: "https://www.leoninestudios.com/fileadmin/_processed_/b/7/csm_Hamburg_Days_-_First_en_-_DSCF6072-1_ddefe43f38.jpg"
+backdrop: "https://www.leoninestudios.com/fileadmin/_processed_/b/7/csm_Hamburg_Days_-_First_en_-_DSCF6072-1_aa2ce1506e.jpg"
 mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
