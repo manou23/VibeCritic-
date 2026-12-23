@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-22T22:13:20.237Z",
+  "updatedAt": "2026-12-23T07:16:21.279Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18267,16 +18267,17 @@
         "popularity": 33.364,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-21T19:17:47.779Z",
-      "updatedAt": "2026-12-21T19:17:47.779Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-23T07:16:21.278Z",
+      "nextAttemptAt": "2026-12-26T07:16:21.278Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=21",
+      "resumeStatus": "queued"
     },
     "movie:1585239": {
       "key": "movie:1585239",
@@ -18676,6 +18677,11 @@
       "articles": 1,
       "requests": 27,
       "tokens": 88146
+    },
+    "2026-12-23": {
+      "articles": 0,
+      "requests": 0,
+      "tokens": 0
     }
   },
   "history": [],
