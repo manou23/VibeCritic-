@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T19:19:06.007Z",
+  "updatedAt": "2026-12-23T21:21:06.131Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -1997,14 +1997,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-11-23T10:16:15.927Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-22T21:29:14.977Z",
+      "updatedAt": "2026-12-23T21:21:06.130Z",
+      "nextAttemptAt": "2026-12-26T21:21:06.130Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for A Story of Derry",
+      "lastError": "No verified official YouTube trailer found for A Story of Derry",
       "resumeStatus": "queued"
     },
     "movie:1562642": {
