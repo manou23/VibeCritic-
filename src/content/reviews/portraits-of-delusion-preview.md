@@ -2,12 +2,15 @@
 title: "Portraits of Delusion"
 headline: "لوحة واحدة تفتح باباً إلى تاريخ من الأسرار."
 summary: "قراءة استباقية لمسلسل كوري يجمع الدراما والتشويق والفانتازيا في Gyeongseong عام 1935."
+verdict: "تمنح اللوحة والإطار التاريخي للمسلسل مدخلاً بصرياً وغموضاً واعدين، لكن المزج بين الدراما والفانتازيا لن ينجح إلا إذا كانت قواعده واضحة وشخصياته أكثر من أدوات للغز. لا تكفي الفرضية وحدها للحكم قبل مشاهدة الحلقات."
 hook: "حين تصبح الصورة موضوعاً للرسم، قد تتحول أيضاً إلى اختبار لمن يملك حق تعريف الآخر."
 type: series
 date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-portraits-of-delusion-20261223"
 sourceUrl: "https://www.disneyplus.com/browse/entity-7b13be11-573f-4704-81ea-645c91c6ccae"
+backdrop: "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/C17497FEB6E396BC29C6A790A01C34FEAC1E56F78A0AEAD93D6390B42C95C05E/compose?format=webp&width=2560"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
