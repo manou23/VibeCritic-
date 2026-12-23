@@ -9,8 +9,10 @@ date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-bioshock-memento-mori-20261223"
 sourceUrl: "https://newsroom.2k.com/news/a-new-era-of-bioshock-begins-now"
-poster: "https://cdn.prgloo.com/media/097a82d16c8842e8ada2999f2fb0abf5.png?width=1200&height=1800"
+poster: "https://cdn.prgloo.com/media/c8a3fb51f9d349f5adb5f1136b1ccf7a.png?width=968&height=1452"
 mediaVerified: true
+youtubeVideoId: "MY6Kkd5XR3Q"
+youtubeVideoTitle: "BioShock Memento Mori — Official Reveal Teaser"
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
