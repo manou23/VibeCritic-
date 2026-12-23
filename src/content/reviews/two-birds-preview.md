@@ -11,6 +11,8 @@ sourceId: "vibecritic-preview-two-birds-20261223"
 sourceUrl: "https://www.itv.com/presscentre/media-packs/itvs-winter-highlights-2027"
 backdrop: "https://www.itv.com/presscentre/system/files/styles/max_width/private/2026-09/screenshot_2026-09-17_at_11.17.22.png?itok=OaCa4ZmA"
 mediaVerified: true
+youtubeVideoId: "p7Tyf2ynJuI"
+youtubeVideoTitle: "Two Birds | Official Teaser Trailer"
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
