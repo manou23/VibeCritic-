@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T07:16:21.279Z",
+  "updatedAt": "2026-12-23T10:16:08.385Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -17584,10 +17584,10 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-20T07:16:44.981Z",
-      "updatedAt": "2026-12-22T01:28:43.008Z",
-      "nextAttemptAt": "2026-12-22T02:28:43.008Z",
+      "updatedAt": "2026-12-23T10:16:08.380Z",
+      "nextAttemptAt": "2026-12-23T12:16:08.380Z",
       "evidence": {
         "title": "The Outlast Trials",
         "type": "game",
@@ -17963,12 +17963,12 @@
         "reviewMode": "review",
         "score": 7.1
       },
-      "lastError": "Editorial AI review unavailable; publishing deferred: Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: openai, gemini, groq, openrouter): openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini run request budget exhausted | groq: groq run token budget insufficient (estimated 48064 tokens; per-run l",
+      "lastError": "Editorial AI review unavailable; publishing deferred: Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini run token budget insufficient (estimated 48064 tokens; per-run limit 36000); request skipped before API call | groq: groq run token budget insufficient (estimated 48064 tokens; per-run l",
       "provider": "gemini",
       "tokens": 14778,
       "editorialReview": {
         "skipped": true,
-        "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: openai, gemini, groq, openrouter): openai: openai blocked for this run after a quota/rate-limit response | gemini: gemini run request budget exhausted | groq: groq run token budget insufficient (estimated 48064 tokens; per-run l"
+        "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini run token budget insufficient (estimated 48064 tokens; per-run limit 36000); request skipped before API call | groq: groq run token budget insufficient (estimated 48064 tokens; per-run l"
       },
       "resumeStatus": "ready"
     },
