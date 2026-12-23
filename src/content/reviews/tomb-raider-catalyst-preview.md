@@ -2,12 +2,17 @@
 title: "Tomb Raider: Catalyst"
 headline: "شمال الهند ليس خلفية؛ إنه اختبار لطريقة بناء المغامرة."
 summary: "قراءة في الرهان الجغرافي والثقافي للعبة لارا كروفت القادمة، مع التنبيه إلى أن موعد الإصدار لم يعد محسوماً."
+verdict: "الموقع الجغرافي والفكرة الأسطورية يمنحان Catalyst نقطة انطلاق مثيرة، لكنهما لا يضمنان مغامرة متجددة. سننتظر دليلاً على أن البيئة تؤثر فعلاً في الاستكشاف والألغاز والسرد، مع تحديث توقعات الإصدار كلما صدرت معلومات رسمية."
 hook: "اختيار مكان غني بالتاريخ لا يصنع عالماً مقنعاً ما لم يؤثر المكان في الاستكشاف وفي معنى المغامرة."
 type: game
 date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-tomb-raider-catalyst-20261223"
 sourceUrl: "https://news.xbox.com/en-us/2025/12/11/tomb-raider-catalyst-and-legacy-of-atlantis-reveal/"
+backdrop: "https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/TR_ATL_KEYART_EARNED_PLACEMENTS_169_3840x2160_CT-000023923-d8ecfde324a2de01650d.jpg"
+youtubeVideoId: "CyLyhpsR068"
+youtubeVideoTitle: "العرض الرسمي للكشف عن لعبتي Tomb Raider الجديدتين"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:

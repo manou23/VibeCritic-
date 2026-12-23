@@ -2,12 +2,17 @@
 title: "The Simpsons: Hit & Run Remaster"
 headline: "هل يكفي تحديث الرسوم لإعادة سحر سبرينغفيلد؟"
 summary: "قراءة استباقية لعودة لعبة القيادة الكوميدية، مع التركيز على التوازن بين تحسينات العصر والحفاظ على روح الأصل."
+verdict: "عودة سبرينغفيلد تحمل قيمة حنين واضحة، لكن معيار النسخة المحسنة سيكون جودة التحكم والإيقاع وثبات الأداء، لا مجرد رفع دقة الصورة. الإعلان يمنح سبباً للترقب، أما الحكم على نجاح التحديث فيحتاج إلى عرض لعب أطول وتجربة فعلية."
 hook: "الحنين يفتح الباب، لكنه لا يضمن أن المدينة ستظل ممتعة حين نعود إليها."
 type: game
 date: 2026-12-23
 reviewMode: preview
 sourceId: "vibecritic-preview-simpsons-hit-run-20261223"
 sourceUrl: "https://blog.activision.com/fr/hitandrunthegame/2026/12/simpsons-hit-and-run-is-coming-back"
+backdrop: "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/simpsons/hitandrun/simpsons-hit-and-run-announce/SIMPSONSHR-ANNOUNCE-TOUT.jpg"
+youtubeVideoId: "-lu931xSg0o"
+youtubeVideoTitle: "The Simpsons: Hit & Run | Announce Trailer"
+mediaVerified: true
 aiGenerated: false
 editorialWorkflow: manual-assisted
 pros:
