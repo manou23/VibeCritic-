@@ -7,10 +7,15 @@ hook: "في صباح عيد الميلاد، يدخل رجل إلى مركز ا�
 type: movie
 date: 2026-12-23
 score: 7.8
+storyScore: 7.5
+visualsScore: 8.2
+soundScore: 7.8
+pacingScore: 7.7
 reviewMode: review
 sourceId: "tmdb-1623160"
 sourceUrl: "https://about.netflix.com/en/news/netflix-drops-the-trailer-and-new-images-for-this-christmas-thriller-proxies"
 poster: 'https://occ-0-873-1361.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABZWEZAp6_DPuIJB8xDI5mB3UaCtynjqfjByEBW4bRaLF-CMkrrSfM6wOZ5MVoss9HwATOQoeLOrrrzqPztni2nel5mMrhiyapIl8fRY0WdG5juJW9Ky0jE2Rnw.webp?r=0e7'
+backdrop: "https://assetshare.netflixstudios.com/api/share/461050d9-2c1d-4d97-a5de-ecd981878e3c/a63a99b1-e8bc-11f1-a687-0afff8ed3c03/thumbnail"
 mediaVerified: true
 youtubeVideoId: "drVqSxPSa6w"
 youtubeVideoTitle: "PROXIES | Official Trailer | Netflix"
