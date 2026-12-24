@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T21:21:06.131Z",
+  "updatedAt": "2026-12-24T07:17:25.813Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -2104,17 +2104,17 @@
         "popularity": 127.0293,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-23T10:16:18.331Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-23T03:29:14.977Z",
+      "updatedAt": "2026-12-24T07:17:19.229Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Ramayana: Rise of a Legend",
-      "resumeStatus": "queued"
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article is too short: 423 words",
+      "resumeStatus": null
     },
     "movie:1422041": {
       "key": "movie:1422041",
@@ -18822,6 +18822,31 @@
       "article": null,
       "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Limited-evidence article must not contain a numeric final rating",
       "resumeStatus": "queued"
+    },
+    "series:278272": {
+      "key": "series:278272",
+      "type": "series",
+      "id": "278272",
+      "title": "Cirak",
+      "item": {
+        "type": "series",
+        "id": "278272",
+        "name": "Cirak",
+        "date": "2024-11-27",
+        "preview": false,
+        "popularity": 33.473,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-24T07:17:25.812Z",
+      "updatedAt": "2026-12-24T07:17:25.812Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19000,6 +19025,11 @@
       "articles": 0,
       "requests": 4,
       "tokens": 4609
+    },
+    "2026-12-24": {
+      "articles": 0,
+      "requests": 4,
+      "tokens": 3698
     }
   },
   "history": [],
