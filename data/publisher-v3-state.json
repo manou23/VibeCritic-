@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-24T10:17:20.970Z",
+  "updatedAt": "2026-12-24T13:17:08.366Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -2701,14 +2701,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-11-23T19:16:06.121Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-23T15:29:14.977Z",
+      "updatedAt": "2026-12-24T13:16:14.332Z",
+      "nextAttemptAt": "2026-12-27T13:16:14.332Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Trials of Karen Read",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=16",
       "resumeStatus": "queued"
     },
     "movie:1599184": {
@@ -18872,6 +18872,58 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:294484": {
+      "key": "series:294484",
+      "type": "series",
+      "id": "294484",
+      "title": "Us in Wonderland",
+      "item": {
+        "type": "series",
+        "id": "294484",
+        "name": "Us in Wonderland",
+        "date": "2026-12-24",
+        "preview": false,
+        "popularity": 3.4407,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-24T13:16:16.377Z",
+      "updatedAt": "2026-12-24T13:16:17.841Z",
+      "nextAttemptAt": "2026-12-27T13:16:17.841Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0",
+      "resumeStatus": "queued"
+    },
+    "movie:1145110": {
+      "key": "movie:1145110",
+      "type": "movie",
+      "id": "1145110",
+      "title": "King",
+      "item": {
+        "type": "movie",
+        "id": "1145110",
+        "name": "King",
+        "date": "2026-12-23",
+        "preview": false,
+        "popularity": 23.4604,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-24T13:16:19.495Z",
+      "updatedAt": "2026-12-24T13:17:08.365Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
     }
   },
   "providers": {},
@@ -19053,8 +19105,8 @@
     },
     "2026-12-24": {
       "articles": 0,
-      "requests": 8,
-      "tokens": 8254
+      "requests": 11,
+      "tokens": 19879
     }
   },
   "history": [],
