@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-24T07:17:25.813Z",
+  "updatedAt": "2026-12-24T10:17:20.970Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -2160,17 +2160,17 @@
         "popularity": 80.5808,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-23T13:16:10.848Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-23T09:29:14.977Z",
+      "updatedAt": "2026-12-24T10:17:18.281Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Marshals",
-      "resumeStatus": "queued"
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article needs at least three distinct analysis headings",
+      "resumeStatus": null
     },
     "series:307853": {
       "key": "series:307853",
@@ -18847,6 +18847,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:297430": {
+      "key": "series:297430",
+      "type": "series",
+      "id": "297430",
+      "title": "Purple Dahlia",
+      "item": {
+        "type": "series",
+        "id": "297430",
+        "name": "Purple Dahlia",
+        "date": "2026-12-24",
+        "preview": false,
+        "popularity": 4.8237,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-24T10:17:20.969Z",
+      "updatedAt": "2026-12-24T10:17:20.969Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19028,8 +19053,8 @@
     },
     "2026-12-24": {
       "articles": 0,
-      "requests": 4,
-      "tokens": 3698
+      "requests": 8,
+      "tokens": 8254
     }
   },
   "history": [],
