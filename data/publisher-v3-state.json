@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-24T19:16:19.796Z",
+  "updatedAt": "2026-12-24T21:19:01.147Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -3637,14 +3637,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-11-24T19:16:07.230Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-24T15:29:14.977Z",
+      "updatedAt": "2026-12-24T21:19:01.146Z",
+      "nextAttemptAt": "2026-12-27T21:19:01.146Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for As Beautiful As You",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=16",
       "resumeStatus": "queued"
     },
     "series:257161": {
