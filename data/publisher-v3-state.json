@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-24T13:17:08.366Z",
+  "updatedAt": "2026-12-24T14:52:11.200Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -2727,14 +2727,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-11-23T19:16:08.570Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-23T21:29:14.977Z",
+      "updatedAt": "2026-12-24T14:52:11.199Z",
+      "nextAttemptAt": "2026-12-27T14:52:11.199Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Battle Through the Heavens: The Battle of Two Emperors",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=8",
       "resumeStatus": "queued"
     },
     "movie:1153576": {
