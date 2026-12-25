@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-25T07:16:25.650Z",
+  "updatedAt": "2026-12-25T10:18:17.513Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -3830,17 +3830,17 @@
         "popularity": 44.8658,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-25T19:16:04.747Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-25T03:29:14.977Z",
+      "updatedAt": "2026-12-25T10:18:11.115Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Fallout",
-      "resumeStatus": "queued"
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini run request budget exhausted | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article is too short: 473 words",
+      "resumeStatus": null
     },
     "series:276161": {
       "key": "series:276161",
@@ -19002,6 +19002,31 @@
       "article": null,
       "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=14",
       "resumeStatus": "queued"
+    },
+    "movie:1579433": {
+      "key": "movie:1579433",
+      "type": "movie",
+      "id": "1579433",
+      "title": "Mission: Cross 2",
+      "item": {
+        "type": "movie",
+        "id": "1579433",
+        "name": "Mission: Cross 2",
+        "date": "2026-12-25",
+        "preview": false,
+        "popularity": 4.9698,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-25T10:18:17.513Z",
+      "updatedAt": "2026-12-25T10:18:17.513Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19188,8 +19213,8 @@
     },
     "2026-12-25": {
       "articles": 0,
-      "requests": 0,
-      "tokens": 0
+      "requests": 4,
+      "tokens": 3451
     }
   },
   "history": [],
