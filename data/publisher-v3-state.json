@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-25T19:16:29.105Z",
+  "updatedAt": "2026-12-25T21:22:42.158Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18364,227 +18364,17 @@
         "popularity": 29.5785,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 1,
       "createdAt": "2026-12-23T19:16:21.338Z",
-      "updatedAt": "2026-12-23T19:19:06.006Z",
-      "nextAttemptAt": "2026-12-23T20:19:06.006Z",
-      "evidence": {
-        "title": "Werwulf",
-        "type": "movie",
-        "collectedAt": "2026-12-23T19:16:25.484Z",
-        "sourceId": "movie:1421903",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/1421903",
-        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/1421903",
-            "extract": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Wikipedia",
-            "url": "https://en.wikipedia.org/wiki/Werwulf",
-            "extract": "Werwulf is a 2026 period gothic supernatural folk horror film directed by Robert Eggers who co-write with Sjón. The film stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in 14th-century England, the film follows a town haunted by a beast that threatens the safety of a man and his family. Following the critical and commercial success of Eggers' Nosferatu (2024), Focus Features announced Eggers' next film set for a December 2026 release. Casting was announced in July, with Taylor-Johnson, Dafoe, Depp, and Ralph Ineson returning to collaborate with Eggers. Principal photography began in September 2025, and lasted until January 2026, taking place at Sky Studios Elstree and across several locations in England and Wales. Werwulf premiered at the Academy Museum of Motion Pictures in Los Angeles on December 9, 2026, and is scheduled to be released in the United States by Focus Features on December 25 and in the United Kingdom by Universal Pictures on January 1, 2027. == Premise == A ravenous beast haunts a town in 14th-century England, threatening a man and his family. == Cast == == Production == In January 2025, it was announced that a horror film written and directed by Robert...",
-            "receptionExtract": "==Reception== ===Critical response=== On the [[review aggregator]] website [[Rotten Tomatoes]], 77% of 89 critics' reviews are positive, with an average rating of 7.3/10. {{cite web |title=''Werwulf'' |url=https://www.rottentomatoes.com/m/werwulf |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date= |archive-url= |archive-date= |url-status=}} {{#if:{{wikidata|property|P444}}|{{Edit at Wikidata|qid={{wikidata|label|raw}}|pid=P444}}}}{{cbignore}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the film a score of 67 out of 100, based on 28 critics, indicating \"generally favorable\" reviews. {{cite web |title=''Werwulf'' |url=https://www.metacritic.com/movie/werwulf |website=[[Metacritic]] |publisher=[[Fandom (website)#Fandom, Inc.|Fandom, Inc.]] |access-date=23 December 2026 |archive-url= |archive-date= |url-status=}} ===Accolades=== {| class=\"wikitable plainrowheaders \" ! scope=\"col\" | Award ! scope=\"col\" | Date of ceremony ! scope=\"col\" | Category ! scope=\"col\" | Recipient(s) ! scope=\"col\" | Result ! scope=\"col\" class=\"unsortable\" | {{refh}} |- ! scope=\"row\" rowspan=\"1\"|[[The Astra Awards|Astra Creative Arts Awards]] | rowspan=\"1\"|[[5th Astra Creative Arts Awards|December 16, 2026]] | Best Makeup and Hairstyling | ''Werwulf'' | {{nom}} | align=\"center\" rowspan=\"1\"| {{cite web|url=https://nextbestpicture.com/the-2026-hollywood-creative-alliances-hca-astra-film-award-nominations/|title=The 2026 Hollywood Creative Alliance’s (HCA) Astra Film Award Nominations|website=Next Best Picture|first=Matt|last=Neglia|date=December 2, 2026|access-date=December 2, 2026|archive-url=https://web.archive.org/web/20261202183108/https://nextbestpicture.com/the-2026-hollywood-creative-alliances-hca-astra-film-award-nominations/|archive-date=December 2, 2026|url-status=live}} |- |}",
-            "kind": "encyclopedia"
-          },
-          {
-            "name": "Wikipedia — Reception section",
-            "url": "https://en.wikipedia.org/wiki/Werwulf#Reception",
-            "extract": "==Reception== ===Critical response=== On the [[review aggregator]] website [[Rotten Tomatoes]], 77% of 89 critics' reviews are positive, with an average rating of 7.3/10. {{cite web |title=''Werwulf'' |url=https://www.rottentomatoes.com/m/werwulf |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date= |archive-url= |archive-date= |url-status=}} {{#if:{{wikidata|property|P444}}|{{Edit at Wikidata|qid={{wikidata|label|raw}}|pid=P444}}}}{{cbignore}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the film a score of 67 out of 100, based on 28 critics, indicating \"generally favorable\" reviews. {{cite web |title=''Werwulf'' |url=https://www.metacritic.com/movie/werwulf |website=[[Metacritic]] |publisher=[[Fandom (website)#Fandom, Inc.|Fandom, Inc.]] |access-date=23 December 2026 |archive-url= |archive-date= |url-status=}} ===Accolades=== {| class=\"wikitable plainrowheaders \" ! scope=\"col\" | Award ! scope=\"col\" | Date of ceremony ! scope=\"col\" | Category ! scope=\"col\" | Recipient(s) ! scope=\"col\" | Result ! scope=\"col\" class=\"unsortable\" | {{refh}} |- ! scope=\"row\" rowspan=\"1\"|[[The Astra Awards|Astra Creative Arts Awards]] | rowspan=\"1\"|[[5th Astra Creative Arts Awards|December 16, 2026]] | Best Makeup and Hairstyling | ''Werwulf'' | {{nom}} | align=\"center\" rowspan=\"1\"| {{cite web|url=https://nextbestpicture.com/the-2026-hollywood-creative-alliances-hca-astra-film-award-nominations/|title=The 2026 Hollywood Creative Alliance’s (HCA) Astra Film Award Nominations|website=Next Best Picture|first=Matt|last=Neglia|date=December 2, 2026|access-date=December 2, 2026|archive-url=https://web.archive.org/web/20261202183108/https://nextbestpicture.com/the-2026-hollywood-creative-alliances-hca-astra-film-award-nominations/|archive-date=December 2, 2026|url-status=live}} |- |}",
-            "kind": "encyclopedia-reception"
-          },
-          {
-            "name": "Official website — www.focusfeatures.com",
-            "url": "https://www.focusfeatures.com/werwulf",
-            "extract": "Witness Robert Eggers’ most visceral and haunting experience yet. Focus Features presents WERWULF, a harrowing tale of devotion, damnation and the devil within. Witness Robert Eggers’ most visceral and haunting experience yet. Focus Features presents WERWULF, a harrowing tale of devotion, damnation and the devil within. A limited collection from the world of Robert Eggers' Werwulf , only in theaters this Christmas.",
-            "kind": "official"
-          },
-          {
-            "name": "OMDb",
-            "url": "https://www.omdbapi.com/",
-            "extract": "IMDb ID: tt35514120. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "TMDB supplemental metadata",
-            "url": "https://www.themoviedb.org/movie/1421903",
-            "extract": "Tagline: Devoureth all mankynde.. Budget: 25000000. Revenue: not supplied. Keywords: monster, england, superstition, religion and supernatural, peasant, village, satanism, mute, curse, werewolf, creature, gothic horror, witchcraft, farmer, occult, metamorphosis, based on myths, legends or folklore, folk horror, lycanthrope, medieval england. Watch providers (unavailable):",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "SlashFilm",
-            "title": "Werwulf Review: Robert Eggers' Hellish Horror Movie Is A Relentless Nightmare - SlashFilm",
-            "url": "https://www.slashfilm.com/2349450/werwulf-robert-eggers-movie-review/",
-            "extract": "There's something evil lurking in the frames of Robert Eggers' \"Werwulf.\" The filmmaker responsible for \"The Witch,\" \"The Lighthouse,\" \"The Northman,\" and last year's \"Nosferatu\" has said he set out to make his latest his darkest film yet, and he's succeed with disquieting results. This is arguably one of the most hellish studio horror movies I've seen — a gruesome, repulsive nightmare that will leave you feeling absolutely awful. Mainstream audiences expecting a more traditional monster movie will likely come away aghast. As for me, while I feel slightly uncomfortable saying I \"loved\" a film this unpleasant, I can't help but respect and admire how committed Eggers is to making such a deliberately heinous film. \"Nosferatu\" was a big hit, and here Eggers seems to be following in the footsteps of Nirvana, who followed their mainstream breakthrough \"Nevermind\" with the intentionally abrasive \"In Utero.\" This is an ugly, nasty, disturbing film. I mean that as a compliment. Eggers and co-writer Sjón sidestep every attempt to make \"Werwulf\" easily digestible. Awash in filth and grime, filmed in a way that saps all color and warmth from every shot, loaded with scenes of gruesome violence, and touching on extremely upsetting subject matter, \"Werwulf\" also has the nards to have everyone speak in near-impenetrable Middle English. During one scene where a character mixes pig's blood, milk, and their own urine into a bowl to concoct a kind of protective potion, I found myself laughing uncontrollably — not in a mocking way, but simply because I was gobsmacked at how endlessly disgusting everything is. You're crazy for this one, Robert Eggers. Set in 14th century England, \"Werwulf\" introduces us to a mute, unnamed Man (Aaron Taylor-Johnson) who lives with his wife (Lily-Rose Depp) and children. We know from the start that the Man is cursed, as Eggers opens the film with Taylor-Johnson writhing and contorting his body late at night before eventually returning home in the morning to his wife drenched in blood — at which point the couple has feral sex in the middle of the house as their kids watch from the shadows. Yes, the Man is a werewolf, but Eggers isn't interested in making a simple monster movie with creature effects (although a fully-formed werewolf does make several violent appearances in the film). Rather than regurgitate the modern type of wolf man story, Eggers goes old school for a tale of black magic, witchcraft, and unstoppable rage. The supernatural is very real in \"Werwulf,\" but it's not just a body horror affliction plaguing our main character. Instead, he's eternally tormented by a horrible event from his youth. Flashbacks show a younger version of the Man, played by Vidal Arzoni, falling into the clutches of a ghoulish Friar (Ned Dennehy), a man with rotten teeth who always seems to be smiling and weeping at the same time. The Friar takes the boy into a cave, and something unspeakable happens within. It's here where Eggers takes the film to its darkest depths, conveying a horrific montage that says much while saying very little. The implication is clear that some sort of sexual assault befell the boy at the hands of the Friar, but Eggers doesn't show that. Instead, he portrays the abuse as a kind of unholy mass full of horrible rituals. Things only get worse from there, with the boy eventually escaping only to be shunned and tormented by everyone he encounters and asks for help. A burning hatred for all mankind builds up in this abused young man's heart — and that's when a seductive, disembodied voice offers him a sweet deal. All he has to do is pledge his soul and give up his voice. What could go wrong? \"Werwulf\" is pitch-black in tone, smothered in a kind of oppressive bleakness that will likely make some casual viewers look for the nearest exit. There's no hope to be found here, just a world that resembles a wet, soggy Hieronymus Bosch tableau, layered with Robin Carolan's screaming, hair-raising score that frequently sounds like a million tormented souls shrieking in harmony. A narrative eventually takes shape, in which the Man is recruited by a motley gang of cruel, loathsome wolf hunters led by Eggers' lucky charm, Willem Dafoe. These men have been tasked by the King to wipe out wolves tormenting locals, and the Man has seemingly no choice to go along with them all while trying to keep his monstrous nature a secret. As bad luck would have it, there's a full moon coming. What is the point of all this? I imagine many will see what Eggers has created here as something disturbing simply for the sake of being disturbing. Perhaps they're right. But I also think Eggers has more on his mind than just presenting a wave of repulsive images. He's instead interested in the darkness that can take hold in a person's heart when everything they encounter seems destined to hurt them. The Man's torment here is both supernatural and very real. The 14th century setting is key to understanding this — the people are superstitious in ways modern-day characters would not be. Unable to fully comprehend real horrors, lacking the language to even put them into words, they resort to the mystical, the magical, the demonic. At the same time, \"Werwulf\" isn't cheating and trying to say that all the supernatural stuff is only happening in the character's tormented mind. Instead, there's a sort of matter-of-fact approach to everything here — we have no choice but to accept what we're seeing with our own eyes, even if we'd rather not be seeing it at all. Eggers is relentless in the way he lets everything here unfold in a kind of damned, doomed inevitability. But even that is in keeping with tradition — from \"The Wolf Man\" to \"American Werewolf in London,\" seemingly every werewolf story ends in tragedy. The monster may be vanquished, but the horror it created along the way reverberates. Taylor-Johnson turns in an impressive, highly physical performance, full of twisting limbs, gnashing teeth, palpable torment, and rage. More remarkable is that he also manages to make the character sympathetic, even though he has almost no dialogue for a huge portion of the film. We pity this poor, unfortunate soul, cursed to spill blood for the rest of his days. Depp, nearly unrecognizable under heavy makeup, is also sympathetic as the Man's wife, although the character is underdeveloped and mostly recedes into the background. Ultimately, \"Werwulf\" does exactly what it sets out to do: horrify the viewer. I don't want to give the impression that this is somehow the most extreme horror movie ever made, or that watching it will have you puking your guts out. But it cannot be denied that Eggers has put together an unabashedly appalling experience that shows he has complete control of his craft. The filmmaker has become known for his attention to historical detail, attempting to literally transport the viewer into the long-gone worlds of the stories he's telling. With \"Werwulf,\" he's created a work of transgressive art that's legitimately shocking. That's something worth howling about. \"Werwulf\" opens in theaters on December 25, 2026. Bring the whole family!",
-            "publishedAt": "Wed, 23 Dec 2026 15:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "ScreenRant",
-            "title": "Werwulf Review: Never, Ever Sell Your Soul To The Devil - ScreenRant",
-            "url": "https://screenrant.com/werwulf-movie-review/",
-            "extract": "2015's The Witch , the debut feature of director Robert Eggers , ends with Thomasin, the young female protagonist, making a deal with the devil. After enduring her family's accusations of witchcraft for much of the film, she does ultimately sign over her soul to Satan, who promises that she will, among other things, \" live deliciously. \" The final shots are of her and her new coven floating in the air around a bonfire as she laughs hysterically. Many have interpreted it as triumphant, given how witches have been reframed through a modern, feminist lens. To me, the moment has always been one of pure horror, the way it would have felt to Puritans at the time. Eggers' new film, Werwulf , feels like it was made to prove me right. Set in early 1300s England, this story follows a man fifteen years down the road from when he swore his own unholy oath, which turned him into an instrument of great violence. As with Thomasin, the movie is quite sympathetic to his choice, or at least understanding of the path that led him to make it. His life – and, indeed, everyone's lives in the world we're shown on screen – is filled with cruelty and hardship. But this time, Eggers leaves no room for doubt: He chose poorly. Anyone familiar with the director's previous work will be somewhat prepared for what they're getting here. The vision and craft brought to both the period recreation and the supernatural elements are truly remarkable, and it's hard not to be awed by the way sound and image come together in Werwulf , regardless of what's happening. But audiences should steel themselves for a truly bleak tale. See this on Christmas Day, and you're liable to spend the rest of the holiday in stunned silence. Eggers doesn't beat around the bush: The very first thing you see in Werwulf is Aaron Taylor-Johnson's unnamed man transforming into the titular beast. It's staged like a demonic possession, with his naked body writhing in the moonlight, painfully and unnaturally, for some time before the physical changes begin. It's just one facet of an incredibly committed physical performance in a largely unspeaking role from Taylor-Johnson that is some of his best, most expressive work. This man is married to a woman ( Lily-Rose Depp ) who knows and loves him, despite his curse. They have three children together: An eldest daughter (Bodhi Rae Breathnach), a young son (Hector Byker), and a baby who spends a remarkable amount of time strapped to its mother's back. Their life as farmers is hard, but it's clear our protagonist finds fulfillment in it, and he regrets selling his soul all those years ago. He asks his benefactor, the only one who can hear his voice, to give it back. He promises two more moons, and, at the devil's behest, that he will break his promise to his wife and once again feast on human flesh. The present is often intercut with the man's past. In the former, the family must contend with the arrival of a trio of hunters, their leader played by Willem Dafoe , who have been dispatched by the king to rid the area of the wolves devastating the local livestock. In the latter, the protagonist as a young man (Vidal Arzoni) encounters a Friar (Ned Dennehy) who quite horrifically robs him of his innocence, in a sequence as visually striking as it is upsetting. In some ways, Werwulf is a story about trauma, abuse, and cycles of violence, but these ideas are better understood as part of the stew than the basis of a neat metaphor. The animal imagery is more important to understanding what this film is after. There's plenty of room to dive into the history of what, say, robins meant in traditional English folklore, but there are more accessible interpretations. This filmmaker has a particular talent for building atmosphere through just about every tool available to him, including the way the Middle English dialogue hits the ear, which is often more important than understanding every word. Everything from the way Jarin Blaschke's stunning cinematography, which seeps color from the world, to the snarling soundscape tells us this society is just barely separated from the wilderness. Hell feels just as close. God and Christ are words in Werwulf , sometimes even spoken in bad faith, but Satan is a character. Visually, he sometimes appears as his traditionally demonic self, as impactful a creature design as the werewolf; other times, he may take on the form of the man's childhood abuser, just to torture him. His voice is credited both to Emma Corrin and Tom Burke, who create an unsettling, intoxicating mixture. His power has real presence here, and religion feels totally impotent by contrast. To adhere to Christian teachings in this world, where the strong prey on the weak at every opportunity, is to sign one's own death warrant. So, in this bleak and oppressive existence, why not offer oneself up to become \" the beast that devoureth mankind \"? Our protagonist's story is a feature-length exploration of that question, and the journey to an answer is sometimes shockingly grim. But if you find yourself grasping for something to take away from it once the credits roll, I suggest you hold tight to the moments of kindness. Like much of the best folklore, Werwulf is a cautionary tale about the moral imperative to put good out into the world, even when all it offers you is misery. Lose sight of that, and it'll cost you your soul.",
-            "publishedAt": "Wed, 23 Dec 2026 15:01:20 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Comic Book Resources",
-            "title": "Werwulf Review: Robert Eggers' Brutal, Disturbing Lycanthrope Nightmare Is Even Darker Than Nosferatu - Comic Book Resources",
-            "url": "https://www.cbr.com/werwulf-review/",
-            "extract": "Robert Eggers is the undisputed master of a very specific kind of vibe. That vibe can't be neatly summed up in just one word. To use a few, an Eggers production is gritty, immersive, unflinching, and often disorienting. If pressed to use just one descriptor: This sh*t is dark. Werwulf , a lycanthropic fable set on a dismal, nearly monochromatic 14th-century English farm, may be Eggers' darkest film yet. That's saying something when given the nihilistic conclusion of The Witch and the extraordinarily depressing ending of Nosferatu (and, yes, as early reactions to Werwulf noted, Nosferatu does indeed come off looking like a rom-com in comparison). While not everything about Werwulf holds up — the Middle English, while an admirable filmmaking gambit, doesn't work for me — it's a testament to Eggers' singular vision and will absolutely appeal to the typical Eggers fan. Aaron Taylor-Johnson had a memorable supporting role in Eggers' Nosferatu. Here , he's rewarded by being put center stage as the titular wolf-man. Dubbed simply \"Man\" (reinforcing the \"This is a fable\" format), he doesn't speak for most of the runtime, meaning his performance is anchored to his physicality, his facial expressions, and the occasional guttural groan of agony mid-transformation. That agony is physical and, even more often, emotional. Eggers and his co-screenwriter Sjón, an Icelandic poet and writer who previously teamed with Eggers to write The Northman , have set up this story as a clear allegory for childhood trauma and the bleakly inescapable way it can persist across generations. Man experienced something unspeakable as a boy, and it prompted his transformation into the largely silent, tortured adult at the center of the film. (The sequence depicting what happened to him warrants a trigger warning. It's easily the most disturbing part of the movie.) The werewolf mythology that Eggers and Sjón crafted also stands out in the genre. How Man becomes a werewolf is unexpected and ties nicely into the trauma allegory at the heart of the film (in essence, hurt people hurt people). Taylor-Johnson's physicality alone ought to earn the Werwulf lead some accolades. His dance background lends itself perfectly to the eerie movements that make Man so unnerving, both before and during his transformation. Creature performer Charles Sandford takes over as the beast. And speaking of the beast, Eggers, a devotee of practical effects, does his usual spectacular work (along with an extremely talented SFX team) with the look of the titular lycanthrope. With decades of werewolf movies to measure this one against, a corny transformation is arguably the biggest thing a horror fan is watching out for. This isn't corny in the slightest. Eggers and his team pull it off beautifully. On the flip side, a later creature appearance (no spoilers) is far worse. Given how strong the werewolf visuals are, the way this moment plays out is confounding. It's so bad it almost feels like a creative choice that isn't quite clicking for me. I'm very curious to see how audiences react to it. Willem Dafoe stars as Old Hunter, Ralph Ineson as Tall Hunter, Jack Morris as Young Hunter and Aaron Taylor-Johnson as Man in director Robert Eggers' WERWULF Lily-Rose Depp, such a pleasant surprise with her daring and vulnerable Nosferatu performance , is again a central figure in Werwulf as Woman, the Man's wife and the mother of their three children. She gives a solid performance here, but her character and motivations feel rather thin. Her lack of backstory is glaring given how much screen time we spend revisiting Man's childhood. A little more about how the two got together might also have helped. As it stands, it's occasionally difficult to sympathize with her or understand her decisions. As Cave-Dwelling Friar, a central figure in Man's origin story, Silo and Peaky Blinders star Ned Dennehy manages to out-creep just about everyone else in this movie. Both his styling and performance are pitch-perfect for what he's there to do. Truly nightmare fuel. Eggers, faithful as always to his collaborators, also brings back Willem Dafoe and Ralph Ineson from his troupe of go-to actors. Both play Hunters (Old Hunter and Tall Hunter, respectively) who come into Man and Woman's orbit as a result of the havoc the werewolf has wrought in the medieval farming village, which already has enough to deal with (uxoricide, illness, and food scarcity, to name a few). The Hunters are unabashedly disgusting and plainly villainous, often being cruel seemingly just for cruelty's sake. Aside from a few darkly funny moments, there's a distinct lack of anything truly interesting for Dafoe to do (besides crack some eggs in his mouth ). It's odd because it certainly feels like he should have more of a significant part, and he's on-screen for quite a bit, but the role is a bit of a nothing-burger compared to his other roles in Eggers' oeuvre. With some of the Hunters' behavior, Eggers appears to be trying to gross out the audience just for the sake of it. ( That R-rating is well-earned. ) It's unfortunate because Eggers is not ordinarily a shock-jock kind of director. This also ties into what's arguably the biggest failing of the movie: the way it frames characters with facial or limb differences. Willem Dafoe stars as Old Hunter and Hannah Harpin as Ale House Serving Girl in From the opening scene, there may as well be a gigantic, glaring neon sign cutting through all that gloomy gray and flashing the words, \"The Middle Ages were brutal and scary.\" Which, yes, we get it. We know. Lots of people died, and there was rampant illness and famine and suffering. Unfortunately, Eggers and his team play up the atmosphere in a way that almost verges on ableist. Minor characters are played by a mix of actors who have a disability or physical difference in real life (like Hannah Harpin, who plays \"Ale House Serving Girl\" and is a real standout in one of the movie's most brutal, shocking moments) and actors who are, essentially, cosplaying physical differences (an troupe of roving Lepers turns up at one point, seemingly for no reason other than to make the audience go \"Ew\"). Most glaringly, Woman has a cleft lip for no storytelling reason I could discern. Sure, an unrepaired cleft lip makes sense for the period; there weren't surgical interventions at that point. But why does she need to have one here? Regardless of any storytelling subtleties that would've made this make sense, Depp cosplaying as a person with a facial difference is simply off-putting and distracting. Aaron Taylor-Johnson stars as Man and Lily-Rose Depp as Woman in director Robert Another distracting, though less critical, creative fail is Eggers' decision to have the actors speak in Middle English. The choice was touted early on in production as a distinguishing feature of Eggers' take on the werewolf story, and, sadly, all that hype didn't help him pull it off. I spent much of the movie wishing I had subtitles and likely missed significant portions of dialogue because I simply couldn't understand what people were saying. This isn't Eggers' best movie, and I'd be surprised to see any Eggers fan say it's their favorite. It is, however, his most audacious film to date (though that's for better and for worse). While not all of it works and much of it could have been better, I will say it lingers. Certain sequences have snagged in my brain like inchworms, and I'm still considering what the finale has to say about trauma. When Werwulf succeeds, it's thanks to the strength of its individual parts, even if they don't quite meld together the way I wish they had. The crew did stellar work bringing this brutal landscape to life; a particular hat-tip to the craftspeople who made those dead bodies in various stages of decay, literally everywhere. Eggers delivers consistently stellar direction, no surprise to his loyal fans, and teamed with his go-to director of photography Jarin Blaschke's signature cinematography, the two are virtually unstoppable.",
-            "publishedAt": "Wed, 23 Dec 2026 19:04:26 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "YouTube — Universal Pictures UK",
-            "url": "https://www.youtube.com/watch?v=N9jgdblZM80",
-            "extract": "Verified public, embeddable promotional trailer: WERWULF | Official Trailer 2 - HD",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 3,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS",
-            "Google News localized RSS",
-            "YouTube Data API video-review discovery"
-          ],
-          "feedsSearched": 43,
-          "feedItems": 1005,
-          "candidatesFound": 48,
-          "articlesFetched": 3,
-          "fetchDiagnostics": {
-            "attempted": 48,
-            "httpErrors": 13,
-            "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 1,
-            "fetchExceptions": 0,
-            "aggregatorResolved": 4,
-            "resolutionFailed": 31,
-            "ampFallbackAttempted": 0,
-            "ampFallbackSucceeded": 0,
-            "finalHosts": [
-              "indiewire.com",
-              "slashfilm.com",
-              "screenrant.com",
-              "cbr.com"
-            ]
-          },
-          "independentReviewCount": 3,
-          "videoReviewLeads": 0,
-          "videoReviewLeadUrls": [],
-          "distinctReviewPublishers": [
-            "slashfilm.com",
-            "screenrant.com",
-            "cbr.com"
-          ],
-          "officialSourceCollected": true,
-          "catalogSource": "TMDB",
-          "encyclopediaSource": "Wikipedia",
-          "encyclopediaUnavailableReason": null,
-          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
-        },
-        "reviewReadiness": "preview",
-        "reviewReadinessReason": "Verified pre-release item; preview only, no final rating.",
-        "youtubeVideoId": "N9jgdblZM80",
-        "youtubeVideoTitle": "WERWULF | Official Trailer 2 - HD",
-        "youtubeChannel": "Universal Pictures UK",
-        "homepage": "https://www.focusfeatures.com/werwulf",
-        "tagline": "Devoureth all mankynde.",
-        "budget": 25000000,
-        "revenue": null,
-        "keywords": [
-          "monster",
-          "england",
-          "superstition",
-          "religion and supernatural",
-          "peasant",
-          "village",
-          "satanism",
-          "mute",
-          "curse",
-          "werewolf",
-          "creature",
-          "gothic horror",
-          "witchcraft",
-          "farmer",
-          "occult",
-          "metamorphosis",
-          "based on myths, legends or folklore",
-          "folk horror",
-          "lycanthrope",
-          "medieval england"
-        ],
-        "watchProviders": null,
-        "externalIds": {
-          "id": 1421903,
-          "imdb_id": "tt35514120",
-          "wikidata_id": "Q131853471",
-          "facebook_id": "werwulfmovie",
-          "instagram_id": "werwulfmovie",
-          "twitter_id": "werwulfmovie"
-        },
-        "releaseDate": "2026-12-24",
-        "genres": [
-          "Horror"
-        ],
-        "platforms": [],
-        "cast": [
-          "Aaron Taylor-Johnson",
-          "Lily-Rose Depp",
-          "Willem Dafoe",
-          "Vidal Arzoni",
-          "Bodhi Rae Breathnach",
-          "Ralph Ineson",
-          "Ned Dennehy",
-          "Jack Morris",
-          "Jan Bijvoet",
-          "Valeriia Karaman"
-        ],
-        "crew": [
-          "Robert Eggers",
-          "Sjón"
-        ],
-        "productionCompanies": [
-          "Working Title",
-          "Maiden Voyage Pictures",
-          "Focus Features",
-          "Birch Hill Road Entertainment"
-        ],
-        "networks": [],
-        "runtime": 121,
-        "episodeRuntime": [],
-        "seasons": null,
-        "episodes": null,
-        "status": "Released",
-        "originalLanguage": "en",
-        "productionCountries": [
-          "United Kingdom",
-          "United States"
-        ],
-        "rating": 7.8,
-        "ratingScale": 10,
-        "votes": 6,
-        "poster": "https://image.tmdb.org/t/p/w780/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-        "externalRatings": [],
-        "omdbAwards": "N/A",
-        "omdbBoxOffice": "N/A",
-        "omdbRated": "N/A"
-      },
+      "updatedAt": "2026-12-25T21:22:39.158Z",
+      "nextAttemptAt": null,
+      "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Limited-evidence article must not contain a numeric final rating",
-      "resumeStatus": "queued"
+      "lastError": "Article needs at least three distinct analysis headings",
+      "resumeStatus": null
     },
     "series:278272": {
       "key": "series:278272",
@@ -18892,6 +18682,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:254474": {
+      "key": "series:254474",
+      "type": "series",
+      "id": "254474",
+      "title": "The Princess Royal",
+      "item": {
+        "type": "series",
+        "id": "254474",
+        "name": "The Princess Royal",
+        "date": "2024-06-26",
+        "preview": false,
+        "popularity": 114.7033,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-25T21:22:42.152Z",
+      "updatedAt": "2026-12-25T21:22:42.152Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19078,8 +18893,8 @@
     },
     "2026-12-25": {
       "articles": 0,
-      "requests": 11,
-      "tokens": 20535
+      "requests": 14,
+      "tokens": 33583
     }
   },
   "history": [],
