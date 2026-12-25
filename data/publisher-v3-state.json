@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-25T14:51:02.062Z",
+  "updatedAt": "2026-12-25T16:18:57.904Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4279,17 +4279,17 @@
         "popularity": 41.3127,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-27T13:34:38.034Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-25T15:29:14.977Z",
+      "updatedAt": "2026-12-25T16:18:51.367Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Lanterns",
-      "resumeStatus": "queued"
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Editorial copy validation failed: Uncertainty language density too high (6.6 per 1000 words; maximum 6); Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
     },
     "series:259140": {
       "key": "series:259140",
@@ -18867,6 +18867,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:245500": {
+      "key": "series:245500",
+      "type": "series",
+      "id": "245500",
+      "title": "Our Days",
+      "item": {
+        "type": "series",
+        "id": "245500",
+        "name": "Our Days",
+        "date": "2024-10-26",
+        "preview": false,
+        "popularity": 30.9641,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-25T16:18:57.903Z",
+      "updatedAt": "2026-12-25T16:18:57.903Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19053,8 +19078,8 @@
     },
     "2026-12-25": {
       "articles": 0,
-      "requests": 7,
-      "tokens": 15490
+      "requests": 11,
+      "tokens": 20535
     }
   },
   "history": [],
