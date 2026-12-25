@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-25T13:16:19.853Z",
+  "updatedAt": "2026-12-25T14:51:02.062Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -17294,254 +17294,17 @@
         "popularity": 22.1608,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 2,
       "createdAt": "2026-12-19T19:18:13.066Z",
-      "updatedAt": "2026-12-22T22:13:20.227Z",
-      "nextAttemptAt": "2026-12-23T00:13:20.227Z",
-      "evidence": {
-        "title": "The Cat in the Hat",
-        "type": "movie",
-        "collectedAt": "2026-12-22T22:11:36.541Z",
-        "sourceId": "movie:1117898",
-        "sourceName": "TMDB",
-        "sourceUrl": "https://www.themoviedb.org/movie/1117898",
-        "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-        "sources": [
-          {
-            "name": "TMDB",
-            "url": "https://www.themoviedb.org/movie/1117898",
-            "extract": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Official website — www.catinthehatfilm.com",
-            "url": "https://www.catinthehatfilm.com/",
-            "extract": "Meet the Cat in the Hat in an all-new animated adventure filled with mischief, magic and mayhem. Watch official trailers, get tickets. Now Playing only in Theaters and Available on Digital and 4K UHD 12/22. Meet the Cat in the Hat you don’t know! In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic and mayhem reign supreme. Doing what he does best, the Cat—voiced by Bill Hader—spreads joy to kids in his hilarious, signature and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I. (Institute for the Institution of Imagination and Inspiration, LLC): to cheer Gabby and Sebastian, a pair of siblings struggling with their move to a new town. Known for taking things too far, this could be this agent of chaos’s last chance to prove himself...or lose his magical hat! Starring alongside Hader are Matt Berry, Quinta Brunson, Xochitl Gomez, with Giancarlo Esposito, and America Ferrera. Tituss Burgess, Bowen Yang, Paula Pell and Tiago Martinez also star. The Cat in the Hat is directed by Erica Rivinoja and Alessandro Carloni from their own screenplay, screen story by Caroline Williams, based on the book by Dr. Seuss. It is produced by Daniela Mazzucato and Jared Stern. The executive producers are Bill Hader, Susan Brandt, Bill Damaschke, Kelly Marcel and Steve Zissis, Tim Story and Alex Timbers. It is edited by Dan Molina, with music by Lorne Balfe. Warner Bros. Pictures Animation’s first full-length feature film, The Cat in the Hat , comes to theaters and IMAX® across North America on November 6, 2026, and internationally beginning 4 November 2026. It will be distributed worldwide by Warner Bros. Pictures.",
-            "kind": "official"
-          },
-          {
-            "name": "OMDb",
-            "url": "https://www.omdbapi.com/",
-            "extract": "IMDb ID: tt2321555. External ratings: Internet Movie Database 6.5/10; Rotten Tomatoes 50%; Metacritic 45/100. Awards: 1 nomination total. Box office: $59,974,381. Content rating: PG",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "TMDB supplemental metadata",
-            "url": "https://www.themoviedb.org/movie/1117898",
-            "extract": "Tagline: The cat's out of the bag.. Budget: 86000000. Revenue: 93350114. Keywords: sibling relationship, based on novel or book, hat, cat, based on children's book, goldfish, new town, talking cat, talking fish, fiction, lighthearted, absurd, cheer up, hilarious, whimsical, enthusiastic, ridiculous, dr. seuss. Watch providers (unavailable):",
-            "kind": "catalog-metadata"
-          },
-          {
-            "name": "Los Angeles Times",
-            "title": "Reseña: ‘The Cat in the Hat’ eleva tanto las apuestas que corre peligro - Los Angeles Times",
-            "url": "https://www.latimes.com/espanol/entretenimiento/articulo/2026-11-03/resena-the-cat-in-hat-eleva-tanto-las-apuestas-que-corre-peligro",
-            "extract": "Quienes están detrás de la nueva película animada “The Cat in the Hat” (\"El gato en el sombrero\") están bastante seguros de que tienen el asunto en el bolsillo. Ni siquiera ha estrenado todavía y ya hay referencias en pantalla a posibles derivados cinematográficos del sofá mágico a reacción y de Los Cosos. Mientras corren los créditos, el felino titular incluso se suma al juego: “¡Vamos por la secuela!” Probablemente tenga razón en eso, es una franquicia inevitable nacida a partir de una propiedad intelectual caprichosa y querida que ahora recibe el tratamiento del Universo Cinematográfico de Marvel: poner el destino del mundo en la balanza, insertar un enemigo espantoso y añadir un montón de cosas — en este caso decenas de Cosos — hasta que solo queramos que se acabe. Para citar al mustio pez dorado del libro: “No, no me gusta/ni un poquito”. Dirigida por Erica Rivinoja y Alessandro Carloni, quienes también escribieron el guion, “The Cat in the Hat” es lo que ocurre cuando se le arroja muchísimo dinero a una película con resultados mediocres. (Hablamos de dinero al nivel de Taylor Swift, gracias al uso de su “Shake It Off”.) Al menos se distancia del enfoque de acción real de la fallida y espeluznante película de 2003 protagonizada por Mike Myers, y en su lugar utiliza animación por computadora estilizada y variada. Bill Hader ahora le da voz al Gato, con su característico tono sarcástico, demente y pegajoso. Eso sí: el Gato aparece con dientes, y eso inquieta. Conocemos al Gato después de que ha fracasado estrepitosamente en su misión más reciente. Resulta que trabaja para un reluciente conglomerado corporativo que envía emisarios para animar a los niños en sus casas. Incluso hay un departamento de recursos humanos y cubículos de oficina, nuestro Gato anárquico convertido en burócrata. Aquí las misiones se evalúan con dos medidas: un repunte esperanzador en la felicidad de los clientes y el nivel de destrucción que queda detrás. El Gato es bueno en lo primero, pero malo en lo segundo. Se enfrenta a ser despedido a menos que tenga éxito en su siguiente tarea: animar a dos niños deprimidos cuya madre soltera los mudó recientemente a la ciudad. Cuando aparece, Gabby, la mayor, lo rocía rápidamente con gas pimienta. Ella es una nerd que toca en la banda de marcha con gafas enormes y un “alma creativa y artística”. Ella cree que se trata de una invasión de hogar y quiere llamar a la policía. Esta reacción no es canónica. El Gato tiene que convencer a Gabby y a su hermano menor, Sebastian, de divertirse, y si hay algún daño, ha robado un dispositivo de suministros de oficina, un “regresador” con forma de reloj, que puede deshacer el pasado. Pronto lo pierden. Nuestro héroe dice: “No puedo creer esto y soy un gato que habla”. Entonces la cosa escala a niveles enormes, con una misteriosa criatura malvada de ojos brillantes — un cruce entre un murciélago enorme y un pterodáctilo dentudo — que también está cazando el dispositivo. Si lo encuentra, “la trama del universo se distorsionará para siempre”. Uf. ¿Qué pasó con: “Sé que está mojado y que el sol no está brillando, pero podemos divertirnos mucho de una forma divertida”? El pez dorado está aquí, Matt Berry, adueñándose de la película, como un pez con acento inglés, un tipo pseudo-shakespeariano y afectado llamado Waffles. ¿Waffles? Y hay Cosos por montones, durante la escena culminante de batalla — sí, hay una escena de batalla — debe de haber miles de Cosos. Pero ni una sola rima, una lástima. La animación está resuelta de maravilla, con tres estilos distintos para diferentes mundos. (Como diría el libro: “Mis trucos no son malos”). Y las voces están perfectamente elegidas: Giancarlo Esposito como el malvado jefe del Gato, Bowen Yang como un pasante y Paula Pell como una casera destacan. El mensaje es confuso. Uno es que siempre debes defender a un amigo. Otro es que tus padres, sorprendentemente, alguna vez fueron geniales. Un tercero es que el hogar es donde tú quieras que sea. Y un cuarto es que hacer un desastre es la mejor parte de la infancia. No tenía por qué ocurrir este desastre con “The Cat in the Hat”. No tenía por qué incluir un posible desgarro en el continuo espacio-tiempo. No tenía por qué inundar la zona de Cosos. Y no necesita una secuela, por favor. “The Cat in the Hat”, un estreno de Warner Bros. Pictures Animation tiene una clasificación PG (que sugiere cierta orientación de los padres) de la Asociación Cinematográfica de Estados Unidos (MPAA, según sus siglas en inglés) por “acción, algo de peligro, lenguaje leve y humor grosero”. Duración: 107 minutos. Una estrella y media de cuatro.",
-            "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
-            "discoveryProvider": "Google News — es-ES",
-            "kind": "independent-review"
-          },
-          {
-            "name": "empireonline.com",
-            "title": "The Cat In The Hat Game Review | Gaming - empireonline.com",
-            "url": "https://www.empireonline.com/gaming/reviews/cat-hat-review-2/",
-            "extract": "Dr. Seuss' Cat In The Hat books may have enough surreal imagery and offbeat humour to entertain even the most bleary-eyed parent, but the gaming tie-in of Bo Welch's beleagured movie is aimed exclusively at the under-tens. The shallow platform adventure finds the eponymous feline trapped in a garish house where items such as plant pots and refrigerators have become gateways to themed worlds where Cat collects bottles of magic and dodges well-known Seuss characters such as Thing 1 and Thing 2. Naturally the in-game graphics take their inspiration from Seuss' books, but the rough, poorly drawn characters and uninspiring backgrounds fail to capture the flair and imagination of the good doctor's work, making the adventure feel like nothing more than a cheap rush-job to cash-in on the Hollywood movie. The banal bonus games and repetitive enemies make The Cat In The Hat one of the most disappointing kids' games in recent memory.",
-            "publishedAt": "Thu, 14 Oct 2004 07:00:00 GMT",
-            "discoveryProvider": "Google News — empireonline.com",
-            "kind": "independent-review"
-          },
-          {
-            "name": "The Guardian",
-            "title": "The Cat in the Hat | Theatre review - The Guardian",
-            "url": "https://www.theguardian.com/stage/2009/dec/17/the-cat-in-the-hat-review",
-            "extract": "K atie Mitchell, although expert in exploring the extremities of the human condition, is not the first name one associates with light-hearted theatre aimed principally at three-to-six-year-olds. And, while her adaptation and production of the Dr Seuss classic is quirkily playful, it misses some of the wildness and anarchy that has endeared the book to children for five decades. Seuss followers will know the form: two bored, middle-class kids find a solitary wet afternoon enlivened and disrupted by an extravagantly hatted feline. The simple story is all about desiccated order destroyed by merry chaos, but the point is somewhat undermined by Vicki Mortimer's design, in that the actors have to bring on all the furniture and props with them to prove that they are creating domestic disaster. The impending return of the children's mother is also nothing like the fear-inducing moment it should be. And the actors need to learn to engage more naturally with the audience: at the moment, it's all a bit twee and well-behaved. Some of the visual and aural ideas work well, however. The plopping sound made by soggy tennis balls is nicely caught by Paul Clark's music. Angus Wright's lean and furry feline turns an umbrella into a flute, essays golf shots with a garden rake and balances books, cakes and a milk dish on his head and arms while standing on one leg. And Justin Salinger, who spends most of the play with his digits stuck up a puppet goldfish, displays much the same fear of territorial invasion as when he played Stanley in The Birthday Party. It's all perfectly charming, but there's a madness in the Seuss story that Mitchell hasn't yet caught.",
-            "publishedAt": "Thu, 17 Dec 2009 08:00:00 GMT",
-            "discoveryProvider": "Google News — theguardian.com",
-            "kind": "independent-review"
-          },
-          {
-            "name": "Variety",
-            "title": "'The Cat in the Hat' Review: Like an Overstuffed Marvel Movie for Tots - Variety",
-            "url": "https://variety.com/2026/film/reviews/the-cat-in-the-hat-review-bill-hader-1236937564/",
-            "extract": "The new \"Cat in the Hat,\" it goes without saying at this point, makes no attempt to be a faithful adaptation of Dr. Seuss’s most fabled books. That would simply be too quaint for our buzzy, mercurial, attention-crashing, video-games-on-Ritalin era. Yet even as the movie departs all too eagerly from the innocent wildness of the Seuss books, it devotes itself, with a corporate diligence that’s the opposite of free-spirited, to mimicking the scale and spirit and plot setups of too many familiar blockbusters. It’s a mish-mosh of pop recycling.",
-            "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "ScreenRant",
-            "title": "The Cat In The Hat Review: New Dr. Seuss Movie Has More Dips Than Delights - ScreenRant",
-            "url": "https://screenrant.com/the-cat-in-the-hat-2026-movie-review/",
-            "extract": "Dr. Seuss adaptations will seemingly never stop being made, and Warner Bros. went bravely into that previously very tumultuous territory with one fan-favorite character in the new adaptation of The Cat in the Hat . This film's predecessor, 2003's live-action The Cat in the Hat , meant they had a steep hill to climb; in addition to that movie's dismal reputation, it has a painful 11% Rotten Tomatoes score that leaves no question about how critics felt. The studio made various moves to set this new iteration up for success. For one, the movie is animated, which is already a step in the right direction – as an added bonus, the animation style is delightful. Moreover, The Cat in the Hat is heavy on recognizable names, with Bill Hader as the titular lead, Xochitl Gomez starring as older sister Gabby, and names like Quinta Brunson, America Ferrera, Giancarlo Esposito, and Bowen Yang making up the supporting cast. The Cat in the Hat 's basic plot sticks to the original story's beats, with siblings Gabby and Sebastian (Tiago Martinez) stuck inside on a dreary day and the Cat coming to 'help' them with his odd manner of entertaining children. Fleshing out this familiar tale, however, is a deeper issue within Gabby and Sebastian's family, as well as a predicament for the Cat himself, complete with a terrifying villain on his heels. Unfortunately, this interwoven narrative turned out to be more than The Cat in the Hat could handle, leading to a jumbled plot that is high on the mess-o-meter. There are some unquestionable bright spots in The Cat in the Hat , and Bill Hader's portrayal of the Cat is one of them. Of all the iterations of this character that have been brought to the screen, his is the best. He is endlessly charming, and Hader's voice work throughout, particularly when he's throwing his voice or donning an accent, contributed to some of the best laugh lines in the movie. What The Cat in the Hat suffers from is a narrative as chaotic as the objects the Cat constantly pulls out of his hat. Among the movie's greatest strengths is also its ability to be truly funny, even for the adults in the audience. It's rare that I say anything out loud while watching a film, but The Cat in the Hat got an actual, audible, \"Oh, my God\" out of me, for a joke that unexpectedly took a mature turn. Intermixed with the occasional, more adult humor, however, is also good-natured, kid-oriented Dr. Seuss fun. What The Cat in the Hat suffers from is a narrative as chaotic as the objects the Cat constantly pulls out of his hat. At multiple points, I was left wondering whether there had been anything at all on the cutting room floor, as it felt like room was made for any story idea that was tossed around. The jumbled narrative isn't too glaring a problem at first; it feels befitting of the character. The conclusion toes the line of downright ridiculous, however. Children's movies may frequently be tied up a little too neatly, but The Cat in the Hat 's bow is one of absurdist Seussian proportions. Perhaps the greatest offender is the Cat in the Hat's boss, Mr. Hoogeboom (despite being portrayed brilliantly by Giancarlo Esposito). This character's motivations, particularly the extremes to which he takes them, make absolutely no sense. The resolution of this story arc is likewise completely illogical, and there's no real effort to explain how that conclusion was reached. Unfortunately, this is perhaps the most pervasive issue of the entire movie: The Cat in the Hat does not trust children to understand nuance, or make sense of any particular plot detail or deeper meaning on their own. It's wrong not to do so. Children are, as my experience of this very movie made clear, capable of deep and, honestly, really touching understanding. At one point, two hero characters and one villain all take a tumble off a cliff. The little girl seated behind me, who could not have been older than seven, said, \"Save all three of them!\" – one of the few times I teared up watching this movie. Sadly, The Cat in the Hat didn't consider that kids can think for themselves. It beats every audience member over the head with each message it hopes to impart. In the end, The Cat in the Hat undercuts its own wit, charm, and humor with a narrative that refuses any sort of cleaning up or streamlining, and that's really a shame. It's far from a completely miserable experience – it's actually plenty of fun to watch, and kids will likely love it. Yet, what could have been a playful yet meaningful take on this classic character, with touches of The Grinch and emotional explorations as deep as Inside Out , falls apart with a whiplash-inducing plot and an ending that tells audiences, \"Just trust us, it all worked out.\" The Cat in the Hat releases in theaters nationwide on Friday, November 6.",
-            "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
-            "discoveryProvider": "Google News",
-            "kind": "independent-review"
-          },
-          {
-            "name": "YouTube — Warner Bros. India",
-            "url": "https://www.youtube.com/watch?v=ZvzQ0ah1wro",
-            "extract": "Verified public, embeddable promotional trailer: द कैट इन द हैट (The Cat in the Hat) | Official Hindi Trailer 3",
-            "kind": "promotional"
-          }
-        ],
-        "editorialReviewSources": 5,
-        "researchSummary": {
-          "discoveryProviders": [
-            "Google News RSS",
-            "Bing News RSS",
-            "Google News localized RSS",
-            "YouTube Data API video-review discovery"
-          ],
-          "feedsSearched": 43,
-          "feedItems": 1532,
-          "candidatesFound": 48,
-          "articlesFetched": 9,
-          "fetchDiagnostics": {
-            "attempted": 48,
-            "httpErrors": 6,
-            "untrustedFinalUrl": 0,
-            "shortOrEmptyArticle": 4,
-            "fetchExceptions": 0,
-            "aggregatorResolved": 13,
-            "resolutionFailed": 29,
-            "ampFallbackAttempted": 0,
-            "ampFallbackSucceeded": 0,
-            "finalHosts": [
-              "hollywoodreporter.com",
-              "latimes.com",
-              "theguardian.com",
-              "empireonline.com",
-              "variety.com",
-              "deadline.com",
-              "thefilmverdict.com",
-              "screenrant.com"
-            ]
-          },
-          "independentReviewCount": 5,
-          "videoReviewLeads": 0,
-          "videoReviewLeadUrls": [],
-          "distinctReviewPublishers": [
-            "latimes.com",
-            "empireonline.com",
-            "theguardian.com",
-            "variety.com",
-            "screenrant.com"
-          ],
-          "officialSourceCollected": true,
-          "catalogSource": "TMDB",
-          "encyclopediaSource": null,
-          "encyclopediaUnavailableReason": "No exact, sufficiently detailed English Wikipedia entry; other verified evidence sources remain eligible.",
-          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
-        },
-        "reviewReadiness": "review",
-        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
-        "youtubeVideoId": "ZvzQ0ah1wro",
-        "youtubeVideoTitle": "द कैट इन द हैट (The Cat in the Hat) | Official Hindi Trailer 3",
-        "youtubeChannel": "Warner Bros. India",
-        "homepage": "https://www.catinthehatfilm.com",
-        "tagline": "The cat's out of the bag.",
-        "budget": 86000000,
-        "revenue": 93350114,
-        "keywords": [
-          "sibling relationship",
-          "based on novel or book",
-          "hat",
-          "cat",
-          "based on children's book",
-          "goldfish",
-          "new town",
-          "talking cat",
-          "talking fish",
-          "fiction",
-          "lighthearted",
-          "absurd",
-          "cheer up",
-          "hilarious",
-          "whimsical",
-          "enthusiastic",
-          "ridiculous",
-          "dr. seuss"
-        ],
-        "watchProviders": null,
-        "externalIds": {
-          "id": 1117898,
-          "imdb_id": "tt2321555",
-          "wikidata_id": "Q122932991",
-          "facebook_id": "Catinthehatmovie",
-          "instagram_id": "catinthehatmovie",
-          "twitter_id": "CatInTheHat"
-        },
-        "releaseDate": "2026-10-31",
-        "genres": [
-          "Animation",
-          "Fantasy",
-          "Adventure",
-          "Family",
-          "Comedy"
-        ],
-        "platforms": [],
-        "cast": [
-          "Bill Hader",
-          "Xochitl Gomez",
-          "Tiago Martinez",
-          "Matt Berry",
-          "Quinta Brunson",
-          "Bowen Yang",
-          "Giancarlo Esposito",
-          "America Ferrera",
-          "Paula Pell",
-          "Tituss Burgess"
-        ],
-        "crew": [
-          "Erica Rivinoja",
-          "Alessandro Carloni"
-        ],
-        "productionCompanies": [
-          "DNEG",
-          "Dr. Seuss Enterprises",
-          "Warner Bros. Pictures Animation",
-          "A Stern Talking To",
-          "Domain Entertainment"
-        ],
-        "networks": [],
-        "runtime": 108,
-        "episodeRuntime": [],
-        "seasons": null,
-        "episodes": null,
-        "status": "Released",
-        "originalLanguage": "en",
-        "productionCountries": [
-          "United Kingdom",
-          "United States"
-        ],
-        "rating": 7,
-        "ratingScale": 10,
-        "votes": 73,
-        "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-        "externalRatings": [
-          {
-            "source": "Internet Movie Database",
-            "value": "6.5/10"
-          },
-          {
-            "source": "Rotten Tomatoes",
-            "value": "50%"
-          },
-          {
-            "source": "Metacritic",
-            "value": "45/100"
-          }
-        ],
-        "omdbAwards": "1 nomination total",
-        "omdbBoxOffice": "$59,974,381",
-        "omdbRated": "PG"
-      },
+      "updatedAt": "2026-12-25T14:50:59.578Z",
+      "nextAttemptAt": null,
+      "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Article required fields are missing",
-      "resumeStatus": "queued"
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
     },
     "series:333101": {
       "key": "series:333101",
@@ -19079,6 +18842,31 @@
       "article": null,
       "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4",
       "resumeStatus": "queued"
+    },
+    "series:237882": {
+      "key": "series:237882",
+      "type": "series",
+      "id": "237882",
+      "title": "Are You The One",
+      "item": {
+        "type": "series",
+        "id": "237882",
+        "name": "Are You The One",
+        "date": "2024-08-12",
+        "preview": false,
+        "popularity": 64.6105,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-25T14:51:02.056Z",
+      "updatedAt": "2026-12-25T14:51:02.056Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19265,8 +19053,8 @@
     },
     "2026-12-25": {
       "articles": 0,
-      "requests": 4,
-      "tokens": 3451
+      "requests": 7,
+      "tokens": 15490
     }
   },
   "history": [],
