@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-25T10:18:17.513Z",
+  "updatedAt": "2026-12-25T13:16:19.853Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -3973,14 +3973,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-11-26T13:16:05.418Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-25T09:29:14.977Z",
+      "updatedAt": "2026-12-25T13:16:06.739Z",
+      "nextAttemptAt": "2026-12-28T13:16:06.739Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Dracula Eternal",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4",
       "resumeStatus": "queued"
     },
     "movie:1228834": {
@@ -19027,6 +19027,58 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:302986": {
+      "key": "series:302986",
+      "type": "series",
+      "id": "302986",
+      "title": "On Your Ground",
+      "item": {
+        "type": "series",
+        "id": "302986",
+        "name": "On Your Ground",
+        "date": "2026-12-25",
+        "preview": false,
+        "popularity": 4.7551,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-25T13:16:07.986Z",
+      "updatedAt": "2026-12-25T13:16:10.485Z",
+      "nextAttemptAt": "2026-12-28T13:16:10.485Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0",
+      "resumeStatus": "queued"
+    },
+    "movie:1313587": {
+      "key": "movie:1313587",
+      "type": "movie",
+      "id": "1313587",
+      "title": "GROTESQQQUE",
+      "item": {
+        "type": "movie",
+        "id": "1313587",
+        "name": "GROTESQQQUE",
+        "date": "2026-11-06",
+        "preview": false,
+        "popularity": 10.4461,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-25T13:16:18.880Z",
+      "updatedAt": "2026-12-25T13:16:19.847Z",
+      "nextAttemptAt": "2026-12-28T13:16:19.847Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
