@@ -177,30 +177,32 @@ La place accordée aux personnes moins visibles, la distinction entre faits docu
 
 ---
 
-## 7) Coward: quand le courage devient une performance collective
+## 7) Merge Match March: when a puzzle grid becomes a battlefield
 
-- **اللغة:** الفرنسية
-- **النوع:** فيلم / دراما تاريخية
-- **السوق:** بلجيكا وفرنسا ودولي
-- **SEO title:** Coward de Lukas Dhont : théâtre, guerre et masculinité en temps de crise
-- **Meta description:** Le drame de Lukas Dhont arrive dans les sorties du 25 décembre 2026. Ce que son dispositif théâtral peut apporter à un récit situé pendant la Première Guerre mondiale.
-- **Slug مقترح:** coward-lukas-dhont-film-analysis-preview
-- **الكلمات المفتاحية:** Coward, Lukas Dhont, cinéma belge, Première Guerre mondiale
+- **Language:** English
+- **Type:** Video game / puzzle strategy RPG
+- **Market:** Xbox
+- **SEO title:** Merge Match March: Can a Match Grid Carry Tactical Strategy?
+- **Meta description:** Xbox Wire lists Merge Match March for December 23, 2026. We examine its mix of grid swapping, unit deployment and deck-building without claiming hands-on experience.
+- **Suggested slug:** merge-match-march-grid-strategy-rpg-preview
+- **Keywords:** Merge Match March, Eastasiasoft, puzzle RPG, tactical strategy
 
-### Faits établis
-Le calendrier de la Film Distributors’ Association situe Coward au 25 décembre 2026 dans sa programmation britannique. Fandango le présente comme un drame de Lukas Dhont situé pendant la Première Guerre mondiale: un jeune soldat rencontre un militaire qui organise des spectacles pour les troupes. Les sources consultées mentionnent Emmanuel Macchia et Valentin Campagne.
+### Confirmed information
+Xbox Wire lists Merge Match March from Eastasiasoft Limited for December 23, 2026, with Smart Delivery and Xbox Play Anywhere. The publisher describes a puzzle RPG in which players swap icons on a grid to unlock units from a deck and send them into battles against invading monsters.
 
-### Lecture
-Le dispositif du spectacle au milieu de la guerre ouvre une question plus riche qu’un simple contraste entre divertissement et violence. Jouer un rôle devant ses camarades peut devenir une façon de tenir debout, de fabriquer une communauté ou de masquer la peur. Le titre Coward invite à interroger la manière dont un groupe distribue les étiquettes de bravoure et de faiblesse.
+### Editorial analysis
+The interesting design challenge is the bridge between two kinds of planning. A match-style grid encourages local, immediate decisions: which symbols should move, and what combination can be created now? A tactical RPG asks for longer-term thinking: which units should be deployed, what roles do they fill, and how should the player prepare for the next encounter? The game’s premise suggests that every grid move may become a battlefield decision.
 
-Le risque d’un tel récit serait de transformer la guerre en décor esthétique pour une romance ou une parabole. Sa force dépendra de l’attention portée aux conditions matérielles du front et aux rapports de pouvoir entre soldats. Le théâtre peut offrir une respiration, mais il ne doit pas effacer le contexte qui rend cette respiration nécessaire.
+That connection can make a familiar puzzle interaction feel consequential. But it also creates a balancing problem. If the grid is too random, tactical planning may feel secondary; if the best moves are obvious, the puzzle layer can become routine. The most satisfying version would make players weigh short-term gains against the composition of the squad they are building.
 
-### À confirmer après visionnage
-L’équilibre entre intimité et histoire, la précision de la mise en scène et la façon dont le film traite la vulnérabilité masculine. Cette analyse porte sur le dispositif annoncé, pas sur un jugement du film terminé.
+The deck-building element adds another layer: the player is not simply matching symbols, but managing access to a changing set of units. The key question is whether these systems reinforce one another or compete for attention. A clear tutorial and readable feedback will matter as much as the number of available units.
 
-**Sources:** [Fandango — Holiday Preview](https://www.fandango.com/movie-news/fandangos-2026-holiday-preview-755294); [Film Distributors’ Association — sorties](https://filmdistributorsassociation.com/release-schedule/past-present-and-future-releases/).
-**Médias:** aucune image n’est reproduite ici; demander les visuels presse de MUBI et vérifier les conditions d’utilisation ainsi que le trailer officiel.
-**Statut:** prémisse et noms annoncés; droits médias et analyse de l’œuvre non vérifiés.
+### What remains unverified
+We have not played the release, so we cannot assess balance, progression, difficulty or performance. This is a design reading of the publisher’s description, not a review.
+
+**Source:** [Xbox Wire — Next Week on Xbox, 18 December 2026](https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/).
+**Media:** Xbox Wire provides the release listing; locate Eastasiasoft’s official press assets and verify reuse terms before adding images or a trailer.
+**Verification:** platform listing and release date confirmed; hands-on testing and media rights pending.
 
 ---
 
