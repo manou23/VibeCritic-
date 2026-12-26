@@ -22,8 +22,8 @@ genres: ["رعب البقاء", "أكشن", "مغامرة"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
 poster: "https://img.youtube.com/vi/6sOCTAhI3aM/maxresdefault.jpg"
-backdrop: "https://img.youtube.com/vi/6sOCTAhI3aM/maxresdefault.jpg"
-mediaVerified: true
+backdrop: "https://img.youtube.com/vi/GpwsYZO64JU/maxresdefault.jpg"
+mediaVerified: "true"
 youtubeVideoId: "6sOCTAhI3aM"
 youtubeVideoTitle: "Resident Evil Veronica — 2nd Trailer | Resident Evil / Capcom"
 ---
@@ -48,8 +48,9 @@ youtubeVideoTitle: "Resident Evil Veronica — 2nd Trailer | Resident Evil / Cap
 **الحكم الاستباقي:** الفكرة تملك مقومات رعب مكاني قوي، لكن الحكم الحقيقي ينتظر عرض لعب يوضح الاستكشاف والموارد والمواجهة. لا تقييم رقمي قبل التجربة.
 
 ### المصادر والمواد الرسمية
-- [PlayStation Blog — Resident Evil Veronica ضمن إعلانات 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
+- [PlayStation Blog — Resident Evil Veronica ضمن إعلانات 2026](https://captown.capcom.com/en/theaters/residentevil/67)
 - [Capcom](https://www.capcom.com/)
 
 ### الوسائط
-- الفيديو المضمّن: [Resident Evil Veronica — 2nd Trailer | Resident Evil / Capcom](https://www.youtube.com/watch?v=6sOCTAhI3aM)
+- [المقطع المرئي: Resident Evil Veronica — 2nd Trailer | Resident Evil / Capcom](https://www.youtube.com/watch?v=6sOCTAhI3aM)
+- صورة الغلاف والخلفية: مواد رسمية/صحفية مرتبطة بالعمل.
