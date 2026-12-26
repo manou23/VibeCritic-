@@ -23,7 +23,7 @@ aiGenerated: true
 editorialWorkflow: "manual-assisted"
 poster: "https://crystaldynamics.com/wp-content/uploads/2025/12/TombRaider_LegacyofAtlantis_LaraCroft_Vilcabamba_Reveal-1-1024x576.png"
 backdrop: "https://crystaldynamics.com/wp-content/uploads/2025/12/TombRaider_LegacyofAtlantis_LaraCroft_Vilcabamba_VistaReveal-1-1024x576.png"
-mediaVerified: "true"
+mediaVerified: true
 youtubeVideoId: "n6JxVxSHjqE"
 youtubeVideoTitle: "Tomb Raider: Legacy of Atlantis — Announcement Trailer | Crystal Dynamics"
 ---
