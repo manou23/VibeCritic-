@@ -51,6 +51,7 @@ youtubeVideoTitle: "Tomb Raider: Legacy of Atlantis — Announcement Trailer | C
 - [PlayStation Blog — إعلان Legacy of Atlantis](https://blog.playstation.com/2025/12/11/tomb-raider-catalyst-and-tomb-raider-legacy-of-atlantis-coming-to-ps5/)
 - [PlayStation Blog — تحديث The Game Awards 2026](https://crystaldynamics.com/projects/tomb-raider-legacy-of-atlantis/)
 
-### الوسائط
-- [المقطع المرئي: Tomb Raider: Legacy of Atlantis — Announcement Trailer | Crystal Dynamics](https://www.youtube.com/watch?v=n6JxVxSHjqE)
-- صورة الغلاف والخلفية: مواد رسمية/صحفية مرتبطة بالعمل.
+### الوسائط والمصادر المرئية
+- الفيديو: [ Tomb Raider: Legacy of Atlantis — Announcement Trailer | Crystal Dynamics ](https://www.youtube.com/watch?v=n6JxVxSHjqE)
+- صورة الغلاف: https://crystaldynamics.com/wp-content/uploads/2025/12/TombRaider_LegacyofAtlantis_LaraCroft_Vilcabamba_Reveal-1-1024x576.png
+- صورة الخلفية: https://crystaldynamics.com/wp-content/uploads/2025/12/TombRaider_LegacyofAtlantis_LaraCroft_Vilcabamba_VistaReveal-1-1024x576.png
