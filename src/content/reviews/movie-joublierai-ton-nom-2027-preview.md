@@ -20,6 +20,9 @@ tags: ["J’oublierai ton nom", "Dying to Love", "Yann Gonzalez", "Vanessa Parad
 genres: ["دراما", "سينما مؤلف"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://www.berlinale.de/media/filmstills/2027/panorama-2027/202705838_1_RWD_1380.jpg"
+backdrop: "https://www.berlinale.de/media/filmstills/2027/panorama-2027/202705838_1_RWD_1380.jpg"
+mediaVerified: true
 ---
 > **نوع المادة: قراءة استباقية.** الحقائق مستندة إلى بيان Berlinale الرسمي الصادر في 10 ديسمبر 2026. لم يُعرض الفيلم بعد، ولا توجد مراجعات مستقلة يمكن نسبتها إلى نقاد.
 
@@ -43,3 +46,5 @@ editorialWorkflow: "manual-assisted"
 
 ### المصادر
 - [Berlinale — الإعلان الرسمي عن J’oublierai ton nom](https://www.berlinale.de/en/press/press-releases/detail_279369.html)
+
+> **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
