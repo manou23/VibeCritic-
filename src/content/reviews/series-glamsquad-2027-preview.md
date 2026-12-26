@@ -20,6 +20,9 @@ tags: ["Glamsquad", "Rebecca Zlotowski", "Agathe Riedinger", "French Series", "2
 genres: ["دراما", "كوميديا", "عالم الموضة"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715771_1_RWD_1380.jpg"
+backdrop: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715771_1_RWD_1380.jpg"
+mediaVerified: true
 ---
 > **نوع المادة: قراءة استباقية.** تستند الحقائق إلى إعلان Berlinale وصفحة البرنامج الرسمية. لم يُعرض المسلسل بعد، ولا توجد مراجعات مستقلة يمكن نسبتها إلى نقاد.
 
@@ -44,3 +47,5 @@ editorialWorkflow: "manual-assisted"
 ### المصادر
 - [Berlinale — صفحة Glamsquad](https://www.berlinale.de/en/2027/programme/202715771.html)
 - [Berlinale — الإعلان الصحفي عن السلسلة](https://www.berlinale.de/en/press/press-releases/detail_279369.html)
+
+> **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
