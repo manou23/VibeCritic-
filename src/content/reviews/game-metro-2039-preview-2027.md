@@ -52,6 +52,7 @@ youtubeVideoTitle: "METRO 2039 — The Game Awards 2026 Trailer | Deep Silver"
 - [Deep Silver](https://www.deepsilver.com/)
 - [4A Games](https://www.4a-games.com/)
 
-### الوسائط
-- [المقطع المرئي: METRO 2039 — The Game Awards 2026 Trailer | Deep Silver](https://www.youtube.com/watch?v=J4MvUH68_3I)
-- صورة الغلاف والخلفية: مواد رسمية/صحفية مرتبطة بالعمل.
+### الوسائط والمصادر المرئية
+- الفيديو: [ METRO 2039 — The Game Awards 2026 Trailer | Deep Silver ](https://www.youtube.com/watch?v=J4MvUH68_3I)
+- صورة الغلاف: https://img.youtube.com/vi/J4MvUH68_3I/maxresdefault.jpg
+- صورة الخلفية: https://img.youtube.com/vi/MSdghdelbAw/maxresdefault.jpg
