@@ -20,6 +20,9 @@ tags: ["The Housekeeper", "Richard Eyre", "Daphne du Maurier", "Berlinale 2027"]
 genres: ["دراما", "إثارة نفسية"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715880_1_RWD_1380.jpg"
+backdrop: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715880_1_RWD_1380.jpg"
+mediaVerified: true
 ---
 > **نوع المادة: قراءة استباقية.** المعلومات المؤكدة مأخوذة من بيان مهرجان برلين السينمائي بتاريخ 10 ديسمبر 2026. لا توجد مراجعات نقدية مستقلة منشورة يمكن الاستناد إليها قبل العرض العالمي.
 
@@ -43,3 +46,5 @@ editorialWorkflow: "manual-assisted"
 
 ### المصادر
 - [Berlinale — إعلان The Housekeeper ضمن Special Gala](https://www.berlinale.de/en/press/press-releases/detail_279369.html)
+
+> **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
