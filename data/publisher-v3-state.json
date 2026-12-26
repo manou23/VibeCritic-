@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-26T14:12:47.074Z",
+  "updatedAt": "2026-12-26T16:16:09.104Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5784,14 +5784,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-11-30T07:16:15.034Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-26T15:29:14.977Z",
+      "updatedAt": "2026-12-26T16:16:09.103Z",
+      "nextAttemptAt": "2026-12-29T16:16:09.103Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Lonely Snow Widow and the Cursed Ring",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=8",
       "resumeStatus": "queued"
     },
     "movie:1101383": {
