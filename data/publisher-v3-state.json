@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-26T16:16:09.104Z",
+  "updatedAt": "2026-12-26T19:18:49.936Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18607,10 +18607,10 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-22T21:29:20.924Z",
-      "updatedAt": "2026-12-22T21:29:23.975Z",
-      "nextAttemptAt": "2026-12-25T21:29:23.975Z",
+      "updatedAt": "2026-12-26T19:16:11.945Z",
+      "nextAttemptAt": "2027-01-01T19:16:11.945Z",
       "evidence": null,
       "sections": [],
       "article": null,
@@ -19104,6 +19104,58 @@
       "article": null,
       "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=22",
       "resumeStatus": "queued"
+    },
+    "movie:1860352": {
+      "key": "movie:1860352",
+      "type": "movie",
+      "id": "1860352",
+      "title": "Jagun Jagun 2 (War of Warriors)",
+      "item": {
+        "type": "movie",
+        "id": "1860352",
+        "name": "Jagun Jagun 2 (War of Warriors)",
+        "date": "2026-12-04",
+        "preview": false,
+        "popularity": 79.9059,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-26T19:16:19.625Z",
+      "updatedAt": "2026-12-26T19:16:20.629Z",
+      "nextAttemptAt": "2026-12-29T19:16:20.629Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4",
+      "resumeStatus": "queued"
+    },
+    "series:229891": {
+      "key": "series:229891",
+      "type": "series",
+      "id": "229891",
+      "title": "Can This Love Be Translated?",
+      "item": {
+        "type": "series",
+        "id": "229891",
+        "name": "Can This Love Be Translated?",
+        "date": "2026-01-16",
+        "preview": false,
+        "popularity": 32.2762,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-26T19:16:21.911Z",
+      "updatedAt": "2026-12-26T19:18:49.936Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter output truncated at token limit (finish_reason=length); initial draft failed local quality validation: Article is too short: 538 words",
+      "resumeStatus": null
     }
   },
   "providers": {},
@@ -19295,8 +19347,8 @@
     },
     "2026-12-26": {
       "articles": 0,
-      "requests": 12,
-      "tokens": 18777
+      "requests": 16,
+      "tokens": 22788
     }
   },
   "history": [],
