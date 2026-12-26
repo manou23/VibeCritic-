@@ -4,7 +4,7 @@ workflow: independent-editorial
 status: draft
 review_mode: preview
 v3_independent: true
-language_mix: [ar, es, hi, en, de, fr]
+language_mix: [ar, es, hi, fr]
 article_count: 10
 publication_status: not_published
 ---
