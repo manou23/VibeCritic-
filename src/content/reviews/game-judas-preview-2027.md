@@ -21,11 +21,11 @@ tags: ["Judas", "Ghost Story Games", "Ken Levine", "Narrative", "2027"]
 genres: ["خيال علمي", "تصويب", "سرد تفاعلي"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
-poster: "https://img.youtube.com/vi/mjnP7ZsvyFI/maxresdefault.jpg"
-backdrop: "https://img.youtube.com/vi/R0MorBzHcgg/maxresdefault.jpg"
+poster: "https://img.youtube.com/vi/R0MorBzHcgg/maxresdefault.jpg"
+backdrop: "https://img.youtube.com/vi/FoLJ4HgWqw4/maxresdefault.jpg"
 mediaVerified: true
-youtubeVideoId: "mjnP7ZsvyFI"
-youtubeVideoTitle: "Judas — Official Trailer | Ghost Story Games"
+youtubeVideoId: "R0MorBzHcgg"
+youtubeVideoTitle: "Judas — Friend or Foe Gameplay Trailer | IGN"
 ---
 > **نوع المادة: قراءة استباقية.** تستند الحقائق إلى عرض PlayStation الرسمي المنشور بعد The Game Awards 2026. لا تتضمن المادة تجربة لعب أو حكماً نهائياً.
 
@@ -51,6 +51,7 @@ youtubeVideoTitle: "Judas — Official Trailer | Ghost Story Games"
 - [PlayStation Blog — Judas ضمن إعلانات 2026](https://www.ghoststorygames.com/)
 - [Ghost Story Games](https://www.ghoststorygames.com/)
 
-### الوسائط
-- [المقطع المرئي: Judas — Official Trailer | Ghost Story Games](https://www.youtube.com/watch?v=mjnP7ZsvyFI)
-- صورة الغلاف والخلفية: مواد رسمية/صحفية مرتبطة بالعمل.
+### الوسائط والمصادر المرئية
+- الفيديو: [ Judas — Friend or Foe Gameplay Trailer | IGN ](https://www.youtube.com/watch?v=R0MorBzHcgg)
+- صورة الغلاف: https://img.youtube.com/vi/R0MorBzHcgg/maxresdefault.jpg
+- صورة الخلفية: https://img.youtube.com/vi/FoLJ4HgWqw4/maxresdefault.jpg
