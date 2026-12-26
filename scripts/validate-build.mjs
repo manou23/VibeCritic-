@@ -219,7 +219,8 @@ for (const file of reviewFiles) {
     if (prematureRating.test(ratingText)) reviewFailures.push(file + ': preview/limited review must not publish a numeric final rating');
   }  // Scores are at most 10; limiting the integer part to two digits avoids matching dates such as 2026/10.
   // Do not mistake 78/100 or 81/100 (Metacritic) for malformed 78/10 or 81/10.
-  for (const match of body.matchAll(/(?<!\d)(\d{1,2}(?:[.,]\d+)?)\s*\/\s*10(?!\d)/g)) {
+  const scoreCheckText = body.replace(/https?:\/\/[^\s)\]>]+/gi, '');
+  for (const match of scoreCheckText.matchAll(/(?<!\d)(\d{1,2}(?:[.,]\d+)?)\s*\/\s*10(?!\d)/g)) {
     const value = Number(match[1].replace(',', '.'));
     if (value <= 0 || value > 10) reviewFailures.push(file + ': invalid body score (' + match[0] + ')');
   }
