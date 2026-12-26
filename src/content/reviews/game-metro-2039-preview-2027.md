@@ -23,7 +23,7 @@ aiGenerated: true
 editorialWorkflow: "manual-assisted"
 poster: "https://img.youtube.com/vi/J4MvUH68_3I/maxresdefault.jpg"
 backdrop: "https://img.youtube.com/vi/MSdghdelbAw/maxresdefault.jpg"
-mediaVerified: "true"
+mediaVerified: true
 youtubeVideoId: "J4MvUH68_3I"
 youtubeVideoTitle: "METRO 2039 — The Game Awards 2026 Trailer | Deep Silver"
 ---
