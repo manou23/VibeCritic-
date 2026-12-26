@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-26T13:17:48.642Z",
+  "updatedAt": "2026-12-26T14:12:47.074Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18270,10 +18270,10 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-21T07:17:39.361Z",
-      "updatedAt": "2026-12-22T21:29:16.541Z",
-      "nextAttemptAt": "2026-12-25T21:29:16.541Z",
+      "updatedAt": "2026-12-26T14:12:45.345Z",
+      "nextAttemptAt": "2027-01-01T14:12:45.345Z",
       "evidence": null,
       "sections": [],
       "article": null,
@@ -19078,6 +19078,32 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:246621": {
+      "key": "series:246621",
+      "type": "series",
+      "id": "246621",
+      "title": "Mehmed: Sultan of Conquests",
+      "item": {
+        "type": "series",
+        "id": "246621",
+        "name": "Mehmed: Sultan of Conquests",
+        "date": "2024-02-27",
+        "preview": false,
+        "popularity": 64.124,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-26T14:12:46.541Z",
+      "updatedAt": "2026-12-26T14:12:47.073Z",
+      "nextAttemptAt": "2026-12-29T14:12:47.073Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=22",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
