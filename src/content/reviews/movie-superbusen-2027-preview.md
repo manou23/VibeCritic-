@@ -24,7 +24,7 @@ poster: "https://rowpictures.de/content/movies/betaberlin_superbusen_still_berli
 backdrop: "https://rowpictures.de/content/photos/drehstart_superbusen_copyright_peter_hartwig-2026-03-14-20-49-49-310000_lq.jpg"
 mediaVerified: true
 youtubeVideoId: "e9XSH1DIRxg"
-youtubeVideoTitle: "عمل سابق للمخرجة Constanze Klaue: Mit der Faust in die Welt schlagen — Official Trailer"
+youtubeVideoTitle: "عمل سابق للمخرجة Constanze Klaue: Mit der Faust in die Welt schlagen — Trailer"
 ---
 > **نوع المادة: قراءة استباقية.** المعلومات المؤكدة مأخوذة من بيان برليناله. لا ندّعي قراءة نسخة الفيلم أو تقييم أداء الممثلين قبل العرض.
 
@@ -52,6 +52,7 @@ youtubeVideoTitle: "عمل سابق للمخرجة Constanze Klaue: Mit der Faus
 > **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
 
 ### الفيديو المرجعي والوسائط
-> المقطع المضمّن هو إعلان رسمي لفيلم سابق للمخرجة Constanze Klaue، وليس إعلاناً لفيلم Superbusen؛ لم يُنشر إعلان خاص بالفيلم الجديد بعد.
-- [الفيديو المضمّن: عمل سابق للمخرجة Constanze Klaue: Mit der Faust in die Welt schlagen — Official Trailer](https://www.youtube.com/watch?v=e9XSH1DIRxg)
-- صورة العمل: مصدر Berlinale/الإنتاج، وصورة مساندة للممثل أو الإنتاج.
+> المقطع المضمّن إعلان لفيلم سابق للمخرجة Constanze Klaue، وليس إعلاناً لفيلم Superbusen. أُدرج كمرجع إلى عملها السينمائي السابق.
+- الفيديو: [عمل سابق للمخرجة Constanze Klaue: Mit der Faust in die Welt schlagen — Trailer](https://www.youtube.com/watch?v=e9XSH1DIRxg)
+- صورة من الفيلم: https://rowpictures.de/content/movies/betaberlin_superbusen_still_berlinalepresse_klein-2026-12-10-10-12-08-560000_lq.jpg
+- صورة إنتاجية مساندة: https://rowpictures.de/content/photos/drehstart_superbusen_copyright_peter_hartwig-2026-03-14-20-49-49-310000_lq.jpg
