@@ -23,7 +23,7 @@ aiGenerated: true
 editorialWorkflow: "manual-assisted"
 poster: "https://imguscdn.gamespress.com/cdn/files/Square-Enix/2026/12/110148-532efb20/KH4_TGA_4K_2.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=a1960242aa47c457b8b881cfe86e0c280c6314a062cbe2216e98f5836e103253&w=1200"
 backdrop: "https://imguscdn.gamespress.com/cdn/files/Square-Enix/2026/12/110148-532efb20/KH4_TGA_4K_3.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=a1960242aa47c457b8b881cfe86e0c280c6314a062cbe2216e98f5836e103253&w=1200"
-mediaVerified: "true"
+mediaVerified: true
 youtubeVideoId: "FBlKkt0Vj3Y"
 youtubeVideoTitle: "KINGDOM HEARTS IV — The Game Awards 2026 Trailer | Square Enix"
 ---
