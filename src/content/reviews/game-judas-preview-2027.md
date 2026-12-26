@@ -23,7 +23,7 @@ aiGenerated: true
 editorialWorkflow: "manual-assisted"
 poster: "https://img.youtube.com/vi/mjnP7ZsvyFI/maxresdefault.jpg"
 backdrop: "https://img.youtube.com/vi/R0MorBzHcgg/maxresdefault.jpg"
-mediaVerified: "true"
+mediaVerified: true
 youtubeVideoId: "mjnP7ZsvyFI"
 youtubeVideoTitle: "Judas — Official Trailer | Ghost Story Games"
 ---
