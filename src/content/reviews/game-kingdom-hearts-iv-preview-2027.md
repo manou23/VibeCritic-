@@ -21,8 +21,8 @@ tags: ["Kingdom Hearts IV", "Square Enix", "Disney", "2027"]
 genres: ["أكشن تقمص أدوار", "مغامرة", "خيال"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
-poster: "https://imguscdn.gamespress.com/cdn/files/Square-Enix/2026/12/110148-532efb20/KH4_TGA_4K_2.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=a1960242aa47c457b8b881cfe86e0c280c6314a062cbe2216e98f5836e103253&w=1200"
-backdrop: "https://imguscdn.gamespress.com/cdn/files/Square-Enix/2026/12/110148-532efb20/KH4_TGA_4K_3.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=a1960242aa47c457b8b881cfe86e0c280c6314a062cbe2216e98f5836e103253&w=1200"
+poster: "https://imgeucdn.gamespress.com/cdn/files/Square-Enix-Europe/2026/12/110712-b2263c6e/KH4_TGA_4K_2.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=ceee93be18ecf19d6299e6842beae13ba84821e052c72072bf2c93e28d83566e&w=600"
+backdrop: "https://imgeucdn.gamespress.com/cdn/files/Square-Enix-Europe/2026/12/110712-b2263c6e/KH4_TGA_4K_3.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=28006ba5ac984a745e336fc3bcebb6b177d325b247ea7c1661d89cb3c2ba27df&w=600"
 mediaVerified: true
 youtubeVideoId: "FBlKkt0Vj3Y"
 youtubeVideoTitle: "KINGDOM HEARTS IV — The Game Awards 2026 Trailer | Square Enix"
@@ -51,6 +51,7 @@ youtubeVideoTitle: "KINGDOM HEARTS IV — The Game Awards 2026 Trailer | Square 
 - [Disney — العرض الرسمي لـ Kingdom Hearts IV في The Game Awards 2026](https://www.youtube.com/watch?v=sOqoTo8o9NQ)
 - [PlayStation Blog — إعلانات The Game Awards 2026](https://press.na.square-enix.com/NEW-WORLDS-INSPIRED-BY-THE-HAUNTED-MANSION-AND-ZOOTOPIA-COMING-TO-KING)
 
-### الوسائط
-- [المقطع المرئي: KINGDOM HEARTS IV — The Game Awards 2026 Trailer | Square Enix](https://www.youtube.com/watch?v=FBlKkt0Vj3Y)
-- صورة الغلاف والخلفية: مواد رسمية/صحفية مرتبطة بالعمل.
+### الوسائط والمصادر المرئية
+- الفيديو: [ KINGDOM HEARTS IV — The Game Awards 2026 Trailer | Square Enix ](https://www.youtube.com/watch?v=FBlKkt0Vj3Y)
+- صورة الغلاف: https://imgeucdn.gamespress.com/cdn/files/Square-Enix-Europe/2026/12/110712-b2263c6e/KH4_TGA_4K_2.jpg
+- صورة الخلفية: https://imgeucdn.gamespress.com/cdn/files/Square-Enix-Europe/2026/12/110712-b2263c6e/KH4_TGA_4K_3.jpg
