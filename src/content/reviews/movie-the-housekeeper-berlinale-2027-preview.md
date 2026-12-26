@@ -52,6 +52,7 @@ youtubeVideoTitle: "عمل سابق للمخرج Richard Eyre: The Children Act 
 > **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
 
 ### الفيديو المرجعي والوسائط
-> المقطع المضمّن هو إعلان رسمي لفيلم سابق للمخرج Richard Eyre، وليس إعلاناً لفيلم The Housekeeper؛ لم يُنشر إعلان خاص بالفيلم الجديد بعد.
-- [الفيديو المضمّن: عمل سابق للمخرج Richard Eyre: The Children Act — Official Trailer | A24](https://www.youtube.com/watch?v=0J-_v38DBgU)
-- صورة العمل: مصدر Berlinale/الإنتاج، وصورة مساندة للممثل أو الإنتاج.
+> المقطع المضمّن إعلان رسمي لفيلم سابق للمخرج Richard Eyre، وليس إعلاناً لفيلم The Housekeeper. أُدرج كمرجع إلى أسلوبه السابق.
+- الفيديو: [عمل سابق للمخرج Richard Eyre: The Children Act — Official Trailer | A24](https://www.youtube.com/watch?v=0J-_v38DBgU)
+- صورة مساندة لـ Caitríona Balfe: https://fr.web.img5.acsta.net/c_162_216/pictures/16/05/12/17/05/286362.jpg
+- صورة الفيلم من Berlinale: https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715880_1_RWD_1380.jpg
