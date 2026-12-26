@@ -20,9 +20,11 @@ tags: ["The Housekeeper", "Richard Eyre", "Daphne du Maurier", "Berlinale 2027"]
 genres: ["دراما", "إثارة نفسية"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
-poster: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715880_1_RWD_1380.jpg"
+poster: "https://fr.web.img5.acsta.net/c_162_216/pictures/16/05/12/17/05/286362.jpg"
 backdrop: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715880_1_RWD_1380.jpg"
 mediaVerified: true
+youtubeVideoId: "0J-_v38DBgU"
+youtubeVideoTitle: "عمل سابق للمخرج Richard Eyre: The Children Act — Official Trailer | A24"
 ---
 > **نوع المادة: قراءة استباقية.** المعلومات المؤكدة مأخوذة من بيان مهرجان برلين السينمائي بتاريخ 10 ديسمبر 2026. لا توجد مراجعات نقدية مستقلة منشورة يمكن الاستناد إليها قبل العرض العالمي.
 
@@ -48,3 +50,8 @@ mediaVerified: true
 - [Berlinale — إعلان The Housekeeper ضمن Special Gala](https://www.berlinale.de/en/press/press-releases/detail_279369.html)
 
 > **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
+
+### الفيديو المرجعي والوسائط
+> المقطع المضمّن هو إعلان رسمي لفيلم سابق للمخرج Richard Eyre، وليس إعلاناً لفيلم The Housekeeper؛ لم يُنشر إعلان خاص بالفيلم الجديد بعد.
+- [الفيديو المضمّن: عمل سابق للمخرج Richard Eyre: The Children Act — Official Trailer | A24](https://www.youtube.com/watch?v=0J-_v38DBgU)
+- صورة العمل: مصدر Berlinale/الإنتاج، وصورة مساندة للممثل أو الإنتاج.
