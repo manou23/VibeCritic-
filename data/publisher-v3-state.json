@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-25T21:22:42.158Z",
+  "updatedAt": "2026-12-26T07:18:48.270Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4305,17 +4305,17 @@
         "popularity": 40.2343,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-27T13:34:43.884Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-25T21:29:14.977Z",
+      "updatedAt": "2026-12-26T07:18:48.269Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Ranma1/2",
-      "resumeStatus": "queued"
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article is too short: 390 words",
+      "resumeStatus": null
     },
     "series:222766": {
       "key": "series:222766",
@@ -18895,6 +18895,11 @@
       "articles": 0,
       "requests": 14,
       "tokens": 33583
+    },
+    "2026-12-26": {
+      "articles": 0,
+      "requests": 4,
+      "tokens": 3123
     }
   },
   "history": [],
