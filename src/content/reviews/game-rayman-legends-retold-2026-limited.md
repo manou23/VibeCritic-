@@ -89,9 +89,9 @@ genres: ["منصات", "مغامرات", "إيقاع", "تعاون محلي"]
 - [Ubisoft — الصفحة الرسمية للعبة](https://www.ubisoft.com/en-us/games/rayman-legends-retold): تاريخ الإصدار والمنصات والمحتوى المعلن.
 - [Ubisoft News — تفاصيل العالم والشخصيات والأنظمة الجديدة](https://news.ubisoft.com/en-us/article/3RmsDetFGZvW8JeVgsZ5aM/rayman-legends-retold-out-now-a-mysterious-new-villain-thrilling-dragon-rides-and-blending-the-new-with-the-familiar): تصريحات المنتج ومدير الإنتاج عن الإضافات والتصميم.
 - [Ubisoft — بيان الإطلاق ومواد الصور](https://staticctf.ubisoft.com/8aefmxkxpxwl/60rCIcQq5LIfTdGK11EL1H/4bc748c4e563640be2004619478aef1d/RLR_PR_LAUNCH_031226_EN.pdf): معلومات الإصدار والمواد الصحفية الرسمية.
-- [Nintendo Life — مراجعة Switch 2](https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold): تقييم 9/10 وملاحظات الوضوح.
+- [Nintendo Life — مراجعة Switch 2](https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold): مراجعة إيجابية وملاحظات الوضوح.
 - [GamesRadar — المراجعة](https://www.gamesradar.com/games/rayman/rayman-legends-retold-review/): تقييم 4/5 وتحليل قراءة الحركة.
-- [Game Informer — المراجعة](https://gameinformer.com/review/rayman-legends-retold/unjustified-retelling): تقييم 7/10 وتحفظات على إعادة الصنع.
+- [Game Informer — المراجعة](https://gameinformer.com/review/rayman-legends-retold/unjustified-retelling): مراجعة أكثر تحفظاً على إعادة الصنع.
 - [TechRadar — المراجعة](https://www.techradar.com/gaming/rayman-legends-retold-review): تحليل المنصات والمراحل الجديدة والتصميم.
 - [Ubisoft — إعلان الإطلاق الرسمي](https://www.youtube.com/watch?v=4HrNhYPOxAY): فيديو رسمي من قناة Ubisoft الموثقة.
 
