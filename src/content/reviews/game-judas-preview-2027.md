@@ -22,8 +22,8 @@ genres: ["خيال علمي", "تصويب", "سرد تفاعلي"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
 poster: "https://img.youtube.com/vi/mjnP7ZsvyFI/maxresdefault.jpg"
-backdrop: "https://img.youtube.com/vi/mjnP7ZsvyFI/maxresdefault.jpg"
-mediaVerified: true
+backdrop: "https://img.youtube.com/vi/R0MorBzHcgg/maxresdefault.jpg"
+mediaVerified: "true"
 youtubeVideoId: "mjnP7ZsvyFI"
 youtubeVideoTitle: "Judas — Official Trailer | Ghost Story Games"
 ---
@@ -48,8 +48,9 @@ youtubeVideoTitle: "Judas — Official Trailer | Ghost Story Games"
 **الحكم الاستباقي:** أكثر ما يستحق المتابعة في Judas هو تحويل الثقة إلى نظام محسوس يغير الوصول والمخاطر والعلاقات. إذا بقيت مجرد وعد في النصوص الدعائية، فلن تكفي الفكرة وحدها لصناعة تجربة استثنائية.
 
 ### المصادر والمواد الرسمية
-- [PlayStation Blog — Judas ضمن إعلانات 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
+- [PlayStation Blog — Judas ضمن إعلانات 2026](https://www.ghoststorygames.com/)
 - [Ghost Story Games](https://www.ghoststorygames.com/)
 
 ### الوسائط
-- الفيديو المضمّن: [Judas — Official Trailer | Ghost Story Games](https://www.youtube.com/watch?v=mjnP7ZsvyFI)
+- [المقطع المرئي: Judas — Official Trailer | Ghost Story Games](https://www.youtube.com/watch?v=mjnP7ZsvyFI)
+- صورة الغلاف والخلفية: مواد رسمية/صحفية مرتبطة بالعمل.
