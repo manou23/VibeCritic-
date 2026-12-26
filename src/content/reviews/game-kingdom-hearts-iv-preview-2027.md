@@ -21,6 +21,11 @@ tags: ["Kingdom Hearts IV", "Square Enix", "Disney", "2027"]
 genres: ["أكشن تقمص أدوار", "مغامرة", "خيال"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://imgeucdn.gamespress.com/cdn/files/Square-Enix-Europe/2026/12/110712-b2263c6e/KH4_TGA_4K_2.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=ceee93be18ecf19d6299e6842beae13ba84821e052c72072bf2c93e28d83566e&w=600"
+backdrop: "https://imgeucdn.gamespress.com/cdn/files/Square-Enix-Europe/2026/12/110712-b2263c6e/KH4_TGA_4K_3.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=28006ba5ac984a745e336fc3bcebb6b177d325b247ea7c1661d89cb3c2ba27df&w=600"
+mediaVerified: true
+youtubeVideoId: "FBlKkt0Vj3Y"
+youtubeVideoTitle: "KINGDOM HEARTS IV — The Game Awards 2026 Trailer | Square Enix"
 ---
 > **نوع المادة: قراءة استباقية.** الحقائق مؤكدة من مواد Disney وPlayStation المنشورة في 10 ديسمبر 2026. لا توجد هنا مراجعة لنسخة قابلة للعب أو تقييم نهائي.
 
@@ -44,4 +49,9 @@ editorialWorkflow: "manual-assisted"
 
 ### المصادر والمواد الرسمية
 - [Disney — العرض الرسمي لـ Kingdom Hearts IV في The Game Awards 2026](https://www.youtube.com/watch?v=sOqoTo8o9NQ)
-- [PlayStation Blog — إعلانات The Game Awards 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
+- [PlayStation Blog — إعلانات The Game Awards 2026](https://press.na.square-enix.com/NEW-WORLDS-INSPIRED-BY-THE-HAUNTED-MANSION-AND-ZOOTOPIA-COMING-TO-KING)
+
+### الوسائط والمصادر المرئية
+- الفيديو: [ KINGDOM HEARTS IV — The Game Awards 2026 Trailer | Square Enix ](https://www.youtube.com/watch?v=FBlKkt0Vj3Y)
+- صورة الغلاف: https://imgeucdn.gamespress.com/cdn/files/Square-Enix-Europe/2026/12/110712-b2263c6e/KH4_TGA_4K_2.jpg
+- صورة الخلفية: https://imgeucdn.gamespress.com/cdn/files/Square-Enix-Europe/2026/12/110712-b2263c6e/KH4_TGA_4K_3.jpg

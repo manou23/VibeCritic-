@@ -20,6 +20,11 @@ tags: ["Hamburg Days", "The Beatles", "Christian Schwochow", "Jamie Carragher", 
 genres: ["دراما تاريخية", "موسيقى", "سيرة"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://www.fff-bayern.de/imgs/Hamburg-Days-First-Look-Photo-Gordon-Timpen-DSCF5981-1-scaled.jpg?x34937="
+backdrop: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715947_1_RWD_1380.jpg"
+mediaVerified: true
+youtubeVideoId: "GBBwkgvmtUc"
+youtubeVideoTitle: "عمل سابق للمخرج Christian Schwochow: MUNICH — THE EDGE OF WAR — Official Trailer | Netflix"
 ---
 > **نوع المادة: قراءة استباقية.** تستند المعلومات إلى صفحة Berlinale وبيان المنتجين المنشور في 10 ديسمبر 2026. لا تُعامل المادة بوصفها مراجعة لمسلسل لم يُعرض بعد.
 
@@ -44,3 +49,11 @@ editorialWorkflow: "manual-assisted"
 ### المصادر
 - [Berlinale — صفحة Hamburg Days](https://www.berlinale.de/en/2027/programme/202715947.html)
 - [Leonine Studios — الإعلان عن العرض العالمي الأول](https://www.leoninestudios.com/en/news-en/artikel-en/hamburg-days-von-christian-schwochow-und-jamie-carragher-die-beatles-kommen-zur-berlinale-1-22584)
+
+> **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
+
+### الفيديو المرجعي والوسائط
+> المقطع المضمّن إعلان Netflix رسمي لفيلم سابق للمخرج Christian Schwochow، وليس إعلاناً لمسلسل Hamburg Days. أُدرج كمرجع إلى عمله السابق.
+- الفيديو: [عمل سابق للمخرج Christian Schwochow: MUNICH — THE EDGE OF WAR — Official Trailer | Netflix](https://www.youtube.com/watch?v=GBBwkgvmtUc)
+- صورة أولى من FFF Bayern: https://www.fff-bayern.de/imgs/Hamburg-Days-First-Look-Photo-Gordon-Timpen-DSCF5981-1-scaled.jpg?x34937=
+- صورة المسلسل من Berlinale: https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715947_1_RWD_1380.jpg

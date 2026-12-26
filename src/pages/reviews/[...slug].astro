@@ -126,7 +126,7 @@ const reviewStructuredData = {
         <p>{d.hook || d.headline}</p>
       </section>
       {(youtubeVideoId || externalVideoUrl) && <section class="article-video" aria-labelledby="article-video-title">
-        <div class="article-video-heading"><p class="eyebrow">{youtubeVideoId ? 'من YouTube الرسمي' : 'مقطع من بيانات RAWG'}</p><h2 id="article-video-title">شاهد المقطع</h2></div>
+        <div class="article-video-heading"><p class="eyebrow">{youtubeVideoId ? 'فيديو مرتبط بالمادة' : 'مقطع من بيانات RAWG'}</p><h2 id="article-video-title">{youtubeVideoTitle}</h2></div>
         <div class="article-video-frame">
           {youtubeVideoId ? <div data-youtube-facade data-video-id={youtubeVideoId} data-video-title={youtubeVideoTitle}>
             <button class="youtube-facade-button" type="button" aria-label="تشغيل المقطع">

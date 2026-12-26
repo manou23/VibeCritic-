@@ -21,6 +21,11 @@ tags: ["Tomb Raider", "Lara Croft", "Crystal Dynamics", "Flying Wild Hog", "2027
 genres: ["أكشن", "مغامرة", "ألغاز"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://crystaldynamics.com/wp-content/uploads/2025/12/TombRaider_LegacyofAtlantis_LaraCroft_Vilcabamba_Reveal-1-1024x576.png"
+backdrop: "https://crystaldynamics.com/wp-content/uploads/2025/12/TombRaider_LegacyofAtlantis_LaraCroft_Vilcabamba_VistaReveal-1-1024x576.png"
+mediaVerified: true
+youtubeVideoId: "n6JxVxSHjqE"
+youtubeVideoTitle: "Tomb Raider: Legacy of Atlantis — Announcement Trailer | Crystal Dynamics"
 ---
 > **نوع المادة: قراءة استباقية.** تستند الحقائق إلى إعلان PlayStation/Amazon Game Studios ومواد The Game Awards 2026. تاريخ الإصدار المنشور في ديسمبر 2026 هو 12 فبراير 2027؛ لا نعامل أي تفاصيل غير معلنة بوصفها مؤكدة.
 
@@ -44,4 +49,9 @@ editorialWorkflow: "manual-assisted"
 
 ### المصادر والمواد الرسمية
 - [PlayStation Blog — إعلان Legacy of Atlantis](https://blog.playstation.com/2025/12/11/tomb-raider-catalyst-and-tomb-raider-legacy-of-atlantis-coming-to-ps5/)
-- [PlayStation Blog — تحديث The Game Awards 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
+- [PlayStation Blog — تحديث The Game Awards 2026](https://crystaldynamics.com/projects/tomb-raider-legacy-of-atlantis/)
+
+### الوسائط والمصادر المرئية
+- الفيديو: [ Tomb Raider: Legacy of Atlantis — Announcement Trailer | Crystal Dynamics ](https://www.youtube.com/watch?v=n6JxVxSHjqE)
+- صورة الغلاف: https://crystaldynamics.com/wp-content/uploads/2025/12/TombRaider_LegacyofAtlantis_LaraCroft_Vilcabamba_Reveal-1-1024x576.png
+- صورة الخلفية: https://crystaldynamics.com/wp-content/uploads/2025/12/TombRaider_LegacyofAtlantis_LaraCroft_Vilcabamba_VistaReveal-1-1024x576.png

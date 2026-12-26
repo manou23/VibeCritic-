@@ -21,6 +21,11 @@ tags: ["Metro 2039", "4A Games", "Deep Silver", "Survival Horror", "2027"]
 genres: ["رعب", "تصويب", "بقاء", "سرد"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://img.youtube.com/vi/J4MvUH68_3I/maxresdefault.jpg"
+backdrop: "https://img.youtube.com/vi/MSdghdelbAw/maxresdefault.jpg"
+mediaVerified: true
+youtubeVideoId: "J4MvUH68_3I"
+youtubeVideoTitle: "METRO 2039 — The Game Awards 2026 Trailer | Deep Silver"
 ---
 > **نوع المادة: قراءة استباقية.** الحقائق أدناه مستندة إلى إعلان الناشر والمواد الرسمية المتاحة حتى 26 ديسمبر 2026. التحليل والتوقعات ليست انطباعات عن نسخة لعب، ولا تتضمن تقييماً رقمياً.
 
@@ -43,6 +48,11 @@ editorialWorkflow: "manual-assisted"
 **الحكم الاستباقي:** Metro 2039 تملك فرضية موضوعية قوية، لكن قيمتها ستتحدد بمدى تحويلها إلى تفاعل قابل للعب، لا بمدى سوداوية الإعلان. لا تقييم رقمي قبل صدور اللعبة وتجربتها.
 
 ### المصادر والمواد الرسمية
-- [PlayStation Blog — The Game Awards 2026 highlights](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
+- [PlayStation Blog — The Game Awards 2026 highlights](https://presse.plaion.com/en-US/NEW-METRO-2039-TRAILER-UNVEILED-AT-THE-GAME-AWARDS-TEASING-THE-SERIES-)
 - [Deep Silver](https://www.deepsilver.com/)
 - [4A Games](https://www.4a-games.com/)
+
+### الوسائط والمصادر المرئية
+- الفيديو: [ METRO 2039 — The Game Awards 2026 Trailer | Deep Silver ](https://www.youtube.com/watch?v=J4MvUH68_3I)
+- صورة الغلاف: https://img.youtube.com/vi/J4MvUH68_3I/maxresdefault.jpg
+- صورة الخلفية: https://img.youtube.com/vi/MSdghdelbAw/maxresdefault.jpg

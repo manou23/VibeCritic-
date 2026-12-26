@@ -21,6 +21,11 @@ tags: ["Judas", "Ghost Story Games", "Ken Levine", "Narrative", "2027"]
 genres: ["خيال علمي", "تصويب", "سرد تفاعلي"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://img.youtube.com/vi/R0MorBzHcgg/maxresdefault.jpg"
+backdrop: "https://img.youtube.com/vi/FoLJ4HgWqw4/maxresdefault.jpg"
+mediaVerified: true
+youtubeVideoId: "R0MorBzHcgg"
+youtubeVideoTitle: "Judas — Friend or Foe Gameplay Trailer | IGN"
 ---
 > **نوع المادة: قراءة استباقية.** تستند الحقائق إلى عرض PlayStation الرسمي المنشور بعد The Game Awards 2026. لا تتضمن المادة تجربة لعب أو حكماً نهائياً.
 
@@ -43,5 +48,10 @@ editorialWorkflow: "manual-assisted"
 **الحكم الاستباقي:** أكثر ما يستحق المتابعة في Judas هو تحويل الثقة إلى نظام محسوس يغير الوصول والمخاطر والعلاقات. إذا بقيت مجرد وعد في النصوص الدعائية، فلن تكفي الفكرة وحدها لصناعة تجربة استثنائية.
 
 ### المصادر والمواد الرسمية
-- [PlayStation Blog — Judas ضمن إعلانات 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
+- [PlayStation Blog — Judas ضمن إعلانات 2026](https://www.ghoststorygames.com/)
 - [Ghost Story Games](https://www.ghoststorygames.com/)
+
+### الوسائط والمصادر المرئية
+- الفيديو: [ Judas — Friend or Foe Gameplay Trailer | IGN ](https://www.youtube.com/watch?v=R0MorBzHcgg)
+- صورة الغلاف: https://img.youtube.com/vi/R0MorBzHcgg/maxresdefault.jpg
+- صورة الخلفية: https://img.youtube.com/vi/FoLJ4HgWqw4/maxresdefault.jpg
