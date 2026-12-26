@@ -20,6 +20,9 @@ tags: ["Superbusen", "Konstanze Klaue", "Paula Irmschler", "German Cinema", "Ber
 genres: ["دراما", "Coming of Age"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://www.berlinale.de/media/filmstills/2027/generation-2027/202705034_1_RWD_1380.jpg"
+backdrop: "https://www.berlinale.de/media/filmstills/2027/generation-2027/202705034_1_RWD_1380.jpg"
+mediaVerified: true
 ---
 > **نوع المادة: قراءة استباقية.** المعلومات المؤكدة مأخوذة من بيان برليناله. لا ندّعي قراءة نسخة الفيلم أو تقييم أداء الممثلين قبل العرض.
 
@@ -43,3 +46,5 @@ editorialWorkflow: "manual-assisted"
 
 ### المصادر
 - [Berlinale — إعلان Superbusen ضمن Generation Premieres](https://www.berlinale.de/en/press/press-releases/detail_279369.html)
+
+> **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
