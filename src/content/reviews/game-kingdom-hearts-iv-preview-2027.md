@@ -21,6 +21,11 @@ tags: ["Kingdom Hearts IV", "Square Enix", "Disney", "2027"]
 genres: ["أكشن تقمص أدوار", "مغامرة", "خيال"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://imguscdn.gamespress.com/cdn/files/Square-Enix/2026/12/110148-532efb20/KH4_TGA_4K_2.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=a1960242aa47c457b8b881cfe86e0c280c6314a062cbe2216e98f5836e103253&w=1200"
+backdrop: "https://imguscdn.gamespress.com/cdn/files/Square-Enix/2026/12/110148-532efb20/KH4_TGA_4K_2.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=a1960242aa47c457b8b881cfe86e0c280c6314a062cbe2216e98f5836e103253&w=1200"
+mediaVerified: true
+youtubeVideoId: "FBlKkt0Vj3Y"
+youtubeVideoTitle: "KINGDOM HEARTS IV — The Game Awards 2026 Trailer | Square Enix"
 ---
 > **نوع المادة: قراءة استباقية.** الحقائق مؤكدة من مواد Disney وPlayStation المنشورة في 10 ديسمبر 2026. لا توجد هنا مراجعة لنسخة قابلة للعب أو تقييم نهائي.
 
@@ -45,3 +50,6 @@ editorialWorkflow: "manual-assisted"
 ### المصادر والمواد الرسمية
 - [Disney — العرض الرسمي لـ Kingdom Hearts IV في The Game Awards 2026](https://www.youtube.com/watch?v=sOqoTo8o9NQ)
 - [PlayStation Blog — إعلانات The Game Awards 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
+
+### الوسائط
+- الفيديو المضمّن: [KINGDOM HEARTS IV — The Game Awards 2026 Trailer | Square Enix](https://www.youtube.com/watch?v=FBlKkt0Vj3Y)
