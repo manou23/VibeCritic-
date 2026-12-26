@@ -24,7 +24,7 @@ poster: "https://fr.web.img2.acsta.net/c_162_216/pictures/16/05/23/17/20/351712.
 backdrop: "https://www.berlinale.de/media/filmstills/2027/panorama-2027/202705838_1_RWD_1380.jpg"
 mediaVerified: true
 youtubeVideoId: "E_CgQnqtxRQ"
-youtubeVideoTitle: "عمل سابق للمخرج Yann Gonzalez: KNIFE + HEART — Official Trailer | MUBI"
+youtubeVideoTitle: "عمل سابق للمخرج Yann Gonzalez: KNIFE + HEART — Official UK Trailer | MUBI"
 ---
 > **نوع المادة: قراءة استباقية.** الحقائق مستندة إلى بيان Berlinale الرسمي الصادر في 10 ديسمبر 2026. لم يُعرض الفيلم بعد، ولا توجد مراجعات مستقلة يمكن نسبتها إلى نقاد.
 
@@ -52,6 +52,7 @@ youtubeVideoTitle: "عمل سابق للمخرج Yann Gonzalez: KNIFE + HEART �
 > **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
 
 ### الفيديو المرجعي والوسائط
-> المقطع المضمّن هو إعلان رسمي لفيلم سابق للمخرج Yann Gonzalez وبطولة Vanessa Paradis، وليس إعلاناً لفيلم J’oublierai ton nom؛ إذ لم يُنشر إعلان خاص بالفيلم الجديد بعد.
-- [الفيديو المضمّن: عمل سابق للمخرج Yann Gonzalez: KNIFE + HEART — Official Trailer | MUBI](https://www.youtube.com/watch?v=E_CgQnqtxRQ)
-- صورة العمل: مصدر Berlinale/الإنتاج، وصورة مساندة للممثل أو الإنتاج.
+> المقطع المضمّن إعلان رسمي لفيلم سابق للمخرج Yann Gonzalez وبطولة Vanessa Paradis، وليس إعلاناً لفيلم J’oublierai ton nom. أُدرج كمرجع بصري لأسلوب التعاون السابق.
+- الفيديو: [عمل سابق للمخرج Yann Gonzalez: KNIFE + HEART — Official UK Trailer | MUBI](https://www.youtube.com/watch?v=E_CgQnqtxRQ)
+- صورة مساندة لـ Vanessa Paradis: https://fr.web.img2.acsta.net/c_162_216/pictures/16/05/23/17/20/351712.jpg
+- صورة الفيلم من Berlinale: https://www.berlinale.de/media/filmstills/2027/panorama-2027/202705838_1_RWD_1380.jpg
