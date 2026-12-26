@@ -21,6 +21,11 @@ tags: ["Judas", "Ghost Story Games", "Ken Levine", "Narrative", "2027"]
 genres: ["خيال علمي", "تصويب", "سرد تفاعلي"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://img.youtube.com/vi/mjnP7ZsvyFI/maxresdefault.jpg"
+backdrop: "https://img.youtube.com/vi/mjnP7ZsvyFI/maxresdefault.jpg"
+mediaVerified: true
+youtubeVideoId: "mjnP7ZsvyFI"
+youtubeVideoTitle: "Judas — Official Trailer | Ghost Story Games"
 ---
 > **نوع المادة: قراءة استباقية.** تستند الحقائق إلى عرض PlayStation الرسمي المنشور بعد The Game Awards 2026. لا تتضمن المادة تجربة لعب أو حكماً نهائياً.
 
@@ -45,3 +50,6 @@ editorialWorkflow: "manual-assisted"
 ### المصادر والمواد الرسمية
 - [PlayStation Blog — Judas ضمن إعلانات 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
 - [Ghost Story Games](https://www.ghoststorygames.com/)
+
+### الوسائط
+- الفيديو المضمّن: [Judas — Official Trailer | Ghost Story Games](https://www.youtube.com/watch?v=mjnP7ZsvyFI)
