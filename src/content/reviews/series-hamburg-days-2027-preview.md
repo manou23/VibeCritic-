@@ -20,6 +20,9 @@ tags: ["Hamburg Days", "The Beatles", "Christian Schwochow", "Jamie Carragher", 
 genres: ["دراما تاريخية", "موسيقى", "سيرة"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715947_1_RWD_1380.jpg"
+backdrop: "https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715947_1_RWD_1380.jpg"
+mediaVerified: true
 ---
 > **نوع المادة: قراءة استباقية.** تستند المعلومات إلى صفحة Berlinale وبيان المنتجين المنشور في 10 ديسمبر 2026. لا تُعامل المادة بوصفها مراجعة لمسلسل لم يُعرض بعد.
 
@@ -44,3 +47,5 @@ editorialWorkflow: "manual-assisted"
 ### المصادر
 - [Berlinale — صفحة Hamburg Days](https://www.berlinale.de/en/2027/programme/202715947.html)
 - [Leonine Studios — الإعلان عن العرض العالمي الأول](https://www.leoninestudios.com/en/news-en/artikel-en/hamburg-days-von-christian-schwochow-und-jamie-carragher-die-beatles-kommen-zur-berlinale-1-22584)
+
+> **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
