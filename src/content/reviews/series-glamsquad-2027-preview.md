@@ -53,6 +53,7 @@ youtubeVideoTitle: "عمل سابق للمخرجة Rebecca Zlotowski: Other Peop
 > **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
 
 ### الفيديو المرجعي والوسائط
-> المقطع المضمّن هو إعلان رسمي لفيلم سابق للمخرجة Rebecca Zlotowski، وليس إعلاناً لمسلسل Glamsquad؛ لم يُنشر إعلان خاص بالمسلسل الجديد بعد.
-- [الفيديو المضمّن: عمل سابق للمخرجة Rebecca Zlotowski: Other People’s Children — Official Trailer](https://www.youtube.com/watch?v=qT4So01MJL0)
-- صورة العمل: مصدر Berlinale/الإنتاج، وصورة مساندة للممثل أو الإنتاج.
+> المقطع المضمّن إعلان رسمي لفيلم سابق للمخرجة Rebecca Zlotowski، وليس إعلاناً لمسلسل Glamsquad. أُدرج كمرجع إلى أسلوبها السينمائي.
+- الفيديو: [عمل سابق للمخرجة Rebecca Zlotowski: Other People’s Children — Official Trailer](https://www.youtube.com/watch?v=qT4So01MJL0)
+- صورة مساندة من تغطية AlloCiné: https://fr.web.img4.acsta.net/img/78/e0/78e06e2b5f8868387e34f72104403f79.jpg
+- صورة المسلسل من Berlinale: https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715771_1_RWD_1380.jpg
