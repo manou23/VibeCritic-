@@ -53,6 +53,7 @@ youtubeVideoTitle: "عمل سابق للمخرج Christian Schwochow: MUNICH —
 > **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
 
 ### الفيديو المرجعي والوسائط
-> المقطع المضمّن هو إعلان رسمي لفيلم سابق للمخرج Christian Schwochow، وليس إعلاناً لمسلسل Hamburg Days؛ لم يُنشر إعلان خاص بالمسلسل الجديد بعد.
-- [الفيديو المضمّن: عمل سابق للمخرج Christian Schwochow: MUNICH — THE EDGE OF WAR — Official Trailer | Netflix](https://www.youtube.com/watch?v=GBBwkgvmtUc)
-- صورة العمل: مصدر Berlinale/الإنتاج، وصورة مساندة للممثل أو الإنتاج.
+> المقطع المضمّن إعلان Netflix رسمي لفيلم سابق للمخرج Christian Schwochow، وليس إعلاناً لمسلسل Hamburg Days. أُدرج كمرجع إلى عمله السابق.
+- الفيديو: [عمل سابق للمخرج Christian Schwochow: MUNICH — THE EDGE OF WAR — Official Trailer | Netflix](https://www.youtube.com/watch?v=GBBwkgvmtUc)
+- صورة أولى من FFF Bayern: https://www.fff-bayern.de/imgs/Hamburg-Days-First-Look-Photo-Gordon-Timpen-DSCF5981-1-scaled.jpg?x34937=
+- صورة المسلسل من Berlinale: https://www.berlinale.de/media/filmstills/2027/berlinale-special-2027/202715947_1_RWD_1380.jpg
