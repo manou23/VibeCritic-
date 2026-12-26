@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-26T10:18:54.743Z",
+  "updatedAt": "2026-12-26T13:17:48.642Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -4839,15 +4839,386 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-11-28T13:16:07.414Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-26T09:29:14.977Z",
-      "evidence": null,
+      "updatedAt": "2026-12-26T13:17:48.641Z",
+      "nextAttemptAt": "2026-12-26T14:17:48.641Z",
+      "evidence": {
+        "title": "The Gentlemen",
+        "type": "series",
+        "collectedAt": "2026-12-26T13:16:06.804Z",
+        "sourceId": "series:236235",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/236235",
+        "overview": "When aristocratic Eddie inherits the family estate, he discovers that it's home to an enormous weed empire — and its proprietors aren't going anywhere.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/236235",
+            "extract": "When aristocratic Eddie inherits the family estate, he discovers that it's home to an enormous weed empire — and its proprietors aren't going anywhere.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Official website — www.netflix.com",
+            "url": "https://www.netflix.com/title/81437051",
+            "extract": "Aristocratic Eddie transitions from duke to drug baron when he inherits a weed empire — and partners with a criminal dynasty that has its own agenda.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt13210838. External ratings: Internet Movie Database 8.1/10. Awards: Won 1 Primetime Emmy. 4 wins & 30 nominations total. Box office: . Content rating: TV-MA",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/236235",
+            "extract": "Tagline: Ambition can't be tamed.. Budget: not supplied. Revenue: not supplied. Keywords: dark comedy, aristocrat, based on movie, duringcreditsstinger, offbeat, action. Watch providers (DZ): Netflix",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "A.V. Club",
+            "title": "The Gentlemen review: Well, damn, Guy Ritchie's TV show is a really fun time - A.V. Club",
+            "url": "https://www.avclub.com/the-gentlemen-review-tv-show-netflix-guy-ritchie-1851307018",
+            "extract": "If there&rsquo;s one thing Guy Ritchie has zeroed in on&mdash;besides churning out a new project almost every year, that is&mdash;it&rsquo;s helming a fun British caper. From Snatch to The Man From U.N.C.L.E. to Operation Fortune , his films aren&rsquo;t qualitatively equal, but he&rsquo;s weaved a signature style into them all. No matter what, there will be breezy dialogue, multiple heists, suave yet kooky gangsters, and amusing visuals. This well-established format is the driving force of his Netflix drama, The Gentlemen , which premieres March 7 . Yes, it&rsquo;s a spinoff of his Matthew McConaughey-led 2019 movie, and no, you don&rsquo;t need to watch it to enjoy Ritchie&rsquo;s expansion of his film&rsquo;s world. The show stands on its own two feet with a couple of charming, sexy leads, a roster of wild antagonists, surprisingly tender family dynamics, a rapid pace, and jam-packed action. It&rsquo;s no wonder these aspects add up to make one hell of an entertaining viewing experience&mdash;as long as it&rsquo;s not taken too seriously or logically. Netflix&rsquo;s show doesn&rsquo;t have the star power of the original (McConaughey, Charlie Hunnam, Jeremy Strong, Colin Farrell, Michelle Dockery, Hugh Grant, etc.), but that&rsquo;s okay. Emmy nominee Theo James ( The White Lotus ) is a solid anchor here. What starts as an impassive performance from him molds into an endearing, cocky, charismatic turn, which is just what the script demands. He plays a soldier-turned-Duke named Eddie Halstead, who inherits his father&rsquo;s title and land only to discover the vast property secretly inhabits a cannabis empire on the order of Bobby Glass (Ray Winstone). His dead dad was happy to sneak in a $5-million-per-year paycheck for his silence. Eddie? Not so much. This aristocrat doesn&rsquo;t want to turn into a weed businessman. Instead, he aims to get rid of the deal altogether for the safety of his mother and two siblings. It&rsquo;s impossible to achieve this without turning to a life of crime, however, because first, he has to fight off unexpected enemies, seek revenge, commit robberies, and dispose of black money. Eddie ultimately learns to thrive in this notorious environment with the help of Bobby&rsquo;s ridiculously smart daughter, Susie (Kaya Scodelario, sporting the chicest outfits). The Gentlemen slowly, excruciatingly builds their chemistry, which is packed with banter, arguments, testing of loyalties, backstabbing, and occasional flirting…you know, the usual steps to a budding romance. Despite different professional approaches, Eddie and Susie deal with similar problems like having to prove their worth and protecting their dopey brothers. In Eddie&rsquo;s case, his older sibling Freddie (Daniel Ings) was meant to be the Duke, but Freddie&rsquo;s expertise lies in snorting cocaine, acting like an idiot, and causing a ton of problems. A level-headed Eddie has to continually save his ass. For all its absurdities, The Gentlemen devotes just sufficient time to character development and fleshing out these atypical familial bonds. These angles are fine-tuned by the end such that they become as central to the story as the action and plot-twist-heavy drama. Still, it is a Guy Ritchie joint, so expect a smorgasbord of crooks with hilarious names&mdash;Thicc Rick, Chucky, Gospel John, Toni Blair&mdash;who descend into Eddie&rsquo;s lives for various reasons. Guz Khan&rsquo;s Chucky is particularly funny (and it&rsquo;s not just because Khan doles out this writer&rsquo;s favorite Hindi-language curses often). The most crucial one of this bunch is Stanley Johnston, played by the indomitable Giancarlo Esposito. The actor shows up sporadically, but gosh, no one is as gleefully delighted to be a villain who chews up the scenery as him. And while she&rsquo;s no villain, Joely Richardson is effectively comedic as Eddie&rsquo;s mother, Lady Sabrina Halstead, prancing around as she pronounces marijuana with the J. As fun as it is, The Gentlemen requires putting common sense aside. Even for an adept soldier, Eddie adjusts a bit too quickly to his new life of crime. Plus, some of the storytelling turns are either too convenient or too ridiculous. But that&rsquo;s the beauty, people: Not everything needs to be prestige TV or a smart drama to get it right. Sometimes, it can just be pure distraction, and The Gentlemen is as successful a bit of escapism as they come.",
+            "publishedAt": "Wed, 06 Mar 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News — avclub.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Empire",
+            "title": "The Gentlemen (2024) Review - Empire",
+            "url": "https://www.empireonline.com/tv/reviews/the-gentlemen-2024/",
+            "extract": "There is always a safe feeling when watching a Guy Ritchie gangster flick. There’s the ragtag bunch of reliably foolish criminals, each with their own shtick. There’s a prize that can only be acquired via some thoroughly dodgy dealing. There’s some nifty editing. There’s a soundtrack that just won’t quit. This is a filmmaker who hits all the beats and then heads home, happy to not fix what ain’t broke. Of course, the major change with The Gentlemen , small-screen edition — a spin-off of Ritchie’s 2019 film of the same name — is that it’s working within the far larger bandwidth of an eight-part miniseries (episodes range from 40 minutes to just over an hour in length). It’s the filmmaker’s first foray into serialised storytelling, with him directing the show’s first two episodes and co-writing the full season with Matthew Read. And yet even with reams of runtime at his disposal, Ritchie simply remixes his hit singles: more gangsters, more heists, infinitely more dialogue. The show’s willingness to stick to a well-tested formula is at times its undoing. As the protagonist, Theo James’ Eddie is a suitable straight arrow, suave but disgruntled as his day-to-day business becomes increasingly shady. No sooner has he been signed over the family cavernous estate and assumed childminding duties for his drug-addicted, pompous brother than he’s being given the grand tour of a weed empire housed underneath the mansion, a years-long operation overseen by Kaya Scodelario’s crime boss Susie, that’s now fallen under threat. In spite of her playing a supporting role, this is Scodelario’s show. She breezes through Susie’s meaty monologues, full of elaborate business lingo and lightly coated threats, with finesse; a patient presence amid an army of arses. The show’s willingness to stick to a well-tested formula is at times its undoing. The pace lags, Ritchie’s usual speed flagging without the confines of a feature film, and the story is padded out by too much exposition (at times, hand-drawn crib notes scroll across the screen to summarise the deal playing out of screen, a touch as unnecessary as it is distracting). The show is momentarily saved by its slick set-pieces, like a neon-tinged study of the cultivation of weed, or the rapid handling of eye-watering amounts of money soundtracked by a distinctly Liverpudlian rap track. Perhaps a smaller number of episodes could have saved The Gentlemen from verging on disengaging. Instead, it scrapes by on playing Ritchie’s greatest hits.",
+            "publishedAt": "Mon, 04 Mar 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Collider",
+            "title": "'The Gentlemen' Review: Guy Ritchie's Netflix Series Is Even Better Than the Movie - Collider",
+            "url": "https://collider.com/the-gentlemen-review-netflix/",
+            "extract": "A new project by Guy Ritchie has become somewhat of an annual tradition , at least since 2019, as the British filmmaker has released a new film almost every year since. He's most known for his fast-paced style, quick cuts, and specific sense of humor, often bringing his distinct way of storytelling to tentpole films like Sherlock Holmes , Aladdin , The Man From U.N.C.L.E. , and King Arthur: Legend of the Sword , to a myriad of results. Lately, Ritchie has been branching out from his particular directorial style with films like the gritty action crime-thriller Wrath of Man and the military action-drama The Covenant . His next film, The Ministry of Ungentlemanly Warfare , looks to be a mix of his familiar approach with a historical twist. However, before the aforementioned film hits theaters in April, Ritchie has something different up his sleeve in The Gentlemen , a spin-off Netflix series to his hit 2020 movie of the same name . This isn&rsquo;t the first time a Ritchie film has been adapted into a television series . His debut movie Lock, Stock and Two Smoking Barrels was turned into a show in the early aughts, while Snatch was made into a Crackle original in 2017, but without the director&rsquo;s involvement. Meanwhile, The Gentlemen holds the distinction of being Ritchie's first time directing for television. The question is: does his artistic flair translate to the small screen? The Gentlemen movie boasts an all-star cast with the likes of Matthew McConaughey , Hugh Grant , Charlie Hunnam , Colin Farrell , Michelle Dockery , and Henry Golding , each playing vibrant and memorable characters. While one would think that a series with a Netflix budget would allow these characters to return for a guest spot, that isn&rsquo;t the case. Instead of being a direct sequel or retelling of the feature film, Ritchie uses the show to tell a new story that shares a similar setting and themes to the original movie but also follows a completely new set of characters. While that may initially seem disappointing to fans of the movie, they'll be delighted to know that this new series is even better than the original. The Gentlemen begins with Eddie Horniman ( Theo James ) being pulled away from military service when told that his wealthy father is on his deathbed . Upon the patriarch&rsquo;s death, it is largely expected that Eddie&rsquo;s oafish older brother Freddie ( Daniel Ings ) will inherit the family&rsquo;s sprawling estate, but that&rsquo;s not quite what happens. Instead, Eddie is announced to be his father&rsquo;s true heir, and with that, he has to tend to the sketchy finances that his father left behind. The two brothers soon learn that their father earned a large chunk of the family&rsquo;s fortune through a marijuana empire operating underneath the fancy estate. The business is overseen by the sharp and mysterious Susie Glass ( Kaya Scodelario ) while her father, Bobbie ( Ray Winstone ), is serving time in a nearby prison. Against the rest of his family&rsquo;s best interests, Eddie forms an uneasy partnership with Susie , as he slowly becomes more and more corrupted by Britain&rsquo;s criminal underworld. While each of the eight episodes of The Gentlemen runs between 42 minutes to a little over an hour long, you never quite feel the length, and that&rsquo;s primarily because Ritchie&rsquo;s fast-paced way of telling a story is in full effect . It's also part of the reason why the show is even more successful than the movie. The 2020 film features a vast ensemble of characters with multiple storylines running in tandem and often overlapping with one another, and as entertaining as it is, it's sometimes a bit convoluted. That isn&rsquo;t the case with The Gentlemen , which is successfully able to play like the best kinds of British crime series packaged in Ritchie&rsquo;s particular way of filmmaking. While the show isn&rsquo;t without an overarching arc, there's also a serialized nature to the storytelling that works to its benefit. While the first two episodes, which are directed by Ritchie, serve as the basic set-up, the following installments have Eddie and Susie crossing paths with various characters, be they criminals, nomads, or fight promoters. At the same time, while The Gentlemen does have its fair share of mean-spirited violence, it also allows us to become attached to the characters, even if a lot of them are morally corrupt. Ritchie is no stranger to inserting double-crosses and heel-turns in his films, and he does it again in The Gentlemen . The series takes joy in having viewers second-guess who exactly they can trust and who is the story&rsquo;s true hero, if there is even one, especially because almost all of these characters are quite frankly messed up. While James may have risen to fame for his role in the oft-forgotten Divergent movies, he has quickly been able to rebound with juicier roles, much like Robert Pattinson and Kristen Stewart did after Twilight . After a scene-stealing turn in The White Lotus Season 2 earned him his first Emmy nomination, his performance as Eddie Horniman feels like the perfect next step . James can play the most charismatic figure while also having his character come across as a selfish prick in the same scene. Scodelario plays perfectly off of James as Susie , creating such an unpredictable character that you never know where her true intentions lie. She could be a true ally to Eddie and his family as well as a potential love interest, since there are some hints of flirtation, or a villain. While Eddie's brother Freddie can come across as extremely obnoxious and instantly hateable, both Ings and the writers know how to use the character in a way that makes him vital to the story but doesn&rsquo;t have him overstay his welcome. In the meantime, Giancarlo Esposito , Max Beesley , and Winstone excel at playing some of The Gentlemen 's slimiest and most corrupt characters. While they may not have as much screen time as some of the other performers, they make every moment count. However, Vinnie Jones, who plays the estate&rsquo;s loyal gatekeeper, Geoff, is the series&rsquo; biggest standout. Jones, who is typically typecast as a character with a hard edge, successfully plays against type the true heart of the show. Even while the rest of the characters embark on an increasingly dark path, the series can still find warmth in Geoff&rsquo;s surprising arc. While adapting a film into a television show hasn&rsquo;t always worked out before, The Gentlemen is the perfect example of improving an already perfectly good movie by expanding on it to tell a new, and even better, story. The Netflix series has all the things that fans of Ritchie could want but also feels accessible to those who aren&rsquo;t quite familiar with the auteur. It&rsquo;s bloody, foul-mouthed, fast-paced, and it doesn&rsquo;t disappoint. The Gentlemen exemplifies all of Guy Ritchie's greatest strengths paired with a committed cast and compelling story. All eight episodes of The Gentlemen will be available to stream on Netflix in the U.S. starting March 7.",
+            "publishedAt": "Fri, 23 Feb 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Vulture",
+            "title": "‘The Gentlemen’ Review: How Netflix’s Series Fixes the Movie - Vulture",
+            "url": "https://www.vulture.com/article/the-gentlemen-netflix-guy-ritchie-series-review.html",
+            "extract": "The Gentlemen movie is a ghastly low point in Guy Ritchie’s career, a compilation of exhaustingly hammy performances, throwback racism , and the realization that Matthew McConaughey just isn’t the right guy for Ritchie’s world of quick-talking and fast-firing London gangsters. ( The Gentlemen fell smack-dab between Ritchie’s soulless Aladdin remake and tediously self-serious Wrath of Man ; it was not a good stretch.) But The Gentlemen TV series is as frothy, enjoyable, and undemanding as its predecessor was a mess, and that’s because it’s not really a remake. The Gentlemen (TV version), is more like Ritchie paying homage to the era of his career when he was having fun rather than doing whatever films like The Gentlemen ( movie version); Aladdin; and Wrath of Man are doing. Ritchie has done the TV-spinoff thing before. Two years after Lock, Stock and Two Smoking Barrels introduced audiences to his talky, violent, and brash writing and directing style, he adapted his film into the 2000 series Lock, Stock …. Nearly 20 years later, his sophomore film, Snatch , became a same-named streaming series that lasted two seasons on Crackle. (A pre- Servant Rupert Grint and a pre- Bridgerton Phoebe Dynevor were both in that one. A real time capsule!) The Gentlemen , which premieres on Netflix March 7, is similar to those series in that it’s not about its source material’s original characters, but rather the labyrinthine heists and capers in which so many of Ritchie’s bombastic creations find themselves. That approach ends up working like gangbusters in an episodic format, with eight briskly paced installments that each take on a few of Ritchie’s specific quirks, interests, and preferences: boxing and gambling, Traveller communities and no-nonsense brunettes, speed-ramping and Vinnie Jones. The Gentlemen even pulls off making some of Ritchie’s most annoying predilections less so by … spending even more time with them over a full season and letting the ideas wear themselves out? It shouldn’t make sense! But Ritchie sets us firmly in this world with the first two episodes he directs and co-writes before handing the series off to Matthew Read, with whom he co-wrote the story, and veteran TV directors like Nima Nourizadeh and David Caffrey. The cast, led by the frenemy-flirtatious Theo James and Kaya Scodelario, is game. And hey, there’s only a little racism this time around. Let’s review how this surprisingly entertaining and pleasantly forgettable series puts a spin, or doesn’t, on Ritchie’s favorite tropes. As Seen In: Basically every other Ritchie project, excluding the family-friendly Aladdin How does The Gentlemen do it? The Gentlemen is about an aristocratic British family whose patriarch dies and leaves their centuries-old country estate, Halstead Manor, and accompanying duke title to his second son, Eddie Horniman (James), skipping over his eldest, addict and fuckup Freddy (Daniel Ings). The brothers’ oppositional relationship is a recurring Ritchie dynamic, as is their inability to go a single conversation without some amount of mellifluous vulgarity: First episode “Refined Aggression” has an elongated, immature gag in which everyone says “cock” as many times as possible. But once the series’s penis posturing is over, it settles into some running riffs that aren’t nearly as exasperating, like the rhyming staccato rhythm of Freddy and Eddie constantly saying each other’s names. Some of the joy of watching a Ritchie joint is in hearing how these characters tease, neg, and criticize each other, and there’s a fair amount of that in Eddie’s relationship with Scodelario’s Susie Glass. Susie is, like Eddie, the smart child tasked with running their family’s business. While her father Bobby (Ray Winstone) is in prison, she’s leading the Glass crime family, who grows marijuana on aristocrats’ land and gives them a cut of the profits to maintain their crumbling estates. Susie negotiated a deal with Eddie’s father while he was alive to use Halstead Manor farmland, but Eddie wants to get the family out of the drug business, and that tension drives both the season’s long narrative arc and Eddie and Susie’s combative, coy, wordplay-based interplay. They banter about class difference, about the details of the violence they increasingly get into (how many severed fingers is too many?), and about whether they’re ever going to sleep together, arguments that work because of their chemistry. James and Ings are a similarly effective pairing; Freddy might be one of Ritchie’s most irritating characters, but his mania versus Eddie’s coolness makes for good friction. Every episode also includes a line of dialogue about what a “gentleman” does, to really excite that Leo-pointing-at-the-screen demographic. As Seen In: Snatch; The Man From U.N.C.L.E.; Sherlock Holmes; Sherlock Holmes: A Game of Shadows How does The Gentlemen do it? Eddie is responsible, calculated, and deliberate. Freddy is impulsive, immature, and short-sighted. Can you believe that these at-odds personalities complicate the Hornimans’ attempts to extricate themselves from the Glass crime family? Literal and figurative brothers-in-arms willing to do anything to protect each other is a Ritchie thematic mainstay, but The Gentlemen does rely a little too much on the degree to which Freddy is a fuckup whose mistakes Eddie has to fix. The first half of the season sags under the predictability of Eddie’s “that’s what brothers do for each other” vow, which is tested as Freddy makes foolish business decisions and pisses off the wrong people. The series shifts into a more engaging gear when Freddy moves out from Eddie’s shadow and the brothers grapple with what the future of Halstead Manor should be; did you notice that “Freddy” sounds a lot like “Fredo”? Hmm. As Seen In: Sherlock Holmes; Sherlock Holmes: A Game of Shadows; Operation Fortune: Ruse de Guerre; The Gentlemen (movie version); The Man From U.N.C.L.E. How does The Gentlemen do it? Capable brunettes are as essential to Ritchie’s filmography as they are to the Mission: Impossible films , and in The Gentlemen , Scodelario and her Louboutins step into many predecessors’ shoes: Rachel McAdams in Sherlock Holmes , Noomi Rapace in Sherlock Holmes: A Game of Shadows , Aubrey Plaza in Operation Fortune: Ruse de Guerre , Michelle Dockery in The Gentlemen , Alicia Vikander in The Man From U.N.C.L.E. . All these women are hard-edged, resourceful dynamos who won’t be limited by their male protagonists’ expectations and assumptions, and Scodelario’s Susie Glass is cut from the same designer cloth. (The costume design for her character, by Loulou Bontemps and Carly Griffith, is fantastic.) At first, Susie is sketched narrowly, since her primary responsibility is showing Eddie everything he doesn’t know about the drug business. But the series eventually gives her so much to do — butt heads with her father over strategy, problem-solve Eddie and Freddy’s errors, parry with Johnston when he quizzes her about antique watches, protect her brother Jack from his own ego — that she might have the most screen time of any Ritchie-created female character. And Scodelario gives Susie a steely core that works quite well against James’s more upright presentation of Eddie; she often steals scenes out from under him with coquettish-yet-smug line deliveries like, “I can be nice, and I can be not so nice. You’ve only seen me in one setting.” A request for season two: Can they kiss? As Seen In: Again, basically every other Ritchie project except Aladdin How does The Gentlemen do it? If you’re watching a Ritchie project, you’re definitely going to watch someone die, often by murder and sometimes by accident. The Gentlemen has a whole spectrum of fatal intentionality and a bunch of old-timey weapons lying around Halstead Manor and waiting to be used, so, no spoilers, but if you were curious what an antique shotgun could do to a modern drug dealer, you’re in luck! Also present: blood splatter on beautifully luxe clothes, secret killings that end up being meaningful later, some brutal fight scenes that evoke Gangs of London (director Nourizadeh helmed a couple episodes of that series), and a slow-motion dismembering by machete. It sounds like a lot, and the machete attack is quite egregious, but The Gentlemen spaces out the gore so the series’s comedic tone is always primary. And most of the time, the violence is in service of character development, so Ritchie can return to a question that has occupied him for a long time: Why does our culture train killers if we think killing is so bad? That leads us into our next trope-within-a-trope! As Seen In: The Man From U.N.C.L.E.; Sherlock Holmes; Sherlock Holmes: A Game of Shadows; The Covenant; Operation Fortune: Ruse de Guerre How does The Gentlemen do it? Most of the criminals in a Ritchie project want to be criminals; they like the power, the quick cash, and the camaraderie that comes with breaking the law and getting away with it. When The Gentlemen introduces Eddie, he’s a member of a United Nations military convoy at the border between Turkey and Syria; as the second son who was never going to inherit Halstead Manor, Eddie left his family behind to find his own way. It’s easy for The Gentlemen to present Eddie as a good guy when he comes back home and tries to put the family on the straight and narrow by getting out from under the Glasses, but it’s more compelling storytelling that Eddie is, thanks to his military training, really quite good at being a criminal. The skills he learned to protect his country are pretty helpful when it comes to lining his own pockets, and James does well in contradictory modes — as the man who initially insists that he wants to help his family get legitimate, and eventually as the guy comfortably doling out violence to protect his allies and friends. Ritchie’s spy films like Operation Fortune: Ruse de Guerre and The Man From U.N.C.L.E. are certainly more fun than his toll-of-war pict",
+            "publishedAt": "Thu, 07 Mar 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "The Gentlemen Review: Kaya Scodelario Steals The Show In Guy Ritchie's Underwhelming, Stylish Series - ScreenRant",
+            "url": "https://screenrant.com/the-gentlemen-tv-review/",
+            "extract": "Ferdosa (she/her) is a lifelong student of cinema. She dreams of being a film festival programmer and is working towards that goal by consuming many films every week. Cinema is a window into people's lives from various walks of life. It expands the imagination and connects us all. Inspired by the 2019 film, The Gentlemen , the 2024 series of the same name from the minds of Guy Ritchie and Matthew Read, continues to explore the idea of grand English estates sitting on top of a lucrative underworld. While none of the characters or events of the film transfer over, the idea is that these two projects could exist in tandem. Based on the film of the same name, the Gentlemen is a crime drama series created for Netflix by Guy Ritchie. The series follows Eddie Horniman, who inherits his father's estate, only to discover he has inherited a vast cannabis empire - and all of the rivals that come with it. Right off the bat, the series feels more intimate, a back-to-basics approach from Ritchie. The story heavily relies on familial dynamics as a means to explore the criminal underbelly of the English countryside and blends Ritchie&rsquo;s signature stylistic choices, such as exaggerated zooms, slow motion, and rapid cuts. The directors assembled maintain continuity, forgoing any individual choices for a cohesive look and feel. The narrative and archetypes are familiar, making this a Guy Ritchie project through and through. This means the writing leaves much to be desired, but at least The Gentlemen looks good and entertains quite a bit. The story follows Eddie Halstead (Theo James), an honorable second son of an aristocratic family. He is steady, calm, assured, and intelligent, the perfect combination of qualities for the head of a family. His older brother, however, is the opposite. Freddy (Daniel Ings) is loud, obnoxious, spoiled, and a liability. Their sister, Charlotte is, unsurprisingly, practically inconsequential. The core dynamic that propels the story is that of Eddie and his brother. Freddy's choices and the reality that their father was working with a weed kingpin sparks the catalyst for Eddie's many zany and wild adventures as he tries to accomplish one thing: Separate from Susie Glass (Kaya Scodelario), the current leader of the weed operation under his estate, and her kingpin father, Bobby Glass (Ray Winstone). While these are all great tools for creating an exciting and engaging show, Ritchie and Read forget a crucial detail &mdash; character development. As Susie and Eddie trade barbs and become closer, you can see how Scodelario livens up the show, something the writing neglects heavily. James is a great actor. He is also very handsome and sports the quintessential British accent to play a respectable romantic lead in a period drama , a role he has played more than once. In The Gentlemen , James is tasked with looking good and being cool. The show is so stylish that, at times, the cast is victim to the &ldquo;style over substance&rdquo; method, even though there is little substance in the writing. James plays a man who should be a lot more eccentric than the way he is presented. Eddie is a slightly high-strung perfectionist with little care for wealth and power, yet exudes the qualities of a man who would honorably wield both. Evoking a Prince Harry-esque charm, Eddie would eagerly discard his status for everyday life if it didn't require solidly cutting off his egotistical brother, kind-hearted sister, dependable mother, and loyal groundskeeper. Eddie is supposed to be a stable man. However, he is entangled with a massive drug scheme that gets messier and messier, yet he never seems to be fazed or changed. If anything, his resolve for control is the only thing strengthened on paper and through James' performance. Otherwise, it seems like Ritchie forgot his lead character should have some semblance of a personality , even if it isn't as drastically chaotic as Freddy's. By some miracle, the only person to have what can honestly be called a character arc is Scodelario's Susie. Richie&rsquo;s projects are notoriously male-heavy; women are never a priority, even when Ritchie casts renowned actresses. Scodelario has always had the uncanny ability to be excellent no matter the quality of work, yet The Gentlemen is a rare instance of having good material for her. In the beginning, Susie is precisely how Michelle Dockery is presented in the original film, a stoic, quick-witted woman whose power lies in her ability to have a modicum of sense and style in an environment dominated by dim-witted, brutish men. Always composed, rarely emotional, and perpetually sporting bold red lipstick and high heels. Fortunately, Susie carries the latter half of the series as she is forced to play defense. Netflix is hardly trustworthy when it comes to renewing shows, but what the series begins to explore with Susie Glass is compelling enough for a sequel series or a season 2. Unlike James, Scodelario is given the space and room to show the cracks in Susie&rsquo;s facade; her flaws and quirks are displayed as her character grows and changes. She has layers, and she isn&rsquo;t just eye candy or a romantic interest, though Scodelario and James have brilliant chemistry. The push and pull of their unique situation is one of the show's saving graces, as scenes with Scodelario are the few times James looks to be having fun. As Susie and Eddie trade barbs and become closer, you can see how Scodelario livens up the show, something the writing neglects heavily. The Gentlemen is uneven, but when it gets into the power dynamic between Susie and Eddie, their battle for control over each other and the business, the show is genuinely enjoyable. Netflix is hardly trustworthy when it comes to renewing shows, but what the series begins to explore with Susie Glass is compelling enough for a sequel series or a season 2. Everything else is just noise, discombobulating, disjointed, inconsequential fodder for a few giggles. The Gentlemen trudges along with little care for how characters inform engagement, but the stylish show has its merits. Without an exciting lead in James, the situations Eddie finds him in are just a means of displaying Ritchie's signature style and sense of humor, which are hit or miss at best. Audiences who want to cleanse their viewing palettes with an unserious flash of enjoyment will like The Gentlemen . Those who like to see the usual Ritchie fare but in TV form will be slightly underwhelmed as the show doesn't have the same kinetic energy that he is known for in film. And those who want a balance of fun, dynamic characters in consistent and exciting stories will only be slightly satisfied.",
+            "publishedAt": "Mon, 04 Mar 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — STXfilms",
+            "url": "https://www.youtube.com/watch?v=2B0RpUGss2c",
+            "extract": "Verified public, embeddable promotional trailer: The Gentlemen | Official Trailer [HD] |  Own it NOW on Digital HD, Blu-ray & DVD",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 5,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 1471,
+          "candidatesFound": 12,
+          "articlesFetched": 5,
+          "fetchDiagnostics": {
+            "attempted": 12,
+            "httpErrors": 2,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 2,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 7,
+            "resolutionFailed": 3,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": [
+              "avclub.com",
+              "collider.com",
+              "empireonline.com",
+              "vulture.com",
+              "indiewire.com",
+              "hollywoodreporter.com",
+              "screenrant.com"
+            ]
+          },
+          "independentReviewCount": 5,
+          "videoReviewLeads": 0,
+          "videoReviewLeadUrls": [],
+          "distinctReviewPublishers": [
+            "avclub.com",
+            "empireonline.com",
+            "collider.com",
+            "vulture.com",
+            "screenrant.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": null,
+          "encyclopediaUnavailableReason": "No exact, sufficiently detailed English Wikipedia entry; other verified evidence sources remain eligible.",
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
+        "youtubeVideoId": "2B0RpUGss2c",
+        "youtubeVideoTitle": "The Gentlemen | Official Trailer [HD] |  Own it NOW on Digital HD, Blu-ray & DVD",
+        "youtubeChannel": "STXfilms",
+        "homepage": "https://www.netflix.com/title/81437051",
+        "tagline": "Ambition can't be tamed.",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "dark comedy",
+          "aristocrat",
+          "based on movie",
+          "duringcreditsstinger",
+          "offbeat",
+          "action"
+        ],
+        "watchProviders": {
+          "country": "DZ",
+          "link": "https://www.themoviedb.org/tv/236235-the-gentlemen/watch?locale=DZ",
+          "flatrate": [
+            "Netflix"
+          ],
+          "rent": [],
+          "buy": []
+        },
+        "externalIds": {
+          "id": 236235,
+          "imdb_id": "tt13210838",
+          "freebase_mid": null,
+          "freebase_id": null,
+          "tvdb_id": 426845,
+          "tvrage_id": null,
+          "wikidata_id": "Q115860329",
+          "facebook_id": null,
+          "instagram_id": "thegentlemen",
+          "twitter_id": null
+        },
+        "releaseDate": "2024-03-07",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Crime"
+        ],
+        "platforms": [],
+        "cast": [
+          "Theo James",
+          "Kaya Scodelario",
+          "Daniel Ings",
+          "Joely Richardson",
+          "Vinnie Jones",
+          "Giancarlo Esposito",
+          "Benedetta Porcaroli"
+        ],
+        "crew": [],
+        "productionCompanies": [
+          "Moonage Pictures",
+          "Miramax"
+        ],
+        "networks": [
+          "Netflix"
+        ],
+        "runtime": null,
+        "episodeRuntime": [],
+        "seasons": 3,
+        "episodes": 16,
+        "status": "Returning Series",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United Kingdom",
+          "United States"
+        ],
+        "rating": 7.882,
+        "ratingScale": 10,
+        "votes": 1137,
+        "poster": "https://image.tmdb.org/t/p/w780/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "8.1/10"
+          }
+        ],
+        "omdbAwards": "Won 1 Primetime Emmy. 4 wins & 30 nominations total",
+        "omdbBoxOffice": "",
+        "omdbRated": "TV-MA"
+      },
       "sections": [],
-      "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Gentlemen",
-      "resumeStatus": "queued"
+      "article": {
+        "headline": "مراجعة مسلسل The Gentlemen: عودة غاي ريتشي إلى عالم الجريمة البريطانية بأسلوب ممتع وإيقاع سريع",
+        "summary": "يقدم مسلسل The Gentlemen الصادر عبر منصة Netflix عام 2024 امتداداً تلفزيونياً لفيلم المخرج Guy Ritchie الشهير عام 2019. تدور القصة حول النبيل Eddie (Theo James) الذي يرث عقار عائلته ويكتشف أنه يضم إمبراطورية ضخمة لزراعة المخدرات، ما يدخله في صراعات مع عصابات ومؤسسات إجرامية.",
+        "verdict": "يناسب محبي الكوميديا السوداء والجرائم البريطانية السريعة التي تتميز بحوارات لاذعة وإيقاع متسارع، كما سيستمتع به المتابعون الذين يقدّرون أسلوب غاي ريتشي المميز. قد لا يكون الخيار الأمثل لمن يفضّل دراما أكثر جدية أو حبكة معقدة تتطلب منطقاً صارماً، لأن بعض الحلقات تعيد الوصفة الإخراجية نفسها وتظهر ضعفاً طفيفاً في بعض الحبكات الثانوية.",
+        "body": "### الفكرة والسياق الإنتاجي\n\nيعود المخرج البريطاني Guy Ritchie إلى القالب الدرامي التلفزيوني عبر مسلسل The Gentlemen من إنتاج Netflix، وهو عمل مشتق من فيلمه الذي حمل الاسم نفسه عام 2019. وفقاً للبيانات الموثقة من TMDB وNetflix، يبدأ المسلسل عندما يرث البطل Eddie (Theo James) التركة الأريستوقراطية لأسرتها، ليجد نفسه رغماً عنه في قلب إمبراطورية خفية لزراعة وتجارة المخدرات داخل الملكية العائلية.\n\n### بناء القصة والأداء التمثيلي\n\nتشير مراجعة A.V. Club إلى الكيمياء الممتازة بين أبطال العمل Theo James وKaya Scodelario، وتؤكد أن الأداء القوي يضيف طابعاً جذاباً للدراما. كما يسلط Collider الضوء على توسعة عالم الجريمة البريطاني بفضل المساحة الزمنية المتاحة لتطوير الشخصيات والحبكة.\n\n### الجوانب التقنية واختلاف آراء النقاد\n\nتؤكد مجلة Empire أن المسلسل يعتمد على التقطيع السريع (Quick Cuts) والمونتاج المبتكر، إضافةً إلى شريط صوتي ديناميكي يرفع من حيوية المشاهد. ومع ذلك، يشير Empire إلى أن التزام المسلسل بوصفة ريتشي الإخراجية قد يؤدي إلى تكرار النمط على مدار ثماني حلقات، بينما تحذر A.V. Club من ضعف المنطق في بعض الحبكات الثانوية.\n\n### التوصية للجمهور\n\n- **يناسب** محبي الكوميديا السوداء والجرائم البريطانية السريعة، والذين يستمتعون بحوارات سريعة وإيقاع متقلب.\n- **قد لا يناسب** المشاهدين الذين يفضّلون دراما أكثر جدية أو حبكة معقدة تتطلب منطقاً صارماً، لأن بعض الحلقات قد تشعر بالتكرار والتمطيط.\n\n### الخلاصة\n\nالمسلسل يقدم تجربة ترفيهية عالية المستوى بفضل الأداء القوي، الموسيقى الديناميكية، والأسلوب المميز لريتشي، لكنه يواجه بعض القيود في تنوع الوصفة الإخراجية وتماسك بعض الحبكات.",
+        "scores": {
+          "story": 7.8,
+          "visuals": 8.3,
+          "sound": 8.5,
+          "pacing": 8.1
+        },
+        "pros": [
+          "الكيمياء القوية بين Theo James وKaya Scodelario وفقاً لمراجعة A.V. Club",
+          "شريط صوتي ديناميكي وموسيقى تصويرية متميزة حسب تقييم Empire",
+          "توسعة عالم الجريمة البريطاني وإعطاء مساحة لتطوير الشخصيات بحسب Collider"
+        ],
+        "cons": [
+          "تكرار الوصفة الإخراجية لنمط ريتشي على مدار ثماني حلقات كما أشار Empire",
+          "ضعف المنطق في بعض الحبكات الثانوية وفقاً لـ A.V. Club"
+        ],
+        "title": "The Gentlemen",
+        "type": "series",
+        "sourceId": "series:236235",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/tv/236235",
+        "sourceRating": 7.882,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 1137,
+        "sourceRatingCheckedAt": "2026-12-26T13:16:06.804Z",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "8.1/10"
+          }
+        ],
+        "externalAwards": "Won 1 Primetime Emmy. 4 wins & 30 nominations total",
+        "externalBoxOffice": "",
+        "externalContentRating": "TV-MA",
+        "externalRatingsSource": "OMDb",
+        "externalRatingsCheckedAt": "2026-12-26T13:16:06.804Z",
+        "audienceScore": 7.9,
+        "releaseDate": "2024-03-07",
+        "poster": "https://image.tmdb.org/t/p/w780/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Crime"
+        ],
+        "platforms": [],
+        "cast": [
+          "Theo James",
+          "Kaya Scodelario",
+          "Daniel Ings",
+          "Joely Richardson",
+          "Vinnie Jones",
+          "Giancarlo Esposito",
+          "Benedetta Porcaroli"
+        ],
+        "crew": [],
+        "tags": [
+          "Comedy",
+          "Drama",
+          "Crime"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/tv/236235",
+            "extract": "When aristocratic Eddie inherits the family estate, he discovers that it's home to an enormous weed empire — and its proprietors aren't going anywhere.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Official website — www.netflix.com",
+            "url": "https://www.netflix.com/title/81437051",
+            "extract": "Aristocratic Eddie transitions from duke to drug baron when he inherits a weed empire — and partners with a criminal dynasty that has its own agenda.",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt13210838. External ratings: Internet Movie Database 8.1/10. Awards: Won 1 Primetime Emmy. 4 wins & 30 nominations total. Box office: . Content rating: TV-MA",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/tv/236235",
+            "extract": "Tagline: Ambition can't be tamed.. Budget: not supplied. Revenue: not supplied. Keywords: dark comedy, aristocrat, based on movie, duringcreditsstinger, offbeat, action. Watch providers (DZ): Netflix",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "A.V. Club",
+            "title": "The Gentlemen review: Well, damn, Guy Ritchie's TV show is a really fun time - A.V. Club",
+            "url": "https://www.avclub.com/the-gentlemen-review-tv-show-netflix-guy-ritchie-1851307018",
+            "extract": "If there&rsquo;s one thing Guy Ritchie has zeroed in on&mdash;besides churning out a new project almost every year, that is&mdash;it&rsquo;s helming a fun British caper. From Snatch to The Man From U.N.C.L.E. to Operation Fortune , his films aren&rsquo;t qualitatively equal, but he&rsquo;s weaved a signature style into them all. No matter what, there will be breezy dialogue, multiple heists, suave yet kooky gangsters, and amusing visuals. This well-established format is the driving force of his Netflix drama, The Gentlemen , which premieres March 7 . Yes, it&rsquo;s a spinoff of his Matthew McConaughey-led 2019 movie, and no, you don&rsquo;t need to watch it to enjoy Ritchie&rsquo;s expansion of his film&rsquo;s world. The show stands on its own two feet with a couple of charming, sexy leads, a roster of wild antagonists, surprisingly tender family dynamics, a rapid pace, and jam-packed action. It&rsquo;s no wonder these aspects add up to make one hell of an entertaining viewing experience&mdash;as long as it&rsquo;s not taken too seriously or logically. Netflix&rsquo;s show doesn&rsquo;t have the star power of the original (McConaughey, Charlie Hunnam, Jeremy Strong, Colin Farrell, Michelle Dockery, Hugh Grant, etc.), but that&rsquo;s okay. Emmy nominee Theo James ( The White Lotus ) is a solid anchor here. What starts as an impassive performance from him molds into an endearing, cocky, charismatic turn, which is just what the script demands. He plays a soldier-turned-Duke named Eddie Halstead, who inherits his father&rsquo;s title and land only to discover the vast property secretly inhabits a cannabis empire on the order of Bobby Glass (Ray Winstone). His dead dad was happy to sneak in a $5-million-per-year paycheck for his silence. Eddie? Not so much. This aristocrat doesn&rsquo;t want to turn into a weed businessman. Instead, he aims to get rid of the deal altogether for the safety of his mother and two siblings. It&rsquo;s impossible to achieve this without turning to a life of crime, however, because first, he has to fight off unexpected enemies, seek revenge, commit robberies, and dispose of black money. Eddie ultimately learns to thrive in this notorious environment with the help of Bobby&rsquo;s ridiculously smart daughter, Susie (Kaya Scodelario, sporting the chicest outfits). The Gentlemen slowly, excruciatingly builds their chemistry, which is packed with banter, arguments, testing of loyalties, backstabbing, and occasional flirting…you know, the usual steps to a budding romance. Despite different professional approaches, Eddie and Susie deal with similar problems like having to prove their worth and protecting their dopey brothers. In Eddie&rsquo;s case, his older sibling Freddie (Daniel Ings) was meant to be the Duke, but Freddie&rsquo;s expertise lies in snorting cocaine, acting like an idiot, and causing a ton of problems. A level-headed Eddie has to continually save his ass. For all its absurdities, The Gentlemen devotes just sufficient time to character development and fleshing out these atypical familial bonds. These angles are fine-tuned by the end such that they become as central to the story as the action and plot-twist-heavy drama. Still, it is a Guy Ritchie joint, so expect a smorgasbord of crooks with hilarious names&mdash;Thicc Rick, Chucky, Gospel John, Toni Blair&mdash;who descend into Eddie&rsquo;s lives for various reasons. Guz Khan&rsquo;s Chucky is particularly funny (and it&rsquo;s not just because Khan doles out this writer&rsquo;s favorite Hindi-language curses often). The most crucial one of this bunch is Stanley Johnston, played by the indomitable Giancarlo Esposito. The actor shows up sporadically, but gosh, no one is as gleefully delighted to be a villain who chews up the scenery as him. And while she&rsquo;s no villain, Joely Richardson is effectively comedic as Eddie&rsquo;s mother, Lady Sabrina Halstead, prancing around as she pronounces marijuana with the J. As fun as it is, The Gentlemen requires putting common sense aside. Even for an adept soldier, Eddie adjusts a bit too quickly to his new life of crime. Plus, some of the storytelling turns are either too convenient or too ridiculous. But that&rsquo;s the beauty, people: Not everything needs to be prestige TV or a smart drama to get it right. Sometimes, it can just be pure distraction, and The Gentlemen is as successful a bit of escapism as they come.",
+            "publishedAt": "Wed, 06 Mar 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News — avclub.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Empire",
+            "title": "The Gentlemen (2024) Review - Empire",
+            "url": "https://www.empireonline.com/tv/reviews/the-gentlemen-2024/",
+            "extract": "There is always a safe feeling when watching a Guy Ritchie gangster flick. There’s the ragtag bunch of reliably foolish criminals, each with their own shtick. There’s a prize that can only be acquired via some thoroughly dodgy dealing. There’s some nifty editing. There’s a soundtrack that just won’t quit. This is a filmmaker who hits all the beats and then heads home, happy to not fix what ain’t broke. Of course, the major change with The Gentlemen , small-screen edition — a spin-off of Ritchie’s 2019 film of the same name — is that it’s working within the far larger bandwidth of an eight-part miniseries (episodes range from 40 minutes to just over an hour in length). It’s the filmmaker’s first foray into serialised storytelling, with him directing the show’s first two episodes and co-writing the full season with Matthew Read. And yet even with reams of runtime at his disposal, Ritchie simply remixes his hit singles: more gangsters, more heists, infinitely more dialogue. The show’s willingness to stick to a well-tested formula is at times its undoing. As the protagonist, Theo James’ Eddie is a suitable straight arrow, suave but disgruntled as his day-to-day business becomes increasingly shady. No sooner has he been signed over the family cavernous estate and assumed childminding duties for his drug-addicted, pompous brother than he’s being given the grand tour of a weed empire housed underneath the mansion, a years-long operation overseen by Kaya Scodelario’s crime boss Susie, that’s now fallen under threat. In spite of her playing a supporting role, this is Scodelario’s show. She breezes through Susie’s meaty monologues, full of elaborate business lingo and lightly coated threats, with finesse; a patient presence amid an army of arses. The show’s willingness to stick to a well-tested formula is at times its undoing. The pace lags, Ritchie’s usual speed flagging without the confines of a feature film, and the story is padded out by too much exposition (at times, hand-drawn crib notes scroll across the screen to summarise the deal playing out of screen, a touch as unnecessary as it is distracting). The show is momentarily saved by its slick set-pieces, like a neon-tinged study of the cultivation of weed, or the rapid handling of eye-watering amounts of money soundtracked by a distinctly Liverpudlian rap track. Perhaps a smaller number of episodes could have saved The Gentlemen from verging on disengaging. Instead, it scrapes by on playing Ritchie’s greatest hits.",
+            "publishedAt": "Mon, 04 Mar 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Collider",
+            "title": "'The Gentlemen' Review: Guy Ritchie's Netflix Series Is Even Better Than the Movie - Collider",
+            "url": "https://collider.com/the-gentlemen-review-netflix/",
+            "extract": "A new project by Guy Ritchie has become somewhat of an annual tradition , at least since 2019, as the British filmmaker has released a new film almost every year since. He's most known for his fast-paced style, quick cuts, and specific sense of humor, often bringing his distinct way of storytelling to tentpole films like Sherlock Holmes , Aladdin , The Man From U.N.C.L.E. , and King Arthur: Legend of the Sword , to a myriad of results. Lately, Ritchie has been branching out from his particular directorial style with films like the gritty action crime-thriller Wrath of Man and the military action-drama The Covenant . His next film, The Ministry of Ungentlemanly Warfare , looks to be a mix of his familiar approach with a historical twist. However, before the aforementioned film hits theaters in April, Ritchie has something different up his sleeve in The Gentlemen , a spin-off Netflix series to his hit 2020 movie of the same name . This isn&rsquo;t the first time a Ritchie film has been adapted into a television series . His debut movie Lock, Stock and Two Smoking Barrels was turned into a show in the early aughts, while Snatch was made into a Crackle original in 2017, but without the director&rsquo;s involvement. Meanwhile, The Gentlemen holds the distinction of being Ritchie's first time directing for television. The question is: does his artistic flair translate to the small screen? The Gentlemen movie boasts an all-star cast with the likes of Matthew McConaughey , Hugh Grant , Charlie Hunnam , Colin Farrell , Michelle Dockery , and Henry Golding , each playing vibrant and memorable characters. While one would think that a series with a Netflix budget would allow these characters to return for a guest spot, that isn&rsquo;t the case. Instead of being a direct sequel or retelling of the feature film, Ritchie uses the show to tell a new story that shares a similar setting and themes to the original movie but also follows a completely new set of characters. While that may initially seem disappointing to fans of the movie, they'll be delighted to know that this new series is even better than the original. The Gentlemen begins with Eddie Horniman ( Theo James ) being pulled away from military service when told that his wealthy father is on his deathbed . Upon the patriarch&rsquo;s death, it is largely expected that Eddie&rsquo;s oafish older brother Freddie ( Daniel Ings ) will inherit the family&rsquo;s sprawling estate, but that&rsquo;s not quite what happens. Instead, Eddie is announced to be his father&rsquo;s true heir, and with that, he has to tend to the sketchy finances that his father left behind. The two brothers soon learn that their father earned a large chunk of the family&rsquo;s fortune through a marijuana empire operating underneath the fancy estate. The business is overseen by the sharp and mysterious Susie Glass ( Kaya Scodelario ) while her father, Bobbie ( Ray Winstone ), is serving time in a nearby prison. Against the rest of his family&rsquo;s best interests, Eddie forms an uneasy partnership with Susie , as he slowly becomes more and more corrupted by Britain&rsquo;s criminal underworld. While each of the eight episodes of The Gentlemen runs between 42 minutes to a little over an hour long, you never quite feel the length, and that&rsquo;s primarily because Ritchie&rsquo;s fast-paced way of telling a story is in full effect . It's also part of the reason why the show is even more successful than the movie. The 2020 film features a vast ensemble of characters with multiple storylines running in tandem and often overlapping with one another, and as entertaining as it is, it's sometimes a bit convoluted. That isn&rsquo;t the case with The Gentlemen , which is successfully able to play like the best kinds of British crime series packaged in Ritchie&rsquo;s particular way of filmmaking. While the show isn&rsquo;t without an overarching arc, there's also a serialized nature to the storytelling that works to its benefit. While the first two episodes, which are directed by Ritchie, serve as the basic set-up, the following installments have Eddie and Susie crossing paths with various characters, be they criminals, nomads, or fight promoters. At the same time, while The Gentlemen does have its fair share of mean-spirited violence, it also allows us to become attached to the characters, even if a lot of them are morally corrupt. Ritchie is no stranger to inserting double-crosses and heel-turns in his films, and he does it again in The Gentlemen . The series takes joy in having viewers second-guess who exactly they can trust and who is the story&rsquo;s true hero, if there is even one, especially because almost all of these characters are quite frankly messed up. While James may have risen to fame for his role in the oft-forgotten Divergent movies, he has quickly been able to rebound with juicier roles, much like Robert Pattinson and Kristen Stewart did after Twilight . After a scene-stealing turn in The White Lotus Season 2 earned him his first Emmy nomination, his performance as Eddie Horniman feels like the perfect next step . James can play the most charismatic figure while also having his character come across as a selfish prick in the same scene. Scodelario plays perfectly off of James as Susie , creating such an unpredictable character that you never know where her true intentions lie. She could be a true ally to Eddie and his family as well as a potential love interest, since there are some hints of flirtation, or a villain. While Eddie's brother Freddie can come across as extremely obnoxious and instantly hateable, both Ings and the writers know how to use the character in a way that makes him vital to the story but doesn&rsquo;t have him overstay his welcome. In the meantime, Giancarlo Esposito , Max Beesley , and Winstone excel at playing some of The Gentlemen 's slimiest and most corrupt characters. While they may not have as much screen time as some of the other performers, they make every moment count. However, Vinnie Jones, who plays the estate&rsquo;s loyal gatekeeper, Geoff, is the series&rsquo; biggest standout. Jones, who is typically typecast as a character with a hard edge, successfully plays against type the true heart of the show. Even while the rest of the characters embark on an increasingly dark path, the series can still find warmth in Geoff&rsquo;s surprising arc. While adapting a film into a television show hasn&rsquo;t always worked out before, The Gentlemen is the perfect example of improving an already perfectly good movie by expanding on it to tell a new, and even better, story. The Netflix series has all the things that fans of Ritchie could want but also feels accessible to those who aren&rsquo;t quite familiar with the auteur. It&rsquo;s bloody, foul-mouthed, fast-paced, and it doesn&rsquo;t disappoint. The Gentlemen exemplifies all of Guy Ritchie's greatest strengths paired with a committed cast and compelling story. All eight episodes of The Gentlemen will be available to stream on Netflix in the U.S. starting March 7.",
+            "publishedAt": "Fri, 23 Feb 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Vulture",
+            "title": "‘The Gentlemen’ Review: How Netflix’s Series Fixes the Movie - Vulture",
+            "url": "https://www.vulture.com/article/the-gentlemen-netflix-guy-ritchie-series-review.html",
+            "extract": "The Gentlemen movie is a ghastly low point in Guy Ritchie’s career, a compilation of exhaustingly hammy performances, throwback racism , and the realization that Matthew McConaughey just isn’t the right guy for Ritchie’s world of quick-talking and fast-firing London gangsters. ( The Gentlemen fell smack-dab between Ritchie’s soulless Aladdin remake and tediously self-serious Wrath of Man ; it was not a good stretch.) But The Gentlemen TV series is as frothy, enjoyable, and undemanding as its predecessor was a mess, and that’s because it’s not really a remake. The Gentlemen (TV version), is more like Ritchie paying homage to the era of his career when he was having fun rather than doing whatever films like The Gentlemen ( movie version); Aladdin; and Wrath of Man are doing. Ritchie has done the TV-spinoff thing before. Two years after Lock, Stock and Two Smoking Barrels introduced audiences to his talky, violent, and brash writing and directing style, he adapted his film into the 2000 series Lock, Stock …. Nearly 20 years later, his sophomore film, Snatch , became a same-named streaming series that lasted two seasons on Crackle. (A pre- Servant Rupert Grint and a pre- Bridgerton Phoebe Dynevor were both in that one. A real time capsule!) The Gentlemen , which premieres on Netflix March 7, is similar to those series in that it’s not about its source material’s original characters, but rather the labyrinthine heists and capers in which so many of Ritchie’s bombastic creations find themselves. That approach ends up working like gangbusters in an episodic format, with eight briskly paced installments that each take on a few of Ritchie’s specific quirks, interests, and preferences: boxing and gambling, Traveller communities and no-nonsense brunettes, speed-ramping and Vinnie Jones. The Gentlemen even pulls off making some of Ritchie’s most annoying predilections less so by … spending even more time with them over a full season and letting the ideas wear themselves out? It shouldn’t make sense! But Ritchie sets us firmly in this world with the first two episodes he directs and co-writes before handing the series off to Matthew Read, with whom he co-wrote the story, and veteran TV directors like Nima Nourizadeh and David Caffrey. The cast, led by the frenemy-flirtatious Theo James and Kaya Scodelario, is game. And hey, there’s only a little racism this time around. Let’s review how this surprisingly entertaining and pleasantly forgettable series puts a spin, or doesn’t, on Ritchie’s favorite tropes. As Seen In: Basically every other Ritchie project, excluding the family-friendly Aladdin How does The Gentlemen do it? The Gentlemen is about an aristocratic British family whose patriarch dies and leaves their centuries-old country estate, Halstead Manor, and accompanying duke title to his second son, Eddie Horniman (James), skipping over his eldest, addict and fuckup Freddy (Daniel Ings). The brothers’ oppositional relationship is a recurring Ritchie dynamic, as is their inability to go a single conversation without some amount of mellifluous vulgarity: First episode “Refined Aggression” has an elongated, immature gag in which everyone says “cock” as many times as possible. But once the series’s penis posturing is over, it settles into some running riffs that aren’t nearly as exasperating, like the rhyming staccato rhythm of Freddy and Eddie constantly saying each other’s names. Some of the joy of watching a Ritchie joint is in hearing how these characters tease, neg, and criticize each other, and there’s a fair amount of that in Eddie’s relationship with Scodelario’s Susie Glass. Susie is, like Eddie, the smart child tasked with running their family’s business. While her father Bobby (Ray Winstone) is in prison, she’s leading the Glass crime family, who grows marijuana on aristocrats’ land and gives them a cut of the profits to maintain their crumbling estates. Susie negotiated a deal with Eddie’s father while he was alive to use Halstead Manor farmland, but Eddie wants to get the family out of the drug business, and that tension drives both the season’s long narrative arc and Eddie and Susie’s combative, coy, wordplay-based interplay. They banter about class difference, about the details of the violence they increasingly get into (how many severed fingers is too many?), and about whether they’re ever going to sleep together, arguments that work because of their chemistry. James and Ings are a similarly effective pairing; Freddy might be one of Ritchie’s most irritating characters, but his mania versus Eddie’s coolness makes for good friction. Every episode also includes a line of dialogue about what a “gentleman” does, to really excite that Leo-pointing-at-the-screen demographic. As Seen In: Snatch; The Man From U.N.C.L.E.; Sherlock Holmes; Sherlock Holmes: A Game of Shadows How does The Gentlemen do it? Eddie is responsible, calculated, and deliberate. Freddy is impulsive, immature, and short-sighted. Can you believe that these at-odds personalities complicate the Hornimans’ attempts to extricate themselves from the Glass crime family? Literal and figurative brothers-in-arms willing to do anything to protect each other is a Ritchie thematic mainstay, but The Gentlemen does rely a little too much on the degree to which Freddy is a fuckup whose mistakes Eddie has to fix. The first half of the season sags under the predictability of Eddie’s “that’s what brothers do for each other” vow, which is tested as Freddy makes foolish business decisions and pisses off the wrong people. The series shifts into a more engaging gear when Freddy moves out from Eddie’s shadow and the brothers grapple with what the future of Halstead Manor should be; did you notice that “Freddy” sounds a lot like “Fredo”? Hmm. As Seen In: Sherlock Holmes; Sherlock Holmes: A Game of Shadows; Operation Fortune: Ruse de Guerre; The Gentlemen (movie version); The Man From U.N.C.L.E. How does The Gentlemen do it? Capable brunettes are as essential to Ritchie’s filmography as they are to the Mission: Impossible films , and in The Gentlemen , Scodelario and her Louboutins step into many predecessors’ shoes: Rachel McAdams in Sherlock Holmes , Noomi Rapace in Sherlock Holmes: A Game of Shadows , Aubrey Plaza in Operation Fortune: Ruse de Guerre , Michelle Dockery in The Gentlemen , Alicia Vikander in The Man From U.N.C.L.E. . All these women are hard-edged, resourceful dynamos who won’t be limited by their male protagonists’ expectations and assumptions, and Scodelario’s Susie Glass is cut from the same designer cloth. (The costume design for her character, by Loulou Bontemps and Carly Griffith, is fantastic.) At first, Susie is sketched narrowly, since her primary responsibility is showing Eddie everything he doesn’t know about the drug business. But the series eventually gives her so much to do — butt heads with her father over strategy, problem-solve Eddie and Freddy’s errors, parry with Johnston when he quizzes her about antique watches, protect her brother Jack from his own ego — that she might have the most screen time of any Ritchie-created female character. And Scodelario gives Susie a steely core that works quite well against James’s more upright presentation of Eddie; she often steals scenes out from under him with coquettish-yet-smug line deliveries like, “I can be nice, and I can be not so nice. You’ve only seen me in one setting.” A request for season two: Can they kiss? As Seen In: Again, basically every other Ritchie project except Aladdin How does The Gentlemen do it? If you’re watching a Ritchie project, you’re definitely going to watch someone die, often by murder and sometimes by accident. The Gentlemen has a whole spectrum of fatal intentionality and a bunch of old-timey weapons lying around Halstead Manor and waiting to be used, so, no spoilers, but if you were curious what an antique shotgun could do to a modern drug dealer, you’re in luck! Also present: blood splatter on beautifully luxe clothes, secret killings that end up being meaningful later, some brutal fight scenes that evoke Gangs of London (director Nourizadeh helmed a couple episodes of that series), and a slow-motion dismembering by machete. It sounds like a lot, and the machete attack is quite egregious, but The Gentlemen spaces out the gore so the series’s comedic tone is always primary. And most of the time, the violence is in service of character development, so Ritchie can return to a question that has occupied him for a long time: Why does our culture train killers if we think killing is so bad? That leads us into our next trope-within-a-trope! As Seen In: The Man From U.N.C.L.E.; Sherlock Holmes; Sherlock Holmes: A Game of Shadows; The Covenant; Operation Fortune: Ruse de Guerre How does The Gentlemen do it? Most of the criminals in a Ritchie project want to be criminals; they like the power, the quick cash, and the camaraderie that comes with breaking the law and getting away with it. When The Gentlemen introduces Eddie, he’s a member of a United Nations military convoy at the border between Turkey and Syria; as the second son who was never going to inherit Halstead Manor, Eddie left his family behind to find his own way. It’s easy for The Gentlemen to present Eddie as a good guy when he comes back home and tries to put the family on the straight and narrow by getting out from under the Glasses, but it’s more compelling storytelling that Eddie is, thanks to his military training, really quite good at being a criminal. The skills he learned to protect his country are pretty helpful when it comes to lining his own pockets, and James does well in contradictory modes — as the man who initially insists that he wants to help his family get legitimate, and eventually as the guy comfortably doling out violence to protect his allies and friends. Ritchie’s spy films like Operation Fortune: Ruse de Guerre and The Man From U.N.C.L.E. are certainly more fun than his toll-of-war pict",
+            "publishedAt": "Thu, 07 Mar 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "ScreenRant",
+            "title": "The Gentlemen Review: Kaya Scodelario Steals The Show In Guy Ritchie's Underwhelming, Stylish Series - ScreenRant",
+            "url": "https://screenrant.com/the-gentlemen-tv-review/",
+            "extract": "Ferdosa (she/her) is a lifelong student of cinema. She dreams of being a film festival programmer and is working towards that goal by consuming many films every week. Cinema is a window into people's lives from various walks of life. It expands the imagination and connects us all. Inspired by the 2019 film, The Gentlemen , the 2024 series of the same name from the minds of Guy Ritchie and Matthew Read, continues to explore the idea of grand English estates sitting on top of a lucrative underworld. While none of the characters or events of the film transfer over, the idea is that these two projects could exist in tandem. Based on the film of the same name, the Gentlemen is a crime drama series created for Netflix by Guy Ritchie. The series follows Eddie Horniman, who inherits his father's estate, only to discover he has inherited a vast cannabis empire - and all of the rivals that come with it. Right off the bat, the series feels more intimate, a back-to-basics approach from Ritchie. The story heavily relies on familial dynamics as a means to explore the criminal underbelly of the English countryside and blends Ritchie&rsquo;s signature stylistic choices, such as exaggerated zooms, slow motion, and rapid cuts. The directors assembled maintain continuity, forgoing any individual choices for a cohesive look and feel. The narrative and archetypes are familiar, making this a Guy Ritchie project through and through. This means the writing leaves much to be desired, but at least The Gentlemen looks good and entertains quite a bit. The story follows Eddie Halstead (Theo James), an honorable second son of an aristocratic family. He is steady, calm, assured, and intelligent, the perfect combination of qualities for the head of a family. His older brother, however, is the opposite. Freddy (Daniel Ings) is loud, obnoxious, spoiled, and a liability. Their sister, Charlotte is, unsurprisingly, practically inconsequential. The core dynamic that propels the story is that of Eddie and his brother. Freddy's choices and the reality that their father was working with a weed kingpin sparks the catalyst for Eddie's many zany and wild adventures as he tries to accomplish one thing: Separate from Susie Glass (Kaya Scodelario), the current leader of the weed operation under his estate, and her kingpin father, Bobby Glass (Ray Winstone). While these are all great tools for creating an exciting and engaging show, Ritchie and Read forget a crucial detail &mdash; character development. As Susie and Eddie trade barbs and become closer, you can see how Scodelario livens up the show, something the writing neglects heavily. James is a great actor. He is also very handsome and sports the quintessential British accent to play a respectable romantic lead in a period drama , a role he has played more than once. In The Gentlemen , James is tasked with looking good and being cool. The show is so stylish that, at times, the cast is victim to the &ldquo;style over substance&rdquo; method, even though there is little substance in the writing. James plays a man who should be a lot more eccentric than the way he is presented. Eddie is a slightly high-strung perfectionist with little care for wealth and power, yet exudes the qualities of a man who would honorably wield both. Evoking a Prince Harry-esque charm, Eddie would eagerly discard his status for everyday life if it didn't require solidly cutting off his egotistical brother, kind-hearted sister, dependable mother, and loyal groundskeeper. Eddie is supposed to be a stable man. However, he is entangled with a massive drug scheme that gets messier and messier, yet he never seems to be fazed or changed. If anything, his resolve for control is the only thing strengthened on paper and through James' performance. Otherwise, it seems like Ritchie forgot his lead character should have some semblance of a personality , even if it isn't as drastically chaotic as Freddy's. By some miracle, the only person to have what can honestly be called a character arc is Scodelario's Susie. Richie&rsquo;s projects are notoriously male-heavy; women are never a priority, even when Ritchie casts renowned actresses. Scodelario has always had the uncanny ability to be excellent no matter the quality of work, yet The Gentlemen is a rare instance of having good material for her. In the beginning, Susie is precisely how Michelle Dockery is presented in the original film, a stoic, quick-witted woman whose power lies in her ability to have a modicum of sense and style in an environment dominated by dim-witted, brutish men. Always composed, rarely emotional, and perpetually sporting bold red lipstick and high heels. Fortunately, Susie carries the latter half of the series as she is forced to play defense. Netflix is hardly trustworthy when it comes to renewing shows, but what the series begins to explore with Susie Glass is compelling enough for a sequel series or a season 2. Unlike James, Scodelario is given the space and room to show the cracks in Susie&rsquo;s facade; her flaws and quirks are displayed as her character grows and changes. She has layers, and she isn&rsquo;t just eye candy or a romantic interest, though Scodelario and James have brilliant chemistry. The push and pull of their unique situation is one of the show's saving graces, as scenes with Scodelario are the few times James looks to be having fun. As Susie and Eddie trade barbs and become closer, you can see how Scodelario livens up the show, something the writing neglects heavily. The Gentlemen is uneven, but when it gets into the power dynamic between Susie and Eddie, their battle for control over each other and the business, the show is genuinely enjoyable. Netflix is hardly trustworthy when it comes to renewing shows, but what the series begins to explore with Susie Glass is compelling enough for a sequel series or a season 2. Everything else is just noise, discombobulating, disjointed, inconsequential fodder for a few giggles. The Gentlemen trudges along with little care for how characters inform engagement, but the stylish show has its merits. Without an exciting lead in James, the situations Eddie finds him in are just a means of displaying Ritchie's signature style and sense of humor, which are hit or miss at best. Audiences who want to cleanse their viewing palettes with an unserious flash of enjoyment will like The Gentlemen . Those who like to see the usual Ritchie fare but in TV form will be slightly underwhelmed as the show doesn't have the same kinetic energy that he is known for in film. And those who want a balance of fun, dynamic characters in consistent and exciting stories will only be slightly satisfied.",
+            "publishedAt": "Mon, 04 Mar 2024 08:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — STXfilms",
+            "url": "https://www.youtube.com/watch?v=2B0RpUGss2c",
+            "extract": "Verified public, embeddable promotional trailer: The Gentlemen | Official Trailer [HD] |  Own it NOW on Digital HD, Blu-ray & DVD",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "2B0RpUGss2c",
+        "youtubeVideoTitle": "The Gentlemen | Official Trailer [HD] |  Own it NOW on Digital HD, Blu-ray & DVD",
+        "reviewMode": "review",
+        "score": 8.1
+      },
+      "lastError": "Editorial AI review unavailable; publishing deferred: Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini blocked for this run after a quota/rate-limit response | groq: groq provider-reported token capacity insufficient | openrouter: openrouter output truncated at token limit (finish_reason=",
+      "resumeStatus": "ready",
+      "provider": "groq",
+      "tokens": 10755,
+      "editorialReview": {
+        "skipped": true,
+        "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini blocked for this run after a quota/rate-limit response | groq: groq provider-reported token capacity insufficient | openrouter: openrouter output truncated at token limit (finish_reason="
+      }
     },
     "series:273240": {
       "key": "series:273240",
@@ -18898,8 +19269,8 @@
     },
     "2026-12-26": {
       "articles": 0,
-      "requests": 8,
-      "tokens": 8022
+      "requests": 12,
+      "tokens": 18777
     }
   },
   "history": [],
