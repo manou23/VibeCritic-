@@ -88,6 +88,5 @@ genres: ["كوميديا", "عائلي", "رحلة طريق"]
 - [Peacock — صفحة الفيلم الرسمية](https://www.peacocktv.com/watch-online/movies/unbearable-christmas/973a1eb0-9f91-30ef-9162-f3ab01ad1b3e): يؤكد سنة الإنتاج والمدة والتصنيف والطاقم وخدمة العرض.
 - [Peacock — مقطع ترويجي رسمي](https://www.youtube.com/watch?v=oySIJjxvf3w): منشور على القناة الرسمية للخدمة.
 - [Rotten Tomatoes — Unbearable Christmas](https://www.rottentomatoes.com/m/unbearable_christmas): عينة المراجعات النقدية المتاحة وقت إعداد القراءة، بما فيها مراجعة Crooked Marquee.
-- [The Hollywood Reporter — إعلان التوزيع](https://www.hollywoodreporter.com/movies/movie-news/unbearable-christmas-alex-moffat-julia-stiles-peacock-1236412345/): لا نعتمد عليه في تفاصيل لم نتمكن من مطابقتها مع ملف الصحافة الرسمي.
 
 **تنبيه تحريري:** لم يشاهد محرر هذه الصفحة الفيلم كاملاً ضمن هذه المهمة؛ لذلك لا تتضمن الصفحة حكماً نهائياً أو درجة رقمية أو ادعاءً بتجربة مشاهدة. 
