@@ -21,6 +21,11 @@ tags: ["Resident Evil Veronica", "Capcom", "Claire Redfield", "Survival Horror",
 genres: ["رعب البقاء", "أكشن", "مغامرة"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
+poster: "https://img.youtube.com/vi/6sOCTAhI3aM/maxresdefault.jpg"
+backdrop: "https://img.youtube.com/vi/6sOCTAhI3aM/maxresdefault.jpg"
+mediaVerified: true
+youtubeVideoId: "6sOCTAhI3aM"
+youtubeVideoTitle: "Resident Evil Veronica — 2nd Trailer | Resident Evil / Capcom"
 ---
 > **نوع المادة: قراءة استباقية.** الحقائق مبنية على ملخص PlayStation الرسمي لإعلانات The Game Awards 2026. لا تتضمن المادة ادعاءً بتجربة اللعبة أو تأكيد تفاصيل غير منشورة.
 
@@ -45,3 +50,6 @@ editorialWorkflow: "manual-assisted"
 ### المصادر والمواد الرسمية
 - [PlayStation Blog — Resident Evil Veronica ضمن إعلانات 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
 - [Capcom](https://www.capcom.com/)
+
+### الوسائط
+- الفيديو المضمّن: [Resident Evil Veronica — 2nd Trailer | Resident Evil / Capcom](https://www.youtube.com/watch?v=6sOCTAhI3aM)
