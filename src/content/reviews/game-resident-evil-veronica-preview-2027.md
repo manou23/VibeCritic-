@@ -51,6 +51,7 @@ youtubeVideoTitle: "Resident Evil Veronica — 2nd Trailer | Resident Evil / Cap
 - [PlayStation Blog — Resident Evil Veronica ضمن إعلانات 2026](https://captown.capcom.com/en/theaters/residentevil/67)
 - [Capcom](https://www.capcom.com/)
 
-### الوسائط
-- [المقطع المرئي: Resident Evil Veronica — 2nd Trailer | Resident Evil / Capcom](https://www.youtube.com/watch?v=6sOCTAhI3aM)
-- صورة الغلاف والخلفية: مواد رسمية/صحفية مرتبطة بالعمل.
+### الوسائط والمصادر المرئية
+- الفيديو: [ Resident Evil Veronica — 2nd Trailer | Resident Evil / Capcom ](https://www.youtube.com/watch?v=6sOCTAhI3aM)
+- صورة الغلاف: https://img.youtube.com/vi/6sOCTAhI3aM/maxresdefault.jpg
+- صورة الخلفية: https://img.youtube.com/vi/GpwsYZO64JU/maxresdefault.jpg
