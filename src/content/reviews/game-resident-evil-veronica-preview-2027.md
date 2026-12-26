@@ -23,7 +23,7 @@ aiGenerated: true
 editorialWorkflow: "manual-assisted"
 poster: "https://img.youtube.com/vi/6sOCTAhI3aM/maxresdefault.jpg"
 backdrop: "https://img.youtube.com/vi/GpwsYZO64JU/maxresdefault.jpg"
-mediaVerified: "true"
+mediaVerified: true
 youtubeVideoId: "6sOCTAhI3aM"
 youtubeVideoTitle: "Resident Evil Veronica — 2nd Trailer | Resident Evil / Capcom"
 ---
