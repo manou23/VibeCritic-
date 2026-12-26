@@ -20,9 +20,11 @@ tags: ["Superbusen", "Konstanze Klaue", "Paula Irmschler", "German Cinema", "Ber
 genres: ["دراما", "Coming of Age"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
-poster: "https://www.berlinale.de/media/filmstills/2027/generation-2027/202705034_1_RWD_1380.jpg"
-backdrop: "https://www.berlinale.de/media/filmstills/2027/generation-2027/202705034_1_RWD_1380.jpg"
+poster: "https://rowpictures.de/content/movies/betaberlin_superbusen_still_berlinalepresse_klein-2026-12-10-10-12-08-560000_lq.jpg"
+backdrop: "https://rowpictures.de/content/photos/drehstart_superbusen_copyright_peter_hartwig-2026-03-14-20-49-49-310000_lq.jpg"
 mediaVerified: true
+youtubeVideoId: "e9XSH1DIRxg"
+youtubeVideoTitle: "عمل سابق للمخرجة Constanze Klaue: Mit der Faust in die Welt schlagen — Official Trailer"
 ---
 > **نوع المادة: قراءة استباقية.** المعلومات المؤكدة مأخوذة من بيان برليناله. لا ندّعي قراءة نسخة الفيلم أو تقييم أداء الممثلين قبل العرض.
 
@@ -48,3 +50,8 @@ mediaVerified: true
 - [Berlinale — إعلان Superbusen ضمن Generation Premieres](https://www.berlinale.de/en/press/press-releases/detail_279369.html)
 
 > **حالة الفيديو:** لم يُعثر حتى 26 ديسمبر 2026 على إعلان تشويقي أو مقطع رسمي منشور لهذا العمل. أُضيفت صورة صحفية رسمية موثقة، وسيُضاف الفيديو عند صدوره؛ لن نستخدم مقطعاً غير متعلق بالعمل.
+
+### الفيديو المرجعي والوسائط
+> المقطع المضمّن هو إعلان رسمي لفيلم سابق للمخرجة Constanze Klaue، وليس إعلاناً لفيلم Superbusen؛ لم يُنشر إعلان خاص بالفيلم الجديد بعد.
+- [الفيديو المضمّن: عمل سابق للمخرجة Constanze Klaue: Mit der Faust in die Welt schlagen — Official Trailer](https://www.youtube.com/watch?v=e9XSH1DIRxg)
+- صورة العمل: مصدر Berlinale/الإنتاج، وصورة مساندة للممثل أو الإنتاج.
