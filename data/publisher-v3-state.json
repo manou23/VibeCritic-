@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-27T14:39:05.158Z",
+  "updatedAt": "2026-12-27T16:19:53.287Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6411,17 +6411,17 @@
         "popularity": 785,
         "source": "RAWG"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-01T17:00:13.840Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-27T15:29:14.977Z",
+      "updatedAt": "2026-12-27T16:19:50.927Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for Replaced",
-      "resumeStatus": "queued"
+      "lastError": "Editorial review rejected article (score 5/10): نسبة عبارة \"مغامرة فكرية\" إلى DualShockers غير مدعومة في الأدلة.; وصف المهام الجانبية بأنها لا تضيف قيمة سردية يخالف GamingBolt الذي يرى أنها تضيف إضاءة على الشخصيات.; ادعاء ندرة الفكرة في ألعاب المنصات استنتاج غير مسند.; لا يذكر المنصات أو تاريخ الإصدار رغم توفرها في الأدلة.; تكرار واضح لبعض النقاط بين الملخص والجسم وقائمتي الإيجابيات والسلبيات.",
+      "resumeStatus": null
     },
     "game:398405": {
       "key": "game:398405",
@@ -19453,6 +19453,31 @@
       "article": null,
       "lastError": "Article required fields are missing",
       "resumeStatus": "queued"
+    },
+    "series:224372": {
+      "key": "series:224372",
+      "type": "series",
+      "id": "224372",
+      "title": "A Knight of the Seven Kingdoms",
+      "item": {
+        "type": "series",
+        "id": "224372",
+        "name": "A Knight of the Seven Kingdoms",
+        "date": "2026-01-18",
+        "preview": false,
+        "popularity": 33.4691,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-27T16:19:53.287Z",
+      "updatedAt": "2026-12-27T16:19:53.287Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19649,8 +19674,8 @@
     },
     "2026-12-27": {
       "articles": 0,
-      "requests": 10,
-      "tokens": 32220
+      "requests": 14,
+      "tokens": 46563
     }
   },
   "history": [],
