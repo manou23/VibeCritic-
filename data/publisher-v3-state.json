@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-27T10:16:07.071Z",
+  "updatedAt": "2026-12-27T13:18:35.775Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -6163,17 +6163,17 @@
         "popularity": 44.3978,
         "source": "TMDB"
       },
-      "status": "waiting",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-11-30T16:16:12.237Z",
-      "updatedAt": "2026-12-22T21:29:14.977Z",
-      "nextAttemptAt": "2026-12-27T09:29:14.977Z",
+      "updatedAt": "2026-12-27T13:18:34.380Z",
+      "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Reopened for evidence refresh after V3 source-pipeline improvements: No exact independent encyclopedia match for The Fantastic 4: First Steps",
-      "resumeStatus": "queued"
+      "lastError": "Article needs at least three distinct analysis headings",
+      "resumeStatus": null
     },
     "movie:1283515": {
       "key": "movie:1283515",
@@ -19233,6 +19233,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1437696": {
+      "key": "movie:1437696",
+      "type": "movie",
+      "id": "1437696",
+      "title": "Fatherland",
+      "item": {
+        "type": "movie",
+        "id": "1437696",
+        "name": "Fatherland",
+        "date": "2026-06-19",
+        "preview": false,
+        "popularity": 26.6727,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-27T13:18:35.773Z",
+      "updatedAt": "2026-12-27T13:18:35.773Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19429,8 +19454,8 @@
     },
     "2026-12-27": {
       "articles": 0,
-      "requests": 4,
-      "tokens": 11365
+      "requests": 7,
+      "tokens": 22356
     }
   },
   "history": [],
