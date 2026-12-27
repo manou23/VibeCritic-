@@ -1,9 +1,9 @@
 ---
-title: "فرسان الجمهورية القديمة: اختبار إعادة البناء"
+title: "Caballeros de la Antigua República: reconstruir una elección"
 originalTitle: "Star Wars: Knights of the Old Republic Remake"
-headline: "KOTOR Remake أمام سؤال يتجاوز الرسوم: كيف نحافظ على حرية القرار في إعادة بناء لعبة تقمص أدوار؟"
-hook: "إعادة تقديم واحدة من أشهر حكايات Star Wars تمنح جمهوراً جديداً فرصة الاكتشاف، لكنها تضع المطور أمام مسؤولية ألا تتحول الاختيارات الأخلاقية إلى مشاهد محسّنة فحسب."
-summary: "عاد Star Wars: Knights of the Old Republic Remake إلى الواجهة بعرض جديد ولقطات بصرية محدثة، من دون موعد إصدار معلن. تحليل لما ينبغي أن تحافظ عليه إعادة البناء في السرد والاختيار."
+headline: "KOTOR Remake: el verdadero reto no es modernizar los gráficos, sino conservar el peso de cada decisión"
+hook: "Una nueva presentación visual puede atraer a otra generación, pero la identidad de KOTOR depende de que las decisiones del jugador sigan moldeando su relación con la galaxia."
+summary: "Saber Interactive vuelve a presentar Star Wars: Knights of the Old Republic Remake con imágenes renovadas para PS5. Sin fecha confirmada, analizamos qué debería preservar esta reconstrucción."
 type: game
 date: 2026-12-27
 reviewMode: preview
@@ -11,31 +11,33 @@ sourceId: "vibecritic-preview-kotor-remake-2026-12-27"
 sourceName: "PlayStation Blog / Xbox Wire"
 sourceUrl: "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
 platforms: ["PlayStation 5"]
-pros: ["عودة حكاية معروفة إلى جمهور جديد","إتاحة فرصة لتحديث العرض دون تغيير جوهر العالم"]
-cons: ["لا يوجد موعد إصدار مؤكد في الإعلان المذكور","لم تُكشف تفاصيل كافية عن أنظمة القتال والاختيارات"]
+pros: ["Una historia conocida puede llegar a nuevos jugadores","La reconstrucción ofrece margen para actualizar la presentación"]
+cons: ["El anuncio no confirma fecha de lanzamiento","Faltan detalles sobre combate y consecuencias de las decisiones"]
 tags: ["Star Wars", "KOTOR", "Saber Interactive", "RPG", "Remake"]
-genres: ["تقمص أدوار", "خيال علمي"]
+genres: ["Rol", "Ciencia ficción"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
 ---
-> **قراءة استباقية.** المؤكد هو إعادة تقديم اللعبة بعرض جديد ولقطات بصرية محدثة على PS5. موعد الإصدار غير معلن في مصدر PlayStation المشار إليه؛ ولا تتضمن هذه المادة تجربة لعب أو تقييماً رقمياً.
+> **Avance editorial, no análisis de una versión jugable.** PlayStation confirmó una nueva presentación del remake y su llegada a PS5; el anuncio citado no fija una fecha de lanzamiento.
 
-## إعادة البناء ليست ترميماً للسطح
+## Una reconstrucción no consiste solo en pulir la superficie
 
-عادت Star Wars: Knights of the Old Republic Remake إلى العرض العام خلال The Game Awards 2026، مع وعد بإعادة بناء التجربة من الصفر بصرياً وإظهار شخصيات مألوفة. لكن قيمة KOTOR لا تختصر في شكل المجرة أو تصميم الدروع. مكانتها ترتبط بقدرة اللاعب على تشكيل شخصيته، وتحديد علاقته بالقوة والرفاق، والشعور بأن اختياراته تغيّر مسار الرحلة.
+El regreso de Knights of the Old Republic plantea una pregunta más exigente que la fidelidad visual: ¿puede una nueva versión conservar la sensación de que el jugador está definiendo quién es dentro de Star Wars? La reputación del original no depende únicamente de sus escenarios o personajes, sino de la manera en que la aventura convierte las decisiones, las alianzas y la relación con la Fuerza en parte de la identidad del protagonista.
 
-هذا هو التحدي الحقيقي أمام Saber Interactive: كيف تجعل اللعبة مقروءة لجمهور اليوم من دون تسطيح أنظمتها؟ إعادة تصميم الواجهات والإضاءة والحركة قد تجعل التجربة أكثر سهولة، لكن تحديثاً ناجحاً يحتاج أيضاً إلى الحفاظ على مساحة التردد والتجريب. القرارات التي تبدو بسيطة في لحظتها يجب أن تحمل عواقب مفهومة، لا أن تتحول إلى أزرار أخلاقية واضحة الإجابة.
+El nuevo material mostrado durante The Game Awards 2026 ofrece una primera señal de renovación visual y confirma el proyecto para PS5. Sin embargo, todavía no permite saber cómo se reorganizarán los sistemas, qué cambios recibirá el combate ni hasta qué punto las decisiones alterarán las relaciones con los compañeros.
 
-## ماذا يعني ذلك للقتال؟
+## El dilema de modernizar sin simplificar
 
-لم تكشف المواد المتاحة في إعلان ديسمبر تفاصيل كافية تسمح بالحكم على نظام القتال أو إيقاع المواجهات. ومن الخطأ افتراض أن النسخة الجديدة ستتبع حرفياً نظام اللعبة القديمة أو ستستبدله بالكامل. المهم أن يظل القتال منسجماً مع بناء الشخصية: هل يتيح التخصص أساليب مختلفة؟ هل تؤثر مهارات الرفاق في الخطة؟ وهل يترك اللاعب وقتاً لاتخاذ القرار بدلاً من الاكتفاء بمؤثرات سينمائية؟
+Una interfaz más clara y una presentación cinematográfica pueden facilitar la entrada de nuevos jugadores. El riesgo aparece si la modernización convierte las decisiones morales en opciones demasiado evidentes: una respuesta correcta y otra incorrecta. La fuerza del rol está en que las motivaciones de los personajes sean comprensibles incluso cuando sus intereses chocan.
 
-## جمهوران بمعيارين
+El combate también necesita una explicación concreta. No basta con prometer más espectáculo; hace falta saber cómo se construyen los personajes, qué peso tienen los compañeros y si la estrategia sigue siendo parte de la experiencia.
 
-اللاعب القديم يريد أن يرى ما يتذكره وقد اكتسب حياة جديدة، بينما يحتاج القادم لأول مرة إلى إيقاع لا يفترض معرفته بتاريخ اللعبة. الموازنة بينهما لن تتحقق عبر الإشارات الحنينية وحدها؛ بل عبر شرح العالم تدريجياً، وإتاحة فهم الدوافع قبل مطالبة اللاعب باتخاذ موقف.
+## Dos públicos, una misma responsabilidad
 
-**الحكم الاستباقي:** أفضل إعادة بناء لـKOTOR ستكون تلك التي تحافظ على ثقل القرار وتزيل عوائق التقديم القديمة. الصور الجديدة بداية، وليست دليلاً على نجاح التحول.
+Los veteranos esperan reconocer la aventura que recuerdan, mientras que quienes llegan por primera vez necesitan una narración autónoma. La mejor solución no sería llenar el juego de guiños, sino presentar su mundo con claridad y permitir que cada jugador descubra sus conflictos a su propio ritmo.
 
-### المصادر
-- [PlayStation Blog — إعلانات The Game Awards 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
-- [Xbox Wire — إعلانات The Game Awards 2026](https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/)
+**Lectura preliminar:** KOTOR Remake tendrá éxito si moderniza la experiencia sin quitarle densidad a las decisiones. Las imágenes nuevas son un comienzo, no una prueba de que la reconstrucción haya resuelto ese desafío.
+
+### Fuentes
+- [PlayStation Blog — anuncios de The Game Awards 2026](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
+- [Xbox Wire — anuncios de The Game Awards 2026](https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/)
