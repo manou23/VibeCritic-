@@ -9,7 +9,11 @@ date: 2026-12-27
 reviewMode: preview
 sourceId: "vibecritic-preview-tales-of-the-abyss-reprise-2027"
 sourceName: "PlayStation Blog"
-sourceUrl: "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+sourceUrl: "https://www.bandainamcoent.com/news/tales-of-the-abyss-reprise-coming-in-2027"
+platforms: ["PlayStation 5", "Xbox Series X|S", "PC"]
+youtubeVideoId: "-5GezIKYEIs"
+youtubeVideoTitle: "Tales of the Abyss Reprise — Announcement Trailer"
+mediaVerified: true
 platforms: ["PlayStation 5"]
 pros: ["عودة قصة تتمحور حول الهوية والمسؤولية","فرصة لتقديم عالم اللعبة بإيقاع وتقنيات حديثة"]
 cons: ["لم تُعلن تفاصيل كافية عن التغييرات مقارنة بالأصل","لا تزال أنظمة القتال والتقدم بحاجة إلى عرض موسع"]
