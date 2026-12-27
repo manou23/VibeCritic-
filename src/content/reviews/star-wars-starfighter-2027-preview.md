@@ -9,7 +9,10 @@ date: 2026-12-27
 reviewMode: preview
 sourceId: "vibecritic-preview-star-wars-starfighter-2027"
 sourceName: "The Walt Disney Company / Lucasfilm"
-sourceUrl: "https://thewaltdisneycompany.com/news/star-wars-starfighter/"
+sourceUrl: "https://www.starwars.com/news/star-wars-starfighter-trailer"
+youtubeVideoId: "-2--8j4JRcI"
+youtubeVideoTitle: "Star Wars: Starfighter — Official Teaser Trailer"
+mediaVerified: true
 platforms: []
 pros: ["Nuevos personajes permiten una puerta de entrada distinta","La época elegida ofrece espacio narrativo propio"]
 cons: ["La sinopsis pública todavía es limitada","Ser independiente no garantiza una identidad cinematográfica singular"]
