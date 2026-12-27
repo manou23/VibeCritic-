@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-27T13:18:35.775Z",
+  "updatedAt": "2026-12-27T14:39:05.158Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18455,10 +18455,10 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-22T10:17:15.917Z",
-      "updatedAt": "2026-12-23T13:16:13.954Z",
-      "nextAttemptAt": "2026-12-26T13:16:13.954Z",
+      "updatedAt": "2026-12-27T14:36:42.188Z",
+      "nextAttemptAt": "2027-01-02T14:36:42.188Z",
       "evidence": null,
       "sections": [],
       "article": null,
@@ -19258,6 +19258,201 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1318314": {
+      "key": "movie:1318314",
+      "type": "movie",
+      "id": "1318314",
+      "title": "Irandu Vaanam",
+      "item": {
+        "type": "movie",
+        "id": "1318314",
+        "name": "Irandu Vaanam",
+        "date": "2026-12-25",
+        "preview": false,
+        "popularity": 34.5252,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-27T14:36:47.250Z",
+      "updatedAt": "2026-12-27T14:39:05.137Z",
+      "nextAttemptAt": "2026-12-27T15:39:05.137Z",
+      "evidence": {
+        "title": "Irandu Vaanam",
+        "type": "movie",
+        "collectedAt": "2026-12-27T14:36:52.968Z",
+        "sourceId": "movie:1318314",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1318314",
+        "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1318314",
+            "extract": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+            "extract": "Irandu Vaanam (transl. Two Skies) is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey who form an unlikely bond through a community radio station, helping each other navigate life's challenges. Irandu Vaanam was released on 25 December 2026, and received critical acclaim. == Plot == Jeeva, a young man living in Chennai, desperately wants to leave India and immigrate abroad. He receives an offer from an international NGO that requires him to teach underprivileged children in foreign nations. To prove his efficiency, Jeeva has to first join one of the NGO-run schools in the Poomparai village of Kodaikanal, and admit at least 10 children within 6 months of his joining date. Jeeva accepts and settles in Poomparai. Kayal is a young, righteous and bold woman and an RJ who openly speaks about social justice, as a result of which she is unemployed. She also receives an offer from the same international NGO as an RJ for a community radio in Poomparai. Kayal too, accepts the job. She needs to show a thirty percent increase in listeners of...",
+            "receptionExtract": "==Reception== Akshay Kumar of ''[[Cinema Express]]'' gave 4/5 stars and wrote, \"This film about love, kindness, healing and compassion gives Tamil cinema the perfect ending to a year that has been on a rising curve. The words that stand out after watching Irandu Vaanam are defiance and monstrosity\". {{Cite web |last=Kumar |first=Akshay |date=25 December 2026 |title=Irandu Vaanam Movie Review: A gentle tale of defiant love |url=https://www.cinemaexpress.com/tamil/review/2026/Dec/25/irandu-vaanam-movie-review-a-gentle-tale-of-defiant-love |url-status=live |archive-url=https://web.archive.org/web/20261225131008/https://www.cinemaexpress.com/tamil/review/2026/Dec/25/irandu-vaanam-movie-review-a-gentle-tale-of-defiant-love |archive-date=25 December 2026 |access-date=25 December 2026 |website=[[Cinema Express]]}} M. Suganth of ''[[The Times of India]]'' gave 4/5 stars and wrote, \"For all its new-age premise, ''Irandu Vaanam'' works because of its old-school approach, which banks on writing and performances to hold our attention\". {{Cite web |last=Suganth |first=M |date=25 December 2026 |title=Irandu Vaanam Movie Review: A cross-timeline romance that's inventive and affecting |url=https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/irandu-vaanam/movie-review/137037425.cms |access-date=25 December 2026 |website=[[The Times of India]]}} Bhuvanesh Chandar of ''[[The Hindu]]'' wrote, \"Told with infectious ease and confident writing, ''Irandu Vaanam'' breezes past you, with scenes flowing into one another so seamlessly that it gives you the satisfaction of watching dominoes fall one after the other\". {{Cite news |last=Chandar |first=Bhuvanesh |date=25 December 2026 |title='Irandu Vaanam' movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar's melodious love story |url=https://www.thehindu.com/entertainment/movies/irandu-vaanam-movie-review-mamitha-baiju-vishnu-vishal-ram-kumar-dhibu-ninan-thomas/article71856278.ece |url-status=live |archive-url=https://web.archive.org/web/20261225164938/https://www.thehindu.com/entertainment/movies/irandu-vaanam-movie-review-mamitha-baiju-vishnu-vishal-ram-kumar-dhibu-ninan-thomas/article71856278.ece |archive-date=25 December 2026 |access-date=25 December 2026 |work=[[The Hindu]]}} Mandava Sai Kumar of ''Telugu Vaadi TV'' gave the film 2.5 out of 5 stars and praised Mamitha Baiju's performance, the fantasy premise and the cinematography, but criticised the slow narrative, excessive cinematic liberties in the climax and weak visual effects. {{cite web |url=https://www.teluguvaaditv.com/2026/12/rendu-aakashalu-movie-review-telugu.html |title=Rendu Aakashalu Movie Review: రెండు ఆకాశాలు సినిమా ఎలా ఉంది? |author=Mandava Sai Kumar |website=Telugu Vaadi TV |date=25 December 2026 |language=te}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam#Reception",
+            "extract": "==Reception== Akshay Kumar of ''[[Cinema Express]]'' gave 4/5 stars and wrote, \"This film about love, kindness, healing and compassion gives Tamil cinema the perfect ending to a year that has been on a rising curve. The words that stand out after watching Irandu Vaanam are defiance and monstrosity\". {{Cite web |last=Kumar |first=Akshay |date=25 December 2026 |title=Irandu Vaanam Movie Review: A gentle tale of defiant love |url=https://www.cinemaexpress.com/tamil/review/2026/Dec/25/irandu-vaanam-movie-review-a-gentle-tale-of-defiant-love |url-status=live |archive-url=https://web.archive.org/web/20261225131008/https://www.cinemaexpress.com/tamil/review/2026/Dec/25/irandu-vaanam-movie-review-a-gentle-tale-of-defiant-love |archive-date=25 December 2026 |access-date=25 December 2026 |website=[[Cinema Express]]}} M. Suganth of ''[[The Times of India]]'' gave 4/5 stars and wrote, \"For all its new-age premise, ''Irandu Vaanam'' works because of its old-school approach, which banks on writing and performances to hold our attention\". {{Cite web |last=Suganth |first=M |date=25 December 2026 |title=Irandu Vaanam Movie Review: A cross-timeline romance that's inventive and affecting |url=https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/irandu-vaanam/movie-review/137037425.cms |access-date=25 December 2026 |website=[[The Times of India]]}} Bhuvanesh Chandar of ''[[The Hindu]]'' wrote, \"Told with infectious ease and confident writing, ''Irandu Vaanam'' breezes past you, with scenes flowing into one another so seamlessly that it gives you the satisfaction of watching dominoes fall one after the other\". {{Cite news |last=Chandar |first=Bhuvanesh |date=25 December 2026 |title='Irandu Vaanam' movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar's melodious love story |url=https://www.thehindu.com/entertainment/movies/irandu-vaanam-movie-review-mamitha-baiju-vishnu-vishal-ram-kumar-dhibu-ninan-thomas/article71856278.ece |url-status=live |archive-url=https://web.archive.org/web/20261225164938/https://www.thehindu.com/entertainment/movies/irandu-vaanam-movie-review-mamitha-baiju-vishnu-vishal-ram-kumar-dhibu-ninan-thomas/article71856278.ece |archive-date=25 December 2026 |access-date=25 December 2026 |work=[[The Hindu]]}} Mandava Sai Kumar of ''Telugu Vaadi TV'' gave the film 2.5 out of 5 stars and praised Mamitha Baiju's performance, the fantasy premise and the cinematography, but criticised the slow narrative, excessive cinematic liberties in the climax and weak visual effects. {{cite web |url=https://www.teluguvaaditv.com/2026/12/rendu-aakashalu-movie-review-telugu.html |title=Rendu Aakashalu Movie Review: రెండు ఆకాశాలు సినిమా ఎలా ఉంది? |author=Mandava Sai Kumar |website=Telugu Vaadi TV |date=25 December 2026 |language=te}}",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt26439541. External ratings: . Awards: N/A. Box office: N/A. Content rating: N/A",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1318314",
+            "extract": "Tagline: . Budget: not supplied. Revenue: not supplied. Keywords: time travel, time paradox. Watch providers (unavailable):",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Filmibeat",
+            "title": "Irandu Vaanam X Review: What Audiences Are Saying About Vishnu Vishal And Mamitha Baiju's Film - Filmibeat",
+            "url": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-x-review-what-audiences-are-saying-about-vishnu-vishal-mamitha-baiju-film-542263.html",
+            "extract": "Irandu Vaanam X Review: Tamil romantic drama Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, arrived in theatres on December 25, 2026. The film has been written and directed by Ram Kumar and is produced by Sendhil Thyagarajan and Arjun Thyagarajan under the banner of Sathya Jyothi Films. Dhibu Ninan Thomas has composed the music.Following the films release, moviegoers who attended the initial screenings have started sharing their first impressions on social media. Several viewers have taken to X (formerly Twitter) to post their responses after watching Irandu Vaanam. These posts offer an early glimpse into the reactions emerging on the films opening day. Here is a look at some of the responses shared online following its theatrical release.The reactions reflect the personal opinions of moviegoers who attended the initial screenings. They may not represent the response of the wider audience. A more complete picture of the films reception is likely to emerge as more viewers watch it over the coming days.Irandu Vaanam: About The FilmIrandu Vaanam brings Vishnu Vishal and Mamitha Baiju together for a Tamil romantic drama. Ram Kumar has written and directed the project, marking another collaboration between the filmmaker and the actor.The movie has been produced by Sendhil Thyagarajan and Arjun Thyagarajan under Sathya Jyothi Films. G. Saravanan and Sai Siddharth have served as co-producers, while TG Thyagarajan has presented the project.Irandu Vaanam: Cast And CrewVishnu Vishal and Mamitha Baiju play the lead roles in the film. Ram Kumar is credited as the writer and director, while Dhibu Ninan Thomas has composed the music.Dinesh K Babu has handled cinematography, and San Lokesh is responsible for editing. A. Gopi Anand has worked as the art director, with Vicky handling the stunt choreography. Leelavathi has been credited for choreography, while A. Keerthivasan has worked as the costume designer.The technical team includes Sync Cinema for sound design, Aravind Menon for sound mixing and Prasad Studios for digital intermediate work. Ranga has served as the colourist, while R. Hariharasuthan of Lorven Studios has handled the visual effects.Raja B has worked on makeup, and E. Rajendran has handled still photography. Raj Kumar, also known as Rocky, is the production controller, while Govindaraj and Aranthai Bala have served as production executives.The direction team includes Parthiban Sattanathan, Goutham, GE Ashokkumar, Kathir D and MN Surenthar. Suresh Chandra is the PRO, while The Mug has handled marketing and promotions. Thandora and Vinci Raj are credited for publicity design.Saregama holds the films music label rights. As Irandu Vaanam begins its theatrical run during the Christmas holiday period, further audience responses are expected to emerge over the next few days.",
+            "publishedAt": "Fri, 25 Dec 2026 03:51:47 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "FilmiBeat தமிழ்",
+            "title": "Irandu Vaanam Review - இரண்டு வானம் விமர்சனம்.. கண்களில் பொழிந்த மழை.. மிஸ் ...",
+            "url": "https://tamil.filmibeat.com/reviews/irandu-vaanam-movie-review-vishnu-vishal-and-mamitha-baijus-romantic-film-wins-hearts-188929.html",
+            "extract": "சென்னை: ராம்குமார் இயக்கத்தில் விஷ்ணு விஷால், மமிதா பைஜு, முனீஸ்காந்த் உள்ளிட்டோர் நடித்திருக்கும் திரைப்படம் இரண்டு வானம். இதற்கு முன்பு ராம் இயக்கிய இரண்டு படங்களும் சூப்பர் டூப்பர் ஹிட் என்பதால் பெரிய எதிர்பார்ப்பை ஏற்படுத்தியிருந்தது இப்படம். அந்த எதிர்பார்ப்பை முழுக்க பூர்த்தி செய்திருக்கிறார் இயக்குநர்.முண்டாசுப்பட்டி, ராட்சசன் என இரண்டு தரமான படங்களை இயக்கிய ராம்குமார்; கடந்த சில வருடங்களாக என்ன செய்கிறார் என்றே தெரியாமல் இருந்தது. அமைதிக்கு பின் புயல் இருக்கும் என்பது போல் அவர் அமைதியாக இரண்டு வானம் படத்தை இயக்கியிருந்தார். இரண்டு படங்கள் ஹிட் கொடுத்த இயக்குநர் என்பதால் பெரிய எதிர்பார்ப்பு இதன் மீது இருந்தது. இன்று தியேட்டர்களில் ரிலீஸாகி ரசிகர்களை கலங்க வைத்திருக்கிறது.என்ன கதை?: வெளிநாட்டில் வேலை பார்த்து செட்டில் ஆக வேண்டும் என்ற கனவில் இருக்கும் ஹீரோ; தான் வேலை செய்யும் வானொலியில் சமூகத்துக்கு தேவையான கருத்துக்களை பேசுவதால் வேலையை இழக்கும் ஹீரோயின். இவர்கள் இரண்டு பேரையும் காலம் கொண்டு வந்து ஒரு இடத்தில் சேர்க்கிறது. இரண்டு பேரின் நோக்கமுமே அந்த ஊரில் இருக்கும் சிறுவர்கள், சிறுமிகளுக்கு கல்வியை கொண்டு சேர்க்க வேண்டும் என்பதுதான். ஆனால் அவர்கள் வெவ்வேறு காலங்களில் சிக்கிக் கொள்கிறார்கள். அப்படி சிக்கியவர்களுக்குள் காதலும் மலர்ந்துவிட; அந்தக் காதல் கைகூடியதா இல்லை என்பதுதான் கதை.தரமான படம்: காதல் கதை ஜானரில் டைம்லைன் கான்செப்ட்டை வைத்ததிலேயே ஸ்கோர் செய்துவிட்டார் இயக்குநர். அதை ரசிகர்களுக்கு குழப்பாதபடி புரிய வைத்த விதத்தில் திரைக்கதையில் மேஜிக்கே செய்துவிட்டார் என்றுதான் சொல்ல வேண்டும். இன்று நேற்று நாளை படத்துக்கு பிறகு டைம்லைன் கான்செப்ட்டில் வந்த மிகச்சிறந்த படம் என்றால் அது இரண்டு வானம்தான். ஒவ்வொரு சீனிலும் இயக்குநரின் மெனெக்கெடல் படம் பார்ப்பவர்களை புருவம் உயர்த்த வைத்திருக்கிறது.முக்கியமாக, காதல் படங்களையே தமிழ் சினிமா மறந்துகொண்டிருக்கும் காலகட்டத்தில் இப்படி ஒரு படம் வந்து ஆக்சிஜனை கொடுத்திருக்கிறது. காதல் என்ற எமோஷனுக்கு எப்போதுமே கிராக்கி உண்டு என்பதை மீண்டும் ஒருமுறை நிரூபித்திருக்கிறது இரண்டு வானம். மமிதா பைஜு - விஷ்ணு விஷால் இடையிலான காதல் காட்சிகள் ததும்ப ததும்ப இருக்கின்றன. காதல்தான் இப்படத்தின் மைய சரடு என்றாலும்; அதை சுற்றி குழந்தைகளுக்கான கல்வி, அதற்கு துணையாக நிற்கும் பெண் என பல நல்ல விஷயங்களை இயக்குநர் கோர்த்து அட போட வைக்கிறார்.விஷ்ணு விஷாலுக்கு நன்றி: இந்த இயக்குநர் படத்தின் ப்ரோமோஷனில் தனது கதையை 10க்கும் மேற்பட்ட ஹீரோக்கள் ரிஜெக்ட் செய்தார்கள் என்று கூறியிருந்தார். அப்படி எல்லோராலும் நிராகரிக்கப்பட்ட ஒரு இயக்குநரை நம்பி தொடர்ந்து மூன்று படங்கள் செய்த விஷ்ணு விஷாலுக்கு நன்றியைத்தான் சொல்ல வேண்டும்.படத்தில் விஷ்ணு விஷாலின் நடிப்பு ஒவ்வொரு சீனிலும் பக்குவப்பட்டு கொண்டே சென்றது உண்மையில் ஆச்சரியம்தான். குழந்தைகளுக்கு எழுத்தை அவர் சொல்லி கொடுக்கும் முறை அபாரம். கதையின் மூடையும், தனது நடிப்பையும் ஒரே மீட்டில் வைத்து செல்வது அவ்வளவு லேசுப்பட்ட காரியம் இல்லை. அதனை ரொம்பவே அசால்ட்டாக செய்து கைத்தட்டல்களை வாங்கியிருக்கிறார் விஷ்ணு விஷால்.மமிதா பைஜு ஈர்ப்பு: ராம்குமார் ஒரு நிகழ்ச்சியில், மமிதா பைஜு இந்தப் படத்துக்குள் வந்தது இயற்கை எனக்கு கொடுத்த பரிசு என்று சொல்லியிருப்பார். நூற்றுக்கு நூறு உண்மையான வார்த்தை அது. படத்தின் தொடக்கத்திலிருந்து இறுதிவரை மமிதா பைஜு உயரத்துக்கு சென்றுகொண்டே இருக்கிறார். எவ்வளவு கஷ்டமான சீன்களையும்கூட இவர் இப்படி அசால்ட்டாக டீல் செய்கிறாரே என ஆச்சரியம் பொங்குகிறது.குறிப்பாக, வாய் திக்கி பேசுபவர்கள் அனுபவிக்கும் வலியை இந்த சமூகமும், கலையும் இன்னும் பெரிதாக கவனிக்கவில்லை. அதை இதில் ராம்குமார் உடைத்திருக்கிறார். அதற்கு மமிதா பைஜு தன்னை ஒப்புக்கொடுத்து துணை நின்றிருக்கிறார். உண்மையிலேயே மமிதாவுக்கு திக்கி பேசும் பிரச்னை இருக்கிறதோ என்று சந்தேகப்படும் அளவுக்கு அவரது நடிப்பு இருந்தது.குழந்தைகளோடு இருக்கும்போது குழந்தையாக, காதலனோடு இருக்கும்போது அடிமையாக இருக்கிறோம் என்பதை தெரியாமலேயே அடிமையாக, தனக்கு கொடுக்கப்பட்ட டார்கெட்டை முடிக்க முடியாமல் போகும்போது பதறும் சாமானிய மனுஷியாக என ஒவ்வொரு சீனிலும் ஒவ்வொரு அவதாரத்தை எடுத்து; தான் ஒரு மிகச்சிறந்த நடிகை என்பதை மீண்டும் ஒரு முறை நிரூபித்திருக்கிறார். இரண்டு வானம் கயல்தான் இதுவரை மமிதா ஏற்ற கதாபாத்திரங்களிலேயே தனித்துவமானது என்பதை தைரியமாக சொல்லலாம். இன்னும் பல வருடங்களுக்கு மமிதாவை சுற்றியே பலரது மனம் இருக்கப்போகிறது.படத்தின் லொக்கேஷன்கள், கேமரா, எடிட்டிங் என அத்தனை ஏரியாக்களிலும் 100க்கு 90 மார்க் வாங்கிவிடுகிறது படக்குழு. இந்த மாதிரியான காதல் படங்களுக்கு பின்னணி இசைதான் முழு ஆன்மா. அந்த ஆன்மாவை எந்தவித சமரசமும் இல்லாமல் இறக்கிவிட்டு நமக்குள் இருக்கும் ஆன்மாவை கலங்க வைக்கிறார் இசையமைப்பாளர் திபு நினன் தாமஸ். வளமான எதிர்காலம் அவருக்கு உண்டு. படைப்பாளர்கள் கண்டிப்பாக அவரை தொடர்ந்து பயன்படுத்தலாம்.படத்தில் மைனஸே இல்லையா என்றால் இருக்கிறதுதான். முதல் பாதியில் இருந்த காதல் எமோஷன்; இரண்டாவது பாதியில் கொஞ்சம் குறைந்து போன மாதிரி உணர்வை தருகிறது. தான் காதலிக்கும் பெண்ணின் முடிவை எப்படியாவது மாற்ற வைக்க வேண்டும் என்று ஹீரோ எடுக்கும் முயற்சிகள்; இதுவரை பலமுறை பார்த்து பழக்கப்பட்ட ஒன்றாக தோன்றியது. அதேபோல் இரண்டு பேரும் வெவ்வேறு காலங்களில் சிக்கி கொள்வதற்கான காரணத்தை இயக்குநர் இன்னும் கொஞ்சம் ஆழமாகவும், எளிமையாகவும் பேசியிருக்கலாம். அதேபோல் க்ளைமேக்ஸில் வரும் கிராஃபிக்ஸ் காட்சிகளை இன்னும் நன்றாக காட்டியிருக்கலாம் என்று தோன்றுகிறது.இப்படி சின்ன சின்ன குறைகள் இருந்தாலும்; இந்த இரண்டு வானம் நம் கண்களில் கண்ணீரை மழையாக பொழிய வைத்து சென்றிருக்கிறது. படத்துக்கு செல்லும்போது மறக்காமல் கைகுட்டையை எடுத்து செல்லுங்கள்.. இரண்டு வானம் இருண்டு கொண்டிருக்கும் தமிழ் சினிமாவில் வெளிச்சம் பாய்ச்ச வந்திருக்கும் படம்.. வாழ்த்துகள் படக்குழுவுக்கு..",
+            "publishedAt": "Fri, 25 Dec 2026 07:27:00 GMT",
+            "discoveryProvider": "Bing News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Indian movie trailers",
+            "url": "https://www.youtube.com/watch?v=yHfbh-RjhPI",
+            "extract": "Verified public, embeddable promotional trailer: Irandu Vaanam Official Trailer (Tamil) | Vishnu Vishal | Mamitha Baiju | Ramkumar",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 2,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 369,
+          "candidatesFound": 42,
+          "articlesFetched": 3,
+          "fetchDiagnostics": {
+            "attempted": 42,
+            "httpErrors": 3,
+            "untrustedFinalUrl": 12,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 1,
+            "resolutionFailed": 24,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": [
+              "filmibeat.com",
+              "tamil.filmibeat.com"
+            ]
+          },
+          "independentReviewCount": 2,
+          "videoReviewLeads": 0,
+          "videoReviewLeadUrls": [],
+          "distinctReviewPublishers": [
+            "filmibeat.com",
+            "tamil.filmibeat.com"
+          ],
+          "officialSourceCollected": false,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia",
+          "encyclopediaUnavailableReason": null,
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
+        "youtubeVideoId": "yHfbh-RjhPI",
+        "youtubeVideoTitle": "Irandu Vaanam Official Trailer (Tamil) | Vishnu Vishal | Mamitha Baiju | Ramkumar",
+        "youtubeChannel": "Indian movie trailers",
+        "homepage": "",
+        "tagline": "",
+        "budget": null,
+        "revenue": null,
+        "keywords": [
+          "time travel",
+          "time paradox"
+        ],
+        "watchProviders": null,
+        "externalIds": {
+          "id": 1318314,
+          "imdb_id": "tt26439541",
+          "wikidata_id": "Q142842627",
+          "facebook_id": null,
+          "instagram_id": null,
+          "twitter_id": null
+        },
+        "releaseDate": "2026-12-25",
+        "genres": [
+          "Fantasy",
+          "Romance",
+          "Drama"
+        ],
+        "platforms": [],
+        "cast": [
+          "Vishnu Vishal",
+          "Mamitha Baiju",
+          "Munishkanth",
+          "Vetri",
+          "Yazar Arafath",
+          "Kaali Venkat",
+          "Haritha Mutharasan",
+          "Gayathri Krishnan"
+        ],
+        "crew": [
+          "Ram Kumar"
+        ],
+        "productionCompanies": [
+          "Sathya Jyothi Films"
+        ],
+        "networks": [],
+        "runtime": 159,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "ta",
+        "productionCountries": [
+          "India"
+        ],
+        "rating": null,
+        "ratingScale": 10,
+        "votes": 0,
+        "poster": "https://image.tmdb.org/t/p/w780/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
+        "externalRatings": [],
+        "omdbAwards": "N/A",
+        "omdbBoxOffice": "N/A",
+        "omdbRated": "N/A"
+      },
+      "sections": [],
+      "article": null,
+      "lastError": "Article required fields are missing",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
@@ -19454,8 +19649,8 @@
     },
     "2026-12-27": {
       "articles": 0,
-      "requests": 7,
-      "tokens": 22356
+      "requests": 10,
+      "tokens": 32220
     }
   },
   "history": [],
