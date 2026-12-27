@@ -1,9 +1,9 @@
 ---
-title: "عودة شوارع سبرينغفيلد"
+title: "Springfield kehrt auf die Straße zurück"
 originalTitle: "The Simpsons: Hit & Run Remaster"
-headline: "The Simpsons: Hit & Run تعود بنسخة محسنة: هل تكفي ذاكرة المدينة لصناعة لعبة حديثة؟"
-hook: "العودة إلى سبرينغفيلد تثير الحنين فوراً، لكن إعادة الإصدار ستحتاج إلى أكثر من تحسين الصورة كي تقنع لاعباً اعتاد عوالم مفتوحة أكثر تعقيداً."
-summary: "أعلنت Xbox عودة The Simpsons: Hit & Run بنسخة محسنة في صيف 2027 على Xbox Series وPS5 وSwitch 2 وSteam، من تطوير Beenox. تحليل لما ينبغي أن تقدمه العودة."
+headline: "The Simpsons: Hit & Run kehrt zurück: Reicht Nostalgie für ein modernes Fahrspiel?"
+hook: "Die Rückkehr nach Springfield weckt sofort Erinnerungen. Eine Neuauflage muss aber mehr leisten als schärfere Texturen, wenn sie heutige Spieler überzeugen will."
+summary: "Xbox kündigt eine überarbeitete Fassung von The Simpsons: Hit & Run für Sommer 2027 auf Xbox Series, PS5, Switch 2 und Steam an. Wir analysieren, woran sich das Comeback messen lassen muss."
 type: game
 date: 2026-12-27
 reviewMode: preview
@@ -11,32 +11,32 @@ sourceId: "vibecritic-preview-simpsons-hit-and-run-remaster-2027"
 sourceName: "Xbox Wire"
 sourceUrl: "https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/"
 platforms: ["Xbox Series X|S", "PlayStation 5", "Nintendo Switch 2", "PC"]
-pros: ["هوية كوميدية ومكان مألوفان لجمهور واسع","خبرة Beenox في ألعاب القيادة تمنح المشروع خلفية مناسبة"]
-cons: ["لم تُكشف بعد قائمة التغييرات التقنية أو الإضافات","التحسين البصري وحده قد لا يعالج قدم تصميم المهام"]
+pros: ["Springfield besitzt eine unverwechselbare komödiantische Identität","Beenox bringt Erfahrung mit Arcade-Rennspielen mit"]
+cons: ["Konkrete technische Verbesserungen sind noch nicht vollständig beschrieben","Eine schönere Optik allein löst keine veralteten Missionsstrukturen"]
 tags: ["The Simpsons", "Hit & Run", "Beenox", "Remaster", "2027"]
-genres: ["قيادة", "مغامرة", "عالم مفتوح"]
+genres: ["Fahren", "Abenteuer", "Open World"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
 ---
-> **قراءة استباقية.** أكدت Xbox في 10 ديسمبر 2026 أن نسخة محسنة من The Simpsons: Hit & Run تصل في صيف 2027 إلى Xbox Series X|S وPS5 وNintendo Switch 2 وSteam، وأن Beenox تتولى التطوير. لم تُعلن تفاصيل كاملة عن التحسينات.
+> **Vorschau, kein Test.** Xbox bestätigte am 10. Dezember 2026 eine überarbeitete Version für Sommer 2027. Entwickelt wird sie von Beenox; angekündigt sind Xbox Series X|S, PS5, Nintendo Switch 2 und Steam.
 
-## سبرينغفيلد ليست مجرد خريطة
+## Springfield ist mehr als eine Karte
 
-قيمة Hit & Run القديمة لم تكن في القيادة وحدها، بل في تحويل عالم The Simpsons التلفزيوني إلى مساحة يمكن التجول فيها والتفاعل مع شخصياتها ومزاحها. المدينة كانت جزءاً من النكتة: الشوارع والأماكن والمواقف تمنح اللاعب شعوراً بأنه دخل حلقة قابلة للعب. لذلك فإن إعادة الإصدار تواجه سؤالاً أصعب من رفع الدقة: هل ما زال تصميم المدينة قادراً على خلق مفاجآت؟
+Der Reiz von Hit & Run lag nie allein im Fahren. Das Spiel machte Springfield zu einem begehbaren Teil der Fernsehserie: Straßen, Figuren und kleine Begegnungen trugen denselben satirischen Ton wie die Vorlage. Die Neuauflage muss deshalb nicht nur die Stadt schöner darstellen, sondern ihre Räume wieder interessant machen.
 
-تقول Xbox إن النسخة الجديدة ستقدم التجربة المحبوبة بمظهر حديث، وإن العرض الأول أظهر تحديثاً في الرسوم مقارنة بالمشهد الافتتاحي الأصلي. هذا تأكيد على اتجاه بصري، وليس دليلاً على إعادة تصميم المهام أو توسيع العالم أو إضافة محتوى.
+Xbox beschreibt die Rückkehr als modernisierte Fassung des bekannten Erlebnisses. Der erste Einblick zeigte eine grafisch überarbeitete Version der ursprünglichen Eröffnungssequenz. Das bestätigt eine visuelle Richtung, sagt aber noch nichts darüber aus, ob Missionen, Streckenführung oder Inhalte erweitert wurden.
 
-## ما الذي ينبغي تحديثه؟
+## Fahrgefühl vor Effekten
 
-أول ما يستحق الفحص هو التحكم بالسيارات. ألعاب القيادة تغيرت كثيراً، لكن لا ينبغي أن تفقد Hit & Run خفتها الكوميدية لصالح محاكاة ثقيلة. المطلوب هو استجابة دقيقة تسمح بالمطاردات والانحرافات من دون أن تجعل كل اصطدام عقوبة مزعجة.
+Eine gute Arcade-Fahrmechanik muss unmittelbar reagieren. Zu schwere Steuerung würde den komödiantischen Charakter bremsen; zu großzügige Physik könnte Verfolgungen bedeutungslos machen. Die Neuauflage sollte den chaotischen Spaß bewahren und zugleich Kameraführung, Kollisionsverhalten und Lesbarkeit der Ziele an heutige Standards anpassen.
 
-ثانياً، تحتاج المهام إلى إيقاع يحتفظ بروح السخرية. إذا بقيت المهام متشابهة أو اعتمدت على مؤقتات قاسية، فلن تنقذها الرسوم الجديدة. أما تحسين نقاط الحفظ ووضوح الأهداف وإتاحة خيارات وصول أفضل، فيمكن أن يجعل التجربة أرحب دون المساس بطابعها.
+Auch die Missionen verdienen Aufmerksamkeit. Wiederholte Zeitrennen oder identische Botengänge verlieren schnell ihren Reiz, selbst wenn die Umgebung vertraut ist. Bessere Checkpoints, verständlichere Ziele und optionale Herausforderungen könnten die Struktur auffrischen, ohne den Ton der Vorlage zu verändern.
 
-## موعد ومعلومات ما زالت غائبة
+## Was noch offen ist
 
-نافذة الإطلاق المعلنة هي صيف 2027، وقد وعدت Xbox بمزيد من التفاصيل في يوم The Simpsons العالمي، 19 أبريل. لم تعلن بعد سياسة الترقية لمالكي النسخة الأصلية، أو تفاصيل الأداء، أو ما إذا كانت هناك إضافات لعب جديدة.
+Der Start ist für Sommer 2027 angekündigt. Weitere Informationen sollen am 19. April, dem World Simpsons Day, folgen. Noch fehlen konkrete Angaben zu Bildrate, Auflösung, zusätzlichen Inhalten und möglichen Upgrade-Regeln für Besitzer der Originalfassung.
 
-**الحكم الاستباقي:** عودة Hit & Run فرصة لإحياء لعبة ذات شخصية واضحة، لكن نجاحها سيعتمد على تحديث الإحساس بالقيادة والمهام، لا على إعادة رسم سبرينغفيلد فقط.
+**Vorläufiges Urteil:** Die Rückkehr nach Springfield hat einen starken emotionalen Ausgangspunkt. Entscheidend wird sein, ob Beenox das Fahrgefühl und die Missionsvielfalt modernisiert — nicht nur die Oberfläche.
 
-### المصادر
+### Quellen
 - [Xbox Wire — The Simpsons: Hit & Run Returns Summer 2027](https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/)
