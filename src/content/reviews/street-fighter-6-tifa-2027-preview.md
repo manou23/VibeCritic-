@@ -9,7 +9,10 @@ date: 2026-12-27
 reviewMode: preview
 sourceId: "vibecritic-preview-street-fighter-6-tifa-2027"
 sourceName: "PlayStation Blog / Capcom"
-sourceUrl: "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+sourceUrl: "https://captown.capcom.com/en/theaters/streetfighter/72"
+youtubeVideoId: "Qdw-FGfclxc"
+youtubeVideoTitle: "Street Fighter 6 — Tifa Gameplay Trailer"
+mediaVerified: true
 platforms: ["PlayStation 5"]
 pros: ["Le combat rapproché correspond à l'identité de Tifa","Le crossover peut rapprocher deux communautés"]
 cons: ["L'équilibre compétitif ne se déduit pas d'une bande-annonce","Les propriétés précises de toutes les attaques restent à découvrir"]
