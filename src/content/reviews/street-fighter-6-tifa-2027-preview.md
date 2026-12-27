@@ -1,9 +1,9 @@
 ---
-title: "تيفا تدخل حلبة ستريت فايتر"
+title: "Tifa entre dans l'arène de Street Fighter"
 originalTitle: "Street Fighter 6 — Tifa"
-headline: "تيفا في Street Fighter 6: كيف تحافظ ضيفة Final Fantasy على إيقاع لعبة قتال تنافسية؟"
-hook: "شخصية محبوبة قادمة من عالم مختلف قد تجذب جمهوراً جديداً، لكن معيار نجاحها في Street Fighter 6 هو وضوح أدواتها وتوازنها داخل الحلبة."
-summary: "تنضم Tifa من Final Fantasy VII Remake إلى Street Fighter 6 في 26 يناير 2027. تحليل استباقي لأسلوبها المعلن وتحدي إدخال شخصية ضيفة في منظومة تنافسية."
+headline: "Tifa dans Street Fighter 6 : comment une héroïne de Final Fantasy peut-elle trouver sa place dans un jeu compétitif ?"
+hook: "Une invitée célèbre peut attirer un nouveau public, mais sa réussite dépendra de la lisibilité de ses outils et de leur équilibre face au roster existant."
+summary: "Tifa, issue de Final Fantasy VII Remake, rejoint Street Fighter 6 le 26 janvier 2027. Analyse des éléments annoncés et des exigences d'un personnage invité dans un jeu de combat."
 type: game
 date: 2026-12-27
 reviewMode: preview
@@ -11,30 +11,30 @@ sourceId: "vibecritic-preview-street-fighter-6-tifa-2027"
 sourceName: "PlayStation Blog / Capcom"
 sourceUrl: "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
 platforms: ["PlayStation 5"]
-pros: ["أسلوب قتال قريب المدى يناسب هوية Tifa","إضافة شخصية معروفة تفتح جسراً بين جمهورين"]
-cons: ["التوازن التنافسي لا يمكن استنتاجه من العرض وحده","لم تُحسم بعد تفاصيل جميع الحركات والإطارات"]
+pros: ["Le combat rapproché correspond à l'identité de Tifa","Le crossover peut rapprocher deux communautés"]
+cons: ["L'équilibre compétitif ne se déduit pas d'une bande-annonce","Les propriétés précises de toutes les attaques restent à découvrir"]
 tags: ["Street Fighter 6", "Tifa", "Final Fantasy VII", "Capcom"]
-genres: ["قتال"]
+genres: ["Combat"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
 ---
-> **قراءة استباقية.** تؤكد Capcom وPlayStation انضمام Tifa من سلسلة Final Fantasy VII Remake إلى Street Fighter 6 في 26 يناير 2027. لا تتضمن المادة تجربة عملية للشخصية أو حكماً على توازنها.
+> **Avant-première éditoriale.** Capcom et PlayStation annoncent l'arrivée de Tifa dans Street Fighter 6 le 26 janvier 2027. Ce texte ne repose pas sur un essai du personnage et ne lui attribue aucune note.
 
-## ضيفة يجب أن تصبح مقاتلة لا مجرد احتفال
+## Une invitée doit devenir une vraie combattante
 
-تيفا شخصية ترتبط في ذاكرة جمهور Final Fantasy بالقتال القريب والسرعة والضربات المتتابعة. لذلك يبدو انتقالها إلى Street Fighter 6 منطقياً على مستوى الهوية: أسلوبها المعلن يستند إلى فنون Zangan-ryu القتالية، ويجمع بين الحركة السريعة والهجمات القريبة وبعض القدرات المرتبطة بالماتيريا. هذه ملامح أولية، لا وصف كامل لمجموعة حركاتها.
+Tifa est associée à la vitesse, aux enchaînements au corps-à-corps et à une présence physique très reconnaissable dans Final Fantasy VII Remake. Les premières informations évoquent le Zangan-ryu, des attaques rapprochées rapides et des capacités liées à la matéria. Cette description donne une direction, mais ne suffit pas à connaître la totalité de son arsenal.
 
-لكن إدخال شخصية ضيفة إلى لعبة تنافسية يختلف عن ظهورها في لعبة قصصية. هنا لا يكفي أن تكون الحركة وفية للشخصية الأصلية؛ يجب أن تكون مقروءة للخصم، وأن تملك نقاط قوة وضعف يمكن تعلمها ومواجهتها. أي حركة قوية ينبغي أن تترك فرصة للرد، وأي أداة دفاعية يجب أن تكون مفهومة ضمن إيقاع اللعبة.
+Dans un jeu compétitif, la fidélité au personnage d'origine n'est qu'une partie du travail. Chaque mouvement doit être lisible pour l'adversaire, ses avantages doivent avoir un coût et ses faiblesses doivent offrir des réponses. Une animation spectaculaire n'est utile que si elle s'inscrit dans les règles communes du jeu.
 
-## اختبار التوازن
+## L'équilibre ne se juge pas sur un montage
 
-تقول المواد الرسمية إن Tifa ستصل في 26 يناير 2027. أما مدى قوتها في اللعب المصنف أو أثرها على المنافسات، فلا يمكن حسمه قبل التجربة والبيانات الفعلية. العروض الدعائية غالباً ما تختار لقطات تجعل الشخصية تبدو سلسة وقوية؛ لكنها لا تعرض بالضرورة كلفة الحركات أو حدودها أو خيارات الخصم ضدها.
+La date annoncée est le 26 janvier 2027. En revanche, la puissance réelle de Tifa en match classé, ses options défensives et sa place dans les compétitions ne peuvent être établies avant les essais et l'observation du jeu en conditions réelles. Les bandes-annonces sélectionnent les séquences les plus impressionnantes ; elles ne montrent pas toujours les risques associés à chaque attaque.
 
-## جسر بين جمهورين
+## Une passerelle entre deux publics
 
-أهمية الإضافة تتجاوز الحنين. قد تدفع لاعبي Final Fantasy إلى تجربة لعبة قتال لم يتابعوها من قبل، لكن استمرارهم يعتمد على سهولة التعلم وعمق النظام. إذا كانت Tifa ممتعة للمبتدئ دون أن تكون مبسطة على نحو مخل، فقد تصبح مدخلاً ناجحاً إلى اللعبة.
+L'arrivée de Tifa peut inciter des joueurs de Final Fantasy à découvrir Street Fighter 6. Pour les retenir, le personnage doit être accessible sans devenir simpliste, et suffisamment profond pour progresser avec lui. C'est là que le crossover peut dépasser le simple événement promotionnel.
 
-**الحكم الاستباقي:** تيفا مرشحة لتكون إضافة جذابة بصرياً وموضوعياً، لكن نجاحها التنافسي سيحدده التوازن، لا شهرة الشخصية.
+**Lecture préliminaire :** Tifa possède une identité de combat cohérente avec le genre. Sa réussite dépendra toutefois de l'équilibre, de la clarté des animations et de la qualité de ses réponses défensives.
 
-### المصادر
-- [PlayStation Blog — إعلان Tifa وموعد 26 يناير 2027](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
+### Sources
+- [PlayStation Blog — annonce de Tifa et date de sortie](https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/)
