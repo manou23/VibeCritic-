@@ -1,9 +1,9 @@
 ---
-title: "ستارفايتر: مغامرة خارج ظل الملحمة"
+title: "Star Wars: Starfighter — una galaxia con nuevos protagonistas"
 originalTitle: "Star Wars: Starfighter"
-headline: "Star Wars: Starfighter تراهن على شخصيات جديدة: هل تستطيع مغامرة مستقلة توسيع المجرة؟"
-hook: "الابتعاد عن الوجوه المألوفة يمنح الفيلم مساحة للتجديد، لكنه يضع على عاتقه مهمة تعريف الجمهور بعالم جديد من دون الاعتماد على الحنين."
-summary: "يصل Star Wars: Starfighter إلى السينما في 28 مايو 2027 بإخراج Shawn Levy وبطولة Ryan Gosling، في مغامرة مستقلة بشخصيات جديدة. قراءة في فرص الابتعاد عن السلاسل المعروفة."
+headline: "Star Wars: Starfighter apuesta por personajes nuevos: ¿puede una aventura independiente ampliar la galaxia?"
+hook: "Alejarse de los rostros conocidos abre espacio para renovar la saga, pero obliga a construir una historia capaz de sostenerse sin depender de la nostalgia."
+summary: "Star Wars: Starfighter llegará a los cines el 28 de mayo de 2027, dirigido por Shawn Levy y protagonizado por Ryan Gosling. Analizamos la oportunidad de contar una aventura independiente."
 type: movie
 date: 2026-12-27
 reviewMode: preview
@@ -11,33 +11,33 @@ sourceId: "vibecritic-preview-star-wars-starfighter-2027"
 sourceName: "The Walt Disney Company / Lucasfilm"
 sourceUrl: "https://thewaltdisneycompany.com/news/star-wars-starfighter/"
 platforms: []
-pros: ["شخصيات جديدة تتيح مدخلاً لمن لم يتابع كل السلسلة","فترة زمنية مختلفة تمنح الفيلم مساحة سردية"]
-cons: ["التفاصيل الكاملة للحبكة ما زالت محدودة","الاستقلال عن السلسلة لا يضمن تلقائياً هوية مميزة"]
+pros: ["Nuevos personajes permiten una puerta de entrada distinta","La época elegida ofrece espacio narrativo propio"]
+cons: ["La sinopsis pública todavía es limitada","Ser independiente no garantiza una identidad cinematográfica singular"]
 tags: ["Star Wars", "Starfighter", "Shawn Levy", "Ryan Gosling", "Lucasfilm"]
-genres: ["خيال علمي", "مغامرة", "أكشن"]
+genres: ["Ciencia ficción", "Aventura", "Acción"]
 aiGenerated: true
 editorialWorkflow: "manual-assisted"
 ---
-> **قراءة استباقية.** تؤكد Lucasfilm موعد العرض في 28 مايو 2027، وإخراج Shawn Levy وبطولة Ryan Gosling. الفيلم مغامرة مستقلة بشخصيات جديدة، تدور بعد أحداث The Rise of Skywalker بنحو خمس سنوات وفق الإعلان الأصلي.
+> **Avance editorial, no crítica.** Lucasfilm confirma el estreno en cines para el 28 de mayo de 2027, la dirección de Shawn Levy y el protagonismo de Ryan Gosling. La historia es una aventura independiente con personajes nuevos.
 
-## المجرة تحتاج إلى أبواب جديدة
+## Una puerta distinta para entrar en la galaxia
 
-تعيش Star Wars مفارقة مألوفة: كلما توسع عالمها، زاد اعتماد بعض الأعمال على شخصيات وأحداث يعرفها الجمهور مسبقاً. يأتي Starfighter بفرصة مختلفة؛ فهو يقدم مغامرة مستقلة وشخصيات جديدة، ويضع Kade Auberon في رحلة تنطلق من مواجهة ماضٍ غامض. هذه نقطة بداية تسمح للفيلم بأن يعرّف المشاهد بالمجرة عبر شخصية لا تحمل تاريخاً طويلاً من المواسم والأفلام.
+Star Wars: Starfighter parte de una decisión interesante: presentar protagonistas nuevos en lugar de construir toda su identidad alrededor de figuras que el público ya conoce. La historia sigue a Kade Auberon, un personaje cuya relación con un pasado misterioso lo empuja a una aventura peligrosa. Es un punto de partida que puede acercar la saga a espectadores que no han seguido cada película o serie.
 
-المؤكد أن Shawn Levy يتولى الإخراج، وأن Ryan Gosling يقود البطولة إلى جانب Matt Smith وMia Goth وAaron Pierre وAmy Adams وآخرين. وحددت Lucasfilm موعد العرض السينمائي في 28 مايو 2027. أما تفاصيل الحبكة الكاملة وطبيعة الصراع، فلا تزال محدودة في المواد المتاحة.
+Lucasfilm sitúa la película aproximadamente cinco años después de The Rise of Skywalker. Shawn Levy dirige y Ryan Gosling encabeza un reparto que incluye a Matt Smith, Mia Goth, Aaron Pierre, Amy Adams y otros intérpretes. La fecha confirmada es el 28 de mayo de 2027. Los detalles de la trama siguen siendo parciales.
 
-## كيف تبدو المغامرة المستقلة؟
+## Independencia no significa borrar la identidad
 
-الاستقلال لا يعني الانفصال عن هوية Star Wars. الجمهور ينتظر إحساساً واضحاً بالمجرة: صراع المصالح، اتساع المسافات، ومزيج التكنولوجيا والأسطورة. لكن الفيلم يحتاج إلى أن يجعل هذه العناصر خلفية لشخصياته، لا معرضاً للإشارات المرجعية. إذا قضى وقتاً طويلاً في تذكير الجمهور بما يعرفه، فقد يضيع الوقت الذي يحتاجه لبناء علاقة مع أبطاله الجدد.
+Una historia nueva todavía necesita sentirse como Star Wars: un universo de conflictos, distancias, tecnología y mitología. El desafío consiste en usar esos elementos como contexto para los personajes, no como una colección de referencias destinadas a provocar reconocimiento. Si la película dedica demasiado tiempo a recordar al espectador lo que ya sabe, puede dejar poco espacio para que Kade y sus aliados desarrollen una identidad propia.
 
-وجود Levy يثير توقعاً بإيقاع مغامرة سريع، لكن ذلك يظل تحليلاً لا ضماناً لنبرة الفيلم. كما أن الإعلان عن فترة زمنية جديدة نسبياً يفتح احتمالاً لتناول آثار الأحداث الكبرى من منظور أصغر، دون الحاجة إلى إعادة سردها.
+La participación de Levy permite esperar una aventura de ritmo ágil, pero eso es una expectativa editorial, no un hecho confirmado sobre el tono final. Lo decisivo será que el conflicto tenga consecuencias personales y que el pasado del protagonista influya en sus decisiones presentes.
 
-## اختبار الشخصية قبل المعركة
+## El personaje antes que el espectáculo
 
-قد يكون السؤال الأكثر أهمية هو ما الذي يريده Kade، وما الذي يجبره على إعادة النظر في نفسه. الفيلم الذي يملك بطلاً جديداً يحتاج إلى رغبة واضحة ومخاطرة شخصية ملموسة. المشاهد الفضائية وحدها لا تكفي لتكوين مغامرة تستحق البقاء في الذاكرة.
+Las batallas espaciales pueden ofrecer escala, pero una aventura necesita una motivación emocional que las conecte. La película tendrá que explicar qué quiere Kade, qué teme perder y por qué esta travesía solo puede ocurrirle a él. Sin ese centro, los escenarios pueden resultar vistosos y olvidables.
 
-**الحكم الاستباقي:** Starfighter يملك فرصة لتوسيع Star Wars عبر باب مستقل، لكن قوته ستتحدد بمدى تميز أبطاله وحكايته، لا بحجم المجرة التي يتحركون فيها.
+**Lectura preliminar:** Starfighter tiene la oportunidad de abrir una ruta nueva para Star Wars. Su valor dependerá de la personalidad de sus protagonistas y de la fuerza de su historia, no del tamaño de la galaxia.
 
-### المصادر
+### Fuentes
 - [Lucasfilm / Disney — Star Wars: Starfighter](https://thewaltdisneycompany.com/news/star-wars-starfighter/)
-- [Disney — أداء الإعلان التشويقي في ديسمبر 2026](https://thewaltdisneycompany.com/news/star-wars-starfighter-teaser-trailer-views/)
+- [Disney — datos del teaser publicados el 2 de diciembre de 2026](https://thewaltdisneycompany.com/news/star-wars-starfighter-teaser-trailer-views/)
