@@ -666,7 +666,7 @@ export async function discoverCandidate(state) {
       get(tmdb("movie/popular",{page:1})).catch(()=>({results:[]})),
       get(tmdb("tv/popular",{page:1})).catch(()=>({results:[]}))
     ];
-    for (const page of [1,2,3]) {
+    for (const page of [1,2,3,4,5,6,7,8]) {
       tmdbRequests.push(
         get(tmdb("discover/movie",{page,sort_by:"popularity.desc",include_adult:false,"primary_release_date.gte":"2024-01-01","primary_release_date.lte":previewLimit})).catch(()=>({results:[]})),
         get(tmdb("discover/tv",{page,sort_by:"popularity.desc","first_air_date.gte":"2024-01-01","first_air_date.lte":previewLimit})).catch(()=>({results:[]}))
@@ -684,7 +684,7 @@ export async function discoverCandidate(state) {
   if (env.RAWG_API_KEY) {
     // RAWG's added ordering alone can be dominated by older releases. Bound results to
     // eligible release years and inspect multiple pages for a broader, fresher game pool.
-    const gamePages = await Promise.all([1,2,3].map(page =>
+    const gamePages = await Promise.all([1,2,3,4,5].map(page =>
       get("https://api.rawg.io/api/games?"+new URLSearchParams({
         key:env.RAWG_API_KEY,
         ordering:"-added",
