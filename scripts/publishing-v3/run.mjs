@@ -115,7 +115,8 @@ const result = await withRunLock(async () => {
         return { action:"daily-free-budget-reached", key:job.key, ...daily };
       }
       let evidenceReady = false;
-      for (let candidateAttempt = 0; candidateAttempt < 5; candidateAttempt++) {
+      const maxCandidateAttempts = Math.max(1,Math.min(10,Number(process.env.PUBLISHER_V3_MAX_CANDIDATE_ATTEMPTS)||8));
+      for (let candidateAttempt = 0; candidateAttempt < maxCandidateAttempts; candidateAttempt++) {
         transition(job,"researching");
         try {
           job.evidence = await collectEvidence(job.item);
@@ -141,7 +142,7 @@ const result = await withRunLock(async () => {
           await saveState(state);
         }
       }
-      if (!evidenceReady) return { action:"candidate-scan-limit-reached", attempts:5 };
+      if (!evidenceReady) return { action:"candidate-scan-limit-reached", attempts:maxCandidateAttempts };
       transition(job,"writing");
       await saveState(state);
       const generated = await writeArticle(job.evidence);
