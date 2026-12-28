@@ -904,7 +904,7 @@ export async function collectEvidence(candidate) {
   const editorialReviews = reviewResearch.sources;
   const {isPreview,hasCriticalEvidence,hasAudienceEvidence,reviewReadiness} = determineReviewReadiness({preview:candidate.preview,releaseDate:metadata.releaseDate,votes:metadata.votes,rating:metadata.rating,editorialReviews});
   if(reviewReadiness === "limited") {
-    throw new Error("Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews="+editorialReviews.length+", audienceVotes="+(Number(metadata.votes)||0));
+    throw new Error("Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews="+editorialReviews.length+", audienceVotes="+(Number(metadata.votes)||0)+", research="+JSON.stringify({feedsSearched:reviewResearch.feedsSearched,feedItems:reviewResearch.feedItems,candidatesFound:reviewResearch.candidatesFound,articlesFetched:reviewResearch.articlesFetched,fetchDiagnostics:reviewResearch.fetchDiagnostics||null}));
   }
   // Spend YouTube quota only after the candidate has passed the evidence gate.
   const youtubeTrailer = await findOfficialYoutubeTrailer(candidate.name,candidate.type);
