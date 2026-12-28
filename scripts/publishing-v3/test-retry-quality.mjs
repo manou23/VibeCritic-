@@ -26,6 +26,13 @@ assert.ok(compactRetry.length<12000,"provider repair prompt should stay bounded 
 assert.match(compactRetry,/independent review evidence/);
 assert.doesNotMatch(compactRetry,/A very large original prompt/);
 
+const publisherRetry=buildQualityRetryPrompt("base",{body:"مسودة" },new Error("Scored review must identify at least two independent critical publishers in its analysis"),0,"repair","rewrite",largeEvidence);
+assert.match(publisherRetry,/requiredPublisherNames/);
+assert.match(publisherRetry,/ign/);
+assert.match(publisherRetry,/gamespot/);
+assert.match(publisherRetry,/اسمَي ناشرين مستقلين/);
+assert.ok(publisherRetry.includes("independent review evidence ".repeat(23).slice(0,100)),"publisher evidence excerpts must remain available to the repair prompt");
+
 const headingsRetry=buildQualityRetryPrompt("base prompt",{body:"مسودة قصيرة"},new Error("Article needs at least three distinct analysis headings (found 2)"),0,"repair lists","rewrite");
 assert.match(headingsRetry,/ثلاثة عناوين تحليلية مستقلة على الأقل/);
 assert.match(headingsRetry,/3 إلى 5 أقسام مختلفة/);
