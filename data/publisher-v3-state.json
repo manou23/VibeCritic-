@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-28T19:18:02.515Z",
+  "updatedAt": "2026-12-28T22:30:22.667Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -17641,14 +17641,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 2,
+      "attempts": 3,
       "createdAt": "2026-12-19T16:19:05.697Z",
-      "updatedAt": "2026-12-22T22:10:05.194Z",
-      "nextAttemptAt": "2026-12-28T22:10:05.194Z",
+      "updatedAt": "2026-12-28T22:27:24.698Z",
+      "nextAttemptAt": "2027-01-09T22:27:24.698Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=16",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=20, research={\"feedsSearched\":43,\"feedItems\":620,\"candidatesFound\":29,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":29,\"httpErrors\":3,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":26,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1117898": {
@@ -19840,6 +19840,109 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1697911": {
+      "key": "movie:1697911",
+      "type": "movie",
+      "id": "1697911",
+      "title": "Drummer Boy",
+      "item": {
+        "type": "movie",
+        "id": "1697911",
+        "name": "Drummer Boy",
+        "date": "2026-11-05",
+        "preview": false,
+        "popularity": 22.9467,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-28T22:27:26.910Z",
+      "updatedAt": "2026-12-28T22:27:30.259Z",
+      "nextAttemptAt": "2026-12-31T22:27:30.259Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=1, audienceVotes=29, research={\"feedsSearched\":43,\"feedItems\":682,\"candidatesFound\":10,\"articlesFetched\":1,\"fetchDiagnostics\":{\"attempted\":10,\"httpErrors\":2,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":2,\"fetchExceptions\":0,\"aggregatorResolved\":2,\"resolutionFailed\":5,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[\"screenrant.com\",\"variety.com\"]}}",
+      "resumeStatus": "queued"
+    },
+    "series:339439": {
+      "key": "series:339439",
+      "type": "series",
+      "id": "339439",
+      "title": "Midnight Diner 6",
+      "item": {
+        "type": "series",
+        "id": "339439",
+        "name": "Midnight Diner 6",
+        "date": "2026-10-21",
+        "preview": false,
+        "popularity": 35.0465,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-28T22:27:34.453Z",
+      "updatedAt": "2026-12-28T22:27:34.555Z",
+      "nextAttemptAt": "2026-12-31T22:27:34.555Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Primary catalog description is too thin",
+      "resumeStatus": "queued"
+    },
+    "series:284833": {
+      "key": "series:284833",
+      "type": "series",
+      "id": "284833",
+      "title": "Avatar: Seven Havens",
+      "item": {
+        "type": "series",
+        "id": "284833",
+        "name": "Avatar: Seven Havens",
+        "date": "2026-10-09",
+        "preview": false,
+        "popularity": 31.0286,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-28T22:27:36.290Z",
+      "updatedAt": "2026-12-28T22:30:18.228Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "series:288673": {
+      "key": "series:288673",
+      "type": "series",
+      "id": "288673",
+      "title": "Carrie",
+      "item": {
+        "type": "series",
+        "id": "288673",
+        "name": "Carrie",
+        "date": "2026-10-07",
+        "preview": false,
+        "popularity": 31.0244,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-28T22:30:22.665Z",
+      "updatedAt": "2026-12-28T22:30:22.665Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -20041,8 +20144,8 @@
     },
     "2026-12-28": {
       "articles": 0,
-      "requests": 7,
-      "tokens": 18235
+      "requests": 11,
+      "tokens": 23521
     }
   },
   "history": [],
