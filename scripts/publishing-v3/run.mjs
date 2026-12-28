@@ -286,9 +286,9 @@ const result = await withRunLock(async () => {
 console.log("VibeCritic Publishing V3:",JSON.stringify(result));
 if (process.env.GITHUB_OUTPUT) {
   await fs.appendFile(process.env.GITHUB_OUTPUT,
-    "action=" + String(result.action || "unknown").replace(/[\\r\\n]/g," ") + "\\n" +
-    "new_article_created=" + (result.newArticleCreated === true ? "true" : "false") + "\\n" +
-    "article_url=" + String(result.url || "").replace(/[\\r\\n]/g," ") + "\\n"
+    "action=" + String(result.action || "unknown").replace(/[\r\n]/g," ") + "\n" +
+    "new_article_created=" + (result.newArticleCreated === true ? "true" : "false") + "\n" +
+    "article_url=" + String(result.url || "").replace(/[\r\n]/g," ") + "\n"
   );
 }
 if (process.env.GITHUB_STEP_SUMMARY) {
