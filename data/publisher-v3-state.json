@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-27T20:41:36.841Z",
+  "updatedAt": "2026-12-28T07:16:09.379Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18555,10 +18555,10 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-22T15:03:15.550Z",
-      "updatedAt": "2026-12-23T16:16:07.978Z",
-      "nextAttemptAt": "2026-12-26T16:16:07.978Z",
+      "updatedAt": "2026-12-28T07:16:09.378Z",
+      "nextAttemptAt": "2027-01-03T07:16:09.378Z",
       "evidence": null,
       "sections": [],
       "article": null,
@@ -19753,6 +19753,11 @@
       "articles": 0,
       "requests": 17,
       "tokens": 62061
+    },
+    "2026-12-28": {
+      "articles": 0,
+      "requests": 0,
+      "tokens": 0
     }
   },
   "history": [],
