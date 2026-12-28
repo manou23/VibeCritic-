@@ -76,7 +76,7 @@ jobs:
         run: node scripts/publishing-v3/run.mjs
       - name: Validate and build new article
         id: build
-        if: success()
+        if: success() && (steps.publisher.outputs.new_article_created == 'true' || steps.publisher.outputs.action == 'deployment-verified')
         env:
           CF_PAGES: '1'
         run: |
@@ -122,3 +122,16 @@ jobs:
           done
           echo "Could not checkpoint V3 after five safe rebase/push attempts."
           exit 1
+
+      - name: Reject false-success publishing cycles
+        if: success()
+        env:
+          PUBLISH_ACTION: ${{ steps.publisher.outputs.action }}
+          NEW_ARTICLE_CREATED: ${{ steps.publisher.outputs.new_article_created }}
+        run: |
+          if [ "$NEW_ARTICLE_CREATED" = "true" ] || [ "$PUBLISH_ACTION" = "deployment-verified" ]; then
+            echo "A real article creation or live deployment verification was confirmed."
+          else
+            echo "::error::V3 completed without creating a new article or verifying a previously deployed article. The queue checkpoint was saved, but this cycle is not a successful publication."
+            exit 1
+          fi
