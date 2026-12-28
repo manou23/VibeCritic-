@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-28T13:16:30.862Z",
+  "updatedAt": "2026-12-28T16:16:33.459Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18711,10 +18711,10 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-23T19:16:13.325Z",
-      "updatedAt": "2026-12-23T19:16:20.359Z",
-      "nextAttemptAt": "2026-12-26T19:16:20.359Z",
+      "updatedAt": "2026-12-28T16:16:25.764Z",
+      "nextAttemptAt": "2027-01-03T16:16:25.764Z",
       "evidence": null,
       "sections": [],
       "article": null,
@@ -19580,6 +19580,58 @@
       "sections": [],
       "article": null,
       "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=1",
+      "resumeStatus": "queued"
+    },
+    "series:326985": {
+      "key": "series:326985",
+      "type": "series",
+      "id": "326985",
+      "title": "Paata Kurullo",
+      "item": {
+        "type": "series",
+        "id": "326985",
+        "name": "Paata Kurullo",
+        "date": "2024-05-10",
+        "preview": false,
+        "popularity": 39.1799,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-28T16:16:28.961Z",
+      "updatedAt": "2026-12-28T16:16:29.751Z",
+      "nextAttemptAt": "2026-12-31T16:16:29.751Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0",
+      "resumeStatus": "queued"
+    },
+    "series:138502": {
+      "key": "series:138502",
+      "type": "series",
+      "id": "138502",
+      "title": "X-Men '97",
+      "item": {
+        "type": "series",
+        "id": "138502",
+        "name": "X-Men '97",
+        "date": "2024-03-20",
+        "preview": false,
+        "popularity": 38.1183,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-28T16:16:30.684Z",
+      "updatedAt": "2026-12-28T16:16:33.459Z",
+      "nextAttemptAt": "2026-12-31T16:16:33.459Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "No verified official YouTube trailer found for X-Men '97",
       "resumeStatus": "queued"
     }
   },
