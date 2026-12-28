@@ -115,7 +115,8 @@ const result = await withRunLock(async () => {
         return { action:"daily-free-budget-reached", key:job.key, ...daily };
       }
       let evidenceReady = false;
-      for (let candidateAttempt = 0; candidateAttempt < 5; candidateAttempt++) {
+      const maxCandidateAttempts = Math.max(1,Math.min(10,Number(process.env.PUBLISHER_V3_MAX_CANDIDATE_ATTEMPTS)||8));
+      for (let candidateAttempt = 0; candidateAttempt < maxCandidateAttempts; candidateAttempt++) {
         transition(job,"researching");
         try {
           job.evidence = await collectEvidence(job.item);
@@ -141,7 +142,7 @@ const result = await withRunLock(async () => {
           await saveState(state);
         }
       }
-      if (!evidenceReady) return { action:"candidate-scan-limit-reached", attempts:5 };
+      if (!evidenceReady) return { action:"candidate-scan-limit-reached", attempts:maxCandidateAttempts };
       transition(job,"writing");
       await saveState(state);
       const generated = await writeArticle(job.evidence);
@@ -283,6 +284,13 @@ const result = await withRunLock(async () => {
   }
 });
 console.log("VibeCritic Publishing V3:",JSON.stringify(result));
+if (process.env.GITHUB_OUTPUT) {
+  await fs.appendFile(process.env.GITHUB_OUTPUT,
+    "action=" + String(result.action || "unknown").replace(/[\r\n]/g," ") + "\n" +
+    "new_article_created=" + (result.newArticleCreated === true ? "true" : "false") + "\n" +
+    "article_url=" + String(result.url || "").replace(/[\r\n]/g," ") + "\n"
+  );
+}
 if (process.env.GITHUB_STEP_SUMMARY) {
   await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,"## VibeCritic Publishing V3\n- Result: "+result.action+"\n- New article created in this run: "+(result.newArticleCreated ? "yes" : "no")+"\n- Article: "+(result.url||"—")+"\n- Next candidate: "+(result.nextKey||"—")+"\n- Evidence recheck: "+(result.retryAt||"—")+"\n");
 }
