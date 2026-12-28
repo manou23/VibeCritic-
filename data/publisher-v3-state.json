@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-28T16:16:33.459Z",
+  "updatedAt": "2026-12-28T17:55:06.224Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -1997,10 +1997,10 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-23T10:16:15.927Z",
-      "updatedAt": "2026-12-23T21:21:06.130Z",
-      "nextAttemptAt": "2026-12-26T21:21:06.130Z",
+      "updatedAt": "2026-12-28T17:52:39.520Z",
+      "nextAttemptAt": "2027-01-03T17:52:39.520Z",
       "evidence": null,
       "sections": [],
       "article": null,
@@ -19633,6 +19633,57 @@
       "article": null,
       "lastError": "No verified official YouTube trailer found for X-Men '97",
       "resumeStatus": "queued"
+    },
+    "movie:1372443": {
+      "key": "movie:1372443",
+      "type": "movie",
+      "id": "1372443",
+      "title": "Mr. Irrelevant",
+      "item": {
+        "type": "movie",
+        "id": "1372443",
+        "name": "Mr. Irrelevant",
+        "date": "2026-12-25",
+        "preview": false,
+        "popularity": 28.2441,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-28T17:52:40.687Z",
+      "updatedAt": "2026-12-28T17:55:04.841Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
+    },
+    "movie:1492198": {
+      "key": "movie:1492198",
+      "type": "movie",
+      "id": "1492198",
+      "title": "Artificial",
+      "item": {
+        "type": "movie",
+        "id": "1492198",
+        "name": "Artificial",
+        "date": "2026-12-25",
+        "preview": false,
+        "popularity": 22.2636,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-28T17:55:06.224Z",
+      "updatedAt": "2026-12-28T17:55:06.224Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19834,8 +19885,8 @@
     },
     "2026-12-28": {
       "articles": 0,
-      "requests": 0,
-      "tokens": 0
+      "requests": 3,
+      "tokens": 13039
     }
   },
   "history": [],

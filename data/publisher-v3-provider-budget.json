@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-27",
-  "updatedAt": "2026-12-27T19:19:06.645Z",
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T17:55:04.840Z",
   "providers": {
     "openai": {
       "usedTokens": 0,
@@ -11,23 +11,23 @@
       "blockedReason": "openai HTTP 429: {\n  \"error\": {\n    \"code\": \"rate_limit_exceeded\",\n    \"message\": \"Rate limit reached for gpt-6-luna in organization org-d11KGh0l38LFsp0xJXSMwJHT on tokens per min (TPM): Limit 100000, Used 98764, Requested 3322. Please try "
     },
     "gemini": {
-      "usedTokens": 96942,
+      "usedTokens": 22764,
       "reservedTokens": 0,
-      "dailyRequests": 10,
+      "dailyRequests": 2,
       "blockedUntil": 0,
       "blockedReason": ""
     },
     "groq": {
-      "usedTokens": 21291,
+      "usedTokens": 5035,
       "reservedTokens": 0,
-      "dailyRequests": 5,
+      "dailyRequests": 1,
       "blockedUntil": 0,
       "blockedReason": ""
     },
     "openrouter": {
-      "usedTokens": 15967,
+      "usedTokens": 0,
       "reservedTokens": 0,
-      "dailyRequests": 2,
+      "dailyRequests": 0,
       "blockedUntil": 0,
       "blockedReason": ""
     }
