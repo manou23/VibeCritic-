@@ -161,6 +161,7 @@ export function buildPrompt(evidence) {
     "لا تضع داخل body قسمي ## الحكم النهائي أو ## هل يستحق وقتك؟؛ فهما يعرضان في حقول verdict وsummary/مكونات الصفحة المنفصلة. لا تكرر pros وcons داخل body؛ اجعلها في مصفوفتَي JSON المخصصتين.",
     "قدّم تفاصيل محددة لا كلاماً إنشائياً عاماً. اربط كل معلومة أو استنتاج نقدي محدد بالمصدر المناسب بذكر اسم الناشر داخل الفقرة، وميّز بوضوح بين المعلومة الرسمية ورأي الناقد والاستنتاج التحريري. قارن بين المصادر النقدية المستقلة ولا تنسب رأي مصدر واحد إلى إجماع النقاد. لا تخترع أحداثاً أو مشاهد أو آليات لعب أو أداءً أو مشكلات تقنية أو انطباعات تجربة مباشرة. إذا لم تتوفر أدلة كافية على عنصر بعينه، لا تملأ الفراغ بالتخمين.",
     "استخدم المصادر النقدية المستقلة المتاحة واذكر أسماء ناشريها بوضوح. لخّص نقاط الاتفاق والاختلاف دون ادعاء إجماع غير موجود. يمكن الاستفادة من قسم Reception في ويكيبيديا كملخص ثانوي لاستقبال النقاد، مع نسبته صراحة إلى ويكيبيديا وعدم تقديمه كمصدر أولي. استخدم TMDB والبيانات الرسمية للحقائق التعريفية والإنتاجية، وOMDb لمؤشرات Rotten Tomatoes وMetacritic عند توفرها مع تاريخ الفحص. لا تخلط تقييمات المنصات بدرجة VibeCritic. لا تمنح أي محور درجة إلا إذا دعمه نقد منشور واضح.",
+    "شرط إسناد إلزامي للمراجعة ذات الدرجة: اذكر داخل body اسمَي ناشرين نقديين مستقلين على الأقل من قائمة requiredPublisherNames في الأدلة، واكتب اسم كل ناشر باللاتينية كما هو معروض في القائمة (مثلاً IGN أو GameSpot) داخل فقرة تحليلية، لا في قائمة المصادر وحدها. قارن رأي المصدرين فقط في الجوانب التي يثبتها مقتطف كل مصدر. لا تخترع ناشراً أو رأياً ولا تذكر ناشراً لا يسنده ملف الأدلة.",
     "اختم verdict بتوصية تحريرية صريحة ومعللة: هل يستحق المشاهدة/اللعب، ولأي جمهور، وما أهم سبب قد يجعل شخصاً يتجاوزه. لا تدّع تجربة مباشرة. لا تضع رقماً نهائياً في verdict أو body من عندك؛ سيُحتسب الرقم آلياً من درجات المحاور.",
     "إذا تضمن ملف الأدلة متوسط تقييم جمهور أو عدد أصوات من منصة، فاذكره فقط بوصفه مؤشراً جماهيرياً ثانوياً منسوباً بوضوح إلى مصدره، ولا تستخدمه بديلاً عن حكم VibeCritic التحريري أو عن الدرجات المستقلة للمحاور.",
     "أخرج JSON كاملاً صالحاً فقط بالمفاتيح: headline, summary, verdict, body, scores, pros, cons.",
@@ -190,13 +191,15 @@ function buildCompactQualityRetryContext(evidence) {
     .map(source=>({
       name:source.name,title:source.title,publishedAt:source.publishedAt,
       url:source.url,kind:source.kind,
-      extract:String(source.extract||"").slice(0,source.kind==="independent-review"?320:180)
+      extract:String(source.extract||"").slice(0,source.kind==="independent-review"?700:180)
     }));
+  const requiredPublisherNames=[...new Map(sources.filter(source=>source.kind==="independent-review").map(source=>{let domain="";try{domain=new URL(source.url).hostname.toLowerCase().replace(/^www\\./,"");}catch{}const token=domain.split(".")[0]||"";return [token,{name:String(source.name||token),token,domain}];}).filter(([token])=>token)).values()];
   const compactEvidence={
     title:packed.title,type:packed.type,sourceId:packed.sourceId,
     releaseDate:packed.releaseDate,reviewReadiness:packed.reviewReadiness,
     overview:String(packed.overview||"").slice(0,350),
     sources,
+    requiredPublisherNames,
     rating:packed.rating,ratingScale:packed.ratingScale,votes:packed.votes,
     youtubeVideoId:packed.youtubeVideoId,youtubeVideoTitle:packed.youtubeVideoTitle,
     genres:(packed.genres||[]).slice(0,5),platforms:(packed.platforms||[]).slice(0,5)
@@ -211,6 +214,12 @@ export function buildQualityRetryPrompt(prompt, draft, qualityError, minimumWord
   const message = String(qualityError?.message || qualityError || "quality validation failed");
   const context = evidence ? buildCompactQualityRetryContext(evidence) : prompt;
   const retryDraft = evidence ? compactDraftForRetry(draft) : draft;
+  if (/Scored review must identify at least two independent critical publishers in its analysis/i.test(message)) {
+    return context
+      + "\\n\\nفشل شرط إسناد النقد: يجب أن تذكر في متن body اسمَي ناشرين مستقلين على الأقل من requiredPublisherNames كما وردا حرفياً باللاتينية. اذكر كل اسم داخل فقرة تحليلية مرتبطة فعلاً بمقتطف ذلك الناشر، وقارن بين نقطتي الاتفاق أو الاختلاف المدعومتين. لا يكفي وضع الأسماء في قائمة المصادر أو المقدمة، ولا تكتفِ بعبارة «النقاد». لا تضف أي ناشر أو رأي غير موجود في الأدلة. حافظ على بقية الحقائق والدرجات الصحيحة وأعد JSON كاملاً. المسودة السابقة: "
+      + JSON.stringify(retryDraft)
+      + "\\n\\n" + repairGuidance;
+  }
   if (/Article needs at least three distinct analysis headings/i.test(message)) {
     return context
       + "\n\nفشل فحص بنية التحليل: يجب أن يحتوي body على ثلاثة عناوين تحليلية مستقلة على الأقل بصيغة Markdown (## أو ###). أعد بناء المتن مع 3 إلى 5 أقسام مختلفة فعلاً، ولكل قسم تحليل محدد مرتبط بالأدلة، لا تغيّر العناوين شكلياً ولا تكرر الفكرة نفسها. احتفظ بالمعلومات الصحيحة في المسودة، ولا تضف وقائع أو مصادر أو تجربة شخصية غير موثقة. أعد JSON كاملاً صالحاً مع الحفاظ على الحقول والدرجات الصحيحة. المسودة السابقة: "
