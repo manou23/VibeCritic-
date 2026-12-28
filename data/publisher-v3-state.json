@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-28T17:55:06.224Z",
+  "updatedAt": "2026-12-28T19:18:02.515Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18761,16 +18761,17 @@
         "popularity": 33.473,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-24T07:17:25.812Z",
-      "updatedAt": "2026-12-24T07:17:25.812Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-28T19:16:24.164Z",
+      "nextAttemptAt": "2026-12-31T19:16:24.164Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4, research={\"feedsSearched\":43,\"feedItems\":0,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
     },
     "series:297430": {
       "key": "series:297430",
@@ -19684,6 +19685,161 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:334919": {
+      "key": "series:334919",
+      "type": "series",
+      "id": "334919",
+      "title": "Call the Midwife: Sisters in Arms",
+      "item": {
+        "type": "series",
+        "id": "334919",
+        "name": "Call the Midwife: Sisters in Arms",
+        "date": "2026-12-25",
+        "preview": false,
+        "popularity": 19.9241,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-28T19:16:26.021Z",
+      "updatedAt": "2026-12-28T19:16:28.174Z",
+      "nextAttemptAt": "2026-12-31T19:16:28.174Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=5, research={\"feedsSearched\":43,\"feedItems\":297,\"candidatesFound\":5,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":5,\"httpErrors\":2,\"untrustedFinalUrl\":1,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":2,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1234054": {
+      "key": "movie:1234054",
+      "type": "movie",
+      "id": "1234054",
+      "title": "Rafadan Tayfa: Gordion",
+      "item": {
+        "type": "movie",
+        "id": "1234054",
+        "name": "Rafadan Tayfa: Gordion",
+        "date": "2026-12-24",
+        "preview": false,
+        "popularity": 35.8936,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-28T19:16:29.484Z",
+      "updatedAt": "2026-12-28T19:16:29.522Z",
+      "nextAttemptAt": "2026-12-31T19:16:29.522Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Primary catalog description is too thin",
+      "resumeStatus": "queued"
+    },
+    "movie:1713187": {
+      "key": "movie:1713187",
+      "type": "movie",
+      "id": "1713187",
+      "title": "Thagappan",
+      "item": {
+        "type": "movie",
+        "id": "1713187",
+        "name": "Thagappan",
+        "date": "2026-12-24",
+        "preview": false,
+        "popularity": 23.9006,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-28T19:16:30.752Z",
+      "updatedAt": "2026-12-28T19:16:30.782Z",
+      "nextAttemptAt": "2026-12-31T19:16:30.782Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Primary catalog description is too thin",
+      "resumeStatus": "queued"
+    },
+    "movie:1391239": {
+      "key": "movie:1391239",
+      "type": "movie",
+      "id": "1391239",
+      "title": "The Debut",
+      "item": {
+        "type": "movie",
+        "id": "1391239",
+        "name": "The Debut",
+        "date": "2026-12-10",
+        "preview": false,
+        "popularity": 31.9788,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-28T19:16:31.677Z",
+      "updatedAt": "2026-12-28T19:16:36.387Z",
+      "nextAttemptAt": "2026-12-31T19:16:36.387Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=1, audienceVotes=26, research={\"feedsSearched\":43,\"feedItems\":2056,\"candidatesFound\":48,\"articlesFetched\":1,\"fetchDiagnostics\":{\"attempted\":48,\"httpErrors\":16,\"untrustedFinalUrl\":5,\"shortOrEmptyArticle\":3,\"fetchExceptions\":0,\"aggregatorResolved\":4,\"resolutionFailed\":23,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[\"slashfilm.com\",\"hollywoodreporter.com\",\"indiewire.com\",\"variety.com\"]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1395627": {
+      "key": "movie:1395627",
+      "type": "movie",
+      "id": "1395627",
+      "title": "Vrushakarma",
+      "item": {
+        "type": "movie",
+        "id": "1395627",
+        "name": "Vrushakarma",
+        "date": "2026-12-03",
+        "preview": false,
+        "popularity": 29.4217,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-28T19:16:37.703Z",
+      "updatedAt": "2026-12-28T19:18:00.997Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: openrouter output truncated at token limit (finish_reason=length); initial draft failed local quality validation: Article needs at least three distinct analysis headings",
+      "resumeStatus": null
+    },
+    "series:301354": {
+      "key": "series:301354",
+      "type": "series",
+      "id": "301354",
+      "title": "Sword & Silence",
+      "item": {
+        "type": "series",
+        "id": "301354",
+        "name": "Sword & Silence",
+        "date": "2026-11-14",
+        "preview": false,
+        "popularity": 29.4692,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-28T19:18:02.515Z",
+      "updatedAt": "2026-12-28T19:18:02.515Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -19885,8 +20041,8 @@
     },
     "2026-12-28": {
       "articles": 0,
-      "requests": 3,
-      "tokens": 13039
+      "requests": 7,
+      "tokens": 18235
     }
   },
   "history": [],

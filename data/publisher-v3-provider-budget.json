@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T17:55:04.840Z",
+  "updatedAt": "2026-12-28T19:18:00.996Z",
   "providers": {
     "openai": {
       "usedTokens": 0,
@@ -13,21 +13,21 @@
     "gemini": {
       "usedTokens": 22764,
       "reservedTokens": 0,
-      "dailyRequests": 2,
-      "blockedUntil": 0,
-      "blockedReason": ""
+      "dailyRequests": 4,
+      "blockedUntil": 1798486338456,
+      "blockedReason": "gemini blocked for this run after a quota/rate-limit response"
     },
     "groq": {
-      "usedTokens": 5035,
+      "usedTokens": 10231,
       "reservedTokens": 0,
-      "dailyRequests": 1,
+      "dailyRequests": 2,
       "blockedUntil": 0,
       "blockedReason": ""
     },
     "openrouter": {
       "usedTokens": 0,
       "reservedTokens": 0,
-      "dailyRequests": 0,
+      "dailyRequests": 1,
       "blockedUntil": 0,
       "blockedReason": ""
     }
