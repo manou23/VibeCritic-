@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-28T10:16:12.863Z",
+  "updatedAt": "2026-12-28T13:16:30.862Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18581,10 +18581,10 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-22T16:17:08.470Z",
-      "updatedAt": "2026-12-23T19:16:10.684Z",
-      "nextAttemptAt": "2026-12-26T19:16:10.684Z",
+      "updatedAt": "2026-12-28T13:16:28.770Z",
+      "nextAttemptAt": "2027-01-03T13:16:28.770Z",
       "evidence": null,
       "sections": [],
       "article": null,
@@ -19555,6 +19555,32 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:341099": {
+      "key": "series:341099",
+      "type": "series",
+      "id": "341099",
+      "title": "Spirit Circle",
+      "item": {
+        "type": "series",
+        "id": "341099",
+        "name": "Spirit Circle",
+        "date": "2026-12-27",
+        "preview": false,
+        "popularity": 11.0262,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-28T13:16:29.944Z",
+      "updatedAt": "2026-12-28T13:16:30.861Z",
+      "nextAttemptAt": "2026-12-31T13:16:30.861Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=1",
+      "resumeStatus": "queued"
     }
   },
   "providers": {},
