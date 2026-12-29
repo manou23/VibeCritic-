@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-29T16:17:36.496Z",
+  "updatedAt": "2026-12-29T19:19:21.873Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -3402,14 +3402,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-24T10:39:12.029Z",
-      "updatedAt": "2026-12-24T19:16:10.342Z",
-      "nextAttemptAt": "2026-12-27T19:16:10.342Z",
+      "updatedAt": "2026-12-29T19:16:26.364Z",
+      "nextAttemptAt": "2027-01-04T19:16:26.364Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=17",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=17, research={\"feedsSearched\":43,\"feedItems\":110,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "series:243875": {
@@ -20719,6 +20719,135 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:274660": {
+      "key": "series:274660",
+      "type": "series",
+      "id": "274660",
+      "title": "The Melody of Love",
+      "item": {
+        "type": "series",
+        "id": "274660",
+        "name": "The Melody of Love",
+        "date": "2026-11-29",
+        "preview": false,
+        "popularity": 29.3965,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-29T19:16:28.472Z",
+      "updatedAt": "2026-12-29T19:16:30.932Z",
+      "nextAttemptAt": "2027-01-01T19:16:30.932Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=6, research={\"feedsSearched\":43,\"feedItems\":34,\"candidatesFound\":1,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":1,\"httpErrors\":1,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1491920": {
+      "key": "movie:1491920",
+      "type": "movie",
+      "id": "1491920",
+      "title": "Kung Fu Soccer",
+      "item": {
+        "type": "movie",
+        "id": "1491920",
+        "name": "Kung Fu Soccer",
+        "date": "2026-07-11",
+        "preview": false,
+        "popularity": 21.2534,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-29T19:16:32.359Z",
+      "updatedAt": "2026-12-29T19:16:34.047Z",
+      "nextAttemptAt": "2027-01-01T19:16:34.047Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=62, research={\"feedsSearched\":43,\"feedItems\":271,\"candidatesFound\":16,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":16,\"httpErrors\":6,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":10,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "series:308216": {
+      "key": "series:308216",
+      "type": "series",
+      "id": "308216",
+      "title": "Ultraman Teo",
+      "item": {
+        "type": "series",
+        "id": "308216",
+        "name": "Ultraman Teo",
+        "date": "2026-07-04",
+        "preview": false,
+        "popularity": 31.6406,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-29T19:16:35.074Z",
+      "updatedAt": "2026-12-29T19:16:36.228Z",
+      "nextAttemptAt": "2027-01-01T19:16:36.228Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=9, research={\"feedsSearched\":43,\"feedItems\":18,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "series:296206": {
+      "key": "series:296206",
+      "type": "series",
+      "id": "296206",
+      "title": "Agent Kim Reactivated",
+      "item": {
+        "type": "series",
+        "id": "296206",
+        "name": "Agent Kim Reactivated",
+        "date": "2026-06-26",
+        "preview": false,
+        "popularity": 34.6261,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T19:16:37.356Z",
+      "updatedAt": "2026-12-29T19:19:19.840Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article is too short: 591 words",
+      "resumeStatus": null
+    },
+    "movie:1081003": {
+      "key": "movie:1081003",
+      "type": "movie",
+      "id": "1081003",
+      "title": "Supergirl",
+      "item": {
+        "type": "movie",
+        "id": "1081003",
+        "name": "Supergirl",
+        "date": "2026-06-24",
+        "preview": false,
+        "popularity": 28.2161,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T19:19:21.872Z",
+      "updatedAt": "2026-12-29T19:19:21.872Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -20925,8 +21054,8 @@
     },
     "2026-12-29": {
       "articles": 0,
-      "requests": 19,
-      "tokens": 45351
+      "requests": 23,
+      "tokens": 49883
     }
   },
   "history": [],
