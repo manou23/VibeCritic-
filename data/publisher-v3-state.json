@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-29T07:18:06.432Z",
+  "updatedAt": "2026-12-29T10:18:06.304Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18815,14 +18815,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-24T13:16:16.377Z",
-      "updatedAt": "2026-12-24T13:16:17.841Z",
-      "nextAttemptAt": "2026-12-27T13:16:17.841Z",
+      "updatedAt": "2026-12-29T10:16:28.359Z",
+      "nextAttemptAt": "2027-01-04T10:16:28.359Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=3, research={\"feedsSearched\":43,\"feedItems\":3,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1145110": {
@@ -20045,6 +20045,81 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:283938": {
+      "key": "series:283938",
+      "type": "series",
+      "id": "283938",
+      "title": "Even the Student Council Has Its Holes!",
+      "item": {
+        "type": "series",
+        "id": "283938",
+        "name": "Even the Student Council Has Its Holes!",
+        "date": "2026-10-04",
+        "preview": false,
+        "popularity": 26.1953,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-29T10:16:32.123Z",
+      "updatedAt": "2026-12-29T10:16:33.061Z",
+      "nextAttemptAt": "2027-01-01T10:16:33.061Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=22, research={\"feedsSearched\":43,\"feedItems\":72,\"candidatesFound\":3,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":3,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":3,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "game:994600": {
+      "key": "game:994600",
+      "type": "game",
+      "id": "994600",
+      "title": "Onimusha: Way Of The Sword",
+      "item": {
+        "type": "game",
+        "id": "994600",
+        "name": "Onimusha: Way Of The Sword",
+        "date": "2026-09-04",
+        "popularity": 167,
+        "source": "RAWG"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T10:16:35.181Z",
+      "updatedAt": "2026-12-29T10:18:04.412Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article needs at least three distinct analysis headings",
+      "resumeStatus": null
+    },
+    "game:996046": {
+      "key": "game:996046",
+      "type": "game",
+      "id": "996046",
+      "title": "The Blood Of Dawnwalker",
+      "item": {
+        "type": "game",
+        "id": "996046",
+        "name": "The Blood Of Dawnwalker",
+        "date": "2026-09-03",
+        "popularity": 266,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T10:18:06.302Z",
+      "updatedAt": "2026-12-29T10:18:06.302Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -20251,8 +20326,8 @@
     },
     "2026-12-29": {
       "articles": 0,
-      "requests": 6,
-      "tokens": 16480
+      "requests": 10,
+      "tokens": 21393
     }
   },
   "history": [],
