@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-29T15:51:05.445Z",
+  "updatedAt": "2026-12-29T16:17:36.496Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18867,14 +18867,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-24T16:16:17.641Z",
-      "updatedAt": "2026-12-24T16:16:19.969Z",
-      "nextAttemptAt": "2026-12-27T16:16:19.969Z",
+      "updatedAt": "2026-12-29T16:16:26.664Z",
+      "nextAttemptAt": "2027-01-04T16:16:26.664Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=2",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=15, research={\"feedsSearched\":43,\"feedItems\":2368,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "series:279388": {
@@ -20617,6 +20617,108 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1391021": {
+      "key": "movie:1391021",
+      "type": "movie",
+      "id": "1391021",
+      "title": "Once Upon a Time in the Middle East",
+      "item": {
+        "type": "movie",
+        "id": "1391021",
+        "name": "Once Upon a Time in the Middle East",
+        "date": "2026-08-08",
+        "preview": false,
+        "popularity": 23.8341,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-29T16:16:29.158Z",
+      "updatedAt": "2026-12-29T16:16:31.930Z",
+      "nextAttemptAt": "2027-01-01T16:16:31.930Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=90, research={\"feedsSearched\":43,\"feedItems\":317,\"candidatesFound\":25,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":25,\"httpErrors\":5,\"untrustedFinalUrl\":1,\"shortOrEmptyArticle\":1,\"fetchExceptions\":0,\"aggregatorResolved\":1,\"resolutionFailed\":18,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[\"variety.com\"]}}",
+      "resumeStatus": "queued"
+    },
+    "game:1017360": {
+      "key": "game:1017360",
+      "type": "game",
+      "id": "1017360",
+      "title": "Assassin's Creed Back Flag Resynced",
+      "item": {
+        "type": "game",
+        "id": "1017360",
+        "name": "Assassin's Creed Back Flag Resynced",
+        "date": "2026-07-09",
+        "popularity": 180,
+        "source": "RAWG"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-29T16:16:33.624Z",
+      "updatedAt": "2026-12-29T16:16:34.406Z",
+      "nextAttemptAt": "2027-01-01T16:16:34.406Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=24, research={\"feedsSearched\":31,\"feedItems\":1,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1108427": {
+      "key": "movie:1108427",
+      "type": "movie",
+      "id": "1108427",
+      "title": "Moana",
+      "item": {
+        "type": "movie",
+        "id": "1108427",
+        "name": "Moana",
+        "date": "2026-07-08",
+        "preview": false,
+        "popularity": 24.9388,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T16:16:35.850Z",
+      "updatedAt": "2026-12-29T16:17:34.063Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
+    },
+    "movie:1212763": {
+      "key": "movie:1212763",
+      "type": "movie",
+      "id": "1212763",
+      "title": "Evil Dead Burn",
+      "item": {
+        "type": "movie",
+        "id": "1212763",
+        "name": "Evil Dead Burn",
+        "date": "2026-07-07",
+        "preview": false,
+        "popularity": 20.3136,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T16:17:36.495Z",
+      "updatedAt": "2026-12-29T16:17:36.495Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -20823,8 +20925,8 @@
     },
     "2026-12-29": {
       "articles": 0,
-      "requests": 16,
-      "tokens": 33383
+      "requests": 19,
+      "tokens": 45351
     }
   },
   "history": [],
