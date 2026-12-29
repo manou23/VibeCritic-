@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-28T22:30:22.667Z",
+  "updatedAt": "2026-12-29T02:27:36.726Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18787,16 +18787,17 @@
         "popularity": 4.8237,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-24T10:17:20.969Z",
-      "updatedAt": "2026-12-24T10:17:20.969Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-29T02:25:55.156Z",
+      "nextAttemptAt": "2027-01-01T02:25:55.156Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=2, research={\"feedsSearched\":43,\"feedItems\":42,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
     },
     "series:294484": {
       "key": "series:294484",
@@ -19943,6 +19944,56 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1755291": {
+      "key": "movie:1755291",
+      "type": "movie",
+      "id": "1755291",
+      "title": "NAZA",
+      "item": {
+        "type": "movie",
+        "id": "1755291",
+        "name": "NAZA",
+        "date": "2026-09-25",
+        "preview": false,
+        "popularity": 20.1224,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T02:26:02.487Z",
+      "updatedAt": "2026-12-29T02:27:35.724Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
+    },
+    "game:1015409": {
+      "key": "game:1015409",
+      "type": "game",
+      "id": "1015409",
+      "title": "Control Resonant",
+      "item": {
+        "type": "game",
+        "id": "1015409",
+        "name": "Control Resonant",
+        "date": "2026-09-23",
+        "popularity": 216,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T02:27:36.725Z",
+      "updatedAt": "2026-12-29T02:27:36.725Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -20146,6 +20197,11 @@
       "articles": 0,
       "requests": 11,
       "tokens": 23521
+    },
+    "2026-12-29": {
+      "articles": 0,
+      "requests": 2,
+      "tokens": 11657
     }
   },
   "history": [],
