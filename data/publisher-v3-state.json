@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-29T13:17:30.997Z",
+  "updatedAt": "2026-12-29T15:51:05.445Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -2783,14 +2783,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-24T00:53:24.181Z",
-      "updatedAt": "2026-12-24T16:16:10.623Z",
-      "nextAttemptAt": "2026-12-27T16:16:10.623Z",
+      "updatedAt": "2026-12-29T15:48:21.981Z",
+      "nextAttemptAt": "2027-01-04T15:48:21.981Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=14",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=14, research={\"feedsSearched\":43,\"feedItems\":21,\"candidatesFound\":2,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":2,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":2,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1101412": {
@@ -20567,6 +20567,56 @@
         "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini run token budget insufficient (estimated 42879 tokens; per-run limit 36000); request skipped before API call | groq: groq run token budget insufficient (estimated 42879 tokens; per-run l"
       },
       "resumeStatus": "ready"
+    },
+    "movie:1621552": {
+      "key": "movie:1621552",
+      "type": "movie",
+      "id": "1621552",
+      "title": "Facing El Chapo",
+      "item": {
+        "type": "movie",
+        "id": "1621552",
+        "name": "Facing El Chapo",
+        "date": "2026-08-21",
+        "preview": false,
+        "popularity": 20.2365,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T15:48:24.299Z",
+      "updatedAt": "2026-12-29T15:51:03.240Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article is too short: 572 words",
+      "resumeStatus": null
+    },
+    "game:258373": {
+      "key": "game:258373",
+      "type": "game",
+      "id": "258373",
+      "title": "Pocket Waifu",
+      "item": {
+        "type": "game",
+        "id": "258373",
+        "name": "Pocket Waifu",
+        "date": "2026-08-12",
+        "popularity": 182,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-29T15:51:05.444Z",
+      "updatedAt": "2026-12-29T15:51:05.444Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -20773,8 +20823,8 @@
     },
     "2026-12-29": {
       "articles": 0,
-      "requests": 12,
-      "tokens": 29244
+      "requests": 16,
+      "tokens": 33383
     }
   },
   "history": [],
