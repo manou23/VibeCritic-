@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-30T15:16:18.994Z",
+  "updatedAt": "2026-12-30T16:17:56.333Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18971,14 +18971,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-25T13:16:07.986Z",
-      "updatedAt": "2026-12-25T13:16:10.485Z",
-      "nextAttemptAt": "2026-12-28T13:16:10.485Z",
+      "updatedAt": "2026-12-30T16:16:37.321Z",
+      "nextAttemptAt": "2027-01-05T16:16:37.321Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=2, research={\"feedsSearched\":43,\"feedItems\":107,\"candidatesFound\":3,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":3,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":3,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1313587": {
@@ -22025,6 +22025,57 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1007757": {
+      "key": "movie:1007757",
+      "type": "movie",
+      "id": "1007757",
+      "title": "Swapped",
+      "item": {
+        "type": "movie",
+        "id": "1007757",
+        "name": "Swapped",
+        "date": "2026-05-01",
+        "preview": false,
+        "popularity": 27.469,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T16:16:39.321Z",
+      "updatedAt": "2026-12-30T16:17:54.839Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article is too short: 443 words",
+      "resumeStatus": null
+    },
+    "movie:1301421": {
+      "key": "movie:1301421",
+      "type": "movie",
+      "id": "1301421",
+      "title": "The Sheep Detectives",
+      "item": {
+        "type": "movie",
+        "id": "1301421",
+        "name": "The Sheep Detectives",
+        "date": "2026-04-30",
+        "preview": false,
+        "popularity": 22.681,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T16:17:56.330Z",
+      "updatedAt": "2026-12-30T16:17:56.330Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22236,8 +22287,8 @@
     },
     "2026-12-30": {
       "articles": 0,
-      "requests": 14,
-      "tokens": 34719
+      "requests": 18,
+      "tokens": 39049
     }
   },
   "history": [],
