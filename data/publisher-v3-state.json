@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-30T10:17:51.632Z",
+  "updatedAt": "2026-12-30T13:20:01.156Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18943,16 +18943,17 @@
         "popularity": 4.9698,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-25T10:18:17.513Z",
-      "updatedAt": "2026-12-25T10:18:17.513Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-30T13:16:49.263Z",
+      "nextAttemptAt": "2027-01-02T13:16:49.263Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=23, research={\"feedsSearched\":43,\"feedItems\":0,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
     },
     "series:302986": {
       "key": "series:302986",
@@ -21462,6 +21463,440 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1228710": {
+      "key": "movie:1228710",
+      "type": "movie",
+      "id": "1228710",
+      "title": "The Mandalorian and Grogu",
+      "item": {
+        "type": "movie",
+        "id": "1228710",
+        "name": "The Mandalorian and Grogu",
+        "date": "2026-05-20",
+        "preview": false,
+        "popularity": 25.8656,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-30T13:16:50.651Z",
+      "updatedAt": "2026-12-30T13:20:01.156Z",
+      "nextAttemptAt": "2026-12-30T14:20:01.156Z",
+      "evidence": {
+        "title": "The Mandalorian and Grogu",
+        "type": "movie",
+        "collectedAt": "2026-12-30T13:17:01.908Z",
+        "sourceId": "movie:1228710",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1228710",
+        "overview": "The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin and his young apprentice Grogu.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1228710",
+            "extract": "The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin and his young apprentice Grogu.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Mandalorian_and_Grogu",
+            "extract": "Star Wars: The Mandalorian and Grogu (titled The Mandalorian and Grogu on-screen) is a 2026 American science fiction film directed by Jon Favreau, who co-wrote the film with Dave Filoni and Noah Kloor. Produced by Lucasfilm and Fairview Entertainment, and distributed by Walt Disney Studios Motion Pictures, it is part of the Star Wars franchise and serves as a continuation of the Disney+ television series The Mandalorian (2019–2023). Pedro Pascal stars as Din Djarin / The Mandalorian—who was also portrayed on set by Brendan Wayne and Lateef Crowder—alongside Jeremy Allen White, Jonny Coyne, Martin Scorsese, and Sigourney Weaver with supporting roles from Stephen McKinley Henderson, Hemky Madera, Shirley Henderson, and Steve Blum. In the film, which is set following the fall of the Galactic Empire, Djarin and his apprentice Grogu are enlisted by the New Republic to rescue Rotta the Hutt (White) in exchange for information on a target. Favreau and Filoni wrote a fourth season of The Mandalorian by February 2023, but production was delayed by the 2023 Hollywood labor disputes. During this time, Lucasfilm re-evaluated their plans for the franchise and decided to prioritize a Mandalorian...",
+            "receptionExtract": "== Reception == === Box office === ''The Mandalorian and Grogu'' grossed $177.7&nbsp;million in the United States and Canada and $168.1&nbsp;million in other territories for a total of $345.8&nbsp;million worldwide. Disney CEO [[Josh D'Amaro]] said that the film did not meet their box office expectations, but by investing in the film and franchise, they were able to \"fuel other parts of our company\" such as retail, theme park admissions, and \"significant engagement\" in gaming. In the United States and Canada, ''The Mandalorian and Grogu'' was projected to gross around $82&nbsp;million from 4,300 theaters in its four-day opening weekend, including 425 [[IMAX]] theaters. This projection was the lowest of any ''Star Wars'' title released by Disney since their 2012 acquisition of Lucasfilm. Globally, it was anticipated that the film would earn at least $160&nbsp;million. The film made $33&nbsp;million during its opening day, including $12&nbsp;million from Thursday night previews, after which the projections for its opening weekend were increased to $91–96&nbsp;million. Following a more subtle Friday box office, the film would make a rebound at the box office after making major gains in its Saturday box office numbers. Across the four-day opening weekend, the film opened to $98.1&nbsp;million with $81.7&nbsp;million over the traditional three-day weekend. Despite topping the box office, this marked the lowest opening for a live-action film in the ''Star Wars'' franchise, breaking the previous low set by ''[[Solo: A Star Wars Story]]'' in 2018. The film dropped to third place during its second weekend, behind newcomer ''[[Backrooms (film)|Backrooms]]'' and ''[[Obsession (2025 film)|Obsession]]'', grossing $25&nbsp;million. This marked a 70% decline, the worst second weekend-drop for a ''Star Wars'' film. In its third weekend, the film had another drop, this time of 60%, falling out of the top 5 at the box office by grossing $10&nbsp;million and finishing the weekend with $293&nbsp;million worldwide. The performance of ''The Mandalorian and Grogu'' at the box office was partly attributed to the franchise's established presence on Disney+. ''TheWrap'' noted that the success of ''The Mandalorian'' as a streaming property may have reduced the \"urgency\" for audiences to see its theatrical continuation, after years of being accustomed to watching the series at home as part of a monthly subscription. The article also noted that the series had broader demographic appeal than many other ''Star Wars'' properties, reaching both younger and older viewers while having a narrower gender gap, and suggested that this broad appeal, while valuable for streaming, may not necessarily create the same sense of urgency associated with more event-driven theatrical releases. However, ''TheWrap'' also described the film's theatrical release as part of a broader Disney monetization strategy, arguing that the company's goal lies in \"retaining subscribers, dominating platform demand, and selling millions of dollars in Grogu merchandise.\" {{Cite web |last=Hamilton |first=Christofer |date=May 29, 2026 |title='The Mandalorian and Grogu' Has a Disney+ Problem {{!}} Charts |url=https://www.thewrap.com/creative-content/movies/mandalorian-and-grogu-disney-plus-problem/ |access-date=September 16, 2026 |website=[[TheWrap]] |language=en-US |archive-url=https://web.archive.org/web/20260917235018/https://www.thewrap.com/creative-content/movies/mandalorian-and-grogu-disney-plus-problem/ |archive-date=September 17, 2026 |url-status=live}} === Critical response === On the [[review aggregator]] website [[Rotten Tomatoes]], 61% of 332 critics' reviews are positive, with an average rating of 5.8/10. The website's critics consensus reads: \"Bountiful in action but threadbare in narrative thrust with its episodic structure, this Star Wars is more of a skirmish that coasts on the charm of its central dynamic duo.\" {{Cite Rotten Tomatoes |id=star_wars_the_mandalorian_and_grogu |type=movie |access-date=August 11, 2026}} [[Metacritic]], which uses a weighted average, assigned the film a score of 53 out of 100, based on 53 critics, indicating \"mixed or average\" reviews. {{Cite Metacritic |id=star-wars-the-mandalorian-and-grogu |type=movie |access-date=July 21, 2026}} Audiences polled by [[CinemaScore]] gave the film an average grade of \"A−\" on an A+ to F scale, while 71% of those surveyed by [[PostTrak]] said they would definitely recommend the film. Critics were divided on the film, calling it fun yet weak and predictable. Pascal's performance, Grogu, action sequences and the score were highlighted, while the plot, script and visuals were criticized. Giovanni Lago of ''Next Best Picture'' said, \"Nothing about ''The Mandalorian and Grogu'' feels worthy of gracing IMAX screens,\" criticized Pascal's performance as half-hearted, and said Allen White \"is also not given much to work with in his dialogue\". {{Cite web |last=Lago |first=Giovanni |date=May 19, 2026 |title=\"The Mandalorian and Grogu\" – Review |url=https://nextbestpicture.com/the-mandalorian-and-grogu/ |url-status=live |archive-url=https://web.archive.org/web/20260722154843/https://nextbestpicture.com/the-mandalorian-and-grogu/ |archive-date=July 22, 2026 |access-date=May 19, 2026 |website=Next Best Picture}} Germain Lussier of ''[[Gizmodo]]'' said the film \"doesn't tell a vital story that pushes the characters or series into new territory\". Clarisse Loughrey of ''[[The Independent]]'' said, \"With just five minutes of Pedro Pascal and a completely dispirited voice performance from Jeremy Allen White as Jabba the Hutt's son, this is the dullest and most inconsequential ''Star Wars'' ever made.\" Writing for ''[[Consequence (publication)|Consequence]]'', Liz Shannon Miller gave it a \"B\" and stated that \"there have been some exciting new stories told in this universe since ''[[The Rise of Skywalker]]'', but watching this latest installment of ''[[Lone Wolf and Cub]]'' in space just confirms the degree to which ''Star Wars'' feels like it's spinning its wheels.\" [[Peter Bradshaw]] of ''[[The Guardian]]'' said, \"there isn't enough of the humanity, humour and extravagant space melodrama which has made and continues to make ''Star Wars'' lovable.\" Frank Scheck of ''[[The Hollywood Reporter]]'' said it \"feels stubbornly small in its relatively inconsequential storyline and themes.\" Tom Jorgensen of ''[[IGN]]'' said the film seems like \"it's laser-focused on catering to people who have only ''heard'' about the show.\" Sergio Burstein of the ''[[Los Angeles Times]]'' wrote that while he personally found [[Computer-generated imagery|CGI]] distracting, the film won its audience over by using it on non-human creatures and on ships. Burstein noted that while some of the backgrounds looked unrealistic, he highlighted that the film had \"genuinely pleasing visual moments\". {{Cite news |last=Burstein |first=Sergio |date=May 22, 2026 |title=El Mandalorian se apoya en Grogu para sacar adelante una película entretenida, pero poco memorable |trans-title=The Mandalorian relies on Grogu to make an entertaining, but unmemorable movie |url=https://www.latimes.com/espanol/entretenimiento/articulo/2026-05-21/el-mandalorian-se-apoya-en-grogu-para-sacar-adelante-una-pelicula-entretenida-pero-poco-memorable |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20260523074736/https://www.latimes.com/espanol/entretenimiento/articulo/2026-05-21/el-mandalorian-se-apoya-en-grogu-para-sacar-adelante-una-pelicula-entretenida-pero-poco-memorable |archive-date=May 23, 2026 |access-date=June 29, 2026 |newspaper=[[Los Angeles Times]] en Español |language=es-US}} Writing for ''[[Radio Times]]'', Patrick Cremona called the film a \"diverting romp with some fun scenes and a few endearingly touching moments\". {{Cite web |last=Cremona |first=Patrick |date=May 19, 2026 |title=The Mandalorian & Grogu review: Star Wars at its most pulpy and throwaway |url=https://www.radiotimes.com/movies/scifi/the-mandalorian-and-grogu-review/ |url-status=live |archive-url=https://web.archive.org/web/20260519162205/https://www.radiotimes.com/movies/scifi/the-mandalorian-and-grogu-review/ |archive-date=May 19, 2026 |access-date=June 29, 2026 |website=[[Radio Times]]}} === Accolades === |- | Best Fantasy/Adventure | {{nom}} |- | Best Summer 2026 Blockbuster Trailer | {{nom}} |}--> At the 2026 [[Golden Trailer Awards]], the \"Hope\" trailer was nominated for Best Original Score, Best Fantasy/Adventure, and Best Summer 2026 Blockbuster Trailer. {{Cite web |last1=Pedersen |first1=Erik |last2=Hipes |first2=Patrick |date=May 5, 2026 |title=Golden Trailer Awards Nominations: 'IT: Welcome to Derry' Leads Field as Disney Dominates Among Studios |url=https://deadline.com/2026/05/golden-trailer-awards-2026-nominations-list-1236882204/ |url-status=live |archive-url=https://web.archive.org/web/20260505234233/https://deadline.com/2026/05/golden-trailer-awards-2026-nominations-list-1236882204/ |archive-date=May 5, 2026 |access-date=May 26, 2026 |website=[[Deadline Hollywood]]}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/The_Mandalorian_and_Grogu#Reception",
+            "extract": "== Reception == === Box office === ''The Mandalorian and Grogu'' grossed $177.7&nbsp;million in the United States and Canada and $168.1&nbsp;million in other territories for a total of $345.8&nbsp;million worldwide. Disney CEO [[Josh D'Amaro]] said that the film did not meet their box office expectations, but by investing in the film and franchise, they were able to \"fuel other parts of our company\" such as retail, theme park admissions, and \"significant engagement\" in gaming. In the United States and Canada, ''The Mandalorian and Grogu'' was projected to gross around $82&nbsp;million from 4,300 theaters in its four-day opening weekend, including 425 [[IMAX]] theaters. This projection was the lowest of any ''Star Wars'' title released by Disney since their 2012 acquisition of Lucasfilm. Globally, it was anticipated that the film would earn at least $160&nbsp;million. The film made $33&nbsp;million during its opening day, including $12&nbsp;million from Thursday night previews, after which the projections for its opening weekend were increased to $91–96&nbsp;million. Following a more subtle Friday box office, the film would make a rebound at the box office after making major gains in its Saturday box office numbers. Across the four-day opening weekend, the film opened to $98.1&nbsp;million with $81.7&nbsp;million over the traditional three-day weekend. Despite topping the box office, this marked the lowest opening for a live-action film in the ''Star Wars'' franchise, breaking the previous low set by ''[[Solo: A Star Wars Story]]'' in 2018. The film dropped to third place during its second weekend, behind newcomer ''[[Backrooms (film)|Backrooms]]'' and ''[[Obsession (2025 film)|Obsession]]'', grossing $25&nbsp;million. This marked a 70% decline, the worst second weekend-drop for a ''Star Wars'' film. In its third weekend, the film had another drop, this time of 60%, falling out of the top 5 at the box office by grossing $10&nbsp;million and finishing the weekend with $293&nbsp;million worldwide. The performance of ''The Mandalorian and Grogu'' at the box office was partly attributed to the franchise's established presence on Disney+. ''TheWrap'' noted that the success of ''The Mandalorian'' as a streaming property may have reduced the \"urgency\" for audiences to see its theatrical continuation, after years of being accustomed to watching the series at home as part of a monthly subscription. The article also noted that the series had broader demographic appeal than many other ''Star Wars'' properties, reaching both younger and older viewers while having a narrower gender gap, and suggested that this broad appeal, while valuable for streaming, may not necessarily create the same sense of urgency associated with more event-driven theatrical releases. However, ''TheWrap'' also described the film's theatrical release as part of a broader Disney monetization strategy, arguing that the company's goal lies in \"retaining subscribers, dominating platform demand, and selling millions of dollars in Grogu merchandise.\" {{Cite web |last=Hamilton |first=Christofer |date=May 29, 2026 |title='The Mandalorian and Grogu' Has a Disney+ Problem {{!}} Charts |url=https://www.thewrap.com/creative-content/movies/mandalorian-and-grogu-disney-plus-problem/ |access-date=September 16, 2026 |website=[[TheWrap]] |language=en-US |archive-url=https://web.archive.org/web/20260917235018/https://www.thewrap.com/creative-content/movies/mandalorian-and-grogu-disney-plus-problem/ |archive-date=September 17, 2026 |url-status=live}} === Critical response === On the [[review aggregator]] website [[Rotten Tomatoes]], 61% of 332 critics' reviews are positive, with an average rating of 5.8/10. The website's critics consensus reads: \"Bountiful in action but threadbare in narrative thrust with its episodic structure, this Star Wars is more of a skirmish that coasts on the charm of its central dynamic duo.\" {{Cite Rotten Tomatoes |id=star_wars_the_mandalorian_and_grogu |type=movie |access-date=August 11, 2026}} [[Metacritic]], which uses a weighted average, assigned the film a score of 53 out of 100, based on 53 critics, indicating \"mixed or average\" reviews. {{Cite Metacritic |id=star-wars-the-mandalorian-and-grogu |type=movie |access-date=July 21, 2026}} Audiences polled by [[CinemaScore]] gave the film an average grade of \"A−\" on an A+ to F scale, while 71% of those surveyed by [[PostTrak]] said they would definitely recommend the film. Critics were divided on the film, calling it fun yet weak and predictable. Pascal's performance, Grogu, action sequences and the score were highlighted, while the plot, script and visuals were criticized. Giovanni Lago of ''Next Best Picture'' said, \"Nothing about ''The Mandalorian and Grogu'' feels worthy of gracing IMAX screens,\" criticized Pascal's performance as half-hearted, and said Allen White \"is also not given much to work with in his dialogue\". {{Cite web |last=Lago |first=Giovanni |date=May 19, 2026 |title=\"The Mandalorian and Grogu\" – Review |url=https://nextbestpicture.com/the-mandalorian-and-grogu/ |url-status=live |archive-url=https://web.archive.org/web/20260722154843/https://nextbestpicture.com/the-mandalorian-and-grogu/ |archive-date=July 22, 2026 |access-date=May 19, 2026 |website=Next Best Picture}} Germain Lussier of ''[[Gizmodo]]'' said the film \"doesn't tell a vital story that pushes the characters or series into new territory\". Clarisse Loughrey of ''[[The Independent]]'' said, \"With just five minutes of Pedro Pascal and a completely dispirited voice performance from Jeremy Allen White as Jabba the Hutt's son, this is the dullest and most inconsequential ''Star Wars'' ever made.\" Writing for ''[[Consequence (publication)|Consequence]]'', Liz Shannon Miller gave it a \"B\" and stated that \"there have been some exciting new stories told in this universe since ''[[The Rise of Skywalker]]'', but watching this latest installment of ''[[Lone Wolf and Cub]]'' in space just confirms the degree to which ''Star Wars'' feels like it's spinning its wheels.\" [[Peter Bradshaw]] of ''[[The Guardian]]'' said, \"there isn't enough of the humanity, humour and extravagant space melodrama which has made and continues to make ''Star Wars'' lovable.\" Frank Scheck of ''[[The Hollywood Reporter]]'' said it \"feels stubbornly small in its relatively inconsequential storyline and themes.\" Tom Jorgensen of ''[[IGN]]'' said the film seems like \"it's laser-focused on catering to people who have only ''heard'' about the show.\" Sergio Burstein of the ''[[Los Angeles Times]]'' wrote that while he personally found [[Computer-generated imagery|CGI]] distracting, the film won its audience over by using it on non-human creatures and on ships. Burstein noted that while some of the backgrounds looked unrealistic, he highlighted that the film had \"genuinely pleasing visual moments\". {{Cite news |last=Burstein |first=Sergio |date=May 22, 2026 |title=El Mandalorian se apoya en Grogu para sacar adelante una película entretenida, pero poco memorable |trans-title=The Mandalorian relies on Grogu to make an entertaining, but unmemorable movie |url=https://www.latimes.com/espanol/entretenimiento/articulo/2026-05-21/el-mandalorian-se-apoya-en-grogu-para-sacar-adelante-una-pelicula-entretenida-pero-poco-memorable |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20260523074736/https://www.latimes.com/espanol/entretenimiento/articulo/2026-05-21/el-mandalorian-se-apoya-en-grogu-para-sacar-adelante-una-pelicula-entretenida-pero-poco-memorable |archive-date=May 23, 2026 |access-date=June 29, 2026 |newspaper=[[Los Angeles Times]] en Español |language=es-US}} Writing for ''[[Radio Times]]'', Patrick Cremona called the film a \"diverting romp with some fun scenes and a few endearingly touching moments\". {{Cite web |last=Cremona |first=Patrick |date=May 19, 2026 |title=The Mandalorian & Grogu review: Star Wars at its most pulpy and throwaway |url=https://www.radiotimes.com/movies/scifi/the-mandalorian-and-grogu-review/ |url-status=live |archive-url=https://web.archive.org/web/20260519162205/https://www.radiotimes.com/movies/scifi/the-mandalorian-and-grogu-review/ |archive-date=May 19, 2026 |access-date=June 29, 2026 |website=[[Radio Times]]}} === Accolades === |- | Best Fantasy/Adventure | {{nom}} |- | Best Summer 2026 Blockbuster Trailer | {{nom}} |}--> At the 2026 [[Golden Trailer Awards]], the \"Hope\" trailer was nominated for Best Original Score, Best Fantasy/Adventure, and Best Summer 2026 Blockbuster Trailer. {{Cite web |last1=Pedersen |first1=Erik |last2=Hipes |first2=Patrick |date=May 5, 2026 |title=Golden Trailer Awards Nominations: 'IT: Welcome to Derry' Leads Field as Disney Dominates Among Studios |url=https://deadline.com/2026/05/golden-trailer-awards-2026-nominations-list-1236882204/ |url-status=live |archive-url=https://web.archive.org/web/20260505234233/https://deadline.com/2026/05/golden-trailer-awards-2026-nominations-list-1236882204/",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — www.starwars.com",
+            "url": "https://www.starwars.com/films/star-wars-the-mandalorian-and-grogu",
+            "extract": "The Mandalorian and Grogu embark on their most thrilling mission yet. The Mandalorian and Grogu is available now on digital, 4K Ultra HD, and streaming on Disney+! The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin (Pedro Pascal) and his young apprentice Grogu . Star Wars: The Mandalorian and Grogu &nbsp; is available now on digital, 4K Ultra HD, and streaming on Disney+ .",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt30825738. External ratings: Internet Movie Database 6.7/10; Rotten Tomatoes 60%; Metacritic 53/100. Awards: 3 nominations total. Box office: $177,730,060. Content rating: PG-13",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1228710",
+            "extract": "Tagline: If you're searching for new adventure, \"this is the way.\". Budget: 165000000. Revenue: 345166617. Keywords: galaxy, bounty hunter, spin off, space opera, space adventure, based on tv series, master apprentice relationship. Watch providers (US): Disney Plus, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — Chris Stuckmann",
+            "title": "Star Wars: The Mandalorian and Grogu - Movie Review",
+            "url": "https://www.youtube.com/watch?v=-POxXgaIK-I",
+            "extract": "Video review lead. Channel: Chris Stuckmann. Published: 2026-05-22T14:00:14Z. Description: Chris Stuckmann reviews Star Wars: The Mandalorian and Grogu, starring Pedro Pascal, Jeremy Allen White, Sigourney Weaver, Steve Blum, Martin Scorsese. Directed by Jon Favreau.",
+            "publishedAt": "2026-05-22T14:00:14Z",
+            "videoId": "-POxXgaIK-I",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — IGN",
+            "title": "The Mandalorian and Grogu - Review",
+            "url": "https://www.youtube.com/watch?v=WYwTjmv97xQ",
+            "extract": "Video review lead. Channel: IGN. Published: 2026-05-19T13:00:29Z. Description: When The Mandalorian premiered on Disney+, one of the things that made Star Wars’ live-action episodic TV debut so special was how ably it evoked the wonder of the Original Trilogy while also forging its own unique path through the galaxy after the fall of the Galactic Empire. The Mandalorian and Grogu, the big-screen debut of Din Djarin and his adoptive son and first new Star Wars movie in seven years, gets caught almost immediately in a feedback loop of self-satisfied nostalgia which it seldom pulls out of. Tom Jorgensen breaks down why, if this is a hint of things to come from Lucasfilm, this is not the way for Star Wars movies. #IGN #TheMandalorianAndGrogu #StarWars",
+            "publishedAt": "2026-05-19T13:00:29Z",
+            "videoId": "WYwTjmv97xQ",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — New Rockstars",
+            "title": "The Mandalorian and Grogu Movie was…",
+            "url": "https://www.youtube.com/watch?v=tBxxMHarl4c",
+            "extract": "Video review lead. Channel: New Rockstars. Published: 2026-05-19T14:16:02Z. Description: Star Wars The Mandalorian and Grogu REVIEW (No Spoilers)! Head to https://betterhelp.com/newrockstars to get 10% off your first month of therapy with our sponsor, BetterHelp. Because no one should have to go through anything alone. BetterHelp is here, With You. Here’s our no-spoiler review of The Mandalorian and Grogu, the first Star Wars movie in seven years. Is Star Wars back? NEW ROCKSTARS NETWORK youtube.com/@WitchingHourNR youtube.com/@BreakroomNR youtube.com/@DeepDiveNR youtube.com/@HighlightsNR Join the NR Underground for exclusive audio shows: https://nrunderground.supercast.com Check out our merch! http://www.NerdRiot.shop Follow us on Spotify to get updates when we release new music: https://open.spotify.com/artist/00FXqz5AkEpUTJ1aAPj0TA EXECUTIVE PRODUCERS Michael Horwitz TDS on a Quest Dante Justin Schoenrock Bro... Paulo Bianca Rick Denmon Jeremy Dunham Frederick Price This video was edited using the Adobe Creative Suite. To subscribe and help our channel, use our link: https://adobe.prf.hn/click/camref:1011l3NRam/creativeref:1011l134937 Follow New Rockstars​: TikTok: https://www.tiktok.com/@newrockstars_official Instagram: ​https://instagram.com/newrockstars Facebook: ​https://facebook.com/newmediarockstars Twitter: ​https://twitter.com/newrockstars Written by: Erik Voss Head of Content & Executive Producer: Erik Voss General Manager: Zach Huddleston Senior Producer: Jessica Clemons Producers: Gina Ippolito, Alex Berg, Patti Chambers Podcast Producer: Brian M Kim Post Production Supervisor: Joshua Steven Hurd Staff Editor: Abby Freel Editors: Greg Morgan, Songvit Kiatpiriya For business inquiries please contact business@nrdigitalstudios.com",
+            "publishedAt": "2026-05-19T14:16:02Z",
+            "videoId": "tBxxMHarl4c",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — Fandango (Stream)",
+            "title": "Star Wars: The Mandalorian and Grogu Extended Preview (2026)",
+            "url": "https://www.youtube.com/watch?v=nmSRMTfGgm0",
+            "extract": "Video review lead. Channel: Fandango (Stream). Published: 2026-07-17T15:00:21Z. Description: Check out an Extended Clip for Star Wars: The Mandalorian and Grogu starring Pedro Pascal! ► Stream on Fandango: https://athome.fandango.com/content/browse/details/Star-Wars-The-Mandalorian-and-Grogu/5005186?cmp=FS_YouTube_Desc Subscribe and click the bell icon to stay up to date on your favorite movies & series on Fandango: https://bit.ly/3HHkN62 Starring: Pedro Pascal, Sigourney Weaver, Jeremy Allen White, Jonathan Coyne Directed By: Jon Favreau Synopsis: The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin (Pedro Pascal) and his young apprentice Grogu. WATCH MORE ► Exclusives: https://bit.ly/2V0IzFJ ► Deleted Scenes: http://bit.ly/2ARbLPJ ► Bloopers: http://bit.ly/2qYmBnc ► Behind the Scenes: http://bit.ly/2D0b6AP FOLLOW US ON SOCIAL ► Follow us on FACEBOOK: https://bit.ly/49acStP ► Follow us on TWITTER: https://bit.ly/3x4wgeA ► Follow us on INSTAGRAM: https://bit.ly/3x5MmEV ► Follow us on TIKTOK: https://bit.ly/4a6ANMb Discover trailers, clips, behind-the-scenes featurettes, deleted scenes, bloopers, trivia, interviews, and more from the entertainment you love. #StarWars #TheMandalorianAndGrogu",
+            "publishedAt": "2026-07-17T15:00:21Z",
+            "videoId": "nmSRMTfGgm0",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — Walt Disney Studios Canada",
+            "url": "https://www.youtube.com/watch?v=P21MycFB5zc",
+            "extract": "Verified public, embeddable promotional trailer: The Mandalorian and Grogu | Official Trailer | In Theatres May 22",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 0,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 13,
+          "candidatesFound": 2,
+          "articlesFetched": 0,
+          "fetchDiagnostics": {
+            "attempted": 2,
+            "httpErrors": 1,
+            "untrustedFinalUrl": 1,
+            "shortOrEmptyArticle": 0,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 0,
+            "resolutionFailed": 0,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": []
+          },
+          "independentReviewCount": 0,
+          "videoReviewLeads": 4,
+          "videoReviewLeadUrls": [
+            "https://www.youtube.com/watch?v=-POxXgaIK-I",
+            "https://www.youtube.com/watch?v=WYwTjmv97xQ",
+            "https://www.youtube.com/watch?v=tBxxMHarl4c",
+            "https://www.youtube.com/watch?v=nmSRMTfGgm0"
+          ],
+          "distinctReviewPublishers": [],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": "Wikipedia",
+          "encyclopediaUnavailableReason": null,
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "audience",
+        "reviewReadinessReason": "A source-backed audience average is available from TMDB with 2160 votes; independent critical coverage was insufficient for an editorial review.",
+        "youtubeVideoId": "P21MycFB5zc",
+        "youtubeVideoTitle": "The Mandalorian and Grogu | Official Trailer | In Theatres May 22",
+        "youtubeChannel": "Walt Disney Studios Canada",
+        "homepage": "https://www.starwars.com/films/star-wars-the-mandalorian-and-grogu",
+        "tagline": "If you're searching for new adventure, \"this is the way.\"",
+        "budget": 165000000,
+        "revenue": 345166617,
+        "keywords": [
+          "galaxy",
+          "bounty hunter",
+          "spin off",
+          "space opera",
+          "space adventure",
+          "based on tv series",
+          "master apprentice relationship"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/movie/1228710-the-mandalorian-and-grogu/watch?locale=US",
+          "flatrate": [
+            "Disney Plus"
+          ],
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 1228710,
+          "imdb_id": "tt30825738",
+          "wikidata_id": "Q124246549",
+          "facebook_id": "StarWars",
+          "instagram_id": "themandalorian",
+          "twitter_id": "themandalorian"
+        },
+        "releaseDate": "2026-05-20",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Science Fiction"
+        ],
+        "platforms": [],
+        "cast": [
+          "Pedro Pascal",
+          "Jeremy Allen White",
+          "Sigourney Weaver",
+          "Brendan Wayne",
+          "Lateef Crowder",
+          "Steve Blum",
+          "Jonny Coyne",
+          "Matthew Willig",
+          "Martin Scorsese",
+          "Hemky Madera"
+        ],
+        "crew": [
+          "Jon Favreau",
+          "Dave Filoni",
+          "Noah Kloor"
+        ],
+        "productionCompanies": [
+          "Lucasfilm Ltd.",
+          "Fairview Entertainment"
+        ],
+        "networks": [],
+        "runtime": 132,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "United States"
+        ],
+        "rating": 7.402,
+        "ratingScale": 10,
+        "votes": 2160,
+        "poster": "https://image.tmdb.org/t/p/w780/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "6.7/10"
+          },
+          {
+            "source": "Rotten Tomatoes",
+            "value": "60%"
+          },
+          {
+            "source": "Metacritic",
+            "value": "53/100"
+          }
+        ],
+        "omdbAwards": "3 nominations total",
+        "omdbBoxOffice": "$177,730,060",
+        "omdbRated": "PG-13"
+      },
+      "sections": [],
+      "article": {
+        "headline": "دليل المشاهدة لفيلم The Mandalorian and Grogu: هل تستحق مغامرة حرب النجوم السينمائية المتابعة؟",
+        "summary": "يقدم فيلم \"The Mandalorian and Grogu\" تجربة سينمائية جديدة تمتد من عالم \"Star Wars\" وتحت إشراف المخرج Jon Favreau والمؤلفين Dave Filoni وNoah Kloor. يستكمل العمل أحداث المسلسل الشهير \"The Mandalorian\" (2019–2023)، حيث يتعاون صائد الجوائز Din Djarin (Pedro Pascal) وتلميذه الصغير Grogu مع الجمهورية الجديدة لمواجهة فلول الإمبراطورية بعد سقوطها. يوضح هذا المقال التحليلي للمشاهدين على منصة VibeCritic كافة المعطيات الأساسية دون إصدار تقييم تحريري مستقل؛ إذ يُظهر متوسط تقييم الجمهور الموثق في قاعدة بيانات TMDB درجة 7.4 من 10 بناءً على 2160 صوتاً، بينما تشير سجلات OMDb إلى تقييمات خارجية تبلغ 6.7/10 على IMDb و60% على Rotten Tomatoes و53/100 على Metacritic. يسلط المقال الضوء على مدى حاجة المتابع لرؤية الأجزاء السابقة، مع توضيح أماكن العرض المتاحة وأداء الفيلم التجاري الذي حقق 345.8 مليون دولار عالمياً.",
+        "verdict": "ينسجم فيلم \"The Mandalorian and Grogu\" مع تطلعات محبي عالم \"Star Wars\" وعشاق شخصيتي Din Djarin وGrogu الذين يفضلون الأعمال القائمة على مغامرات الفضاء السريعة، حيث يوفر امتداداً مباشراً لأحداث المسلسل التلفزيوني السابق. ومع ذلك، قد لا يكون العمل الخيار الأمثل لمن يبحث عن حبكة مستقلة تماماً دون معرفة سابقة بخلفيات الجمهورية الجديدة وتفاصيل الأحداث بين عامي 2019 و2023. بناءً على بيانات الجمهور المسجلة في TMDB (7.4/10 من 2160 صوتاً) والتقييمات النقادية التجميعية الخارجية القريبة من المتوسط (53-60%)، فإن الفيلم يمثل تجربة ممتعة بصرياً لجمهور السلسلة المخلصين، ويتوفر حالياً للمشاهدة المنزلية عبر منصة Disney+ وصيغ البث الرقمي وأقراص 4K Ultra HD لمن يرغب في متابعته بمرونة.",
+        "body": "### السياق الدرامي ومدى الحاجة لمتابعة الأجزاء السابقة\nيقدم فيلم \"The Mandalorian and Grogu\" امتداداً سينمائياً كبيراً لعالم \"Star Wars\"، حيث تولى إخراجه Jon Favreau وشارك في كتابة السيناريو إلى جانب Dave Filoni وNoah Kloor. ويعتبر هذا العمل السردي استمراراً مباشراً لأحداث المسلسل التلفزيوني الشهير الذي عُرض عبر منصة Disney+ في الفترة الممتدة من عام 2019 حتى عام 2023. تتناول قصة الفيلم المرحلة الانتقالية المعقدة التي تلت سقوط الإمبراطورية الشريرة، حيث لم تنته المواجهات تماماً بل تفرق أمراء الحرب الإمبراطوريون في أرجاء المجرة لي شكلوا تهديداً مستمراً للاستقرار. وفي ظل محاولات الجمهورية الجديدة الناشئة لحماية المكاسب والتضحيات التي حققتها الثورة، تستعين السلطات بصائد الجوائز الأسطوري Din Djarin لتنفيذ مهام خطيرة برفقة تلميذه الصغير Grogu.\n\nيؤدي Pedro Pascal الشخصية الرئيسية Din Djarin، بمشاركة أداء ميداني على طاقم التصوير من Brendan Wayne وLateef Crowder، إلى جانب فريق ممثلين بارز يضم Sigourney Weaver وJeremy Allen White وJonny Coyne وSteve Blum وMatthew Willig وStephen McKinley Henderson وHemky Made. ولإجابة القارئ حول مدى الحاجة لمشاهدة الأجزاء السابقة، تشير معطيات السلسلة إلى أن المشاهد بحاجة ماسة لمتابعة مواسم المسلسل التلفزيوني السابق للحصول على فهم مكتمل للروابط العاطفية والتطوير السلوكي لشخصيتي Din Djarin وGrogu. فبالرغم من أن الفيلم يطرح مهمة مواجهة فلول الإمبراطورية كإطار عام، إلا أن الخلفية التاريخية لدور صائدي الجوائز وتفاصيل نشأة الجمهورية الجديدة تعتمد بشكل كامل على التمهيد الذي قدمته الأعمال الدرامية التلفزيونية السابقة.\n\n### مؤشرات الأداء والتقييمات بين الجمهور والنقاد\nيحرص موقع VibeCritic على تقديم قراءة تحليلية محايدة تعتمد كلياً على البيانات الرقمية الموثقة في المصادر دون صياغة تقييم تحريري خاص أو درجات نقدية مبتكرة من المنصة. بناءً على سجلات قاعدة بيانات TMDB المحدثة، يبلغ متوسط تقييم الجمهور المسجل للفيلم 7.4 من 10 درجات استناداً إلى مشاركة 2,160 صوتاً من المشاهدين، مما يعكس تقبلاً جيداً لدى القاعدة الجماهيرية المتابعة لقصص الفضاء. وعلى الجانب الآخر، تكشف التقييمات الخارجية المجمعة في شبكة OMDb عن تباين واضح في آراء النقاد والجمهور العام؛ حيث حقق الفيلم درجة 6.7 من 10 على قاعدة بيانات الأفلام IMDb، بينما سجل نسبة 60% على موقع Rotten Tomatoes، وحصل على 53 درجة من أصل 100 على منصة Metacritic، إلى جانب حصوله على 3 ترشيحات لجوائز سينمائية متعددة.\n\nتركز مراجعات النقاد الخارجية، ومنها المراجعات الواردة عبر منصات نقدية مثل IGN والناقد Chris Stuckmann، على تقييم الفيلم مقارنة بالبدايات الأولى للمسلسل على منصة Disney+. وتوضح تلك التقييمات أن الفيلم نجح في تقديم مشاهد حركة ممتعة وتجسيد الكيمياء المميزة بين صائد الجوائز وتلميذه، إلا أن التقييمات المعتدلة (53-60%) تعود إلى تحفظات نقادية تبرز أن النص السينمائي يعاني من هيكلية تشبه حلقة تلفزيونية موسعة بدلاً من تقديم ملحمة سينمائية قائمة بذاتها. كما أشارت التحليلات النقدية إلى أن التوقعات الأولية للافتتاحية في دور السينما كانت الأدنى بين أعمال \"Star Wars\" التي أنتجتها شركة Disney منذ استحواذها على شركة Lucasfilm عام 2012.\n\n### الإيرادات وأماكن العرض: لمن يناسب الفيلم وهل يستحق وقتك؟\nعلى الصعيد التجاري والمالي، حقق فيلم \"The Mandalorian and Grogu\" إيرادات إجمالية بلغت 345.8 مليون دولار أمريكي على مستوى العالم، توزعت بين 177.7 مليون دولار في شباك التذاكر المحلي داخل الولايات المتحدة وكندا، و168.1 مليون دولار في بقية الأسواق العالمية. وفي هذا الصدد، أشار Josh D'Amaro، الرئيس التنفيذي لشركة Disney، إلى أن الفيلم لم يحقق التوقعات المرجوة بالكامل في شباك التذاكر السينمائي، مستدركاً بأن الاستثمار المباشر في هذا العمل والعلامة التجارية يسهم في تفعيل وتنشيط قطاعات أخرى متعددة داخل الشركة، مثل مبيعات المنتجات التجارية الاستهلاكية، وإقبال الزوار على المدن الترفيهية، بالإضافة إلى زيادة تفاعل الجمهور مع ألعاب الفيديو المرتبطة بالعالم ذاته.\n\nوعن أماكن العرض المتاحة، تم توفير الفيلم رسمياً للمشاهدة المنزلية بعد انتهاء فترة عرضه السينمائي، حيث يتوفر حالياً عبر منصة Disney+ للبث الرقمي، بالإضافة إلى إتاحته للتأجير والشراء الرقمي وصيغ 4K Ultra HD عالية الدقة. وفي الخلاصة، يناسب الفيلم بشكل أساسي المحبين المخلصين لسلسلة \"Star Wars\" وعشاق شخصيتي Din Djarin وGrogu الذين يرغبون في متابعة المغامرات الفضائية المليئة بالحركة. فإذا كنت تمتلك خلفية سابقة عن المسلسل وتستمتع بالمؤثرات البصرية، فإن العمل يقدم وجبة ترفيهية خفيفة تستحق وقتك عبر البث المنزلي، أما إذا كنت تبحث عن تجربة سينمائية مستقلة وعميقة، فقد تتوافق مع تحفظات النقاد الداعية لعدم رفع التوقعات الدرامية.\n\n> تقييم الجمهور المعروض من المصدر المذكور، وليست درجة تحريرية صادرة عن VibeCritic.",
+        "pros": [
+          "حصل الفيلم على متوسط تقييم جمهور موثق قدره 7.4 من 10 بناءً على 2160 صوتاً في منصة TMDB.",
+          "يقدم استمراراً درامياً لمغامرات Din Djarin وGrogu بمشاركة طاقم ممثلين يضم Pedro Pascal وSigourney Weaver وJeremy Allen White.",
+          "يتوفر الفيلم للمشاهدة المنزلية عبر منصة Disney+ والشراء الرقمي وصيغة 4K Ultra HD."
+        ],
+        "cons": [
+          "أبدت التقييمات النقادية الخارجية (53/100 على Metacritic و60% على Rotten Tomatoes) تحفظات حول اقتراب البناء الدرامي من قالب الحلقة التلفزيونية الموسعة.",
+          "أكّد التصريح الرسمي لشركة Disney أن أداء الفيلم في شباك التذاكر العالمي (345.8 مليون دولار) لم يصل إلى مستوى التوقعات التجارية المحددة له.",
+          "تتطلب القصة معرفة سابقة بمواسم مسلسل The Mandalorian (2019–2023) لاستيعاب كامل العلاقات والدوافع."
+        ],
+        "title": "The Mandalorian and Grogu",
+        "type": "movie",
+        "sourceId": "movie:1228710",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1228710",
+        "sourceRating": 7.402,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 2160,
+        "sourceRatingCheckedAt": "2026-12-30T13:17:01.908Z",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "6.7/10"
+          },
+          {
+            "source": "Rotten Tomatoes",
+            "value": "60%"
+          },
+          {
+            "source": "Metacritic",
+            "value": "53/100"
+          }
+        ],
+        "externalAwards": "3 nominations total",
+        "externalBoxOffice": "$177,730,060",
+        "externalContentRating": "PG-13",
+        "externalRatingsSource": "OMDb",
+        "externalRatingsCheckedAt": "2026-12-30T13:17:01.908Z",
+        "audienceScore": 7.4,
+        "releaseDate": "2026-05-20",
+        "poster": "https://image.tmdb.org/t/p/w780/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Science Fiction"
+        ],
+        "platforms": [],
+        "cast": [
+          "Pedro Pascal",
+          "Jeremy Allen White",
+          "Sigourney Weaver",
+          "Brendan Wayne",
+          "Lateef Crowder",
+          "Steve Blum",
+          "Jonny Coyne",
+          "Matthew Willig",
+          "Martin Scorsese",
+          "Hemky Madera"
+        ],
+        "crew": [
+          "Jon Favreau",
+          "Dave Filoni",
+          "Noah Kloor"
+        ],
+        "tags": [
+          "Action",
+          "Adventure",
+          "Science Fiction"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1228710",
+            "extract": "The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin and his young apprentice Grogu.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/The_Mandalorian_and_Grogu",
+            "extract": "Star Wars: The Mandalorian and Grogu (titled The Mandalorian and Grogu on-screen) is a 2026 American science fiction film directed by Jon Favreau, who co-wrote the film with Dave Filoni and Noah Kloor. Produced by Lucasfilm and Fairview Entertainment, and distributed by Walt Disney Studios Motion Pictures, it is part of the Star Wars franchise and serves as a continuation of the Disney+ television series The Mandalorian (2019–2023). Pedro Pascal stars as Din Djarin / The Mandalorian—who was also portrayed on set by Brendan Wayne and Lateef Crowder—alongside Jeremy Allen White, Jonny Coyne, Martin Scorsese, and Sigourney Weaver with supporting roles from Stephen McKinley Henderson, Hemky Madera, Shirley Henderson, and Steve Blum. In the film, which is set following the fall of the Galactic Empire, Djarin and his apprentice Grogu are enlisted by the New Republic to rescue Rotta the Hutt (White) in exchange for information on a target. Favreau and Filoni wrote a fourth season of The Mandalorian by February 2023, but production was delayed by the 2023 Hollywood labor disputes. During this time, Lucasfilm re-evaluated their plans for the franchise and decided to prioritize a Mandalorian...",
+            "receptionExtract": "== Reception == === Box office === ''The Mandalorian and Grogu'' grossed $177.7&nbsp;million in the United States and Canada and $168.1&nbsp;million in other territories for a total of $345.8&nbsp;million worldwide. Disney CEO [[Josh D'Amaro]] said that the film did not meet their box office expectations, but by investing in the film and franchise, they were able to \"fuel other parts of our company\" such as retail, theme park admissions, and \"significant engagement\" in gaming. In the United States and Canada, ''The Mandalorian and Grogu'' was projected to gross around $82&nbsp;million from 4,300 theaters in its four-day opening weekend, including 425 [[IMAX]] theaters. This projection was the lowest of any ''Star Wars'' title released by Disney since their 2012 acquisition of Lucasfilm. Globally, it was anticipated that the film would earn at least $160&nbsp;million. The film made $33&nbsp;million during its opening day, including $12&nbsp;million from Thursday night previews, after which the projections for its opening weekend were increased to $91–96&nbsp;million. Following a more subtle Friday box office, the film would make a rebound at the box office after making major gains in its Saturday box office numbers. Across the four-day opening weekend, the film opened to $98.1&nbsp;million with $81.7&nbsp;million over the traditional three-day weekend. Despite topping the box office, this marked the lowest opening for a live-action film in the ''Star Wars'' franchise, breaking the previous low set by ''[[Solo: A Star Wars Story]]'' in 2018. The film dropped to third place during its second weekend, behind newcomer ''[[Backrooms (film)|Backrooms]]'' and ''[[Obsession (2025 film)|Obsession]]'', grossing $25&nbsp;million. This marked a 70% decline, the worst second weekend-drop for a ''Star Wars'' film. In its third weekend, the film had another drop, this time of 60%, falling out of the top 5 at the box office by grossing $10&nbsp;million and finishing the weekend with $293&nbsp;million worldwide. The performance of ''The Mandalorian and Grogu'' at the box office was partly attributed to the franchise's established presence on Disney+. ''TheWrap'' noted that the success of ''The Mandalorian'' as a streaming property may have reduced the \"urgency\" for audiences to see its theatrical continuation, after years of being accustomed to watching the series at home as part of a monthly subscription. The article also noted that the series had broader demographic appeal than many other ''Star Wars'' properties, reaching both younger and older viewers while having a narrower gender gap, and suggested that this broad appeal, while valuable for streaming, may not necessarily create the same sense of urgency associated with more event-driven theatrical releases. However, ''TheWrap'' also described the film's theatrical release as part of a broader Disney monetization strategy, arguing that the company's goal lies in \"retaining subscribers, dominating platform demand, and selling millions of dollars in Grogu merchandise.\" {{Cite web |last=Hamilton |first=Christofer |date=May 29, 2026 |title='The Mandalorian and Grogu' Has a Disney+ Problem {{!}} Charts |url=https://www.thewrap.com/creative-content/movies/mandalorian-and-grogu-disney-plus-problem/ |access-date=September 16, 2026 |website=[[TheWrap]] |language=en-US |archive-url=https://web.archive.org/web/20260917235018/https://www.thewrap.com/creative-content/movies/mandalorian-and-grogu-disney-plus-problem/ |archive-date=September 17, 2026 |url-status=live}} === Critical response === On the [[review aggregator]] website [[Rotten Tomatoes]], 61% of 332 critics' reviews are positive, with an average rating of 5.8/10. The website's critics consensus reads: \"Bountiful in action but threadbare in narrative thrust with its episodic structure, this Star Wars is more of a skirmish that coasts on the charm of its central dynamic duo.\" {{Cite Rotten Tomatoes |id=star_wars_the_mandalorian_and_grogu |type=movie |access-date=August 11, 2026}} [[Metacritic]], which uses a weighted average, assigned the film a score of 53 out of 100, based on 53 critics, indicating \"mixed or average\" reviews. {{Cite Metacritic |id=star-wars-the-mandalorian-and-grogu |type=movie |access-date=July 21, 2026}} Audiences polled by [[CinemaScore]] gave the film an average grade of \"A−\" on an A+ to F scale, while 71% of those surveyed by [[PostTrak]] said they would definitely recommend the film. Critics were divided on the film, calling it fun yet weak and predictable. Pascal's performance, Grogu, action sequences and the score were highlighted, while the plot, script and visuals were criticized. Giovanni Lago of ''Next Best Picture'' said, \"Nothing about ''The Mandalorian and Grogu'' feels worthy of gracing IMAX screens,\" criticized Pascal's performance as half-hearted, and said Allen White \"is also not given much to work with in his dialogue\". {{Cite web |last=Lago |first=Giovanni |date=May 19, 2026 |title=\"The Mandalorian and Grogu\" – Review |url=https://nextbestpicture.com/the-mandalorian-and-grogu/ |url-status=live |archive-url=https://web.archive.org/web/20260722154843/https://nextbestpicture.com/the-mandalorian-and-grogu/ |archive-date=July 22, 2026 |access-date=May 19, 2026 |website=Next Best Picture}} Germain Lussier of ''[[Gizmodo]]'' said the film \"doesn't tell a vital story that pushes the characters or series into new territory\". Clarisse Loughrey of ''[[The Independent]]'' said, \"With just five minutes of Pedro Pascal and a completely dispirited voice performance from Jeremy Allen White as Jabba the Hutt's son, this is the dullest and most inconsequential ''Star Wars'' ever made.\" Writing for ''[[Consequence (publication)|Consequence]]'', Liz Shannon Miller gave it a \"B\" and stated that \"there have been some exciting new stories told in this universe since ''[[The Rise of Skywalker]]'', but watching this latest installment of ''[[Lone Wolf and Cub]]'' in space just confirms the degree to which ''Star Wars'' feels like it's spinning its wheels.\" [[Peter Bradshaw]] of ''[[The Guardian]]'' said, \"there isn't enough of the humanity, humour and extravagant space melodrama which has made and continues to make ''Star Wars'' lovable.\" Frank Scheck of ''[[The Hollywood Reporter]]'' said it \"feels stubbornly small in its relatively inconsequential storyline and themes.\" Tom Jorgensen of ''[[IGN]]'' said the film seems like \"it's laser-focused on catering to people who have only ''heard'' about the show.\" Sergio Burstein of the ''[[Los Angeles Times]]'' wrote that while he personally found [[Computer-generated imagery|CGI]] distracting, the film won its audience over by using it on non-human creatures and on ships. Burstein noted that while some of the backgrounds looked unrealistic, he highlighted that the film had \"genuinely pleasing visual moments\". {{Cite news |last=Burstein |first=Sergio |date=May 22, 2026 |title=El Mandalorian se apoya en Grogu para sacar adelante una película entretenida, pero poco memorable |trans-title=The Mandalorian relies on Grogu to make an entertaining, but unmemorable movie |url=https://www.latimes.com/espanol/entretenimiento/articulo/2026-05-21/el-mandalorian-se-apoya-en-grogu-para-sacar-adelante-una-pelicula-entretenida-pero-poco-memorable |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20260523074736/https://www.latimes.com/espanol/entretenimiento/articulo/2026-05-21/el-mandalorian-se-apoya-en-grogu-para-sacar-adelante-una-pelicula-entretenida-pero-poco-memorable |archive-date=May 23, 2026 |access-date=June 29, 2026 |newspaper=[[Los Angeles Times]] en Español |language=es-US}} Writing for ''[[Radio Times]]'', Patrick Cremona called the film a \"diverting romp with some fun scenes and a few endearingly touching moments\". {{Cite web |last=Cremona |first=Patrick |date=May 19, 2026 |title=The Mandalorian & Grogu review: Star Wars at its most pulpy and throwaway |url=https://www.radiotimes.com/movies/scifi/the-mandalorian-and-grogu-review/ |url-status=live |archive-url=https://web.archive.org/web/20260519162205/https://www.radiotimes.com/movies/scifi/the-mandalorian-and-grogu-review/ |archive-date=May 19, 2026 |access-date=June 29, 2026 |website=[[Radio Times]]}} === Accolades === |- | Best Fantasy/Adventure | {{nom}} |- | Best Summer 2026 Blockbuster Trailer | {{nom}} |}--> At the 2026 [[Golden Trailer Awards]], the \"Hope\" trailer was nominated for Best Original Score, Best Fantasy/Adventure, and Best Summer 2026 Blockbuster Trailer. {{Cite web |last1=Pedersen |first1=Erik |last2=Hipes |first2=Patrick |date=May 5, 2026 |title=Golden Trailer Awards Nominations: 'IT: Welcome to Derry' Leads Field as Disney Dominates Among Studios |url=https://deadline.com/2026/05/golden-trailer-awards-2026-nominations-list-1236882204/ |url-status=live |archive-url=https://web.archive.org/web/20260505234233/https://deadline.com/2026/05/golden-trailer-awards-2026-nominations-list-1236882204/ |archive-date=May 5, 2026 |access-date=May 26, 2026 |website=[[Deadline Hollywood]]}}",
+            "kind": "encyclopedia"
+          },
+          {
+            "name": "Wikipedia — Reception section",
+            "url": "https://en.wikipedia.org/wiki/The_Mandalorian_and_Grogu#Reception",
+            "extract": "== Reception == === Box office === ''The Mandalorian and Grogu'' grossed $177.7&nbsp;million in the United States and Canada and $168.1&nbsp;million in other territories for a total of $345.8&nbsp;million worldwide. Disney CEO [[Josh D'Amaro]] said that the film did not meet their box office expectations, but by investing in the film and franchise, they were able to \"fuel other parts of our company\" such as retail, theme park admissions, and \"significant engagement\" in gaming. In the United States and Canada, ''The Mandalorian and Grogu'' was projected to gross around $82&nbsp;million from 4,300 theaters in its four-day opening weekend, including 425 [[IMAX]] theaters. This projection was the lowest of any ''Star Wars'' title released by Disney since their 2012 acquisition of Lucasfilm. Globally, it was anticipated that the film would earn at least $160&nbsp;million. The film made $33&nbsp;million during its opening day, including $12&nbsp;million from Thursday night previews, after which the projections for its opening weekend were increased to $91–96&nbsp;million. Following a more subtle Friday box office, the film would make a rebound at the box office after making major gains in its Saturday box office numbers. Across the four-day opening weekend, the film opened to $98.1&nbsp;million with $81.7&nbsp;million over the traditional three-day weekend. Despite topping the box office, this marked the lowest opening for a live-action film in the ''Star Wars'' franchise, breaking the previous low set by ''[[Solo: A Star Wars Story]]'' in 2018. The film dropped to third place during its second weekend, behind newcomer ''[[Backrooms (film)|Backrooms]]'' and ''[[Obsession (2025 film)|Obsession]]'', grossing $25&nbsp;million. This marked a 70% decline, the worst second weekend-drop for a ''Star Wars'' film. In its third weekend, the film had another drop, this time of 60%, falling out of the top 5 at the box office by grossing $10&nbsp;million and finishing the weekend with $293&nbsp;million worldwide. The performance of ''The Mandalorian and Grogu'' at the box office was partly attributed to the franchise's established presence on Disney+. ''TheWrap'' noted that the success of ''The Mandalorian'' as a streaming property may have reduced the \"urgency\" for audiences to see its theatrical continuation, after years of being accustomed to watching the series at home as part of a monthly subscription. The article also noted that the series had broader demographic appeal than many other ''Star Wars'' properties, reaching both younger and older viewers while having a narrower gender gap, and suggested that this broad appeal, while valuable for streaming, may not necessarily create the same sense of urgency associated with more event-driven theatrical releases. However, ''TheWrap'' also described the film's theatrical release as part of a broader Disney monetization strategy, arguing that the company's goal lies in \"retaining subscribers, dominating platform demand, and selling millions of dollars in Grogu merchandise.\" {{Cite web |last=Hamilton |first=Christofer |date=May 29, 2026 |title='The Mandalorian and Grogu' Has a Disney+ Problem {{!}} Charts |url=https://www.thewrap.com/creative-content/movies/mandalorian-and-grogu-disney-plus-problem/ |access-date=September 16, 2026 |website=[[TheWrap]] |language=en-US |archive-url=https://web.archive.org/web/20260917235018/https://www.thewrap.com/creative-content/movies/mandalorian-and-grogu-disney-plus-problem/ |archive-date=September 17, 2026 |url-status=live}} === Critical response === On the [[review aggregator]] website [[Rotten Tomatoes]], 61% of 332 critics' reviews are positive, with an average rating of 5.8/10. The website's critics consensus reads: \"Bountiful in action but threadbare in narrative thrust with its episodic structure, this Star Wars is more of a skirmish that coasts on the charm of its central dynamic duo.\" {{Cite Rotten Tomatoes |id=star_wars_the_mandalorian_and_grogu |type=movie |access-date=August 11, 2026}} [[Metacritic]], which uses a weighted average, assigned the film a score of 53 out of 100, based on 53 critics, indicating \"mixed or average\" reviews. {{Cite Metacritic |id=star-wars-the-mandalorian-and-grogu |type=movie |access-date=July 21, 2026}} Audiences polled by [[CinemaScore]] gave the film an average grade of \"A−\" on an A+ to F scale, while 71% of those surveyed by [[PostTrak]] said they would definitely recommend the film. Critics were divided on the film, calling it fun yet weak and predictable. Pascal's performance, Grogu, action sequences and the score were highlighted, while the plot, script and visuals were criticized. Giovanni Lago of ''Next Best Picture'' said, \"Nothing about ''The Mandalorian and Grogu'' feels worthy of gracing IMAX screens,\" criticized Pascal's performance as half-hearted, and said Allen White \"is also not given much to work with in his dialogue\". {{Cite web |last=Lago |first=Giovanni |date=May 19, 2026 |title=\"The Mandalorian and Grogu\" – Review |url=https://nextbestpicture.com/the-mandalorian-and-grogu/ |url-status=live |archive-url=https://web.archive.org/web/20260722154843/https://nextbestpicture.com/the-mandalorian-and-grogu/ |archive-date=July 22, 2026 |access-date=May 19, 2026 |website=Next Best Picture}} Germain Lussier of ''[[Gizmodo]]'' said the film \"doesn't tell a vital story that pushes the characters or series into new territory\". Clarisse Loughrey of ''[[The Independent]]'' said, \"With just five minutes of Pedro Pascal and a completely dispirited voice performance from Jeremy Allen White as Jabba the Hutt's son, this is the dullest and most inconsequential ''Star Wars'' ever made.\" Writing for ''[[Consequence (publication)|Consequence]]'', Liz Shannon Miller gave it a \"B\" and stated that \"there have been some exciting new stories told in this universe since ''[[The Rise of Skywalker]]'', but watching this latest installment of ''[[Lone Wolf and Cub]]'' in space just confirms the degree to which ''Star Wars'' feels like it's spinning its wheels.\" [[Peter Bradshaw]] of ''[[The Guardian]]'' said, \"there isn't enough of the humanity, humour and extravagant space melodrama which has made and continues to make ''Star Wars'' lovable.\" Frank Scheck of ''[[The Hollywood Reporter]]'' said it \"feels stubbornly small in its relatively inconsequential storyline and themes.\" Tom Jorgensen of ''[[IGN]]'' said the film seems like \"it's laser-focused on catering to people who have only ''heard'' about the show.\" Sergio Burstein of the ''[[Los Angeles Times]]'' wrote that while he personally found [[Computer-generated imagery|CGI]] distracting, the film won its audience over by using it on non-human creatures and on ships. Burstein noted that while some of the backgrounds looked unrealistic, he highlighted that the film had \"genuinely pleasing visual moments\". {{Cite news |last=Burstein |first=Sergio |date=May 22, 2026 |title=El Mandalorian se apoya en Grogu para sacar adelante una película entretenida, pero poco memorable |trans-title=The Mandalorian relies on Grogu to make an entertaining, but unmemorable movie |url=https://www.latimes.com/espanol/entretenimiento/articulo/2026-05-21/el-mandalorian-se-apoya-en-grogu-para-sacar-adelante-una-pelicula-entretenida-pero-poco-memorable |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20260523074736/https://www.latimes.com/espanol/entretenimiento/articulo/2026-05-21/el-mandalorian-se-apoya-en-grogu-para-sacar-adelante-una-pelicula-entretenida-pero-poco-memorable |archive-date=May 23, 2026 |access-date=June 29, 2026 |newspaper=[[Los Angeles Times]] en Español |language=es-US}} Writing for ''[[Radio Times]]'', Patrick Cremona called the film a \"diverting romp with some fun scenes and a few endearingly touching moments\". {{Cite web |last=Cremona |first=Patrick |date=May 19, 2026 |title=The Mandalorian & Grogu review: Star Wars at its most pulpy and throwaway |url=https://www.radiotimes.com/movies/scifi/the-mandalorian-and-grogu-review/ |url-status=live |archive-url=https://web.archive.org/web/20260519162205/https://www.radiotimes.com/movies/scifi/the-mandalorian-and-grogu-review/ |archive-date=May 19, 2026 |access-date=June 29, 2026 |website=[[Radio Times]]}} === Accolades === |- | Best Fantasy/Adventure | {{nom}} |- | Best Summer 2026 Blockbuster Trailer | {{nom}} |}--> At the 2026 [[Golden Trailer Awards]], the \"Hope\" trailer was nominated for Best Original Score, Best Fantasy/Adventure, and Best Summer 2026 Blockbuster Trailer. {{Cite web |last1=Pedersen |first1=Erik |last2=Hipes |first2=Patrick |date=May 5, 2026 |title=Golden Trailer Awards Nominations: 'IT: Welcome to Derry' Leads Field as Disney Dominates Among Studios |url=https://deadline.com/2026/05/golden-trailer-awards-2026-nominations-list-1236882204/ |url-status=live |archive-url=https://web.archive.org/web/20260505234233/https://deadline.com/2026/05/golden-trailer-awards-2026-nominations-list-1236882204/",
+            "kind": "encyclopedia-reception"
+          },
+          {
+            "name": "Official website — www.starwars.com",
+            "url": "https://www.starwars.com/films/star-wars-the-mandalorian-and-grogu",
+            "extract": "The Mandalorian and Grogu embark on their most thrilling mission yet. The Mandalorian and Grogu is available now on digital, 4K Ultra HD, and streaming on Disney+! The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin (Pedro Pascal) and his young apprentice Grogu . Star Wars: The Mandalorian and Grogu &nbsp; is available now on digital, 4K Ultra HD, and streaming on Disney+ .",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt30825738. External ratings: Internet Movie Database 6.7/10; Rotten Tomatoes 60%; Metacritic 53/100. Awards: 3 nominations total. Box office: $177,730,060. Content rating: PG-13",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1228710",
+            "extract": "Tagline: If you're searching for new adventure, \"this is the way.\". Budget: 165000000. Revenue: 345166617. Keywords: galaxy, bounty hunter, spin off, space opera, space adventure, based on tv series, master apprentice relationship. Watch providers (US): Disney Plus, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "YouTube — Chris Stuckmann",
+            "title": "Star Wars: The Mandalorian and Grogu - Movie Review",
+            "url": "https://www.youtube.com/watch?v=-POxXgaIK-I",
+            "extract": "Video review lead. Channel: Chris Stuckmann. Published: 2026-05-22T14:00:14Z. Description: Chris Stuckmann reviews Star Wars: The Mandalorian and Grogu, starring Pedro Pascal, Jeremy Allen White, Sigourney Weaver, Steve Blum, Martin Scorsese. Directed by Jon Favreau.",
+            "publishedAt": "2026-05-22T14:00:14Z",
+            "videoId": "-POxXgaIK-I",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — IGN",
+            "title": "The Mandalorian and Grogu - Review",
+            "url": "https://www.youtube.com/watch?v=WYwTjmv97xQ",
+            "extract": "Video review lead. Channel: IGN. Published: 2026-05-19T13:00:29Z. Description: When The Mandalorian premiered on Disney+, one of the things that made Star Wars’ live-action episodic TV debut so special was how ably it evoked the wonder of the Original Trilogy while also forging its own unique path through the galaxy after the fall of the Galactic Empire. The Mandalorian and Grogu, the big-screen debut of Din Djarin and his adoptive son and first new Star Wars movie in seven years, gets caught almost immediately in a feedback loop of self-satisfied nostalgia which it seldom pulls out of. Tom Jorgensen breaks down why, if this is a hint of things to come from Lucasfilm, this is not the way for Star Wars movies. #IGN #TheMandalorianAndGrogu #StarWars",
+            "publishedAt": "2026-05-19T13:00:29Z",
+            "videoId": "WYwTjmv97xQ",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — New Rockstars",
+            "title": "The Mandalorian and Grogu Movie was…",
+            "url": "https://www.youtube.com/watch?v=tBxxMHarl4c",
+            "extract": "Video review lead. Channel: New Rockstars. Published: 2026-05-19T14:16:02Z. Description: Star Wars The Mandalorian and Grogu REVIEW (No Spoilers)! Head to https://betterhelp.com/newrockstars to get 10% off your first month of therapy with our sponsor, BetterHelp. Because no one should have to go through anything alone. BetterHelp is here, With You. Here’s our no-spoiler review of The Mandalorian and Grogu, the first Star Wars movie in seven years. Is Star Wars back? NEW ROCKSTARS NETWORK youtube.com/@WitchingHourNR youtube.com/@BreakroomNR youtube.com/@DeepDiveNR youtube.com/@HighlightsNR Join the NR Underground for exclusive audio shows: https://nrunderground.supercast.com Check out our merch! http://www.NerdRiot.shop Follow us on Spotify to get updates when we release new music: https://open.spotify.com/artist/00FXqz5AkEpUTJ1aAPj0TA EXECUTIVE PRODUCERS Michael Horwitz TDS on a Quest Dante Justin Schoenrock Bro... Paulo Bianca Rick Denmon Jeremy Dunham Frederick Price This video was edited using the Adobe Creative Suite. To subscribe and help our channel, use our link: https://adobe.prf.hn/click/camref:1011l3NRam/creativeref:1011l134937 Follow New Rockstars​: TikTok: https://www.tiktok.com/@newrockstars_official Instagram: ​https://instagram.com/newrockstars Facebook: ​https://facebook.com/newmediarockstars Twitter: ​https://twitter.com/newrockstars Written by: Erik Voss Head of Content & Executive Producer: Erik Voss General Manager: Zach Huddleston Senior Producer: Jessica Clemons Producers: Gina Ippolito, Alex Berg, Patti Chambers Podcast Producer: Brian M Kim Post Production Supervisor: Joshua Steven Hurd Staff Editor: Abby Freel Editors: Greg Morgan, Songvit Kiatpiriya For business inquiries please contact business@nrdigitalstudios.com",
+            "publishedAt": "2026-05-19T14:16:02Z",
+            "videoId": "tBxxMHarl4c",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — Fandango (Stream)",
+            "title": "Star Wars: The Mandalorian and Grogu Extended Preview (2026)",
+            "url": "https://www.youtube.com/watch?v=nmSRMTfGgm0",
+            "extract": "Video review lead. Channel: Fandango (Stream). Published: 2026-07-17T15:00:21Z. Description: Check out an Extended Clip for Star Wars: The Mandalorian and Grogu starring Pedro Pascal! ► Stream on Fandango: https://athome.fandango.com/content/browse/details/Star-Wars-The-Mandalorian-and-Grogu/5005186?cmp=FS_YouTube_Desc Subscribe and click the bell icon to stay up to date on your favorite movies & series on Fandango: https://bit.ly/3HHkN62 Starring: Pedro Pascal, Sigourney Weaver, Jeremy Allen White, Jonathan Coyne Directed By: Jon Favreau Synopsis: The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin (Pedro Pascal) and his young apprentice Grogu. WATCH MORE ► Exclusives: https://bit.ly/2V0IzFJ ► Deleted Scenes: http://bit.ly/2ARbLPJ ► Bloopers: http://bit.ly/2qYmBnc ► Behind the Scenes: http://bit.ly/2D0b6AP FOLLOW US ON SOCIAL ► Follow us on FACEBOOK: https://bit.ly/49acStP ► Follow us on TWITTER: https://bit.ly/3x4wgeA ► Follow us on INSTAGRAM: https://bit.ly/3x5MmEV ► Follow us on TIKTOK: https://bit.ly/4a6ANMb Discover trailers, clips, behind-the-scenes featurettes, deleted scenes, bloopers, trivia, interviews, and more from the entertainment you love. #StarWars #TheMandalorianAndGrogu",
+            "publishedAt": "2026-07-17T15:00:21Z",
+            "videoId": "nmSRMTfGgm0",
+            "kind": "video-review-lead",
+            "transcriptStatus": "not-accessed"
+          },
+          {
+            "name": "YouTube — Walt Disney Studios Canada",
+            "url": "https://www.youtube.com/watch?v=P21MycFB5zc",
+            "extract": "Verified public, embeddable promotional trailer: The Mandalorian and Grogu | Official Trailer | In Theatres May 22",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "P21MycFB5zc",
+        "youtubeVideoTitle": "The Mandalorian and Grogu | Official Trailer | In Theatres May 22",
+        "reviewMode": "audience"
+      },
+      "lastError": "Editorial AI review unavailable; publishing deferred: Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini run request budget exhausted | groq: groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m76evad9esbb0jxtwwzsa4tt` service tier `",
+      "provider": "gemini",
+      "tokens": 10528,
+      "editorialReview": {
+        "skipped": true,
+        "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini run request budget exhausted | groq: groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m76evad9esbb0jxtwwzsa4tt` service tier `"
+      },
+      "resumeStatus": "ready"
     }
   },
   "providers": {},
@@ -21673,8 +22108,8 @@
     },
     "2026-12-30": {
       "articles": 0,
-      "requests": 8,
-      "tokens": 10962
+      "requests": 11,
+      "tokens": 21490
     }
   },
   "history": [],
