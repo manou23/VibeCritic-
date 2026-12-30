@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-30T16:17:56.333Z",
+  "updatedAt": "2026-12-30T19:19:30.457Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18997,14 +18997,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-25T13:16:18.880Z",
-      "updatedAt": "2026-12-25T13:16:19.847Z",
-      "nextAttemptAt": "2026-12-28T13:16:19.847Z",
+      "updatedAt": "2026-12-30T19:16:36.393Z",
+      "nextAttemptAt": "2027-01-05T19:16:36.393Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=11, research={\"feedsSearched\":43,\"feedItems\":69,\"candidatesFound\":1,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":1,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":1,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "series:237882": {
@@ -22076,6 +22076,83 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:317311": {
+      "key": "series:317311",
+      "type": "series",
+      "id": "317311",
+      "title": "Everlasting Light",
+      "item": {
+        "type": "series",
+        "id": "317311",
+        "name": "Everlasting Light",
+        "date": "2026-12-30",
+        "preview": false,
+        "popularity": 13.2517,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-30T19:16:38.789Z",
+      "updatedAt": "2026-12-30T19:16:40.060Z",
+      "nextAttemptAt": "2027-01-02T19:16:40.060Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0, research={\"feedsSearched\":43,\"feedItems\":35,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1532610": {
+      "key": "movie:1532610",
+      "type": "movie",
+      "id": "1532610",
+      "title": "INK",
+      "item": {
+        "type": "movie",
+        "id": "1532610",
+        "name": "INK",
+        "date": "2026-12-10",
+        "preview": false,
+        "popularity": 22.9724,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T19:16:42.162Z",
+      "updatedAt": "2026-12-30T19:19:27.108Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
+    },
+    "movie:1772549": {
+      "key": "movie:1772549",
+      "type": "movie",
+      "id": "1772549",
+      "title": "Pehla Pyaar Doosri Baar",
+      "item": {
+        "type": "movie",
+        "id": "1772549",
+        "name": "Pehla Pyaar Doosri Baar",
+        "date": "2026-10-23",
+        "preview": false,
+        "popularity": 22.7606,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T19:19:30.456Z",
+      "updatedAt": "2026-12-30T19:19:30.456Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22287,8 +22364,8 @@
     },
     "2026-12-30": {
       "articles": 0,
-      "requests": 18,
-      "tokens": 39049
+      "requests": 21,
+      "tokens": 50554
     }
   },
   "history": [],
