@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-30T07:18:55.132Z",
+  "updatedAt": "2026-12-30T10:17:51.632Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -3663,14 +3663,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-24T19:16:09.020Z",
-      "updatedAt": "2026-12-25T07:16:25.650Z",
-      "nextAttemptAt": "2026-12-28T07:16:25.650Z",
+      "updatedAt": "2026-12-30T10:16:33.588Z",
+      "nextAttemptAt": "2027-01-05T10:16:33.588Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=8",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=8, research={\"feedsSearched\":43,\"feedItems\":232,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "series:200875": {
@@ -21412,6 +21412,56 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1273221": {
+      "key": "movie:1273221",
+      "type": "movie",
+      "id": "1273221",
+      "title": "Scary Movie",
+      "item": {
+        "type": "movie",
+        "id": "1273221",
+        "name": "Scary Movie",
+        "date": "2026-06-03",
+        "preview": false,
+        "popularity": 21.4478,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T10:16:35.039Z",
+      "updatedAt": "2026-12-30T10:17:50.399Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "game:1009245": {
+      "key": "game:1009245",
+      "type": "game",
+      "id": "1009245",
+      "title": "Lego Batman: Legacy of the Dark Knight",
+      "item": {
+        "type": "game",
+        "id": "1009245",
+        "name": "Lego Batman: Legacy of the Dark Knight",
+        "date": "2026-05-22",
+        "popularity": 148,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T10:17:51.631Z",
+      "updatedAt": "2026-12-30T10:17:51.631Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -21623,8 +21673,8 @@
     },
     "2026-12-30": {
       "articles": 0,
-      "requests": 4,
-      "tokens": 5165
+      "requests": 8,
+      "tokens": 10962
     }
   },
   "history": [],
