@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-30T13:20:01.156Z",
+  "updatedAt": "2026-12-30T15:16:18.994Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -3973,14 +3973,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-26T13:16:05.418Z",
-      "updatedAt": "2026-12-25T13:16:06.739Z",
-      "nextAttemptAt": "2026-12-28T13:16:06.739Z",
+      "updatedAt": "2026-12-30T15:14:21.617Z",
+      "nextAttemptAt": "2027-01-05T15:14:21.617Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4, research={\"feedsSearched\":43,\"feedItems\":27,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1228834": {
@@ -21897,6 +21897,134 @@
         "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini run request budget exhausted | groq: groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m76evad9esbb0jxtwwzsa4tt` service tier `"
       },
       "resumeStatus": "ready"
+    },
+    "series:286160": {
+      "key": "series:286160",
+      "type": "series",
+      "id": "286160",
+      "title": "Whispers of Time",
+      "item": {
+        "type": "series",
+        "id": "286160",
+        "name": "Whispers of Time",
+        "date": "2026-12-28",
+        "preview": false,
+        "popularity": 52.8484,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-30T15:14:23.746Z",
+      "updatedAt": "2026-12-30T15:14:24.312Z",
+      "nextAttemptAt": "2027-01-02T15:14:24.312Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=1, research={\"feedsSearched\":43,\"feedItems\":7,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "series:300527": {
+      "key": "series:300527",
+      "type": "series",
+      "id": "300527",
+      "title": "Did Someone Happen to Mention Me?",
+      "item": {
+        "type": "series",
+        "id": "300527",
+        "name": "Did Someone Happen to Mention Me?",
+        "date": "2026-10-22",
+        "preview": false,
+        "popularity": 28.6902,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-30T15:14:25.433Z",
+      "updatedAt": "2026-12-30T15:14:26.528Z",
+      "nextAttemptAt": "2027-01-02T15:14:26.528Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=17, research={\"feedsSearched\":43,\"feedItems\":128,\"candidatesFound\":16,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":16,\"httpErrors\":1,\"untrustedFinalUrl\":1,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":14,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "series:321928": {
+      "key": "series:321928",
+      "type": "series",
+      "id": "321928",
+      "title": "Istanbul Upside Down",
+      "item": {
+        "type": "series",
+        "id": "321928",
+        "name": "Istanbul Upside Down",
+        "date": "2026-06-15",
+        "preview": false,
+        "popularity": 27.9489,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-30T15:14:27.876Z",
+      "updatedAt": "2026-12-30T15:14:28.664Z",
+      "nextAttemptAt": "2027-01-02T15:14:28.664Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4, research={\"feedsSearched\":43,\"feedItems\":0,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "series:299167": {
+      "key": "series:299167",
+      "type": "series",
+      "id": "299167",
+      "title": "Dutton Ranch",
+      "item": {
+        "type": "series",
+        "id": "299167",
+        "name": "Dutton Ranch",
+        "date": "2026-05-15",
+        "preview": false,
+        "popularity": 33.6673,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T15:14:30.195Z",
+      "updatedAt": "2026-12-30T15:16:16.113Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "game:881141": {
+      "key": "game:881141",
+      "type": "game",
+      "id": "881141",
+      "title": "Directive 8020",
+      "item": {
+        "type": "game",
+        "id": "881141",
+        "name": "Directive 8020",
+        "date": "2026-05-12",
+        "popularity": 216,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T15:16:18.992Z",
+      "updatedAt": "2026-12-30T15:16:18.992Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22108,8 +22236,8 @@
     },
     "2026-12-30": {
       "articles": 0,
-      "requests": 11,
-      "tokens": 21490
+      "requests": 14,
+      "tokens": 34719
     }
   },
   "history": [],
