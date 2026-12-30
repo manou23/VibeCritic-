@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-29T22:15:46.898Z",
+  "updatedAt": "2026-12-30T07:18:55.132Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -3637,14 +3637,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-24T19:16:07.230Z",
-      "updatedAt": "2026-12-24T21:19:01.146Z",
-      "nextAttemptAt": "2026-12-27T21:19:01.146Z",
+      "updatedAt": "2026-12-30T07:16:33.634Z",
+      "nextAttemptAt": "2027-01-05T07:16:33.634Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=16",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=16, research={\"feedsSearched\":43,\"feedItems\":105,\"candidatesFound\":1,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":1,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":1,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "series:257161": {
@@ -21335,6 +21335,83 @@
         "reason": "Editorial AI review unavailable; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini run request budget exhausted | groq: groq run token budget insufficient (estimated 40538 tokens; per-run limit 36000); request skipped before API call | openrouter: openrouter run token "
       },
       "resumeStatus": "ready"
+    },
+    "series:322407": {
+      "key": "series:322407",
+      "type": "series",
+      "id": "322407",
+      "title": "Park Hanhoo's Manager",
+      "item": {
+        "type": "series",
+        "id": "322407",
+        "name": "Park Hanhoo's Manager",
+        "date": "2026-12-30",
+        "preview": false,
+        "popularity": 8.7062,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-30T07:16:36.091Z",
+      "updatedAt": "2026-12-30T07:16:36.942Z",
+      "nextAttemptAt": "2027-01-02T07:16:36.942Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0, research={\"feedsSearched\":43,\"feedItems\":2,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1280738": {
+      "key": "movie:1280738",
+      "type": "movie",
+      "id": "1280738",
+      "title": "The Furious",
+      "item": {
+        "type": "movie",
+        "id": "1280738",
+        "name": "The Furious",
+        "date": "2026-06-10",
+        "preview": false,
+        "popularity": 36.5104,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T07:16:38.547Z",
+      "updatedAt": "2026-12-30T07:18:52.163Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "movie:454639": {
+      "key": "movie:454639",
+      "type": "movie",
+      "id": "454639",
+      "title": "Masters of the Universe",
+      "item": {
+        "type": "movie",
+        "id": "454639",
+        "name": "Masters of the Universe",
+        "date": "2026-06-03",
+        "preview": false,
+        "popularity": 22.6682,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-30T07:18:55.131Z",
+      "updatedAt": "2026-12-30T07:18:55.131Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -21543,6 +21620,11 @@
       "articles": 0,
       "requests": 26,
       "tokens": 60373
+    },
+    "2026-12-30": {
+      "articles": 0,
+      "requests": 4,
+      "tokens": 5165
     }
   },
   "history": [],
