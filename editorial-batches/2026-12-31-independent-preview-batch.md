@@ -5,17 +5,17 @@
 
 Each item separates publisher-confirmed facts from analysis. Dates and regional availability must be rechecked on the relevant service before publication.
 
-## 1. Ace Attorney: عودة Shu Takumi تضع لغزاً جديداً أمام سلسلة تعرف كيف تصنع الحقيقة
-**Language:** العربية | **Type:** لعبة فيديو | **Market:** اليابان / عالمي  
-**SEO title:** Ace Attorney: ما الذي تعنيه عودة Shu Takumi للسلسلة؟  
-**Meta description:** قراءة استباقية في إعلان Capcom عن مشروع Ace Attorney جديد بقيادة Shu Takumi، وما الذي ينبغي أن يحافظ عليه من هوية التحقيق والمحاكمة.  
-**Slug:** ace-attorney-shu-takumi-new-project-preview
+## 1. Resident Evil Fragments: هل يستطيع الأنثولوجي أن يوسّع الرعب دون تفكيك هويته؟
+**Language:** العربية | **Type:** مسلسل أنمي / رعب | **Market:** اليابان / عالمي  
+**SEO title:** Resident Evil Fragments: قراءة في الأنثولوجي الجديد  
+**Meta description:** أعلنت Capcom مشروع Resident Evil Fragments المتحرك؛ قراءة في فرص الحكايات المتعددة وحدودها قبل الكشف عن تفاصيل العرض.  
+**Slug:** resident-evil-fragments-animated-anthology-preview
 
-**حقائق مؤكدة:** أعلنت Capcom في 11 ديسمبر 2026 عن عنوان جديد ضمن سلسلة Ace Attorney خلال The Game Awards، وربطت المشروع بـShu Takumi. لا يقدم المصدر موعد إصدار أو تفاصيل لعب كافية للحكم على بنيته.  
-**التحليل:** عودة الاسم المرتبط ببدايات السلسلة ترفع سقف التوقعات، لكنها لا تعني تلقائياً تكرار الصيغة القديمة. قوة Ace Attorney ليست في المفاجأة وحدها؛ بل في جعل الأدلة والشهادات قابلة لإعادة القراءة، ثم تحويل التناقض إلى لحظة كشف. التحدي هو ابتكار إيقاع يناسب جمهوراً يعرف حيل السلسلة، من دون التضحية بوضوح المنطق أو عدالة الألغاز.  
-**أسئلة مفتوحة:** نظام جمع الأدلة، مساحة الاستكشاف بين الجلسات، وطريقة تقديم الشخصيات الجديدة. لا موعد أو منصة مؤكدة في المصدر المشار إليه.  
+**حقائق مؤكدة:** أدرجت Capcom في إعلانها الصادر في 11 ديسمبر 2026 مشروعاً بعنوان Resident Evil Fragments بوصفه أنثولوجياً متحركاً. لا يثبت البيان وحده عدد الحلقات أو موعد العرض أو القصص التي سيغطيها.  
+**التحليل:** صيغة الأنثولوجيا مناسبة لعالم Resident Evil لأنها تسمح بتغيير المكان والشخصيات مع الإبقاء على الخوف من العدوى وانهيار المؤسسات. لكنها قد تتحول إلى مجموعة إشارات للجمهور القديم إذا لم تمنح كل حكاية رهانات إنسانية واضحة. نجاحها المحتمل يقاس بقدرتها على جعل المشاهد الجديد يفهم الخطر دون درس مطوّل في تاريخ السلسلة.  
+**أسئلة مفتوحة:** هل تتصل القصص بخط زمني واحد؟ هل ستتفاوت الأنماط البصرية عمداً؟ لا توجد إجابات مؤكدة في الإعلان.  
 **المصدر:** [Capcom / Games Press، 11 ديسمبر 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
-**الوسائط:** لا يُضاف تريلر حتى التحقق من رابط رسمي خاص بالعنوان.
+**الوسائط:** لا يوجد رابط تريلر مستقل متحقق في هذا التشغيل.
 
 ## 2. Monster Hunter Wilds: Ascendance — اختبار البيتا أهم من وعود المحتوى
 **Language:** English | **Type:** Video game / expansion | **Market:** Japan / global  
@@ -41,29 +41,29 @@ Each item separates publisher-confirmed facts from analysis. Dates and regional 
 **Fuente:** [Capcom — comunicado de The Game Awards, 11 de diciembre de 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
 **Medios:** No se añade un tráiler hasta verificar que corresponde a este proyecto y procede de un canal oficial.
 
-## 4. Halo على الشاشة الكبيرة: كيف تتحول لعبة تصنعها المشاركة إلى فيلم؟
-**Language:** العربية | **Type:** فيلم مقتبس من لعبة | **Market:** الولايات المتحدة / عالمي  
-**SEO title:** فيلم Halo: تحدي تحويل تجربة اللعب إلى سينما  
-**Meta description:** ما الذي أعلنته Xbox عن فيلم Halo بالشراكة مع Skydance، وما الأسئلة السردية التي ينبغي أن يجيب عنها الاقتباس؟  
-**Slug:** halo-feature-film-skydance-preview
+## 4. Dead Rising Wreckoning: كيف تعود فوضى الزومبي دون أن تصبح مجرد استعراض؟
+**Language:** العربية | **Type:** لعبة فيديو | **Market:** اليابان / عالمي  
+**SEO title:** Dead Rising Wreckoning: تحدي إعادة ابتكار الفوضى  
+**Meta description:** قراءة استباقية في إعلان Capcom عن Dead Rising Wreckoning، وما الذي يجعل الحرية والارتجال قلب التجربة.  
+**Slug:** dead-rising-wreckoning-capcom-preview
 
-**حقائق مؤكدة:** أعلنت Xbox في 18 ديسمبر 2026 توسيع شراكتها مع Skydance لتطوير أول فيلم روائي طويل من عالم Halo، كما أعلنت تطوير مسلسل Warcraft تلفزيونياً. لم يحدد الإعلان موعد عرض فيلم Halo أو طاقمه أو تفاصيل قصته.  
-**التحليل:** هوية Halo ليست خوذة Master Chief أو المعارك وحدها؛ إنها مزيج من الغموض الكوني والعزلة والقرارات العسكرية وعلاقة اللاعب بعالم يتكشف تدريجياً. الفيلم لا يستطيع استعارة إحساس التحكم من اللعبة، لذلك يحتاج إلى منظور درامي واضح وشخصيات لا تتحول إلى شروح متحركة للموسوعة.  
-**أسئلة مفتوحة:** هل ستكون القصة مستقلة أم مقتبسة من فصل معروف؟ كيف سيوازن الفيلم بين الجمهور القديم والمشاهد الجديد؟ لا توجد إجابات مؤكدة في الإعلان.  
-**المصدر:** [Xbox Wire — Expanding the Worlds of Halo and Warcraft with Skydance، 18 ديسمبر 2026](https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/)  
-**الوسائط:** صورة الإعلان الصحفية من Xbox تحتاج مراجعة شروط الاستخدام؛ لا يوجد تريلر للفيلم في المصدر.
+**حقائق مؤكدة:** كشفت Capcom عن Dead Rising Wreckoning ضمن إعلانات The Game Awards في 11 ديسمبر 2026. البيان يثبت الإعلان عن العنوان، لكنه لا يقدم في المصدر المشار إليه تفاصيل كافية لتأكيد موعد الإصدار أو المنصات أو الأنظمة النهائية.  
+**التحليل:** جاذبية Dead Rising تاريخياً ليست في عدد الزومبي وحده، بل في تحويل البيئة اليومية إلى صندوق أدوات مرتجل. إذا عادت السلسلة، فالتحدي هو جعل الارتجال ذا معنى: أن يشعر اللاعب بأن اختياراته تصنع النجاة، لا أن يختار من قائمة أسلحة متشابهة. كما ينبغي أن توازن اللعبة بين الفوضى الكوميدية وضغط الوقت كي لا يختفي التوتر.  
+**ما ننتظره:** عرض لعب يوضح بنية الوقت، تفاعل البيئة، وتنوع الأهداف. لا نعامل أي تصور عن هذه الأنظمة كحقيقة قبل الكشف عنها.  
+**المصدر:** [Capcom / Games Press، 11 ديسمبر 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
+**الوسائط:** لا يُضمّن فيديو قبل التحقق من أنه عرض رسمي خاص بالعنوان.
 
-## 5. Warcraft als Serie: Der schwierige Einstieg in eine riesige Welt
-**Language:** Deutsch | **Type:** Serienadaption eines Spiels | **Market:** USA / global  
-**SEO title:** Warcraft als Serie: Der schwierige Einstieg in eine riesige Welt  
-**Meta description:** Was Xbox und Skydance zur Warcraft-Serie bestätigt haben – und welche Erzählfragen noch offen sind.  
-**Slug:** warcraft-tv-series-kilter-films-preview
+## 5. Resident Evil Requiem DLC: التوسعة مطالبة بإضافة معنى لا ساعات فقط
+**Language:** Deutsch | **Type:** Videospiel / DLC | **Market:** Japan / global  
+**SEO title:** Resident Evil Requiem DLC: Mehr als zusätzliche Spielzeit  
+**Meta description:** Capcom hat DLC zu Resident Evil Requiem angekündigt. Welche erzählerischen und spielerischen Fragen vor einer Bewertung offenbleiben.  
+**Slug:** resident-evil-requiem-dlc-preview-de
 
-**Bestätigte Fakten:** Xbox gab am 18. Dezember 2026 bekannt, dass Warcraft als Fernsehserie entwickelt wird. Jonathan Nolan, Lisa Joy und Athena Wickham von Kilter Films werden als Executive Producers genannt. Der Beitrag nennt weder Starttermin noch Besetzung oder konkrete Handlung.  
-**Analyse:** Warcraft besitzt nicht nur eine Mythologie, sondern viele konkurrierende Blickwinkel. Eine Serie muss deshalb nicht möglichst viel Lore unterbringen. Sie braucht einen emotionalen Einstieg, an dem Konflikte, Loyalitäten und die Folgen von Macht verständlich werden, auch wenn man nie ein Spiel gespielt hat. Die Gefahr liegt in einer Erzählung, die Namen und Fraktionen aufzählt, bevor sie Figuren etabliert.  
-**Offene Fragen:** Welche Epoche wird adaptiert? Wird die Serie eine abgeschlossene Geschichte erzählen? Wie stark orientiert sie sich an Spielen oder Romanen? Bis zu einer offiziellen Inhaltsangabe bleiben Antworten offen.  
-**Quelle:** [Xbox Wire, 18. Dezember 2026](https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/)  
-**Medien:** Nur freigegebene Xbox-/Skydance-Presseassets verwenden; kein Serientrailer im zitierten Beitrag bestätigt.
+**Bestätigte Fakten:** Capcom kündigte am 11. Dezember 2026 DLC zu Resident Evil Requiem an. Die zitierte Mitteilung bestätigt die Ankündigung, liefert aber keine ausreichenden Angaben zu Umfang, Preis, Termin oder konkreten Inhalten.  
+**Analyse:** Zusatzinhalte für Survival-Horror sollten nicht nur die Spielzeit verlängern. Sie können Perspektiven verschieben, eine Nebenfigur vertiefen oder eine zuvor beiläufige Bedrohung neu lesbar machen. Entscheidend ist, ob der DLC die Spannung der Hauptgeschichte erweitert, ohne ihre Dramaturgie nachträglich zu zerlegen.  
+**Offene Fragen:** Handelt es sich um eine neue Kampagne, zusätzliche Modi oder kosmetische Inhalte? Wie wird der DLC in den Erzählfluss eingebunden? Ohne offizielle Details bleibt jede konkrete Inhaltsbehauptung Spekulation.  
+**Quelle:** [Capcom / Games Press, 11. Dezember 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
+**Medien:** Kein DLC-spezifischer Trailer in dieser Recherche verifiziert.
 
 ## 6. The Take : le temps, véritable enjeu du thriller de casse
 **Language:** Français | **Type:** Film | **Market:** États-Unis / international  
