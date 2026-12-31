@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-31T16:18:06.417Z",
+  "updatedAt": "2026-12-31T19:17:57.914Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5419,14 +5419,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-30T07:16:15.034Z",
-      "updatedAt": "2026-12-26T16:16:09.103Z",
-      "nextAttemptAt": "2026-12-29T16:16:09.103Z",
+      "updatedAt": "2026-12-31T19:16:24.654Z",
+      "nextAttemptAt": "2027-01-06T19:16:24.654Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=8",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=8, research={\"feedsSearched\":43,\"feedItems\":32,\"candidatesFound\":1,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":1,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":1,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1101383": {
@@ -22448,6 +22448,109 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:306666": {
+      "key": "series:306666",
+      "type": "series",
+      "id": "306666",
+      "title": "A Secret in Prague",
+      "item": {
+        "type": "series",
+        "id": "306666",
+        "name": "A Secret in Prague",
+        "date": "2026-04-27",
+        "preview": false,
+        "popularity": 31.7262,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-31T19:16:29.382Z",
+      "updatedAt": "2026-12-31T19:16:29.968Z",
+      "nextAttemptAt": "2027-01-03T19:16:29.968Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=1, research={\"feedsSearched\":43,\"feedItems\":42,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "series:286361": {
+      "key": "series:286361",
+      "type": "series",
+      "id": "286361",
+      "title": "Magical Sisters LuluttoLilly",
+      "item": {
+        "type": "series",
+        "id": "286361",
+        "name": "Magical Sisters LuluttoLilly",
+        "date": "2026-04-05",
+        "preview": false,
+        "popularity": 29.6106,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-31T19:16:31.690Z",
+      "updatedAt": "2026-12-31T19:16:32.501Z",
+      "nextAttemptAt": "2027-01-03T19:16:32.501Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4, research={\"feedsSearched\":43,\"feedItems\":28,\"candidatesFound\":2,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":2,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":2,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1327819": {
+      "key": "movie:1327819",
+      "type": "movie",
+      "id": "1327819",
+      "title": "Hoppers",
+      "item": {
+        "type": "movie",
+        "id": "1327819",
+        "name": "Hoppers",
+        "date": "2026-03-04",
+        "preview": false,
+        "popularity": 28.9716,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-31T19:16:38.866Z",
+      "updatedAt": "2026-12-31T19:17:51.000Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
+    },
+    "series:295778": {
+      "key": "series:295778",
+      "type": "series",
+      "id": "295778",
+      "title": "Scrubs",
+      "item": {
+        "type": "series",
+        "id": "295778",
+        "name": "Scrubs",
+        "date": "2026-02-25",
+        "preview": false,
+        "popularity": 34.4273,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-31T19:17:57.913Z",
+      "updatedAt": "2026-12-31T19:17:57.913Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22664,8 +22767,8 @@
     },
     "2026-12-31": {
       "articles": 0,
-      "requests": 15,
-      "tokens": 33279
+      "requests": 18,
+      "tokens": 44997
     }
   },
   "history": [],
