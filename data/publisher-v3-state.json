@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-31T19:17:57.914Z",
+  "updatedAt": "2026-12-31T21:54:25.665Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18762,14 +18762,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-26T19:16:19.625Z",
-      "updatedAt": "2026-12-26T19:16:20.629Z",
-      "nextAttemptAt": "2026-12-29T19:16:20.629Z",
+      "updatedAt": "2026-12-31T21:52:59.542Z",
+      "nextAttemptAt": "2027-01-06T21:52:59.542Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=4, research={\"feedsSearched\":43,\"feedItems\":48,\"candidatesFound\":1,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":1,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":1,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "series:229891": {
@@ -22551,6 +22551,57 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1171145": {
+      "key": "movie:1171145",
+      "type": "movie",
+      "id": "1171145",
+      "title": "Crime 101",
+      "item": {
+        "type": "movie",
+        "id": "1171145",
+        "name": "Crime 101",
+        "date": "2026-02-11",
+        "preview": false,
+        "popularity": 23.0399,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-31T21:53:04.716Z",
+      "updatedAt": "2026-12-31T21:54:19.278Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article needs at least three distinct analysis headings",
+      "resumeStatus": null
+    },
+    "movie:1297842": {
+      "key": "movie:1297842",
+      "type": "movie",
+      "id": "1297842",
+      "title": "GOAT",
+      "item": {
+        "type": "movie",
+        "id": "1297842",
+        "name": "GOAT",
+        "date": "2026-02-11",
+        "preview": false,
+        "popularity": 21.8083,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-31T21:54:25.663Z",
+      "updatedAt": "2026-12-31T21:54:25.663Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22767,8 +22818,8 @@
     },
     "2026-12-31": {
       "articles": 0,
-      "requests": 18,
-      "tokens": 44997
+      "requests": 22,
+      "tokens": 50147
     }
   },
   "history": [],
