@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-31T10:16:31.522Z",
+  "updatedAt": "2026-12-31T13:19:54.045Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -19073,16 +19073,17 @@
         "popularity": 114.7033,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-25T21:22:42.152Z",
-      "updatedAt": "2026-12-25T21:22:42.152Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2026-12-31T13:16:21.692Z",
+      "nextAttemptAt": "2027-01-03T13:16:21.692Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=24, research={\"feedsSearched\":43,\"feedItems\":395,\"candidatesFound\":2,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":2,\"httpErrors\":1,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":1,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
     },
     "series:246621": {
       "key": "series:246621",
@@ -22633,6 +22634,57 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1325734": {
+      "key": "movie:1325734",
+      "type": "movie",
+      "id": "1325734",
+      "title": "The Drama",
+      "item": {
+        "type": "movie",
+        "id": "1325734",
+        "name": "The Drama",
+        "date": "2026-04-01",
+        "preview": false,
+        "popularity": 27.8471,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-31T13:16:25.756Z",
+      "updatedAt": "2026-12-31T13:19:51.878Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
+    },
+    "movie:1523145": {
+      "key": "movie:1523145",
+      "type": "movie",
+      "id": "1523145",
+      "title": "Your Heart Will Be Broken",
+      "item": {
+        "type": "movie",
+        "id": "1523145",
+        "name": "Your Heart Will Be Broken",
+        "date": "2026-03-26",
+        "preview": false,
+        "popularity": 23.1766,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-31T13:19:54.043Z",
+      "updatedAt": "2026-12-31T13:19:54.043Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22849,8 +22901,8 @@
     },
     "2026-12-31": {
       "articles": 0,
-      "requests": 4,
-      "tokens": 3663
+      "requests": 8,
+      "tokens": 12497
     }
   },
   "history": [],
