@@ -5,30 +5,32 @@
 
 Each item separates publisher-confirmed facts from analysis. Dates and regional availability must be rechecked on the relevant service before publication.
 
-## 1. Resident Evil Fragments: هل يستطيع الأنثولوجي أن يوسّع الرعب دون تفكيك هويته؟
+## 1. Resident Evil Fragments: تسع حكايات قصيرة، واختبار واحد لهوية الرعب
 **Language:** العربية | **Type:** مسلسل أنمي / رعب | **Market:** اليابان / عالمي  
 **SEO title:** Resident Evil Fragments: قراءة في الأنثولوجي الجديد  
 **Meta description:** أعلنت Capcom مشروع Resident Evil Fragments المتحرك؛ قراءة في فرص الحكايات المتعددة وحدودها قبل الكشف عن تفاصيل العرض.  
 **Slug:** resident-evil-fragments-animated-anthology-preview
 
-**حقائق مؤكدة:** أدرجت Capcom في إعلانها الصادر في 11 ديسمبر 2026 مشروعاً بعنوان Resident Evil Fragments بوصفه أنثولوجياً متحركاً. لا يثبت البيان وحده عدد الحلقات أو موعد العرض أو القصص التي سيغطيها.  
+**حقائق مؤكدة:** أكدت Capcom في بيان 11 ديسمبر 2026 أن Resident Evil Fragments أنثولوجيا متحركة من تسع حلقات قصيرة، تستند إلى الألعاب الرئيسية من Resident Evil Zero إلى Village. تتولى استوديوهات ومخرجون مختلفون إنتاج الحلقات، وتدور القصص في العالم نفسه مع حكايات جديدة. كشفت الشركة أيضاً تفاصيل أول ثلاث حلقات، وأعلنت أن معاينة مبكرة لها ستتاح ضمن Resident Evil Requiem Anniversary Edition.  
 **التحليل:** صيغة الأنثولوجيا مناسبة لعالم Resident Evil لأنها تسمح بتغيير المكان والشخصيات مع الإبقاء على الخوف من العدوى وانهيار المؤسسات. لكنها قد تتحول إلى مجموعة إشارات للجمهور القديم إذا لم تمنح كل حكاية رهانات إنسانية واضحة. نجاحها المحتمل يقاس بقدرتها على جعل المشاهد الجديد يفهم الخطر دون درس مطوّل في تاريخ السلسلة.  
 **أسئلة مفتوحة:** هل تتصل القصص بخط زمني واحد؟ هل ستتفاوت الأنماط البصرية عمداً؟ لا توجد إجابات مؤكدة في الإعلان.  
 **المصدر:** [Capcom / Games Press، 11 ديسمبر 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
-**الوسائط:** لا يوجد رابط تريلر مستقل متحقق في هذا التشغيل.
+**الوسائط:** أعلنت Capcom عن أول تريلر رسمي للمشروع ضمن بيانها؛ يُستخدم رابط الفيديو الذي توفره صفحة البيان بعد التأكد من مطابقته للعنوان.
 
-## 2. Monster Hunter Wilds: Ascendance — اختبار البيتا أهم من وعود المحتوى
-**Language:** English | **Type:** Video game / expansion | **Market:** Japan / global  
-**SEO title:** Monster Hunter Wilds: Ascendance Beta — What Players Should Watch  
-**Meta description:** A fact-led preview of Capcom’s announced Monster Hunter Wilds: Ascendance open beta, focusing on combat readability, balance and onboarding questions.  
-**Slug:** monster-hunter-wilds-ascendance-beta-preview
+## 2. Monster Hunter Wilds: Ascendance — هل تصنع السماء طبقة صيد جديدة أم توسّع الخريطة فقط؟
+**Language:** English | **Type:** Video game / expansion | **Market:** Japan / global
+**SEO title:** Monster Hunter Wilds: Ascendance — The New Test of the Hunt
+**Meta description:** Capcom confirms Master Rank, aerial exploration and new combat actions for Monster Hunter Wilds: Ascendance; a critical preview of what those additions must prove.
+**Slug:** monster-hunter-wilds-ascendance-expansion-preview
 
-**Confirmed facts:** Capcom’s December 11 announcement lists an open beta for Monster Hunter Wilds: Ascendance beginning that day. The announcement confirms the test event, not the final expansion’s balance, performance or complete feature set.  
-**Analysis:** For a hunting game, a test is valuable when it exposes the relationship between monster behaviour, weapon feedback and the player’s ability to read danger. New content can expand the catalogue, yet the more consequential question is whether encounters remain legible when teams coordinate under pressure. A beta should be judged less by spectacle than by how clearly it communicates openings, punish windows and the cost of mistakes.  
-**Questions to watch:** Which systems are available? How representative is the build? What feedback will Capcom act on? Beta performance is not a guarantee of launch performance.  
-**Source:** [Capcom / Games Press, December 11, 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
-**Media:** No title-specific trailer embed verified in this run.
+**Confirmed facts:** Capcom's December 11, 2026 announcement describes Ascendance as a major expansion for Monster Hunter Wilds, planned for 2027 on PS5, Xbox Series X|S, Nintendo Switch 2 and PC via Steam. It confirms a new Skybound Eyrie locale, returning Elder Dragons, Master Rank content and Boosted Actions for all 14 weapon types. The open beta mentioned in the same release ran December 11–14, 2026; it is over and must not be presented as an upcoming event.
 
+**Analysis:** The strongest promise is not simply a higher difficulty tier. Aerial spaces can change how hunters read distance, approach a monster and coordinate a team, but verticality only matters if it alters decisions rather than decorating the arena. Master Rank also raises a familiar design risk: difficulty can become inflated health and damage instead of richer behaviour. The new weapon actions will need to create meaningful choices without making established movesets feel obsolete.
+
+**Questions to watch:** Does Skybound Eyrie change pursuit and positioning? Do Elder Dragon encounters reward observation as well as gear? Can all 14 weapon types gain expressive options without erasing their identities?
+
+**Source:** [Capcom / Games Press, December 11, 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar).
+**Media:** Capcom lists an official Ascendance beta trailer and press assets on the announcement page; use the title-specific official asset, not generic Monster Hunter imagery.
 ## 3. Resident Evil: Veronica — el reto de volver a una isla inolvidable
 **Language:** Español | **Type:** Videojuego | **Market:** Japón / global  
 **SEO title:** Resident Evil: Veronica — el reto de volver a una isla inolvidable  
@@ -53,18 +55,20 @@ Each item separates publisher-confirmed facts from analysis. Dates and regional 
 **المصدر:** [Capcom / Games Press، 11 ديسمبر 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
 **الوسائط:** لا يُضمّن فيديو قبل التحقق من أنه عرض رسمي خاص بالعنوان.
 
-## 5. Resident Evil Requiem DLC: التوسعة مطالبة بإضافة معنى لا ساعات فقط
-**Language:** Deutsch | **Type:** Videospiel / DLC | **Market:** Japan / global  
-**SEO title:** Resident Evil Requiem DLC: Mehr als zusätzliche Spielzeit  
-**Meta description:** Capcom hat DLC zu Resident Evil Requiem angekündigt. Welche erzählerischen und spielerischen Fragen vor einer Bewertung offenbleiben.  
-**Slug:** resident-evil-requiem-dlc-preview-de
+## 5. Resident Evil Requiem: Echoes of Spencer — هل تمنح العودة إلى الجذور منظوراً جديداً للرعب؟
+**Language:** Deutsch | **Type:** Videospiel / Story-DLC | **Market:** Japan / global
+**SEO title:** Resident Evil Requiem: Echoes of Spencer — Mehr als Fanservice
+**Meta description:** Capcom hat mit Echoes of Spencer eine Story-Erweiterung angekündigt. Die bestätigten Eckdaten und die offenen Fragen zur Perspektive von Canine.
+**Slug:** resident-evil-requiem-echoes-of-spencer-dlc-preview-de
 
-**Bestätigte Fakten:** Capcom kündigte am 11. Dezember 2026 DLC zu Resident Evil Requiem an. Die zitierte Mitteilung bestätigt die Ankündigung, liefert aber keine ausreichenden Angaben zu Umfang, Preis, Termin oder konkreten Inhalten.  
-**Analyse:** Zusatzinhalte für Survival-Horror sollten nicht nur die Spielzeit verlängern. Sie können Perspektiven verschieben, eine Nebenfigur vertiefen oder eine zuvor beiläufige Bedrohung neu lesbar machen. Entscheidend ist, ob der DLC die Spannung der Hauptgeschichte erweitert, ohne ihre Dramaturgie nachträglich zu zerlegen.  
-**Offene Fragen:** Handelt es sich um eine neue Kampagne, zusätzliche Modi oder kosmetische Inhalte? Wie wird der DLC in den Erzählfluss eingebunden? Ohne offizielle Details bleibt jede konkrete Inhaltsbehauptung Spekulation.  
-**Quelle:** [Capcom / Games Press, 11. Dezember 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
-**Medien:** Kein DLC-spezifischer Trailer in dieser Recherche verifiziert.
+**Bestätigte Fakten:** Capcom kündigte am 11. Dezember 2026 den Story-DLC **Echoes of Spencer** an. Die Handlung spielt vor Resident Evil Requiem und folgt Canine, einem jungen Mitglied der Hound-Wolf-Squad, bei der Suche nach Umbrella-Gründer Ozwell E. Spencer. Nach einer unerwarteten Wendung wird Canine von seinem Team getrennt und muss in den Ruinen von Raccoon City ums Überleben kämpfen. Der DLC soll am **19. März 2027** zusammen mit der Resident Evil Requiem Anniversary Edition erscheinen. Die Ankündigung nennt PS5, Xbox Series X|S, Nintendo Switch 2, Steam, Epic Games Store und GeForce NOW.
 
+**Analyse:** Eine Vorgeschichte über eine Nebenfigur kann den Horror vertiefen, wenn sie eine andere Verwundbarkeit und einen anderen Blick auf die Katastrophe eröffnet. Canines Trennung von der Einheit verspricht zunächst eine Rückkehr zur Isolation, die Survival Horror besonders wirkungsvoll macht. Doch die Nähe zu Spencer und Umbrella birgt auch die Gefahr, jedes Geheimnis erklären zu wollen. Nicht jede Lücke der Seriengeschichte muss geschlossen werden; manche Ungewissheit ist Teil der Atmosphäre.
+
+**Offene Fragen:** Wie stark unterscheidet sich Canines Spielstil von der Hauptkampagne? Wird die Ruinenstadt als zusammenhängender Raum erkundet oder als Folge von Sequenzen? Wie viel neues Wissen verändert tatsächlich die Perspektive auf Requiem?
+
+**Quelle:** [Capcom / Games Press, 11. Dezember 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar).
+**Medien:** Die offizielle DLC-Ankündigung enthält einen Trailer und Pressebilder; ein konkretes Asset muss direkt aus dem Capcom-Pressebereich übernommen werden.
 ## 6. The Take : le temps, véritable enjeu du thriller de casse
 **Language:** Français | **Type:** Film | **Market:** États-Unis / international  
 **SEO title:** The Take : le temps, véritable enjeu du thriller de casse  
@@ -113,17 +117,22 @@ Each item separates publisher-confirmed facts from analysis. Dates and regional 
 **出典:** [Netflix Tudum — New on Netflix in January 2027, 2026年12月30日](https://www.netflix.com/tudum/articles/new-on-netflix)  
 **メディア:** 作品専用の公式映像URLはこの実行では確認できていないため、埋め込みを保留する。
 
-## 10. يناير 2027 على Netflix: كيف نقرأ جدولاً مزدحماً دون الخلط بين الإعلان والتقييم؟
-**Language:** العربية | **Type:** دليل مشاهدة / تحليل منصات | **Market:** عالمي مع اختلاف الإتاحة الإقليمية  
-**SEO title:** أبرز أفلام ومسلسلات Netflix في يناير 2027: دليل تحليلي  
-**Meta description:** قراءة في قائمة Netflix الرسمية لشهر يناير 2027، من The Take وThe Twin إلى عودة 3 Body Problem وSAKAMOTO DAYS، مع التنبيه لاختلاف المناطق.  
-**Slug:** netflix-january-2027-lineup-editorial-guide
+## 10. Street Fighter 6: Tifa — هل تنجح الضيفة العابرة في احترام إيقاع الحلبة؟
+**Language:** العربية | **Type:** لعبة قتال / شخصية إضافية | **Market:** عالمي
+**SEO title:** Tifa في Street Fighter 6: اختبار التوازن بين عالمين
+**Meta description:** تصل Tifa من Final Fantasy VII إلى Street Fighter 6 في 26 يناير 2027؛ قراءة في تحدي نقل أسلوبها القتالي إلى نظام تنافسي قائم.
+**Slug:** street-fighter-6-tifa-character-preview
 
-**حقائق مؤكدة:** نشرت Netflix Tudum في 30 ديسمبر 2026 قائمة يناير، وذكرت The Take وThe Twin وJust Picture It، إلى جانب حلقات جديدة من 3 Body Problem وGinny & Georgia وCulinary Class Wars وSAKAMOTO DAYS. القائمة الرسمية هي المرجع الأول لهذه العناوين، لكن توفر كل عنوان قد يختلف باختلاف البلد.  
-**التحليل:** لا ينبغي قراءة جدول المنصة كترتيب جودة. تنوع الأنواع والبلدان يمنح المشاهد خيارات، لكنه يجعل الاكتشاف أصعب: قد يختلط العمل الأصلي بالعنوان المرخّص، أو الموسم الجديد بالفيلم القديم. أفضل دليل مشاهدة يشرح نوع العمل وسياقه، ويضع رابط المصدر الرسمي، ولا يعد المشاهد بأن كل عنوان متاح في منطقته.  
-**طريقة الاستخدام:** تحقق من صفحة العنوان داخل Netflix في بلدك قبل التخطيط للمشاهدة. لا تمنح هذه المادة درجات أو توصيات مبنية على مشاهدة لم تحدث.  
-**المصدر:** [Netflix Tudum — New on Netflix in January 2027، 30 ديسمبر 2026](https://www.netflix.com/tudum/articles/new-on-netflix)  
-**الوسائط:** أصول Netflix الصحفية تحتاج مراجعة شروط الاستخدام؛ لا تُنسخ صور الغلاف من مواقع تجميع غير رسمية.
+**حقائق مؤكدة:** أعلنت Capcom أن Tifa من سلسلة Final Fantasy VII Remake ستنضم إلى Street Fighter 6 في **26 يناير 2027**. تصف الشركة الشخصية بأنها مقاتلة قريبة المدى تعتمد فنون Zangan-ryu ومجموعة قدرات خاصة. كما أكدت أن Outfit 1 يستعيد زيها القتالي المعروف، بينما Outfit 2 يقدم مظهراً مختلفاً مرتبطاً بمهام التسلل. Tifa هي ثالث شخصية ضمن قائمة Year 4 بعد Yasmine وArjun، مع ذكر Bosch ضمن الشخصيات القادمة.
+
+**التحليل:** إضافة شخصية ضيفة لا تنجح بمجرد نقل حركاتها الأشهر إلى لعبة أخرى. المطلوب ترجمة الإحساس بالشخصية إلى قرارات قابلة للقراءة والمواجهة: هل تمنحها سرعتها ضغطاً مستمراً؟ هل تظل نقاط ضعفها واضحة؟ وهل تتكامل قدراتها الخاصة مع نظام Street Fighter 6 بدلاً من أن تتجاوزه؟ هذه أسئلة توازن قبل أن تكون أسئلة حنين.
+
+الاختبار الأكثر أهمية سيكون في وضوح المسافات وإمكان معاقبة الاندفاع، لأن شخصية تعتمد القتال القريب قد تصبح مرهقة إذا جمعت بين سرعة الدخول وغياب المخاطر. وفي المقابل، إذا كانت أدواتها محدودة أكثر من اللازم، فقد تفقد الشخصية طابعها الحيوي.
+
+**ما ينبغي مراقبته:** بيانات الإطارات بعد الإطلاق، تنوع خيارات الاقتراب، وضوح العقاب عند صد الهجمات، وموقعها في بيئة اللعب التنافسي بعد أن تتشكل خبرة اللاعبين بها.
+
+**المصدر:** [Capcom / Games Press، 11 ديسمبر 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar).
+**الوسائط:** يتضمن بيان Capcom رابط عرض اللعب الرسمي الخاص بـ Tifa وصوراً صحفية. استخدم المقطع المخصص للشخصية لا فيديو ترويجي عاماً للسلسلة.
 
 ---
 
