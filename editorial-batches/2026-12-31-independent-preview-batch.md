@@ -43,17 +43,22 @@ Each item separates publisher-confirmed facts from analysis. Dates and regional 
 **Fuente:** [Capcom — comunicado de The Game Awards, 11 de diciembre de 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
 **Medios:** No se añade un tráiler hasta verificar que corresponde a este proyecto y procede de un canal oficial.
 
-## 4. Dead Rising Wreckoning: كيف تعود فوضى الزومبي دون أن تصبح مجرد استعراض؟
-**Language:** العربية | **Type:** لعبة فيديو | **Market:** اليابان / عالمي  
-**SEO title:** Dead Rising Wreckoning: تحدي إعادة ابتكار الفوضى  
-**Meta description:** قراءة استباقية في إعلان Capcom عن Dead Rising Wreckoning، وما الذي يجعل الحرية والارتجال قلب التجربة.  
-**Slug:** dead-rising-wreckoning-capcom-preview
+## 4. Dead Rising Wreckoning — استوديو أفلام يتحول إلى مدينة نجاة: هل تعود الفوضى ذات المعنى؟
+**Language:** العربية | **Type:** لعبة فيديو / أكشن ورعب كوميدي | **Market:** اليابان / عالمي
+**SEO title:** Dead Rising Wreckoning: عودة Frank West إلى فوضى الزومبي
+**Meta description:** تعود Capcom بسلسلة Dead Rising في 2028؛ قراءة في بيئة الاستوديو السينمائي والارتجال بوصفهما قلب التجربة.
+**Slug:** dead-rising-wreckoning-frank-west-preview
 
-**حقائق مؤكدة:** كشفت Capcom عن Dead Rising Wreckoning ضمن إعلانات The Game Awards في 11 ديسمبر 2026. البيان يثبت الإعلان عن العنوان، لكنه لا يقدم في المصدر المشار إليه تفاصيل كافية لتأكيد موعد الإصدار أو المنصات أو الأنظمة النهائية.  
-**التحليل:** جاذبية Dead Rising تاريخياً ليست في عدد الزومبي وحده، بل في تحويل البيئة اليومية إلى صندوق أدوات مرتجل. إذا عادت السلسلة، فالتحدي هو جعل الارتجال ذا معنى: أن يشعر اللاعب بأن اختياراته تصنع النجاة، لا أن يختار من قائمة أسلحة متشابهة. كما ينبغي أن توازن اللعبة بين الفوضى الكوميدية وضغط الوقت كي لا يختفي التوتر.  
-**ما ننتظره:** عرض لعب يوضح بنية الوقت، تفاعل البيئة، وتنوع الأهداف. لا نعامل أي تصور عن هذه الأنظمة كحقيقة قبل الكشف عنها.  
-**المصدر:** [Capcom / Games Press، 11 ديسمبر 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar)  
-**الوسائط:** لا يُضمّن فيديو قبل التحقق من أنه عرض رسمي خاص بالعنوان.
+**حقائق مؤكدة:** كشفت Capcom في 11 ديسمبر 2026 عن Dead Rising Wreckoning، المقرر في 2028 على PlayStation 5 وXbox Series X|S وNintendo Switch 2 والحاسوب عبر Steam. يعود المصور الصحفي Frank West إلى جزيرة Cinecadia، التي تضم مجمعاً كبيراً لاستوديوهات الأفلام، بحثاً عن سبق صحفي. ينقلب احتفال إلى تفشٍ للزومبي، ويجد Frank والناجون أنفسهم محاصرين. تؤكد الشركة أن بيئات الاستوديوهات متعددة وأن أشياء كثيرة في المكان يمكن تحويلها إلى أسلحة.
+
+**التحليل:** اختيار مجمع تصوير سينمائي ليس مجرد نكتة عن صناعة الترفيه؛ إنه يفتح مجالاً لتبديل قواعد المكان من استوديو إلى آخر، ومن ديكور مصطنع إلى مساحة نجاة فعلية. لكن الحرية التي وعدت بها السلسلة سابقاً لا تقاس بعدد الأدوات القابلة للحمل، بل بمدى اختلاف نتائج استخدامها. إذا تحولت كل بيئة إلى مخزن أسلحة، ضاعت المفارقة بين المكان المصمم للتمثيل والخطر الذي لا يمكن التحكم فيه.
+
+عودة Frank West تمنح اللعبة شخصية صحفية يمكن أن تربط التصوير بالملاحظة والبحث عن القصة، لا القتال وحده. لكن الإعلان لا يوضح بعد ما إذا كانت الكاميرا أو جمع الأدلة ستعود كأنظمة لعب؛ لا ينبغي افتراض ذلك. التحدي أيضاً هو ضبط المزج بين الرعب والكوميديا حتى لا تصبح الكارثة مجرد خلفية للتهريج.
+
+**ما ينبغي مراقبته:** اختلاف استوديوهات Cinecadia ميكانيكياً، جدوى الارتجال، دور Frank بوصفه صحفياً، وتوازن الكوميديا مع ضغط النجاة.
+
+**المصدر:** [Capcom / Games Press، 11 ديسمبر 2026](https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar).
+**الوسائط:** يتضمن بيان Capcom رابط العرض الرسمي ومواد صور خاصة باللعبة؛ لا تستخدم صوراً عامة من الأجزاء السابقة كأنها لقطات من Wreckoning.
 
 ## 5. Resident Evil Requiem: Echoes of Spencer — هل تمنح العودة إلى الجذور منظوراً جديداً للرعب؟
 **Language:** Deutsch | **Type:** Videospiel / Story-DLC | **Market:** Japan / global
