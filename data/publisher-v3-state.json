@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-31T15:21:12.406Z",
+  "updatedAt": "2026-12-31T16:18:06.417Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18736,14 +18736,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-26T14:12:46.541Z",
-      "updatedAt": "2026-12-26T14:12:47.073Z",
-      "nextAttemptAt": "2026-12-29T14:12:47.073Z",
+      "updatedAt": "2026-12-31T16:16:21.960Z",
+      "nextAttemptAt": "2027-01-06T16:16:21.960Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=22",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=22, research={\"feedsSearched\":43,\"feedItems\":14,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1860352": {
@@ -22345,6 +22345,109 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:290897": {
+      "key": "series:290897",
+      "type": "series",
+      "id": "290897",
+      "title": "We Live in Nanjing",
+      "item": {
+        "type": "series",
+        "id": "290897",
+        "name": "We Live in Nanjing",
+        "date": "2026-12-31",
+        "preview": false,
+        "popularity": 6.0789,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-31T16:16:25.163Z",
+      "updatedAt": "2026-12-31T16:16:27.129Z",
+      "nextAttemptAt": "2027-01-03T16:16:27.129Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=1, research={\"feedsSearched\":43,\"feedItems\":211,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "series:345097": {
+      "key": "series:345097",
+      "type": "series",
+      "id": "345097",
+      "title": "두번째 시그널",
+      "item": {
+        "type": "series",
+        "id": "345097",
+        "name": "두번째 시그널",
+        "date": "2026-12-07",
+        "preview": false,
+        "popularity": 49.0319,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2026-12-31T16:16:29.834Z",
+      "updatedAt": "2026-12-31T16:16:29.940Z",
+      "nextAttemptAt": "2027-01-03T16:16:29.940Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Primary catalog description is too thin",
+      "resumeStatus": "queued"
+    },
+    "movie:1241803": {
+      "key": "movie:1241803",
+      "type": "movie",
+      "id": "1241803",
+      "title": "Les Misérables",
+      "item": {
+        "type": "movie",
+        "id": "1241803",
+        "name": "Les Misérables",
+        "date": "2026-10-14",
+        "preview": false,
+        "popularity": 20.8876,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-31T16:16:32.053Z",
+      "updatedAt": "2026-12-31T16:18:01.658Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "series:312020": {
+      "key": "series:312020",
+      "type": "series",
+      "id": "312020",
+      "title": "The World Is Dancing",
+      "item": {
+        "type": "series",
+        "id": "312020",
+        "name": "The World Is Dancing",
+        "date": "2026-07-02",
+        "preview": false,
+        "popularity": 30.2019,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2026-12-31T16:18:06.417Z",
+      "updatedAt": "2026-12-31T16:18:06.417Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22561,8 +22664,8 @@
     },
     "2026-12-31": {
       "articles": 0,
-      "requests": 11,
-      "tokens": 25426
+      "requests": 15,
+      "tokens": 33279
     }
   },
   "history": [],
