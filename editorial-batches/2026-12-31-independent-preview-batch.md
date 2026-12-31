@@ -128,8 +128,7 @@ Each item separates publisher-confirmed facts from analysis. Dates and regional 
 ---
 
 ## Source and publication audit
-- Capcom / Games Press, 11 December 2026: Ace Attorney, Resident Evil, Monster Hunter announcements.
-- Xbox Wire, 18 December 2026: Halo feature film and Warcraft television series development with Skydance.
+- Capcom / Games Press, 11 December 2026: Resident Evil Fragments, Resident Evil Veronica, Resident Evil Requiem DLC, Dead Rising Wreckoning and Monster Hunter Wilds: Ascendance announcements.
 - Netflix Tudum, 30 December 2026: January 2027 slate, including The Take, The Twin, 3 Body Problem and SAKAMOTO DAYS.
 
 **Media:** No image or video file is embedded in this dossier. A press page or search thumbnail does not by itself prove permission to rehost an image or validate a specific embed URL.  
