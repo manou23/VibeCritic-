@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-31T07:18:04.640Z",
+  "updatedAt": "2026-12-31T10:16:31.522Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -17718,10 +17718,10 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 3,
+      "attempts": 4,
       "createdAt": "2026-12-20T07:16:44.981Z",
-      "updatedAt": "2026-12-25T19:16:29.104Z",
-      "nextAttemptAt": "2026-12-25T23:16:29.104Z",
+      "updatedAt": "2026-12-31T10:16:31.521Z",
+      "nextAttemptAt": "2026-12-31T18:16:31.521Z",
       "evidence": {
         "title": "The Outlast Trials",
         "type": "game",
