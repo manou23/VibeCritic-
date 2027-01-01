@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-01T07:17:49.679Z",
+  "updatedAt": "2027-01-01T10:17:57.415Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18814,14 +18814,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-27T07:16:31.750Z",
-      "updatedAt": "2026-12-27T07:16:34.097Z",
-      "nextAttemptAt": "2026-12-30T07:16:34.097Z",
+      "updatedAt": "2027-01-01T10:16:27.696Z",
+      "nextAttemptAt": "2027-01-07T10:16:27.696Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=0, research={\"feedsSearched\":43,\"feedItems\":1,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1322273": {
@@ -22679,6 +22679,83 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:249037": {
+      "key": "series:249037",
+      "type": "series",
+      "id": "249037",
+      "title": "The Twin",
+      "item": {
+        "type": "series",
+        "id": "249037",
+        "name": "The Twin",
+        "date": "2027-01-01",
+        "preview": false,
+        "popularity": 10.7866,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-01T10:16:29.658Z",
+      "updatedAt": "2027-01-01T10:16:32.389Z",
+      "nextAttemptAt": "2027-01-04T10:16:32.389Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=1, research={\"feedsSearched\":43,\"feedItems\":1802,\"candidatesFound\":3,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":3,\"httpErrors\":1,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":2,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "series:278043": {
+      "key": "series:278043",
+      "type": "series",
+      "id": "278043",
+      "title": "You and I Are Polar Opposites",
+      "item": {
+        "type": "series",
+        "id": "278043",
+        "name": "You and I Are Polar Opposites",
+        "date": "2026-01-11",
+        "preview": false,
+        "popularity": 26.1876,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T10:16:33.860Z",
+      "updatedAt": "2027-01-01T10:17:55.668Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Editorial copy validation failed: Article does not clearly help the reader decide whether the work is suitable or worth their time",
+      "resumeStatus": null
+    },
+    "movie:1317288": {
+      "key": "movie:1317288",
+      "type": "movie",
+      "id": "1317288",
+      "title": "Marty Supreme",
+      "item": {
+        "type": "movie",
+        "id": "1317288",
+        "name": "Marty Supreme",
+        "date": "2025-12-19",
+        "preview": false,
+        "popularity": 21.7591,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T10:17:57.413Z",
+      "updatedAt": "2027-01-01T10:17:57.413Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22900,8 +22977,8 @@
     },
     "2027-01-01": {
       "articles": 0,
-      "requests": 4,
-      "tokens": 24412
+      "requests": 7,
+      "tokens": 40151
     }
   },
   "history": [],
