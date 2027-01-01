@@ -9,6 +9,10 @@ type: series
 date: 2027-01-01
 releaseDate: "2027-01-20"
 reviewMode: preview
+poster: "https://i.ytimg.com/vi/I2jOaPqMZkg/hqdefault.jpg"
+backdrop: "https://i.ytimg.com/vi/I2jOaPqMZkg/maxresdefault.jpg"
+youtubeVideoId: "I2jOaPqMZkg"
+youtubeVideoTitle: "Bloodaxe — Official Trailer | Prime Video"
 platforms: []
 pros:
   - "الاسم المرتبط بـ Vikings يمنح Bloodaxe توقعاً واضحاً: صراع على السلطة، عنف، ولاءات متبدلة، وشخصيات تتحرك بين التاريخ والأسطورة. لكن هذا الإرث قد يصبح عبئاً إذا أعادت السلسلة وصفة سابقة بدلاً"
