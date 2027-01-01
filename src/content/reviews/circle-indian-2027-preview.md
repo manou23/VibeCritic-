@@ -9,6 +9,10 @@ type: movie
 date: 2027-01-01
 releaseDate: "2027-01-29"
 reviewMode: preview
+poster: "https://media.assettype.com/hollywoodreporterindia/2026-12-30/w9acwgyd/Kangana-Ranaut-the-poster-of-Circle-R.-Madhavan?auto=format%2Ccompress&fit=max&w=1080"
+backdrop: "https://media.assettype.com/hollywoodreporterindia/2026-12-30/w9acwgyd/Kangana-Ranaut-the-poster-of-Circle-R.-Madhavan?auto=format%2Ccompress&fit=max&w=1080"
+externalVideoPageUrl: "https://www.instagram.com/p/Dhj7trNJXDB/"
+externalVideoPageTitle: "الملصق الرسمي الأول لفيلم Circle على حساب Trident Arts"
 platforms: []
 pros:
   - "تكمن زاوية الترقب في إعادة توظيف ثنائية ارتبطت سابقاً بالكوميديا الرومانسية في مساحة التشويق النفسي. هذا التحول لا يضمن وحده مفاجأة فنية؛ بل يضع على الفيلم عبئاً مزدوجاً: أن يحرر الممثلين من"
