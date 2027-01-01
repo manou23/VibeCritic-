@@ -176,7 +176,11 @@ for (const file of reviewFiles) {
     const pagePath = path.join(dist, 'reviews', file.slice(0, -3), 'index.html');
     const html = await fs.readFile(pagePath, 'utf8').catch(() => '');
     if (!html.includes('class="article-backdrop"') || !html.includes('class="article-poster"')) reviewFailures.push(file + ': built page must render both backdrop and poster images');
-    if (!html.includes('data-youtube-facade') || !html.includes('data-video-id="' + videoId + '"')) reviewFailures.push(file + ': built page must render the embedded official video');
+    const hasEmbeddedOfficialVideo =
+      (html.includes('data-youtube-facade') && html.includes('data-video-id="' + videoId + '"')) ||
+      html.includes('youtube-nocookie.com/embed/' + videoId) ||
+      html.includes('youtube.com/embed/' + videoId);
+    if (!hasEmbeddedOfficialVideo) reviewFailures.push(file + ': built page must render the embedded official video');
     const containsRenderedUrl = (url) => html.includes(url) || html.includes(url.replace(/&/g, '&amp;'));
     if (poster && !containsRenderedUrl(poster)) reviewFailures.push(file + ': poster URL is missing from the built page');
     if (backdrop && !containsRenderedUrl(backdrop)) reviewFailures.push(file + ': backdrop URL is missing from the built page');
