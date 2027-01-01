@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-31T21:54:25.665Z",
+  "updatedAt": "2027-01-01T07:17:49.679Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -5642,14 +5642,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-11-30T14:59:25.883Z",
-      "updatedAt": "2026-12-27T07:16:26.790Z",
-      "nextAttemptAt": "2026-12-30T07:16:26.790Z",
+      "updatedAt": "2027-01-01T07:16:26.517Z",
+      "nextAttemptAt": "2027-01-07T07:16:26.517Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=16",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=16, research={\"feedsSearched\":43,\"feedItems\":246,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "series:204024": {
@@ -22602,6 +22602,83 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:306721": {
+      "key": "series:306721",
+      "type": "series",
+      "id": "306721",
+      "title": "Star Detective Precure!",
+      "item": {
+        "type": "series",
+        "id": "306721",
+        "name": "Star Detective Precure!",
+        "date": "2026-02-01",
+        "preview": false,
+        "popularity": 37.7292,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-01T07:16:30.192Z",
+      "updatedAt": "2027-01-01T07:16:31.503Z",
+      "nextAttemptAt": "2027-01-04T07:16:31.503Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=8, research={\"feedsSearched\":43,\"feedItems\":94,\"candidatesFound\":1,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":1,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":1,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1290821": {
+      "key": "movie:1290821",
+      "type": "movie",
+      "id": "1290821",
+      "title": "Shelter",
+      "item": {
+        "type": "movie",
+        "id": "1290821",
+        "name": "Shelter",
+        "date": "2026-01-28",
+        "preview": false,
+        "popularity": 19.9105,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T07:16:32.610Z",
+      "updatedAt": "2027-01-01T07:17:46.140Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Editorial review rejected article (score 4/10): إسناد مديح مشاهد القتال إلى Ecran Large بينما المراجعة نفسها تنتقد الإخراج وتصفه بالأساسي المشتت وبأن الاعتداءات قصيرة والتنفيذيات نظيفة أكثر من اللازم; تحويل وصف ترويجي من الموقع الرسمي وTMDB إلى حقيقة نقدية في مديح مشاهد القتال والأداء مع إسنادها إلى مصادر كتالوجية لا تقيّم الجودة; غياب درجة نهائية رقمية رغم أن نوع المقال مراجعة كاملة بدرجة نهائية، والخلاصة تتضارب مع الإيجابيات; المراجعة سطحية جداً: لا تغطي الأداء الفردي للممثلين ولا Naomi Ackie وBill Nighy رغم توفر أدلة كافية في المراجعات المستقلة; الحكم العام إيجابي بينما Ecran Large سلبية وEmpire وScreenRant متوسطتان، دون تمييز واضح بين المواقف النقدية",
+      "resumeStatus": null
+    },
+    "movie:1272837": {
+      "key": "movie:1272837",
+      "type": "movie",
+      "id": "1272837",
+      "title": "28 Years Later: The Bone Temple",
+      "item": {
+        "type": "movie",
+        "id": "1272837",
+        "name": "28 Years Later: The Bone Temple",
+        "date": "2026-01-14",
+        "preview": false,
+        "popularity": 22.018,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T07:17:49.678Z",
+      "updatedAt": "2027-01-01T07:17:49.678Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22820,6 +22897,11 @@
       "articles": 0,
       "requests": 22,
       "tokens": 50147
+    },
+    "2027-01-01": {
+      "articles": 0,
+      "requests": 4,
+      "tokens": 24412
     }
   },
   "history": [],
