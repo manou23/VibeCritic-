@@ -9,6 +9,10 @@ type: game
 date: 2027-01-01
 releaseDate: "2027-01-26"
 reviewMode: preview
+poster: "https://i.ytimg.com/vi/R1i2iOB2608/hqdefault.jpg"
+backdrop: "https://i.ytimg.com/vi/R1i2iOB2608/maxresdefault.jpg"
+youtubeVideoId: "R1i2iOB2608"
+youtubeVideoTitle: "Forza Horizon 6 — PS5 Pre-Order Trailer | Forza"
 platforms: ["PlayStation 5","Xbox Series X|S","PC"]
 pros:
   - "تصل نسخة PS5 إلى جمهور جديد بعد أن بدأت اللعبة رحلتها على منصات أخرى. وهذا يغيّر معيار الحكم: السؤال ليس فقط إن كانت اليابان خلفية جذابة، بل إن كانت تفاصيلها تمنح القيادة معنى يتجاوز جمع الس"
