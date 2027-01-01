@@ -12,6 +12,7 @@ reviewMode: preview
 poster: "https://media.assettype.com/hollywoodreporterindia/2026-12-30/w9acwgyd/Kangana-Ranaut-the-poster-of-Circle-R.-Madhavan?auto=format%2Ccompress&fit=max&w=1080"
 backdrop: "https://media.assettype.com/hollywoodreporterindia/2026-12-30/w9acwgyd/Kangana-Ranaut-the-poster-of-Circle-R.-Madhavan?auto=format%2Ccompress&fit=max&w=1080"
 externalVideoPageUrl: "https://www.instagram.com/p/Dhj7trNJXDB/"
+youtubeVideoTitle: "الملصق الرسمي الأول لفيلم Circle"
 externalVideoPageTitle: "الملصق الرسمي الأول لفيلم Circle على حساب Trident Arts"
 platforms: []
 pros:
