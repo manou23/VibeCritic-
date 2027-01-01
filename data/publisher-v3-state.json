@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-01T13:19:16.025Z",
+  "updatedAt": "2027-01-01T15:52:06.893Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -17905,14 +17905,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 2,
+      "attempts": 3,
       "createdAt": "2026-12-21T07:17:39.361Z",
-      "updatedAt": "2026-12-26T14:12:45.345Z",
-      "nextAttemptAt": "2027-01-01T14:12:45.345Z",
+      "updatedAt": "2027-01-01T15:51:01.321Z",
+      "nextAttemptAt": "2027-01-13T15:51:01.321Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=38",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=38, research={\"feedsSearched\":31,\"feedItems\":35,\"candidatesFound\":2,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":2,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":2,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "game:962135": {
@@ -22834,6 +22834,56 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1368166": {
+      "key": "movie:1368166",
+      "type": "movie",
+      "id": "1368166",
+      "title": "The Housemaid",
+      "item": {
+        "type": "movie",
+        "id": "1368166",
+        "name": "The Housemaid",
+        "date": "2025-12-18",
+        "preview": false,
+        "popularity": 29.1413,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T15:51:03.094Z",
+      "updatedAt": "2027-01-01T15:52:05.104Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Quality lint failed: نسبة تقييم إلى IMDb بينما مصدر التقييم TMDB",
+      "resumeStatus": null
+    },
+    "game:51168": {
+      "key": "game:51168",
+      "type": "game",
+      "id": "51168",
+      "title": "Rhythm Doctor",
+      "item": {
+        "type": "game",
+        "id": "51168",
+        "name": "Rhythm Doctor",
+        "date": "2025-12-06",
+        "popularity": 246,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T15:52:06.892Z",
+      "updatedAt": "2027-01-01T15:52:06.892Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -23055,8 +23105,8 @@
     },
     "2027-01-01": {
       "articles": 0,
-      "requests": 11,
-      "tokens": 43929
+      "requests": 13,
+      "tokens": 56538
     }
   },
   "history": [],
