@@ -9,6 +9,10 @@ type: series
 date: 2027-01-01
 releaseDate: "2027-01-13"
 reviewMode: preview
+poster: "https://m.media-amazon.com/images/S/pv-target-images/fa539c8e88d1c993603efbe2ad91cd5bf3ff05ee128395530c0c65127e2bd256._SX1080_FMjpg_.jpg"
+backdrop: "https://m.media-amazon.com/images/S/pv-target-images/fa539c8e88d1c993603efbe2ad91cd5bf3ff05ee128395530c0c65127e2bd256._SX1080_FMjpg_.jpg"
+youtubeVideoId: "YJf49_iHCok"
+youtubeVideoTitle: "Criminal — Official Trailer | Prime Video"
 platforms: []
 pros:
   - "تملك المادة الأصلية ميزة بنيوية: عالم الجريمة هنا ليس لغزاً منفصلاً، بل شبكة من العائلات والاختيارات والنتائج التي تنتقل عبر الزمن. وهذا يجعل الاقتباس التلفزيوني أمام تحدٍ واضح: كيف يحافظ عل"
