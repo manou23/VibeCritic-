@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-01T16:16:45.302Z",
+  "updatedAt": "2027-01-01T19:18:42.198Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18242,14 +18242,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 2,
+      "attempts": 3,
       "createdAt": "2026-12-22T21:29:20.924Z",
-      "updatedAt": "2026-12-26T19:16:11.945Z",
-      "nextAttemptAt": "2027-01-01T19:16:11.945Z",
+      "updatedAt": "2027-01-01T19:16:19.542Z",
+      "nextAttemptAt": "2027-01-13T19:16:19.542Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=5",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=5, research={\"feedsSearched\":43,\"feedItems\":2285,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1300926": {
@@ -22884,6 +22884,57 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:240459": {
+      "key": "series:240459",
+      "type": "series",
+      "id": "240459",
+      "title": "Spartacus: House of Ashur",
+      "item": {
+        "type": "series",
+        "id": "240459",
+        "name": "Spartacus: House of Ashur",
+        "date": "2025-12-05",
+        "preview": false,
+        "popularity": 33.3604,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T19:16:24.902Z",
+      "updatedAt": "2027-01-01T19:18:39.213Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Quality lint failed: نسبة تقييم إلى IMDb بينما مصدر التقييم TMDB",
+      "resumeStatus": null
+    },
+    "series:301507": {
+      "key": "series:301507",
+      "type": "series",
+      "id": "301507",
+      "title": "Heated Rivalry",
+      "item": {
+        "type": "series",
+        "id": "301507",
+        "name": "Heated Rivalry",
+        "date": "2025-11-28",
+        "preview": false,
+        "popularity": 27.4273,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T19:18:42.197Z",
+      "updatedAt": "2027-01-01T19:18:42.197Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -23105,8 +23156,8 @@
     },
     "2027-01-01": {
       "articles": 0,
-      "requests": 13,
-      "tokens": 56538
+      "requests": 16,
+      "tokens": 69198
     }
   },
   "history": [],
