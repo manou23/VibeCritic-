@@ -9,6 +9,10 @@ type: series
 date: 2027-01-01
 releaseDate: "2027-01-24"
 reviewMode: preview
+poster: "https://fotografias.atresmedia.com/clipping/cmsimages02/2026/12/31/E69FA27C-1418-4D33-895C-5715D56A7A89/atresplayer-lanza-trailer-oficial-sira-protagonizada-adriana-ugarte-que-estrena-24-enero_58.jpg"
+backdrop: "https://fotografias.atresmedia.com/clipping/cmsimages02/2026/12/31/E69FA27C-1418-4D33-895C-5715D56A7A89/atresplayer-lanza-trailer-oficial-sira-protagonizada-adriana-ugarte-que-estrena-24-enero_58.jpg"
+externalVideoPageUrl: "https://www.atresplayer.com/antena3/series/sira/clips/trailer-de-sira_6b32ba9ad170b0e4655250f4/"
+externalVideoPageTitle: "المقطع الرسمي لمسلسل Sira على atresplayer"
 platforms: []
 pros:
   - "تواجه المتابعة مشكلة مألوفة في الأعمال التي تعود إلى بطلة محبوبة: كيف تحافظ على استمرارية الشخصية من دون أن تحبسها داخل نجاحها السابق؟ إن إعادة Sira إلى عالم التجسس قد تمنحها حركة ومخاطر جدي"
