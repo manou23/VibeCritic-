@@ -9,6 +9,10 @@ type: movie
 date: 2027-01-01
 releaseDate: "2027-01-08"
 reviewMode: preview
+poster: "https://i.ytimg.com/vi/L3FUDA_I-BQ/hqdefault.jpg"
+backdrop: "https://i.ytimg.com/vi/L3FUDA_I-BQ/maxresdefault.jpg"
+youtubeVideoId: "L3FUDA_I-BQ"
+youtubeVideoTitle: "The Liberation — Official Trailer | Bleecker Street"
 platforms: []
 pros:
   - "تبدو الفكرة للوهلة الأولى مواجهة بين الأم والأسرة من جهة، والجماعة المغلقة من جهة أخرى. لكن هذا التقابل قد يكون أبسط من الموضوع الحقيقي: لماذا تبدو الوعود التي تقدمها الجماعة مقنعة لشخص يشعر"
