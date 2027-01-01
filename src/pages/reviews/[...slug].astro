@@ -125,21 +125,18 @@ const reviewStructuredData = {
         <p class="eyebrow">المدخل النقدي</p>
         <p>{d.hook || d.headline}</p>
       </section>
-      {(youtubeVideoId || externalVideoUrl) && <section class="article-video" aria-labelledby="article-video-title">
-        <div class="article-video-heading"><p class="eyebrow">{youtubeVideoId ? 'فيديو مرتبط بالمادة' : 'مقطع من بيانات RAWG'}</p><h2 id="article-video-title">{youtubeVideoTitle}</h2></div>
+      {(youtubeVideoId || externalVideoUrl || d.externalVideoPageUrl) && <section class="article-video" aria-labelledby="article-video-title">
+        <div class="article-video-heading"><p class="eyebrow">{youtubeVideoId ? 'فيديو رسمي' : externalVideoUrl ? 'مقطع فيديو' : 'المادة المرئية الرسمية'}</p><h2 id="article-video-title">{youtubeVideoTitle}</h2></div>
         <div class="article-video-frame">
-          {youtubeVideoId ? <div data-youtube-facade data-video-id={youtubeVideoId} data-video-title={youtubeVideoTitle}>
-            <button class="youtube-facade-button" type="button" aria-label="تشغيل المقطع">
-              <img src={`https://i.ytimg.com/vi/${youtubeVideoId}/hqdefault.jpg`} data-fallback-src={optimizeImage(d.backdrop || d.poster || '', 'backdrop')} alt={`صورة معاينة فيديو ${d.title}`} loading="lazy" decoding="async" width="480" height="360"/>
-              <span class="youtube-play-icon" aria-hidden="true">▶</span>
-            </button>
-          </div> : <video controls preload="none" playsinline poster={optimizeImage(d.backdrop || d.poster || '', 'backdrop')} aria-label={externalVideoTitle}>
+          {youtubeVideoId ? <iframe src={`https://www.youtube-nocookie.com/embed/${youtubeVideoId}?rel=0`} title={youtubeVideoTitle} loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe> : externalVideoUrl ? <video controls preload="metadata" playsinline poster={optimizeImage(d.backdrop || d.poster || '', 'backdrop')} aria-label={externalVideoTitle}>
             <source src={externalVideoUrl} type="video/mp4"/>
             متصفحك لا يدعم تشغيل الفيديو.
-          </video>}
+          </video> : <a class="article-video-external" href={d.externalVideoPageUrl} target="_blank" rel="noopener noreferrer">
+            {d.poster && <img src={optimizeImage(d.poster)} alt={`صورة ${d.title}`} loading="lazy" decoding="async"/>}
+            <span>{d.externalVideoPageTitle || 'افتح المادة المرئية الرسمية'} ↗</span>
+          </a>}
         </div>
-        {youtubeVideoId && <p class="article-video-fallback"><a href={`https://www.youtube.com/watch?v=${youtubeVideoId}`} target="_blank" rel="noopener noreferrer">إذا لم يعمل المشغل، شاهد الفيديو مباشرة على YouTube ↗</a></p>}
-        <p class="article-video-note">{youtubeVideoId ? 'لن يتم تحميل مشغل YouTube أو الاتصال به إلا عند النقر على التشغيل.' : 'يبدأ تحميل الفيديو عند تشغيله فقط.'}</p>
+        <p class="article-video-note">{youtubeVideoId ? 'مشغل الفيديو الرسمي مضمّن مباشرة في الصفحة.' : externalVideoUrl ? 'يمكن تشغيل المقطع داخل الصفحة.' : 'يفتح الرابط صفحة الناشر الرسمي لمشاهدة المادة المرئية.'}</p>
       </section>}
       {isResearchBased && <aside class="article-research-note" role="note">هذه قراءة تحريرية بحثية تستند إلى مصادر نقدية وبيانات منشورة، وليست ادعاءً بتجربة مشاهدة أو لعب شخصية.</aside>}
       <section class="article-summary">
@@ -287,21 +284,6 @@ document.querySelectorAll<HTMLImageElement>('[data-review-media-image][data-fall
  img.addEventListener('error',()=>{
   const fallback=img.dataset.fallbackSrc;
   if(fallback&&img.src!==fallback)img.src=fallback;
- },{once:true});
-});
-document.querySelectorAll<HTMLElement>('[data-youtube-facade]').forEach((facade)=>{
- const button=facade.querySelector<HTMLButtonElement>('.youtube-facade-button');
- button?.addEventListener('click',()=>{
-  const id=facade.dataset.videoId;
-  if(!id)return;
-  const frame=document.createElement('iframe');
-  frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1';
-  frame.title=facade.dataset.videoTitle||"مقطع YouTube";
-  frame.loading='eager';
-  frame.referrerPolicy='strict-origin-when-cross-origin';
-  frame.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share';
-  frame.allowFullscreen=true;
-  facade.replaceChildren(frame);
  },{once:true});
 });
 </script>

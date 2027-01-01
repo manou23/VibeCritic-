@@ -29,6 +29,8 @@ const reviews = defineCollection({
     youtubeVideoTitle: z.string().optional(),
     externalVideoUrl: z.string().url().optional(),
     externalVideoTitle: z.string().optional(),
+    externalVideoPageUrl: z.url().optional(),
+    externalVideoPageTitle: z.string().optional(),
     score: z.number().gt(0).max(10).optional(),
     reviewMode: z.enum(['review', 'audience', 'preview', 'limited']).default('review'),
     criticApproval: z.number().min(0).max(100).optional(),
