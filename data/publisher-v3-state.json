@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-01T19:18:42.198Z",
+  "updatedAt": "2027-01-01T22:20:21.925Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18038,14 +18038,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 2,
+      "attempts": 3,
       "createdAt": "2026-12-21T19:17:47.779Z",
-      "updatedAt": "2026-12-26T20:09:03.172Z",
-      "nextAttemptAt": "2027-01-01T20:09:03.172Z",
+      "updatedAt": "2027-01-01T22:16:58.444Z",
+      "nextAttemptAt": "2027-01-13T22:16:58.444Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=21",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=21, research={\"feedsSearched\":43,\"feedItems\":17,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "movie:1585239": {
@@ -22935,6 +22935,83 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1419019": {
+      "key": "movie:1419019",
+      "type": "movie",
+      "id": "1419019",
+      "title": "Dawn of Soengsang",
+      "item": {
+        "type": "movie",
+        "id": "1419019",
+        "name": "Dawn of Soengsang",
+        "date": "2026-12-31",
+        "preview": false,
+        "popularity": 22.405,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-01T22:17:02.004Z",
+      "updatedAt": "2027-01-01T22:17:02.546Z",
+      "nextAttemptAt": "2027-01-04T22:17:02.546Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=1, research={\"feedsSearched\":43,\"feedItems\":21,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:848700": {
+      "key": "movie:848700",
+      "type": "movie",
+      "id": "848700",
+      "title": "Minotaur",
+      "item": {
+        "type": "movie",
+        "id": "848700",
+        "name": "Minotaur",
+        "date": "2026-10-14",
+        "preview": false,
+        "popularity": 18.8006,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T22:17:04.970Z",
+      "updatedAt": "2027-01-01T22:20:14.240Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
+    },
+    "movie:1437396": {
+      "key": "movie:1437396",
+      "type": "movie",
+      "id": "1437396",
+      "title": "Your Mother Your Mother Your Mother",
+      "item": {
+        "type": "movie",
+        "id": "1437396",
+        "name": "Your Mother Your Mother Your Mother",
+        "date": "2026-09-25",
+        "preview": false,
+        "popularity": 18.8336,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T22:20:21.924Z",
+      "updatedAt": "2027-01-01T22:20:21.924Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -23156,8 +23233,8 @@
     },
     "2027-01-01": {
       "articles": 0,
-      "requests": 16,
-      "tokens": 69198
+      "requests": 19,
+      "tokens": 79114
     }
   },
   "history": [],
