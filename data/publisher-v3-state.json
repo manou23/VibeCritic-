@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-01T10:17:57.415Z",
+  "updatedAt": "2027-01-01T13:19:16.025Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18864,16 +18864,17 @@
         "popularity": 33.1026,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "waiting",
       "stage": 0,
-      "attempts": 0,
+      "attempts": 1,
       "createdAt": "2026-12-27T07:18:56.436Z",
-      "updatedAt": "2026-12-27T07:18:56.436Z",
-      "nextAttemptAt": null,
+      "updatedAt": "2027-01-01T13:16:20.608Z",
+      "nextAttemptAt": "2027-01-04T13:16:20.608Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=23, research={\"feedsSearched\":43,\"feedItems\":18,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
     },
     "movie:1437696": {
       "key": "movie:1437696",
@@ -22756,6 +22757,83 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "series:347135": {
+      "key": "series:347135",
+      "type": "series",
+      "id": "347135",
+      "title": "두번째 시그널",
+      "item": {
+        "type": "series",
+        "id": "347135",
+        "name": "두번째 시그널",
+        "date": "2026-12-07",
+        "preview": false,
+        "popularity": 52.3269,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-01T13:16:22.037Z",
+      "updatedAt": "2027-01-01T13:16:22.069Z",
+      "nextAttemptAt": "2027-01-04T13:16:22.069Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Primary catalog description is too thin",
+      "resumeStatus": "queued"
+    },
+    "series:196950": {
+      "key": "series:196950",
+      "type": "series",
+      "id": "196950",
+      "title": "Witch Hat Atelier",
+      "item": {
+        "type": "series",
+        "id": "196950",
+        "name": "Witch Hat Atelier",
+        "date": "2026-04-06",
+        "preview": false,
+        "popularity": 29.2122,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T13:16:23.102Z",
+      "updatedAt": "2027-01-01T13:19:14.519Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "All configured writing providers failed (available: gemini, groq, openrouter): groq: groq provider-reported token capacity insufficient | gemini: gemini blocked for this run after a quota/rate-limit response | openrouter: The operation was aborted due to timeout; initial draft failed local quality validation: Article is too short: 337 words",
+      "resumeStatus": null
+    },
+    "series:309328": {
+      "key": "series:309328",
+      "type": "series",
+      "id": "309328",
+      "title": "Underground",
+      "item": {
+        "type": "series",
+        "id": "309328",
+        "name": "Underground",
+        "date": "2026-01-28",
+        "preview": false,
+        "popularity": 28.4902,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-01T13:19:16.023Z",
+      "updatedAt": "2027-01-01T13:19:16.023Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -22977,8 +23055,8 @@
     },
     "2027-01-01": {
       "articles": 0,
-      "requests": 7,
-      "tokens": 40151
+      "requests": 11,
+      "tokens": 43929
     }
   },
   "history": [],
