@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-02T13:18:18.363Z",
+  "updatedAt": "2027-01-02T14:32:14.993Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18970,14 +18970,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 1,
+      "attempts": 2,
       "createdAt": "2026-12-27T19:16:17.874Z",
-      "updatedAt": "2026-12-27T19:16:19.027Z",
-      "nextAttemptAt": "2026-12-30T19:16:19.027Z",
+      "updatedAt": "2027-01-02T14:30:51.268Z",
+      "nextAttemptAt": "2027-01-08T14:30:51.268Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=7",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=13, research={\"feedsSearched\":43,\"feedItems\":68,\"candidatesFound\":5,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":5,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":5,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "series:280110": {
@@ -22920,6 +22920,82 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1542261": {
+      "key": "movie:1542261",
+      "type": "movie",
+      "id": "1542261",
+      "title": "Doraemon: New Nobita and the Castle of the Undersea Devil",
+      "item": {
+        "type": "movie",
+        "id": "1542261",
+        "name": "Doraemon: New Nobita and the Castle of the Undersea Devil",
+        "date": "2026-02-27",
+        "preview": false,
+        "popularity": 23.9574,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-02T14:30:55.490Z",
+      "updatedAt": "2027-01-02T14:30:56.685Z",
+      "nextAttemptAt": "2027-01-05T14:30:56.685Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=20, research={\"feedsSearched\":43,\"feedItems\":14,\"candidatesFound\":2,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":2,\"httpErrors\":0,\"untrustedFinalUrl\":1,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":1,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:858024": {
+      "key": "movie:858024",
+      "type": "movie",
+      "id": "858024",
+      "title": "Hamnet",
+      "item": {
+        "type": "movie",
+        "id": "858024",
+        "name": "Hamnet",
+        "date": "2025-11-26",
+        "preview": false,
+        "popularity": 18.1128,
+        "source": "TMDB"
+      },
+      "status": "rejected",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-02T14:30:59.604Z",
+      "updatedAt": "2027-01-02T14:32:13.020Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Article is too short: 609 words",
+      "resumeStatus": null
+    },
+    "game:375285": {
+      "key": "game:375285",
+      "type": "game",
+      "id": "375285",
+      "title": "Voidtrain",
+      "item": {
+        "type": "game",
+        "id": "375285",
+        "name": "Voidtrain",
+        "date": "2025-11-07",
+        "popularity": 230,
+        "source": "RAWG"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-02T14:32:14.991Z",
+      "updatedAt": "2027-01-02T14:32:14.991Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -23146,8 +23222,8 @@
     },
     "2027-01-02": {
       "articles": 0,
-      "requests": 8,
-      "tokens": 31204
+      "requests": 11,
+      "tokens": 44353
     }
   },
   "history": [],
