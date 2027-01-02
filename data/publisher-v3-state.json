@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-02T10:18:36.712Z",
+  "updatedAt": "2027-01-02T13:18:18.363Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18942,16 +18942,17 @@
         "popularity": 33.4691,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-27T16:19:53.287Z",
-      "updatedAt": "2026-12-27T16:19:53.287Z",
+      "updatedAt": "2027-01-02T13:18:15.948Z",
       "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
     },
     "series:283692": {
       "key": "series:283692",
@@ -22894,6 +22895,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1476614": {
+      "key": "movie:1476614",
+      "type": "movie",
+      "id": "1476614",
+      "title": "All of a Sudden",
+      "item": {
+        "type": "movie",
+        "id": "1476614",
+        "name": "All of a Sudden",
+        "date": "2026-06-19",
+        "preview": false,
+        "popularity": 19.8024,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-02T13:18:18.362Z",
+      "updatedAt": "2027-01-02T13:18:18.362Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -23120,8 +23146,8 @@
     },
     "2027-01-02": {
       "articles": 0,
-      "requests": 6,
-      "tokens": 20544
+      "requests": 8,
+      "tokens": 31204
     }
   },
   "history": [],
