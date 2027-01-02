@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-02T14:32:14.993Z",
+  "updatedAt": "2027-01-02T16:20:06.122Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18090,14 +18090,14 @@
       },
       "status": "waiting",
       "stage": 0,
-      "attempts": 2,
+      "attempts": 3,
       "createdAt": "2026-12-22T10:17:15.917Z",
-      "updatedAt": "2026-12-27T14:36:42.188Z",
-      "nextAttemptAt": "2027-01-02T14:36:42.188Z",
+      "updatedAt": "2027-01-02T16:16:23.558Z",
+      "nextAttemptAt": "2027-01-14T16:16:23.558Z",
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=2",
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=2, research={\"feedsSearched\":43,\"feedItems\":1030,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
       "resumeStatus": "queued"
     },
     "series:259559": {
@@ -22996,6 +22996,494 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1424330": {
+      "key": "movie:1424330",
+      "type": "movie",
+      "id": "1424330",
+      "title": "Lin Chong: Wind and Snow Mountain Shrine",
+      "item": {
+        "type": "movie",
+        "id": "1424330",
+        "name": "Lin Chong: Wind and Snow Mountain Shrine",
+        "date": "2026-12-26",
+        "preview": false,
+        "popularity": 21.1731,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-02T16:16:28.642Z",
+      "updatedAt": "2027-01-02T16:16:29.340Z",
+      "nextAttemptAt": "2027-01-05T16:16:29.340Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=3, research={\"feedsSearched\":43,\"feedItems\":0,\"candidatesFound\":0,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":0,\"httpErrors\":0,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":0,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1654912": {
+      "key": "movie:1654912",
+      "type": "movie",
+      "id": "1654912",
+      "title": "Mayan: Chapter 1",
+      "item": {
+        "type": "movie",
+        "id": "1654912",
+        "name": "Mayan: Chapter 1",
+        "date": "2026-12-03",
+        "preview": false,
+        "popularity": 20.0603,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-02T16:16:30.861Z",
+      "updatedAt": "2027-01-02T16:16:32.901Z",
+      "nextAttemptAt": "2027-01-05T16:16:32.901Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=3, research={\"feedsSearched\":43,\"feedItems\":401,\"candidatesFound\":13,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":13,\"httpErrors\":0,\"untrustedFinalUrl\":5,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":8,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "series:347502": {
+      "key": "series:347502",
+      "type": "series",
+      "id": "347502",
+      "title": "Zgłoś remont – spełniamy marzenia",
+      "item": {
+        "type": "series",
+        "id": "347502",
+        "name": "Zgłoś remont – spełniamy marzenia",
+        "date": "2026-10-24",
+        "preview": false,
+        "popularity": 31.2198,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-02T16:16:34.220Z",
+      "updatedAt": "2027-01-02T16:16:34.279Z",
+      "nextAttemptAt": "2027-01-05T16:16:34.279Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Primary catalog description is too thin",
+      "resumeStatus": "queued"
+    },
+    "series:284029": {
+      "key": "series:284029",
+      "type": "series",
+      "id": "284029",
+      "title": "The Cat and the Dragon",
+      "item": {
+        "type": "series",
+        "id": "284029",
+        "name": "The Cat and the Dragon",
+        "date": "2026-07-04",
+        "preview": false,
+        "popularity": 15.8138,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-02T16:16:34.933Z",
+      "updatedAt": "2027-01-02T16:16:35.631Z",
+      "nextAttemptAt": "2027-01-05T16:16:35.631Z",
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": "Publishing blocked: evidence supports neither a scored review nor an explicit pre-release preview; independentReviews=0, audienceVotes=26, research={\"feedsSearched\":43,\"feedItems\":82,\"candidatesFound\":2,\"articlesFetched\":0,\"fetchDiagnostics\":{\"attempted\":2,\"httpErrors\":1,\"untrustedFinalUrl\":0,\"shortOrEmptyArticle\":0,\"fetchExceptions\":0,\"aggregatorResolved\":0,\"resolutionFailed\":1,\"ampFallbackAttempted\":0,\"ampFallbackSucceeded\":0,\"finalHosts\":[]}}",
+      "resumeStatus": "queued"
+    },
+    "movie:1340206": {
+      "key": "movie:1340206",
+      "type": "movie",
+      "id": "1340206",
+      "title": "Tuner",
+      "item": {
+        "type": "movie",
+        "id": "1340206",
+        "name": "Tuner",
+        "date": "2026-05-21",
+        "preview": false,
+        "popularity": 20.5409,
+        "source": "TMDB"
+      },
+      "status": "waiting",
+      "stage": 0,
+      "attempts": 1,
+      "createdAt": "2027-01-02T16:16:37.033Z",
+      "updatedAt": "2027-01-02T16:20:06.121Z",
+      "nextAttemptAt": "2027-01-02T17:20:06.121Z",
+      "evidence": {
+        "title": "Tuner",
+        "type": "movie",
+        "collectedAt": "2027-01-02T16:16:44.441Z",
+        "sourceId": "movie:1340206",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1340206",
+        "overview": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1340206",
+            "extract": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Official website — www.tuner.movie",
+            "url": "https://www.tuner.movie/",
+            "extract": "Watch the trailer, find screenings &amp; book tickets for Tuner on the official site. In theaters May 22 2026 brought to you by Black Bear. Directed by: Daniel Roher. Starring: Leo Woodall, Havana Rose Liu, and Dustin Hoffman",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt33296751. External ratings: Internet Movie Database 7.2/10; Rotten Tomatoes 94%; Metacritic 75/100. Awards: 5 nominations total. Box office: $4,511,186. Content rating: R",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1340206",
+            "extract": "Tagline: Everybody has one hidden talent.. Budget: 7000000. Revenue: 14916454. Keywords: robbery, mentor, child prodigy, heist, theft, pianist, disability, headphones, tuner, piano, hearing impaired, lyrical, noise, piano tuner, safecracking. Watch providers (US): Paramount Plus Premium, Paramount Plus Essential, Paramount+ Amazon Channel, Paramount+ Roku Premium Channel, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Rediff.com",
+            "title": "Tuner Review: Familiar Heist Drama - Rediff.com",
+            "url": "https://www.rediff.com/movies/review/tuner-review-leo-woodall-elevates-this-stylish-heist-drama-with-brilliant-sound-design/20260528.htm",
+            "extract": "Tuner may feel familiar, but its fab sound design, slickly edited heists and strong performances make it feel refreshingly sharp, opines Sreeju Sudhakaran.IMAGE: Leo Woodall in Tuner. Key PointsTuner features Niki, a piano tuner with hyperacusis, whose heightened sensitivity to sound makes him an exceptional safe-cracker.The film, starring Leo Woodall as Niki and Dustin Hoffman as his mentor Harry, explores a familiar heist plot.Despite a predictable narrative trajectory, Tuner effectively uses Nikis impairment during heist sequences, creating immersive and tense scenes.Daniel Rohers Tuner arrives with a premise that feels strikingly familiar.In fact, parallels can easily be drawn with Baby Driver, since both films feature gifted protagonists living with hearing-related impairments, both revolve around heists, both wrap a love story into the chaos, and both involve dangerous betrayals from within their own circles.Yet, while that familiarity does lend the film a degree of predictability in how its pieces eventually fall into place, what works for Tuner is the sharp rhythm in which those pieces are made to fall into their respective places.You may sense where the story is headed right when the plot kicks in. For instance, when the protagonist gifts a stolen watch to his girlfriend, you immediately know that moment will return later with consequence.But the film consistently finds inventive ways to make the familiar feel compelling, particularly through its use of sound and in exploring the lead characters condition.&nbsp;Whats The Plot of Tuner?Niki (Leo Woodall) works as an apprentice at Harrys (Dustin Hoffman)&nbsp;piano-tuning company. Harry serves as both mentor and surrogate father figure.Niki suffers from hyperacusis, a condition that makes him extremely sensitive to loud noises, forcing him to constantly shield his ears from overwhelming sound.&nbsp;Once a gifted piano prodigy, he now channels his affliction into tuning instruments with uncanny precision.That same heightened sensitivity eventually reveals another unexpected talent to himself: Safe-cracking. Soon enough, his unusual abilities attract the attention of a group of Israeli thieves led by Uri (Lior Raz).Niki also develops a relationship with Ruthie (Havana Rose Liu), an ambitious young pianist.&nbsp;A Familiar Narrative That Works Within Its FramingTuner initially unfolds as a warm mentor-student drama between Harry and Niki, opening with a light-hearted sequence where Harry passionately lectures him about errr... tuna (tuner, tuna... geddit?).The scene immediately establishes the cheerful bonding between the two characters, while the films brisk montage editing cleverly captures how wealthy clients view their profession as something almost trivial, often treating them less like skilled craftsmen and more like repairmen summoned to fix Wi-Fi or plumbing.The pianos themselves become a striking symbol of hollow upper-class indulgence, sitting untouched in lavish homes whose owners barely understand why the instrument even needs tuning if no one plays it anymore.In many ways, those neglected pianos mirror Nikis own condition, a gifted musician whose talent, much like the instruments he repairs, feels tragically underused and forgotten.&nbsp;&nbsp;Sadly, Dustin Hoffmans role becomes more limited once the narrative pivots towards the romance between Niki and Ruthie and the criminal world surrounding the heists. Still, Harry remains vital to the emotional core of the story, serving as a quiet catalyst for many of the decisions that follow.As mentioned earlier, the broad strokes of Tuner feel like a concert audiences have heard before.If you narrate the plot to someone unfamiliar with the film, they would probably react like Marty McFly pointing out that he has seen this one before and it is a classic.You know the moment Niki gets pulled into the world of robbery, it will eventually cost him dearly after a point.&nbsp;You know his choices will strain his relationship with Ruthie.You know the climax will involve him overcoming his handicap in some triumphant fashion.Tuner rarely strays from that expected trajectory, and its occasionally slow-burn pacing does little to disguise those narrative beats.Sound Design and Performances ShineWhere the film truly comes in kicking, however, is in the way it utilises Nikis impairment during the heist sequences.The sound design and editing are exceptional here, immersing us in the way Niki perceives the faint clicks of a safes internal mechanisms while battling intrusive external noise.&nbsp;Some of these sequences are staged through slick, stylish energy, while a couple of others pulse with tension, particularly a terse break-in involving a Korean gangsters hideout.One standout stretch arrives in the third act, where the film crosscuts between a robbery and a piano recital performance. The music amplifies both the mounting tension Niki finds himself in and the emotional crescendo of the concert, creating the movies most riveting moment.The final scene, where Niki and Ruthie face each other once again, ending with a callback to their first meeting, is also likely to linger in your memory.The direction, editing, score and performances come together beautifully in that moment, with Leo Woodall delivering particularly strong work. This is quite the attention-grabbing performance from the young actor, known for his earlier roles in The White Lotus S2 and&nbsp;Bridget Jones: Mad About the Boy.&nbsp;Havana Rose Liu is equally committed, especially during the emotionally charged recital sequence.Dustin Hoffman remains effortlessly endearing whenever he appears, while Tovah Feldshuh is quite genial in her role as Harrys wife.Lior Raz injects restrained menace into a character who initially appears light-hearted and wants simply to take advantage of his rich targets callous hoarding nature.French screen legend Jean Reno turns up in the third act as a celebrated composer Ruthie desperately hopes to impress with her performance.Tuner Review Rediff Rating:MOVIE REVIEWS",
+            "publishedAt": "Thu, 28 May 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News — rediff.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Empire",
+            "title": "Tuner review: Leo Woodall shines in an 'unexpectedly romantic' thriller throwback - Empire",
+            "url": "https://www.empireonline.com/movies/reviews/tuner/",
+            "extract": "Leo Woodall’s charm has already got him through a trip on the Italian coast ( The White Lotus ), Netflix’s most devastating modern romance ( One Day ), and even a run-in with Bridget Jones , but with Tuner , he’s finally handed a true star vehicle, proving well and truly ready to take the wheel. In Daniel Roher’s romance-cum-thriller-cum-drama, Woodall plays Niki, a piano tuner with a rare hearing condition who, after being hit with mounting medical bills, decides to put his extraordinary ears to some less-than-legal use. And while the film borrows familiar notes from The Thomas Crown Affair and Baby Driver , it’s the committed character work and lead performance that ensure a mostly clean getaway. With its breezy banter between Woodall and Dustin Hoffman’s mentor figure Harry, alongside Roher’s jazzy, quick-cut editing style, Tuner quickly becomes a very easy film to like. It’s equally easy to get wrapped up in Niki’s everyman world, too. There’s a quiet confidence to Woodall here, completely assured in what he does for work, yet refreshingly unassured in how he handles people, with the actor note-perfect at jumping between the two. Not since Whiplash has a film made audiences so aware of every note, key or click. The world Niki inhabits only becomes more engaging once he crosses paths with pianist Ruthie (Havana Rose Liu), in what is, crucially, a genuinely convincing budding romance. Where other films would reduce this to a secondary plot point, Tuner gives it real importance. Woodall and Liu dance through Roher’s dialogue with ease; romantic, yes, but also allowing time for two people who experience the world through sound to slowly use words to show us who they really are, a pairing of two actors who have long hovered around leading roles and have finally been given the space to properly shine. Tuner ’s next star is its sound design. Not since Whiplash has a film made audiences so aware of every note, key or click. Whether it’s a piano performance or Niki hearing each increasingly deafening turn of a safe dial, Roher makes sound feel tactile and always dialled up. The film plays many scenes from Niki’s point of view, with every raised voice or pin-drop pulling us deeper into his world. It not only creates some genuinely nerve-crunching tension, but makes us feel Niki’s disorientation and sensitivity in a way that brings us even closer to him. If there’s a flaw in this grand heist, it’s that Tuner can’t quite get away with all the genres it’s trying to pull off. Its crime antics are never as convincing as the drama and romance the film invests so heavily in, and as those increasingly far-fetched hijinks take centre stage in the third act, the film does lose some of its cool. Still, when the loot on display has this much character and charm, it’s hard to be dissatisfied. It may not be 18-carat gold, but Tuner is still a damn good watch.",
+            "publishedAt": "Tue, 26 May 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Elevation Pictures",
+            "url": "https://www.youtube.com/watch?v=ebUzxsz2AZ8",
+            "extract": "Verified public, embeddable promotional trailer: TUNER Official Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "editorialReviewSources": 2,
+        "researchSummary": {
+          "discoveryProviders": [
+            "Google News RSS",
+            "Bing News RSS",
+            "Google News localized RSS",
+            "YouTube Data API video-review discovery"
+          ],
+          "feedsSearched": 43,
+          "feedItems": 1160,
+          "candidatesFound": 48,
+          "articlesFetched": 2,
+          "fetchDiagnostics": {
+            "attempted": 48,
+            "httpErrors": 5,
+            "untrustedFinalUrl": 0,
+            "shortOrEmptyArticle": 4,
+            "fetchExceptions": 0,
+            "aggregatorResolved": 6,
+            "resolutionFailed": 37,
+            "ampFallbackAttempted": 0,
+            "ampFallbackSucceeded": 0,
+            "finalHosts": [
+              "indiewire.com",
+              "empireonline.com",
+              "rediff.com",
+              "hollywoodreporter.com",
+              "variety.com",
+              "deadline.com"
+            ]
+          },
+          "independentReviewCount": 2,
+          "videoReviewLeads": 0,
+          "videoReviewLeadUrls": [],
+          "distinctReviewPublishers": [
+            "rediff.com",
+            "empireonline.com"
+          ],
+          "officialSourceCollected": true,
+          "catalogSource": "TMDB",
+          "encyclopediaSource": null,
+          "encyclopediaUnavailableReason": "Source HTTP 429 (en.wikipedia.org)",
+          "youtubeTranscriptPolicy": "YouTube Data API search returns video metadata only; third-party captions are not downloaded without channel-owner authorization."
+        },
+        "reviewReadiness": "review",
+        "reviewReadinessReason": "At least two full-text independent critical reviews from distinct trusted publishers were collected alongside catalog metadata and any available corroborating sources.",
+        "youtubeVideoId": "ebUzxsz2AZ8",
+        "youtubeVideoTitle": "TUNER Official Trailer",
+        "youtubeChannel": "Elevation Pictures",
+        "homepage": "https://www.tuner.movie",
+        "tagline": "Everybody has one hidden talent.",
+        "budget": 7000000,
+        "revenue": 14916454,
+        "keywords": [
+          "robbery",
+          "mentor",
+          "child prodigy",
+          "heist",
+          "theft",
+          "pianist",
+          "disability",
+          "headphones",
+          "tuner",
+          "piano",
+          "hearing impaired",
+          "lyrical",
+          "noise",
+          "piano tuner",
+          "safecracking"
+        ],
+        "watchProviders": {
+          "country": "US",
+          "link": "https://www.themoviedb.org/movie/1340206-tuner/watch?locale=US",
+          "flatrate": [
+            "Paramount Plus Premium",
+            "Paramount Plus Essential",
+            "Paramount+ Amazon Channel",
+            "Paramount+ Roku Premium Channel"
+          ],
+          "rent": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home",
+            "Plex"
+          ],
+          "buy": [
+            "Amazon Video",
+            "Apple TV Store",
+            "Google Play Movies",
+            "YouTube",
+            "Fandango At Home"
+          ]
+        },
+        "externalIds": {
+          "id": 1340206,
+          "imdb_id": "tt33296751",
+          "wikidata_id": "Q130660452",
+          "facebook_id": null,
+          "instagram_id": "tunerfilm",
+          "twitter_id": "tunerfilm"
+        },
+        "releaseDate": "2026-05-21",
+        "genres": [
+          "Crime",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Leo Woodall",
+          "Dustin Hoffman",
+          "Lior Raz",
+          "Havana Rose Liu",
+          "Tovah Feldshuh",
+          "Gil Cohen",
+          "Nissan Sakira",
+          "Alisen Richmond-Peck",
+          "Ellyn Jameson",
+          "Tim Blair"
+        ],
+        "crew": [
+          "Daniel Roher",
+          "Robert Ramsey"
+        ],
+        "productionCompanies": [
+          "Black Bear Pictures",
+          "Elevation Pictures",
+          "English Breakfast Productions"
+        ],
+        "networks": [],
+        "runtime": 108,
+        "episodeRuntime": [],
+        "seasons": null,
+        "episodes": null,
+        "status": "Released",
+        "originalLanguage": "en",
+        "productionCountries": [
+          "Canada",
+          "United States"
+        ],
+        "rating": 7.503,
+        "ratingScale": 10,
+        "votes": 793,
+        "poster": "https://image.tmdb.org/t/p/w780/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.2/10"
+          },
+          {
+            "source": "Rotten Tomatoes",
+            "value": "94%"
+          },
+          {
+            "source": "Metacritic",
+            "value": "75/100"
+          }
+        ],
+        "omdbAwards": "5 nominations total",
+        "omdbBoxOffice": "$4,511,186",
+        "omdbRated": "R"
+      },
+      "sections": [],
+      "article": {
+        "headline": "مراجعة فيلم Tuner: بين الإبداع الصوتي وكليشيهات أفلام السرقة",
+        "summary": "يركز فيلم الدراما والجريمة Tuner، الصادر في مايو 2026 ومن إخراج Daniel Roher، على قصة Niki الذي يجسد دوره Leo Woodall، وهو فني ضبط بيانو يمتلك حاسة سمع فائقة وحساسية مفرطة للأصوات تشخّص بحالة Hyperacusis. يدعه وضعه المالي المتأزم بسبب الفواتير الطبية لتوظيف مهارته السمعية الاستثنائية في فتح الخزائن الحديدية بطرق غير قانونية، برفقة معلمه Harry الذي يؤدي دوره الفنان القدير Dustin Hoffman. يعتمد العمل على تقديم خلطة تشويقية تدمج الإثارة والرومانسية وأفلام السرقات التقليدية.",
+        "verdict": "يناسب محبي أفلام الجريمة والسرقة التي تضع التصميم الصوتي في صلب التجربة والتمثيل القوي، وقد لا يكون الخيار الأفضل لمن يبحث عن قصة غير متوقعة أو تعقيد درامي عميق. إذا كنت من محبي السينما التي تستغل حساسية السمع لإضفاء توتر فريد على مشاهد السرقة، فستجد Tuner جذاباً.",
+        "body": "### الفكرة والسياق السينمائي\nتقدم القصة السينمائية لفيلم Tuner، المصنف ضمن فئتي الجريمة والإثارة، بطلًا يُدعى Niki (Leo Woodall) يعاني من Hyperacusis، ما يمنحه قدرة استثنائية على سماع تفاصيل دقيقة تُستغل في فتح الخزائن. وفقًا لمراجعة Rediff.com، يضيف هذا العنصر السمعي توترًا فريدًا أثناء عمليات السرقة.\n\n### بناء القصة والأداء التمثيلي\nيُظهر الفيلم أداءً مميزًا من Leo Woodall وDustin Hoffman، حيث أشاد Rediff.com بوجودهما القوي وتفاعلهما الحواري. ومع ذلك، تُشير المراجعة إلى أن مسار القصة يتبع نمطًا مألوفًا يشبه أفلام سرقة سابقة مثل Baby Driver، ما قد يُشعر المشاهدين بالتوقع.\n\n### الجوانب التقنية والإخراجية\nيُبرز التصميم الصوتي كعنصر أساسي في بناء التوتر، وقد نال إشادة Rediff.com بفضل الاستخدام الذكي لحساسية السمع لدى البطل. كما يُظهر المونتاج السريع والإيقاع الحركي التي يضيفها Daniel Roher حيوية بصرية تتماشى مع طبيعة الموسيقى.\n\n### التوصية للجمهور\n- **يناسب** محبي أفلام الجريمة والسرقة التي تركز على التصميم الصوتي والتمثيل القوي.\n- **قد لا يكون** مناسبًا لمن يفضّلون قصصًا غير متوقعة أو تعقيدًا دراميًا عميقًا، إذ يُظهر الفيلم مسارًا دراميًا مألوفًا.\n\n### الخلاصة\nيُقدم Tuner تجربة صوتية مبهرة وأداءً تمثيليًا قويًا، لكنه يظل ضمن حدود القالب التقليدي لأفلام السرقة.",
+        "scores": {
+          "story": 7.2,
+          "visuals": 8.3,
+          "sound": 9.1,
+          "pacing": 8.2
+        },
+        "pros": [
+          "تصميم صوتي مبتكر يعزز توتر مشاهد السرقة (Rediff.com)",
+          "أداء تمثيلي قوي من Leo Woodall وDustin Hoffman (Rediff.com)",
+          "استغلال حساسية السمع لإضفاء توتر فريد على المشاهد (Rediff.com)"
+        ],
+        "cons": [
+          "قصة مألوفة تشبه أفلام سرقة سابقة مثل Baby Driver (Rediff.com)",
+          "نقطة تحول درامية متوقعة تقلل من عنصر المفاجأة (Rediff.com)"
+        ],
+        "title": "Tuner",
+        "type": "movie",
+        "sourceId": "movie:1340206",
+        "sourceName": "TMDB",
+        "sourceUrl": "https://www.themoviedb.org/movie/1340206",
+        "sourceRating": 7.503,
+        "sourceRatingScale": 10,
+        "sourceVoteCount": 793,
+        "sourceRatingCheckedAt": "2027-01-02T16:16:44.441Z",
+        "externalRatings": [
+          {
+            "source": "Internet Movie Database",
+            "value": "7.2/10"
+          },
+          {
+            "source": "Rotten Tomatoes",
+            "value": "94%"
+          },
+          {
+            "source": "Metacritic",
+            "value": "75/100"
+          }
+        ],
+        "externalAwards": "5 nominations total",
+        "externalBoxOffice": "$4,511,186",
+        "externalContentRating": "R",
+        "externalRatingsSource": "OMDb",
+        "externalRatingsCheckedAt": "2027-01-02T16:16:44.441Z",
+        "audienceScore": 7.5,
+        "releaseDate": "2026-05-21",
+        "poster": "https://image.tmdb.org/t/p/w780/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+        "genres": [
+          "Crime",
+          "Thriller"
+        ],
+        "platforms": [],
+        "cast": [
+          "Leo Woodall",
+          "Dustin Hoffman",
+          "Lior Raz",
+          "Havana Rose Liu",
+          "Tovah Feldshuh",
+          "Gil Cohen",
+          "Nissan Sakira",
+          "Alisen Richmond-Peck",
+          "Ellyn Jameson",
+          "Tim Blair"
+        ],
+        "crew": [
+          "Daniel Roher",
+          "Robert Ramsey"
+        ],
+        "tags": [
+          "Crime",
+          "Thriller"
+        ],
+        "sources": [
+          {
+            "name": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1340206",
+            "extract": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Official website — www.tuner.movie",
+            "url": "https://www.tuner.movie/",
+            "extract": "Watch the trailer, find screenings &amp; book tickets for Tuner on the official site. In theaters May 22 2026 brought to you by Black Bear. Directed by: Daniel Roher. Starring: Leo Woodall, Havana Rose Liu, and Dustin Hoffman",
+            "kind": "official"
+          },
+          {
+            "name": "OMDb",
+            "url": "https://www.omdbapi.com/",
+            "extract": "IMDb ID: tt33296751. External ratings: Internet Movie Database 7.2/10; Rotten Tomatoes 94%; Metacritic 75/100. Awards: 5 nominations total. Box office: $4,511,186. Content rating: R",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "TMDB supplemental metadata",
+            "url": "https://www.themoviedb.org/movie/1340206",
+            "extract": "Tagline: Everybody has one hidden talent.. Budget: 7000000. Revenue: 14916454. Keywords: robbery, mentor, child prodigy, heist, theft, pianist, disability, headphones, tuner, piano, hearing impaired, lyrical, noise, piano tuner, safecracking. Watch providers (US): Paramount Plus Premium, Paramount Plus Essential, Paramount+ Amazon Channel, Paramount+ Roku Premium Channel, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home, Plex, Amazon Video, Apple TV Store, Google Play Movies, YouTube, Fandango At Home",
+            "kind": "catalog-metadata"
+          },
+          {
+            "name": "Rediff.com",
+            "title": "Tuner Review: Familiar Heist Drama - Rediff.com",
+            "url": "https://www.rediff.com/movies/review/tuner-review-leo-woodall-elevates-this-stylish-heist-drama-with-brilliant-sound-design/20260528.htm",
+            "extract": "Tuner may feel familiar, but its fab sound design, slickly edited heists and strong performances make it feel refreshingly sharp, opines Sreeju Sudhakaran.IMAGE: Leo Woodall in Tuner. Key PointsTuner features Niki, a piano tuner with hyperacusis, whose heightened sensitivity to sound makes him an exceptional safe-cracker.The film, starring Leo Woodall as Niki and Dustin Hoffman as his mentor Harry, explores a familiar heist plot.Despite a predictable narrative trajectory, Tuner effectively uses Nikis impairment during heist sequences, creating immersive and tense scenes.Daniel Rohers Tuner arrives with a premise that feels strikingly familiar.In fact, parallels can easily be drawn with Baby Driver, since both films feature gifted protagonists living with hearing-related impairments, both revolve around heists, both wrap a love story into the chaos, and both involve dangerous betrayals from within their own circles.Yet, while that familiarity does lend the film a degree of predictability in how its pieces eventually fall into place, what works for Tuner is the sharp rhythm in which those pieces are made to fall into their respective places.You may sense where the story is headed right when the plot kicks in. For instance, when the protagonist gifts a stolen watch to his girlfriend, you immediately know that moment will return later with consequence.But the film consistently finds inventive ways to make the familiar feel compelling, particularly through its use of sound and in exploring the lead characters condition.&nbsp;Whats The Plot of Tuner?Niki (Leo Woodall) works as an apprentice at Harrys (Dustin Hoffman)&nbsp;piano-tuning company. Harry serves as both mentor and surrogate father figure.Niki suffers from hyperacusis, a condition that makes him extremely sensitive to loud noises, forcing him to constantly shield his ears from overwhelming sound.&nbsp;Once a gifted piano prodigy, he now channels his affliction into tuning instruments with uncanny precision.That same heightened sensitivity eventually reveals another unexpected talent to himself: Safe-cracking. Soon enough, his unusual abilities attract the attention of a group of Israeli thieves led by Uri (Lior Raz).Niki also develops a relationship with Ruthie (Havana Rose Liu), an ambitious young pianist.&nbsp;A Familiar Narrative That Works Within Its FramingTuner initially unfolds as a warm mentor-student drama between Harry and Niki, opening with a light-hearted sequence where Harry passionately lectures him about errr... tuna (tuner, tuna... geddit?).The scene immediately establishes the cheerful bonding between the two characters, while the films brisk montage editing cleverly captures how wealthy clients view their profession as something almost trivial, often treating them less like skilled craftsmen and more like repairmen summoned to fix Wi-Fi or plumbing.The pianos themselves become a striking symbol of hollow upper-class indulgence, sitting untouched in lavish homes whose owners barely understand why the instrument even needs tuning if no one plays it anymore.In many ways, those neglected pianos mirror Nikis own condition, a gifted musician whose talent, much like the instruments he repairs, feels tragically underused and forgotten.&nbsp;&nbsp;Sadly, Dustin Hoffmans role becomes more limited once the narrative pivots towards the romance between Niki and Ruthie and the criminal world surrounding the heists. Still, Harry remains vital to the emotional core of the story, serving as a quiet catalyst for many of the decisions that follow.As mentioned earlier, the broad strokes of Tuner feel like a concert audiences have heard before.If you narrate the plot to someone unfamiliar with the film, they would probably react like Marty McFly pointing out that he has seen this one before and it is a classic.You know the moment Niki gets pulled into the world of robbery, it will eventually cost him dearly after a point.&nbsp;You know his choices will strain his relationship with Ruthie.You know the climax will involve him overcoming his handicap in some triumphant fashion.Tuner rarely strays from that expected trajectory, and its occasionally slow-burn pacing does little to disguise those narrative beats.Sound Design and Performances ShineWhere the film truly comes in kicking, however, is in the way it utilises Nikis impairment during the heist sequences.The sound design and editing are exceptional here, immersing us in the way Niki perceives the faint clicks of a safes internal mechanisms while battling intrusive external noise.&nbsp;Some of these sequences are staged through slick, stylish energy, while a couple of others pulse with tension, particularly a terse break-in involving a Korean gangsters hideout.One standout stretch arrives in the third act, where the film crosscuts between a robbery and a piano recital performance. The music amplifies both the mounting tension Niki finds himself in and the emotional crescendo of the concert, creating the movies most riveting moment.The final scene, where Niki and Ruthie face each other once again, ending with a callback to their first meeting, is also likely to linger in your memory.The direction, editing, score and performances come together beautifully in that moment, with Leo Woodall delivering particularly strong work. This is quite the attention-grabbing performance from the young actor, known for his earlier roles in The White Lotus S2 and&nbsp;Bridget Jones: Mad About the Boy.&nbsp;Havana Rose Liu is equally committed, especially during the emotionally charged recital sequence.Dustin Hoffman remains effortlessly endearing whenever he appears, while Tovah Feldshuh is quite genial in her role as Harrys wife.Lior Raz injects restrained menace into a character who initially appears light-hearted and wants simply to take advantage of his rich targets callous hoarding nature.French screen legend Jean Reno turns up in the third act as a celebrated composer Ruthie desperately hopes to impress with her performance.Tuner Review Rediff Rating:MOVIE REVIEWS",
+            "publishedAt": "Thu, 28 May 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News — rediff.com",
+            "kind": "independent-review"
+          },
+          {
+            "name": "Empire",
+            "title": "Tuner review: Leo Woodall shines in an 'unexpectedly romantic' thriller throwback - Empire",
+            "url": "https://www.empireonline.com/movies/reviews/tuner/",
+            "extract": "Leo Woodall’s charm has already got him through a trip on the Italian coast ( The White Lotus ), Netflix’s most devastating modern romance ( One Day ), and even a run-in with Bridget Jones , but with Tuner , he’s finally handed a true star vehicle, proving well and truly ready to take the wheel. In Daniel Roher’s romance-cum-thriller-cum-drama, Woodall plays Niki, a piano tuner with a rare hearing condition who, after being hit with mounting medical bills, decides to put his extraordinary ears to some less-than-legal use. And while the film borrows familiar notes from The Thomas Crown Affair and Baby Driver , it’s the committed character work and lead performance that ensure a mostly clean getaway. With its breezy banter between Woodall and Dustin Hoffman’s mentor figure Harry, alongside Roher’s jazzy, quick-cut editing style, Tuner quickly becomes a very easy film to like. It’s equally easy to get wrapped up in Niki’s everyman world, too. There’s a quiet confidence to Woodall here, completely assured in what he does for work, yet refreshingly unassured in how he handles people, with the actor note-perfect at jumping between the two. Not since Whiplash has a film made audiences so aware of every note, key or click. The world Niki inhabits only becomes more engaging once he crosses paths with pianist Ruthie (Havana Rose Liu), in what is, crucially, a genuinely convincing budding romance. Where other films would reduce this to a secondary plot point, Tuner gives it real importance. Woodall and Liu dance through Roher’s dialogue with ease; romantic, yes, but also allowing time for two people who experience the world through sound to slowly use words to show us who they really are, a pairing of two actors who have long hovered around leading roles and have finally been given the space to properly shine. Tuner ’s next star is its sound design. Not since Whiplash has a film made audiences so aware of every note, key or click. Whether it’s a piano performance or Niki hearing each increasingly deafening turn of a safe dial, Roher makes sound feel tactile and always dialled up. The film plays many scenes from Niki’s point of view, with every raised voice or pin-drop pulling us deeper into his world. It not only creates some genuinely nerve-crunching tension, but makes us feel Niki’s disorientation and sensitivity in a way that brings us even closer to him. If there’s a flaw in this grand heist, it’s that Tuner can’t quite get away with all the genres it’s trying to pull off. Its crime antics are never as convincing as the drama and romance the film invests so heavily in, and as those increasingly far-fetched hijinks take centre stage in the third act, the film does lose some of its cool. Still, when the loot on display has this much character and charm, it’s hard to be dissatisfied. It may not be 18-carat gold, but Tuner is still a damn good watch.",
+            "publishedAt": "Tue, 26 May 2026 07:00:00 GMT",
+            "discoveryProvider": "Google News",
+            "kind": "independent-review"
+          },
+          {
+            "name": "YouTube — Elevation Pictures",
+            "url": "https://www.youtube.com/watch?v=ebUzxsz2AZ8",
+            "extract": "Verified public, embeddable promotional trailer: TUNER Official Trailer",
+            "kind": "promotional"
+          }
+        ],
+        "youtubeVideoId": "ebUzxsz2AZ8",
+        "youtubeVideoTitle": "TUNER Official Trailer",
+        "reviewMode": "review",
+        "score": 8.1
+      },
+      "lastError": "Editorial AI review unavailable; publishing deferred: Editorial AI review timed out; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini blocked for this run after a quota/rate-limit response | groq: groq provider-reported token capacity insufficient | openrouter: The operation was aborted due to timeout",
+      "provider": "groq",
+      "tokens": 10830,
+      "editorialReview": {
+        "skipped": true,
+        "reason": "Editorial AI review timed out; local article validation remains required: All configured writing providers failed (available: gemini, groq, openrouter): gemini: gemini blocked for this run after a quota/rate-limit response | groq: groq provider-reported token capacity insufficient | openrouter: The operation was aborted due to timeout"
+      },
+      "resumeStatus": "ready"
     }
   },
   "providers": {},
@@ -23222,8 +23710,8 @@
     },
     "2027-01-02": {
       "articles": 0,
-      "requests": 11,
-      "tokens": 44353
+      "requests": 15,
+      "tokens": 55183
     }
   },
   "history": [],
