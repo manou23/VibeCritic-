@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-01T22:20:21.925Z",
+  "updatedAt": "2027-01-02T07:19:47.549Z",
   "jobs": {
     "game:3498": {
       "key": "game:3498",
@@ -18890,16 +18890,17 @@
         "popularity": 26.6727,
         "source": "TMDB"
       },
-      "status": "queued",
+      "status": "rejected",
       "stage": 0,
       "attempts": 0,
       "createdAt": "2026-12-27T13:18:35.773Z",
-      "updatedAt": "2026-12-27T13:18:35.773Z",
+      "updatedAt": "2027-01-02T07:19:45.046Z",
       "nextAttemptAt": null,
       "evidence": null,
       "sections": [],
       "article": null,
-      "lastError": null
+      "lastError": "Scored review must identify at least two independent critical publishers in its analysis",
+      "resumeStatus": null
     },
     "movie:1318314": {
       "key": "movie:1318314",
@@ -23012,6 +23013,31 @@
       "sections": [],
       "article": null,
       "lastError": null
+    },
+    "movie:1713050": {
+      "key": "movie:1713050",
+      "type": "movie",
+      "id": "1713050",
+      "title": "Alias Rukmini",
+      "item": {
+        "type": "movie",
+        "id": "1713050",
+        "name": "Alias Rukmini",
+        "date": "2026-12-03",
+        "preview": false,
+        "popularity": 21.1369,
+        "source": "TMDB"
+      },
+      "status": "queued",
+      "stage": 0,
+      "attempts": 0,
+      "createdAt": "2027-01-02T07:19:47.547Z",
+      "updatedAt": "2027-01-02T07:19:47.547Z",
+      "nextAttemptAt": null,
+      "evidence": null,
+      "sections": [],
+      "article": null,
+      "lastError": null
     }
   },
   "providers": {},
@@ -23235,6 +23261,11 @@
       "articles": 0,
       "requests": 19,
       "tokens": 79114
+    },
+    "2027-01-02": {
+      "articles": 0,
+      "requests": 3,
+      "tokens": 9752
     }
   },
   "history": [],
